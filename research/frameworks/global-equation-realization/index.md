@@ -81,6 +81,17 @@ remain; torsion existence, head parity or that signed profile are not
 independent discriminators in these controls.
 
 The [Hilbert-form control](../../arguments/torus/chow_hilbert_symplectic_form.md)
+and the [cycle/scheme residue comparison](../../arguments/torus/residue_cycle_and_scheme.md)
+distinguish scalar residues, trace-derived spectra and the actual
+multiplication algebra. The mixed residue tower recovers the full paired
+transverse cycle, including spectral collisions. Actual reduced quartic
+CIs can have equal coordinate marginals but different mixed moments;
+actual flat degree-eight source families can keep that entire cycle and
+central residue algebra fixed while changing generic nilpotent shape.
+The Jacobian-weighted pairing has the nilradical as its radical in
+characteristic zero. These statements add understanding, not UM1 coverage.
+
+The [Hilbert-form control](../../arguments/torus/chow_hilbert_symplectic_form.md)
 shows why axis collapse and a Gorenstein center do not force isotropy.
 Parity projection gives actual sign-invariant CIs with the **same central
 binary CI** as any candidate, but with residual support in characteristic

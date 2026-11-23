@@ -262,6 +262,15 @@ It is equivalent to the universal first-moment conjecture to prove
 that the scalar on the right vanishes for every actual pair
 satisfying the complete support condition. This is not known.
 
+The [cycle-and-scheme residue account](residue_cycle_and_scheme.md)
+extends this scalar identity to characteristic different from two via the
+integral matrix formula. It answers the reduced-cycle case affirmatively
+and distinguishes a nonzero residue functional from the proposed zero value
+on this particular numerator. The
+[mixed residue tower](residue_moments_and_joint_spectrum.md) recovers
+\(H_Z\) and the full paired transverse cycle, with finite normal-layer
+formulas; it does not force their first coefficient to vanish.
+
 The graded Gorenstein residue induces a **perfect pairing**
 \[
  \mathscr A_{a-1}\times\mathscr A_{b-1}

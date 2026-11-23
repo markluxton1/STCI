@@ -36,7 +36,11 @@ from endpoint data and the same two global equations?
 
 ### Current first-moment probe
 
-The current investigation focuses on UM1 itself: why should the spectral
+The current investigation studies \(M_1\), its residue interpretation,
+the spectral polynomial \(H_Z\), and the paired transverse spectrum.
+Understanding these objects and their loss of scheme information is an
+objective in its own right; a quick STCI obstruction is not presumed.
+The unresolved UM1 question remains: why should the spectral
 polynomial \(H_\sigma(T,1)=\prod_i(T-u_i/v_i)^{n_i}\) be depressed in
 the distinguished quadric-pencil coordinate for every actual complete
 intersection with full translated support? The target includes arbitrary
@@ -66,6 +70,26 @@ The central interface is whether those objects encode compatible data for
 the same proper equation pair.
 
 ## Findings
+
+- The [cycle/scheme residue comparison](../../arguments/torus/residue_cycle_and_scheme.md)
+  answers the reduced-cycle question: an actual CI with every component
+  multiplicity one has zero skew residue. For arbitrary multiplicities,
+  \(\Theta=2M_1\) holds in every characteristic different from two, but
+  universal characteristic-zero vanishing remains open. Jacobian weighting
+  turns perfect residue duality into a form with radical the generic
+  nilradical. An actual flat \((8,8)\) family keeps its cycle and central
+  binary algebra fixed while changing its generic nilpotent shape; a local
+  model even keeps a perfect bilinear Gram matrix constant as multiplication
+  changes. Multiplication or the full ambient-marked functional must remain.
+- The [mixed residue tower](../../arguments/torus/residue_moments_and_joint_spectrum.md)
+  computes \(H_Z\) and the full paired transverse cycle from actual
+  sources. Shifted \(M_{03}\) residues recover spectral collisions by
+  higher second-coordinate moments; \((H,K)\) retains only their first
+  moment per quadric-parameter group. Actual reduced quartic CIs have
+  identical coordinate marginals but different mixed moments, so a second
+  marginal polynomial does not replace the joint construction. The
+  normal-layer bounds grow with the requested moment and give no fixed-depth
+  obstruction or new first-moment vanishing class.
 
 - [Residual liaison](../../results/chow_moment_residual_speciality.md)
   proves vanishing when the reduced support's smallest equation space is

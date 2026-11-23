@@ -560,8 +560,16 @@ that either is close to settling STCI. The renewed synthesis has changed the
 
 ### The current Chow question
 
-The user-selected UM1 direction asks for a necessary coefficient identity,
-not a classification of every arrangement. The
+The user-selected direction now emphasizes understanding \(M_1\), residue,
+\(H_Z\) and the second transverse coordinate, without presuming a quick
+STCI consequence. The [residue/cycle account](../../arguments/torus/residue_cycle_and_scheme.md)
+and [mixed tower](../../arguments/torus/residue_moments_and_joint_spectrum.md)
+separate three information losses: coordinate marginals forget pairing;
+the full trace-derived spectrum forgets generic nilpotent shape; a perfect
+bilinear form without multiplication forgets the algebra. These are supported
+by actual quartic and flat degree-eight source controls, plus a local
+constant-pairing model. They refine the objects to study, without adding UM1
+vanishing coverage or changing the global ranking. The
 [current synthesis](../../arguments/torus/universal_first_moment_corpus_review.md)
 now makes the source issue more concrete. One sign-eigen carrier already
 forces vanishing, even for entirely thick generic intersections. But actual
@@ -616,6 +624,22 @@ corrections is open. In weighted families the parameter character must be
 retained. A proof about one of these maps does not identify all defects.
 
 ### Concrete alternatives within and beyond Chow
+
+- **Residue and multiplication fibers.** On the explicit fixed-cycle
+  \((8,8)\) family, compare the full ambient-marked residue functional and
+  multiplication as the generic local algebra changes, keeping its central
+  binary CI and all joint spectral moments fixed. The local model already
+  shows a three-factor residue detecting variation invisible to its fixed
+  bilinear matrix; the open geometric question is which corresponding
+  globally homogeneous deformations and endpoint gluings occur beyond the
+  already constructed one-parameter path. A bounded
+  probe should identify a new global compatibility or an informative
+  deformation parameter, then reassess. Recomputing its constant traces
+  adds no understanding. As a separate exploratory alternative, follow
+  spectral-collision strata using the higher second-coordinate moments;
+  cycle recovery there is now established, while source realization is not.
+  Neither task is asserted to outrank the endpoint, carrier or elliptic
+  alternatives below by expected payoff.
 
 - **Endpoint algebras.** Impose the
   [whole section-cohomology profile](../../arguments/torus/boundary_section_cohomology.md),

@@ -317,11 +317,36 @@ so the norm exclusion does not dispose of this constructive family.
 
 ## V. Bounded source questions and geometric alternatives
 
+The [residue/cycle comparison](residue_cycle_and_scheme.md) and
+[joint residue tower](residue_moments_and_joint_spectrum.md) sharpen which
+information a source test retains. The reduced whole-cycle case forces zero
+skew residue; the identity \(\Theta=2M_1\) itself extends to odd
+characteristic. In characteristic zero, mixed residues recover the full
+paired cycle, including spectral collisions. Separate marginal spectra
+lose pairing even among actual reduced quartic CIs. Yet an actual flat
+\((8,8)\) family has constant entire cycle and central binary CI while its
+generic nilpotent algebra changes. The weighted residue forms have precisely
+the nilradical as radical; the unweighted residue pairing is perfect.
+Even a perfect bilinear form alone does not determine multiplication, as
+the explicit local constant-Gram family shows. Thus the actual Frobenius
+algebra or full ambient-marked residue functional must be distinguished
+from its scalar and spectral probes.
+
+This does not weaken the existing
+[full unweighted perfect-residue support criterion](sole_support_first_jet_gate.md#full-exact-stci-jet-criterion-ideal-powers-and-the-perfect-residue-pairing):
+that criterion tests actual products against the full algebra. Every fixed
+truncation remains subject to the applicable fixed-depth residual controls
+for containing pairs; those controls do not assert impossibility within the
+full translated-cycle incidence. The full growing tower lies outside a
+fixed-depth no-go statement, but supplies no new vanishing coverage here.
+It offers a concrete way to study source fibers
+and collisions without requiring an immediate obstruction.
+
 The [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-owns the task comparison. The current Chow question should retain the actual
+owns the task comparison. For the UM1 source subquestion, retain the actual
 source presentation of \(J\), \(\tau J\), their sum and intersection,
 including both Koszul maps, the induced multiplication and first-normal
-coincidence loci. A useful probe must distinguish the required nonzero-moment
+coincidence loci. A probe intended to add an obstruction must distinguish the required nonzero-moment
 source from known sign-breaking zero-moment thickenings. Merely finding
 saturation torsion, a nonstandard class, or another free replacement is
 insufficient. The original universal UM1 assertion remains open.
@@ -358,6 +383,17 @@ and relevant unchanged consumers, reading owning proofs wherever a scope
 comparison depended on them. Independent proof review covered consequential
 new deductions; it did not recertify every inherited proof. Fresh broad
 review challenged the combined account in addition to domain follow-up.
+
+The residue continuation additionally received all six independent review
+perspectives. Its final conceptual pass propagated the marginal/joint-cycle/
+marked-algebra distinctions through the affected three Frameworks and compared
+the other six without changing their established gaps. Correctness review
+covered the later collision, flat-family and weighted-radical deductions;
+the support calculation was replayed. A further synthesis pass yielded no
+additional material consequence or research-priority change. The two focused
+proof owners remain independently retrievable, with executable support linked
+separately. Further work on their source fibers and endpoint gluing is new
+research, not an unfinished step in proving the present statements.
 
 The last full downward/upward pass changed no justified generality,
 organizing object, interpretation, remaining gap or comparison of actual

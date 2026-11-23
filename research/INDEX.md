@@ -59,6 +59,11 @@ actual sign-invariant ACM arrangement; its
 identifies a necessary defect in non-ACM invariant pure hulls.
 For conceptual interpretations see the [marked-boundary class](arguments/torus/spectral_boundary_modulus.md)
 and [Hilbert-scheme form](arguments/torus/chow_hilbert_symplectic_form.md).
+For the reduced-cycle residue question and what residue retains about a
+scheme, see the [cycle/scheme account](arguments/torus/residue_cycle_and_scheme.md).
+The [mixed residue tower](arguments/torus/residue_moments_and_joint_spectrum.md)
+connects \(M_1\), \(H_Z\), spectral collisions and the paired transverse
+cycle, with explicit actual-CI controls for information lost by marginals.
 
 For the renewed source picture, use the
 [conjugate-pair section hull](results/sign_symmetrized_source_defect.md),

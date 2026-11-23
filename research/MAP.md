@@ -161,6 +161,17 @@ polars. This parameter compression does not replace full-chain membership or
 the norm condition by the two first polars.
 
 The [paired source determinant](arguments/torus/chow_arrangement_moments.md#a-two-operator-determinant-recovers-the-full-transverse-chow-polynomial)
+has a [mixed-residue extraction route](arguments/torus/residue_moments_and_joint_spectrum.md)
+recovering the paired cycle even at spectral collisions. Actual reduced
+quartic CIs can have equal marginal spectra but different mixed residues.
+The [cycle/scheme distinction](arguments/torus/residue_cycle_and_scheme.md)
+also has flat actual-source controls: the full spectrum and central binary
+CI can stay fixed as generic nilpotent multiplication changes. The perfect
+unweighted pairing, its Jacobian-weighted traces and the actual multiplication
+are different levels of information. These observations refine the current
+M₁ investigation without proving universal vanishing.
+
+The [paired source determinant](arguments/torus/chow_arrangement_moments.md#a-two-operator-determinant-recovers-the-full-transverse-chow-polynomial)
 recovers the full transverse Chow polynomial on the translated locus and
 detects sole support under its finite-pencil hypotheses. Its coefficient of
 order \(j\) uses only source depth \(4j\). With varying binary leading

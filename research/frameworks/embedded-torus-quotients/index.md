@@ -74,6 +74,16 @@ by **two actual homogeneous equations**
 remain essential. The all-degree
 universal \(M_1=0\) theorem is not proved.
 
+The [residue moment dictionary](../../arguments/torus/residue_moments_and_joint_spectrum.md)
+recovers the full paired cycle from a finite shifted residue tower, resolving
+collisions of quadric parameters by higher second-coordinate moments.
+The earlier \((H,K)\) package retains only their first moment in each
+collision group. Separate marginal spectra can coincide even for different
+actual reduced CI arrangements. The full joint spectrum still forgets
+the nilpotent multiplication of the moving quotient; the
+[cycle/scheme comparison](../../arguments/torus/residue_cycle_and_scheme.md)
+gives actual flat controls of that distinction.
+
 The [opposite quadric–cubic Chow polarization](../../arguments/torus/weighted_chow_quadric_cubic_polarizations.md) sharpens the constant fat-envelope source below: two degree-\((2m,\ldots,3m)\) coefficient chains, sharing the quadric-spectrum term, generate **the same dense-torus ordinary-power envelope** and have combined radical exactly the translated support. Their first opposite polars satisfy a homogeneous syzygy with coefficient \(M_1\). This gives lower-degree input for comparing the **same actual global two-generator quotient** with the moving-quotient and two-endpoint descent theorems. It does **not** extend the sole-supported movement bounds R-0072 to multiple supports, nor prove first-moment vanishing.
 
 **Saturation correction.**
@@ -205,6 +215,12 @@ unique containing quadric and a cubic scroll respectively, and
 two fixed endpoint ruling lines. Thus the full arrangement records
 paired points in these two character coordinates; a quadric spectral
 polynomial alone loses the cubic parameter and the pairing.
+In linear transverse coordinates \([W:U:V]\), the alternative second
+coordinate is \(\rho=W/V\), with \(\eta=\xi^2/\rho\).
+The [mixed-residue control](../../arguments/torus/residue_moments_and_joint_spectrum.md#5-equal-marginal-spectra-different-actual-ci-cycles)
+shows that even all three marginal spectra in \(\xi,\rho,\eta\)
+can agree for different actual reduced CI cycles. The paired polynomial
+or equivalent mixed moments retain the missing attachment of coordinates.
 The companion Jacobian identity is valid in the actual nonreduced
 CI ring, but does not reconstruct all nilpotent multiplication from
 its cycle. The new first-jet residue pairing is a necessary

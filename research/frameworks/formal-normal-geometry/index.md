@@ -40,6 +40,15 @@ multiple-structure classification. The first-normal layers here
 refer to the line disjoint from \(C\), not to the conormal filtration
 along \(C\); the two filtrations must not be identified.
 
+The [higher residue extraction](../../arguments/torus/residue_moments_and_joint_spectrum.md)
+extends that first scalar to joint transverse moments; its depth grows with
+the moment, and the \(j\)-th \(H_Z\) coefficient uses layers through
+\(2j-1\) on the full translated incidence. Even the whole trace-derived
+spectrum does not retain nilpotent multiplication: the
+[flat square/curvilinear source comparison](../../arguments/torus/residue_cycle_and_scheme.md#4-same-cycle-and-central-pairing-different-generic-local-algebras)
+keeps that spectrum and the central binary algebra fixed. Unweighted
+residue duality with the actual multiplication remains a different object.
+
 ## Simultaneous realization and compatibility problems
 
 For any homogeneous form nonzero on a characteristic-zero CI supported on
