@@ -2,6 +2,8 @@
 
 **Status.** Provisional geometric synthesis for characteristic zero over an algebraically closed field. The open constructions and numerical arguments below have direct derivations; independent review and extension over collisions are outstanding. The objective is to discover a boundary from the quotient maps and the geometry of endpoint attachment, not to assume a compactification or reduce the research program to the first moment.
 
+A [fixed-endpoint tropical forgetful-fiber synthesis](fixed_endpoint_tropical_forgetful_fibers.md) develops the spectral Losev–Manin model, higher-dimensional tropical scaffolds, logarithmic FM expansions and relative intrinsic tori of the four-pencil complement. It records the distinction between actual and tropical forgetful fibers and the outstanding review/realization questions.
+
 ## 1. Quotient tower and the two families
 
 Use coordinates \([z:x:y:w]\) and the one-dimensional torus \(H\) of weights \((0,1,3,4)\). Put \(S=(\mathbf P^3//_{\rm Ch}H)^\nu\), with dense quotient torus \(T\). The [explicit fan and graph](chow_quotient_fan_and_blowup_comparison.md) are authoritative for the single-curve quotient. In coordinates
