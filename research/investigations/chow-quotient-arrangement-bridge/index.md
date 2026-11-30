@@ -27,7 +27,7 @@ translated components but no other curve components. Use the homogeneous Chow fo
 
 ## Question
 
-The active question is UM1 and the birational geometry of Chow-coordinate moduli and their forgetful maps. For degrees \((a,b)\) and \(m=ab/4\), understand marked factor products, subcycle correspondences, their images and fibers, collision strata and the relationship between the cycle, Hilbert and actual equation-incidence spaces. Use existing geometry of the configuration spaces before choosing additional constructions.
+The active question is UM1 and the birational geometry of Chow-coordinate moduli and their forgetful maps. For degrees \((a,b)\) and \(m=ab/4\), understand marked factor products, subcycle correspondences, their images and fibers, collision strata and the relationship between the cycle, Hilbert and actual equation-incidence spaces. Use existing geometry of the configuration spaces before choosing additional constructions. The [general geometric program](../proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) identifies the moduli, forgetful-map and realization questions that guide the choice of examples. Examples can reveal new geometry as well as test a general idea; the centered quartic partial collision is a useful comparison with actual CI limits, not a prescribed starting task.
 
 ### First moment as the active conjecture
 
