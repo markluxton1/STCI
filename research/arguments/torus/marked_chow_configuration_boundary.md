@@ -29,6 +29,8 @@ For the other family, use the forgetful map \(S^{m+1}\to S^m\) and marked sectio
 
 ### Diagonal sections and first-moment completion
 
+See [classical Chow restriction, spectral completion and collision geometry](chow_section_spectral_geometry.md) for the residual-plane interpretation of these maps, the geometric meaning of the centered-completion fiber, and the precise remaining CI question. FM is a natural candidate for following distinct-translate geometry across collisions, rather than merely a resolution of the ambient product.
+
 The forgetful map \(S^m\to S^{m-1}\) on ordered Chow factors is the product projection. Its \(m-1\) tautological sections repeat a factor:
 \[
  \gamma_i(R_1,\ldots,R_{m-1})=(R_1,\ldots,R_{m-1},R_i).
