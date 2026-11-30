@@ -104,6 +104,8 @@ images](../../arguments/torus/chow_realization_moment_separation.md#13-complete-
 
 ## First moment and endpoint tests
 
+The provisional [relative tropical spectral limit](../../arguments/torus/relative_tropical_spectral_limits.md) uses a Losev–Manin spectral forgetful fiber, a full dual probe on the paired Chow quotient, and a one-ray toric refinement preserving the binary polynomial under a common diagonal projective action. The unaugmented tropical arrangement and ordinary fixed Chow limit lose the trace condition; the augmented contracted matroid detects its vanishing exactly. The actual first-jet residue is unchanged by the action, and the resolved source-line cocycle is isotrivial. The remaining question is what further information the full initial ideal supplies, or whether a non-isotrivial source degeneration preserves the normalized coefficient. Independent review is outstanding.
+
 The first moment \(M_1=\sum_i n_i u_i/v_i\) is a linear Chow-coefficient
 test and is nonzero on every single-support cycle in characteristic zero.
 Vanishing on the entire actual CI image in every bidegree would therefore
