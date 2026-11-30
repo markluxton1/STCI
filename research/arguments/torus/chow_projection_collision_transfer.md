@@ -75,6 +75,8 @@ The repair, where projected FM data are needed, is to retain the graph of the pr
 
 ## 4. Centeredness already extends in the full affine FM model
 
+The following is an existing affine-configuration theorem, not a new global coordinate convention. For transfer to the quartic program, use the finite spectral chart of the homogeneous space: the centered hypersurface is the restriction of \(h_1=0\), where \(h_1=-\sum_i u_i\prod_{k\ne i}v_k\) for marked occurrences. The corresponding affine mean and translation splitting are chart descriptions, not symmetries of the projective CI realization problem. The full homogeneous spectral coefficient map is \((\mathbf P^1)^m\to\mathbf P H^0(\mathbf P^1,\mathcal O(m))\) by factor multiplication; it is the usual finite symmetric quotient. The homogeneous first-coefficient equation and simultaneous scaling actions remain primary. See [homogeneous Chow and Plücker geometry](chow_section_spectral_geometry.md#homogeneous-intrinsic-invariants-and-the-classical-chow-factor).
+
 Let \(V=\mathbf A^d\), and let \(\ell:V\to\mathbf A^1\) be a nonzero linear functional. On ordered configurations the affine mean
 \[
  \mu=\frac1m\sum_i\ell(P_i)
