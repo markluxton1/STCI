@@ -62,6 +62,20 @@ The [homogeneous-coordinate conversation coverage map](../../arguments/torus/cho
 
 ## Constructing and recognizing realizations
 
+The [canonical quadric geometry](../../arguments/torus/canonical_quadric_pencil_geometry.md)
+connects the spectral coefficient to the carriers themselves: all distinct
+smooth members share a fixed quadrilateral, while balance means that their
+weighted second fundamental forms cancel at the two avoided vertices.
+Equivalently their polar mean is the reducible member \(Q_0\), or their
+weighted union meets \(2Q_\infty\) as \(mQ_0\) does. The account relates
+these equivalent tests to the existing modulus and first-jet formulas,
+and shows explicitly how identical balanced quadrics can carry a CI
+or a non-CI reduced arrangement. The ruling calculation gives at most
+\(\lfloor\min(a,b)/3\rfloor\) distinct support curves on one quadric;
+in particular distinct curves are spectrally separated if either
+generator degree is at most five. These comparisons preserve the
+existing UM1 proof boundary.
+
 For a reduced cycle, the CI would be reduced by purity, so its invariant
 ideal gives actual weight eigenforms. [Weighted evaluation and the
 coprime-pair gate](../../arguments/equations/chow_polytope_rigidity.md#realization-of-a-reduced-chow-matched-cycle)
@@ -108,6 +122,17 @@ hyperplane. See the [complete low-degree spectral
 images](../../arguments/torus/chow_realization_moment_separation.md#13-complete-quadric-spectrum-projections-in-degrees-34-and-44).
 
 ## First moment and endpoint tests
+
+The [quadric-pencil endpoint residues](../../arguments/torus/quadric_pencil_endpoint_residues.md)
+give a direct same-source test: the ambient Jacobian residue responds to
+motion off \(Q_\infty\) with derivative \(4M_1\), while the intrinsic
+Jacobian's correction keeps the endpoint length constant. Global residue
+reciprocity for all six mixed minors cancels the opposite response
+functions, including all their parameter derivatives. The missing
+one-sided vanishing is equivalent to a single critical-degree endpoint
+separator; gluing its two plane representatives yields the existing
+first-jet cofactor class. This comparison does not enlarge the proved
+UM1 classes.
 
 The reviewed [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
 and [second-layer response theorem](../../arguments/torus/second_layer_source_compatibility.md)

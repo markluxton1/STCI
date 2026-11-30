@@ -280,6 +280,13 @@ The [complete conversation coverage map](chow_homogeneous_endpoint_conversation_
 
 ## Available tool: restrictions of the two actual surfaces on the quadric pencil
 
+For the elementary geometry of the carriers themselves, see
+[canonical quadrics and first moment](canonical_quadric_pencil_geometry.md):
+fixed pairwise intersections, cancellation of second fundamental forms,
+the polar mean and its doubled-boundary interpretation. Its ruling
+argument also shows that neither actual CI generator can contain a
+smooth pencil quadric, and bounds the number of distinct curves on one.
+
 Write \(A=x_1x_2,\ B=x_0x_3,\ Q_{[u:v]}=V(vA-uB)\). In this section \(Q_q\) abbreviates that homogeneous carrier with \(q=u/v\) on the interior. Keep the same actual equations \(F_a,G_b\) as \([u:v]\) varies, rather than choosing arbitrary pairs of divisors on each quadric. For a nonspectral \(q\ne0,\infty\), the two restricted divisors of types \((a,a),(b,b)\) meet properly only at \(p_0,p_\infty\), each of length \(4m=ab\): on each normalized quartic \(B\) has order four at each endpoint, and the proper Cartier intersection formula includes the fundamental-cycle multiplicities. For a spectral \(q\), the common curve components on \(Q_q\) are precisely the translated support on that quadric (provided neither restriction is identically zero). Use homogeneous Segre coordinates \([a_0:a_1],[b_0:b_1]\) on \(Q_{[u:v]}\), with image \([a_0b_0:a_1b_0:u a_0b_1:v a_1b_1]\). For a factor on this carrier, \(u_i v=v_i u\), its curve equation is \(w_i u\,a_0^3b_1-u_i a_1^3b_0=0\), of type \((3,1)\). Their common divisor may be factored out of the two restrictions; its multiplicity is not in general the original CI generic length, which also depends on the normal direction to \(Q_q\). If the common divisor has type \((3h,h)\), the residual divisors have types \((a-3h,a-h),(b-3h,b-h)\) and proper intersection number \(2ab-4h(a+b)+6h^2\). This is just the standard divisor subtraction on a smooth quadric (compare Fulton, *Intersection Theory*, §9.2); residual points on the common divisor and at endpoints cannot be discarded. See [existing common-quadric comparison](transverse_chow_product_models.md#common-coordinate-planes-and-what-line-data-does-not-see).
 
 The spectral polynomial defines a degree-\(2m\) hypersurface \(D=V(\mathcal H_Z(A,B))\) containing the actual CI **scheme**: at a generic component of length \(n_i\), its quadric equation belongs to the maximal ideal of an Artinian local algebra of length \(n_i\), hence its \(n_i\)-th power vanishes. Purity of the CI extends the generic vanishing globally. This is the established spectral membership from the [proof boundary](universal_first_moment_proof_boundary.md). It gives a natural scheme of carrier quadrics, including repetitions, on which to retain the two actual restricted sections.
@@ -298,6 +305,19 @@ Here the left map is multiplication modulo \(P_r(vA-uB)\), not restriction of \(
 The scalar \(v^r\) is nonzero on the smooth-carrier interior. Thus adding a quadric does not give a free choice of the restrictions of the actual equations: their difference must vanish to order \(r\) on the fixed boundary \(B|_{Q_q}=0\). If \(q\) is repeated the correction is instead in the nilpotent normal layer of the thick quadric and must be retained there, not read from its restriction to the reduced quadric. Apply this simultaneously for \(d=a,b\). This is the hypersurface restriction sequence, giving an inductive source-space companion to deletion of a spectral factor. In particular when \(2r>d\) a section on the union has at most one homogeneous degree-\(d\) lift. The useful question is how common quartic factors of the restricted pairs and the endpoint gluing constrain these extensions, rather than whether the smaller deleted arrangement is itself a CI.
 
 This does not by itself force the first coefficient to vanish: the missing result is a compatibility theorem relating the common divisors (and their normal-layer data) on the spectral quadrics to the same two global sections and their endpoint behavior. The previously established [ordinary carrier norm](spectral_boundary_modulus.md#2-an-actual-carrier-relation-supplies-an-ordinary-norm) and [actual first-jet formula](universal_first_moment_proof_boundary.md#stronger-first-jet-refinement-from-the-intrinsic-geometry-november-22) already identify the required first-order trace cancellation. The purpose of the inductive restriction is to give that cancellation a geometric explanation, not to calculate the trace again. No new universal vanishing is claimed. Independent correctness review reconstructed the hypersurface restriction sequence, including repeated factors and its boundary vanishing order. Its usefulness for forcing the first coefficient remains unestablished.
+
+The [same-pair quadric residue calculation](quadric_pencil_endpoint_residues.md)
+tests the restriction mechanism directly. For \(Q_t=V(x_0x_3-tx_1x_2)\),
+the globally oriented endpoint residues of \(M_{03}\) are
+\(\pm2\sum_i n_iq_i/(1-tq_i)\). The moving local Jacobian equals
+\(M_{12}-2tM_{03}\), explaining why constant intersection length
+does not force the ambient-Jacobian response to be stationary.
+All six mixed-minor global residue identities and their parameter
+derivatives cancel opposite endpoint functions. The remaining scalar
+necessity can be formulated as a critical-degree endpoint separator;
+its gluing across \(Q_\infty\) gives exactly \(ps-qr\in(f_0,g_0)\).
+This gives a geometric comparison with the first-jet class, without
+asserting that the required separator always exists.
 
 ## Collision geometry and the exact remaining question
 

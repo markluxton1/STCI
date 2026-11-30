@@ -117,6 +117,15 @@ This works with nonreduced multiplicities, in
 characteristic zero; it is not restricted to
 squarefree \(H\).
 
+For an actual proper homogeneous degree-\((a,b)\) CI with entire
+translated cycle and \(\min(a,b)\le5\), the distinct-support
+spectral-separation hypothesis is automatic. The
+[quadric ruling bound](canonical_quadric_pencil_geometry.md#what-the-same-two-ci-equations-add)
+gives \(3r\le\min(a,b)\) for \(r\) distinct support quartics
+on a single quadric. Thus (7) recovers the paired cycle throughout
+this degree range, with arbitrary component multiplicities; it does
+not recover the embedded structure.
+
 **Exact fixed-spectral parameter space.**
 If \(H(T)=\prod_{i=1}^r(T-\xi_i)^{n_i}\)
 with distinct nonzero \(\xi_i\), then a degree
