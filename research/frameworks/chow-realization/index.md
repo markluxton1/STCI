@@ -149,6 +149,20 @@ while its characteristic polynomial, central binary CI and first residue
 stay fixed. Thus the endpoint cyclicity hypothesis is genuine embedded
 source data even when the entire paired Chow cycle has been recovered.
 
+The reviewed [actual-source deformation comparison](../../arguments/torus/actual_ci_chow_deformation_geometry.md)
+now shows that this same fixed-cycle family has different images under the
+full CI-to-Chow differential. Its explicit homogeneous tangent leaves the
+reduced whole-translated incidence. At these sources the first-normal
+equation layers vanish, so the first moment is stationary to first order;
+its leading possible variation on translated arcs is the quadratic residue
+of their first-layer variations. The [endpoint determinant factorization](../../arguments/torus/opposite_endpoint_moment_compatibility.md)
+separates the moment from a cyclicity factor: missing-coefficient evaluation
+has ranks twelve and fifteen in that family, despite the fixed cycle.
+An independently constructed depressed spectral divisor with proportional
+actual root lengths would transfer balance, but no universal source theorem
+supplies it. These comparisons sharpen the realization gap without enlarging
+the proved UM1 classes.
+
 The reviewed [relative tropical spectral limit](../../arguments/torus/relative_tropical_spectral_limits.md) uses a Losev–Manin spectral forgetful fiber, a full dual probe on the paired Chow quotient, and a one-ray toric refinement preserving the binary polynomial under a common diagonal projective action. The unaugmented tropical arrangement and ordinary fixed Chow limit lose the trace condition; the augmented contracted matroid detects its vanishing exactly. The actual first-jet residue is unchanged by the action, and the resolved source-line cocycle is isotrivial. The [two-sided boundary jet control](../../arguments/torus/spectral_toric_boundary_jet_control.md) shows that the full initial ideals and arbitrarily deep finite boundary jets in the opposite block-action directions do not determine the source pairing uniformly in degree among proper containing pairs. These controls have residual support. The remaining question is whether exact support incidence supplies a new compatibility across the two-dimensional spectral-character kernel, beyond the existing intrinsic-torus framework, or whether a non-isotrivial source degeneration preserves the normalized coefficient. The stated toric and two-slot control calculations have independent correctness review.
 
 The first moment \(M_1=\sum_i n_i u_i/v_i\) is a linear Chow-coefficient

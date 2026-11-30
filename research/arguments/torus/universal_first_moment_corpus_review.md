@@ -331,6 +331,36 @@ comparison is adjunction, and its logarithmic scalar criterion is again
 are parked as independent programs; their source information remains
 available for a specified realization or collision question.
 
+**Embedded structure changes the source map, but its moment can be critical.**
+The [actual CI deformation calculation](actual_ci_chow_deformation_geometry.md)
+strengthens the fixed-cycle comparison: the square and sheared sources
+have different full Chow differential images, detected by an actual
+homogeneous degree-eight perturbation. Thus even the source-map germ is
+not recovered by the paired cycle. The calculation also tests its own
+relevance to UM1: the perturbation violates the full translated-cycle
+trace identity, and all these sources have zero first normal layers.
+The first-moment residue has zero differential there and an explicit
+quadratic leading term. This derivative in equation parameters is distinct
+from the derivative in the projection parameters in the Hilbert-symplectic
+identity. That identity and the central-CI converse supply no missing
+restriction on the new source tangent. The earlier arbitrary-residue
+containing-pair controls likewise preclude a vanishing argument based only
+on the unrestricted quadratic form; exact whole-cycle incidence is essential.
+
+**The endpoint rank test loses a specific factor.** The
+[missing-coefficient determinant](opposite_endpoint_moment_compatibility.md)
+is \(M_1\) times the cyclicity determinant. The actual fixed-cycle family
+has evaluation ranks twelve and fifteen, so this identifies the source
+of extra rank loss in the old endpoint-slope comparison. Replacing the
+characteristic polynomial by the minimal polynomial instead loses the
+generic lengths. Proportional root lengths transfer balance from an
+independently depressed polynomial; uniform finite flatness is sufficient
+but unnecessarily strong for the numerical implication. Neither the
+joint-recovery liaison map nor opposite-chain equivalence constructs that
+polynomial or its multiplicity comparison. This closes the proposed use
+of raw rank loss as evidence for balance, while preserving the full
+embedded endpoint systems as resources for a specified source map.
+
 **Generation is the common issue, not a common defect module.** A free hull,
 a quotient second relation, a divisor class, and an upstairs section can all
 exist while the marked ambient coordinates fail to realize them. The exact
@@ -417,6 +447,19 @@ while the characteristic polynomial remains \((T^4-1)^4\). Its degree
 is therefore twelve at the noncyclic fiber and sixteen at the cyclic fibers.
 Full paired-cycle recovery leaves this embedded realization hypothesis open.
 
+The new [differential-image comparison](actual_ci_chow_deformation_geometry.md)
+answers the retained request for an informative globally homogeneous
+deformation of this fixed-cycle source: its embedded dependence affects
+the full Chow map. The separate [endpoint factorization](opposite_endpoint_moment_compatibility.md)
+explains the associated evaluation-rank change. Further work on the same
+control must concern directions integrating inside the reduced exact
+translated incidence, rather than another unrestricted tangent or constant
+trace. At zero-first-layer sources the residue quadratic is a first test
+on those directions, not a complete support criterion or an all-component
+reduction. The family's passage from entirely thick to generically
+curvilinear structure gives no universal smoothing theorem; the existing
+normal-replacement hypothesis is still needed.
+
 This does not weaken the existing
 [full unweighted perfect-residue support criterion](sole_support_first_jet_gate.md#full-exact-stci-jet-criterion-ideal-powers-and-the-perfect-residue-pairing):
 that criterion tests actual products against the full algebra. The
@@ -467,21 +510,20 @@ of character incidence, and source-sensitive limiting sectional discriminants.
 The cyclic section hull, a plane-family completion, stable extension of
 markings and an embedded CI limit retain different data and hypotheses.
 
-The present task comparison favors studying which constraints from the actual
-two-equation source force weighted first-moment vanishing on support-block
-collision strata, using the paired-Chow and forgetful maps. The target is
-the necessary containment \(R_{a,b}\subseteq V(M_1)\), without a converse or
-complete image classification. Existing residual-speciality coverage already
-disposes of distinct spectra and the first two collision excesses in its
-stated large-degree range. The symmetric-power identification supplies the
-cycle base, while the degree-specific spectral images show why balanced
-cycle geometry alone need not describe its realization image. The strongest
-alternative is non-isotrivial source-fiber and full Chow/Hilbert collision
-geometry. The provisional equal-degree affine-fiber result and unequal-degree
-complete source curves distinguish their source spaces; neither justifies
-using a proper fixed-point argument. These are comparative research judgments
-within UM1. The [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-owns the choice and its reassessment.
+The two completed probes sharpen the next comparison without ranking its
+payoff. An exact translated-incidence deformation calculation would test
+permitted directions against the residue quadratic; an endpoint transfer
+first needs a named independently depressed source divisor and multiplicity
+control. The neglected non-ACM pure-hull limit probe tests a different full
+Hilbert boundary phenomenon, which neither new calculation determines.
+The target remains \(R_{a,b}\subseteq V(M_1)\), without a converse or
+complete image classification. Distinct spectra and the first two collision
+excesses in the stated large-degree range are already covered. The known
+symmetric-power base and degree-specific spectral images do not determine
+the remaining source incidence. The provisional equal-degree affine fibers
+and unequal-degree complete source curves supply no proper fixed-point or
+universal smoothing argument. The [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+owns the pending choice and its reassessment with the research lead.
 
 ### Synthesis coverage and stopping judgment
 
@@ -513,15 +555,22 @@ plane-family, moving-neighborhood and source-parameter comparisons retain the st
 their owners; stable log-family extension, general collision lifts and claims
 of external novelty remain unproved where stated.
 
-Feeding the combined deductions back through this framework comparison and
-the affected summaries yielded no further supported change to generality,
-implications or current gaps. The task comparison remains within UM1:
-study necessary constraints on weighted support-block images that could
-force \(M_1=0\), with non-isotrivial source-fiber and full Chow/Hilbert
-collision geometry its strongest exploratory alternative. Neither complete
-realization classification nor universal smoothing is required. Conductor
-layers, quotient flags and isotrivial block limits remain parked resources. Further progress
-requires new geometry or realization evidence, not another summary pass;
+The final synthesis tested the new differential and cyclicity results against
+the first-jet product identity, unrestricted residual controls, the
+Hilbert-symplectic lift and central-CI converse, joint endpoint liaison and
+opposite-chain equivalence, and the curvilinear normal-replacement boundary.
+These comparisons distinguish the source-map germ from the cycle, isolate
+the lost multiplicity factor, and show why none of those older maps supplies
+the remaining whole-cycle constraint. A further full framework pass supplied
+no additional justified implication. Carrier/APic, arithmetic, residual and
+root-lift questions retain their distinct hypotheses and owners.
+The next task must be reassessed between an exact translated-incidence
+deformation probe, a named depressed source divisor with multiplicity
+control, and the retained full-Hilbert boundary alternative. No comparative
+payoff ordering follows from these calculations. Neither complete realization
+classification nor universal smoothing is required. Conductor layers,
+quotient flags and isotrivial block limits remain parked resources. Further
+progress requires new geometry or realization evidence, not another summary pass;
 UM1 and unrestricted characteristic-zero STCI remain open. The final
 independent current-state review checks this integrated account and the
 claimed stopping scope against the actual files.

@@ -298,6 +298,49 @@ compatibility. Thus cubic spectral surjectivity and quartic spectral
 relations describe different invariant source images; neither alone
 establishes the first-moment condition for arbitrary actual CI sources.
 
+## Norm families, repeated Chow factors and actual spectral modules
+
+[Baranovsky, Norm functors and effective zero cycles](https://arxiv.org/pdf/0902.4763),
+§2.2, §3.1 Lemma 3 and Proposition 4, identifies determinant norms and
+all-function traces in characteristic zero, compatibly with base change.
+For a finite locally free algebra, the identity
+\(N(1+\varepsilon f)=1+\varepsilon\operatorname{Tr}(f)\) holds over dual
+numbers. His §3.1 Example (2), p. 8, also gives the canonical cotangent
+space \(T^*_{n[P]}\operatorname{Sym}^n(S)=\mathfrak m_P/\mathfrak m_P^{n+1}\).
+For our smooth residual-Chow-factor surface this has dimension
+\(n(n+3)/2\), while the small diagonal has tangent dimension two;
+the spectral symmetric power has tangent dimension \(n\).
+These are configuration-space statements, not a determination of the
+image of the actual CI-source differential.
+
+On a finite-flat rank-\(m\) actual endpoint family with multiplication operator
+\(T_q\), the spectral norm is \(\det(AI-BT_q)\), so the normalized
+first moment is \(\operatorname{Tr}(T_q)\) and its derivative is
+\(\operatorname{Tr}(dT_q)\). Reduction of a central fiber cannot precede
+this derivative: over \(k[\varepsilon]/(\varepsilon^2)\), the algebra
+\(k[\varepsilon,x]/(\varepsilon^2,x^2-\varepsilon x)\) has
+\(\operatorname{Tr}(q_0+x)=2q_0+\varepsilon\), although the central
+nilpotent \(x\) has trace zero. This is a family-level refinement of
+the pointwise trace formulas above. It supplies a way to evaluate a
+source differential, rather than a vanishing theorem. The
+[actual source-differential comparison](../arguments/torus/actual_ci_chow_deformation_geometry.md)
+tests this embedded variation at a fixed Chow cycle. The
+[source-fiber geometry](../arguments/torus/chow_source_parameter_geometry.md)
+also distinguishes equal-degree affine fibers from complete unequal-degree
+families; neither fiber geometry alone determines the moment derivative.
+
+For the endpoint application, [Chaudouard–Laumon, Un théorème du support
+pour la fibration de Hitchin](https://www.numdam.org/article/AIF_2016__66_2_711_0.pdf),
+§3, pp. 713–714, Theorem 3.1, states spectral correspondence also for
+nonreduced spectral curves. Its rank-one convention is equality of
+generic module **lengths** with the spectral structure sheaf, not generic
+freeness. Thus the [actual endpoint module](../arguments/torus/opposite_endpoint_moment_compatibility.md)
+can retain the full cycle weights even when multiplication by the spectral
+coordinate is noncyclic. This comparison explains why replacing it by its
+generated slope algebra loses multiplicities; it supplies neither the
+depressed source relation nor the proportional-length or uniform finite-flat
+source inputs considered there.
+
 ## Research decision
 
 The reviewed transfers clarify different maps: wonderful models and boundary
@@ -308,10 +351,15 @@ Sylvester module, endpoint lattices and source fibers retain embedded
 information beyond these cycle projections. Conductor and nilpotent-flag
 calculations remain resources under their recorded stopping decisions.
 
+The [actual-source comparison](../arguments/torus/actual_ci_chow_deformation_geometry.md)
+now proves that the embedded structure changes the full Chow differential
+over a fixed cycle, while the first coefficient is quadratically critical
+at the displayed sources. The [endpoint comparison](../arguments/torus/opposite_endpoint_moment_compatibility.md)
+separates a minimal spectral scheme from its characteristic multiplicities.
 The [current queue](../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-compares actual weighted support-block image compatibility with non-isotrivial
-source-fiber and full Chow/Hilbert collision geometry within UM1. These
-questions require actual realization data; the literature transfers do not
-supply a smoothing theorem or an inclusion of arbitrary CI spectra in the
-invariant image. The outstanding primary-source and novelty limitations
-above remain explicit.
+therefore asks for actual translated-incidence directions or an independently
+depressed source divisor retaining those multiplicities, with full Hilbert
+boundary geometry a retained alternative. The transfers supply neither
+input universally, nor a smoothing theorem or inclusion of arbitrary CI
+spectra in the invariant image. The outstanding primary-source and novelty
+limitations above remain explicit.

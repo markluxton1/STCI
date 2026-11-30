@@ -180,6 +180,17 @@ family also changes the endpoint slope from noncyclic (minimal-polynomial
 degree twelve) to cyclic (degree sixteen), so cycle recovery does not remove
 that endpoint hypothesis.
 
+The [actual-source differential comparison](arguments/torus/actual_ci_chow_deformation_geometry.md)
+shows that these fixed-cycle sources also have different full Chow
+differential images. Its witness leaves the whole-translated incidence;
+at their zero first normal layers, first-moment variation can first appear
+at quadratic order. The [opposite-endpoint factorization](arguments/torus/opposite_endpoint_moment_compatibility.md)
+identifies missing-coefficient evaluation as moment times cyclicity and
+distinguishes the minimal spectral scheme from the weighted characteristic
+divisor. Proportional root lengths transfer balance from an independently
+derived depressed divisor; actual sources do not yet supply that input
+in the uncovered cases. No additional UM1 class follows.
+
 The [paired source determinant](arguments/torus/chow_arrangement_moments.md#a-two-operator-determinant-recovers-the-full-transverse-chow-polynomial)
 recovers the full transverse Chow polynomial on the translated locus and
 detects sole support under its finite-pencil hypotheses. Its coefficient of

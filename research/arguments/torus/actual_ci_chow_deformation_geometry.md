@@ -1,0 +1,311 @@
+# Actual CI deformations over a repeated Chow cycle
+
+**Independent review, November 30, 2026.** Correctness and generalizations
+independently reconstructed (D1)–(D9), including the global homogeneous
+witness, the quadratic rank and the actual-incidence qualifications. Their
+concern about arbitrary affine CI tangents was resolved by the direct
+residue integration-by-parts proof below. Geometry, literature, editorial
+and research-picture reviews checked the embedded/cycle distinction,
+the primary norm/trace input, exposition and synthesis against earlier
+controls. The review does not establish first-moment vanishing outside
+the inherited proved cases or determine the tangent image of the whole
+translated incidence.
+
+Work over an algebraically closed field of characteristic zero. This
+account studies the map from actual homogeneous CI ideals to their Chow forms. It proves
+that two realizations of the same repeated translated cycle can have
+different first-order Chow images, and separates that phenomenon from the
+quadratic behavior of the first spectral coefficient at the displayed
+sources. The target remains the necessary implication actual whole
+translated CI cycle \(\Longrightarrow h_1=0\).
+
+The **reduced translated incidence** means the reduced inverse image of
+the entire-translated-cycle locus under this source-to-Chow map. Regular
+identities holding on its geometric points therefore hold on this
+reduced scheme, including on its tangent vectors. No analogous statement
+is presumed for a larger infinitesimal thickening of that incidence.
+
+## The trace differential and the embedded ideal
+
+Let \(K\) have characteristic zero and let
+\(A=K[x,y]/(F,G)\) be a finite complete intersection. Write
+\(J=F_xG_y-F_yG_x\), use the ordered residue with orientation
+\(dx\wedge dy\), and put \(\{h,j\}=h_xj_y-h_yj_x\).
+For the embedded first-order deformation
+\[
+ (F+\epsilon U,G+\epsilon V),\qquad \epsilon^2=0,
+\]
+and a fixed ambient polynomial \(h\),
+\[
+ \boxed{\quad
+ d\operatorname{Tr}(h)(U,V)
+ =\operatorname{Res}_{F,G}
+       \bigl(-U\{h,G\}+V\{h,F\}\bigr).
+ \quad}                                                     \tag{D1}
+\]
+Here \(U,V\) range over \(A\), since the CI conormal module is
+\(I/I^2\simeq A^2\). This is the all-polynomial version of the
+reviewed [second-layer residue differential](second_layer_source_compatibility.md#1-actual-source-layers-and-their-quadratic-response),
+where \(h\) is quadratic and \(U,V\) have specified degrees.
+
+**Proof.** Use \(\operatorname{Tr}(h)=\operatorname{Res}(hJ/(FG))\),
+where the notation includes the differential \(dx\wedge dy\).
+Differentiating gives
+\[
+ \operatorname{Res}\left(
+ \frac{h(\{U,G\}+\{F,V\})}{FG}
+ -\frac{hJU}{F^2G}-\frac{hJV}{FG^2}\right).
+\]
+Residues of total derivatives vanish. Apply this to
+\(d(hU\,dG/(FG))\) and \(d(hV\,dF/(FG))\). The resulting
+identities replace the two double-pole terms by
+\[
+ \operatorname{Res}\frac{U\{h,G\}+h\{U,G\}}{FG},\qquad
+ -\operatorname{Res}\frac{V\{h,F\}+h\{V,F\}}{FG},
+\]
+respectively, and cancellation gives (D1). This argument uses the
+residue transformation and differentiation laws on finite-flat local
+CI deformations, so it does not require a reduced central algebra or
+a fixed global bound on the representatives of \(U,V\). On a reduced
+fiber it is simply implicit differentiation of the roots. \(\square\)
+
+Perfect residue duality now gives an exact intrinsic criterion:
+\[
+ \boxed{\quad d\operatorname{Tr}(h)=0
+ \text{ on every embedded CI tangent}
+ \iff \{h,I\}\subseteq I.\quad}                             \tag{D2}
+\]
+Thus the cotangent directions killed by the CI-to-cycle differential
+are Hamiltonians whose vector fields preserve the **embedded ideal**.
+The right side is unchanged by replacing the two generators of that
+ideal. It is not a condition merely on its radical. For homogeneous
+sources, restrict (D1) to the actual global generator-degree spaces;
+one cannot replace those spaces by arbitrary local \(A^2\) when
+claiming a globally realizable direction. The test \(h\) is an
+ambient polynomial, not its class modulo \(I\): an element of \(I\)
+can have zero trace at the given point and a nonzero trace derivative.
+
+For a finite transverse slice, its norm polynomial
+\(\det(TI-M_h)\) is a Chow coordinate. Consequently the family of
+trace differentials is genuinely cycle cotangent information. The
+norm/trace correspondence is Baranovsky,
+[*Norm functors and effective zero cycles*](https://arxiv.org/abs/0902.4763),
+§2.2 and §3.1. His Example (2) identifies the cotangent space at
+\(n[P]\) of a smooth surface's symmetric power with
+\(\mathfrak m_P/\mathfrak m_P^{n+1}\). This includes infinitesimal
+splitting directions beyond the two-dimensional moving-support
+diagonal. Traces on a field-valued fiber discard nilpotents; their
+derivatives in families can retain them. Reducing \(A\) before using
+(D1) would discard precisely the information in (D2).
+
+## Identical Chow cycles with different actual-source differentials
+
+Use \((z,x,y,w)=(x_0,x_1,x_2,x_3)\) and set
+\[
+ P=x^4-z^3w,\qquad Q=y^4-zw^3,\qquad H=z^3x.
+\]
+The reviewed [fixed-cycle family](residue_cycle_and_scheme.md#4-same-cycle-and-central-pairing-different-generic-local-algebras)
+is
+\[
+ I_\tau=(P^2+\tau H Q,Q^2).                                  \tag{D3}
+\]
+These are actual proper homogeneous CIs of type \((8,8)\), free of
+rank 64 over \(B=k[z,w]\), with the same entire cycle
+\[
+ 4\sum_{\zeta^4=1}[C_{[1:\zeta:1]}].
+\]
+Their generic local algebra changes from the square algebra at
+\(\tau=0\) to a curvilinear algebra at \(\tau\ne0\). The following
+calculation determines an actual effect of that change on the map,
+using the same degree-\((8,8)\) source throughout.
+
+Take \(L=x^3w\), hold the first generator fixed, and perturb the
+second generator by \(\epsilon P L\). For multiplication by the
+fixed ambient polynomial \(PQ\),
+\[
+ \boxed{\qquad
+ d\operatorname{Tr}_{B[x,y]/I_\tau\,/B}(PQ)(0,PL)
+       =48\tau z^6w^2.
+ \qquad}                                                    \tag{D4}
+\]
+At \(\tau=0\), every embedded CI tangent, even one not induced by
+global homogeneous equations, instead annihilates this observable:
+\[
+ d\operatorname{Tr}(PQ)_{I_0}=0.                              \tag{D5}
+\]
+Hence the actual homogeneous CI-to-Chow differential has different
+images at two points lying above **exactly the same Chow point**.
+This conclusion concerns differential images, not just nonisomorphic
+algebras in a cycle fiber.
+
+**Proof.** The following identity works more generally for a proper
+equal-degree pair \((P,Q)\) and forms \(H,L\) of that degree, on a
+finite transverse slice where the perturbed pair is finite:
+\[
+ d\operatorname{Tr}(PQ)_{(P^2+\tau HQ,Q^2)}(0,PL)
+       =3\tau\operatorname{Tr}_{K[x,y]/(P,Q)\,/K}(HL).         \tag{D6}
+\]
+Indeed, with \(J_0=\{P,Q\}\), (D1)'s numerator is
+\[
+ PL\{PQ,P^2+\tau HQ\}
+ =PL\bigl((-2P^2+\tau HQ)J_0
+              +\tau Q^2\{P,H\}+\tau PQ\{Q,H\}\bigr).
+\]
+Modulo \((P^2+\tau HQ,Q^2)\) this is
+\(3\tau PQHLJ_0\). The residue transformation law, applied to
+\[
+ \begin{pmatrix}P^4\\Q^2\end{pmatrix}
+ =\begin{pmatrix}P^2-\tau HQ&\tau^2H^2\\0&1\end{pmatrix}
+   \begin{pmatrix}P^2+\tau HQ\\Q^2\end{pmatrix},
+\]
+gives
+\[
+ \operatorname{Res}_{P^2+\tau HQ,Q^2}(PQHLJ_0)
+ =\operatorname{Res}_{P^4,Q^2}(P^3QHLJ_0)
+ =\operatorname{Res}_{P,Q}(HLJ_0)
+ =\operatorname{Tr}_{K[x,y]/(P,Q)}(HL).
+\]
+The middle equality is the standard power-of-generators residue
+transformation. This proves (D6). In the displayed homogeneous
+example, \(HL=z^3w x^4\equiv z^6w^2\pmod{(P,Q)}\), and the
+original quartic-pair algebra has rank 16. This proves (D4) over
+\(K=k(z,w)\), hence over \(B\) since the trace is polynomial.
+At \(\tau=0\),
+\(\{PQ,P^2\}=-2P^2J_0\) and
+\(\{PQ,Q^2\}=2Q^2J_0\); (D2) proves (D5). \(\square\)
+
+This direction explicitly leaves the whole-translated-cycle incidence.
+For an arbitrary such cycle, homogeneous factor coordinates give
+\[
+ \operatorname{Tr}(PQ)
+ =4z^4w^4\sum_i n_i
+ \left(\frac{w_i}{v_i}-1\right)
+ \left(\frac{u_i^4}{w_i v_i^3}-1\right).                    \tag{D7}
+\]
+This follows on each quartic from
+\(x^4=(w_i/v_i)z^3w\) and
+\(y^4=(u_i^4/(w_i v_i^3))zw^3\); each curve has four points on
+the generic projection fiber, counted with its cycle multiplicity.
+Thus every tangent to the reduced translated incidence has
+\(d\operatorname{Tr}(PQ)\) in \(kz^4w^4\). Formula (D4) is outside that line when
+\(\tau\ne0\). The distinction remains after retaining simultaneous
+ambient symmetries: the calculation uses one fixed ambient frame and
+compares actual ideals in it, rather than changing components
+independently. No assertion about the dimension or equality of the
+tangent images of the translated incidence itself is made.
+
+## The first spectral coefficient is quadratically critical at zero-jet sources
+
+For an arbitrary proper homogeneous source avoiding \(V(z,w)\), write
+\[
+ \begin{aligned}
+ F&=f+zp+wq+O((z,w)^2),\\
+ G&=g+zr+ws+O((z,w)^2),
+ \end{aligned}
+ \qquad
+ \Theta=\operatorname{Res}_{f,g}(ps-qr).
+\]
+Suppose all four first layers vanish at a source point:
+\(p=q=r=s=0\). Then \(d\Theta=0\) on the entire homogeneous
+CI source. For a source arc through that point, using dots for its
+first-order coefficient variations,
+\[
+ \boxed{\quad
+ \Theta(t)=t^2\operatorname{Res}_{f,g}
+           (\dot p\dot s-\dot q\dot r)+O(t^3).
+ \quad}                                                     \tag{D8}
+\]
+The central binary equations may vary: variation of their residue
+functional only contributes starting at order three because its
+numerator starts at order two. This argument works in local source
+charts, so it does not require global frames of minimal generators.
+
+For an actual whole-translated-cycle family over a reduced base,
+the [reviewed first-jet bridge](spectral_jacobian_first_jet_bridge.md#4-the-first-moment-is-a-perfect-residue-pairing-of-first-jets)
+identifies \(\Theta=2M_1\). In homogeneous Chow coordinates,
+\[
+ \mathcal H(A,B)=\prod_i(v_iA-u_iB)^{n_i},\qquad
+ h_0=[A^m]\mathcal H,\quad h_1=[A^{m-1}B]\mathcal H,
+ \qquad M_1=-h_1/h_0.
+\]
+Here \(h_0\) is a unit after a local trivialization of the Chow line
+on the translated interior. Consequently, for such arcs,
+\[
+ h_1(t)
+ =-\frac{h_0(0)}2t^2
+       \operatorname{Res}_{f,g}(\dot p\dot s-\dot q\dot r)
+       +O(t^3).                                             \tag{D9}
+\]
+In particular the first spectral coefficient is stationary to first
+order at every zero-first-layer source, including **every member of
+(D3)**. Their distinct full Chow differentials therefore do not give
+distinct first-order \(h_1\) behavior. Infinitesimal families whose
+geometric points alone are translated do not automatically qualify:
+the bridge must hold on the actual reduced translated incidence, or
+on a specified scheme structure where it has been proved.
+
+The quadratic expression in (D8) is not automatically zero. If
+\(a\le b\), the central Artin-Gorenstein algebra
+\(\mathscr A=k[x,y]/(f_a,g_b)\) has a perfect pairing
+\(\mathscr A_{a-1}\times\mathscr A_{b-1}\to k\), with both
+factors of dimension \(a\). Thus on the four effective jet classes
+\((\dot p,\dot q,\dot r,\dot s)\) it is a nondegenerate split
+quadratic form of rank \(4a\). This is the two-vector version of
+the existing [critical symplectic pairing](spectral_jacobian_first_jet_bridge.md#4-the-first-moment-is-a-perfect-residue-pairing-of-first-jets),
+not a new source vanishing theorem. Its value on directions that
+integrate **inside the whole translated incidence** remains the
+relevant restriction. Even vanishing of this quadratic term would
+leave higher orders and components without zero-jet specializations.
+
+## Scope, synthesis and remaining geometric question
+
+The Poisson-normalizer description applies to any finite planar CI in
+characteristic zero. The global witness uses equal degrees to keep
+\(P^2+\tau HQ\), \(Q^2\) and \(PL\) homogeneous in the same source
+space. It proves that even complete paired Chow data does not
+determine the source differential. The underlying phenomenon is not
+peculiar to quartic multiplicity partitions; (D6) is a general
+square-shear identity. The quartic instance matters because the
+entire fixed cycle and both actual homogeneous realizations are
+already known, and (D7) verifies exactly which incidence the witness
+leaves.
+
+Compared with the existing changing generic algebras, constant residue
+pairing and changing endpoint cyclicity in
+[the cycle/scheme account](residue_cycle_and_scheme.md), the new
+content is the different first-order image of the **same actual
+source-to-cycle map**. Compared with
+[source-parameter geometry](chow_source_parameter_geometry.md), this
+is a local differential distinction, independent of whether the
+global source fiber is affine or contains complete curves. The
+norm/trace cotangent description explains why forgetting the embedded
+ideal before differentiating cannot compute that image.
+
+This derivative in source coefficients is distinct from the derivative in
+\((z,w)\) used by the [Hilbert-scheme symplectic lift](chow_hilbert_symplectic_form.md).
+All members of (D3) have zero first normal layers, so their projection-family
+differential at the binary center and their pulled-back two-form vanish,
+although their source-to-Chow differential images differ. The central-CI
+converse provides actual generators for a qualifying Hilbert lift; it does
+not constrain these source-parameter tangents further.
+
+For \(h_1\), these sources instead expose a quadratic criticality
+already implicit in the first-jet formula. The known
+[first-jet](first_jet_source_compatibility.md) and
+[second-layer](second_layer_source_compatibility.md) controls admit
+nonzero quadratic response while retaining a marked translated
+component and selected trace conditions; their residual cycles leave
+the translated family. Formula (D7) shows the same failure explicitly
+for the new differential witness. Thus neither unrestricted source
+tangents nor another free-jet response calculation answer the missing
+question. What must be understood is the image of the *actual
+whole-translated-cycle incidence* in these source deformation spaces,
+including whether it constrains the weighted support-block motion
+and the quadratic expression (D8). This is a necessary-image question;
+it asks neither for all realizations nor for sufficiency of balance.
+
+The synthesis stops here because the available exact comparisons
+identify a genuine embedded dependence of the map, but supply no
+further restriction on that incidence. A universal smoothing or
+classification assumption would add precisely the missing evidence
+rather than follow from these differential calculations.
