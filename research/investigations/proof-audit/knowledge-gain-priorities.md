@@ -572,7 +572,7 @@ The following existing actual-source comparisons can inform the active geometric
 
 **Directional spectral filtration (provisional, November 30).** The [quartet spectral account](../../arguments/torus/chow_spectral_directional_filtration.md#next-question-extend-the-entire-nilpotent-filtration) gives a complementary source-lift probe within the current Chow geometry. The outer layers of the saturated flag on the blown-up projection base have now been described; a balanced actual control exhibits a multiplication defect. Park further investigation of the flag unless a new link to the moment emerges. The known normal-layer and embedded-quotient comparisons remain resources. The scalar Loewy bound and its first-order borderline do not decide the pairing. Preserve the distinction between a flattened flag, its exceptional corrections, and an actual source. Stop if this only reproduces known socle budgets or trace identities. This does not supersede the leading marked configuration/forgetful-map questions.
 
-The **actual conjugate-pair presentation** now gives a concrete interface. For \(J=(F,G)\), retain \(J\), \(\tau J\), both Koszul
+An independent **actual conjugate-pair presentation** gives another interface. For \(J=(F,G)\), retain \(J\), \(\tau J\), both Koszul
 presentations, \(K=J+\tau J\), and the section-hull algebra
 \[
  (S/J)\times_{(S/K)/H^0_{\rm irr}(S/K)}(S/\tau J).
@@ -619,6 +619,36 @@ corrections is open. In weighted families the parameter character must be
 retained. A proof about one of these maps does not identify all defects.
 
 ### Concrete alternatives within and beyond Chow
+
+- **Next same-source compatibility.** In type \((6,6)\), fix
+  \(\Theta=18\), center \((x^6,y^6)\), and two-jets satisfying the
+  established low trace conditions. Determine whether the full
+  translated-cycle Jacobian membership lifts through its next class
+  \([\Delta]_3\in A_9\otimes k[x_0,x_3]_3\), together with the cubic
+  trace vanishings. Degree-six corrections through \(I_C\) can prescribe
+  third jets by the existing \(N=4\) center-jet theorem; this does not
+  guarantee the coupled membership. Compute the actual response and cokernel,
+  allowing changes of source presentation. Stop or redirect if the next class
+  is freely repairable. The first nonautomatic \(Q^9\) class is at order
+  eight. This bounded source question is selected for understanding the next
+  compatibility, without asserting a strict payoff ranking over the whole
+  elliptic support test or a neglected endpoint-pure-hull alternative.
+
+- **Supporting residue and multiplication fibers.** On the explicit fixed-cycle
+  \((8,8)\) family, compare the full ambient-marked residue functional and
+  multiplication as the generic local algebra changes, keeping its central
+  binary CI and all joint spectral moments fixed. The local model already
+  shows a three-factor residue detecting variation invisible to its fixed
+  bilinear matrix; the open geometric question is which corresponding
+  globally homogeneous deformations and endpoint gluings occur beyond the
+  already constructed one-parameter path. A bounded
+  probe should identify a new global compatibility or an informative
+  deformation parameter, then reassess. Recomputing its constant traces
+  adds no understanding. As a separate exploratory alternative, follow
+  spectral-collision strata using the higher second-coordinate moments;
+  cycle recovery there is now established, while source realization is not.
+  Neither task is asserted to outrank the endpoint, carrier or elliptic
+  alternatives below by expected payoff.
 
 - **Endpoint algebras.** Impose the
   [whole section-cohomology profile](../../arguments/torus/boundary_section_cohomology.md),

@@ -322,11 +322,55 @@ so the norm exclusion does not dispose of this constructive family.
 
 ## V. Bounded source questions and geometric alternatives
 
+The selected direction is from **two actual homogeneous equations** to
+restrictions on their residue. The
+[monomial-center source gate](first_jet_source_compatibility.md) gives
+quadratic first-jet conditions unaffected by higher layers. The
+[second-layer response](second_layer_source_compatibility.md) identifies
+their rigidity with the central ideal's linear symmetries: the quadratic
+response has rank two at powers of independent linear forms and rank three
+elsewhere, whereas the distinguished \(xy\)-response vanishes only for
+ambient-axis powers. For every regular center and \(a,b\ge5\), compatible
+choices of first and second layers yield actual global containing equations
+with arbitrary \(\Theta\), all five specified linear/quadratic trace values,
+and the equivalent leading Jacobian class. Choosing \(\Theta=ab/2\)
+does not change that conclusion. For \(a,b\ge6\), the reviewed affine-coset
+Bertini argument gives reduced complete intersections with residual curves
+and normal integral carriers, smooth along \(C\). Full translated support
+is not imposed; at nonzero \(\Theta\), these reduced controls cannot have it.
+They do not have the generic multiplicity required for sole support. They delimit
+this finite set of source tests; they do not realize arbitrary \(M_1\).
+
+The [residue/cycle comparison](residue_cycle_and_scheme.md) and
+[joint residue tower](residue_moments_and_joint_spectrum.md) sharpen which
+information a source test retains. The reduced whole-cycle case forces zero
+skew residue; the identity \(\Theta=2M_1\) itself extends to odd
+characteristic. In characteristic zero, mixed residues recover the full
+paired cycle, including spectral collisions. Separate marginal spectra
+lose pairing even among actual reduced quartic CIs. Yet an actual flat
+\((8,8)\) family has constant entire cycle and central binary CI while its
+generic nilpotent algebra changes. The weighted residue forms have precisely
+the nilradical as radical; the unweighted residue pairing is perfect.
+Even a perfect bilinear form alone does not determine multiplication, as
+the explicit local constant-Gram family shows. Thus the actual Frobenius
+algebra or full ambient-marked residue functional must be distinguished
+from its scalar and spectral probes.
+
+This does not weaken the existing
+[full unweighted perfect-residue support criterion](sole_support_first_jet_gate.md#full-exact-stci-jet-criterion-ideal-powers-and-the-perfect-residue-pairing):
+that criterion tests actual products against the full algebra. Every fixed
+truncation remains subject to the applicable fixed-depth residual controls
+for containing pairs; those controls do not assert impossibility within the
+full translated-cycle incidence. The full growing tower lies outside a
+fixed-depth no-go statement, but supplies no new vanishing coverage here.
+It offers a concrete way to study source fibers
+and collisions without requiring an immediate obstruction.
+
 The [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
 sets UM1 as the sole active objective through the birational geometry of Chow-coordinate moduli and forgetful maps. The actual-source comparison recorded here remains a resource for that investigation. It retains the actual
 source presentation of \(J\), \(\tau J\), their sum and intersection,
 including both Koszul maps, the induced multiplication and first-normal
-coincidence loci. A useful probe must distinguish the required nonzero-moment
+coincidence loci. A probe intended to add an obstruction must distinguish the required nonzero-moment
 source from known sign-breaking zero-moment thickenings. Merely finding
 saturation torsion, a nonstandard class, or another free replacement is
 insufficient. The original universal UM1 assertion remains open.
@@ -366,6 +410,18 @@ and relevant unchanged consumers, reading owning proofs wherever a scope
 comparison depended on them. Independent proof review covered consequential
 new deductions; it did not recertify every inherited proof. Fresh broad
 review challenged the combined account in addition to domain follow-up.
+
+The equations-to-residue continuation received all six independent review
+perspectives. Correctness and geometry reviews reconstructed the source
+gate, exact response/stabilizer classification and uniform compatibility
+theorem; the geometric residual strengthening reuses the reviewed affine-coset
+proof at its actual broader scope. The focused proof owners link independent
+exact normal-form computations. The final conceptual pass compared all nine
+Frameworks and their affected unchanged consumers. It found no additional
+material implication after propagating the source-response boundary and
+retaining the independent carrier, arithmetic, root, residual and ancestor
+gaps. The next Jacobian class beyond the repaired two-jet regime is a new
+bounded research question, not an unfinished consequence of these proofs.
 
 The last full downward/upward pass changed no justified generality,
 organizing object, interpretation, remaining gap or comparison of actual

@@ -649,6 +649,21 @@ moment, even if they substantially alter the intersection elsewhere.
 
 ### The whole characteristic tower has finite source depth
 
+At a fixed monomial binary center, the
+[first-jet source calculation](first_jet_source_compatibility.md#2-proof-and-the-exact-normal-order-being-tested)
+simplifies the degree-two trace formula further: its second-layer terms
+vanish, leaving an explicit odd-weight bilinear expression in the first
+layers. Comparison with the whole translated-cycle Jacobian identity gives
+necessary source conditions that cannot be repaired by higher corrections.
+The monomial-center hypothesis is material; the general six-layer formula
+above retains its second-layer terms.
+The [full second-layer calculation](second_layer_source_compatibility.md)
+classifies their response by the central ideal's infinitesimal
+\(SL_2\)-stabilizer and shows uniform compatibility of the five specified
+linear/quadratic trace values with arbitrary source residue on actual
+containing pairs. Thus changing the binary center or adding square traces
+does not recover a vanishing argument from this finite set of conditions.
+
 **New source-filtration consequence, covered by the scoped correctness review above.**  The
 degree-two calculation above is the first case of a characteristic-free
 statement for every fixed homogeneous test surface.  Retain the finite-flat
