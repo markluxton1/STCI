@@ -12,7 +12,7 @@ A proper degree-\((a,b)\) pair through \(C_0\) gives the cycle
 exceptional contact, and the residual projective cycle play different
 roles. Sole support is the case \(R=0\).
 
-For current research decisions and proof opportunities, start at the [active front door](investigations/proof-audit/open-items.md). It routes to the sole strategic KG ranking, framework owners, cross-framework comparisons and the proof-explanation workbench.
+For current research decisions and proof opportunities, start at the [active front door](investigations/proof-audit/open-items.md). The sole active direction is [UM1 through Chow-coordinate moduli and forgetful maps](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment); the other KG entries and frameworks are retained mathematical resources.
 To develop or compare mathematical approaches, use the [framework map](MAP.md).
 For the embedding itself, see the [fixed curve geometry](arguments/curve/fixed_quartic_geometry.md)
 and [special plane and line sections](arguments/curve/special_plane_and_line_sections.md).
