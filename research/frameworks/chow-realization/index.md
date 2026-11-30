@@ -43,7 +43,7 @@ The normalized specialization
  \frac{\mathcal C_\sigma(0,-B,A)}{\prod_i v_i^{n_i}}=
  \prod_i(A-(u_i/v_i)B)^{n_i}
 \]
-records the weighted divisor in the quadric-pencil coordinate \(q=u/v\). It is the Chow form of the projection of the residual zero-cycle onto the second axis and can be our central working object because it derives from the classical Chow form. Each root gives a quadric carrier; it does not determine a curve. The ternary form recovers the full paired cycle on the translated-family interior. Above a repeated cycle,
+records the weighted divisor in the quadric-pencil coordinate \(q=u/v\). It is the Chow form of the projection of the residual zero-cycle onto the second axis and can be our central working object because it derives from the classical Chow form. Each root gives a quadric carrier; it does not determine a curve. The ternary form recovers the full paired cycle on the translated-family interior. The [Gelfand–MacPherson and projected-collision comparison](../../arguments/torus/chow_projection_collision_transfer.md) supplies established projective-quotient contraction/deletion morphisms, explains why full-point FM and projected-root FM need different collision data, and splits the ambient centered locus off as a translation fiber in the affine FM model. Above a repeated cycle,
 even the full paired polynomial leaves the transverse algebra and its
 longitudinal motion undetermined. The [embedded-quotient
 framework](../embedded-torus-quotients/index.md) studies those algebras and
