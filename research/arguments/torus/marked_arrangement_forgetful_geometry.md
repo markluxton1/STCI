@@ -8,6 +8,22 @@ The [reduced-cycle realization criterion](../equations/chow_polytope_rigidity.md
 
 The precise forgetful precedent is Schaffler–Tevelev, [*Compactifications of moduli of points and lines in the projective plane*](https://doi.org/10.1093/imrn/rnab200), Corollary 3.5: for the Grassmannian Chow quotients X(r,n), r>=2 and n>=r+2, the product of forgetful morphisms to X(r,I), |I|=r+2, is finite birational onto its image. For stable rational curves, cross ratios containing one fixed label already give a closed embedding (Aguirre–Felder–Veselov, [*Gaudin subalgebras and stable rational curves*](https://arxiv.org/abs/1004.3253), Theorem A.2, building on Gerritzen–Herrlich–van der Put). These are statements about recovering an object and compatible cross-ratio data; they do not imply that an arbitrary subvariety is cut out by the pullbacks of the images of its forgetful maps.
 
+### Symmetric powers versus projective configuration quotients
+
+The November 24–25 discussion distinguishes two different quotients. In the one-coordinate spectral model,
+\[
+ (\mathbf P^1)^m/S_m=\operatorname{Sym}^m\mathbf P^1\simeq\mathbf P^m,\qquad
+ ([a_i:b_i])_i\mapsto [\prod_i(b_i A-a_i B)].
+\]
+For the full arrangement one instead uses \(\operatorname{Sym}^m T\), since separate unordered spectra can lose the pairing. Multiplication of the actual Chow sections records the full cycle, not the embedded structure. For ordered occurrences, deleting factors is a morphism, also at repetitions. On unordered cycles the canonical construction is the correspondence
+\[
+ \operatorname{Sym}^k T\times\operatorname{Sym}^{m-k}T
+ \longrightarrow \operatorname{Sym}^m T,\quad (D,E)\mapsto D+E
+\]
+with projection to \(D\), not a canonical deletion map on the target. Deleting one occurrence changes \(M_1\) by \(-q_i\); it need not preserve the CI locus. This is distinct from the nested Hilbert-scheme correspondence later in this note.
+
+The projective-equivalence quotient of ordered points is instead governed by Gelfand–MacPherson. On the general-position open of full-rank \(r\times m\) matrices with nonzero columns, quotienting by row changes and independent column scalings in either order identifies projective configurations in \(\mathbf P^{r-1}\) modulo \(\operatorname{PGL}_r\) with torus orbits in \(\operatorname{Gr}(r,m)\). Over \(\mathbf C\), [Kapranov, Chow quotients of Grassmannians I](https://arxiv.org/abs/alg-geom/9210002), Theorem 2.2.4 and §2.3, extends the comparison to the Chow quotients and treats association (Gale duality). Orthogonal complement exchanges \(\operatorname{Gr}(r,m)\) and \(\operatorname{Gr}(m-r,m)\), with inverse diagonal action, hence configurations in dimensions \(r-1\) and \(m-r-1\). In rank two the Chow quotient is \(\overline M_{0,m}\) for \(m\ge3\). This is not a McKay correspondence and does not identify the symmetric power with a Grassmannian quotient. In particular the two fixed spectral marks \(0,\infty\) must be retained to keep relative projectivity ratios and the distinguished moment condition; general projective changes do not preserve the vanishing of an affine sum. A possible application is to express the *framed* marked compatibility loci by Plücker data and compare the two endpoint interpolation systems, rather than assume Gale duality transfers CI realizability. See [relative projectivities](transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces) and [marked endpoint incidence](marked_chow_endpoint_incidence.md). No such realization comparison is proved.
+
 ## 1. General configuration incidence
 
 Let T=(G_m)^2 denote the transverse quotient torus with coordinates (u,v), and C_(u,v)=[s^4:s^3t:u st^3:v t^4]. For ordered distinct points Z in Conf_m(T), let A_Z be their reduced union, m=ab/4. Set S_d=H^0(P^3,O(d)), with weight spaces S_(d,w) for intrinsic coordinate weights (0,1,3,4). Each weight space restricts to a Laurent monomial system on T after removal of the common orbit-coordinate power. Evaluation on Z gives a matrix E_(d,w) and
