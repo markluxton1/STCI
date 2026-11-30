@@ -55,7 +55,29 @@ The moment is a semi-invariant of weight one for common spectral scaling. Its ze
 
 The action lifts to the FM blowups, because it preserves all diagonals. Over the interior single-factor space the marked action stays free even on collision fibers (use the blowdown and normalize one label). Thus the quotient of the full interior FM model has the same relative collision fibers, including \(T_{2,m}\) over the normalized small diagonal. On that diagonal \(M_1=mq\ne0\), so its entire inverse image is disjoint from the centered locus; the FM boundary does not create a centered limit over an interior small diagonal. This observation concerns the ambient configuration geometry and the closure of centered distinct CIs, not arbitrary actual repeated CIs. On the toric boundary the action need not be free; the choice of projective quotient/compactification remains to be studied. The quotient by common scaling must not be confused with the additive translation splitting of the affine centered locus.
 
-## The two actual surfaces on the quadric pencil: inductive restriction
+## Forgetting factors and the already-established first-jet bridge
+
+For a marked occurrence \(i\), deletion gives the full classical Chow factorization \(R_Z=R_{C_i}R_{Z-i}\), the analogous ternary factorization, and the normalized spectral identity
+\[
+ H_m=(A-q_iB)H_{m-1},\qquad
+ e_j^{(m)}=e_j^{(m-1)}+q_i e_{j-1}^{(m-1)}.
+\]
+In particular \(M_1^{(m)}=M_1^{(m-1)}+q_i\). This holds at repeated factors and pulls back to the marked FM spaces by the compatible blowdown maps. It is origin-preserving deletion, not recentered deletion. On unordered configurations use the marked add/delete-one correspondence. It does not define a deletion operation on actual homogeneous CI generators or their jets.
+
+The [full Chow-polytope rigidity theorem](../../results/chow_polytope_rigidity.md) identifies \(P_Z=mP_C\) with the entire translated-quartic cycle class. For **every actual characteristic-zero CI in this class**, not just invariant or reduced ones, the independently reconstructed [spectral–Jacobian first-jet bridge](spectral_jacobian_first_jet_bridge.md#4-the-first-moment-is-a-perfect-residue-pairing-of-first-jets) already establishes the following. Put \(A=x_1x_2,B=x_0x_3\) and \(M_{ij}=F_iG_j-F_jG_i\). The full translated-cycle condition gives
+\[
+ A M_{12}-2B M_{03}\in(F,G),\qquad
+ \operatorname{Tr}_{S/(F,G)/k[x_0,x_3]}(A)=4B M_1.
+\]
+On the disjoint line \(L=V(x_0,x_3)\), write \(F=f_0+x_0p+x_3q+O(I_L^2)\), \(G=g_0+x_0r+x_3s+O(I_L^2)\). Then the relative trace/residue formula and base change give
+\[
+ 2M_1=\operatorname{Res}_{f_0,g_0}(ps-qr)=\Omega(v_0,v_3).
+\]
+The general full-polytope class has thus already been studied at first-jet level: the identity is proved, and isotropy is the remaining question. The spectral factorization makes its cycle-side additivity transparent, but there is no corresponding jet factorization just from deleting a Chow factor. In particular one cannot apply the residue formula to a deleted subcycle without a suitable actual source construction. The disjoint line is the intersection of the two planes of the infinite quadric \(B=0\); on its dense open where \(A\ne0\), the pencil coordinate at infinity is \(B/A=x_0x_3/A\), of normal order two. This relates the two normal jet directions to the distinguished pencil geometry without asserting a new vanishing theorem.
+
+**Research judgment (November 30).** Understand the existing first-jet identity and the actual source incidence before choosing another line of attack. The restriction sequence below is retained as an available standard tool, not an active next task: its potential to establish a new constraint on the first-jet pairing has not yet been demonstrated. Do not embark on a separate induction simply because the spectral factors can be deleted.
+
+## Available tool: restrictions of the two actual surfaces on the quadric pencil
 
 Write \(A=x_1x_2,\ B=x_0x_3,\ Q_q=V(A-qB)\). Keep the same actual equations \(F_a,G_b\) as \(q\) varies, rather than choosing arbitrary pairs of divisors on each quadric. For a nonspectral \(q\ne0,\infty\), the two restricted divisors of types \((a,a),(b,b)\) meet properly only at \(p_0,p_\infty\), each of length \(4m=ab\): on each normalized quartic \(B\) has order four at each endpoint, and the proper Cartier intersection formula includes the fundamental-cycle multiplicities. For a spectral \(q\), the common curve components on \(Q_q\) are precisely the translated support on that quadric (provided neither restriction is identically zero). In the Segre chart \(x_0=1,\ x_1=t,\ x_2=w,\ x_3=tw/q\), each has equation \(w=u_i t^3\), of type \((3,1)\) with this ordering of factors. Their common divisor may be factored out of the two restrictions; its multiplicity is not in general the original CI generic length, which also depends on the normal direction to \(Q_q\). If the common divisor has type \((3h,h)\), the residual divisors have types \((a-3h,a-h),(b-3h,b-h)\) and proper intersection number \(2ab-4h(a+b)+6h^2\). This is just the standard divisor subtraction on a smooth quadric (compare Fulton, *Intersection Theory*, §9.2); residual points on the common divisor and at endpoints cannot be discarded. See [existing common-quadric comparison](transverse_chow_product_models.md#common-coordinate-planes-and-what-line-data-does-not-see).
 
