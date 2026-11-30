@@ -175,7 +175,7 @@ the moment or endpoint different without imposing a sign or cone-jet
 hypothesis. A vanishing theorem would separate the realization locus
 from all single-support cycles. The [strategic
 queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-compares this question with constructive ones.
+sets UM1 as the sole active objective and the birational geometry of Chow moduli and forgetful maps as its principal investigation.
 
 The [trace and simultaneous-projection
 investigation](../../investigations/trace-residue-projection-geometry/index.md)
