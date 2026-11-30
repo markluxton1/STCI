@@ -36,18 +36,16 @@ the proper-pair image by an image of arbitrary pairs with common factors.
 The small diagonal is \(D_m=\{m[z]:z\in T\}\), with Chow image
 \([R_z^m]\). All multiplicity partitions are present from the outset.
 
-The projective product locus is the image of \(\operatorname{Sym}^m S\)
-under multiplication, where \(S\) is the single-orbit Chow closure.
-This map is finite: a fixed effective cycle admits finitely many
-decompositions into degree-four effective cycles. It is generically
-one-to-one by unique decomposition into integral curves; in characteristic
-zero it is birational. Consequently the normalization of the product
-locus is \(\operatorname{Sym}^m\widetilde S\), where \(\widetilde S\) is
-the normalized toric Chow surface
-[computed here](chow_quotient_fan_and_blowup_comparison.md).
-Normality follows from the normal product and finite symmetric quotient.
-Boundary decompositions may be nonunique, so no global isomorphism is
-claimed for the unnormalized spaces.
+In characteristic zero, multiplication identifies the reduced projective
+product Chow image with \(\operatorname{Sym}^m S\), where \(S\) is the
+single-orbit Chow closure, including repeated and boundary factors. The
+[product-isomorphism proof](marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power)
+recovers geometric factors and their completed symmetric-power local rings.
+The [single-orbit normality proof](chow_quotient_fan_and_blowup_comparison.md#normality-of-the-chow-orbit-closure)
+identifies \(S=\widetilde S\) with the computed normal toric surface.
+Thus the product image is already normal, and its normalization is
+\(\operatorname{Sym}^m\widetilde S\). This identifies the cycle base;
+it does not provide embedded CI realizations over its collision strata.
 
 The Hilbert lift is secondary: for \(\sigma=\sum n_i[z_i]\), a pure
 embedded scheme with that cycle restricts to a finite flat degree-\(m\)
