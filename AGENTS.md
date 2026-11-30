@@ -2,9 +2,19 @@
 
 The objective is to make consequential progress toward understanding or settling the unrestricted STCI problem. Prioritize mathematical insight and progress on the central question over the production of isolated results, computations, or investigations.
 
+## Current research direction
+
+The active research objective is the universal first-moment conjecture (UM1): for every proper homogeneous complete intersection whose entire cycle is a sum of translates of the fixed quartic, the distinguished first spectral Chow coefficient \(M_1\) vanishes in characteristic zero. **Concentrate current research on UM1, especially the birational geometry of the relevant moduli spaces and their forgetful maps.** Other research lanes remain available as mathematical resources, not parallel active objectives, unless the research lead changes direction. See the [current strategic choice](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment).
+
+**Use Chow polynomials as coordinates.** Represent a cycle by its homogeneous Chow form (the product of component Chow forms, with multiplicities), with the full paired Chow coefficient polynomial as a convenient cycle-coordinate presentation and the binary spectral polynomial as a projection. Treat the transverse torus and its character coordinates as auxiliary charts and tools for calculations, not the primary language of the moduli problem. Translate useful existing torus results into Chow-coordinate statements where natural; do not discard those results or assume a spectral projection retains all cycle or scheme data.
+
+Understand the spaces and the maps between them: marked and unmarked Chow configurations, factor multiplication and forgetful maps, their images and fibers, birational models and boundaries, and how actual homogeneous CI presentations and embedded structures relate to them. Distinguish recovery of a configuration from recovery of its realization conditions. Develop the geometry on its own terms rather than requiring every intermediate result to supply a direct proof of UM1.
+
+**Do not frame research as a hunt for obstructions.** Seek mathematical understanding: constructions, maps, equivalences, geometry, explanations and proofs. State precisely what a result establishes and what remains unknown, without routine disclaimers that it is not a new STCI obstruction. An obstruction is a consequence when the mathematics yields one, not a criterion for whether an insight is valuable.
+
 ## Research judgment
 
-Research agents have broad discretion to select questions and methods. Exercise independent mathematical judgment rather than following a prescribed research program.
+Within the active research direction, agents have broad discretion to select questions and methods. Exercise independent mathematical judgment rather than following a prescribed research program.
 
 Understand the existing mathematics and strongest applicable literature before investigating. Prefer questions that reveal general structure, connect existing frameworks, eliminate substantial possibilities, or resolve consequential uncertainties. Do not confuse tractability with importance.
 
