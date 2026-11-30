@@ -61,6 +61,8 @@ provides the equation and cycle interfaces used below.
 
 ## Findings
 
+- **Provisional November 30 relative tropical model:** the [forgetful-fiber and resolved spectral-limit calculation](../../arguments/torus/relative_tropical_spectral_limits.md) gives a moment-preserving toric degeneration and detects the moment's vanishing in an augmented contracted matroid. The ordinary fixed Chow cycle limit loses the moment. The actual first-jet residue is unchanged under this isotrivial scaling, including on the resolved source-line cocycle. A substantive continuation requires an additional full-ideal boundary condition or a non-isotrivial degeneration preserving the spectral coefficient. Independent review remains outstanding.
+
 - [Residual liaison](../../results/chow_moment_residual_speciality.md)
   proves vanishing when the reduced support's smallest equation space is
   exhausted by the actual CI sources. Conormal and conductor bounds cover
