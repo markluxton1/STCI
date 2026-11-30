@@ -608,16 +608,23 @@ neither every tangent integrates nor every repeated realization is known
 to specialize to these zero-jet sources. Do not start another unrestricted
 trace-response calculation or a general endpoint-flatness campaign.
 
-The neglected full-Hilbert boundary alternative below remains informative:
-does a named actual source acquire a non-ACM pure hull at an intrinsic
-limit? The new differential and rank calculations do not determine that
+The full-Hilbert boundary alternative retains the original actual CI and
+asks what it forces on its intrinsic invariant limit, whose cycle and moment
+are unchanged. The limit need not be a CI. A concrete open comparison is
+whether a named actual source acquires a non-ACM pure hull at that limit,
+and what source constraints govern its section-parity defect. Failure of
+ACMness would limit the existing parity theorem, not the invariant-limit
+strategy itself. The new differential and rank calculations do not determine that
 hull or its cohomology. This tests different geometry, whereas the exact
 incidence probe directly addresses permitted source motion. Their comparative
 payoff remains unestablished; reassess with the research lead before choosing
 the next investigation. The provisional equal-degree affine fibers and
 unequal-degree complete families remain global comparisons, supplying neither
 a fixed-point argument nor universal smoothing. Conductor layers, nilpotent
-flags and isotrivial toric limits remain parked resources.
+flags and the isotrivial block-scaling residue calculation remain parked
+resources. That stopping judgment does not close the source-derived intrinsic
+limit question or require its special fiber to remain a CI; see the
+[limit guidance](../../../AGENTS.md#current-research-direction).
 
 ### Retained complementary source comparisons
 
