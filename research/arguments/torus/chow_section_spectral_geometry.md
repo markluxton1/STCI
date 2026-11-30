@@ -60,32 +60,79 @@ Thus the normal grading by \(X\) is exactly the \(p_{01}\)-grading on this plane
 \]
 This is a homogeneous section of degree \(4m\) in the special Plücker coordinates, with the fixed contribution retained. The normalized spectral form is a degree-\(m\) binary form in \(p_{03},p_{12}\); the Plücker relation on the Segre surface is \(p_{03}p_{12}=p_{02}p_{13}\). The line \(\langle e_1,e_2\rangle=V(x_0,x_3)\), disjoint from every interior translated quartic, is the point \(p_{03}\ne0\) with all other coordinates zero. Its complementary line \(\langle e_0,e_3\rangle\) is the point \(p_{12}\ne0\); it meets the two endpoints. Do not conflate the primal line labels with the dual minor indices. The binary projection \([p_{03}:p_{12}]\) has base points on the Segre surface; use the homogeneous section identity rather than assert an everywhere-defined projection.
 
-**Existing special-line jet result recovered.** The earlier [projection-resultant account](../../investigations/trace-residue-projection-geometry/projection_resultants.md#common-center-lvzw) already computed the two complementary ruling contributions at the disjoint line. On the graph chart \(x_0=ax_1+bx_2,\ x_3=cx_1+dx_2\), rows \((1,-a,-b,0),(0,-c,-d,1)\) give \(p_{03}=1,\ p_{01}=-c,\ p_{02}=-d,\ p_{13}=-a,\ p_{23}=-b,\ p_{12}=ad-bc\). In particular on the first Segre surface \(b=c=0\) the normalized classical form is \(H_Z(1,ad)\); on the second \(\Sigma_{02|13}\), \(a=d=0\), it is \(H_Z(1,bc)^3\), by the degree-three complementary projection. The intrinsic longitudinal action of weights \((0,1,3,4)\) gives graph-coordinate weights \((-1,-3,3,1)\), so there is no linear term and no other quadratic monomials. The complete quadratic term is
+### Homogeneous intrinsic invariants and the classical Chow factor
+
+**Notation policy (November 30).** Retain homogeneous coordinates as the primary formulation throughout the Chow, Plücker, spectral, incidence and quotient program. Use affine trivializations only for genuinely local statements (jets, residues, local rings, or a clearly marked comparison with a classical affine configuration construction); never treat a chosen normalization as the global coordinate system. Preserve previously proved local identities with their hypotheses. In particular the single-factor coordinates are \([w_i:u_i:v_i]\), not a permanently normalized representative, and spectral points are \([u_i:v_i]\).
+
+The intrinsic longitudinal torus fixes every individual Chow factor, hence acts trivially on the cycle parameter space, but acts nontrivially by substitution into the Grassmannian argument. In the dual Plücker coordinate order \(01,02,03,12,13,23\), its substitution weights are \((1,3,4,4,5,7)\). Subtract four times the ordinary homogeneous degree to describe the degree-adjusted action, with weights \((-3,-1,0,0,1,3)\). This is the same projective action and makes the Chow sections weight zero. The pencil-preserving action has substitution weights \((0,1,1,1,1,2)\), or degree-adjusted weights \((-1,0,0,0,0,1)\). It acts on the space of arrangements; quotient by the simultaneous action, not by imposing that every arrangement is fixed. Neither action implies invariance of an arbitrary repeated CI ideal.
+
+Retain the six homogeneous invariant generators
 \[
- -M_1(ad+3bc)=-M_1(p_{02}p_{13}+3p_{01}p_{23})\quad(p_{03}=1).
+ A=p_{03},\quad B=p_{12},\quad U=p_{02}p_{13},\quad V=p_{01}p_{23},
+ \quad J_-=p_{01}p_{13}^3,\quad J_+=p_{23}p_{02}^3.
 \]
-The factor three is the degree of the other ruling map. This is a cycle-level identity, already established, not a new CI vanishing theorem. It identifies \(M_1\) as a second-order classical Chow jet at a special line, although it is first order in the binary spectral parameter. The graph-chart Plücker variable \(p_{12}\) is of order two there, not a free tangent coordinate.
-
-The pencil-preserving action on the normalized Plücker chart has weights \(-1\) on \(p_{01}\), \(+1\) on \(p_{23}\), and zero on \(p_{02},p_{13},p_{12}\), by diagonal equivariance of the classical form (divide by the transformed \(p_{03}\)). Thus the original one-sided \(X\)-grading is the restriction of the ambient action to the plane \(p_{23}=0\), while the full Grassmannian has both opposite weights. Both mixed quadratic terms are invariant. This explains how the special-line description retains the symmetry quotient without erasing the two ruling directions. The individual special coordinate lines alone are only points of the Grassmannian and do not determine the polynomial; their joining families and the indicated plane of lines do. No new jet-isotropy proof or new compactification is proposed here.
-
-### Intrinsic invariants on the special-line chart
-
-The intrinsic longitudinal torus fixes every individual Chow factor, hence acts trivially on the cycle parameter space, but acts nontrivially on the Grassmannian argument of the Chow form. For substitution into the normalized chart \(p_{03}=1\) its weights on \((p_{01},p_{02},p_{13},p_{23})\) are \((-3,-1,1,3)\), opposite to the action on the actual line graph coordinates. The pencil-preserving substitution weights are \((-1,0,0,1)\). The normalized Chow form is invariant under the former (its value at the fixed disjoint line is one); under the latter it transforms with the arrangement. Neither cycle invariance nor quotienting the arrangements implies invariance of an arbitrary repeated CI ideal.
-
-The intrinsic invariant monomials are generated by
+Their ordinary degrees are \(1,1,2,2,4,4\), and their pencil-preserving degree-adjusted weights are \(0,0,0,0,-1,1\). The intrinsic degree-adjusted invariant ring of the Plücker homogeneous coordinate ring is
 \[
- U=p_{02}p_{13},\quad V=p_{01}p_{23},\quad
- J_-=p_{01}p_{13}^3,\quad J_+=p_{23}p_{02}^3,
- \qquad J_-J_+=U^3V.
+ k[A,B,U,V,J_-,J_+]/(AB-U+V,\ J_-J_+-U^3V).
 \]
-Indeed pair off opposite weight-one or weight-three factors first; the remaining balanced monomials are powers of one of the two mixed quartic generators. The sole binomial relation follows from this normal form. This is elementary torus-invariant monomial bookkeeping on the classical chart, not a new parametrization of the arrangements. Orders at \(L\) are \(2,2,4,4\), and pencil-preserving weights \(0,0,-1,1\).
+Indeed before the Plücker relation, the weight-zero monomials in the four nonzero-weight variables are generated by \(U,V,J_-,J_+\): pair off opposite weight-one or weight-three variables, then the remaining balanced monomials are powers of one of the mixed quartic generators. The sole binomial relation follows from the resulting normal form. Adjoin the two weight-zero variables and impose the invariant Plücker relation (the split torus weight decomposition is exact). This is an invariant homogeneous coordinate ring, not an assertion that its Proj is the Chow quotient for an arbitrary boundary linearization.
 
-The existing [Bézout determinant](../equations/chow_bundle_maps.md#the-explicit-quartic-bézout-representation) can be written exactly in these expressions. For one component, normalize by its value \(v_i^4\) at \(L\), and put \(h=q_i U,\ k=q_i V\). Substitution of the scaled dual minors and \(p_{12}=U-V\) in the determinant gives
+For a single factor \([w:u:v]\), use the homogeneous parametrization \([w s^4:w s^3t:u st^3:v t^4]\) on the translated smooth-quartic interior \(wuv\ne0\). The [existing Bézout determinant](../equations/chow_bundle_maps.md#the-explicit-quartic-bézout-representation) is obtained by substituting \(p_{ij}\mapsto d_id_jp_{ij}\), \(d=(w,w,u,v)\). Its common scalar factor \(w^3v\) can be removed on this open; the resulting homogeneous representative is
 \[
- \widehat R_{C_i}=(1-k)^3-h(1-k)(1+2k)-kh^2
-       -v_i^{-1}J_- -(u_i^4/v_i^3)J_+.
+\boxed{\begin{aligned}
+ {\cal R}_{[w:u:v]}={}&wv^3 A^4
+ -wuv^2 A^2(U+3V)\\
+ &+wu^2v\,V(3V-U)-wu^3 VB^2\\
+ &-w^2v^2J_- -u^4J_+ .
+\end{aligned}}
 \]
-For clarity the determinant after dividing the matrix by \(v_i\) has rows \((a,0,b,1),(0,b,c,d),(b,c,d,0),(1,d,0,e)\) with \(a=p_{01}/v_i,\ b=q_i p_{02},\ c=1+h-k,\ d=p_{13},\ e=u_i p_{23}\), so \(bd=h,ae=k\). Its expansion gives the displayed expression. The full normalized form is the product of these factors, including repeated occurrences. Restricting to \(V=J_\pm=0\) recovers \(H_Z(1,U)\); restricting to \(U=J_\pm=0\) recovers \(H_Z(1,V)^3\). The first jet is zero and the quadratic term is \(-M_1(U+3V)\), as in the established complementary restriction result. The first coefficients sensitive to positions within the quadrics occur at order four (coefficients of \(J_\pm\) are \(-\sum n_i/v_i\) and \(-\sum n_i u_i^4/v_i^3\)). Their product per component is \(q_i^4\) before signs. Thus the separation of spectral and relative-position information is visible directly in the classical Chow jet, not merely in its plane projection. These coefficient identities are direct expansions of the reviewed determinant, not new CI constraints; independent review of the rewritten expansion remains outstanding.
+Every term has ordinary Plücker degree four and degree four in \(w,u,v\). For direct verification, the determinant of
+\[
+ \begin{pmatrix}
+ a&0&b&P\\
+ 0&b&c&d\\
+ b&c&d&0\\
+ P&d&0&e
+ \end{pmatrix}
+\]
+is \((P^2-ae)c^2+ae\,bd+(bd)^2-bd P^2-2bc dP-ad^3-b^3e\). Substitute \(a=w^2p_{01},b=wup_{02},c=wvA+w u B,d=wvp_{13},P=wvA,e=uvp_{23}\) and use \(AB=U-V\), then cancel \(w^3v\). This calculation replaces the previously displayed affine determinant expansion; no Plücker coordinate has been inverted. The cancellation is of a coefficient in the parameter representatives, not a variable on the Grassmannian. The formula is a polynomial extension in the homogeneous parameters, but a boundary point at which it is zero or represents a different cycle must not be identified with a smooth quartic or with a point of the normalized orbit Chow surface without further analysis.
+
+For ordered occurrences, the full classical Chow form is represented by
+\[
+ {\cal R}_Z=\prod_i {\cal R}_{[w_i:u_i:v_i]}.
+\]
+It has degree \(4m\) in the Plücker coordinates and multidegree \((4,\ldots,4)\) in the marked parameter representatives. Put
+\[
+ {\cal H}_Z(A,B)=\prod_i(v_iA-u_iB)=\sum_{j=0}^m h_j A^{m-j}B^j.
+\]
+This is the homogeneous spectral form, of degree \(m\) in \(A,B\) and multidegree \((1,\ldots,1)\) in the spectral representatives. In particular
+\[
+ h_0=\prod_i v_i,\qquad h_1=-\sum_i u_i\prod_{k\ne i}v_k.
+\]
+Thus the moment condition on the translated interior is the homogeneous equation \(h_1=0\); the scalar \(M_1=-h_1/h_0\) is only its usual affine expression. All binary restrictions in the same convention, with their coefficient scalars retained, are
+\[
+ \left.{\cal R}_Z\right|_{\Sigma_{01|23}}
+ =\left(\prod_i w_iv_i^2\right) A^{3m}{\cal H}_Z(A,B),
+ \qquad
+ \left.{\cal R}_Z\right|_{\Sigma_{02|13}}
+ =\left(\prod_i w_i\right) A^m{\cal H}_Z(A,-B)^3 .
+\]
+Here on the first Segre surface \(V=J_\pm=0\), \(U=AB\), while on the second \(U=J_\pm=0\), \(V=-AB\). The signs use the fixed dual Plücker convention. The residual-plane restriction with \(p=(-X,-Y,-W,Y,W,0)\) is exactly
+\[
+ {\cal R}_Z(-X,-Y,-W,Y,W,0)
+ =\left(\prod_i w_iv_i^2\right)W^{3m}{\cal C}_Z(X,Y,W).
+\]
+Thus the homogeneous factor form, special-line restrictions and residual-plane polynomial agree with one another without choosing affine coordinates.
+
+The special disjoint line corresponds to the point \([A:B:p_{01}:p_{02}:p_{13}:p_{23}]=[1:0:0:0:0:0]\) of the Grassmannian; denote its ideal sheaf by \(\mathfrak m_L\). Here \(A\) is nonvanishing, \(U,V,B\) vanish to order at least two (the latter by \(AB=U-V\)), and \(J_\pm\) vanish to order at least four. The earlier [projection-resultant computation](../../investigations/trace-residue-projection-geometry/projection_resultants.md#common-center-lvzw) therefore has the following homogeneous form as an identity of sections modulo \(\mathfrak m_L^4\mathcal O(4m)\):
+\[
+ {\cal R}_Z\equiv
+ \left(\prod_i w_iv_i^2\right)
+ \left[h_0 A^{4m}+h_1 A^{4m-2}(U+3V)\right].
+\]
+There are no terms of orders one or three. This expresses the second-order Chow jet using the homogeneous spectral coefficient, without a choice of local affine variables. The first terms sensitive to the relative positions within the quadrics are the fourth-order terms involving \(J_\pm\). In a single factor their homogeneous coefficients are \(-w^2v^2\) and \(-u^4\); relative to the leading coefficient \(wv^3\) their product is \((u/v)^4\) on the interior. This recovers the former normalized coefficient relation, but the homogeneous expression is primary.
+
+Under simultaneous pencil-preserving transformation of the marked representatives \([w_i:u_i:v_i]\mapsto[\lambda^{-1}w_i:u_i:v_i]\), the displayed single-factor polynomial is multiplied by \(\lambda^{-1}\) and its Plücker arguments \(J_-,J_+\) are replaced by \(\lambda^{-1}J_-,\lambda J_+\), respectively. The common scalar does not change the Chow form as a projective section. The homogeneous spectral polynomial is unchanged in these representatives. The second common action rescales the spectral pencil and acts by the corresponding weights on \(h_j\); retain both quotient symmetries without selecting a reference factor globally. The original one-sided grading on the dual plane is the restriction to \(p_{23}=0\), while the full homogeneous Grassmannian ring retains both opposite weight directions. These identities are reformulations of the reviewed determinant and ruling computations, not new CI constraints. The homogeneous expansion still requires independent review.
 
 ## Centroid and completion
 
