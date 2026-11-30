@@ -166,11 +166,13 @@ duality, including residual schemes with shared components; see
 Thus actual critical-degree forms vanishing on the residual are supplied
 by normal motions of the selected quartic inside its canonical quadric.
 
-To construct the desired separator this way, one must still prove that
-the prescribed endpoint class belongs to the restriction image of these
-sections, or of another explicitly constructed source space. Seven
-available sections alone do not prove that membership. This identifies
-a concrete map for further study, with no new universal vanishing claim.
+The [restriction-map computation](normal_motion_endpoint_restriction.md)
+now determines the image of the sum of these section spaces. Its
+collective kernel allows precisely zero-sum residue transfers between
+branches, leaving one aggregate condition. For the prescribed endpoint
+class, image membership is equivalent to \(M_1=0\), and then the
+class itself is zero on the full endpoint scheme. Thus the image has
+been computed; it supplies no additional universal vanishing condition.
 
 Excess Cayley--Bacharach does not currently supply the membership.
 On a used quadric, the residual endpoint support meets the excess curve;
@@ -262,9 +264,10 @@ and also supplies the concrete critical numerator space (G5).
 The tangent identities and exact restrictions on the used quadrics do
 not by themselves complete the argument. Universal gluing remains open.
 
-The next substantive geometric comparison is the restriction map from
-these actual residual/normal-motion sections to the full endpoint
-classes. The question is whether the entire-cycle normal compatibility
-forces the desired class into that image, potentially without forcing
-an eigen-equation or vanishing of all residual speciality. This is a
-bounded necessary-direction question about constructing one section.
+The [completed restriction comparison](normal_motion_endpoint_restriction.md#the-exact-remaining-obligation-on-the-two-global-equations)
+requires no eigen-equation or residual-speciality vanishing. It shows
+that the desired class is already an endpoint socle class with coefficient
+\(2M_1/ab\). To prove universal gluing, a further actual-source argument
+must kill that coefficient, equivalently prove
+\(M_{03}\in(F,G,zw)\). There is no remaining independent problem of
+constructing a nonzero normal-motion lift of this particular class.

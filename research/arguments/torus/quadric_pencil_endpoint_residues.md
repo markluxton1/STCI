@@ -278,6 +278,15 @@ separator \(N=M_{03}|_{w=0}\). It also identifies critical numerators
 with quadric-normal motions by linkage and tests the extension to
 arbitrary repeated cycles. Universal existence is still open.
 
+The [completed normal-motion restriction calculation](normal_motion_endpoint_restriction.md)
+sharpens the target: for an actual entire translated CI,
+\(M_{03}|_{Z_0}=(2M_1/ab)J_0\) in the full endpoint socle.
+The sum of the linkage normal-motion sections lifts the prescribed
+one-endpoint class exactly when \(M_1=0\); then \(M_{03}|_Z=0\)
+and the zero section already suffices. This reconstructs the earlier
+centered-differential statement and computes the collective restriction
+kernel, without a symmetry or residual-cohomology assumption.
+
 ### Outcome and next mathematical issue
 
 The calculation tests an actual-source mechanism, including the
@@ -313,9 +322,9 @@ together with the critical-degree gluing interpretation (9)--(10).
 The synthesis compared this response with the existing logarithmic
 graph account, ordinary norm, marked modulus, disjoint-line residue,
 and symplectic pullback. It yields the exact endpoint-separation
-interpretation but no additional universal vanishing. The next
-substantive step would need an argument producing the critical-degree
-separator, or another independently justified one-sided vanishing,
-from the entire quartic support. Repeating global residue sums or
+interpretation but no additional universal vanishing. After the normal-motion
+comparison, the remaining step is to force the distinguished socle
+coefficient to vanish, equivalently \(M_{03}\in(F,G,zw)\), from the
+actual entire-cycle equations. Repeating global residue sums or
 intersection-length calculations would not resolve that step. The
 scope of the established UM1 classes is unchanged.

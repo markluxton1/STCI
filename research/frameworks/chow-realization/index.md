@@ -142,7 +142,14 @@ eigen-equation has zero first normal row, and
 geometry also supplies critical numerator spaces via linkage. Exact
 restrictions on every used quadric still require the whole cycle's normal
 compatibility; a checked containing-pair control isolates that issue.
-Universal gluing remains open, with no expansion of proved UM1 coverage.
+The [normal-motion restriction map](../../arguments/torus/normal_motion_endpoint_restriction.md)
+is now computed without those sufficient hypotheses: its collective
+kernel removes exactly the zero-sum branch residues. For the prescribed
+endpoint class, membership is equivalent to \(M_1=0\), and the class
+is then already zero. The remaining source obligation is
+\(M_{03}\in(F,G,zw)\); the restriction map is no longer an unresolved
+auxiliary lifting task. Universal gluing remains open, with no expansion
+of proved UM1 coverage.
 
 The reviewed [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
 and [second-layer response theorem](../../arguments/torus/second_layer_source_compatibility.md)

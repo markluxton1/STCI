@@ -235,6 +235,13 @@ because the minors lie in the generic socles.
 
 ### Centered differential and scalar part of the spectrum
 
+The [normal-motion restriction proof](normal_motion_endpoint_restriction.md#the-actual-jacobian-class-is-already-an-endpoint-socle-class)
+independently reconstructs the regularity and full endpoint-socle
+statements below using normalization, actual trace multiplicities and
+Rosenlicht duality. It also computes the collective restriction image.
+This scoped reconstruction does not change the review status of the
+other graph constructions in this file.
+
 Put \(J=D_{12}\), \(q=xy/(zw)\) in the total quotient ring.
 The established spectral--Jacobian identity is \(qJ=2D_{03}\).
 Under finite-flat duality for \(\pi:Z\to\mathbf P^1_{[z:w]}\),
