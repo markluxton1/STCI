@@ -134,6 +134,16 @@ separator; gluing its two plane representatives yields the existing
 first-jet cofactor class. This comparison does not enlarge the proved
 UM1 classes.
 
+The [constructive gluing account](../../arguments/torus/critical_degree_quadric_gluing.md)
+explains what forces the separator in the residual-speciality classes:
+residual cohomology controls the smallest actual source space, an actual
+eigen-equation has zero first normal row, and
+\(M_{03}|_{w=0}\) is the required numerator. The \((1,3)\) normal
+geometry also supplies critical numerator spaces via linkage. Exact
+restrictions on every used quadric still require the whole cycle's normal
+compatibility; a checked containing-pair control isolates that issue.
+Universal gluing remains open, with no expansion of proved UM1 coverage.
+
 The reviewed [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
 and [second-layer response theorem](../../arguments/torus/second_layer_source_compatibility.md)
 distinguish restrictions on prescribed first jets from the image of all

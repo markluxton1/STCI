@@ -271,6 +271,13 @@ by separating the endpoint classes on the two planes of the singular
 quadric. Its residue is \(2M_1\). The geometric gluing gives an
 explicit comparison with that class; it does not prove the class zero.
 
+The [constructive gluing follow-up](critical_degree_quadric_gluing.md)
+shows how the accepted residual-speciality hypotheses force an actual
+eigen-equation, annihilate one first-normal row, and supply the explicit
+separator \(N=M_{03}|_{w=0}\). It also identifies critical numerators
+with quadric-normal motions by linkage and tests the extension to
+arbitrary repeated cycles. Universal existence is still open.
+
 ### Outcome and next mathematical issue
 
 The calculation tests an actual-source mechanism, including the
