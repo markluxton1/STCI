@@ -81,7 +81,7 @@ Arbitrary CI schemes supported on translates need not be invariant, although the
 
 ## Turn 4
 
-**User:** Yes. We don't care if the limit is a CI. We just want M_1 to vanish for a CI but we expect M_1 = 0 on a much larger locus 
+**User:** Yes. We don't care if the limit is a CI. We just want M_1 to vanish for a CI but we expect M_1 = 0 on a much larger locus
 
 **Assistant:** Distinguish CI locus from trace-zero locus. The map
 \[

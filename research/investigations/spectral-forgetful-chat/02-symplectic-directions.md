@@ -32,7 +32,7 @@ Quartet spectra impose \(p_{r,s}=\operatorname{tr}(\mathsf X^r\mathsf Y^s)=0\) u
 
 ## Turn 7
 
-**User:** Let's start that exploration 
+**User:** Let's start that exploration
 
 **Assistant:** The group \(\Gamma=\mu_4\subset\operatorname{SL}_2\) acts by \((x,y)\mapsto(\zeta x,\zeta^{-1}y)\). All generic reduced fibers are sums of orbits. The invariant ring is \(k[X,Y,Z]/(XY-Z^4)\), where \(X=x^4,Y=y^4,Z=xy\), the \(A_3\) Kleinian singularity. The quotient point for a translate is
 \[

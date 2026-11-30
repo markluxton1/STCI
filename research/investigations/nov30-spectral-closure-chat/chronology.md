@@ -62,9 +62,9 @@ Dictionary: M1=0 centering, class psi_infty, forget origin universal curve, exce
 
 ## Turn 5
 
-**User:** Let's first determine all the forgetful maps, inducing the cases where we forget the special sections of 0 and infinity to see if there's a more symmetric construction that allows us to treat them all the same or if there's a fundamental difference. 
+**User:** Let's first determine all the forgetful maps, inducing the cases where we forget the special sections of 0 and infinity to see if there's a more symmetric construction that allows us to treat them all the same or if there's a fundamental difference.
 
-I would imagine there is a fundamental difference because those two sections represent where the curves in our arrangement never move. 
+I would imagine there is a fundamental difference because those two sections represent where the curves in our arrangement never move.
 
 So maybe we should see how they differ and if \bar(M_{0,m+2}) is the right space or if the two endpoints mean we have to treat two of the marked points differently than the others
 
