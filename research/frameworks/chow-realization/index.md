@@ -135,6 +135,8 @@ boundary](../../arguments/torus/universal_first_moment_proof_boundary.md)
 and the [cross-framework
 comparison](../../arguments/torus/universal_first_moment_corpus_review.md).
 
+The [quartet spectral and directional filtration account](../../arguments/torus/chow_spectral_directional_filtration.md) (provisional) connects the finite multiplication algebra and symplectic pairing with the middle exceptional curve of the (A_3) quotient. It records why the CI Hilbert function alone does not force vanishing, why an actual torus limit can lose base flatness, and how simultaneous directional powers constrain the central binary ideal for sole support. Its next question concerns the entire saturated nilpotent filtration and its marked multiplication on the blown-up projection base, not further scalar Loewy bounds.
+
 For an already given Chow-matched proper CI in characteristic zero, the
 [endpoint different](../../arguments/torus/chow_endpoint_different.md)
 reads the number of distinct supports from finite jets of the actual
