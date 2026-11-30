@@ -23,7 +23,7 @@ smooth rational quartic
 The question concerns actual proper homogeneous two-surface intersections
 whose **entire fundamental cycle** is a positive integral sum of these
 translates, with degree exhausted. It allows multiple and nonreduced
-translated components but no other curve components. Use the homogeneous Chow form as the primary cycle coordinates; the torus chart above is auxiliary.
+translated components but no other curve components. Use the homogeneous Chow form as the cycle coordinates. The parametrization above identifies the component family; retain the induced torus action on Chow forms, not a parallel transverse-coordinate model.
 
 ## Question
 
