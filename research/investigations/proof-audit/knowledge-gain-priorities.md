@@ -560,16 +560,25 @@ that either is close to settling STCI. The renewed synthesis has changed the
 
 ### The current Chow question
 
-The user-selected direction now emphasizes understanding \(M_1\), residue,
-\(H_Z\) and the second transverse coordinate, without presuming a quick
-STCI consequence. The [residue/cycle account](../../arguments/torus/residue_cycle_and_scheme.md)
+The user-selected direction asks what **two actual global homogeneous
+equations** with full translated support force on \(M_1\) and their
+residues, without presuming a quick STCI consequence. \(H_Z\) and the
+second transverse construction should supply simultaneous conditions on
+those same equations. Residue-to-spectrum reconstruction and fixed-cycle
+deformations are supporting controls, not the selected question.
+The [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
+does restrict prescribed monomial-center first jets. The
+[second-layer theorem](../../arguments/torus/second_layer_source_compatibility.md)
+now sets its exact limit: for every regular center in degrees at least five,
+suitable actual containing pairs realize arbitrary source residue with all
+five specified linear/quadratic trace values and the equivalent leading
+Jacobian class. This includes \(\Theta=ab/2\); in degrees at least six
+the same values occur on reduced residual intersections of normal integral
+carriers. Full translated support remains essential to \(\Theta=2M_1\).
+The [residue/cycle account](../../arguments/torus/residue_cycle_and_scheme.md)
 and [mixed tower](../../arguments/torus/residue_moments_and_joint_spectrum.md)
-separate three information losses: coordinate marginals forget pairing;
-the full trace-derived spectrum forgets generic nilpotent shape; a perfect
-bilinear form without multiplication forgets the algebra. These are supported
-by actual quartic and flat degree-eight source controls, plus a local
-constant-pairing model. They refine the objects to study, without adding UM1
-vanishing coverage or changing the global ranking. The
+are supporting controls rather than an alternative answer to the selected
+equations-to-residue question. The
 [current synthesis](../../arguments/torus/universal_first_moment_corpus_review.md)
 now makes the source issue more concrete. One sign-eigen carrier already
 forces vanishing, even for entirely thick generic intersections. But actual
@@ -577,7 +586,7 @@ sign-breaking repeated CIs can be made from the exceptional quartic pair by
 \((F^2+HG,G^2)\). Breaking symmetry alone is therefore easy and cannot be
 the next target.
 
-The **actual conjugate-pair presentation** now gives a concrete interface. For \(J=(F,G)\), retain \(J\), \(\tau J\), both Koszul
+An independent **actual conjugate-pair presentation** gives another interface. For \(J=(F,G)\), retain \(J\), \(\tau J\), both Koszul
 presentations, \(K=J+\tau J\), and the section-hull algebra
 \[
  (S/J)\times_{(S/K)/H^0_{\rm irr}(S/K)}(S/\tau J).
@@ -625,7 +634,21 @@ retained. A proof about one of these maps does not identify all defects.
 
 ### Concrete alternatives within and beyond Chow
 
-- **Residue and multiplication fibers.** On the explicit fixed-cycle
+- **Next same-source compatibility.** In type \((6,6)\), fix
+  \(\Theta=18\), center \((x^6,y^6)\), and two-jets satisfying the
+  established low trace conditions. Determine whether the full
+  translated-cycle Jacobian membership lifts through its next class
+  \([\Delta]_3\in A_9\otimes k[x_0,x_3]_3\), together with the cubic
+  trace vanishings. Degree-six corrections through \(I_C\) can prescribe
+  third jets by the existing \(N=4\) center-jet theorem; this does not
+  guarantee the coupled membership. Compute the actual response and cokernel,
+  allowing changes of source presentation. Stop or redirect if the next class
+  is freely repairable. The first nonautomatic \(Q^9\) class is at order
+  eight. This bounded source question is selected for understanding the next
+  compatibility, without asserting a strict payoff ranking over the whole
+  elliptic support test or a neglected endpoint-pure-hull alternative.
+
+- **Supporting residue and multiplication fibers.** On the explicit fixed-cycle
   \((8,8)\) family, compare the full ambient-marked residue functional and
   multiplication as the generic local algebra changes, keeping its central
   binary CI and all joint spectral moments fixed. The local model already

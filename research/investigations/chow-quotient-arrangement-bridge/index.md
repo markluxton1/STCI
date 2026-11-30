@@ -36,10 +36,14 @@ from endpoint data and the same two global equations?
 
 ### Current first-moment probe
 
-The current investigation studies \(M_1\), its residue interpretation,
-the spectral polynomial \(H_Z\), and the paired transverse spectrum.
-Understanding these objects and their loss of scheme information is an
-objective in its own right; a quick STCI obstruction is not presumed.
+The current investigation asks what **two actual global homogeneous
+equations**, together with their entire translated-support condition,
+force on \(M_1\) and their residues. The direction is from the source
+equations to restrictions on residue, not from residue data to reconstruction
+of the cycle or scheme. The spectral polynomial \(H_Z\) and a second
+transverse construction matter as simultaneous identities in the **same**
+two-generated ideal. Understanding their compatibility is an objective in
+its own right; a quick STCI obstruction is not presumed.
 The unresolved UM1 question remains: why should the spectral
 polynomial \(H_\sigma(T,1)=\prod_i(T-u_i/v_i)^{n_i}\) be depressed in
 the distinguished quadric-pencil coordinate for every actual complete
@@ -70,6 +74,28 @@ The central interface is whether those objects encode compatible data for
 the same proper equation pair.
 
 ## Findings
+
+- The [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
+  gives explicit necessary quadratic relations on the actual first equation
+  layers at a monomial binary center. The first possible normal class of the
+  full translated-cycle Jacobian identity is independent of every higher
+  correction. With a single matched first-layer overlap and the specified
+  channels zero, it forces \(\Theta=M_1=0\). Two overlaps already permit
+  nonzero residue on actual global containing pairs passing that leading
+  gate; their residual support lies outside the translated family.
+- The [second-layer source theorem](../../arguments/torus/second_layer_source_compatibility.md)
+  identifies the quadratic-trace response with the central ideal's
+  \(\mathfrak{sl}_2\) action. It has rank two at power CIs in independent
+  linear coordinates and rank three otherwise; the scalar \(xy\)-response
+  vanishes only for powers of the fixed ambient coordinates. For every
+  regular center and \(a,b\ge5\), suitable actual containing equations
+  can realize arbitrary \(\Theta\) while satisfying all five stated
+  linear/quadratic trace values and the equivalent leading Jacobian class.
+  This includes the sole-support target \(\Theta=ab/2\). For
+  \(a,b\ge6\), reduced residual intersections with normal integral carriers
+  can retain the same data. The entire translated support and full memberships
+  are not imposed, so this is a limitation of those necessary tests, not a
+  nonzero-moment realization or an unrestricted obstruction.
 
 - The [cycle/scheme residue comparison](../../arguments/torus/residue_cycle_and_scheme.md)
   answers the reduced-cycle question: an actual CI with every component
@@ -181,6 +207,18 @@ the same proper equation pair.
 ## Remaining questions and bounded tests
 
 The following are **proposed tests**, not a priority ranking:
+
+- Beyond the settled linear/quadratic trace regime, retain the **same**
+  two homogeneous equations in the full spectral and Jacobian memberships.
+  A bounded candidate is type \((6,6)\), center \((x^6,y^6)\),
+  \(\Theta=18\), with two-jets satisfying the new conditions. Determine
+  the next class \([\Delta]_3\in A_9\otimes k[x_0,x_3]_3\) and its
+  response to third-layer corrections through \(I_C\), jointly with the
+  cubic trace vanishings. Stop after deciding whether it adds an
+  unrepairable source condition or remains flexible. The power \(Q^9\)
+  first becomes nonautomatic at normal order eight; its order-two truncation
+  supplies no new test. This probe does not inherit a higher expected-payoff
+  ranking than the independent carrier or elliptic questions.
 
 - Retain the actual pair and its sign transform, both Koszul presentations,
   their sum and intersection, and the

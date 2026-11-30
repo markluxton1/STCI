@@ -145,6 +145,24 @@ memberships of degrees \(a+b\) and \(a+b+1\). It globalizes the classical
 Artinian Jacobian-socle mechanism and supplies a compact exact source
 incidence, without forcing nonvanishing.
 
+The [first-jet source condition](arguments/torus/first_jet_source_compatibility.md)
+works in the equations-to-residue direction: at a monomial binary center,
+the leading translated-cycle Jacobian identity imposes explicit quadratic
+first-layer constraints that higher corrections cannot repair. Its
+single-overlap sector forces zero moment; a two-overlap global source control
+shows why the leading condition does not force vanishing in general.
+The [second-layer response](arguments/torus/second_layer_source_compatibility.md)
+has rank equal to three minus the central ideal's \(\mathfrak{sl}_2\)
+stabilizer dimension: rank two at powers of independent linear forms,
+rank three otherwise. Uniformly over every regular binary center in degrees
+at least five, suitable actual containing equations realize arbitrary source
+residue while meeting the five linear/quadratic trace values and the
+equivalent leading Jacobian class. In degrees at least six their whole
+intersection can be reduced with residual curves; both carriers can be normal
+and integral, smooth along all of \(C\), and generically transverse there.
+This closes that low-test vanishing attempt, not the full translated-source
+incidence; \(\Theta=2M_1\) still requires the latter hypothesis.
+
 The [full residue criterion](arguments/torus/sole_support_first_jet_gate.md#full-exact-stci-jet-criterion-ideal-powers-and-the-perfect-residue-pairing)
 is a finite exact sole-support system in each bidegree. Explicit actual pairs
 with residual curves pass its two leading tests. The full

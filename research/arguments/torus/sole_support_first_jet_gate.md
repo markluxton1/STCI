@@ -132,11 +132,21 @@ generic length **one** along \(C\).
 Its total degree is \(ab\), and hence the residual
 cycle has degree \(ab-4>0\).
 For a sextic pair \(a=b=6\), take \(\lambda=1,\mu=18\):
-the pair satisfies the full first-jet STCI requirement
+the pair satisfies the displayed first-jet restriction on \(L\)
 \(\Omega=18\), but has residual degree \(32\).
 Therefore **first-jet compatibility with the
 sole-support Poisson identity does not certify
 sole support, at any degrees \(a,b\ge4\)**.
+
+The [monomial-center source compatibility theorem](first_jet_source_compatibility.md)
+now identifies a stronger failure of this particular control. Its single
+matched first-jet product gives \(\Theta=\lambda\mu\) and
+\(\operatorname{Tr}(xy)=3\lambda\mu x_0x_3\), whereas the whole
+translated-cycle Jacobian relation requires \(2\lambda\mu x_0x_3\).
+Every nonzero-residue member therefore fails the first possible normal
+class of that relation, regardless of all higher corrections. The control
+still proves the stated insufficiency of the Poisson congruence restricted
+to \(L\); it does not pass the stronger leading compatibility condition.
 
 ## Why the spectral power cannot detect lower orders in higher degree
 
@@ -547,9 +557,27 @@ The first normal coefficients are exactly
  \boxed{\Omega(v_0,v_3)=8,\qquad
         \mathcal R_{F,G}(Q^4)=0.}
 \]
-These are **both** of the necessary low-order
+These are **both displayed** necessary low-order
 STCI conditions, with no formal or source-lifting
 assumption: the equations themselves are global.
+
+They do not pass every first-jet consequence of whole translated support.
+The [source compatibility formula](first_jet_source_compatibility.md) gives
+\(\operatorname{Tr}(xy)=-8x_0x_3\), while
+\(2x_0x_3\Theta=16x_0x_3\). Thus the first possible normal class of
+\(xyM_{12}-2x_0x_3M_{03}\) is
+\(-24x_0x_3[x^3y^3]\). This calibrates the stronger source condition
+without changing the two partial tests the control was constructed to pass.
+
+For the broader limitation, the
+[uniform second-layer theorem](second_layer_source_compatibility.md)
+constructs actual containing pairs at every regular binary center in
+degrees at least five with \(\Theta=ab/2\), zero linear/square traces,
+\(\operatorname{Tr}(xy)=abx_0x_3\), and the leading general
+translated-cycle Jacobian class zero. Its sextic control has these values
+and residual degree 32 outside the translated family. It does not claim
+the higher spectral-power residue vanishes, or the full sole-support
+Poisson membership holds.
 
 Nevertheless \(Y_{\rm red}\ne C\).
 Indeed, on the dense torus

@@ -73,6 +73,13 @@ Both endpoint descent and generation
 by **two actual homogeneous equations**
 remain essential. The all-degree
 universal \(M_1=0\) theorem is not proved.
+The [equation-source response theorem](../../arguments/torus/second_layer_source_compatibility.md)
+shows that all the specified linear/quadratic trace conditions, including
+the leading translated-cycle Jacobian class, admit arbitrary source residue
+at every regular binary center in degrees at least five. This neither
+realizes arbitrary \(M_1\) on translated cycles nor supplies the moving
+quotient's full norm and descent. Further source restrictions must retain
+more than those tests of the same equations.
 
 The [residue moment dictionary](../../arguments/torus/residue_moments_and_joint_spectrum.md)
 recovers the full paired cycle from a finite shifted residue tower, resolving

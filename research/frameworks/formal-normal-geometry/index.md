@@ -51,6 +51,24 @@ residue duality with the actual multiplication remains a different object.
 
 ## Simultaneous realization and compatibility problems
 
+For the reverse implication from the same actual equations to residue
+restrictions, the [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
+computes the leading class of the translated-cycle Jacobian identity at a
+monomial binary center. Its constraints survive arbitrary higher corrections;
+they force vanishing in the single-overlap sector, but not for general first
+layers. This is a specific source restriction, not normalization of every
+binary central CI or a complete support criterion.
+The [second-layer classification](../../arguments/torus/second_layer_source_compatibility.md)
+identifies the missing response with the central ideal's
+\(\mathfrak{sl}_2\) stabilizer. The particular \(xy\)-response vanishes
+only for ambient-axis pure powers; all quadratic responses have rank two
+for powers in arbitrary independent linear coordinates and rank three
+otherwise. Nonetheless, for every regular center and \(a,b\ge5\),
+suitable first and second layers realize arbitrary \(\Theta\), zero
+linear/square traces and the required mixed trace, on actual equations
+through \(C\). This does not allow repairing every prescribed exceptional
+first jet or identify the full source-incidence image as unrestricted.
+
 For any homogeneous form nonzero on a characteristic-zero CI supported on
 the fixed quartic, its degree gives a lower bound on the generic length of
 its multiplication image. The proof maps the last conormal layer of the

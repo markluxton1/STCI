@@ -559,3 +559,22 @@ translated cycle, and ask whether that image is isotropic under
 \(\Omega\ne0\) and conditions (5) would disprove universal
 moment vanishing. The counterexample in section 5 satisfies
 properness and containment but not (5).
+
+For the fixed monomial center \((f_0,g_0)=(x^a,y^b)\), the
+[first-jet source compatibility theorem](first_jet_source_compatibility.md)
+computes the first possible normal class of the second membership in (5).
+It gives explicit quadratic conditions on \(p,q,r,s\), independent of
+every higher equation layer. A single matched contribution with \(q=r=0\)
+forces \(M_1=0\); two matched contributions already allow nonzero residue
+on actual global containing pairs satisfying that leading condition.
+The full memberships for the same equations remain essential, and this
+calculation does not normalize arbitrary binary centers to monomials.
+The [second-layer source theorem](second_layer_source_compatibility.md)
+then proves that for every regular binary center and \(a,b\ge5\),
+suitable actual homogeneous equations through \(C\) realize arbitrary
+\(\Theta\) with zero linear/square traces and
+\(\operatorname{Tr}(xy)=2x_0x_3\Theta\). The last equality is exactly
+the first possible normal class of (3), not full membership.
+In particular even the value \(\Theta=ab/2\) is compatible with these
+tests at every center. Isotropy on the full incidence (5) remains open;
+it cannot follow from this finite set of necessary conditions alone.

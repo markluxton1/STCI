@@ -317,6 +317,25 @@ so the norm exclusion does not dispose of this constructive family.
 
 ## V. Bounded source questions and geometric alternatives
 
+The selected direction is from **two actual homogeneous equations** to
+restrictions on their residue. The
+[monomial-center source gate](first_jet_source_compatibility.md) gives
+quadratic first-jet conditions unaffected by higher layers. The
+[second-layer response](second_layer_source_compatibility.md) identifies
+their rigidity with the central ideal's linear symmetries: the quadratic
+response has rank two at powers of independent linear forms and rank three
+elsewhere, whereas the distinguished \(xy\)-response vanishes only for
+ambient-axis powers. For every regular center and \(a,b\ge5\), compatible
+choices of first and second layers yield actual global containing equations
+with arbitrary \(\Theta\), all five specified linear/quadratic trace values,
+and the equivalent leading Jacobian class. Choosing \(\Theta=ab/2\)
+does not change that conclusion. For \(a,b\ge6\), the reviewed affine-coset
+Bertini argument gives reduced complete intersections with residual curves
+and normal integral carriers, smooth along \(C\). Full translated support
+is not imposed; at nonzero \(\Theta\), these reduced controls cannot have it.
+They do not have the generic multiplicity required for sole support. They delimit
+this finite set of source tests; they do not realize arbitrary \(M_1\).
+
 The [residue/cycle comparison](residue_cycle_and_scheme.md) and
 [joint residue tower](residue_moments_and_joint_spectrum.md) sharpen which
 information a source test retains. The reduced whole-cycle case forces zero
@@ -384,16 +403,17 @@ comparison depended on them. Independent proof review covered consequential
 new deductions; it did not recertify every inherited proof. Fresh broad
 review challenged the combined account in addition to domain follow-up.
 
-The residue continuation additionally received all six independent review
-perspectives. Its final conceptual pass propagated the marginal/joint-cycle/
-marked-algebra distinctions through the affected three Frameworks and compared
-the other six without changing their established gaps. Correctness review
-covered the later collision, flat-family and weighted-radical deductions;
-the support calculation was replayed. A further synthesis pass yielded no
-additional material consequence or research-priority change. The two focused
-proof owners remain independently retrievable, with executable support linked
-separately. Further work on their source fibers and endpoint gluing is new
-research, not an unfinished step in proving the present statements.
+The equations-to-residue continuation received all six independent review
+perspectives. Correctness and geometry reviews reconstructed the source
+gate, exact response/stabilizer classification and uniform compatibility
+theorem; the geometric residual strengthening reuses the reviewed affine-coset
+proof at its actual broader scope. The focused proof owners link independent
+exact normal-form computations. The final conceptual pass compared all nine
+Frameworks and their affected unchanged consumers. It found no additional
+material implication after propagating the source-response boundary and
+retaining the independent carrier, arithmetic, root, residual and ancestor
+gaps. The next Jacobian class beyond the repaired two-jet regime is a new
+bounded research question, not an unfinished consequence of these proofs.
 
 The last full downward/upward pass changed no justified generality,
 organizing object, interpretation, remaining gap or comparison of actual

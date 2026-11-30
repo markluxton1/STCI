@@ -64,6 +64,16 @@ scheme, see the [cycle/scheme account](arguments/torus/residue_cycle_and_scheme.
 The [mixed residue tower](arguments/torus/residue_moments_and_joint_spectrum.md)
 connects \(M_1\), \(H_Z\), spectral collisions and the paired transverse
 cycle, with explicit actual-CI controls for information lost by marginals.
+For the converse research direction—what the same two equations force on
+their residues—see the [first-jet source compatibility conditions](arguments/torus/first_jet_source_compatibility.md).
+They impose a higher-layer-independent gate at a monomial binary center,
+with an explicit vanishing sector and a global control delimiting it.
+The [second-layer response theorem](arguments/torus/second_layer_source_compatibility.md)
+classifies that rigidity by the central ideal's linear symmetries. For every
+regular center in degrees at least five, suitable actual containing pairs
+can satisfy all the specified linear/quadratic trace tests with arbitrary
+source residue, including the required sole-support value. Full source
+membership remains the unresolved condition.
 
 For the renewed source picture, use the
 [conjugate-pair section hull](results/sign_symmetrized_source_defect.md),

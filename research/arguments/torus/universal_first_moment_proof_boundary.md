@@ -1,7 +1,8 @@
 # Universal first moment: exact proof boundary across the active branches
 
 **Status:** current mathematical synthesis, including the independently
-reviewed November 23 research-group extensions. Proofs live in their linked
+reviewed November 23 research-group and November 30 source-compatibility
+extensions. Proofs live in their linked
 owners; this summary is not an independent proof audit.
 Characteristic zero throughout. The objective is the **necessary** relation,
 not a classification of all realizable arrangements.
@@ -145,6 +146,23 @@ Thus the actual remaining obstacle is to prove **first-jet
 isotropy** on this full source-incidence locus, not merely to
 calculate the residue. The bridge and pairing are covered by the scoped
 independent reconstruction in their proof owner; universal isotropy remains open.
+
+The [first-jet source gate](first_jet_source_compatibility.md) and
+[second-layer response theorem](second_layer_source_compatibility.md)
+now distinguish this full-incidence question from its low trace tests.
+At an ambient monomial binary center, prescribed first jets satisfy an
+odd-weight quadratic condition that higher layers cannot repair. The
+simultaneous second-layer response is controlled by the central ideal's
+\(\mathfrak{sl}_2\) stabilizer. Nonetheless, for every regular binary
+center in degrees at least five, suitable actual containing equations
+realize arbitrary \(\Theta\) with zero linear and square traces and
+\(\operatorname{Tr}(xy)=2x_0x_3\Theta\), equivalently the leading class
+of the general translated-cycle Jacobian identity. Even fixing
+\(\Theta=ab/2\) leaves those tests compatible; in degrees at least six
+the same data can occur on reduced residual intersections of normal integral
+carriers. This does not impose full Jacobian or spectral membership, or
+the high generic multiplicity of sole support. Isotropy on that full locus
+is still the unknown, rather than a consequence of these finite conditions.
 
 ### Full spectral-power compatibility: the same Serre line at a later order
 

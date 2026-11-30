@@ -48,6 +48,19 @@ with both equations, so this criterion is outside a fixed finite-jet test.
 
 ## Interfaces
 
+The [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
+and [second-layer response](../../arguments/torus/second_layer_source_compatibility.md)
+give an equations-to-residue boundary. Prescribed monomial-center first
+jets can force zero residue independently of every higher correction.
+But for every regular central presentation in degrees at least five,
+suitable first and second jets lift to actual containing equations with
+arbitrary source residue and all five specified linear/quadratic trace
+values. In degrees at least six the same data can occur on reduced complete
+intersections with residual curves and normal integral carriers. Full
+translated-cycle realization and the high-multiplicity sole-support stratum
+are not imposed. The full
+same-source spectral and Jacobian memberships remain essential.
+
 The [residual-linkage source identity](../../results/chow_moment_residual_speciality.md)
 identifies \(h^1(\mathcal O_R(b-4))\) with
 \(\dim(I_{Z_{\rm red}})_a-\dim J_a\): vanishing exhausts the reduced
