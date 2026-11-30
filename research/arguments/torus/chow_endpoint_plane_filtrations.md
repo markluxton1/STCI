@@ -104,3 +104,61 @@ Indeed the Koszul sequence twisted by \((4,0)\) has generator terms \(\mathcal O
 The two monomial blocks have disjoint support, since degree four cannot have at least three in both pairs of variables. Each actual generator belongs to its corresponding block. Thus individual endpoint families genuinely have global ambiguity (dimension twelve modulo the generator pencil), but the two ambiguities intersect trivially modulo the CI ideal. This explains a reason to retain both families rather than attempt to establish individual nonnegative splitting as a universal theorem. It is an example of joint recovery, not a proof of joint recovery for all repeated CIs.
 
 The next geometric comparison should be the two embedded subspaces \(K_{E_0}(a)/(I_Z)_a\) and \(K_{E_\infty}(a)/(I_Z)_a\) of \(S_a/(I_Z)_a\), rather than only their dimensions or splitting types. Their intersection is exactly the remaining joint reconstruction ambiguity. In the control, the disjoint support of their homogeneous monomial blocks explains why it vanishes. Whether an appropriate global filtration or weight argument controls their intersection for arbitrary actual repeated CIs remains open. The identities and example in these sections have been checked directly by linkage and Koszul cohomology; independent review remains outstanding.
+
+
+## 7. Simultaneous blowup: one liaison problem for both endpoints
+
+Let \(X=\operatorname{Bl}_{L_0\sqcup L_\infty}\mathbf P^3\) for \(L_0=\langle e_0,e_1\rangle\), \(L_\infty=\langle e_2,e_3\rangle\), with exceptional divisors \(D_0,D_\infty\) and hyperplane pullback \(H\). The centers are disjoint. The two morphisms to the pencil lines have pullback classes
+\[
+ P=H-D_\infty,\qquad Q=H-D_0.
+\]
+They give the projective line bundle over \(\mathbf P^1\times\mathbf P^1\) of points on the joining lines: in homogeneous bundle notation
+\[
+ (x_0,x_1,x_2,x_3)=(sh,th,Tk,Sk),
+ \quad h\in\mathcal O_X(H-P),\quad k\in\mathcal O_X(H-Q).
+\]
+Here \(h=0\) is \(D_\infty\), \(k=0\) is \(D_0\); they are sections, not global affine coordinates. The coordinates on the pencil factors are \([s:t],[S:T]\). The two blowups together are the common graph of the two coordinate projections. The canonical divisor is \(K_X=-4H+D_0+D_\infty\).
+
+The total-transform intersection \(\Gamma_X=V_X(F,G)\) is a proper CI of divisor classes \(aH,bH\). Indeed outside the two exceptionals it is the original curve; each center meets the reduced support only at its distinguished endpoint, above which the blowup fiber is a projective line, so there is no surface component. Let \(W\) be the strict transform of the actual embedded curve, defined by saturating the total-transform ideal by the two exceptional divisors. Its scheme is pure and locally CM: saturation removes exactly the associated components in those divisors from the pure CI and retains the other primary components. The residual \(E\) linked to \(W\) in \(\Gamma_X\) is likewise locally CM and pure by Peskine--Szpiro linkage. At the generic points of the exceptional lines it agrees with the previous moving endpoint families; by purity their closures are exactly its two disjoint pieces \(E_0,E_\infty\). The strict transform need not be disjoint from either residual exceptional curve. This description keeps their full scheme structures at the special marks. Both \(W\to Z\) and the maps \(W\to R_0,R_\infty\) to the one-center strict transforms are finite, being proper with finite geometric fibers (on each reduced quartic the two projections extend over the endpoints, with unique limit). They are isomorphisms off the corresponding boundary, including the embedded structures. The strict transform is finite flat of rank \(m\) over either pencil, by purity and the degree-one map of each reduced component.
+
+Apply the classical Noether linkage sequence on the smooth threefold \(X\), with the line bundle \(\mathcal O_X(H)\), which need not be ample. See Franco--Kleiman--Lascu, [Gherardelli linkage and complete intersections](https://arxiv.org/abs/math/0003075), Props. 2.1 and 2.3, hypotheses and formula (2.3.1) checked against the paper's accessible HTML text. The sequence is
+\[
+ 0\to\mathcal I_{\Gamma_X}(dH)\to\mathcal I_E(dH)
+ \to\omega_W((d-a-b+4)H-D_0-D_\infty)\to0.
+\]
+For the blowup map, \(\pi_*\mathcal O_X=\mathcal O_{\mathbf P^3}\), \(R^j\pi_*\mathcal O_X=0\) for \(j>0\); this is the standard smooth-center blowup cohomology, here also obtained successively for the two line centers by the projective-line fibers and incidence bundles. Projection formula and the Koszul sequence give \(H^1(\mathcal I_{\Gamma_X}(dH))=0\) and \(H^0(\mathcal I_{\Gamma_X}(dH))=(I_Z)_d\). Consequently the exact **joint recovery** identity is
+\[
+ \dim(K_{E_0}(d)\cap K_{E_\infty}(d))-\dim(I_Z)_d
+ =h^1\!\left(W,\mathcal O_W((a+b-4-d)H+D_0+D_\infty)\right).
+\]
+Here each \(K\) is the space of global homogeneous forms containing the whole endpoint family, as before; pulling to the other blowup does not change that condition since its center is disjoint from the family. Serre duality on the proper CM curve \(W\) yields the identity. In particular for \(d=a\), joint recovery is equivalent to the vanishing of \(H^1(W,\mathcal L)\), where
+\[
+ \mathcal L=\mathcal O_W((b-4)H+D_0+D_\infty)
+ =\mathcal O_W((b-2)H-P-Q).
+\]
+This is the joint counterpart of the one-pencil splitting criterion. It has degree \(4b-10\) on each reduced component: \(H\) has degree four, \(P,Q\) have degree one, and each exceptional restriction has degree three. Positive degree on the normalized branches is not sufficient to establish vanishing for the actual curve, since attachments and nilpotent structure matter. This is an exact reformulation, not a universal recovery assertion.
+
+## 8. The additional endpoint removes a specific cohomology subspace
+
+For instance let \(R\) be the one-center strict transform for \(L_\infty\), so \(R\) is the residual family in Section 5. Write \(f:W\to R\) and \(\mathcal L_\infty=\mathcal O_R((b-4)H+D_\infty)\). The other exceptional divisor restricts to an effective Cartier divisor on \(W\), since no associated component lies in it. The canonical injection
+\[
+ 0\to\mathcal L_\infty\to f_*\mathcal L\to T_0\to0
+\]
+has zero-dimensional cokernel at the other endpoint. For the first inclusion use \(\mathcal O_R\hookrightarrow f_*\mathcal O_W\) (isomorphism on the dense open and purity) and then the Cartier inclusion of \(f^*\mathcal L_\infty\) in \(\mathcal L\). Its cokernel has length \(\ell(f_*\mathcal O_W/\mathcal O_R)+3m\), by the successive quotient sequence, Cartier intersection with the fundamental cycle, and finiteness of \(f\). Since \(f\) is finite, the resulting map gives an exact sequence
+\[
+ H^0(T_0)\xrightarrow{\partial_0} H^1(R,\mathcal L_\infty)
+ \longrightarrow H^1(W,\mathcal L)\to0.
+\]
+Under the linkage/Serre-duality identifications the dual of this last surjection is the natural inclusion of the joint ambiguity into the one-endpoint ambiguity (the comparison follows from finite duality, or directly from the nested residual ideals on the two blowups). Thus the second endpoint removes exactly the image of a connecting map, not just a number of dimensions guessed from Smith factors. The analogous construction holds exchanging endpoints. The unresolved issue is the rank of this connecting map on the actual residual family; neither its cokernel length nor positivity on the reduced branches determines it. These are applications of ordinary finite-modification and Cartier-divisor exact sequences, not a new general liaison theorem.
+
+## 9. The spectral divisor on the common base
+
+On the joining-line base \(\mathbf P^1_{[s:t]}\times\mathbf P^1_{[S:T]}\), each reduced component maps isomorphically to the \((1,1)\) graph
+\[
+ v_i tT-u_i sS=0.
+\]
+The map from the actual \(W\) to this base is finite, since it is so on reduced components. Moreover it factors scheme-theoretically through the weighted spectral divisor
+\[
+ \Delta_Z=V(\mathcal H_Z(tT,sS)).
+\]
+At each generic component the corresponding equation is in the maximal ideal of an Artinian local algebra of length \(n_i\); its \(n_i\)-th power vanishes, and purity globalizes the membership. Different curves with the same spectral mark map to the same graph, and nilpotent directions are not recovered from this equation. In particular \(W\) is not presumed to be that divisor. The joint ambiguity is the first cohomology of the finite pushforward of \(\mathcal L\) on \(\Delta_Z\). This is the common geometric object relating the two endpoint reconstruction problems to the homogeneous spectral polynomial; the remaining work is to understand this sheaf and its gluing, not to infer a relation among \(h_j\) from its support alone. Both simultaneous ambient actions lift to this construction. The two-blowup linkage and connecting-map comparison are pending independent review. No new universal recovery or moment-vanishing result is claimed.
