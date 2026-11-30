@@ -35,7 +35,10 @@ The current conjecture asks whether the distinguished homogeneous coefficient
 \(h_1=[A^{m-1}B]\prod_i(v_iA-u_iB)^{n_i}\) vanishes for every actual
 complete intersection with full translated support in characteristic zero.
 On the translated interior this is \(M_1=-h_1/h_0=0\). The target includes arbitrary
-non-invariant repeated structures. An arbitrary translation of the spectral
+non-invariant repeated structures. This is the necessary implication from
+actual CI to vanishing, not a sufficient criterion for CI realization or a
+classification of all realizable cycles. Describing the entire image or
+smoothing every repeated CI is not required. An arbitrary translation of the spectral
 coordinate, containment of a translate, or a bounded determinant truncation
 does not establish this assertion.
 

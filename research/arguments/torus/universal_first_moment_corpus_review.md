@@ -467,8 +467,11 @@ of character incidence, and source-sensitive limiting sectional discriminants.
 The cyclic section hull, a plane-family completion, stable extension of
 markings and an embedded CI limit retain different data and hypotheses.
 
-The present task comparison favors weighted support-block collision geometry
-of the actual paired-Chow image. Existing residual-speciality coverage already
+The present task comparison favors studying which constraints from the actual
+two-equation source force weighted first-moment vanishing on support-block
+collision strata, using the paired-Chow and forgetful maps. The target is
+the necessary containment \(R_{a,b}\subseteq V(M_1)\), without a converse or
+complete image classification. Existing residual-speciality coverage already
 disposes of distinct spectra and the first two collision excesses in its
 stated large-degree range. The symmetric-power identification supplies the
 cycle base, while the degree-specific spectral images show why balanced
@@ -503,19 +506,21 @@ The synthesis preserves the independent carrier/APic, arithmetic, residual,
 root-lift and ancestor questions. It distinguishes normal filtrations along
 \(C\), nilpotent quotient flags, disjoint-line source jets and toric
 boundary-parameter jets; it does not identify their defect modules.
-Full source support and embedded realization remain the gaps that the
-finite tests and cycle recovery leave open. Provisional plane-family,
-moving-neighborhood and source-parameter comparisons retain the status of
+For UM1, what full translated support of the same actual pair forces on the
+first coefficient remains the gap left by finite tests and cycle recovery.
+Recovering all embedded realizations is a separate question. Provisional
+plane-family, moving-neighborhood and source-parameter comparisons retain the status of
 their owners; stable log-family extension, general collision lifts and claims
 of external novelty remain unproved where stated.
 
 Feeding the combined deductions back through this framework comparison and
 the affected summaries yielded no further supported change to generality,
 implications or current gaps. The task comparison remains within UM1:
-weighted support-block geometry of the actual paired-Chow image is the
-current question, with non-isotrivial source-fiber and full Chow/Hilbert
-collision geometry its strongest alternative. Conductor layers, quotient
-flags and isotrivial block limits remain parked resources. Further progress
+study necessary constraints on weighted support-block images that could
+force \(M_1=0\), with non-isotrivial source-fiber and full Chow/Hilbert
+collision geometry its strongest exploratory alternative. Neither complete
+realization classification nor universal smoothing is required. Conductor
+layers, quotient flags and isotrivial block limits remain parked resources. Further progress
 requires new geometry or realization evidence, not another summary pass;
 UM1 and unrestricted characteristic-zero STCI remain open. The final
 independent current-state review checks this integrated account and the
