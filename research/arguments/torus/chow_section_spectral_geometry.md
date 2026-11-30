@@ -6,7 +6,7 @@
 
 Write \(R_Z=\prod_i R_{C_i}^{n_i}\), \(\sum n_i=m\), a degree-\(4m\) section of \(\mathcal O_{\operatorname{Gr}(2,4)}(4m)\). The homogeneous auxiliary parametrization \(C_i=[w_i s^4:w_i s^3t:u_i st^3:v_i t^4]\), \(w_i u_i v_i\ne0\), identifies the existing family; it is not a separate coordinate model. When comparing with older formulas written with \(w_i=1\), the two coefficients there are \(u_i/w_i,v_i/w_i\).
 
-Choose the skew axes \(L=\langle e_0,e_1\rangle\), \(L'=\langle e_2,e_3\rangle\). Their joining lines form the Segre surface \(\Sigma=L\times L'\) in the Grassmannian; \(\mathcal O(1)|_\Sigma=\mathcal O(1,1)\). For a line joining \([a:b]\) and \([c:d]\), the two plane equations restrict on \(C_i\) to \(s^3(at-bs)\) and \(t^3(cv_it-du_is)\). The binary resultant gives
+Choose the skew axes \(L=\langle e_0,e_1\rangle\), \(L'=\langle e_2,e_3\rangle\). Their joining lines form the Segre surface \(\Sigma=L\times L'\) in the Grassmannian; \(\mathcal O(1)|_\Sigma=\mathcal O(1,1)\). For a line joining \([a:b]\) and \([c:d]\), the two plane equations restrict on \(C_i\) to \(w_i s^3(at-bs)\) and \(t^3(cv_it-du_is)\). The binary resultant gives
 \[
  R_{C_i}|_\Sigma\doteq (bc)^3(bc-q_iad),\qquad q_i=u_i/v_i .
 \]
