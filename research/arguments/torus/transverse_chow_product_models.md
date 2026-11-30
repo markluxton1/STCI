@@ -110,6 +110,27 @@ weights the two opposite graph charts in the ratio \(1:3\).
 That cycle-level identity is automatic. Additional constraints would
 have to use the common equation presentation.
 
+### Relative projectivities and moving joining-line surfaces
+
+**Scope:** elementary geometry of the fixed translated cycle, recovered from the [26 November cross-ratio source note](https://chatgpt.com/space/page_d434441dcb688191999bf266b13c4c11). It does not assert CI realizability.
+
+On \(\Sigma_{02|13}\) use \([a:b]\) on the first axis and \([c:d]\) on the second. Away from endpoints the branch projections are \(b/a=ur^3,\ d/c=vr^3\) with \(q=u/v\). The incidence graph \(bc=qad\) is the projectivity \(\phi_q([a:b])=[a:b/q]\); on \(\Sigma_{01|23}\) the same graph instead has projection degree one. The exact restrictions in the preceding reference retain the endpoint factors and incidence multiplicities: respectively \((bc)^mH_\sigma(bc,ad)^3\) and \((bc)^{3m}H_\sigma(bc,ad)\), up to scalars.
+
+For a common source point off the marks, use the convention
+\[
+ \operatorname{cr}(0,\infty;\phi_i(P),\phi_j(P))=q_j/q_i.
+\]
+This follows by taking the ratio of the two affine target coordinates. It is independent of \(P\), needs the two fixed coordinate marks, and forgets the other spectral coordinate \(\eta\). For \(q_i=q_j\) the ratio is algebraically one but the four marks are not distinct. For two equally weighted components in characteristic zero, \(M_1=0\) means that the marked quadruple is harmonic (ratio \(-1\)); with unequal weights it means \(q_j/q_i=-n_i/n_j\). This is a cycle identity, not an independent proof of moment balance. Ordinary cross ratios of four spectral points can also be read on a target axis since \(q\mapsto (b/a)/q\) is projective. The [marked-configuration account](marked_arrangement_forgetful_geometry.md) explains why these reduced invariants alone do not recover actual homogeneous equations.
+
+There is no general implication of simultaneous simple incidence. On the dense joining surface distinct \(q_i,q_j\) give disjoint graphs; a generic line meeting the first misses the second. Equal \(q\) gives the same graph even for distinct curves: a generic line on \(\Sigma_{02|13}\) meets each in three simple points if the characteristic is not three, and on \(\Sigma_{01|23}\) in one simple point. For example \(C_{1,1}\) and \(C_{2,2}\) have coincident graphs in characteristic zero but different curves; \(C_{1,1}\) and \(C_{2,1}\) do not. A line and curve in \(\mathbf P^3\) cannot be transverse in the tangent-space-spanning sense; a reduced intersection at a smooth point means the line is not tangent there. Multiple simple points still give secant incidence and a singular Chow divisor point. Compare [Kohn–Nødland–Tripoli, Secants, bitangents, and their congruences](https://arxiv.org/abs/1701.03711) and the [explicit Bézout corank](../equations/chow_bundle_maps.md#the-explicit-quartic-bézout-representation).
+
+The joining surface itself has a useful flat degeneration. For two distinct moving lines \(L,L'\), the family of lines meeting both is the Klein quadric intersected with the two independent Schubert hyperplanes of \(L,L'\). Over a trait where skew axes become distinct intersecting axes at \(P\), spanning a plane \(\Pi\), these hyperplanes define a relative \(\mathbf P^3\)-bundle. The restriction of the Klein equation stays a nonzero quadratic on each fiber: for intersecting axes the set is the union of the plane of lines through \(P\) and the plane of lines in \(\Pi\), two distinct maximal linear planes meeting along the pencil through \(P\) in \(\Pi\). Each is a component of the quadratic, so the union is reduced. The relative quadratic is a flat hypersurface, giving
+\[
+ \mathbf P^1\times\mathbf P^1\ \leadsto\
+ \mathbf P^2\cup_{\mathbf P^1}\mathbf P^2.
+\]
+Thus a single \(\mathbf P^2\) cannot be the flat limit. This construction works over any field for the stated axes. It is the incidence surface that persists, not an identification of literal joins at the shared point. If the axes themselves coincide, independence fails and this argument does not apply. A Chow restriction can vanish identically on a special component (e.g. all lines through a point on the curve); flatness of the incidence surface is not flatness of its Chow divisor. A consequential next test, if useful, is to compare the limiting restricted sections and the common actual Sylvester presentation after removing such fixed components, rather than assuming that the projectivity survives on the special fiber.
+
 ## 4a. The six-line configuration: two rulings and a secant projection
 
 The complementary-pair geometry has a direct common surface interpretation. Write \(L_{ij}\) for the span of coordinate vertices \(i,j\), not the line cut out by those coordinates. Projection from \(L_{ij}\) to the opposite coordinate line has degree \(d\) on each normalized translated quartic; its base divisor has orders \(c_0,c_\infty\) at the endpoints:
