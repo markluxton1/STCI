@@ -2,17 +2,16 @@
 
 This is the single front door for current research decisions and useful proof
 explanations for the fixed quartic \(C_0=[s^4:s^3t:st^3:t^4]\). Its unrestricted
-characteristic-zero STCI status remains open. This index selects no new case
-investigation and makes no independent mathematical claims.
+characteristic-zero STCI status remains open. The current research focus is UM1 through the birational geometry of Chow-coordinate moduli and forgetful maps; the other recorded questions are parked resources. This index makes no independent mathematical claims.
 
-- **Choose a strategic question:** [KG01–KG10](knowledge-gain-priorities.md) is the sole ranked queue, with current status, payoff and stopping conditions.
+- **Start active research:** [KG02 and the current choice](knowledge-gain-priorities.md#current-choice-and-reassessment) specify the sole UM1 focus; other KG entries retain their mathematical accounts.
 - **Compare mechanisms:** the [cross-framework audit](cross-repo-audit.md) records possible bridges and their missing hypotheses, including the precise quartic/quintic boundary.
 - **Read or change mathematics:** the [framework map](../../MAP.md), [proof routes](../../INDEX.md#find-a-statement-proof-or-open-question) and canonical Argument/Result/Framework owners control all claims.
 - **Improve a proof explanation:** use the [proof-dependency workbench](README.md) only for a current owner and a specific explanatory payoff, not as 44 outstanding tasks.
 
 ## Strategic decisions
 
-The order, status and detailed next gates live in KG, not in a second ranking here.
+The active direction lives in KG, not in a second ranking here. The table retains navigation to the parked questions as well as active KG02.
 
 | Decision | Strategic owner |
 | --- | --- |
@@ -27,9 +26,9 @@ The order, status and detailed next gates live in KG, not in a second ranking he
 | Does two-target separation persist under changes of order, ancestor and degree? | [KG09](knowledge-gain-priorities.md#kg09-a-degree-uniform-common-ancestor-obstruction) |
 | What arithmetic obstruction survives changing the equation presentation? | [KG10](knowledge-gain-priorities.md#kg10-arithmetic-tests-that-survive-changing-the-equations) |
 
-## Other scoped live questions
+## Other scoped questions and mathematical resources
 
-These owner-defined questions are not additional unrestricted obstruction claims.
+These owner-defined questions retain their mathematical scope; they are not parallel active assignments.
 Their current hypotheses and controls remain at the linked source.
 
 - **Normal quintics:** the [current boundary table](../../arguments/carriers/quintic_octic_surface_constraints.md) leaves normal non-ADE quintics open, including non-ADE points away from C. The globally ADE exclusion stated there is for (5,8), not all mate degrees; the nonnormal KG06 lane is separate.

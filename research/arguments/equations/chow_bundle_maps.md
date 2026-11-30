@@ -75,6 +75,37 @@ source's audit gap. The present consolidation retains their full scope;
 result records are unchanged.
 
 
+## The explicit quartic Bézout representation
+
+**Scope:** classical binary resultant specialized to the fixed parametrization; recovered from the 28 November 2026 Chow-form discussion. The matrix gives a concrete Chow-coordinate model and an incidence-length interpretation.
+
+A line is the intersection of independent planes with coefficient rows \(a,b\). Use **dual** Plücker coordinates \(p_{ij}=a_i b_j-a_j b_i\), rather than the primal coordinates of a basis of the line. Pull back to the normalization:
+\[
+ f=a_0s^4+a_1s^3t+a_2st^3+a_3t^4,\qquad
+ g=b_0s^4+b_1s^3t+b_2st^3+b_3t^4.
+\]
+Their binary resultant is the Chow form \(R_C\), up to the fixed scalar convention. The parametrization is a closed immersion, so no generic covering-degree factor is needed. Dehomogenize with \(s=1\), and define the Bézoutian by
+\[
+ \frac{f(1,X)g(1,Y)-f(1,Y)g(1,X)}{Y-X}
+ =(1,X,X^2,X^3)M_C(1,Y,Y^2,Y^3)^{\mathsf T}.
+\]
+Expansion gives
+\[
+ M_C=\begin{pmatrix}
+ p_{01}&0&p_{02}&p_{03}\\
+ 0&p_{02}&p_{03}+p_{12}&p_{13}\\
+ p_{02}&p_{03}+p_{12}&p_{13}&0\\
+ p_{03}&p_{13}&0&p_{23}
+ \end{pmatrix},\qquad R_C=\det M_C.
+\]
+The identity is homogeneous: the binary Bézoutian is obtained by dividing the alternating numerator by the bracket of the two binary variables. Thus roots at infinity are retained. The classical determinant/resultant identity fixes the sign in degree four with the above convention (evaluate on \(f=s^4,g=t^4\)). For \(C_{u,v}\), replace \(p_{ij}\) by \(d_i d_jp_{ij}\) with \(d=(1,1,u,v)\).
+
+For any line, let \(h=\gcd(f,g)\) as homogeneous binary forms and \(e=\deg h\). Then \(\operatorname{corank}M_C=e=\operatorname{length}(C\cap\ell)\), counting tangent contact and roots at infinity, not merely distinct points. Indeed the Bézoutian factors as \(h(X)h(Y)\) times the degree-\((4-e)\) Bézoutian for the coprime quotients; multiplication by \(h\) on binary forms is injective, and the latter Bézoutian is nonsingular by the resultant identity. This works in any characteristic. The matrix is a section of the appropriate twisted symmetric bilinear form on binary cubics; the projective class of its determinant is independent of the choice of plane basis. In particular rank at most two detects secant/tangent incidence, while the full matrix retains more linear algebra than its determinant. Corank does not measure the generic multiplicity of an embedded CI along \(C\).
+
+Classical inputs and extensions: [Sturmfels, Chow forms and the Grassmannian](https://math.berkeley.edu/~bernd/chowforms.pdf) (Proposition 1.2 illustrates the binary Bézout construction on the twisted cubic); [Ćurgus–Dijksma, A proof of the main theorem on Bezoutians](https://faculty.curgus.wwu.edu/Papers/BezoutianNote3.pdf) for the classical nullity theorem (the homogeneous argument above also handles infinity). See also Eisenbud–Schreyer in the preceding section for the general Chow complex and linear determinant. For a general integral curve one uses the incidence divisor on the Grassmannian or a Chow complex, not a presumed rational parametrization.
+
+The determinant is a degree-four Plücker polynomial; its powers have block-diagonal determinantal representations, but the preceding Sylvester bundle criterion requires the actual multiplication maps of global ambient equations. This is precisely the gap between representing a cycle and realizing it. Compare the [complementary restrictions](../torus/transverse_chow_product_models.md) for tests of the same polynomial on smaller Grassmannian surfaces.
+
 ## Consolidated historical source: `research/supplements/CHOW_PENCIL_MULTIPLICITY_TESTS.md`
 
 # A Chow-pencil multiplicity test and its limitation

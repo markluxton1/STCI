@@ -1,8 +1,8 @@
-# Proof priorities by potential knowledge gain
+# Active research direction and retained mathematical questions
 
-**Status:** The sole strategic ranking of current research questions, not a new Result. Start at the [active front door](open-items.md) for the overall organization; use the canonical proof/framework owners for mathematical status. The [proof-dependency workbench](README.md) supports specific explanatory improvements, not a competing queue. A short coordinate-free proof can rank low here, while a proof retaining a small exact calculation can rank high.
+**Status:** The canonical active research agenda and retained KG questions. Start at the [active front door](open-items.md) for the overall organization; use the canonical proof/framework owners for mathematical status. The [proof-dependency workbench](README.md) supports specific explanatory improvements, not a competing queue.
 
-## Ranking rule and coverage
+## Research selection and coverage
 
 The problem is whether the **fixed** quartic
 \(C=[s^4:s^3t:st^3:t^4]\subset\mathbf P^3\) is a set-theoretic complete
@@ -13,34 +13,14 @@ and obstructions. Examples, counterexamples and better formulations can reveal
 which questions matter before a bridge to an STCI theorem is known. The degree
 identity alone does not explain this geometry.
 
-The order favors expected mathematical knowledge, transfer between
-approaches, and a concrete realization or coverage bridge. Readiness
-and cost are separate. Nearness to an STCI solution affects the ranking
-only if the remaining gap is demonstrably small; no lane below is
-known to have such a gap. An exact counterexample may outrank an
-additional positive case when it changes which comparison to attempt.
+The current research direction is set by the research lead (29 November 2026): **UM1 is the sole active objective**, with the birational geometry of Chow-coordinate moduli and their forgetful maps as the principal investigation. This supersedes the previous comparative ranking; the retained KG entries are a resource for mathematical connections, not competing assignments. Evaluate tasks by what they reveal about the spaces, maps and first-moment geometry. Do not require an immediate obstruction or even a known proof bridge to pursue a promising geometric question.
 
-Compare the actual next investigations, not the historical importance of their
-frameworks. A restricted scalar test does not inherit the coverage of the whole
-deep-contact program. The current comparison is between actual source-presentation constraints
-for the Chow problem and the whole elliptic inverse-support/descent locus. The symmetric sextic
-criterion and marked graph tests remain narrower alternatives. No evidence
-currently establishes a strict expected-payoff ranking of the first two tasks.
+## Active and parked research problems
 
-## Ranked research problems
-
-| Rank | Stable ID | Question for a better argument | Payoff if resolved |
-| --- | --- | --- | --- |
-| 1 (provisional) | KG02 | What arrangements and collision strata occur for actual pairs, and what changes when the carrier moves? | Geometry of the realization locus, including repeated cycles and non-invariant ideals |
-| 1 (competing) | KG05 | Can the whole elliptic inverse scheme be supported and descend? | An explicit finite-algebra family with a precise unresolved support locus |
-| 3 | KG01 | What do full toric limits and their embedded corrections say about the same quadratic conductor? | A local/global comparison retaining the information lost by taking pure limits |
-| 4 | KG03 | When does a marked absorption direction lift to a proper ambient pair and increase marked length? | A constructive operation or the class obstructing it, not just motion of a residual |
-| 5 | KG04 | Can residual-capacity tests reach carriers outside the known ordinary open? | Transfer capacity mechanisms to new actual carriers |
-| 6 | KG06 | What replaces Cartier descent on the surviving quintic normalizations? | Test the intrinsic Cartier defect and contact geometry on actual carriers |
-| 7 | KG08 | What survives the full quadratic-root obstruction and actual-source incidence? | Distinguish spectral obstructions from lack of global lifts |
-| 8 | KG09 | Which changes preserve an actual two-target dual separator? | A source-transfer problem with an exact five-direction first test |
-| 9 | KG10 | What obstruction survives arithmetic specialization of varying pairs? | Transfer across characteristics if actual lattices and coverage can be controlled |
-| 10 | KG07 | Do the remaining actual ADE sextic pencils reach length nine? | A useful fixed-degree stress test, not the lead mechanism |
+| Status | Stable ID | Question |
+| --- | --- | --- |
+| Active | KG02 | Understand the birational geometry of Chow-coordinate configuration and realization moduli, their forgetful maps, and UM1. |
+| Parked | KG01, KG03–KG10 | Retain the existing mathematical accounts below; revisit a mechanism only when it informs the active question or the research lead changes direction. |
 
 ### KG01. Projective limits on deep generic normal contact
 
@@ -556,20 +536,31 @@ The [BF triple and actual-pair attachment TR1--TR4](../../arguments/residuals/la
 
 ## Current choice and reassessment
 
-KG02 and KG05 remain leading competing investigations. The present evidence
-supports no strict ordering of expected mathematical payoff and no claim
-that either is close to settling STCI. The renewed synthesis has changed the
-**actual tasks** being compared; their Framework names do not settle the choice.
+The sole current research objective is the universal first-moment conjecture, \(M_1=0\) for the entire translated-cycle locus of actual proper homogeneous pairs in characteristic zero. The leading geometric question is the birational geometry of the moduli and their forgetful maps. The choice is research-lead guidance, not a claim of a comparative payoff theorem. The prior task comparisons below are retained as mathematical resources; they do not authorize independent work on other lanes.
 
 ### The current Chow question
 
-The broader Chow question concerns constructing and recognizing actual realizations, not only excluding complete collision. UM1 asks for a necessary coefficient identity and remains one test of that geometry, rather than a prerequisite for its study. The
-[current synthesis](../../arguments/torus/universal_first_moment_corpus_review.md)
-now makes the source issue more concrete. One sign-eigen carrier already
-forces vanishing, even for entirely thick generic intersections. But actual
-sign-breaking repeated CIs can be made from the exceptional quartic pair by
-\((F^2+HG,G^2)\). Breaking symmetry alone is therefore easy and cannot be
-the next target.
+Use the homogeneous Chow form as coordinates, with component products on the marked space and the full paired coefficient presentation on cycles. The binary spectral form is a projection; its distinguished first coefficient is \(M_1\) up to sign. Study the induced torus action on Chow forms where its geometric structure is relevant; do not maintain transverse torus coordinates as a parallel description. Start from [F-0010](../../frameworks/chow-realization/index.md#current-research-direction), [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md), [marked boundary](../../arguments/torus/marked_chow_configuration_boundary.md) and [relative projectivities](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces).
+
+Study the marked and unmarked configuration spaces, the images and fibers of factor-deletion maps and subcycle correspondences, and compatible birational models, including collision strata. Determine which structures of the actual realization locus these maps recover, which are lost, and how the distinguished coefficient behaves. The reduced quartic models are established controls; arbitrary repeated-cycle actual CI presentations remain the general question. Do not assume that deletion preserves CI realizability or that a compactification of cycles supplies a family of actual embedded CIs. Seek structural explanations and use existing moduli theory before inventing new constructions.
+
+### General geometric program and useful examples within KG02
+
+The aim is a structural understanding of the moduli and their maps, guided by existing geometry and the UM1 conjecture:
+
+- **Moduli:** Identify the natural marked and unmarked spaces of Chow polynomials, their product images and normalizations, and their relations to established configuration and moduli spaces. Understand what the ambient spaces parametrize and what their boundaries mean.
+- **Forgetful maps:** Study their images, fibers, birational properties, exceptional loci and compatibility, including the difference between marked deletion and unmarked subcycle correspondences. Use established moduli theory to identify general mechanisms and which features require additional data.
+- **Realization:** Understand how the locus of actual complete intersections maps into these spaces, including repeated cycles, and which structures and compatibilities it inherits. Relate this geometry to the distinguished first coefficient without requiring every intermediate insight to prove its vanishing.
+
+These are connected questions, not a prescribed sequence of tasks or a demand for a complete general theory before using examples. Choose particular families, computations or examples when they illuminate the geometry, suggest a general statement, distinguish possible models or test a proposed construction. A genuinely new phenomenon in an example can be a reason to pursue it. Feed what is learned back into the structural questions; do not classify multiplicity partitions for their own sake.
+
+Several existing examples have specific roles in this program. The partial \((2,1,1)\) collision in the centered quartic family in the [marked arrangement account](../../arguments/torus/marked_arrangement_forgetful_geometry.md) provides a known actual embedded CI family against which one can compare the behavior of proper-subset evaluation kernels and forgetful maps. Its value is to clarify the relation between extension of the marked Chow model and extension of embedded realization data: the subset kernels need not extend by the rules for the full CI. It is a useful example if that comparison would reveal the general behavior or identify missing hypotheses, not a designated first task. The [spectral origin-forgetting example](../../arguments/torus/marked_arrangement_forgetful_geometry.md#forgetting-the-spectral-origin) exhibits a positive-dimensional boundary fiber and can guide the study of exceptional loci. The [moving joining-axis limit](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces) shows why degeneration paths or framing can matter for restricted Chow divisors. The [boundary factor recovery](../../arguments/torus/marked_chow_configuration_boundary.md#geometric-recovery-of-boundary-factors) separates geometric uniqueness of factors from the scheme-theoretic properties of the product map.
+
+Select and reassess the next investigation by its expected contribution to the general questions, including insights that arise from examples; no fixed example order or classification program is imposed.
+
+### Retained complementary source comparisons
+
+The following existing actual-source comparisons can inform the active geometric investigation. They are not independent priorities.
 
 The **actual conjugate-pair presentation** now gives a concrete interface. For \(J=(F,G)\), retain \(J\), \(\tau J\), both Koszul
 presentations, \(K=J+\tau J\), and the section-hull algebra
@@ -662,9 +653,9 @@ retained. A proof about one of these maps does not identify all defects.
   extension over collisions remains a different, geometric question.
   These are alternatives to the sign-source probe, not a revised ranking.
 
-- **Literature-transferred geometric tests.** The [Chow literature comparison](../../literature/chow_realization_connections.md) gives the character-incidence wonderful compactification; the unresolved question is the relative family and additional rank strata, not existence of that ambient model. Benoist's CI parameter spaces and complete punctual-CI curves give a source-space comparison for the full plane-family problem. The [provisional equal-degree affine fiber observation](../../arguments/torus/chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) explains why nonconstant complete equal-degree families at a fixed Chow point must leave the proper locus. A distinct bounded probe is to compare the first nonzero limiting Hurwitz coefficient of a known repeated-cycle CI under two explicit smoothings, using the same global pair and tracking projection corrections. Stop if the retained information is only the support and known endpoint index or only the arbitrary smoothing choice. No priority change is justified without this comparison; none is required for the other approaches.
+- **Literature-transferred geometric tests.** The [Chow literature comparison](../../literature/chow_realization_connections.md) gives the character-incidence wonderful compactification; the unresolved question is the relative family and additional rank strata, not existence of that ambient model. Benoist's CI parameter spaces and complete punctual-CI curves give a source-space comparison for the full plane-family problem. The [provisional equal-degree affine fiber observation](../../arguments/torus/chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) explains why nonconstant complete equal-degree families at a fixed Chow point must leave the proper locus. A distinct bounded probe is to compare the first nonzero limiting Hurwitz coefficient of a known repeated-cycle CI under two explicit smoothings, using the same global pair and tracking projection corrections. Stop if the retained information is only the support and known endpoint index or only the arbitrary smoothing choice. This comparison is retained as a possible resource for the active UM1 investigation.
 
-KG05 retains a constructive, genuinely different whole-family question:
+Parked KG05 retains a constructive, genuinely different whole-family question:
 can the full rank-twelve inverse algebra be supported and its pure power
 descend? The [elliptic contact/spectral comparison](../../arguments/carriers/elliptic_contact_and_spectral_comparison.md)
 shows why the family survives the sign theorem: every birational image in
@@ -713,7 +704,5 @@ no universal conductor-group explanation of all lifting is asserted.
 
 The bounded \((4,5)\) partition improvements and numerical residual bounds
 are controls. They do not by themselves justify replacing the actual-source
-probe or whole elliptic question. A future reassessment must compare the
-new information obtained on those tasks, including counterexamples and
-changed formulations. No quantity of matching defect lengths or repeated
+probe or whole elliptic question. Reassess the active moduli and forgetful-map investigation from the new mathematical understanding, including counterexamples and changed formulations. No quantity of matching defect lengths or repeated
 failure to prove UM1 establishes stability of the mathematical perspective.

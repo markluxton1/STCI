@@ -109,14 +109,14 @@ mathematics warrants, independently of the agent hierarchy.
 
 ## Choosing bounded work
 
-The central characteristic-zero objective for the fixed rational quartic is to construct or obstruct **actual proper homogeneous equation pairs** with sole support, equivalently maximal generic multiplicity. This equivalence follows from intersection-cycle degree exhaustion; it is a problem formulation, not a mechanism for bounding multiplicity. Understanding the relevant geometry can advance this objective before a construction or obstruction is visible. Check the strongest applicable literature and repository proofs, then state:
+The central characteristic-zero objective for the fixed rational quartic is to construct or obstruct **actual proper homogeneous equation pairs** with sole support, equivalently maximal generic multiplicity. This equivalence follows from intersection-cycle degree exhaustion; it is a problem formulation, not a mechanism for bounding multiplicity. Understanding the relevant geometry is valuable in its own right and advances this objective. Follow the active direction in [AGENTS.md](../AGENTS.md#current-research-direction) and the strategic queue. Do not treat finding an obstruction as the measure of research progress or append routine negative disclaimers to geometric results. Check the strongest applicable literature and repository proofs, then state:
 
 - **Question and scope:** the phenomenon or uncertainty, relevant objects and hypotheses, and the scope of any proposed coverage;
 - **Expected understanding:** what examples, counterexamples, a landscape, a comparison or a new formulation could teach;
 - **Relation to STCI:** why that understanding matters, distinguishing established implications from possible connections; and
 - **Novel gap:** why established theory and the repository's existing Results do not already answer the question.
 
-A known route to a theorem or unrestricted consequence is not an admission condition. A supported account of a moduli space, its strata or what a comparison forgets can change the research direction. Prefer new understanding over accumulating cases within an unchanged obstruction. The full-ideal torus, residual, formal-normal, local-cohomology and fixed-carrier methods are tools, not presumed solutions. An unresolved neighboring family alone does not justify a classification.
+A known route to a theorem or unrestricted consequence is not an admission condition. A supported account of a moduli space, its strata or what a comparison forgets can change the research direction. Prefer new understanding over accumulating cases within an unchanged approach. The full-ideal torus, residual, formal-normal, local-cohomology and fixed-carrier methods are tools, not presumed solutions. An unresolved neighboring family alone does not justify a classification.
 
 Bound the initial commitment rather than predetermining the outcome. At the
 reassessment point, state what was learned, what remains unknown, and whether

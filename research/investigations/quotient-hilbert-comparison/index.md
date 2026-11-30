@@ -2,7 +2,7 @@
 id: STCI-I-0002
 type: investigation
 title: Specialization between moving transverse quotients and full Hilbert limits
-status: active
+status: inactive
 scope: "#scope"
 question: "#question"
 findings: "#findings"
@@ -207,7 +207,7 @@ before specialization.
 
 The provisional [moving neighborhood/conormal comparison](../../arguments/torus/transverse_neighborhood_motion_and_conormal.md) identifies the derivative of the embedded quotient with the longitudinal conormal component; the exterior square can lose this motion. Its extension to the two weighted endpoint cotangent lattices does not identify the separated closure's conormal with the pulled-back projective equation bundle. The [plane-family criterion](../../arguments/torus/plane_pencil_equation_bundles.md) gives a separate full fixed-type plane-CI completion and generator-triviality test; this is not a construction of the required opposite full Hilbert limits. The sole-support hypotheses of R-0072 are unchanged.
 
-## Completion and next decisions
+## Completion and retained questions
 
 For a fully specified embedded moving family, the kernels of homogeneous
 restriction to the schematically dense torus recover the saturated ideal
@@ -264,7 +264,7 @@ the cost of first-layer detection when the stripped extreme forms both
 contain that line. The Smith exponents counted source classes. The explicit witnesses
 exhibit classes that become locally divisible by the parameter.
 
-The broader realization question remains active. For a proposed supported
+The broader realization question remains mathematically open; this investigation is parked under the current UM1 direction. For a proposed supported
 family whose stripped extreme forms meet with multiplicity \(e_L>0\) on
 the line, its global first equation layer must supply precisely that
 generic length in the joint kernel. An independent upper bound below

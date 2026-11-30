@@ -13,6 +13,14 @@ relations:
 ---
 # Chow cycles and realization by two homogeneous equations
 
+## Current research direction
+
+UM1 is the current focus. Use the homogeneous Chow polynomial itself as the primary coordinate object:
+\[
+ [R_Z]=[\prod_i R_{C_i}^{n_i}]\in\mathbf P H^0(\operatorname{Gr}(2,4),\mathcal O(4m)).
+\]
+The full paired Chow coefficient polynomial is a convenient presentation of the cycle coordinates; the binary spectral polynomial is a projection, not a substitute for the full paired data. The torus action remains relevant through its induced action on Chow forms, including weights and equivariant degenerations. Do not use transverse torus coordinates as a parallel coordinate model; the existing parametrization below identifies the family and the historical formulas. The purpose is to understand the birational geometry of the moduli of these Chow configurations, the forgetful maps on marked configurations (subcycle correspondences after forgetting labels), their images, fibers, and compatibility on collisions, and their relationship to the actual CI realization locus. Begin with the [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md), [marked boundary](../../arguments/torus/marked_chow_configuration_boundary.md), [relative projectivities](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces) and [proof boundary](../../arguments/torus/universal_first_moment_proof_boundary.md). The spectral coefficient \(-[A^{m-1}B]H_\sigma=M_1\) is the distinguished function whose vanishing on actual realizations is the conjecture. Seek structural understanding, including geometry that does not immediately decide vanishing. The [general geometric program](../../investigations/proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) connects the moduli spaces, forgetful maps and realization locus; choose examples when they illuminate these questions, reveal new phenomena or test constructions, rather than treating a particular collision as the research agenda.
+
 ## Scope
 
 For positive degrees \(a,b\) with \(ab=4m\), study the image of actual
@@ -22,7 +30,7 @@ is \(\sum_i n_i[C_{u_i,v_i}]\), where
 Over an algebraically closed field of any characteristic, the [full
 Chow-polytope theorem](../../results/chow_polytope_rigidity.md) identifies
 these cycles by equality with \(mP_{C_0}\) in the full, unshifted column-weight
-lattice. The cycle points are unordered multisets in \((\mathbf G_m)^2\).
+lattice. The cycle space consists of unordered products of the corresponding degree-four component Chow forms.
 The point \(m[C_0]\) represents the characteristic-zero STCI target.
 The realization question also asks which other cycles occur, which embedded
 schemes lift them, and what happens to those schemes in flat families.
@@ -162,12 +170,12 @@ models](../../arguments/torus/relative_arrangement_blowup_family.md#8-a-higher-m
 do not cover those arrangements. General Rees specialization, flat
 collision lifts and joint intersection lengths require additional arguments.
 
-**Unrestricted obstruction.** Relate the actual two-generator source to
+**Universal first-moment conjecture.** Relate the actual two-generator source to
 the moment or endpoint different without imposing a sign or cone-jet
 hypothesis. A vanishing theorem would separate the realization locus
 from all single-support cycles. The [strategic
 queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-compares this question with constructive ones.
+sets UM1 as the sole active objective and the birational geometry of Chow moduli and forgetful maps as its principal investigation.
 
 The [trace and simultaneous-projection
 investigation](../../investigations/trace-residue-projection-geometry/index.md)
@@ -185,8 +193,10 @@ and [endpoint incidence systems](../../arguments/torus/marked_chow_endpoint_inci
 describe distinct-marking models. Their open steps are stable extension
 across collisions and comparison with actual nonreduced CI structures.
 
-The [literature discovery comparison](../../literature/chow_realization_connections.md) supplies a toric wonderful model for the character-incidence open, a multigraded reconstruction dimension test, and Benoist's actual CI parameter-space geometry. It also identifies a provisional [affineness comparison](../../arguments/torus/chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) in equal degrees, and a separate source-sensitive direction through limiting Hurwitz forms. The latter cannot be recovered from a weighted Chow cycle alone; the needed deformation and projection corrections remain open. These are not new universal moment vanishing results.
+The [literature discovery comparison](../../literature/chow_realization_connections.md) supplies a toric wonderful model for the character-incidence open, a multigraded reconstruction dimension test, and Benoist's actual CI parameter-space geometry. It also identifies a provisional [affineness comparison](../../arguments/torus/chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) in equal degrees, and a separate source-sensitive direction through limiting Hurwitz forms. The latter cannot be recovered from a weighted Chow cycle alone; the needed deformation and projection corrections remain open. The remaining link is to relate this geometry to the distinguished moment on actual realizations.
 
 The [cross-ratio source note](https://chatgpt.com/space/page_d434441dcb688191999bf266b13c4c11)
 records a relative-projectivity interpretation of reduced moment balance,
 including the two-component harmonicity case.
+The [integrated relative-projectivity and moving incidence surface account](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces)
+separates this cycle identity from the flat degeneration of the joining-line surface and the still-open compatibility of actual equation sections. The [explicit quartic Bézout matrix](../../arguments/equations/chow_bundle_maps.md#the-explicit-quartic-bézout-representation) records incidence length by corank but does not replace the prescribed Sylvester bundle presentation. The [symmetric-power and configuration quotient comparison](../../arguments/torus/marked_arrangement_forgetful_geometry.md#symmetric-powers-versus-projective-configuration-quotients) distinguishes subcycle deletion from projective equivalence and Gale duality. The [geometric generic space-curve question](../../arguments/arithmetic/rational_quartics_in_positive_characteristic.md#general-irreducible-space-curves-a-separate-research-question) uses fixed-degree constructibility without assuming the special quartic moment extends to arbitrary curves.

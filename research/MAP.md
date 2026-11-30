@@ -4,9 +4,7 @@
 
 For the fixed rational quartic \(C_0\subset\mathbf P^3\) in characteristic zero, the unrestricted question concerns **actual homogeneous pairs** \(F\in I_{C_0}(a)\), \(G\in I_{C_0}(b)\) forming a proper intersection. Its effective cycle is \([V(F,G)]=m_{C_0}[C_0]+R\), where \(ab=4m_{C_0}+\deg R\). Thus maximal generic multiplicity \(m_{C_0}=ab/4\) is equivalent to sole support. This is classical degree exhaustion and a reformulation of STCI, **not** a new obstruction or a reason to assume a degree-independent bound exists.
 
-The principal investigative interfaces are **actual global realization and formal normal geometry**, **full-ideal torus degeneration with its coverage problem**, and **residual construction or absorption**. Each must ultimately constrain or construct actual proper equation pairs. Local cohomology, fixed-carrier normalization, spectral roots, and prescribed arithmetic lifts remain mathematically valid methods and sources of tests, but bounded results in these settings do not acquire unrestricted coverage without a separate bridge. No approach currently proves a degree-independent obstruction.
-
-Before prioritizing new work, state the exact class of equation pairs covered, the theorem or decision obtainable, its implication for unrestricted STCI, and the strongest existing result that leaves the gap open. A bounded question may remain open without being an active priority.
+The active research focus is **UM1 through the birational geometry of Chow-coordinate moduli and forgetful maps**. The [Chow realization framework](frameworks/chow-realization/index.md#current-research-direction) describes the coordinate convention and mathematical starting points. The other frameworks below remain available for connections; they are not parallel active objectives. Seek structural understanding, not a prescribed obstruction mechanism.
 
 Use the [research index](INDEX.md) for exact proof routes and the
 [active front door](investigations/proof-audit/open-items.md) for current work.
@@ -126,11 +124,7 @@ for distinct constraints on the original equations.
 ## Questions and active work
 
 The [strategic queue](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-owns the comparison of actual next tasks. Single-chain Chow realization with
-its norm and boundary conditions and
-the [whole elliptic inverse-support locus](results/elliptic_inverse_support.md)
-are substantial competing questions. Low-order determinant tests are bounded
-diagnostics; they acquire no all-degree priority from their small matrices.
+records UM1 as the sole active objective, emphasizing the birational geometry of the Chow-coordinate moduli and the forgetful maps. The following links retain open mathematics and resources, not competing active tasks.
 
 The [common-quadric boundary theorem](arguments/equations/common_quadric_chow_boundary.md)
 and [resultant blowup calculation](arguments/equations/common_quadric_resultant_blowup.md)
@@ -146,7 +140,7 @@ corrections. The [full toric conductor comparison](arguments/linkage/toric_limit
 retains both endpoint corrections, with no general sign inequality.
 
 The [full-limit comparison](investigations/quotient-hilbert-comparison/index.md)
-remains active. The [supported-generator incidence test](investigations/supported-generator-incidence/index.md)
+remains an available mathematical comparison. The [supported-generator incidence test](investigations/supported-generator-incidence/index.md)
 remains planned and unperformed without a declared supported family.
 The [contact-boundary map](arguments/torus_hilbert_boundary.md#involutivity-persists-through-the-full-torus-boundary)
 depends on actual embedded endpoint corrections, not just their lengths.
