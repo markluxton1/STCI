@@ -358,6 +358,14 @@ fixed-carrier pairs, the same ambient mate cannot contain the first
 longitudinal term of their product; this forces the weighted mean
 position to vanish. The latter is the established fixed-carrier
 descent proof, now compared directly with the full attachments.
+The [residual-section characterization](quadric_residual_cartier_geometry.md)
+realizes balance for an arbitrary arrangement as effective Cartierness
+of the weighted residual representatives on a fixed partial normalization
+of that quartic carrier. It isolates the first missing coefficient;
+full descent to the original carrier would impose additional conditions
+that actual CIs need not satisfy. Both global equations are retained in
+the finite graph comparison, but universal effective Cartier descent
+at the cusp is not proved.
 
 The synthesis with the modulus, Hamiltonian, residue, normal-structure,
 carrier and interpolation accounts yields the recovery and restriction-rank

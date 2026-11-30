@@ -175,6 +175,13 @@ quartic spectral positions. Extension from the same ambient quartics
 then removes the cubic coefficient by the existing fixed-carrier
 restriction theorem. It explains positional forcing in that covered
 class, while distinguishing it from the local attachment conditions.
+The [residual-quadric surface model](../../arguments/torus/quadric_residual_cartier_geometry.md)
+then characterizes \(M_1=0\) by an effective Cartier condition on a
+finite partial normalization of the fixed quartic, for every arrangement.
+The actual two-equation scheme supplies a finite graph correspondence
+with the same weighted spectral cycle. Its first-order descent remains
+unproved; full descent to the original quartic is stronger and already
+fails for known actual balanced CIs.
 
 The [spectral Hamiltonian source relation](../../arguments/torus/spectral_hamiltonian_source_compatibility.md)
 combines actual pencil membership with the Jacobian identity. It forces

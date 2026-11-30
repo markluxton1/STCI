@@ -196,3 +196,12 @@ forces the analogous first-coefficient cancellation without the fixed
 quartic as an actual generator. The comparison adds a concrete geometric
 explanation, not a new residue criterion or a requirement to classify
 or reconstruct all realizations.
+
+The [residual-quadric Cartier comparison](quadric_residual_cartier_geometry.md)
+now isolates the first coefficient on a finite partial normalization of
+the fixed quartic. For any arrangement its weighted spectral
+representatives form an effective Cartier subscheme there exactly when
+\(M_1=0\). An explicit actual CI shows why full descent to the original
+quartic would impose too much. The comparison retains both actual
+equations through a finite graph correspondence, but the implication
+from that source to first-order effective Cartier descent remains open.
