@@ -169,6 +169,12 @@ thick attachment must be distinguished. The actual family \((F,G^r)\)
 has explicit ideals and endpoint lengths \(r(12r+1),r(4r+9)\),
 despite equal ordinary fiber lengths \(16r,16r\). This establishes
 higher-order geometric attachment, without a new moment-vanishing claim.
+The [attachment-position comparison](../../arguments/torus/quadric_attachment_positions.md)
+retains full nilpotent attachments in a relative family with arbitrary
+quartic spectral positions. Extension from the same ambient quartics
+then removes the cubic coefficient by the existing fixed-carrier
+restriction theorem. It explains positional forcing in that covered
+class, while distinguishing it from the local attachment conditions.
 
 The [spectral Hamiltonian source relation](../../arguments/torus/spectral_hamiltonian_source_compatibility.md)
 combines actual pencil membership with the Jacobian identity. It forces

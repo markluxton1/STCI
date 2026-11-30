@@ -275,6 +275,17 @@ all-order object is now identified; evaluating its detailed geometry
 for more general pairs remains distinct from repeating saturation or
 the already-known residue calculation.
 
+The [position comparison](quadric_attachment_positions.md) now tests
+these local full attachments directly: a relative pair on the smooth
+pencil allows an arbitrary quartic spectrum while keeping endpoint
+ideals \((t^{13},(q-q_i)^{n_i})\). Requiring its second section to
+come from one ambient quartic forces the missing cubic coefficient.
+That forcing is the existing fixed-carrier descent theorem; the new
+comparison distinguishes it from the local attachment conditions.
+The source-dependent global horizontal family still varies with the
+spectrum, so the comparison makes no contrary assertion about what
+the full diagram of an arbitrary actual CI might force.
+
 The general attachment argument uses the Gorenstein union and its CM
 primary parts, not an eigen-equation or a split thickening. The explicit
 power family has a split vertical scheme by its proved equations;

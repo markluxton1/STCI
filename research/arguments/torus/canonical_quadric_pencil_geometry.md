@@ -343,10 +343,21 @@ unused quadric pencil, including repeated components. It identifies
 residue; the intrinsic Jacobian has a compensating term that keeps
 the local intersection length fixed. Global reciprocity cancels the
 opposite endpoint responses and does not force either to vanish.
-The precise remaining necessity question is existence of one
-critical-degree auxiliary section separating the two endpoint
-Jacobian classes. On the reducible infinite quadric its plane-gluing
-condition is exactly the existing first-jet cofactor class.
+The critical-degree separator condition has now been identified with
+\(M_1=0\) by the [normal-motion calculation](normal_motion_endpoint_restriction.md).
+In the balanced case the prescribed endpoint class is already zero.
+Its plane-gluing condition on the reducible infinite quadric is the
+existing first-jet cofactor class, so it is a completed equivalence
+rather than a separate auxiliary lifting problem still to solve.
+
+The [attachment-position comparison](quadric_attachment_positions.md)
+answers a different geometric question. Full local attachments,
+including persistence in the pencil direction, permit arbitrary used
+quadric positions in an explicit relative family. For the actual
+fixed-carrier pairs, the same ambient mate cannot contain the first
+longitudinal term of their product; this forces the weighted mean
+position to vanish. The latter is the established fixed-carrier
+descent proof, now compared directly with the full attachments.
 
 The synthesis with the modulus, Hamiltonian, residue, normal-structure,
 carrier and interpolation accounts yields the recovery and restriction-rank
