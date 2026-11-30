@@ -35,8 +35,7 @@ The point \(m[C_0]\) represents the characteristic-zero STCI target.
 The realization question also asks which other cycles occur, which embedded
 schemes lift them, and what happens to those schemes in flat families.
 
-Keep three maps in view. Actual homogeneous equations define an embedded CI,
-which has a fundamental cycle. The full paired transverse Chow polynomial
+Keep the source-to-cycle map and the [classical Chow restriction and spectral geometry](../../arguments/torus/chow_section_spectral_geometry.md) in view. Actual homogeneous equations define an embedded CI, which has a fundamental cycle and its classical Chow form. Restricting to the plane through one fixed point of the first axis and the entire second axis, and removing the fixed endpoint contribution, gives the residual zero-cycle Chow polynomial
 \(\mathcal C_\sigma(X,Y,Z)=\prod_i(X+u_iY+v_iZ)^{n_i}\) records the cycle.
 The normalized specialization
 \[
@@ -44,8 +43,7 @@ The normalized specialization
  \frac{\mathcal C_\sigma(0,-B,A)}{\prod_i v_i^{n_i}}=
  \prod_i(A-(u_i/v_i)B)^{n_i}
 \]
-records the weighted divisor in the quadric-pencil coordinate \(q=u/v\). The last
-map can forget the pairing of the two coordinates. Above a repeated cycle,
+records the weighted divisor in the quadric-pencil coordinate \(q=u/v\). It is the Chow form of the projection of the residual zero-cycle onto the second axis and can be our central working object because it derives from the classical Chow form. Each root gives a quadric carrier; it does not determine a curve. The ternary form recovers the full paired cycle on the translated-family interior. Above a repeated cycle,
 even the full paired polynomial leaves the transverse algebra and its
 longitudinal motion undetermined. The [embedded-quotient
 framework](../embedded-torus-quotients/index.md) studies those algebras and
