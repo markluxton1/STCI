@@ -167,7 +167,11 @@ annihilator \(P\in J\). If \(P_A\) is a nonzerodivisor, this recognizes
 an actual intrinsic-invariant ideal and invokes existing vanishing coverage.
 For the canonical spectrum, the derivative annihilates the generic
 reduced-support ideal, and iterating the Hamiltonian retains its powers.
-No universal cancellation follows. The
+The [minimal-annihilator refinement](minimal_spectral_annihilator_layers.md)
+identifies an invariant pure colon, but its moment can be nonzero even
+for an actual whole-cycle CI. That inclusion follows already from pure
+support; the same-pair cofactor bound and integral transfer add source
+information without yet forcing the endpoint scalar to vanish. The
 [Hilbert-image surface comparison](hilbert_cycle_surface_cover.md) separately
 shows that a hypothetical nonzero-moment lift must separate the finite
 cycle deck group; the correct proper surface is over the resulting finite

@@ -262,6 +262,15 @@ also retains the finite cover and possible boundary degeneracy that a
 minimal-resolution argument would have to control. Neither proves (N14)
 for arbitrary repeated sources.
 
+The [minimal-annihilator follow-up](minimal_spectral_annihilator_layers.md)
+proves that the derivative colon is an invariant top spectral layer, but
+an actual CI can give it nonzero moment and a nonzero Rao defect. Its
+weighted Hamiltonian inclusion already follows from pure support. The
+same two equations add a cofactor/ruling degree bound and an integral
+transfer retaining all generic lengths; the transferred endpoint class
+still has coefficient \(2M_1\). The remaining issue is cancellation
+across the actual layers, not invariance of the colon.
+
 The [earlier centered-differential account](transverse_chow_quadric_graph_gluing.md#centered-differential-and-scalar-part-of-the-spectrum)
 already recorded regularity, the endpoint socle coefficient and the
 centered identity. The argument here independently reconstructs those

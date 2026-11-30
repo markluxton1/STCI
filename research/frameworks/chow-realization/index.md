@@ -156,6 +156,13 @@ combines actual pencil membership with the Jacobian identity. It forces
 intrinsic ideal invariance when an actual annihilator has nonzerodivisor
 derivative; the canonical cycle derivative instead annihilates the generic
 reduced-support ideal, so its iterates cannot supply that cancellation.
+The [minimal-annihilator layers](../../arguments/torus/minimal_spectral_annihilator_layers.md)
+are now identified: the derivative colon is pure and invariant already
+under the support hypothesis, but need not be ACM or balanced, even
+inside an actual CI. The same two equations force a cofactor/ruling
+bound on the minimal degree. An integral Frobenius transfer retains
+every generic-length weight and leaves the endpoint coefficient
+\(2M_1\); the cancellation between the actual layers remains unproved.
 The [Hilbert-image surface comparison](../../arguments/torus/hilbert_cycle_surface_cover.md)
 shows that a hypothetical nonzero-moment lift must separate its finite
 cycle deck group. Passing directly to the cycle surface's minimal

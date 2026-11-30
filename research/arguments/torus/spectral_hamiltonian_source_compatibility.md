@@ -25,8 +25,11 @@ This account tests the joint integrability of the two exact
 \]
 where \(P\) is a homogeneous pencil polynomial. The resulting source
 relation does force (H0) when a reduced pencil divisor contains the actual
-scheme. For the canonical multiplicity-weighted spectrum, however, its
-multiplier already annihilates the generic reduced-support ideal.
+scheme. For the canonical multiplicity-weighted spectrum, its multiplier
+already annihilates the generic reduced-support ideal. The
+[minimal-annihilator follow-up](minimal_spectral_annihilator_layers.md)
+further shows that the minimal colon inclusion follows from pure support
+alone; its invariant top layer need not have zero moment.
 
 ## Combining both exact memberships
 
@@ -166,6 +169,17 @@ pass from this colon ideal to \(J\), or to extract (H0) directly.
 Neither differentiation of \(P\in J\) nor repeated Hamiltonian
 application supplies that step.
 
+The [minimal-annihilator layer theorem](minimal_spectral_annihilator_layers.md#the-derivative-selects-an-invariant-top-layer)
+now identifies this colon: it is pure and intrinsically invariant, and
+retains the maximal spectral Jordan blocks. In fact its proof uses only
+pure translated support, so even (H7) follows in that wider class without
+the two-generator hypothesis. The colon need not be ACM: an actual
+\((4,4)\) CI has a top layer of moment \(-1\) and complementary
+cycle of moment \(+1\). The same-pair cofactor restrictions instead
+give a new ruling-degree bound, while an integral Frobenius transfer
+retains the full multiplicities. Neither calculation kills the endpoint
+coefficient for arbitrary repeated sources.
+
 ## Consequence for the remaining global question
 
 This calculation locates a genuine forcing mechanism: a nonzerodivisor
@@ -187,8 +201,9 @@ the ideal. This is the existing local control in the
 [mixed-minor owner](contact_jacobians_and_hamiltonian_actions.md#the-actual-socle-and-a-projection-change-lemma),
 not a global translated-cycle counterexample.
 
-The universal necessary implication remains open. This probe establishes
-what the joint Hamiltonian identities do and why their canonical iterates
-do not kill the scalar. A successful extension must use additional actual
-source compatibility to control (H7), or give a different direct argument
-for (H0); it cannot cancel the canonical socle multiplier.
+The universal necessary implication remains open. The joint Hamiltonian
+identities and their minimal-colon refinement identify invariant spectral
+layers, but their moments need not vanish separately. A successful
+extension must control how those layers fit in the actual CI algebra,
+or give a different direct argument for (H0); neither a divided
+Hamiltonian nor assumed ACMness of the colon supplies that step.

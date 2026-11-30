@@ -291,6 +291,17 @@ Write \(A=x_1x_2,\ B=x_0x_3,\ Q_{[u:v]}=V(vA-uB)\). In this section \(Q_q\) abbr
 
 The spectral polynomial defines a degree-\(2m\) hypersurface \(D=V(\mathcal H_Z(A,B))\) containing the actual CI **scheme**: at a generic component of length \(n_i\), its quadric equation belongs to the maximal ideal of an Artinian local algebra of length \(n_i\), hence its \(n_i\)-th power vanishes. Purity of the CI extends the generic vanishing globally. This is the established spectral membership from the [proof boundary](universal_first_moment_proof_boundary.md). It gives a natural scheme of carrier quadrics, including repetitions, on which to retain the two actual restricted sections.
 
+For the **minimal** pencil annihilator of binary degree \(\ell\),
+the actual cofactors in \(P=UF+VG\) give a stronger
+[same-pair ruling constraint](minimal_spectral_annihilator_layers.md#what-the-same-two-equations-force-on-each-used-quadric):
+\(2\ell+h_q\ge a+b\) on every used quadric. Minimality prevents
+both restricted cofactors from vanishing, so their residual Koszul
+syzygy must be a nonzero section of the indicated line bundle.
+Here \(h_q\) is the total spectral Jordan-block count, not the total
+ambient multiplicity. Together with \(3h_q\le a\le b\), this gives
+\(\ell\ge3b/4\). These are necessary degree constraints; a relation
+between the spectral centroid and the cofactor sections is not proved.
+
 For a partial list of spectral occurrences put \(D_r=V(P_r)\), \(P_r=\prod_{j=1}^r(v_j A-u_j B)\). Adding \(Q_q\) gives the exact sequence
 \[
  0\longrightarrow\mathcal O_{Q_q}(d-2r)
