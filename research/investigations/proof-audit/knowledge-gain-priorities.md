@@ -568,6 +568,10 @@ Select and reassess the next investigation by its expected contribution to the g
 
 The following existing actual-source comparisons can inform the active geometric investigation. They are not independent priorities.
 
+**Spectral collision-stratum comparison (provisional, November 30).** The [forgetful-map audit](../../arguments/torus/spectral_forgetful_collision_strata.md) shows why generic full-occurrence deletion does not reach the unknown cases: distinct spectra already satisfy UM1, and even the first two collision excesses are covered when the larger degree is at least six. Study weighted support-block deletion and collision compatibility of actual paired Chow images, using the existing endpoint systems and realization controls. Do not assume smoothing of repeated cycles into centered spectra, or that the unknown image is a hypersurface. This is a refinement of the active Chow-moduli investigation, not a separate priority.
+
+**Directional spectral filtration (provisional, November 30).** The [quartet spectral account](../../arguments/torus/chow_spectral_directional_filtration.md#next-question-extend-the-entire-nilpotent-filtration) gives a complementary source-lift probe within the current Chow geometry. The outer layers of the saturated flag on the blown-up projection base have now been described; a balanced actual control exhibits a multiplication defect. Park further investigation of the flag unless a new link to the moment emerges. The known normal-layer and embedded-quotient comparisons remain resources. The scalar Loewy bound and its first-order borderline do not decide the pairing. Preserve the distinction between a flattened flag, its exceptional corrections, and an actual source. Stop if this only reproduces known socle budgets or trace identities. This does not supersede the leading marked configuration/forgetful-map questions.
+
 The **actual conjugate-pair presentation** now gives a concrete interface. For \(J=(F,G)\), retain \(J\), \(\tau J\), both Koszul
 presentations, \(K=J+\tau J\), and the section-hull algebra
 \[

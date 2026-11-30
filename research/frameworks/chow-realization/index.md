@@ -134,6 +134,10 @@ boundary](../../arguments/torus/universal_first_moment_proof_boundary.md)
 and the [cross-framework
 comparison](../../arguments/torus/universal_first_moment_corpus_review.md).
 
+The [spectral forgetful collision-strata account](../../arguments/torus/spectral_forgetful_collision_strata.md) (provisional) applies the existing residual-speciality results to the spectral partition: for larger degree at least six, every possible nonzero-moment component of the image closure lies in collision excess at least three. The reduced ((6,6)) spectral image has dimension at most six before scaling, so a universal hypersurface model is not justified. Whole support-block deletion and its algebraic collision compatibility, not automatic reconstruction of a repeated occurrence, is the relevant comparison. See the [conversation record](../../investigations/spectral-forgetful-chat/README.md).
+
+The [quartet spectral and directional filtration account](../../arguments/torus/chow_spectral_directional_filtration.md) (provisional) connects the finite multiplication algebra and symplectic pairing with the middle exceptional curve of the (A_3) quotient. It records why the CI Hilbert function alone does not force vanishing, why an actual torus limit can lose base flatness, and how simultaneous directional powers constrain the central binary ideal for sole support. Its follow-up identifies the outer nilpotent-layer bundles and a zero-moment multiplication-defect control. Further filtration work is parked pending a meaningful link to the moment.
+
 For an already given Chow-matched proper CI in characteristic zero, the
 [endpoint different](../../arguments/torus/chow_endpoint_different.md)
 reads the number of distinct supports from finite jets of the actual
