@@ -1,10 +1,10 @@
 # Classical Chow restriction, spectral completion and collision geometry
 
-**Scope.** Characteristic zero; cycles of translated smooth quartics with total multiplicity \(m\). This note organizes the established restriction, interpolation and moment formulas into the current moduli program. The interpretation of the FM fiber is scoped to distinct retained interior markings. See the [proof boundary](universal_first_moment_proof_boundary.md) for actual CI coverage.
+**Scope.** Characteristic zero; cycles of translated smooth quartics with total multiplicity \(m\). This note organizes the established restriction, interpolation and moment formulas into the current moduli program. **Use homogeneous coordinates throughout the primary formulation:** \([w_i:u_i:v_i]\) for residual Chow factors, \([u_i:v_i]\) for spectral points and all six dual Plücker coordinates for lines. Normalized formulas below are retained as explicitly local or scalar comparisons with earlier results, not as alternative global coordinates. The interpretation of the FM fiber is scoped to distinct retained interior markings. See the [proof boundary](universal_first_moment_proof_boundary.md) for actual CI coverage.
 
 ## From the classical Chow form to the spectral polynomial
 
-Write \(R_Z=\prod_i R_{C_i}^{n_i}\), \(\sum n_i=m\), a degree-\(4m\) section of \(\mathcal O_{\operatorname{Gr}(2,4)}(4m)\). The auxiliary parametrization \(C_i=[s^4:s^3t:u_i st^3:v_i t^4]\) identifies the existing family; it is not a separate coordinate model.
+Write \(R_Z=\prod_i R_{C_i}^{n_i}\), \(\sum n_i=m\), a degree-\(4m\) section of \(\mathcal O_{\operatorname{Gr}(2,4)}(4m)\). The homogeneous auxiliary parametrization \(C_i=[w_i s^4:w_i s^3t:u_i st^3:v_i t^4]\), \(w_i u_i v_i\ne0\), identifies the existing family; it is not a separate coordinate model. When comparing with older formulas written with \(w_i=1\), the two coefficients there are \(u_i/w_i,v_i/w_i\).
 
 Choose the skew axes \(L=\langle e_0,e_1\rangle\), \(L'=\langle e_2,e_3\rangle\). Their joining lines form the Segre surface \(\Sigma=L\times L'\) in the Grassmannian; \(\mathcal O(1)|_\Sigma=\mathcal O(1,1)\). For a line joining \([a:b]\) and \([c:d]\), the two plane equations restrict on \(C_i\) to \(s^3(at-bs)\) and \(t^3(cv_it-du_is)\). The binary resultant gives
 \[
@@ -12,24 +12,25 @@ Choose the skew axes \(L=\langle e_0,e_1\rangle\), \(L'=\langle e_2,e_3\rangle\)
 \]
 The degree-three endpoint contributions are the fixed base divisors of the two projections. The lines through \(e_0\) (\(b=0\)) and \(e_3\) (\(c=0\)) form fixed divisors in \(\Sigma\) with multiplicity three in this restriction, not generic intersection length three for an individual joining line. After removing the base divisors both projections from the quartic have degree one; the moving graph of incidence is a projectivity. This is the reason to choose these axes. The other complementary pairs give different moving degrees, including the degree-three map onto the same spectral graph for \(02|13\). See [the product-model derivation](transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces).
 
-Normalizing the moving factor on the interior gives
+The homogeneous moving factor gives
 \[
- R_Z|_\Sigma\doteq (bc)^{3m}H_Z(bc,ad),\qquad
- H_Z(A,B)=\prod_i(A-q_i B)^{n_i}.
+ R_Z|_\Sigma\doteq (bc)^{3m}\mathcal H_Z(bc,ad),\qquad
+ \mathcal H_Z(A,B)=\prod_i(v_i A-u_i B)^{n_i}.
 \]
+For comparison with earlier monic spectral formulas on the translated interior, write \(H_Z=\mathcal H_Z/\prod_i v_i^{n_i}\); \(q_i=u_i/v_i\) is the corresponding scalar expression of the homogeneous spectral mark \([u_i:v_i]\).
 The classical form has degree \(4m\) in six Plücker coordinates modulo the Plücker relation; its restriction has bidegree \((4m,4m)\); the binary spectral form has degree \(m\). The spectral polynomial can be the central working object because it is derived from the classical Chow form, not because it is an independent choice of coordinates.
 
 ## The intermediate plane zero-cycle Chow form
 
-Fix \(P=[1:1:0:0]\in L\), and \(\Pi=\langle P,L'\rangle=V(x_1-x_0)\). Since the plane equation pulls back to \(s^3(t-s)\), its intersection divisor on each \(C_i\) is \(3[e_3]+[P_i]\), with \(P_i=[1:1:u_i:v_i]\). In homogeneous plane coordinates \([x_0:x_2:x_3]\), the Chow form of the residual zero-cycle is
+Fix \(P=[1:1:0:0]\in L\), and \(\Pi=\langle P,L'\rangle=V(x_1-x_0)\). Since the plane equation pulls back to \(s^3(t-s)\), its intersection divisor on each \(C_i\) is \(3[e_3]+[P_i]\), with \(P_i=[w_i:w_i:u_i:v_i]\). In homogeneous plane coordinates \([x_0:x_2:x_3]\), the Chow form of the residual zero-cycle is
 \[
- \mathcal C_Z(X,Y,W)=\prod_i(X+u_iY+v_iW)^{n_i}.
+ \mathcal C_Z(X,Y,W)=\prod_i(w_iX+u_iY+v_iW)^{n_i}.
 \]
 Indeed restriction of \(R_Z\) to lines in \(\Pi\) is the Chow form of the proper plane-section cycle, up to scalar, with fixed factor \(W^{3m}\) for \(e_3\); removing it gives \(\mathcal C_Z\). This realizes the [existing paired coefficient polynomial](chow_arrangement_moments.md#the-homogeneous-transverse-chow-form-as-a-section-norm) as a classical zero-cycle Chow form. Each \(P_i\) recovers exactly one translated quartic, including multiplicity of its Chow factor. Thus this plane section, on the given family, loses no cycle information. It does not recover arbitrary embedded CI structures.
 
 The pencil of lines in \(\Pi\) through \(P\) is \(X=0\) in the dual plane. Projection from \(P\) onto \(L'\) maps \(P_i\) to \([u_i:v_i]\), and
 \[
- H_Z(A,B)=\frac{\mathcal C_Z(0,-B,A)}{\prod_i v_i^{n_i}}.
+ \mathcal H_Z(A,B)=\mathcal C_Z(0,-B,A).
 \]
 A spectral root describes an incident joining-line projectivity or, equivalently, the quadric \(Q_q=V(x_1x_2-qx_0x_3)\) containing the quartic. In particular \(H_Z(x_1x_2,x_0x_3)\) describes the corresponding weighted union in this quadric pencil. Different curves can have the same root: the fiber of the projection from \(P\) is a line with the disallowed points removed. The spectral roots specify carrier quadrics, not individual quartics. The ternary form recovers their pairing; the existing [paired interpolation theorem](spectral_interpolation_and_polar_saturation.md#2-kh-is-a-partial-fraction-interpolation-function) also recovers each curve from \(H\) and one degree-\((m-1)\) polynomial when the spectral values distinguish the support. Higher information is required at spectral collisions of distinct curves.
 
@@ -56,7 +57,7 @@ By the classical proper plane-section restriction of the Chow form,
 \]
 Thus the normal grading by \(X\) is exactly the \(p_{01}\)-grading on this plane of lines, and the spectral pencil is its line \(p_{01}=0\). The two axis tangent trisecants \(\langle e_0,e_1\rangle,\langle e_2,e_3\rangle\) (intrinsically distinguished by the ramified cubic ruling) give a larger canonical family: all lines joining them, the Segre quadric surface \(\Sigma_{01|23}=V(p_{01},p_{23})\cap\operatorname{Gr}(2,4)\). The above pencil is one ruling line on this surface. With axis coordinates \([a:b]\) and \([c:d]\), use rows \((-b,a,0,0),(0,0,-d,c)\), so the nonzero possible minors are \(p_{02}=bd,\ p_{03}=-bc,\ p_{12}=-ad,\ p_{13}=ac\). The earlier restriction therefore reads
 \[
- R_Z|_{\Sigma_{01|23}}\doteq p_{03}^{3m} H_Z(p_{03},p_{12}).
+ R_Z|_{\Sigma_{01|23}}\doteq p_{03}^{3m} \mathcal H_Z(p_{03},p_{12}).
 \]
 This is a homogeneous section of degree \(4m\) in the special Plücker coordinates, with the fixed contribution retained. The normalized spectral form is a degree-\(m\) binary form in \(p_{03},p_{12}\); the Plücker relation on the Segre surface is \(p_{03}p_{12}=p_{02}p_{13}\). The line \(\langle e_1,e_2\rangle=V(x_0,x_3)\), disjoint from every interior translated quartic, is the point \(p_{03}\ne0\) with all other coordinates zero. Its complementary line \(\langle e_0,e_3\rangle\) is the point \(p_{12}\ne0\); it meets the two endpoints. Do not conflate the primal line labels with the dual minor indices. The binary projection \([p_{03}:p_{12}]\) has base points on the Segre surface; use the homogeneous section identity rather than assert an everywhere-defined projection.
 
@@ -136,9 +137,9 @@ Under simultaneous pencil-preserving transformation of the marked representative
 
 ## Centroid and completion
 
-In the plane chart \(x_3=1\), the residual points have coordinates \((1/v_i,q_i)\). Their weighted affine centroid is
+For the local affine centroid interpretation in the plane chart \(x_3=1\), the residual points have coordinates \((w_i/v_i,q_i)\). Their weighted affine centroid is
 \[
- \bar P=\left(m^{-1}\sum_i n_i/v_i,\ m^{-1}\sum_i n_i q_i\right).
+ \bar P=\left(m^{-1}\sum_i n_i w_i/v_i,\ m^{-1}\sum_i n_i q_i\right).
 \]
 Thus \(M_1=0\) means the centroid lies on the distinguished line \(x_2=0\) of this affine plane. Equivalently the spectral divisor minus \(m[0]\) is trivial in the [generalized Jacobian with modulus \(2\infty\)](spectral_boundary_modulus.md#1-depression-is-a-first-order-boundary-trivialization). These are interpretations of the same distinguished coefficient, not consequences of translating the origin arbitrarily.
 
@@ -165,7 +166,7 @@ up to scalar. The residual-plane ternary Chow form, normalized to have coefficie
 \[
  D_Z(X,Y,W)=\frac{\mathcal C_Z(X,Y,W)}{\prod_i v_i^{n_i}}
  =\prod_i(W+q_iY+p_iX)^{n_i}
- =\sum_{j=0}^m X^j D_j(Y,W),\qquad p_i=1/v_i.
+ =\sum_{j=0}^m X^j D_j(Y,W),\qquad p_i=w_i/v_i.
 \]
 Here \(D_j\) is a binary form of degree \(m-j\); \(D_0(-B,A)=H_Z(A,B)\), and \(D_m=\prod_i p_i^{n_i}\ne0\) on the interior. The projectivity above sends \(D_Z\) to \(D_Z(\lambda^{-1}X,Y,W)\), so its coefficient blocks \(D_j\) have weights \(-j\); \(D_0\) is unchanged. This identifies the simultaneous pencil-preserving quotient directly in the Chow polynomial, with no new independent torus coordinates. For fixed \(H\), the quotient of the permitted coefficient blocks is their image in the weighted projective space of weights \(1,\ldots,m\), with weight \(j\) repeated \(m-j+1\) times and \(D_m\ne0\). The factored-polynomial incidence relations must still be imposed; arbitrary coefficient blocks are not arrangements. This is the ordinary geometric torus quotient on the indicated open, not a claim identifying its projective completion with a Chow quotient. For the standard distinction see [Kapranov](https://arxiv.org/abs/alg-geom/9210002) and [Dolgachev, Lectures on invariant theory](https://www.math.ens.psl.eu/~benoist/refs/Dolgachev.pdf), §3.3.
 
