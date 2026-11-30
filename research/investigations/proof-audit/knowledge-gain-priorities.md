@@ -1,8 +1,8 @@
-# Proof priorities by potential knowledge gain
+# Active research direction and retained mathematical questions
 
-**Status:** The sole strategic ranking of current research questions, not a new Result. Start at the [active front door](open-items.md) for the overall organization; use the canonical proof/framework owners for mathematical status. The [proof-dependency workbench](README.md) supports specific explanatory improvements, not a competing queue. A short coordinate-free proof can rank low here, while a proof retaining a small exact calculation can rank high.
+**Status:** The canonical active research agenda and retained KG questions. Start at the [active front door](open-items.md) for the overall organization; use the canonical proof/framework owners for mathematical status. The [proof-dependency workbench](README.md) supports specific explanatory improvements, not a competing queue.
 
-## Ranking rule and coverage
+## Research selection and coverage
 
 The problem is whether the **fixed** quartic
 \(C=[s^4:s^3t:st^3:t^4]\subset\mathbf P^3\) is a set-theoretic complete
@@ -15,7 +15,7 @@ identity alone does not explain this geometry.
 
 The current research direction is set by the research lead (29 November 2026): **UM1 is the sole active objective**, with the birational geometry of Chow-coordinate moduli and their forgetful maps as the principal investigation. This supersedes the previous comparative ranking; the retained KG entries are a resource for mathematical connections, not competing assignments. Evaluate tasks by what they reveal about the spaces, maps and first-moment geometry. Do not require an immediate obstruction or even a known proof bridge to pursue a promising geometric question.
 
-## Ranked research problems
+## Active and parked research problems
 
 | Status | Stable ID | Question |
 | --- | --- | --- |
@@ -543,6 +543,12 @@ The sole current research objective is the universal first-moment conjecture, \(
 Use the homogeneous Chow form as coordinates, with component products on the marked space and the full paired coefficient presentation on cycles. The binary spectral form is a projection; its distinguished first coefficient is \(M_1\) up to sign. Study the induced torus action on Chow forms where its geometric structure is relevant; do not maintain transverse torus coordinates as a parallel description. Start from [F-0010](../../frameworks/chow-realization/index.md#current-research-direction), [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md), [marked boundary](../../arguments/torus/marked_chow_configuration_boundary.md) and [relative projectivities](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces).
 
 Study the marked and unmarked configuration spaces, the images and fibers of factor-deletion maps and subcycle correspondences, and compatible birational models, including collision strata. Determine which structures of the actual realization locus these maps recover, which are lost, and how the distinguished coefficient behaves. The reduced quartic models are established controls; arbitrary repeated-cycle actual CI presentations remain the general question. Do not assume that deletion preserves CI realizability or that a compactification of cycles supplies a family of actual embedded CIs. Seek structural explanations and use existing moduli theory before inventing new constructions.
+
+### First geometric comparisons within KG02
+
+Begin with the first partial \((2,1,1)\) collision in the centered quartic family in the [marked arrangement account](../../arguments/torus/marked_arrangement_forgetful_geometry.md). Compare the actual flat embedded CI limit supplied by the carrier and mate with the limits of the proper-subset evaluation kernels and forgetful maps. This directly measures what the marked Chow construction forgets about a known actual family; do not assume the reduced subset kernels extend by the same rules as the full CI. Establish the maps and their fibers before asking what they imply for \(M_1\). The [spectral origin-forgetting example](../../arguments/torus/marked_arrangement_forgetful_geometry.md#forgetting-the-spectral-origin) is a distinct control where a boundary fiber already grows in dimension.
+
+A complementary bounded comparison is the [moving joining-axis limit](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces), where the restricted Chow divisor depends on the approach even with fixed special axes. The first partial collision is the initial preference because it compares the marked model with an actual embedded realization directly. The moving-axis example is useful for deciding what additional path or framing information is needed. The [boundary factor recovery](../../arguments/torus/marked_chow_configuration_boundary.md#geometric-recovery-of-boundary-factors) separates geometric uniqueness of the Chow factors from scheme-theoretic properties of the product map. Reassess after identifying the maps on the first collision; avoid extrapolating from a single family to all collision strata.
 
 ### Retained complementary source comparisons
 
