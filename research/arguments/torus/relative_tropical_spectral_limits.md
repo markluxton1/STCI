@@ -91,6 +91,30 @@ For more general paths the order and leading coefficient of the sum must be dist
 
 The original [source-level identity](spectral_jacobian_first_jet_bridge.md) is \(2M_1=\operatorname{Res}_{f_0,g_0}(ps-qr)\) for an actual proper homogeneous pair with entire translated support; [proof boundary](universal_first_moment_proof_boundary.md) records the proved scope and open first-jet isotropy question. The new relative construction provides a boundary model preserving the target, not an independent proof of its vanishing. The precise next comparison is whether the full flat CI degeneration, lifted to the spectral graph (or an appropriate logarithmic model), induces a canonical finite spectral divisor with the same binary Chow polynomial and whether its limiting source jets impose parallelism of the augmented sections. Keep both the full initial ideal and the rescaled first-jet residue; naive initial forms of the two generators need not generate the full flat ideal. The spectral boundary makes the requisite normalization explicit. Stop pursuing ordinary cycle tropicalization alone: the fixed-limit example proves information loss. Prefer a source-compatible resolved degeneration to introducing additional combinatorial invariants that already assume trace zero.
 
+### The first-jet residue under this one-parameter action
+
+There is an exact source comparison using the already established first-jet pairing, before trying to compute any initial ideal. In the notation of the source theorem write \(x=x_1,y=x_2\), \(h=ps-qr\) for the numerator. For \(t\ne0\) take transformed equations
+\[
+ F_t=c_F(t)F(x_0/t,x_1/t,x_2,x_3),\qquad
+ G_t=c_G(t)G(x_0/t,x_1/t,x_2,x_3).
+\]
+Here the nonzero scalar powers can be chosen independently to clear negative powers. Let \(\phi_t(x,y)=(x/t,y)\). Their binary restrictions are \(c_F\phi_t^*f_0,c_G\phi_t^*g_0\); the first jets in the \(x_0\)-direction have an extra factor \(t^{-1}\), whereas those in the \(x_3\)-direction do not. Therefore
+\[
+ h_t=c_Fc_Gt^{-1}\phi_t^*h,\qquad
+ \frac{h_t\,dx\wedge dy}{f_{0,t}g_{0,t}}=
+ \phi_t^*\left(\frac{h\,dx\wedge dy}{f_0g_0}\right).
+\]
+The ordinary Grothendieck residue change-of-variables formula gives exactly
+\[
+ \operatorname{Res}_{f_{0,t},g_{0,t}}(h_t)
+ =\operatorname{Res}_{f_0,g_0}(h)=2M_1.
+\]
+This is consistent with the Chow calculation for all actual pairs, not just invariant or reduced ideals. It holds on the punctured family without a flatness assumption at \(t=0\).
+
+On the projective disjoint line the same comparison is the pullback of the two-open Koszul/Serre residue cocycle \(h(x,y)(x\,dy-y\,dx)/(f_0g_0)\). The graph of the inverse scaling on \(\mathbf P^1_L\times\mathbf A^1\) is the blowup of \((x/y,t)=(0,0)\); the special exceptional line carries the original coordinate \([x/t:y]\), and the strict transform of the old special fiber maps to the opposite fixed point. On the exceptional line the pulled-back *cocycle* is the original one, not a new vanishing condition. This is a standard graph/deformation-to-normal-cone computation; no ordinary global differential with that expression is asserted. One may read it on the pulled-back cover determined by \(f_0,g_0\), which covers the inverse-scaled line because the restrictions are coprime. Thus merely resolving the isotrivial scaling on the source line recovers the original residue, with no reason for it to vanish. This is not a proof that a full ambient log model cannot impose further restrictions.
+
+**Reassessment.** There are now two routes: (i) compute a full initial ideal with a source-compatible marked boundary and ask what extra conditions properness imposes on the exceptional source cocycle; (ii) seek a non-isotrivial degeneration within the actual realization locus whose limiting residue can be computed independently (e.g. a limit in an already proved invariant stratum with the normalized spectral coefficient surviving). Route (ii) would have substantive leverage if existence and coefficient survival could be proved; a common diagonal automorphism alone supplies neither. Route (i) remains useful if it reveals constraints beyond equivariance. Do not infer isotropy from ordinary balancing or from the pullback comparison.
+
 ## Literature and scope
 
 - Losev–Manin, *New moduli spaces of pointed curves and pencils of flat connections*; [Nabijou, Toric configuration spaces: the bipermutahedron and beyond](https://doi.org/10.1007/s00209-024-03608-3), universal curve via the permutohedral forgetful map. [Ulirsch, Tropical geometry of moduli spaces of weighted stable curves](https://doi.org/10.1112/jlms/jdv032), weighted tropical skeleton and tautological maps. These supply the spectral compactification with special endpoints, not a CI realization theorem.
