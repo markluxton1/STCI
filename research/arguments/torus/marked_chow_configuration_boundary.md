@@ -27,6 +27,32 @@ The two quotient tori have dimensions \(3m-1\) and \(2m\), respectively for \(L_
 
 For the other family, use the forgetful map \(S^{m+1}\to S^m\) and marked sections \(\gamma_i(\sigma)=(\sigma,s_i)\). Over the distinct interior configuration locus the ambient threefold family is \(B_m^\circ\times X\); its marked subfamily is the union \(\pi(P)=s_i\) inside it. Its fiber is precisely the \(m\) disjoint embedded curves in \(X\), not a single curve. Evaluation identifies their endpoint sections. The full arrangement Chow form is the product of the individual Chow forms; passing to unordered configurations is optional and loses only the labels. The normalization of the cycle closure is \(\operatorname{Sym}^m S\): multiplication is proper, generically one-to-one on unordered distinct interior orbits and has finite fibers (only finitely many effective degree-four subcycles of any fixed cycle). In characteristic zero, generic injectivity implies birationality; normality follows from the finite quotient of the normal product. This does not give a canonical length-\(m\) scheme at a collision. The spectral polynomial \(\prod(T-q_i S)\) is one projection of the full Chow form.
 
+### Diagonal sections and first-moment completion
+
+See [classical Chow restriction, spectral completion and collision geometry](chow_section_spectral_geometry.md) for the residual-plane interpretation of these maps, the geometric meaning of the centered-completion fiber, and the precise remaining CI question. FM is a natural candidate for following distinct-translate geometry across collisions, rather than merely a resolution of the ambient product.
+
+The forgetful map \(S^m\to S^{m-1}\) on ordered Chow factors is the product projection. Its \(m-1\) tautological sections repeat a factor:
+\[
+ \gamma_i(R_1,\ldots,R_{m-1})=(R_1,\ldots,R_{m-1},R_i).
+\]
+Their images are precisely the pair diagonals involving the last label. They meet where the retained factors coincide. These sections of a configuration projection differ from the two endpoint sections of the longitudinal curve family \(X\to S\). On the unordered Chow image, adding a repeated factor requires marking which factor is repeated.
+
+Use homogeneous spectral marks \([u_i:v_i]\) and residual Chow marks \([w_i:u_i:v_i]\) on the translated interior \(w_i u_i v_i\ne0\). For the retained occurrences let
+\[
+ \mathcal H_{m-1}(A,B)=\prod_{i<m}(v_iA-u_iB)
+ =\sum_j h'_j A^{m-1-j}B^j.
+\]
+The centered spectral completion is the homogeneous graph
+\[
+ h'_0u_m-h'_1v_m=0,\qquad [u_m:v_m]=[h'_1:h'_0],
+ \qquad \mathcal H_m=\mathcal H_{m-1}(h'_0 A-h'_1B).
+\]
+The polynomial equality uses the displayed representative of the added factor. On the translated interior \(h'_0\ne0\); require \(h'_1\ne0\) for an interior completion and \(h'_1v_i-h'_0u_i\ne0\) to avoid a retained spectral mark. The same bracket vanishes at the meeting of a repeated-factor section and the centered graph. The unordered add-one-factor correspondence is likewise determined by the first two homogeneous spectral coefficients.
+
+For full Chow configurations, the spectral projection is \(\pi_{\rm sp}([w:u:v])=[u:v]\) on the residual-plane interior. The centered-completion fiber is the part of the projective line \(h'_0u_m-h'_1v_m=0\) in the allowed single-factor space, not generally a single Chow factor. Actual CI realizability imposes further conditions. Thus the spectral graph is a section wherever \((h'_0,h'_1)\ne(0,0)\), while its full Chow pullback is a family of completions. At the projective boundary the incidence equation alone does not resolve the base locus where both coefficients vanish; the graph closure and the affine section must be distinguished. This differs from [forgetting the spectral origin](marked_arrangement_forgetful_geometry.md#forgetting-the-spectral-origin), which retains all component labels and forgets the origin. Both ambient simultaneous symmetry quotients preserve the graph and the forgetful maps on the interior. 
+
+The product model and the Fulton–MacPherson model answer different questions. For a smooth refinement \(S'\to S\), the classical \(S'[m]\) resolves the diagonals of \((S')^m\) and records relative collision directions and scales. In the forgetful map to \(S'[m-1]\), over distinct retained points the fiber is the blowup of \(S'\) at those points, with an exceptional \(\mathbf P^1\) for each possible collision of the added point. Consequently a repeated-factor section of the product does not canonically specify a lift to this forgetful space. The classical FM universal expanded family \(S'[m-1]^+\to S'[m-1]\), which does carry disjoint marking sections, should not be identified with the higher-dimensional forgetful configuration space \(S'[m]\to S'[m-1]\) (see [Fulton–MacPherson](https://annals.math.princeton.edu/1994/139-1/p06) and [Kim–Kresch–Oh, §2.1](https://arxiv.org/abs/1105.6143)). The product is our underlying Chow model; FM, the all-subsets Hilbert model and other refinements are available when their extra information answers a geometric question. Compare the [existing arrangement-first model](marked_arrangement_forgetful_geometry.md#7-arrangement-first-compactification).
+
 ### Geometric recovery of boundary factors
 
 In fact the normalization map from \(\operatorname{Sym}^m S\) to the product Chow image is injective on geometric points also on the boundary. The [single-factor fan and limit cycles](chow_quotient_fan_and_blowup_comparison.md#3-four-torus-fixed-chow-limit-cycles) have four one-dimensional orbits. Their nonfixed cycles consist of a quartic in the coordinate plane \(013\) or \(023\), or a cubic in plane \(123\) plus \(L_{01}\), or a cubic in plane \(012\) plus \(L_{23}\). In each case the irreducible plane curve identifies the boundary orbit and its parameter: its three exponent weights, after subtracting the lowest weight, have relatively prime differences, and the primitive binomial coefficient recovers the point of the one-dimensional orbit. Interior factors are irreducible quartics not contained in a plane. Thus all interior and nonfixed boundary factors can be recovered with multiplicity from the irreducible nonline components of the cycle. Subtract them, including their line components.
