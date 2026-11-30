@@ -323,7 +323,7 @@ so the norm exclusion does not dispose of this constructive family.
 ## V. Bounded source questions and geometric alternatives
 
 The [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-owns the task comparison. The current Chow question should retain the actual
+sets UM1 as the sole active objective through the birational geometry of Chow-coordinate moduli and forgetful maps. The actual-source comparison recorded here remains a resource for that investigation. It retains the actual
 source presentation of \(J\), \(\tau J\), their sum and intersection,
 including both Koszul maps, the induced multiplication and first-normal
 coincidence loci. A useful probe must distinguish the required nonzero-moment
@@ -331,7 +331,7 @@ source from known sign-breaking zero-moment thickenings. Merely finding
 saturation torsion, a nonstandard class, or another free replacement is
 insufficient. The original universal UM1 assertion remains open.
 
-Independent alternatives remain concrete:
+Other retained mathematical comparisons include:
 
 - Test a surviving endpoint algebra by its full two-lattice interpolation,
   section splitting, actual multiplication, contact correction and fixed-involution movement,
@@ -347,15 +347,14 @@ Independent alternatives remain concrete:
   absorption control. Normal-flat generic-CI comparison is no longer an open
   test; non-normal-flat behavior and global source lifting remain genuine.
 
-These comparisons do not establish a strict expected-payoff ranking over the
-whole elliptic support test or independent carrier/graph approaches. Stability
+These comparisons preserve the scope of the earlier synthesis; they are not the current task ranking. Stability
 means no further supported change after feeding the combined account back
 through its owners; it does not mean that another pass failed to prove UM1.
 The present account retains exact unknowns requiring new source restrictions,
 realizations or boundary-jet cancellation, rather than declaring them absent
 because an earlier synthesis did not construct them.
 
-The [cycle-first geometric synthesis](transverse_coefficient_realization_synthesis.md) adds provisional interfaces to these alternatives: the common product-model equations, the full plane-CI family and its generator bundles, and the separated conormal and marked log-pair geometries. The first conductor layer and the twisted corner differential again separate a scalar trace from actual section descent. No added universal vanishing follows. The [current queue](../../investigations/proof-audit/knowledge-gain-priorities.md#concrete-alternatives-within-and-beyond-chow) records a bounded plane-family comparison; stable extension across marking collisions remains separate from embedded CI limits. This later integration does not extend the prior independent review or synthesis stopping scope recorded below.
+The [cycle-first geometric synthesis](transverse_coefficient_realization_synthesis.md) adds provisional interfaces to these alternatives: the common product-model equations, the full plane-CI family and its generator bundles, and the separated conormal and marked log-pair geometries. The first conductor layer and the twisted corner differential again separate a scalar trace from actual section descent. No added universal vanishing follows. The [retained source comparisons](../../investigations/proof-audit/knowledge-gain-priorities.md#concrete-alternatives-within-and-beyond-chow) include a bounded plane-family comparison; stable extension across marking collisions remains separate from embedded CI limits. This later integration does not extend the prior independent review or synthesis stopping scope recorded below.
 
 The [November 26 literature discovery review](../../literature/chow_realization_connections.md) adds bounded geometric alternatives: the existing wonderful model for character incidence, multigraded projection reconstruction, the provisional affine equal-degree source morphism, and a smoothing-sensitive sectional discriminant. None supplies the missing universal cancellation or an independent review of new arguments. The earlier stopping judgment below concerns its original scope, not these new research tests.
 
@@ -373,8 +372,6 @@ organizing object, interpretation, remaining gap or comparison of actual
 next tasks. The reduced-quartet blowup control was checked against the
 existing four-quartet CI: collective gluing prevents applying an individual
 no-lift conclusion componentwise. Thus even that control does not select
-another unrestricted obstruction or new priority. Further progress now
-needs new source/multiplication information, compatible realizations,
-conductor gluing or a cancellation law on the existing norm. This is a
+another unrestricted obstruction or new priority. The earlier synthesis identified source/multiplication information, compatible realizations, conductor gluing and norm cancellation as possible directions. The subsequent focus on moduli and forgetful geometry is a change in research direction, not a change in these established mathematical statements. This is a
 stable assessment of the available mathematics, not a proof that further
 insight is impossible or that UM1 or unrestricted STCI is resolved.
