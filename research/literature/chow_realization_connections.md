@@ -104,7 +104,7 @@ unequal-degree ambient parameter space has an explicit common-factor
 locus. The full MMP statements are confined to the indicated
 degenerate cases (not general \(N=3,a,b\ge2\)). In the binary
 homogeneous punctual case \(a<b\) complete curves of proper CI ideals
-exist. The compactification retains all graded Hilbert pieces and
+exist. The multigraded Hilbert compactification retains all graded Hilbert pieces and
 gives a useful model of movement even with constant support.
 
 This directly strengthens our way of thinking about the
@@ -115,19 +115,19 @@ ideals, and cannot be obtained by a nonconstant complete curve in
 the ordered product of polynomial projective spaces avoiding the
 ample resultant divisor. The degree-adapted quotient is crucial.
 
-The [equal-degree Chow fiber comparison](../arguments/torus/chow_realization_moment_separation.md#source-parameter-space-and-equal-degree-chow-fibers)
-is a small project-specific transfer: the line resultant gives a
-linear system in the ample Plücker power on the Grassmannian of
-pencils, so the proper-CI-to-Chow map is affine there. A nonconstant
-complete family with a fixed Chow point cannot stay inside that
-proper-pencil locus. This is a geometric explanation of why a
-fixed-cycle Hilbert compactification needs non-CI limits; it is
-not a way to force a proper invariant limit. In unequal degrees,
-track the two tautological generator lines and the actual resultant
-base ideal instead of assuming the same ampleness. Compare these
+The [equal-degree Chow fiber comparison](../arguments/torus/chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers)
+shows that a nonconstant complete fixed-cycle family of equal-degree
+pencils must leave the proper-pencil locus. Tracking the two generator
+lines and the resultant base ideal in unequal degrees gives a numerical
+condition on complete source curves. Compare these
 spaces with the existing
 [common-quadric resultant graph](../arguments/equations/common_quadric_resultant_blowup.md);
 Benoist's birational contractions are not automatically that graph.
+
+The [binary substitution transfer](../arguments/torus/chow_source_parameter_geometry.md#complete-curves-in-unequal-degree-translated-cycle-fibers)
+now supplies complete unequal-degree source curves over actual translated
+cycles. The larger plane-pencil completion and descent questions remain
+open because these families need not have trivial generator bundles.
 
 A bounded useful next question is whether a known moving punctual
 family in Benoist's model can be completed to the required full
@@ -136,12 +136,6 @@ its minimal-generator lines then are. Use the actual non-invariant
 quartic pair as a comparison; do not infer a global realization
 from the punctual family alone. The problem is source descent,
 not another classification of all local complete intersections.
-
-The source argument also compares the resultant class \(\mathcal O(b,a)\)
-with Benoist's explicit nef cone: for \(1<a<b\) it is outside that cone
-on the compact equation bundle. This locates the exact obstruction to
-transferring the equal-degree affineness proof; it is not a proof of
-nonaffineness of the unequal-degree proper locus or its Chow fibers.
 
 ## Enriching Chow with a limiting discriminant
 
