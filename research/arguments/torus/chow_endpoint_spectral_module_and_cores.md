@@ -108,3 +108,73 @@ A useful quantitative interpretation follows from Gorenstein local duality: \(\e
 The two complete moving endpoint families thus encode finite jets whose colength is the ordinary length-\(3m\) plane section plus exactly the conductor discrepancy of the finite modification. This is not merely a Smith-factor length of one section.
 
 The important transfer is the core theorem and its explicit bounded generator test in terms of the same spectral polynomial at both endpoints. The polynomial supplies the characteristic relation for \(\theta_\epsilon\); the conductor depends on the actual \(\mathcal A_\epsilon\)-lattice in the generic algebra, not just those eigenvalues. The next question, if useful for UM1, is how the two lattices with the prescribed global homogeneous equations constrain that conductor membership; neither the characteristic relation nor the core formula alone establishes \(h_1=0\) or joint recovery in all degrees. Independent mathematical review of these applications remains outstanding.
+
+
+## 4. Resolve the spectral pencil: the part of the conductor determined by the polynomial
+
+Keep \(B=\mathbf P^1_{[s:t]}\times\mathbf P^1_{[S:T]}\) and \(\Delta_Z=V(\mathcal H_Z(tT,sS))\). The pencil \([tT:sS]\) has two simple base points, \(t=S=0\) and \(s=T=0\). Blow them up (equivalently take the graph of the pencil); over the spectral interior \(uv\ne0\) the graph is isomorphic to the product of the first projective line with the spectral interior, via
+\[
+ ([s:t],[u:v])\longmapsto([s:t],[vt:us],[u:v]).
+\]
+On this open each divisor \(v_i tT-u_i sS=0\) has strict transform the fiber over \([u_i:v_i]\). The same statement scheme-theoretically with powers gives
+\[
+ \Delta_Z^+=\mathbf P^1\times\mathscr D_Z,\qquad
+ \mathscr D_Z=V(\mathcal H_Z(A,B))\subset\mathbf P^1_{[A:B]} .
+\]
+The repeated factors remain repeated; this is not normalization of a nonreduced scheme. The graph of the pencil uses the standard blowup construction (the two local generators form a regular sequence). This intermediate refinement separates spectral marks only, and must not be confused with the previously studied [fully separated transverse model](tropical_thickenings_and_endpoint_duality.md#actual-endpoint-lattices-and-the-full-conductor-boundary).
+
+At either spectral corner use the local uniformizers \(r,\theta\) of the base given by \(r=t/s,\theta=S/T\) or \(r=T/S,\theta=s/t\), respectively. Write \(R=k[[r]]\) and \(\lambda=\theta/r\). In these local frames the polynomial defining the *weighted spectral divisor* has monic representative
+\[
+ f_r(Y)=\prod_i(Y-r\,v_i/u_i)^{n_i},\qquad
+ f_1(Y)=\prod_i(Y-v_i/u_i)^{n_i}.
+\]
+Let \(C=R[Y]/(f_r)\) with \(Y=\theta\), and \(C^+=R[\lambda]/(f_1)\). The strict transform is the finite birational extension \(C\subset C^+\), \(\theta=r\lambda\). Here birational includes equality of total quotient algebras, not reducedness. Both are free of rank \(m\) over \(R\), and
+\[
+ C=\bigoplus_{j=0}^{m-1}r^jR\lambda^j\subset
+ C^+=\bigoplus_{j=0}^{m-1}R\lambda^j .
+\]
+Hence the exact elementary divisors of this spectral modification are \(0,1,\ldots,m-1\) and its quotient length is \(\binom m2\). These are universal for the weighted divisor, irrespective of the locations or coincidences of the interior spectral marks. They are not the elementary divisors of an arbitrary actual endpoint algebra.
+
+The classical finite-flat duality and monogenic Frobenius pairing give its exact conductor, including repeated factors:
+\[
+ C:C^+=r^{m-1}C^+ .
+\]
+For a short proof, let \(L\) be the coefficient of \(\lambda^{m-1}\) in the monic standard basis of \(C^+\). The product pairing \(L(xy)\) is perfect over \(R\) (its Gram matrix is anti-triangular with units on the anti-diagonal). Similarly \(r^{-(m-1)}L\) is the top-coefficient functional in the \(\theta\) basis of \(C\). Thus \(C\) is self-dual for the latter functional, and the dual of \(C^+\) is \(r^{m-1}C^+\). As in the previous conductor computation, the dual of a finite extension of the self-dual ring is its conductor: test products with all elements of \(C\) to pass from scalar integrality to membership in \(C\). This is the familiar multiplicity-minus-one conductor contribution of a plane blowup, with a direct proof valid also for nonreduced homogeneous spectral divisors. The finite duality input is [Stacks, Lemma 49.16.1](https://stacks.math.columbia.edu/tag/0C16) and the finite relative dualizing module \(\operatorname{Hom}_R(C,R)\); the calculation uses no separable trace pairing. Applying the same description after deleting a marked occurrence changes \(m\) to \(m-1\); the spectral corner discrepancy changes by \(m-1\), independent of the removed value. This describes only the universal spectral modification, not a deletion on actual CI schemes.
+
+## 5. Transfer to the actual endpoint lattices, and isolate the missing information
+
+Use the actual local \(\mathcal A=\mathcal A_\epsilon\), \(\mathcal B=\mathcal A[\theta]\) from Section 2. Its generic Artinian algebra over \(K=k((r))\) has rank \(m\), and Cayley--Hamilton for \(\theta/r=\lambda\) makes \(\lambda\) integral over \(R\). The strict transform of the actual \(W\) after the spectral corner blowup is locally
+\[
+ \mathcal B^+=\mathcal B[\lambda].
+\]
+Indeed all reduced slopes \(v_i/u_i\) are finite and nonzero, so the strict transform lies in the \(r\)-chart, and primary contraction describes this ring inside the generic algebra. The actual slope algebra \(R[\lambda]\) need not have rank \(m\): write \(p_\lambda\in k[Y]\) for the minimal polynomial over \(K\), of degree \(\ell\le m\). It has constant coefficients since it is a product of powers of the linear factors of \(f_1\). Its exponent at each distinct slope is the largest nilpotence index there, rather than the sum of the generic lengths. Thus the spectral algebra generated by the actual slope may be a proper quotient of the weighted spectral algebra. In particular, \(\ell=m\) is the precise cyclicity condition for multiplication by the slope on the generic rank-\(m\) algebra. It is equivalent to the whole generic algebra being generated by that one element: the injection of \(K[Y]/(p_\lambda)\) is then between equal-dimensional vector spaces. Distinct spectral marks on a reduced arrangement imply cyclicity, but arbitrary repeated schemes need not satisfy it.
+
+For all actual schemes, \(\mathcal B^+=\sum_{j=0}^{\ell-1}\mathcal B\lambda^j\) and \(r^j\lambda^j=\theta^j\in\mathcal B\). Consequently
+\[
+ r^{\ell-1}\mathcal B^+\subset\mathcal B.
+\]
+This bounds the extra spectral-corner modification and is sharp for the monogenic spectral lattice itself. It is not a bound on the full discrepancy between the separated transverse model and \(Z\).
+
+In the generically cyclic case we obtain an exact comparison of the actual and spectral conductors. Regard \(C\), \(C^+\), \(\mathcal A\), \(\mathcal B\), \(\mathcal B^+\) as orders in the same generic algebra \(Q\). We have \(C\subset\mathcal B\), \(C^+\subset\mathcal B^+\), and \(\mathcal A\subset\mathcal B\subset\mathcal B^+\); no containment of \(\mathcal A\) in \(C\), or of \(\mathcal B\) in \(C^+\), is assumed. The Gorenstein local CI \(\mathcal A\) has a relative Frobenius functional \(L_{\mathcal A}\) over \(R\), for example the relative CI residue for the two actual local equations, with the relative plane coordinates ordered. The monogenic ring \(C\) has \(L_C=r^{-(m-1)}L\). On the common generic algebra both are perfect product pairings, so there is a unique unit \(g\in Q^\times\) such that
+\[
+ L_{\mathcal A}(x)=L_C(gx).
+\]
+For any common overorder \(D\) of \(\mathcal A,C\), the preceding lattice-dual argument yields
+\[
+ \mathcal A:D=g^{-1}(C:D).
+\]
+For \(D=\mathcal B^+\), the already-computed conductor \(C:C^+=r^{m-1}C^+\) gives
+\[
+ C:\mathcal B^+=r^{m-1}(C^+:\mathcal B^+),\qquad
+ \boxed{\mathcal A:\mathcal B^+
+   =g^{-1}r^{m-1}(C^+:\mathcal B^+).}
+\]
+Indeed an element carrying \(\mathcal B^+\) into \(C\) carries it into \(C:C^+\), since \(\mathcal B^+\) is a \(C^+\)-algebra; the converse is immediate. This isolates a completely known spectral factor, an actual change of dualizing frame \(g\), and the residual discrepancy of the actual strict transform from the separated spectral model. For the original one-line blowup conductor use \(\mathcal A:\mathcal B=g^{-1}(C:\mathcal B)\); do not replace it by the refined conductor without the additional modification. The core of the actual trisecant ideal remains \(c_\epsilon(\mathcal A:\mathcal B)\), not \(c_\epsilon(\mathcal A:\mathcal B^+)\).
+
+There is a direct link to the same two global equations. The classical relative residue trace identity for a finite free CI in two variables gives \(L_{\mathcal A}(J_{\mathcal A} x)=\operatorname{Tr}(x)\), where \(J_{\mathcal A}\) is the relative Jacobian determinant in those coordinates. The monogenic version gives \(L_C(f_r'(\theta)x)=\operatorname{Tr}(x)\). Perfection implies
+\[
+ g J_{\mathcal A}= f_r'(\theta)
+\]
+in the generic algebra. In the reduced cyclic case this determines \(g=f_r'(\theta)/J_{\mathcal A}\); in the nonreduced cyclic case neither derivative is a unit in the thick factors, and division is invalid. The identity remains valid and determines only the appropriate socle-weighted information about \(g\). These are precisely the classical trace/dualizing identities already used in [the spectral-Jacobian bridge](spectral_jacobian_first_jet_bridge.md); the change of frame explains their role in the core comparison.
+
+The homogeneous first coefficient remains equivalent to \(\operatorname{Tr}(\lambda^{-1})=0\) in the rank-\(m\) generic algebra. The universal spectral corner conductor and its length are independent of that trace. Thus the spectral blowup alone cannot prove UM1: the actual endpoint lattices and their globally compatible residue frames are indispensable. The exact comparison above reduces the cyclic case to those explicit data; it makes no assertion of cyclicity in general, and does not assume the separated spectral algebra equals the actual strict transform. A further proof route should first establish a meaningful relation between the actual frames at the two ends or show how to treat the noncyclic generic algebras, rather than repeat a numerical conductor estimate. These applications of established blowup and finite duality theory require independent review.
