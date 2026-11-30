@@ -15,6 +15,8 @@ identity alone does not explain this geometry.
 
 The current research direction is set by the research lead (29 November 2026): **UM1 is the sole active objective**, with the birational geometry of Chow-coordinate moduli and their forgetful maps as the principal investigation. This supersedes the previous comparative ranking; the retained KG entries are a resource for mathematical connections, not competing assignments. Evaluate tasks by what they reveal about the spaces, maps and first-moment geometry. Do not require an immediate obstruction or even a known proof bridge to pursue a promising geometric question.
 
+**Notation and current understanding (30 November).** Retain homogeneous Chow factors \([w_i:u_i:v_i]\), spectral marks \([u_i:v_i]\), and all six dual Plücker coordinates. The homogeneous first coefficient \(h_1\) defines the UM1 hypersurface. The [homogeneous invariant ring, factor expansion, and normal-incidence reconstruction](../../arguments/torus/chow_section_spectral_geometry.md) organize the recent geometric discussion; preserve simultaneous ambient symmetry quotients throughout. The special-line Chow jet explains why the first spectral coefficient is visible before relative within-carrier information enters. Understand the connection of these Chow coefficients and embedded normal incidence to the same two actual homogeneous sections before committing to a new proof route. Keep affine jet and affine configuration comparisons only within their stated scope; do not assume spectral data determine embedded schemes.
+
 ## Active and parked research problems
 
 | Status | Stable ID | Question |
