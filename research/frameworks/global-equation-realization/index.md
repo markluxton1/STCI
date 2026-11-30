@@ -61,6 +61,15 @@ translated-cycle realization and the high-multiplicity sole-support stratum
 are not imposed. The full
 same-source spectral and Jacobian memberships remain essential.
 
+The [two-slot boundary control](../../arguments/torus/spectral_toric_boundary_jet_control.md#matching-all-five-low-trace-values-at-arbitrary-boundary-depth)
+strengthens the comparison simultaneously: for any finite opposite block-action
+boundary depth \(N\), suitable actual proper containing pairs in degree
+\(D=4(2N+4)\) match a reduced translated CI at both boundaries and have
+arbitrary \(\Theta\) while satisfying all five low trace targets and the
+leading Jacobian class. Their residual components remain outside the translated
+family. The degree grows with \(N\); exact growing-depth support criteria
+and fixed-rank whole-support tests retain their scope.
+
 The [residual-linkage source identity](../../results/chow_moment_residual_speciality.md)
 identifies \(h^1(\mathcal O_R(b-4))\) with
 \(\dim(I_{Z_{\rm red}})_a-\dim J_a\): vanishing exhausts the reduced
@@ -102,7 +111,14 @@ CIs can have equal coordinate marginals but different mixed moments;
 actual flat degree-eight source families can keep that entire cycle and
 central residue algebra fixed while changing generic nilpotent shape.
 The Jacobian-weighted pairing has the nilradical as its radical in
-characteristic zero. These statements add understanding, not UM1 coverage.
+characteristic zero.
+
+The [endpoint-slope calculation](../../arguments/torus/residue_cycle_and_scheme.md#endpoint-slope-cyclicity-can-change-in-the-same-fixed-cycle-family)
+sharpens this distinction: in that fixed-cycle \((8,8)\) family the slope's
+minimal-polynomial degree changes from twelve to the full rank sixteen,
+while its characteristic polynomial, central binary CI and first residue
+stay fixed. Thus the endpoint cyclicity hypothesis is genuine embedded
+source data even when the entire paired Chow cycle has been recovered.
 
 The [Hilbert-form control](../../arguments/torus/chow_hilbert_symplectic_form.md)
 shows why axis collapse and a Gorenstein center do not force isotropy.

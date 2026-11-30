@@ -1,6 +1,6 @@
 # Projected collisions, Gelfand–MacPherson and the CGK comparison
 
-**Status.** November 29, 2026. Established external theorems, elementary applications to the framed Chow configuration, and a candidate negative answer to the natural CGK/Grassmannian Chow-quotient isomorphism. Proof pending independent review; novelty not established. The reason for the comparison is to understand the geometry of projection and forgetting at collisions, not to replace the active UM1 problem with a general compactification problem.
+**Status.** November 29, 2026. Established external theorems and applications to the framed Chow configuration, including nonextension of the natural CGK-to-Grassmannian comparison and a birational contraction in the opposite direction. Independent correctness review on November 30 reconstructed Sections 1–4 and the elementary coefficient and recentered-subset maps in Section 5; novelty and publication priority are not established. The reason for the comparison is to understand the geometry of projection and forgetting at collisions, not to replace the active UM1 problem with a general compactification problem.
 
 ## 1. The spectral projection is a marked contraction
 
@@ -16,7 +16,7 @@ In these coordinates the \(P\)-column is \((1,0,0)^{\mathsf t}\); intersect the 
 \]
 The deletion maps and contraction commute wherever both composites are defined generically, hence on their common Chow quotient by separatedness. Interpret the rank-two quotient as \(\overline M_{0,m+2}\). The projective plane frame consisting of the three ordered noncollinear marks leaves diagonal transformations; the quotient forgets their two scaling parameters. The spectral quotient retains the ordered marks but forgets common scaling. Centeredness is invariant under that scaling, but actual embedded realization and its collisions should be compared with the framed spaces, not identified with these quotients automatically. For generic configurations these residual diagonal transformations are induced by ambient diagonal projectivities preserving the translated family.
 
-## 2. The question from Giansiracusa–Wu and a candidate negative answer
+## 2. The question from Giansiracusa–Wu and nonextension of the natural map
 
 Work over \(\mathbf C\) as in [Giansiracusa–Wu, arXiv:1909.13333](https://arxiv.org/abs/1909.13333), Theorems 1.2–1.3 and §6. Write
 \[
@@ -26,7 +26,7 @@ where \(S\) has block sizes \((d,1,\ldots,1)\), with \(m\) singleton blocks. The
 \(\mathbf P\operatorname{Hom}(\mathbf C^d,\mathbf C^{d+1})\times(\mathbf P^d)^m\)
 by \(\mathrm{GL}_{d+1}\), where the first factor parameterizes a framed hyperplane on its full-rank open. The dense configuration quotient is birational to \(T_{d,m}\), the smooth projective CGK compactification of distinct points of \(\mathbf A^d\) modulo translation and homothety. Gallardo–Giansiracusa [arXiv:1509.03608](https://arxiv.org/abs/1509.03608) identify \(T_{d,m}\) with the normalization of the nonreductive Chow quotient for the group fixing the hyperplane pointwise. The question is whether the natural birational map \(T_{d,m}\dashrightarrow Y_{d,m}\) is an isomorphism.
 
-**Candidate proposition.** For \(d\ge2\) and \(m\ge d+3\), this natural birational map does not even extend to a morphism. In particular passing to the normalization of \(Y_{d,m}\) cannot repair it.
+**Proposition.** For \(d\ge2\) and \(m\ge d+3\), this natural birational map does not even extend to a morphism. In particular passing to the normalization of \(Y_{d,m}\) cannot repair it.
 
 **Proof.** By Giansiracusa–Wu Theorem 1.2, projection away from the entire size-\(d\) block defines a morphism
 \[
@@ -43,7 +43,7 @@ This disproves the natural extension, not arbitrary abstract isomorphism of the 
 
 ### A positive replacement: a birational contraction to CGK
 
-**Candidate stronger correction (independent review and priority check outstanding).** For \(d\ge1,m\ge2\) over \(\mathbf C\), the natural birational comparison extends in the opposite direction:
+**Opposite-direction contraction (independently reconstructed; priority not established).** For \(d\ge1,m\ge2\) over \(\mathbf C\), the natural birational comparison extends in the opposite direction:
 \[
  Y_{d,m}\longrightarrow T_{d,m}.
 \]
@@ -55,7 +55,7 @@ We construct a morphism \(Y_{d,m}\to\mathbf P(W_{[m]})\) by a single GIT lineari
 
 On the dense matrix slice with hyperplane columns \(\binom{I_d}{0}\) and point columns \(\binom{P_i}{1}\), a Plücker minor using \(k\) singleton columns is, up to sign, a homogeneous translation-invariant determinant of degree \(k-1\) in the affine points. The minors using all \(d\) hyperplane columns and one singleton, denoted \(D_i\), evaluate to 1. Minors replacing one hyperplane column by a second singleton are the components of \(P_i-P_j\), up to signs. Every monomial of degree \(NL\) and weight \(N(dL-1,2,\ldots,2)\) therefore restricts to a degree-\(N\) polynomial in the differences: its total deficit in hyperplane columns is exactly \(N\). Plücker generators span the homogeneous ring, and restricting a semi-invariant to the slice is injective, since row operations and block scaling saturate a dense open (the fixed degree accounts for row determinants). Conversely every linear difference occurs in degree one of this regraded invariant ring: multiply its minor by \(D_i D_j\prod_{\ell\notin\{i,j\}}D_\ell^2\). This has degree \(2m-1\), each singleton weight 2, and block weight \(dL-1\). Products span all homogeneous polynomials on \(W_{[m]}\). Consequently the regraded invariant ring is precisely \(\operatorname{Sym}(W_{[m]}^\vee)\), and the GIT quotient is \(\mathbf P(W_{[m]})\). The generic map is the affine shape projection.
 
-Block deletion followed by the same GIT construction for every \(J\) now gives a morphism from \(Y_{d,m}\) into the product of all shape spaces. Its image is exactly the CGK graph closure: the generic maps agree, the source is proper and irreducible, and its reduced image is that closure. The morphism factors through the closed reduced CGK variety since the source is reduced. It is birational on generic configurations, and compatible with deletion by equality on the dense open and separatedness. This proves the proposed replacement subject to independent reconstruction of the standard GIT and FM inputs. For \(d=1\) the original equality is already Kapranov's theorem, \(T_{1,m}=\overline M_{0,m+1}\). For higher \(d\), characterizing the fibers of the contraction and its equality range is a nontrivial follow-up, not resolved by the proof. The new point is that the block-torus Chow quotient appears to refine, rather than coincide with, the CGK screen compactification. The 2018 nonreductive normalization theorem remains a different established equality. Targeted searches did not establish priority for the contraction.
+Block deletion followed by the same GIT construction for every \(J\) now gives a morphism from \(Y_{d,m}\) into the product of all shape spaces. Its image is exactly the CGK graph closure: the generic maps agree, the source is proper and irreducible, and its reduced image is that closure. The morphism factors through the closed reduced CGK variety since the source is reduced. It is birational on generic configurations, and compatible with deletion by equality on the dense open and separatedness. Independent correctness review reconstructed the GIT invariant ring, checked the nondegenerate-linearization hypothesis against Kapranov and the block-deletion hypothesis against Giansiracusa–Wu, and identified the subset-shape closure with the CGK deepest FM fiber. For \(d=1\) the original equality is already Kapranov's theorem, \(T_{1,m}=\overline M_{0,m+1}\). For higher \(d\), characterizing the fibers of the contraction and its equality range is a nontrivial follow-up, not resolved by the proof. The new point is that the block-torus Chow quotient appears to refine, rather than coincide with, the CGK screen compactification. The 2018 nonreductive normalization theorem remains a different established equality. Targeted searches did not establish priority for the contraction.
 
 ## 3. Direct transfer: full Chow collisions and spectral collisions are different
 
@@ -114,4 +114,4 @@ On projectivization these are linear projections, undefined where all retained r
 
 ## References and scope
 
-See [literature connections](../../literature/chow_realization_connections.md#gelfandmacpherson-cgk-and-the-loss-of-projection-data) for the checked theorem numbers and relevant weighted/flag configuration work. Independent reconstruction is needed before promoting the candidate negative answer or the FM applications. The counterexample concerns a natural map of compactifications and is independent of the special quartic; the centered extension and projected-collision comparison transfer directly to our problem.
+See [literature connections](../../literature/chow_realization_connections.md#gelfandmacpherson-cgk-and-the-loss-of-projection-data) for the checked theorem numbers and relevant weighted/flag configuration work. The independent correctness review covers the nonextension, opposite-direction contraction, projected-collision counterexample, smooth-base-change graph construction and affine centered FM splitting. It does not identify the contraction fibers, settle priority, or establish an extension of actual CI realization loci. The counterexample concerns a natural map of compactifications and is independent of the special quartic; the centered extension and projected-collision comparison transfer directly to our problem.

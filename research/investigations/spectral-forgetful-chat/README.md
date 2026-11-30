@@ -6,8 +6,8 @@
 - [Part II: symplectic pairing, McKay geometry and directional nilpotence](02-symplectic-directions.md)
 - [Part III: nilpotent flags, redirect to Chow moduli, and forgetful maps](03-filtration-and-forgetful.md)
 
-Mathematical owners on this draft branch:
+Current mathematical owners:
 - [Quartet spectra, directional limits and nilpotent filtration](../../arguments/torus/chow_spectral_directional_filtration.md)
 - [Spectral forgetful maps: collision strata and limits of the criterion](../../arguments/torus/spectral_forgetful_collision_strata.md)
 
-The inherited reviewed results are linked by the owners. The new investigations remain provisional. The user-directed preservation of conversation history is an exception to the usual preference for deleting development narrative after integration; it is not a second canonical mathematical account.
+The inherited results, current statements and their review status are recorded by the mathematical owners above. This archive preserves the conversation state, including statements later corrected or superseded; it does not prescribe current research tasks. The user-directed preservation of conversation history is an exception to the usual preference for deleting development narrative after integration; it is not a second canonical mathematical account.

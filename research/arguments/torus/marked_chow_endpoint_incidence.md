@@ -53,7 +53,7 @@ For a reduced \((3,4)\) CI the Hilbert polynomial \(12d-18\) requires \(\delta_0
 \]
 Its closure is the cuspidal cubic parametrized by \([Q:S]\mapsto[cQ^3:QS^2:S^3]\), with cusp at infinity. Three distinct finite points are collinear iff their monic cubic is missing the quadratic term, i.e. \(\sum q_i=0\). This is the familiar additive group law on a cuspidal cubic. In particular the intersection of the vertical-marking stratum and the opposite collinearity discriminant restricts, off the collision diagonals, to the first-moment hyperplane. Endpoint exchange leaves \(q=\alpha/\beta\) unchanged. No new CI coverage follows: the reduced moment assertion was already known. What is new in this interpretation is the appearance of the cuspidal spectral line from the actual opposite endpoint map, rather than its independent introduction by a generalized-Jacobian modulus.
 
-The [spectral resonance account](spectral_resonance_endpoint_interpolation.md) extends this fixed-cubic-carrier interpretation to all sizes using the weighted endpoint spaces: the normalized interpolation determinant for each subcycle is its first moment. It includes the spectral Cartier-divisor collision extension and exact reduced rank jumps, provisionally pending independent review.
+The [spectral resonance account](spectral_resonance_endpoint_interpolation.md) extends this fixed-cubic-carrier interpretation to all sizes using the weighted endpoint spaces: the normalized interpolation determinant for each subcycle is its first moment. It includes the independently checked spectral Cartier-divisor collision extension and exact reduced rank jumps; its fixed-carrier hypotheses remain essential.
 
 ## 3. Four markings: same ranks, different realization
 

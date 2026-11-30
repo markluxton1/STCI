@@ -136,7 +136,7 @@ In each row below the listed vectors belong to \(\mathcal E-v_0\). The first and
 | \((4,1)\) | \((-1,0), (-2,1), (-3,2), (-4,3)\) |
 | \((3,1)\) | \((1,0), (-1,1), (-3,2)\) |
 
-Every lattice point of a chart cone lies in one of these subcones. Its coordinates in that unimodular pair are nonnegative integers, so it belongs to \(\mathbf N(\mathcal E-v_0)\). Thus each chart semigroup is saturated in \(\mathbf Z^2\), and its ring is normal. This proves in every characteristic that the embedded single-orbit Chow closure \(S\) is the toric surface of (2).
+Every lattice point of a chart cone lies in one of these subcones. Its coordinates in that unimodular pair are nonnegative integers, so it belongs to \(\mathbf N(\mathcal E-v_0)\). Thus each chart semigroup is saturated in \(\mathbf Z^2\), and its ring is normal. This proves in every characteristic that the embedded single-orbit Chow closure \(S\) is the toric surface of (2). Independent correctness review on November 30 reconstructed the four saturated chart semigroups, the vertex-chart cover and the coefficient-weight independence used here. The conclusion concerns the single-orbit cycle closure; it does not assert normality or flatness of a universal embedded family.
 
 ## 4. Graph of the rational quotient versus the \(V_5\) contraction
 

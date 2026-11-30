@@ -71,6 +71,15 @@ linear/square traces and the required mixed trace, on actual equations
 through \(C\). This does not allow repairing every prescribed exceptional
 first jet or identify the full source-incidence image as unrestricted.
 
+The [two-slot boundary control](../../arguments/torus/spectral_toric_boundary_jet_control.md#matching-all-five-low-trace-values-at-arbitrary-boundary-depth)
+strengthens the comparison simultaneously: for any finite opposite block-action
+boundary depth \(N\), suitable actual proper containing pairs in degree
+\(D=4(2N+4)\) match a reduced translated CI at both boundaries and have
+arbitrary \(\Theta\) while satisfying all five low trace targets and the
+leading Jacobian class. Their residual components remain outside the translated
+family. The degree grows with \(N\); exact growing-depth support criteria
+and fixed-rank whole-support tests retain their scope.
+
 For any homogeneous form nonzero on a characteristic-zero CI supported on
 the fixed quartic, its degree gives a lower bound on the generic length of
 its multiplication image. The proof maps the last conormal layer of the

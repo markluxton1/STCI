@@ -1,6 +1,6 @@
 # Two-sided spectral toric boundary jets do not determine source isotropy uniformly in degree
 
-**Status:** provisional November 30 calculation, pending independent review. This is a comparison with actual proper equation pairs, not an example violating UM1. It sharpens the information-loss warning in [relative tropical spectral limits](relative_tropical_spectral_limits.md) and is distinct from the [fixed center-jet](sole_support_first_jet_gate.md) and [fixed-depth determinant](../../results/fixed_depth_determinant_incidence.md) controls. The latter fix jets at the disjoint line; here we fix jets at both ends of an ambient one-parameter toric degeneration and vary the center jets.
+**Scoped independent correctness review (2026-11-30):** reconstructed properness and finite freeness, reducedness of the unperturbed arrangement, both full flat ideals and finite boundary jets, the residue and multiplication traces, and the residual-support calculation. The two-slot strengthening below was independently checked by direct normal-form reduction. This compares actual proper equation pairs, not examples violating UM1. It sharpens the information-loss warning in [relative tropical spectral limits](relative_tropical_spectral_limits.md) and differs from the [fixed center-jet](sole_support_first_jet_gate.md) and [fixed-depth determinant](../../results/fixed_depth_determinant_incidence.md) controls: here both ends of an ambient toric degeneration are fixed to finite order while center jets vary.
 
 ## Question and established input
 
@@ -79,8 +79,41 @@ The distinct intrinsic weights force \(u=v\), \(v^d=1\); conversely these \(d\) 
 
 There is also loss of spectral information even within actual reduced translated CI pairs: replace the two unperturbed binomial coefficients by arbitrary nonzero \(c,e\). The same two full initial ideals occur while the spectral roots and binary polynomial vary (\(v^d=c^{-1}\), \(u^D=e v^{3d}\)). This is not a zero versus nonzero moment counterexample; the moments of all those arrangements vanish by the existing invariant theorem.
 
+## Matching all five low trace values at arbitrary boundary depth
+
+The boundary control can also satisfy every linear and quadratic trace value in the [actual-source compatibility theorem](second_layer_source_compatibility.md#5-uniform-compatibility-on-every-binary-ci-center), including its leading spectral–Jacobian condition. Write \((z,x,y,w)=(x_0,x_1,x_2,x_3)\). For a prescribed \(N\ge0\), choose
+\[
+j=N+1,\qquad k=N+3,\qquad d=2N+4,\qquad D=4d,
+\]
+and put
+\[
+T_h=zQx^{D-h-2}y^{h-1},\qquad U_h=wQx^{h-1}y^{D-h-2}.
+\]
+For any scalar \(\theta\), define
+\[
+\begin{aligned}
+F&=x^D-z^{3d}w^d+T_j+T_k,\\
+G&=y^D-z^dw^{3d}+A U_j+B U_k,\\
+A&=\frac{(2k-1)\theta}{2(k-j)},\qquad
+B=-\frac{(2j-1)\theta}{2(k-j)}.
+\end{aligned}
+\]
+These are proper containing pairs with the same center \((x^D,y^D)\). Each slot has boundary orders \(h,d-h\); their minimum is \(N+1\), so both full normalized ideals agree with the reduced unperturbed CI modulo \(t^{N+1}\). The center residue is \(\Theta=A+B=\theta\), while
+\[
+\operatorname{Tr}(x)=\operatorname{Tr}(y)=
+\operatorname{Tr}(x^2)=\operatorname{Tr}(y^2)=0,\qquad
+\operatorname{Tr}(xy)=\bigl((2j+1)A+(2k+1)B\bigr)zw=2\theta zw.
+\]
+Here is a direct verification of the trace coverage. There are no second normal layers. The degree-drop-one substitutions for an \(F\)-slot \(h\) and a \(G\)-slot \(\ell\) change fiber exponents by \((-h-1,h)\) and \((\ell,-\ell-1)\). A mixed diagonal contribution when multiplying by \(x^\alpha y^{2-\alpha}\) therefore requires \(\ell-h+\alpha=1\). The separated slots admit only the matched case \(\alpha=1,\ell=h\); it has the already computed weight \(2h+1\). Two substitutions from the same equation cannot contribute to any quadratic diagonal because all slots are positive. The linear diagonals would require slot zero, also absent. All other reductions drop fiber degree at least three. The [leading-class equivalence](second_layer_source_compatibility.md#3-the-leading-spectraljacobian-test-and-its-normalization) consequently gives \(\Delta\in(F,G)+(z,w)^3\).
+
+Residual support persists for every \(\theta\). The restriction of \(F\), divided by its intrinsic monomial, is
+\[
+1-v^d+(v-u)u^{j-1}r^{2j-1}+(v-u)u^{k-1}r^{2k-1}.
+\]
+Its distinct powers force \(u=v,\ v^d=1\), and \(G\) contains all those \(d\) translates. At them all perturbation gradient rows are proportional to \(d(v-u)\). Their products cancel, and the cross terms have only the nonzero powers \(\pm(2j-1),\pm(2k-1)\); the transverse determinant retains the same nonzero constant term as above. Thus every translated component has multiplicity one and the remaining degree \(D^2-4d\) lies outside the translated family. Even these five exact low trace values, their equivalent leading Jacobian class, and arbitrarily deep two-sided boundary jets together leave the source residue arbitrary.
+
 ## Consequence and reassessment
 
 The spectral-character kernel in the ambient projective cocharacter lattice has rank two, generated by the block action \((1,1,0,0)\) and the intrinsic action \((0,1,3,4)\). Varying the lift of the spectral ray by the intrinsic action can expose the perturbations: their relative intrinsic weights are \(\pm(2j-1)\). Thus the example does not rule out compatibility between the different lifted initial ideals, the full support-recognition identities, or all-degree exact information. But the intrinsic-direction full-ideal framework already exists; a continuation must identify a new relation *between* the lifts, not simply recompute it in another coordinate system.
 
-The result is a uniform-depth negative control for the proposed block-action route. Ordinary tropicalization, augmentation by the sum, and two-sided boundary jets alone provide no independent source vanishing mechanism. The remaining meaningful question is whether exact translated-support incidence imposes new compatibility on the two-dimensional kernel's lifted limits; pursue only if a specific relation not already supplied by the existing residue, norm, or intrinsic torus frameworks is identified. A different substantive direction would investigate non-isotrivial families in actual source moduli, rather than another isotrivial limit of the same pair.
+The result is a uniform-depth negative control for the block-action comparison, even combined with all five low trace tests and the leading spectral–Jacobian class. Ordinary tropicalization, augmentation by the sum, and these boundary jets provide no independent source vanishing mechanism. Exact translated-support incidence and compatibility across the kernel's different lifts remain possible sources of additional relations, but the existing residue, norm and intrinsic-torus identities must be accounted for before such a relation supplies new information. Non-isotrivial families inside actual source moduli are another bounded alternative whose existence and coefficient behavior would require proof. These are open comparisons, not additional selected research tasks.

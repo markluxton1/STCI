@@ -108,7 +108,7 @@ They reduce to
 \]
 By descending induction, \(j=\ell\) kills middle values, \(j=\ell-1\) gives the common scalar, and subsequent identities determine two more values at each end. Perfect graded CI duality \(B_i\otimes B_{d-i}\to B_d\) reconstructs endpoint tangent vectors, so \(c=0\) implies \(e_0=e_\infty=0\) and \(M_1=0\). Both functionals annihilate \(L^2\); if \(a\le b\) then
 \[
- [x^{\ell+1}y^{\ell-1}](f^2H)=[x^{\ell-1}y^{\ell+1}](f^2H)=0
+ \operatorname{coeff}_{x^{\ell+1}y^{\ell-1}}(f^2H)=\operatorname{coeff}_{x^{\ell-1}y^{\ell+1}}(f^2H)=0
  \quad (\deg H=b-a-1).
 \]
 These restrict the smaller central binary form, but \(c=0\) is not established.

@@ -86,6 +86,15 @@ Sylvester index or resolve the nonprimitive source incidence.
 
 ### Chow cycles, actual equations, and finite source depth
 
+The characteristic-zero [product Chow isomorphism](arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power)
+identifies the product image with the symmetric power of the single-orbit
+Chow surface, including repeated and toric boundary factors. The
+[spectral degree tests](arguments/torus/spectral_closure_degree_tests.md)
+separate the reduced/invariant \((4,b)\) spectral image closure from
+the balanced locus for \(b>4\); they do not construct a balanced
+non-invariant counterexample. The actual realization image and its
+embedded source fibers remain distinct from this now identified cycle base.
+
 The [literature discovery synthesis](literature/chow_realization_connections.md) connects character-layer compactifications, multigraded reconstruction, actual CI parameter spaces and limiting sectional discriminants. The [provisional equal-degree source argument](arguments/torus/chow_source_parameter_geometry.md) shows that the proper-pencil Chow morphism is affine in equal degrees. The same account constructs complete curves in some unequal-degree translated-cycle fibers. The geometry and realization of arbitrary fibers remain open.
 
 The [Chow realization framework](frameworks/chow-realization/index.md)
@@ -136,6 +145,11 @@ intersection can be reduced with residual curves; both carriers can be normal
 and integral, smooth along all of \(C\), and generically transverse there.
 This closes that low-test vanishing attempt, not the full translated-source
 incidence; \(\Theta=2M_1\) still requires the latter hypothesis.
+The [two-slot toric-boundary control](arguments/torus/spectral_toric_boundary_jet_control.md#matching-all-five-low-trace-values-at-arbitrary-boundary-depth)
+additionally fixes both block-action boundary jets through arbitrary prescribed
+finite depth, in a degree growing with that depth, while meeting the same
+low trace targets with arbitrary source residue. Its nontranslated residual
+support remains essential.
 
 The [full residue criterion](arguments/torus/sole_support_first_jet_gate.md#full-exact-stci-jet-criterion-ideal-powers-and-the-perfect-residue-pairing)
 is a finite exact sole-support system in each bidegree. Explicit actual pairs
@@ -147,9 +161,9 @@ exact component multiplicities. The [saturation and interpolation theorem](argum
 shows that the opposite coefficient chains impose equivalent membership on
 coordinate-saturated ideals, including full-translated-support CIs. A second
 polarization adds boundary coverage, not an independent cofactor obstruction.
-On the stratum of distinct spectral values, \((H,K)\) recovers all paired
-torus parameters, even with repeated multiplicities; collisions need higher
-polars. This parameter compression does not replace full-chain membership or
+On the stratum of distinct spectral values, \((H,K)\) recovers the full
+paired Chow configuration, even with repeated multiplicities; collisions
+need higher polars or the mixed-residue tower below. This parameter compression does not replace full-chain membership or
 the norm condition by the two first polars.
 
 The [paired source determinant](arguments/torus/chow_arrangement_moments.md#a-two-operator-determinant-recovers-the-full-transverse-chow-polynomial)
@@ -161,7 +175,10 @@ also has flat actual-source controls: the full spectrum and central binary
 CI can stay fixed as generic nilpotent multiplication changes. The perfect
 unweighted pairing, its Jacobian-weighted traces and the actual multiplication
 are different levels of information. These observations refine the current
-M₁ investigation without proving universal vanishing.
+M₁ investigation without proving universal vanishing. The same fixed-cycle
+family also changes the endpoint slope from noncyclic (minimal-polynomial
+degree twelve) to cyclic (degree sixteen), so cycle recovery does not remove
+that endpoint hypothesis.
 
 The [paired source determinant](arguments/torus/chow_arrangement_moments.md#a-two-operator-determinant-recovers-the-full-transverse-chow-polynomial)
 recovers the full transverse Chow polynomial on the translated locus and
@@ -179,8 +196,11 @@ characteristic tests from fixed containing surfaces. In the larger degree
 range these pairs can be reduced intersections of normal integral carriers,
 smooth and generically transverse along \(C\). Thus pure truncated
 targets really occur on residual pairs; the roots-of-unity cycle controls
-remain distinct statements about translated cycles. The obstruction needs
-full growing-depth or simultaneous source information. Fixed-rank full
+remain distinct statements about translated cycles. These controls compare
+containing pairs with residual support; they do not preserve the full
+translated-cycle incidence or a prescribed high multiplicity on \(C\).
+A vanishing argument using those coefficients needs additional information.
+Fixed-rank full
 support tests, including the elliptic rank-twelve algebra, are unaffected.
 
 The [sharp center-jet calculation](arguments/torus/chow_matched_equation_layers.md#sharpness-and-the-last-missing-center-layer)

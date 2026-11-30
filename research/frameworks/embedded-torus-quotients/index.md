@@ -30,6 +30,12 @@ example or descent assertion.
 
 The constant-image results do not by themselves cover moving transverse quotients.
 
+For cycle coordinates use the [homogeneous paired Chow formulation](../chow-realization/index.md#scope).
+The Laurent algebra here is retained to study embedded multiplication and
+its orbitwise variation. The characteristic-zero product cycle space is
+\(\operatorname{Sym}^m S\), including repeated and boundary factors; the
+actual moving quotient and its endpoint descent are additional source data.
+
 ### Universal full-Chow envelope above every moving quotient
 
 The [Chow realization framework](../chow-realization/index.md) follows
@@ -92,6 +98,13 @@ actual reduced CI arrangements. The full joint spectrum still forgets
 the nilpotent multiplication of the moving quotient; the
 [cycle/scheme comparison](../../arguments/torus/residue_cycle_and_scheme.md)
 gives actual flat controls of that distinction.
+
+The [endpoint-slope calculation](../../arguments/torus/residue_cycle_and_scheme.md#endpoint-slope-cyclicity-can-change-in-the-same-fixed-cycle-family)
+sharpens this distinction: in that fixed-cycle \((8,8)\) family the slope's
+minimal-polynomial degree changes from twelve to the full rank sixteen,
+while its characteristic polynomial, central binary CI and first residue
+stay fixed. Thus the endpoint cyclicity hypothesis is genuine embedded
+source data even when the entire paired Chow cycle has been recovered.
 
 The [opposite quadric–cubic Chow polarization](../../arguments/torus/weighted_chow_quadric_cubic_polarizations.md) sharpens the constant fat-envelope source below: two degree-\((2m,\ldots,3m)\) coefficient chains, sharing the quadric-spectrum term, generate **the same dense-torus ordinary-power envelope** and have combined radical exactly the translated support. Their first opposite polars satisfy a homogeneous syzygy with coefficient \(M_1\). This gives lower-degree input for comparing the **same actual global two-generator quotient** with the moving-quotient and two-endpoint descent theorems. It does **not** extend the sole-supported movement bounds R-0072 to multiple supports, nor prove first-moment vanishing.
 
