@@ -77,7 +77,7 @@ result records are unchanged.
 
 ## The explicit quartic Bézout representation
 
-**Scope:** classical binary resultant specialized to the fixed parametrization; recovered from the 28 November 2026 Chow-form discussion. This is not a new STCI obstruction.
+**Scope:** classical binary resultant specialized to the fixed parametrization; recovered from the 28 November 2026 Chow-form discussion. The matrix gives a concrete Chow-coordinate model and an incidence-length interpretation.
 
 A line is the intersection of independent planes with coefficient rows \(a,b\). Use **dual** Plücker coordinates \(p_{ij}=a_i b_j-a_j b_i\), rather than the primal coordinates of a basis of the line. Pull back to the normalization:
 \[
