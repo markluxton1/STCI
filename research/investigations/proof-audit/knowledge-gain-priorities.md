@@ -15,6 +15,8 @@ identity alone does not explain this geometry.
 
 The current research direction is set by the research lead (29 November 2026): **UM1 is the sole active objective**, with the birational geometry of Chow-coordinate moduli and their forgetful maps as the principal investigation. This supersedes the previous comparative ranking; the retained KG entries are a resource for mathematical connections, not competing assignments. Evaluate tasks by what they reveal about the spaces, maps and first-moment geometry. Do not require an immediate obstruction or even a known proof bridge to pursue a promising geometric question.
 
+**Notation and current understanding (30 November).** Retain homogeneous Chow factors \([w_i:u_i:v_i]\), spectral marks \([u_i:v_i]\), and all six dual Plücker coordinates. The homogeneous first coefficient \(h_1\) defines the UM1 hypersurface. The [homogeneous invariant ring, factor expansion, and normal-incidence reconstruction](../../arguments/torus/chow_section_spectral_geometry.md) organize the recent geometric discussion; preserve simultaneous ambient symmetry quotients throughout. The special-line Chow jet explains why the first spectral coefficient is visible before relative within-carrier information enters. Understand the connection of these Chow coefficients and embedded normal incidence to the same two actual homogeneous sections before committing to a new proof route. Keep affine jet and affine configuration comparisons only within their stated scope; do not assume spectral data determine embedded schemes.
+
 ## Active and parked research problems
 
 | Status | Stable ID | Question |
@@ -540,9 +542,13 @@ The sole current research objective is the universal first-moment conjecture, \(
 
 ### The current Chow question
 
-Use the homogeneous Chow form as coordinates, with component products on the marked space and the full paired coefficient presentation on cycles. The binary spectral form is a projection; its distinguished first coefficient is \(M_1\) up to sign. Study the induced torus action on Chow forms where its geometric structure is relevant; do not maintain transverse torus coordinates as a parallel description. Start from [F-0010](../../frameworks/chow-realization/index.md#current-research-direction), [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md), [marked boundary](../../arguments/torus/marked_chow_configuration_boundary.md) and [relative projectivities](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces).
+Use the homogeneous Chow form as coordinates, with component products on the marked space and the full paired coefficient presentation on cycles. The binary spectral form \(\mathcal H_\sigma=\prod_i(v_iA-u_iB)^{n_i}\) is a projection. Its distinguished coefficient is \(h_1=[A^{m-1}B]\mathcal H_\sigma\); on the translated interior \(M_1=-h_1/h_0\). Study the induced torus action on Chow forms where its geometric structure is relevant; do not maintain transverse torus coordinates as a parallel description. Start from [F-0010](../../frameworks/chow-realization/index.md#current-research-direction), [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md), [marked boundary](../../arguments/torus/marked_chow_configuration_boundary.md) and [relative projectivities](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces).
+
+In characteristic zero, the [cycle product isomorphism](../../arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power) identifies the full Chow cycle base with \(\operatorname{Sym}^m S\), including repeated and toric boundary factors. Its plane-section inverse recovers cycle parameters. A comparison with actual source spaces can now use the symmetric-power local rings directly, including along the collision strata.
 
 Study the marked and unmarked configuration spaces, the images and fibers of factor-deletion maps and subcycle correspondences, and compatible birational models, including collision strata. Determine which structures of the actual realization locus these maps recover, which are lost, and how the distinguished coefficient behaves. The reduced quartic models are established controls; arbitrary repeated-cycle actual CI presentations remain the general question. Do not assume that deletion preserves CI realizability or that a compactification of cycles supplies a family of actual embedded CIs. Seek structural explanations and use existing moduli theory before inventing new constructions.
+
+**Stopping decision (30 November, homogeneous endpoint conversation).** The [conversation coverage map](../../arguments/torus/chow_homogeneous_endpoint_conversation_coverage.md) records all intermediate work and the reason for parking the conductor route. Plane liaison, joint recovery on the two-line blowup, the actual Sylvester quotient, ideal cores, and the universal spectral corner conductor give precise source-to-cycle comparisons. The final dualizing-frame identity is ordinary adjunction; the exact logarithmic descent criterion is again equivalent to the existing separate-residue condition \(h_1=0\), without a new mechanism forcing it. Do not continue calculating conductor layers, splitting types, or numerical bounds merely to elaborate this same condition. Return to the actual Chow realization locus and its forgetful maps; draw on these tools only when a concrete geometric question warrants them. Independent correctness review reconstructed the source-recovery and core applications; the actual cyclicity hypotheses and the absence of a universal joint-recovery or vanishing theorem are retained.
 
 ### General geometric program and useful examples within KG02
 
@@ -552,17 +558,63 @@ The aim is a structural understanding of the moduli and their maps, guided by ex
 - **Forgetful maps:** Study their images, fibers, birational properties, exceptional loci and compatibility, including the difference between marked deletion and unmarked subcycle correspondences. Use established moduli theory to identify general mechanisms and which features require additional data.
 - **Realization:** Understand how the locus of actual complete intersections maps into these spaces, including repeated cycles, and which structures and compatibilities it inherits. Relate this geometry to the distinguished first coefficient without requiring every intermediate insight to prove its vanishing.
 
+The [classical Chow restriction and spectral geometry](../../arguments/torus/chow_section_spectral_geometry.md) gives a particularly direct organizing model: the residual plane zero-cycle Chow form recovers the arrangement, and projection of its points yields the spectral polynomial. The unique centered spectral completion constrains each forgetful fiber to a distinguished carrier quadric, not a unique full Chow factor. Study the possible relations on spectral roots or coefficients for actual CI images, including which additional conditions require the full paired configuration. Fulton–MacPherson can carry distinct-translate geometry across collisions, but the full fixed-degree reduced-CI Chow closure does not contain every actual repeated-cycle realization: the [exceptional (4,4) cycle](../../arguments/torus/quartic_hilbert_chow_limits.md#chow-closure-and-full-opposite-limits) already lies outside it. Containment after spectral projection is a separate unresolved question, and the [quartic-mate degree tests](../../arguments/torus/spectral_closure_degree_tests.md) show that invariant spectral closure is a stronger target than UM1 for (4,b), b>4. Determine what compatibility persists and what is missing; the centered condition already holds on finite spectral limits of reduced CIs.
+
 These are connected questions, not a prescribed sequence of tasks or a demand for a complete general theory before using examples. Choose particular families, computations or examples when they illuminate the geometry, suggest a general statement, distinguish possible models or test a proposed construction. A genuinely new phenomenon in an example can be a reason to pursue it. Feed what is learned back into the structural questions; do not classify multiplicity partitions for their own sake.
 
 Several existing examples have specific roles in this program. The partial \((2,1,1)\) collision in the centered quartic family in the [marked arrangement account](../../arguments/torus/marked_arrangement_forgetful_geometry.md) provides a known actual embedded CI family against which one can compare the behavior of proper-subset evaluation kernels and forgetful maps. Its value is to clarify the relation between extension of the marked Chow model and extension of embedded realization data: the subset kernels need not extend by the rules for the full CI. It is a useful example if that comparison would reveal the general behavior or identify missing hypotheses, not a designated first task. The [spectral origin-forgetting example](../../arguments/torus/marked_arrangement_forgetful_geometry.md#forgetting-the-spectral-origin) exhibits a positive-dimensional boundary fiber and can guide the study of exceptional loci. The [moving joining-axis limit](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces) shows why degeneration paths or framing can matter for restricted Chow divisors. The [boundary factor recovery](../../arguments/torus/marked_chow_configuration_boundary.md#geometric-recovery-of-boundary-factors) separates geometric uniqueness of factors from the scheme-theoretic properties of the product map.
 
 Select and reassess the next investigation by its expected contribution to the general questions, including insights that arise from examples; no fixed example order or classification program is imposed.
 
+The strongest current comparison is the actual paired-Chow image on weighted
+support-block collision strata and its compatibility with marked forgetful
+maps. Distinct spectra and the first two collision excesses in the stated
+large-degree range already satisfy UM1 by existing residual-speciality
+results, so generic occurrence-deletion alone misses the unknown image.
+The known symmetric-power cycle base removes the normalization-only question;
+it does not recover actual CI presentations over its singular strata.
+The [spectral closure degree tests](../../arguments/torus/spectral_closure_degree_tests.md)
+further distinguish the reduced/invariant \((4,b)\) spectral closure from
+the balanced locus when \(b>4\). That stronger closure question cannot be
+identified with UM1, and no balanced non-invariant counterexample in those
+degrees is claimed.
+
+The strongest geometric alternative within UM1 is to study non-isotrivial
+source fibers and full Chow/Hilbert collision families. Compare the provisional
+equal-degree affine Chow fibers with the known unequal-degree complete
+families; neither statement supplies a proper fixed-point argument or a
+smoothing of every repeated-cycle CI. This alternative can reveal embedded
+realization data absent from a weighted cycle. Choose between the two by the
+specific compatibility or geometry a bounded probe could clarify, rather
+than by another conductor layer, nilpotent flag or isotrivial toric limit.
+
 ### Retained complementary source comparisons
 
 The following existing actual-source comparisons can inform the active geometric investigation. They are not independent priorities.
 
-The **actual conjugate-pair presentation** now gives a concrete interface. For \(J=(F,G)\), retain \(J\), \(\tau J\), both Koszul
+**Reviewed source-response boundary.** The [first-jet gate](../../arguments/torus/first_jet_source_compatibility.md) imposes restrictions on prescribed monomial-center first jets that higher corrections cannot repair. The [second-layer classification](../../arguments/torus/second_layer_source_compatibility.md) separates rank two at powers of independent linear forms from rank three elsewhere. Yet for every regular binary center and \(a,b\ge5\), suitable first and second layers lift to actual containing pairs with arbitrary \(\Theta\), all five specified low trace values and the leading Jacobian class; for \(a,b\ge6\) the pair can be reduced with normal integral carriers. Full translated-cycle support is not imposed, and these controls have multiplicity one on \(C\). This complements the [fixed-depth characteristic-coefficient controls](../../results/fixed_depth_determinant_incidence.md), whose degree bounds grow with the requested coefficient weight. Neither result identifies the full realization image with its finite tests. The [mixed residue tower](../../arguments/torus/residue_moments_and_joint_spectrum.md) recovers the full paired Chow cycle, including spectral collisions, while the [fixed-cycle source family](../../arguments/torus/residue_cycle_and_scheme.md) shows that embedded multiplication can still vary. These comparisons locate distinct data forgotten between actual presentations, Chow configurations and spectral projections.
+
+The [two-slot boundary control](../../arguments/torus/spectral_toric_boundary_jet_control.md#matching-all-five-low-trace-values-at-arbitrary-boundary-depth)
+strengthens the comparison simultaneously: for any finite opposite block-action
+boundary depth \(N\), suitable actual proper containing pairs in degree
+\(D=4(2N+4)\) match a reduced translated CI at both boundaries and have
+arbitrary \(\Theta\) while satisfying all five low trace targets and the
+leading Jacobian class. Their residual components remain outside the translated
+family. The degree grows with \(N\); exact growing-depth support criteria
+and fixed-rank whole-support tests retain their scope.
+
+The [endpoint-slope calculation](../../arguments/torus/residue_cycle_and_scheme.md#endpoint-slope-cyclicity-can-change-in-the-same-fixed-cycle-family)
+sharpens this distinction: in that fixed-cycle \((8,8)\) family the slope's
+minimal-polynomial degree changes from twelve to the full rank sixteen,
+while its characteristic polynomial, central binary CI and first residue
+stay fixed. Thus the endpoint cyclicity hypothesis is genuine embedded
+source data even when the entire paired Chow cycle has been recovered.
+
+**Spectral collision-stratum comparison (scoped independent review, November 30).** The [forgetful-map audit](../../arguments/torus/spectral_forgetful_collision_strata.md) shows why generic full-occurrence deletion does not reach the unknown cases: distinct spectra already satisfy UM1, and even the first two collision excesses are covered when the larger degree is at least six. Study weighted support-block deletion and collision compatibility of actual paired Chow images, using the existing endpoint systems and realization controls. Do not assume smoothing of repeated cycles into centered spectra, or that the unknown image is a hypersurface. This is a refinement of the active Chow-moduli investigation, not a separate priority.
+
+**Directional spectral filtration (scoped independent review, November 30).** The [quartet spectral account](../../arguments/torus/chow_spectral_directional_filtration.md#retained-construction-the-saturated-nilpotent-filtration) gives a complementary source-lift probe within the current Chow geometry. The outer layers of the saturated flag on the blown-up projection base have now been described; a balanced actual control exhibits a multiplication defect. Park further investigation of the flag unless a new link to the moment emerges. The known normal-layer and embedded-quotient comparisons remain resources. The scalar Loewy bound and its first-order borderline do not decide the pairing. Preserve the distinction between a flattened flag, its exceptional corrections, and an actual source. Stop if this only reproduces known socle budgets or trace identities. This does not supersede the leading marked configuration/forgetful-map questions.
+
+An independent **actual conjugate-pair presentation** gives another interface. For \(J=(F,G)\), retain \(J\), \(\tau J\), both Koszul
 presentations, \(K=J+\tau J\), and the section-hull algebra
 \[
  (S/J)\times_{(S/K)/H^0_{\rm irr}(S/K)}(S/\tau J).
@@ -609,6 +661,44 @@ corrections is open. In weighted families the parameter character must be
 retained. A proof about one of these maps does not identify all defects.
 
 ### Concrete alternatives within and beyond Chow
+
+These retained comparisons support the current Chow-geometric investigation;
+they do not revive parked lanes. Within UM1, compare a source-fiber calculation
+with geometry of the actual realization image under marked forgetful maps,
+including weighted collision strata and the distinction between cycle and
+embedded limits. The latter offers structural understanding that a further
+low-layer calculation may miss. No remaining source calculation is selected
+merely because its preceding layer has been computed.
+
+- **Next same-source compatibility.** In type \((6,6)\), fix
+  \(\Theta=18\), center \((x^6,y^6)\), and two-jets satisfying the
+  established low trace conditions. Determine whether the full
+  translated-cycle Jacobian membership lifts through its next class
+  \([\Delta]_3\in A_9\otimes k[x_0,x_3]_3\), together with the cubic
+  trace vanishings. Degree-six corrections through \(I_C\) can prescribe
+  third jets by the existing \(N=4\) center-jet theorem; this does not
+  guarantee the coupled membership. Compute the actual response and cokernel,
+  allowing changes of source presentation. Stop or redirect if the next class
+  is freely repairable. The first nonautomatic \(Q^9\) class is at order
+  eight. This is a retained bounded source question, with its priority
+  unassessed against the marked forgetful-map and collision questions above.
+  The low-layer compatibility theorem does not itself select it.
+
+- **Supporting residue and multiplication fibers.** On the explicit fixed-cycle
+  \((8,8)\) family, compare the full ambient-marked residue functional and
+  multiplication as the generic local algebra changes, keeping its central
+  binary CI and all joint spectral moments fixed. The local model already
+  shows a three-factor residue detecting variation invisible to its fixed
+  bilinear matrix; the open geometric question is which corresponding
+  globally homogeneous deformations and endpoint gluings occur beyond the
+  already constructed one-parameter path. A bounded
+  probe should identify a new global compatibility or an informative
+  deformation parameter, then reassess. Recomputing its constant traces
+  adds no understanding. As a separate exploratory alternative, follow
+  spectral-collision strata using the higher second-coordinate moments;
+  cycle recovery there is now established, while source realization is not.
+  Neither task is asserted to outrank the endpoint, carrier or elliptic
+  alternatives below by expected payoff.
 
 - **Endpoint algebras.** Impose the
   [whole section-cohomology profile](../../arguments/torus/boundary_section_cohomology.md),

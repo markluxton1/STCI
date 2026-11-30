@@ -1,7 +1,7 @@
 # Universal first moment across the research frameworks and literature
 
-**Scope.** Current mathematical synthesis after the November 23 renewed
-reassessment. The [inherited Result crosswalk](universal_first_moment_result_crosswalk.md)
+**Scope.** Cross-framework synthesis of the reviewed source/residue results
+and their integration with the current homogeneous Chow-geometric direction. The [inherited Result crosswalk](universal_first_moment_result_crosswalk.md)
 is a historical inventory, not the present proof boundary. Frameworks and
 catalogs located the mathematics; comparisons below follow the actual proof
 owners. This is neither a line-by-line audit of every historical proof nor
@@ -12,9 +12,16 @@ routes to the exact realization conditions and first-moment results.
 
 For an actual proper homogeneous pair with entire cycle
 \[
- [V(F_a,G_b)]=\sum_i n_i[C_{u_i,v_i}],\qquad ab=4\sum_i n_i,
+ [V(F_a,G_b)]=\sum_i n_i[C_{[w_i:u_i:v_i]}],\qquad ab=4\sum_i n_i,
 \]
-UM1 asks whether \(M_1=\sum_i n_i u_i/v_i=0\) in characteristic zero.
+use the homogeneous Chow form \([\prod_i R_{C_i}^{n_i}]\) as cycle
+coordinates. The residual paired presentation is
+\(\prod_i(w_iX+u_iY+v_iW)^{n_i}\); its spectral projection is
+\(\mathcal H_\sigma(A,B)=\prod_i(v_iA-u_iB)^{n_i}\).
+UM1 asks whether \(h_1=[A^{m-1}B]\mathcal H_\sigma=0\) in
+characteristic zero, equivalently \(M_1=-h_1/h_0=\sum_i n_i u_i/v_i=0\)
+on the translated interior. The affine residue comparisons below use this
+established interior chart.
 It would exclude sole support, but is stronger than necessary for STCI.
 A contained translate, a translated fundamental cycle, a pure embedded
 scheme, and an actual pair remain different objects.
@@ -152,20 +159,20 @@ residual support, and does not force universal positive attachment.
 
 ## II. Framework-by-Framework assessment
 
-The table carries forward the November 23 reassessment and includes F-0010, the later Chow realization framework. The added row and the new interfaces below retain the provisional review scope of the November 26 consolidation.
+The table compares all ten frameworks. The source/residue statements retain the independent review scopes at their owners; later geometric comparisons retain their own stated review status.
 
 | Framework | Revised role and exact remaining question |
 |---|---|
 | [F-0001 Torus boundaries](../../frameworks/torus-supported-boundaries/index.md) | Keep endpoint correction, section-hull multiplication and cohomology profile together; test their joint CI origin, not a scalar endpoint budget. |
-| [F-0002 Embedded quotients](../../frameworks/embedded-torus-quotients/index.md) | Actual endpoint algebras supply two-lattice interpolation and section splitting; fixed involutive secants now obey the source movement bound. |
-| [F-0003 Formal normal geometry](../../frameworks/formal-normal-geometry/index.md) | Normal-flat generic-CI punctual comparison is closed; actual filtered flags and parameter torsion govern the remaining specialization questions. |
+| [F-0002 Embedded quotients](../../frameworks/embedded-torus-quotients/index.md) | Mixed residues recover the paired cycle, while flat actual sources show that the moving quotient multiplication can still vary. Endpoint interpolation and fixed-involution movement retain embedded data absent from that cycle. |
+| [F-0003 Formal normal geometry](../../frameworks/formal-normal-geometry/index.md) | The all-center two-jet compatibility theorem delimits specified low source tests. The disjoint-line jets differ from normal filtrations along the quartic; normal-flat punctual comparison and the remaining specialization questions retain their own hypotheses. |
 | [F-0004 Arithmetic](../../frameworks/arithmetic-supported-lifts/index.md) | Integral first jets constrain non-eigen unramified sources; conductor-group depth, polarized descent and strong-root precision remain distinct. |
 | [F-0005 Carrier normalization](../../frameworks/carrier-normalization/index.md) | Exact downstairs mate monoids persist; ordinary source-derived norm relations exist for all actual pairs, and their boundary trace is the same source residue; fixed-carrier Hodge/APic criteria remain independent. |
 | [F-0006 Global realization](../../frameworks/global-equation-realization/index.md) | Direct symmetrization presents a concrete source defect; actual cyclic homogeneous Hilbert lifts with binary-CI center already realize the two generators. |
 | [F-0007 Residual construction](../../frameworks/residual-construction/index.md) | Once-link source recovery and its Ext specialization differ from full-primary attachment; geometric absorption/graph questions retain independent content. |
 | [F-0008 Spectral roots](../../frameworks/spectral-roots/index.md) | Full-root Picard torsion includes conductor gluing and still needs ambient source lifts; elliptic contact strata separate these conditions and saturation. |
 | [F-0009 Local cohomology](../../frameworks/local-cohomology/index.md) | Actual annihilator layers dualize attachment, not finite vertex Rao. A positive bounded quartic-ancestor pair has residual outside the translated-cycle incidence; that source question remains independent. |
-| [F-0010 Chow realization](../../frameworks/chow-realization/index.md) | Exact reduced and quartic realization and weighted support/norm tests; the provisional product, plane-generator, conormal and marked-boundary comparisons retain different levels of information. General repeated-cycle realization, stable marked-pair extension and universal moment vanishing remain distinct open questions. |
+| [F-0010 Chow realization](../../frameworks/chow-realization/index.md) | The product cycle base is the symmetric power of the single-orbit Chow surface, including collisions and boundary factors. Exact realization/norm tests and the degree-specific spectral images do not determine actual CI fibers over that base. General repeated-cycle realization and UM1 remain open. |
 
 ## III. Relevant literature, strongest applicable statements and non-implications
 
@@ -277,6 +284,53 @@ ordinary limits of a literature search.
 
 ## IV. Upward iteration: what newly changes
 
+**The cycle base is known more precisely than the realization image.**
+The [product Chow isomorphism](marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power)
+identifies the reduced product image with \(\operatorname{Sym}^m S\) in
+characteristic zero, including repeated and toric boundary factors. It
+resolves the normalization-only question for this cycle space. Ordered
+deletion and unordered subcycle correspondences can therefore be compared
+on the cycle base itself. Their compatibility with actual CI source spaces
+is a further question: recovery of factors supplies no embedded lift.
+The [spectral closure degree tests](spectral_closure_degree_tests.md)
+(independently reconstructed at their stated scope) distinguish the full balanced
+spectral locus from the reduced/invariant \((4,b)\) image closure for
+\(b>4\), whereas the known \((4,4)\) image fills the balanced locus.
+No balanced non-invariant counterexample for \(b>4\) follows from that
+comparison. Thus spectral closure in a fixed invariant family is a stronger
+condition than UM1 and cannot replace its actual-source hypothesis.
+
+**Three kinds of source and limit data must remain distinct.** First jets
+at the disjoint projection line compute the scalar \(\Theta\), and
+suitable two-jets at every regular binary center pass the specified low
+trace/Jacobian tests with arbitrary \(\Theta\). Characteristic coefficients
+from containing surfaces have a separate coefficient-weight filtration and
+fixed-depth residual controls. Finite jets of an opposite block-action
+degeneration are jets in its parameter, with degrees growing with the
+prescribed depth; they are not the normal layers along \(C\). None of
+these comparisons identifies the full, source-dependent translated-support
+incidence with its truncation, and fixed-rank whole-support tests retain
+their stated scope. The independently reconstructed
+[two-slot control](spectral_toric_boundary_jet_control.md#matching-all-five-low-trace-values-at-arbitrary-boundary-depth)
+shows that the low trace/Jacobian targets and arbitrarily deep opposite
+block-action jets can hold simultaneously with arbitrary \(\Theta\): for
+each \(N\), use \(D=4(2N+4)\). Thus adding those tests to each other
+does not determine the residue uniformly in degree. The remaining cycle has
+nontranslated residual components; this comparison says nothing against exact
+bidegree-dependent support tests.
+
+**Endpoint reconstruction and carrier descent answer different questions.**
+The [homogeneous endpoint coverage map](chow_homogeneous_endpoint_conversation_coverage.md)
+routes to the actual Sylvester quotient, liaison filtrations and ideal-core
+criteria for recovering homogeneous generator spaces. The endpoint core
+criterion is not conductor descent for a mate on a normalized carrier.
+Likewise, the nilpotent quotient flag on a blown-up projection base is not
+the conormal filtration along \(C\). The final endpoint dualizing-frame
+comparison is adjunction, and its logarithmic scalar criterion is again
+\(h_1=0\). Conductor layers, quotient flags and isotrivial limit calculations
+are parked as independent programs; their source information remains
+available for a specified realization or collision question.
+
 **Generation is the common issue, not a common defect module.** A free hull,
 a quotient second relation, a divisor class, and an upstairs section can all
 exist while the marked ambient coordinates fail to realize them. The exact
@@ -322,16 +376,73 @@ so the norm exclusion does not dispose of this constructive family.
 
 ## V. Bounded source questions and geometric alternatives
 
+The selected direction is UM1 through birational geometry of homogeneous
+Chow configurations, their forgetful maps and the actual realization locus.
+The following reviewed equations-to-residue results give complementary
+information about the source fibers and the data those maps forget. The
+[monomial-center source gate](first_jet_source_compatibility.md) gives
+quadratic first-jet conditions unaffected by higher layers. The
+[second-layer response](second_layer_source_compatibility.md) identifies
+their rigidity with the central ideal's linear symmetries: the quadratic
+response has rank two at powers of independent linear forms and rank three
+elsewhere, whereas the distinguished \(xy\)-response vanishes only for
+ambient-axis powers. For every regular center and \(a,b\ge5\), compatible
+choices of first and second layers yield actual global containing equations
+with arbitrary \(\Theta\), all five specified linear/quadratic trace values,
+and the equivalent leading Jacobian class. Choosing \(\Theta=ab/2\)
+does not change that conclusion. For \(a,b\ge6\), the reviewed affine-coset
+Bertini argument gives reduced complete intersections with residual curves
+and normal integral carriers, smooth along \(C\). Full translated support
+is not imposed; at nonzero \(\Theta\), these reduced controls cannot have it.
+They do not have the generic multiplicity required for sole support. They delimit
+this finite set of source tests; they do not realize arbitrary \(M_1\).
+
+The [residue/cycle comparison](residue_cycle_and_scheme.md) and
+[joint residue tower](residue_moments_and_joint_spectrum.md) sharpen which
+information a source test retains. The reduced whole-cycle case forces zero
+skew residue; the identity \(\Theta=2M_1\) itself extends to odd
+characteristic. In characteristic zero, mixed residues recover the full
+paired cycle, including spectral collisions. Separate marginal spectra
+lose pairing even among actual reduced quartic CIs. Yet an actual flat
+\((8,8)\) family has constant entire cycle and central binary CI while its
+generic nilpotent algebra changes. The weighted residue forms have precisely
+the nilradical as radical; the unweighted residue pairing is perfect.
+Even a perfect bilinear form alone does not determine multiplication, as
+the explicit local constant-Gram family shows. Thus the actual Frobenius
+algebra or full ambient-marked residue functional must be distinguished
+from its scalar and spectral probes. The same actual family also crosses
+the [endpoint slope-cyclicity condition](residue_cycle_and_scheme.md#endpoint-slope-cyclicity-can-change-in-the-same-fixed-cycle-family):
+the minimal polynomial changes from \((T^4-1)^3\) to \((T^4-1)^4\),
+while the characteristic polynomial remains \((T^4-1)^4\). Its degree
+is therefore twelve at the noncyclic fiber and sixteen at the cyclic fibers.
+Full paired-cycle recovery leaves this embedded realization hypothesis open.
+
+This does not weaken the existing
+[full unweighted perfect-residue support criterion](sole_support_first_jet_gate.md#full-exact-stci-jet-criterion-ideal-powers-and-the-perfect-residue-pairing):
+that criterion tests actual products against the full algebra. The
+[fixed-depth characteristic-coefficient theorem](../../results/fixed_depth_determinant_incidence.md)
+compares tests of total coefficient weight at most \(L\) once
+\(a,b\ge L+3\); its reduced normal-carrier controls require even
+\(a\ge L+4\) and \(b\ge L+4\). The low-trace theorem above instead
+fixes an arbitrary binary center and the specified two-jet targets. These
+are different finite-test limitations. Neither imposes the entire translated
+cycle or a prescribed higher multiplicity on \(C\), and neither rules
+out source-dependent, growing-depth support criteria. The full residue tower
+supplies no new universal vanishing theorem here.
+It offers a concrete way to study source fibers
+and collisions without requiring an immediate obstruction.
+
 The [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
 sets UM1 as the sole active objective through the birational geometry of Chow-coordinate moduli and forgetful maps. The actual-source comparison recorded here remains a resource for that investigation. It retains the actual
 source presentation of \(J\), \(\tau J\), their sum and intersection,
 including both Koszul maps, the induced multiplication and first-normal
-coincidence loci. A useful probe must distinguish the required nonzero-moment
-source from known sign-breaking zero-moment thickenings. Merely finding
-saturation torsion, a nonstandard class, or another free replacement is
-insufficient. The original universal UM1 assertion remains open.
+coincidence loci. These distinguish the geometry of source presentations
+from their cycle images. Known sign-breaking zero-moment thickenings show
+why saturation torsion, a nonstandard class or a free replacement alone
+does not distinguish the unknown nonzero-moment realization locus. The original universal UM1 assertion remains open.
 
-Other retained mathematical comparisons include:
+Other retained mathematical comparisons, to use when they clarify the
+active Chow-geometric question, include:
 
 - Test a surviving endpoint algebra by its full two-lattice interpolation,
   section splitting, actual multiplication, contact correction and fixed-involution movement,
@@ -347,31 +458,65 @@ Other retained mathematical comparisons include:
   absorption control. Normal-flat generic-CI comparison is no longer an open
   test; non-normal-flat behavior and global source lifting remain genuine.
 
-These comparisons preserve the scope of the earlier synthesis; they are not the current task ranking. Stability
-means no further supported change after feeding the combined account back
-through its owners; it does not mean that another pass failed to prove UM1.
-The present account retains exact unknowns requiring new source restrictions,
-realizations or boundary-jet cancellation, rather than declaring them absent
-because an earlier synthesis did not construct them.
+The [cycle-first geometric synthesis](transverse_coefficient_realization_synthesis.md),
+[focused endpoint coordinate geometry](chow_endpoint_coordinate_geometry.md)
+and [literature discovery comparison](../../literature/chow_realization_connections.md)
+provide different ways to study these maps: the full plane-CI family and its
+generator bundles, conormal and marked-boundary geometry, wonderful models
+of character incidence, and source-sensitive limiting sectional discriminants.
+The cyclic section hull, a plane-family completion, stable extension of
+markings and an embedded CI limit retain different data and hypotheses.
 
-The [cycle-first geometric synthesis](transverse_coefficient_realization_synthesis.md) adds provisional interfaces to these alternatives: the common product-model equations, the full plane-CI family and its generator bundles, and the separated conormal and marked log-pair geometries. The first conductor layer and the twisted corner differential again separate a scalar trace from actual section descent. No added universal vanishing follows. The [retained source comparisons](../../investigations/proof-audit/knowledge-gain-priorities.md#concrete-alternatives-within-and-beyond-chow) include a bounded plane-family comparison; stable extension across marking collisions remains separate from embedded CI limits. This later integration does not extend the prior independent review or synthesis stopping scope recorded below.
-
-The [November 26 literature discovery review](../../literature/chow_realization_connections.md) adds bounded geometric alternatives: the existing wonderful model for character incidence, multigraded projection reconstruction, the provisional affine equal-degree source morphism, and a smoothing-sensitive sectional discriminant. None supplies the missing universal cancellation or an independent review of new arguments. The earlier stopping judgment below concerns its original scope, not these new research tests.
+The present task comparison favors weighted support-block collision geometry
+of the actual paired-Chow image. Existing residual-speciality coverage already
+disposes of distinct spectra and the first two collision excesses in its
+stated large-degree range. The symmetric-power identification supplies the
+cycle base, while the degree-specific spectral images show why balanced
+cycle geometry alone need not describe its realization image. The strongest
+alternative is non-isotrivial source-fiber and full Chow/Hilbert collision
+geometry. The provisional equal-degree affine-fiber result and unequal-degree
+complete source curves distinguish their source spaces; neither justifies
+using a proper fixed-point argument. These are comparative research judgments
+within UM1. The [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+owns the choice and its reassessment.
 
 ### Synthesis coverage and stopping judgment
 
-The final reassessment followed the combined understanding back through the
-Result-statement clusters, the nine frameworks then in place, their investigations
-and relevant unchanged consumers, reading owning proofs wherever a scope
-comparison depended on them. Independent proof review covered consequential
-new deductions; it did not recertify every inherited proof. Fresh broad
-review challenged the combined account in addition to domain follow-up.
+The combined November 30 integration examined all ten framework accounts
+conceptually through the map, catalog and framework statements, following
+proof owners where a changed comparison depended on exact hypotheses.
+The six independent review perspectives covered correctness, geometry,
+generality, literature, explanation and the research picture; their precise
+reconstruction scopes remain at the owning arguments. Existing review was
+reused for unchanged mathematics rather than treated as a fresh proof audit.
 
-The last full downward/upward pass changed no justified generality,
-organizing object, interpretation, remaining gap or comparison of actual
-next tasks. The reduced-quartet blowup control was checked against the
-existing four-quartet CI: collective gluing prevents applying an individual
-no-lift conclusion componentwise. Thus even that control does not select
-another unrestricted obstruction or new priority. The earlier synthesis identified source/multiplication information, compatible realizations, conductor gluing and norm cancellation as possible directions. The subsequent focus on moduli and forgetful geometry is a change in research direction, not a change in these established mathematical statements. This is a
-stable assessment of the available mathematics, not a proof that further
-insight is impossible or that UM1 or unrestricted STCI is resolved.
+The integrated account includes the symmetric-power cycle-base isomorphism,
+source-to-endpoint recovery and its cyclicity hypotheses, spectral closure
+degree tests, all-center low-jet compatibility, and the two independently
+verified deductions from comparing them: the simultaneous two-slot
+boundary/low-trace control and fixed-cycle variation of endpoint slope
+cyclicity. The latter required new proof review before being used here.
+The reviewed reduced-quartet blowup control also retains its collective
+gluing: an individual no-lift conclusion cannot be applied componentwise.
+
+The synthesis preserves the independent carrier/APic, arithmetic, residual,
+root-lift and ancestor questions. It distinguishes normal filtrations along
+\(C\), nilpotent quotient flags, disjoint-line source jets and toric
+boundary-parameter jets; it does not identify their defect modules.
+Full source support and embedded realization remain the gaps that the
+finite tests and cycle recovery leave open. Provisional plane-family,
+moving-neighborhood and source-parameter comparisons retain the status of
+their owners; stable log-family extension, general collision lifts and claims
+of external novelty remain unproved where stated.
+
+Feeding the combined deductions back through this framework comparison and
+the affected summaries yielded no further supported change to generality,
+implications or current gaps. The task comparison remains within UM1:
+weighted support-block geometry of the actual paired-Chow image is the
+current question, with non-isotrivial source-fiber and full Chow/Hilbert
+collision geometry its strongest alternative. Conductor layers, quotient
+flags and isotrivial block limits remain parked resources. Further progress
+requires new geometry or realization evidence, not another summary pass;
+UM1 and unrestricted characteristic-zero STCI remain open. The final
+independent current-state review checks this integrated account and the
+claimed stopping scope against the actual files.

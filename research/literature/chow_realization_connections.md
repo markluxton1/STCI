@@ -3,8 +3,9 @@
 **Scope.** Focused discovery review, November 26, 2026, for the
 characteristic-zero translated rational quartic. Sources were searched
 by the actual questions and followed into accessible primary texts.
-The transfers below are provisional pending independent mathematical
-review; established external theorems retain their stated hypotheses.
+The linked proof owners state the independent review scope of each transfer.
+Unreviewed applications remain provisional; established external theorems
+retain their stated hypotheses.
 No claim of an exhaustive STCI search, novelty, or unrestricted obstruction.
 Use the [cycle-first account](../arguments/torus/transverse_coefficient_realization_synthesis.md)
 and [Chow framework](../frameworks/chow-realization/index.md) for the
@@ -36,18 +37,29 @@ It does not have to be invented.
 A useful next comparison is between two arrangements: the base
 arrangement in \(T^m\), and the total one in \(T^m\times T\), obtained
 by pulling back the base layers and adding \(\chi(s)=\chi(s_i)\) for
-each of the four characters and each label. Forgetting the last factor
-is the original projection of complements. Choose compatible toric
-refinements and building sets, and determine whether the projection
-extends to a relative model whose fibers give the desired marked pairs.
-The theorem supplies absolute models, not flatness or the stable
-relative morphism; one may close the graph for a proper comparison,
-but must still analyze fibers. Start with a pair of coalescing markings
-and the two sign-partner intersections, retaining both endpoint maps.
-The endpoint rank-drop strata are not all character equalities. Do
-not assert clean intersection for their union or that this is the
-KSBA compactification of the marked surface. The strongest existing
-input solves the character-incidence part only.
+each character and label. The absolute wonderful models do not supply
+flatness or a compatible relative forgetful model; graph closure gives
+a proper comparison whose fibers still require analysis. Endpoint
+rank-drop strata are not all character layers, so clean intersection
+or a KSBA interpretation of their union is not established.
+
+For a fixed constant-field pencil complement, the connection to tropical
+support is precise: [Sturmfels–Tevelev, Elimination Theory for Tropical
+Varieties](https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/7/12783/files/2025/08/elim.pdf),
+Theorem 2.6 (Hacking–Keel–Tevelev), and [Cueto, Implicitization of surfaces
+via geometric tropicalization](https://arxiv.org/abs/1105.0509), Theorem 2.4,
+recover support from cones of intersecting SNC boundary divisors, embedded
+by their orders on the probe characters and deleted-binomial units. Apply
+this after a proper SNC toric/wonderful compactification, retaining both
+torsion points of the index-two diagonal intersection. This interprets
+the existing intrinsic fiber support geometrically; it does not prove
+the relative valued-coefficient contact-depth statement. [Yu–Yuster](https://arxiv.org/abs/math/0611579)
+concerns tropical linear spaces: the independently checked [four-pencil circuit criterion](../arguments/torus/four_pencil_circuit_fiber_criterion.md)
+uses an additional direct argument for multiplicative lifting and residue-branch
+compatibility in residue characteristic different from two.
+The [Wang lecture](https://www.ias.edu/video/chow-quotients-toric-and-schubert-varieties-c-actions)
+also suggests a matroid-Schubert/wonderful Chow-quotient comparison, but a
+primary theorem with matching compactification conventions remains unchecked.
 
 Moci's [Wonderful models for toric arrangements](https://arxiv.org/abs/0912.5461)
 provides the preceding nested-set construction; the projective version
@@ -244,19 +256,62 @@ new discriminant/generator comparison must retain information
 between functorial constructions, not a general claim that no
 cycle-only realizability criterion exists.
 
+## Gelfand–MacPherson, CGK and the loss of projection data
+
+November 29 follow-up. [Kapranov, Chow quotients of Grassmannians I](https://arxiv.org/abs/alg-geom/9210002), Theorems 1.6.6 and 2.2.4, gives coordinate deletion/contraction morphisms and the Gelfand–MacPherson Chow-quotient isomorphism. [Giansiracusa–Wu, Chow quotients of Grassmannians by diagonal subtori](https://arxiv.org/abs/1909.13333) (published 2022, DOI 10.1017/9781108877831.010), Theorems 1.2 and 1.3, extends both to block-diagonal tori, using subdivisions for the former and a Thaddeus-style common matrix-space argument for the latter. Thus an alternative proof of classical Gelfand–MacPherson already exists. Their §6, Question 6.2 and Lemma 6.3, compares Borel transfer for Chow quotients, and records Krashen's question. See the [application and nonextension theorem](../arguments/torus/chow_projection_collision_transfer.md) for the precise scope, proof and its implications for our spectral projection.
+
+[Chen–Gibney–Krashen, Pointed trees of projective spaces](https://arxiv.org/abs/math/0505296) compactifies distinct affine points modulo translation and homothety by \(T_{d,m}\), identified with the deepest fixed-point collision fiber of a smooth \(d\)-fold's FM space. [Gallardo–Giansiracusa, Modular interpretation of a non-reductive Chow quotient](https://arxiv.org/abs/1509.03608), proves its identification with the **normalization** of a nonreductive Chow quotient of \((\mathbf P^d)^m\). This does not identify it with the block-torus Grassmannian quotient. The forgetful morphism of Giansiracusa–Wu furnishes the counterexample to extending the natural birational comparison for \(d\ge2,m\ge d+3\): distinct collinear configurations are already interior points of \(T_{d,m}\), but forgetting the affine framing can distinguish different transverse approaches to such configurations. The argument was independently reconstructed in the November 30 integration. Searches did not locate an existing resolution of this exact question; priority is not established.
+
+A positive replacement for the natural isomorphism is proved in the [comparison note](../arguments/torus/chow_projection_collision_transfer.md#a-positive-replacement-a-birational-contraction-to-cgk): the block-torus quotient admits a proper birational morphism to CGK. Kapranov Theorem 0.4.3 supplies the Chow-to-GIT map; an explicit linearization identifies its GIT quotient with the projectivized affine difference space. Combining block deletion with these maps gives the CGK all-subsets shape graph. The primary theorem statements and the application were independently checked; publication priority remains unestablished.
+
+The contraction thus interprets the block-torus quotient as retaining
+degeneration data beyond CGK screens. Likewise full-point FM blowups do not
+record collisions of spectral projections at distinct full marks; on that
+open the smooth spectral projection instead pulls back the target diagonal
+blowups by flat base change. These comparisons concern what forgetful maps
+remember, without identifying either compactification with actual CI structures.
+
+Related later work: [Gallardo–González-Anaya–Gonzalez, Polymatroids and moduli of points in flags](https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/polymatroids-and-moduli-of-points-in-flags/8C2B44A19C4D966B2A4D76869EF3457F) (Forum Math. Sigma 14 (2026), e77; use the [article](https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/polymatroids-and-moduli-of-points-in-flags/8C2B44A19C4D966B2A4D76869EF3457F) for the authoritative record), Theorem 1.1, constructs flag configuration compactifications via wonderful/weighted FM methods. This is potentially relevant to joint source/projection geometry, but its affine-flag problem has not been identified with our projected-collision arrangement. [Higher-Dimensional Losev–Manin Spaces and Their Geometry](https://doi.org/10.1093/imrn/rnaf347) (2025) provides normalized toric Chow models for a weighted CGK variant. Neither cited result supplies the unweighted block-torus comparison in §6 as stated. Before importing a new compactification, identify exactly which source and projected diagonals it records.
+
+## Sparse elimination and fixed-degree spectral images
+
+[D’Andrea–Jeronimo, Rational formulas for traces in zero-dimensional
+algebras](https://arxiv.org/abs/math/0503721), §2, obtains multiplication
+traces from generalized Chow forms in characteristic zero, including
+nonreduced algebras; a rational denominator must be a nonzerodivisor.
+[D’Andrea–Sombra, A Poisson formula for the sparse resultant](https://arxiv.org/abs/1310.6617),
+Theorems 1.1 and 1.4, supplies product and hidden-variable formulas with
+multiplicities and directional boundary factors. These inputs frame the
+[fixed-degree spectral tests](../arguments/torus/spectral_closure_degree_tests.md),
+but do not supply containment of arbitrary CI spectra in invariant images.
+The explicit slice argument must retain the degree-four quotient and
+distinguish its weighted spectral polynomial from a raw resultant power.
+
+An independently checked interpretation of the displayed mate formulas is
+their decrement semigroup \(\langle2,3\rangle\).
+For the cubic carrier, the allowed \(2i+3j\) fill every coefficient position
+except decrement one, explaining depression and the independent realization
+of the other coefficients in degrees \((3,4k)\). For \((4,b)\), each term
+has degree at most \(b-2i-3j\), so the same gap explains depression, while
+the common linear factor \(L\) imposes further higher-coefficient
+compatibility. Thus cubic spectral surjectivity and quartic spectral
+relations describe different invariant source images; neither alone
+establishes the first-moment condition for arbitrary actual CI sources.
+
 ## Research decision
 
-The strongest immediately transferable construction is the
-character-layer wonderful model; the most directly source-sensitive
-new comparison is the limiting sectional discriminant and its
-source factorization. The actual CI parameter-space geometry
-helps separate what can be compactified from what has to leave
-the proper locus. The multigraded theorem gives a principled
-limit on single-projection reconstruction. These complement,
-rather than replace, the existing sign-source, carrier and
-whole-family realization routes. They do not prove UM1 or
-resolve the repeated-cycle lifting question. The
-[existing queue](../investigations/proof-audit/knowledge-gain-priorities.md#concrete-alternatives-within-and-beyond-chow)
-records bounded next comparisons without imposing a new ranking.
-Further synthesis should evaluate the outcomes of those actual
-geometric tests, not collect more citations.
+The reviewed transfers clarify different maps: wonderful models and boundary
+valuations recover character-incidence geometry; the CGK and FM comparisons
+identify degeneration data retained by forgetful maps; sparse elimination
+explains why invariant spectral images vary with carrier degree. The actual
+Sylvester module, endpoint lattices and source fibers retain embedded
+information beyond these cycle projections. Conductor and nilpotent-flag
+calculations remain resources under their recorded stopping decisions.
+
+The [current queue](../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+compares actual weighted support-block image compatibility with non-isotrivial
+source-fiber and full Chow/Hilbert collision geometry within UM1. These
+questions require actual realization data; the literature transfers do not
+supply a smoothing theorem or an inclusion of arbitrary CI spectra in the
+invariant image. The outstanding primary-source and novelty limitations
+above remain explicit.

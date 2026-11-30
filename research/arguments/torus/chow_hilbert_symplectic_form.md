@@ -135,6 +135,8 @@ is \((x,y)^2\), which is not Gorenstein. This exhibits a loss of the
 CI condition in this control, not a theorem that all residual removal
 must have that effect.
 
+For the provisional directional refinement, including the middle exceptional curve of the (A_3) resolution, simultaneous nilpotence relations, their first-order limitation and the full-filtration comparison, see [quartet spectra and directional limits](chow_spectral_directional_filtration.md). The refinement retains the distinction between actual cyclic Hilbert lifts and orbit cycles.
+
 ## 3. The additional full-support condition
 
 Every generic translated quartet is an orbit of

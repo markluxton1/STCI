@@ -642,6 +642,13 @@ consequence for the source-to-Chow determinant.
 
 ### Multiplication matrices and all transverse moments
 
+For extraction directly by relative residues, see the
+[joint residue tower](residue_moments_and_joint_spectrum.md). It includes
+actual reduced quartic CIs with identical marginal spectra but different
+mixed moments, and collision recovery from the shifted \(M_{03}\) probes.
+The [cycle/scheme comparison](residue_cycle_and_scheme.md) explains why
+these spectra still forget generic nilpotent multiplication.
+
 Let \(B_\Pi\) be the finite section algebra of an actual pair in this family.
 All support lies in \(x_0\ne0\). Put
 \(\xi=x_1/x_0,\eta=x_2/x_0\), with multiplication matrices

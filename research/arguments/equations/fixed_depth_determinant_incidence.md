@@ -316,6 +316,17 @@ coset with nonzero binary restriction and \(d\ge N+3\); it does not use
 evenness of \(d\). The even first degree belongs to the explicit source
 construction (FD6).
 
+The [second-layer source compatibility theorem](../torus/second_layer_source_compatibility.md)
+uses this general coset scope with \(N=3\). In every degree pair
+\(a,b\ge6\), it preserves any chosen regular binary center, source
+residue and the five specified linear/quadratic trace values while obtaining
+normal integral carriers smooth along all of \(C\), whose whole intersection
+is reduced and which are generically transverse along \(C\).
+This is an application of the same geometric proof,
+not an extension of the characteristic-test equalities beyond their
+stated source construction. Full translated support and high generic
+multiplicity are not imposed.
+
 ## 6. Meaning and limits
 
 The cycle-level roots-of-unity controls showed that moment cancellation

@@ -55,6 +55,20 @@ criteria](frameworks/chow-realization/index.md#constructing-and-recognizing-real
 and [arrangement families and open realization
 questions](frameworks/chow-realization/index.md#bridges).
 
+The [cycle/scheme residue comparison](arguments/torus/residue_cycle_and_scheme.md)
+and [mixed residue tower](arguments/torus/residue_moments_and_joint_spectrum.md)
+distinguish full paired cycle recovery from recovery of embedded multiplication.
+The [first-jet source gate](arguments/torus/first_jet_source_compatibility.md)
+and [second-layer response](arguments/torus/second_layer_source_compatibility.md)
+give exact restrictions on prescribed first jets, while suitable containing
+pairs at every regular binary center in degrees at least five realize
+arbitrary source residue with the specified low trace values. Full
+translated-cycle support remains additional information. The
+[cross-framework synthesis](arguments/torus/universal_first_moment_corpus_review.md)
+places these source comparisons within the active Chow-geometric investigation.
+For the cycle base itself see the [symmetric-power product isomorphism](arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power);
+for degree-specific spectral images see the [cubic and quartic degree tests](arguments/torus/spectral_closure_degree_tests.md).
+
 For local equation comparison and specialization use [conormal and actual
 quartic symbols](arguments/quartic_specialization_and_symbols.md), the
 [filtered equation defect](results/local_filtration_comparison_defect.md),

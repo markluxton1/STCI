@@ -48,6 +48,28 @@ with both equations, so this criterion is outside a fixed finite-jet test.
 
 ## Interfaces
 
+The [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
+and [second-layer response](../../arguments/torus/second_layer_source_compatibility.md)
+give an equations-to-residue boundary. Prescribed monomial-center first
+jets can force zero residue independently of every higher correction.
+But for every regular central presentation in degrees at least five,
+suitable first and second jets lift to actual containing equations with
+arbitrary source residue and all five specified linear/quadratic trace
+values. In degrees at least six the same data can occur on reduced complete
+intersections with residual curves and normal integral carriers. Full
+translated-cycle realization and the high-multiplicity sole-support stratum
+are not imposed. The full
+same-source spectral and Jacobian memberships remain essential.
+
+The [two-slot boundary control](../../arguments/torus/spectral_toric_boundary_jet_control.md#matching-all-five-low-trace-values-at-arbitrary-boundary-depth)
+strengthens the comparison simultaneously: for any finite opposite block-action
+boundary depth \(N\), suitable actual proper containing pairs in degree
+\(D=4(2N+4)\) match a reduced translated CI at both boundaries and have
+arbitrary \(\Theta\) while satisfying all five low trace targets and the
+leading Jacobian class. Their residual components remain outside the translated
+family. The degree grows with \(N\); exact growing-depth support criteria
+and fixed-rank whole-support tests retain their scope.
+
 The [residual-linkage source identity](../../results/chow_moment_residual_speciality.md)
 identifies \(h^1(\mathcal O_R(b-4))\) with
 \(\dim(I_{Z_{\rm red}})_a-\dim J_a\): vanishing exhausts the reduced
@@ -79,6 +101,24 @@ quotient algebra, torsion and head stay fixed while the actual differential vari
 factors and maps, extended multiplication and full-support incidence must
 remain; torsion existence, head parity or that signed profile are not
 independent discriminators in these controls.
+
+The [Hilbert-form control](../../arguments/torus/chow_hilbert_symplectic_form.md)
+and the [cycle/scheme residue comparison](../../arguments/torus/residue_cycle_and_scheme.md)
+distinguish scalar residues, trace-derived spectra and the actual
+multiplication algebra. The mixed residue tower recovers the full paired
+transverse cycle, including spectral collisions. Actual reduced quartic
+CIs can have equal coordinate marginals but different mixed moments;
+actual flat degree-eight source families can keep that entire cycle and
+central residue algebra fixed while changing generic nilpotent shape.
+The Jacobian-weighted pairing has the nilradical as its radical in
+characteristic zero.
+
+The [endpoint-slope calculation](../../arguments/torus/residue_cycle_and_scheme.md#endpoint-slope-cyclicity-can-change-in-the-same-fixed-cycle-family)
+sharpens this distinction: in that fixed-cycle \((8,8)\) family the slope's
+minimal-polynomial degree changes from twelve to the full rank sixteen,
+while its characteristic polynomial, central binary CI and first residue
+stay fixed. Thus the endpoint cyclicity hypothesis is genuine embedded
+source data even when the entire paired Chow cycle has been recovered.
 
 The [Hilbert-form control](../../arguments/torus/chow_hilbert_symplectic_form.md)
 shows why axis collapse and a Gorenstein center do not force isotropy.

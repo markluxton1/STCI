@@ -19,14 +19,20 @@ UM1 is the current focus. Use the homogeneous Chow polynomial itself as the prim
 \[
  [R_Z]=[\prod_i R_{C_i}^{n_i}]\in\mathbf P H^0(\operatorname{Gr}(2,4),\mathcal O(4m)).
 \]
-The full paired Chow coefficient polynomial is a convenient presentation of the cycle coordinates; the binary spectral polynomial is a projection, not a substitute for the full paired data. The torus action remains relevant through its induced action on Chow forms, including weights and equivariant degenerations. Do not use transverse torus coordinates as a parallel coordinate model; the existing parametrization below identifies the family and the historical formulas. The purpose is to understand the birational geometry of the moduli of these Chow configurations, the forgetful maps on marked configurations (subcycle correspondences after forgetting labels), their images, fibers, and compatibility on collisions, and their relationship to the actual CI realization locus. Begin with the [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md), [marked boundary](../../arguments/torus/marked_chow_configuration_boundary.md), [relative projectivities](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces) and [proof boundary](../../arguments/torus/universal_first_moment_proof_boundary.md). The spectral coefficient \(-[A^{m-1}B]H_\sigma=M_1\) is the distinguished function whose vanishing on actual realizations is the conjecture. Seek structural understanding, including geometry that does not immediately decide vanishing. The [general geometric program](../../investigations/proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) connects the moduli spaces, forgetful maps and realization locus; choose examples when they illuminate these questions, reveal new phenomena or test constructions, rather than treating a particular collision as the research agenda.
+The full paired Chow coefficient polynomial is a convenient presentation of the cycle coordinates; the binary spectral polynomial is a projection, not a substitute for the full paired data. The torus action remains relevant through its induced action on Chow forms, including weights and equivariant degenerations. Do not use transverse torus coordinates as a parallel coordinate model; the existing parametrization below identifies the family and the historical formulas.
+
+The purpose is to understand the birational geometry of the moduli of these Chow configurations, the forgetful maps on marked configurations (subcycle correspondences after forgetting labels), their images, fibers, and compatibility on collisions, and their relationship to the actual CI realization locus. Begin with the [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md), [marked boundary](../../arguments/torus/marked_chow_configuration_boundary.md), [relative projectivities](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces) and [proof boundary](../../arguments/torus/universal_first_moment_proof_boundary.md).
+
+The homogeneous spectral coefficient \(h_1=[A^{m-1}B]\mathcal H_\sigma\) defines the conjectural vanishing locus on actual realizations; in the translated interior \(M_1=-h_1/h_0\). Keep homogeneous factor coordinates and all six Plücker coordinates, with the [homogeneous invariant ring and classical quartic](../../arguments/torus/chow_section_spectral_geometry.md#homogeneous-intrinsic-invariants-and-the-classical-chow-factor) and simultaneous symmetry quotients as the primary formulation. Seek structural understanding, including geometry that does not immediately decide vanishing.
+
+In characteristic zero the [product Chow image is the symmetric power of the single-orbit Chow surface](../../arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power), including repeated and boundary factors. This supplies the cycle base for comparing forgetful maps with the actual CI source. The [general geometric program](../../investigations/proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) connects the moduli spaces, forgetful maps and realization locus; choose examples when they illuminate these questions, reveal new phenomena or test constructions, rather than treating a particular collision as the research agenda.
 
 ## Scope
 
 For positive degrees \(a,b\) with \(ab=4m\), study the image of actual
 proper homogeneous pairs \((F_a,G_b)\) whose **entire fundamental cycle**
-is \(\sum_i n_i[C_{u_i,v_i}]\), where
-\(C_{u,v}=[s^4:s^3t:u st^3:v t^4]\), \(u,v\ne0\), and \(\sum_i n_i=m\).
+is \(\sum_i n_i[C_{[w_i:u_i:v_i]}]\), where
+\(C_{[w:u:v]}=[ws^4:ws^3t:ust^3:vt^4]\), \(wuv\ne0\), and \(\sum_i n_i=m\). Older formulas with \(C_{u,v}\) use the representative \(w=1\).
 Over an algebraically closed field of any characteristic, the [full
 Chow-polytope theorem](../../results/chow_polytope_rigidity.md) identifies
 these cycles by equality with \(mP_{C_0}\) in the full, unshifted column-weight
@@ -35,17 +41,14 @@ The point \(m[C_0]\) represents the characteristic-zero STCI target.
 The realization question also asks which other cycles occur, which embedded
 schemes lift them, and what happens to those schemes in flat families.
 
-Keep three maps in view. Actual homogeneous equations define an embedded CI,
-which has a fundamental cycle. The full paired transverse Chow polynomial
-\(\mathcal C_\sigma(X,Y,Z)=\prod_i(X+u_iY+v_iZ)^{n_i}\) records the cycle.
-The normalized specialization
+Keep the source-to-cycle map and the [classical Chow restriction and spectral geometry](../../arguments/torus/chow_section_spectral_geometry.md) in view. Actual homogeneous equations define an embedded CI, which has a fundamental cycle and its classical Chow form. Restricting to the plane through one fixed point of the first axis and the entire second axis, and removing the fixed endpoint contribution, gives the residual zero-cycle Chow polynomial
+\(\mathcal C_\sigma(X,Y,W)=\prod_i(w_iX+u_iY+v_iW)^{n_i}\), which records the cycle.
+The homogeneous specialization
 \[
- H_\sigma(A,B)=
- \frac{\mathcal C_\sigma(0,-B,A)}{\prod_i v_i^{n_i}}=
- \prod_i(A-(u_i/v_i)B)^{n_i}
+ \mathcal H_\sigma(A,B)=\mathcal C_\sigma(0,-B,A)
+ =\prod_i(v_i A-u_i B)^{n_i}
 \]
-records the weighted divisor in the quadric-pencil coordinate \(q=u/v\). The last
-map can forget the pairing of the two coordinates. Above a repeated cycle,
+records the weighted divisor in the quadric pencil \([u:v]\mapsto V(vx_1x_2-ux_0x_3)\). It is the Chow form of the projection of the residual zero-cycle onto the second axis. Use it as a spectral projection of the full paired Chow coordinates. Each root gives a quadric carrier; it does not determine a curve. The ternary form recovers the full paired cycle on the translated-family interior. The [Gelfand–MacPherson and projected-collision comparison](../../arguments/torus/chow_projection_collision_transfer.md) supplies established projective-quotient contraction/deletion morphisms, explains why full-point FM and projected-root FM need different collision data, and splits the ambient centered locus off as a translation fiber in the affine FM model. Above a repeated cycle,
 even the full paired polynomial leaves the transverse algebra and its
 longitudinal motion undetermined. The [embedded-quotient
 framework](../embedded-torus-quotients/index.md) studies those algebras and
@@ -54,6 +57,8 @@ framework](../global-equation-realization/index.md) studies extension to
 the same two sections throughout projective space. This spectrum is distinct
 from the Picard-torsion roots in [normal
 geometry](../spectral-roots/index.md).
+
+The [homogeneous-coordinate conversation coverage map](../../arguments/torus/chow_homogeneous_endpoint_conversation_coverage.md) records the full development through the [crossed endpoint filtrations and simultaneous liaison](../../arguments/torus/chow_endpoint_plane_filtrations.md) and [spectral Sylvester module and cores](../../arguments/torus/chow_endpoint_spectral_module_and_cores.md). These give useful source-reconstruction tools: the actual module (not the Chow determinant alone) retains embedded data; the two endpoint families jointly recover the degree-\(a\) generator space precisely when the stated liaison cohomology vanishes, equivalently when the two core conditions leave no additional sections. The universal spectral corner conductor and global adjunction comparison alone do not force \(h_1=0\). **Conductor-based investigation is parked** following the research lead's decision; retain it for specific future realization questions rather than as a parallel proof program. Independent correctness review reconstructed these source-recovery and core applications at the scope recorded by their proof owners.
 
 ## Constructing and recognizing realizations
 
@@ -104,6 +109,48 @@ images](../../arguments/torus/chow_realization_moment_separation.md#13-complete-
 
 ## First moment and endpoint tests
 
+The reviewed [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
+and [second-layer response theorem](../../arguments/torus/second_layer_source_compatibility.md)
+distinguish restrictions on prescribed first jets from the image of all
+source presentations. The quadratic response has rank two at powers of
+independent linear forms and rank three at other regular binary centers.
+Nevertheless, for every regular center and \(a,b\ge5\), suitable first and
+second layers lift to actual containing pairs with arbitrary \(\Theta\),
+the five specified low trace values and the leading Jacobian class. For
+\(a,b\ge6\) they can have normal integral carriers and reduced residual
+intersection. Their marked component has multiplicity one; they do not
+impose the full translated cycle or a high-multiplicity sole-support stratum.
+
+The [two-slot boundary control](../../arguments/torus/spectral_toric_boundary_jet_control.md#matching-all-five-low-trace-values-at-arbitrary-boundary-depth)
+strengthens the comparison simultaneously: for any finite opposite block-action
+boundary depth \(N\), suitable actual proper containing pairs in degree
+\(D=4(2N+4)\) match a reduced translated CI at both boundaries and have
+arbitrary \(\Theta\) while satisfying all five low trace targets and the
+leading Jacobian class. Their residual components remain outside the translated
+family. The degree grows with \(N\); exact growing-depth support criteria
+and fixed-rank whole-support tests retain their scope.
+
+The [mixed residue tower](../../arguments/torus/residue_moments_and_joint_spectrum.md)
+recovers the full paired Chow cycle from the actual source, including at
+spectral collisions where \((H,K)\) alone retains only a first moment in
+each collision group. Separate marginals do not retain the pairing. The
+[cycle/scheme comparison](../../arguments/torus/residue_cycle_and_scheme.md)
+exhibits a flat actual \((8,8)\) family with fixed cycle and central binary
+CI but changing generic nilpotent multiplication. Thus the symmetric-power
+cycle base and even all its mixed moments leave genuine source-fiber data.
+The perfect residue pairing together with actual multiplication remains
+different from its Jacobian-weighted trace forms, whose radical is the
+generic nilradical in characteristic zero.
+
+The [endpoint-slope calculation](../../arguments/torus/residue_cycle_and_scheme.md#endpoint-slope-cyclicity-can-change-in-the-same-fixed-cycle-family)
+sharpens this distinction: in that fixed-cycle \((8,8)\) family the slope's
+minimal-polynomial degree changes from twelve to the full rank sixteen,
+while its characteristic polynomial, central binary CI and first residue
+stay fixed. Thus the endpoint cyclicity hypothesis is genuine embedded
+source data even when the entire paired Chow cycle has been recovered.
+
+The reviewed [relative tropical spectral limit](../../arguments/torus/relative_tropical_spectral_limits.md) uses a Losev–Manin spectral forgetful fiber, a full dual probe on the paired Chow quotient, and a one-ray toric refinement preserving the binary polynomial under a common diagonal projective action. The unaugmented tropical arrangement and ordinary fixed Chow limit lose the trace condition; the augmented contracted matroid detects its vanishing exactly. The actual first-jet residue is unchanged by the action, and the resolved source-line cocycle is isotrivial. The [two-sided boundary jet control](../../arguments/torus/spectral_toric_boundary_jet_control.md) shows that the full initial ideals and arbitrarily deep finite boundary jets in the opposite block-action directions do not determine the source pairing uniformly in degree among proper containing pairs. These controls have residual support. The remaining question is whether exact support incidence supplies a new compatibility across the two-dimensional spectral-character kernel, beyond the existing intrinsic-torus framework, or whether a non-isotrivial source degeneration preserves the normalized coefficient. The stated toric and two-slot control calculations have independent correctness review.
+
 The first moment \(M_1=\sum_i n_i u_i/v_i\) is a linear Chow-coefficient
 test and is nonzero on every single-support cycle in characteristic zero.
 Vanishing on the entire actual CI image in every bidegree would therefore
@@ -134,6 +181,10 @@ in general. See the [proof
 boundary](../../arguments/torus/universal_first_moment_proof_boundary.md)
 and the [cross-framework
 comparison](../../arguments/torus/universal_first_moment_corpus_review.md).
+
+The [spectral forgetful collision-strata account](../../arguments/torus/spectral_forgetful_collision_strata.md) applies the existing residual-speciality results to the spectral partition: for larger degree at least six, every possible nonzero-moment component of the image closure lies in collision excess at least three. The reduced \((6,6)\) spectral image has dimension at most six before scaling, so a universal hypersurface model is not justified. Whole support-block deletion and its algebraic collision compatibility, not automatic reconstruction of a repeated occurrence, is the relevant comparison. See the [conversation record](../../investigations/spectral-forgetful-chat/README.md).
+
+The [quartet spectral and directional filtration account](../../arguments/torus/chow_spectral_directional_filtration.md) connects the finite multiplication algebra and symplectic pairing with the middle exceptional curve of the \(A_3\) quotient. It records why the CI Hilbert function alone does not force vanishing, why an actual torus limit can lose base flatness, and how simultaneous directional powers constrain the central binary ideal for sole support. Its follow-up identifies the outer nilpotent-layer bundles and a zero-moment multiplication-defect control. Further filtration work is parked pending a meaningful link to the moment.
 
 For an already given Chow-matched proper CI in characteristic zero, the
 [endpoint different](../../arguments/torus/chow_endpoint_different.md)

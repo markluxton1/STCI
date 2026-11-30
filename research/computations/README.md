@@ -15,6 +15,26 @@ some are bounded exploratory models rather than certificate checkers.
 
 ## Mathematical entry points
 
+For the residue and paired-spectrum examples, run
+`python3 research/arguments/torus/residue_cycle_and_scheme.support/compute.py`.
+The [cycle/scheme proof](../arguments/torus/residue_cycle_and_scheme.md)
+owns the binary top-degree algorithm and its exact scope; the
+[mixed-spectrum proof](../arguments/torus/residue_moments_and_joint_spectrum.md)
+owns the actual quartic controls. The standard-library calculation checks
+rational binary residues, Newton sums and a finite Laurent extraction;
+it does not prove universal moment vanishing or the general layer theorem.
+
+The equations-to-residue continuation has two exact replays:
+`python3 research/arguments/torus/first_jet_source_compatibility.support/verify.py`
+and
+`python3 research/arguments/torus/second_layer_source_compatibility.support/verify.py`.
+Their [first-layer](../arguments/torus/first_jet_source_compatibility.md) and
+[second-layer](../arguments/torus/second_layer_source_compatibility.md) proof
+owners distinguish general proofs from the checks. The programs independently
+reduce multiplication matrices and evaluate binary residues, including a
+sextic residual control with the required sole-support scalar and all five
+specified trace values. No full-support realization follows from those checks.
+
 | Mathematical question | Proof and computation | Exact scope |
 |---|---|---|
 | The curve, conormal geometry, and positive-characteristic constructions | [Curve geometry](../arguments/curve/fixed_quartic_geometry.md), [positive-characteristic proofs](../arguments/arithmetic/positive_characteristic_constructions.md); `verify_c0.py` and the [quartic specialization checks](../arguments/quartic_specialization_and_symbols.md#finite-quartic-replay-evidence) | The stated parametrizations and transitions. The positive-characteristic construction and optimality arguments are proved directly in the mathematical home. |
