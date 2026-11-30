@@ -151,6 +151,17 @@ is then already zero. The remaining source obligation is
 auxiliary lifting task. Universal gluing remains open, with no expansion
 of proved UM1 coverage.
 
+The [appearance of common quartic divisors](../../arguments/torus/quadric_common_component_specialization.md)
+has a separate geometric description. Moving the carrier while fixing
+both surfaces gives a first-cancellation section whose restriction is
+the ambient conormal determinant times \(zw\). When it is proper,
+it determines the full limiting endpoint scheme and an effective
+relation with the residual intersections. Properness is equivalent to
+no remaining generic thickness normal to that carrier. Actual repeated
+CIs can instead make the common component persist to higher order.
+This applies classical dynamic intersection to the prescribed pencil;
+it is not another formulation of the first-moment residue.
+
 The [spectral Hamiltonian source relation](../../arguments/torus/spectral_hamiltonian_source_compatibility.md)
 combines actual pencil membership with the Jacobian identity. It forces
 intrinsic ideal invariance when an actual annihilator has nonzerodivisor

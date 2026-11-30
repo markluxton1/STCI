@@ -310,3 +310,12 @@ The actual example prevents strengthening the first statement to an
 ACM or layerwise-balance assertion. The synthesis with the existing
 endpoint and parity theorems changes the identified layer mechanism,
 but does not expand proved UM1 coverage.
+
+**Stopping point.** The transfer refines the presentation of existing
+duality data and returns to the already-identified scalar condition in
+the [spectral-module account](chow_endpoint_spectral_module_and_cores.md#8-research-assessment-and-stopping-point-november-30).
+It supplies no new forcing mechanism, so this layer/duality route is
+parked at that boundary. The
+[moving-quadric specialization](quadric_common_component_specialization.md)
+instead studies the actual appearance of the common quartic divisors
+and their endpoint attachment; it does not continue the transfer.

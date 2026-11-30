@@ -196,6 +196,20 @@ degree-\(d\) extensions after \(r\) previous members differ by a
 multiple of \(B^r\) times a section of \(\mathcal O_Q(d-2r)\).
 Thus the restrictions cannot be independently chosen on each quadric.
 
+The [common-component specialization](quadric_common_component_specialization.md)
+now describes how a shared quartic divisor disappears when the quadric
+moves while the surfaces stay fixed. If \(F_Q=df,G_Q=dg\), their
+actual first cancellation \(\sigma=f\dot G-g\dot F\) restricts to
+\(B\nu\) on the common divisor, where \(\nu\) is the ambient
+conormal determinant. The factor \(B\) forces fourth-order vanishing
+at both quartic endpoints. When this section cuts the common divisor
+properly, the full limiting ideal is \((df,dg,\sigma)\), including
+residual basepoints, and its effective endpoint contributions are
+determined separately. The exact condition is that the common-divisor
+order equals the ambient generic multiplicity on this member; thickness
+normal to the quadric can instead make the component persist to higher
+order under pencil motion.
+
 The elementary divisor picture already gives a useful constraint.
 No smooth pencil member divides either actual generator: otherwise
 its intersection with the other generator is an effective subcycle

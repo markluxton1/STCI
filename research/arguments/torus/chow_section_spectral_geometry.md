@@ -315,7 +315,32 @@ Here the left map is multiplication modulo \(P_r(vA-uB)\), not restriction of \(
 \]
 The scalar \(v^r\) is nonzero on the smooth-carrier interior. Thus adding a quadric does not give a free choice of the restrictions of the actual equations: their difference must vanish to order \(r\) on the fixed boundary \(B|_{Q_q}=0\). If \(q\) is repeated the correction is instead in the nilpotent normal layer of the thick quadric and must be retained there, not read from its restriction to the reduced quadric. Apply this simultaneously for \(d=a,b\). This is the hypersurface restriction sequence, giving an inductive source-space companion to deletion of a spectral factor. In particular when \(2r>d\) a section on the union has at most one homogeneous degree-\(d\) lift. The useful question is how common quartic factors of the restricted pairs and the endpoint gluing constrain these extensions, rather than whether the smaller deleted arrangement is itself a CI.
 
-This does not by itself force the first coefficient to vanish: the missing result is a compatibility theorem relating the common divisors (and their normal-layer data) on the spectral quadrics to the same two global sections and their endpoint behavior. The previously established [ordinary carrier norm](spectral_boundary_modulus.md#2-an-actual-carrier-relation-supplies-an-ordinary-norm) and [actual first-jet formula](universal_first_moment_proof_boundary.md#stronger-first-jet-refinement-from-the-intrinsic-geometry-november-22) already identify the required first-order trace cancellation. The purpose of the inductive restriction is to give that cancellation a geometric explanation, not to calculate the trace again. No new universal vanishing is claimed. Independent correctness review reconstructed the hypersurface restriction sequence, including repeated factors and its boundary vanishing order. Its usefulness for forcing the first coefficient remains unestablished.
+The [dynamic common-component calculation](quadric_common_component_specialization.md)
+adds a geometric compatibility beyond these restriction spaces. For the
+prescribed moving quadric, the same two surfaces give
+\(\sigma=f\dot G-g\dot F\), with \(\sigma|_D=B\nu\).
+If this first response is proper on \(D\), the flat-limit ideal is
+\((df,dg,\sigma)\) and
+\[
+ \operatorname{div}_D(\nu)+[V_Q(f,g)]
+                  =(ab-4h)([p_0]+[p_\infty]).
+\]
+This keeps the actual endpoint attachment, including overlapping
+residual basepoints. Its exact properness condition is equality of
+ambient and common-divisor multiplicities on the chosen member.
+Normal thickness makes the first response degenerate and can require
+higher-order departure from the common component.
+
+The restriction sequence and this dynamic law do not force the first
+spectral coefficient to vanish universally. The
+[ordinary carrier norm](spectral_boundary_modulus.md#2-an-actual-carrier-relation-supplies-an-ordinary-norm)
+and [actual first-jet formula](universal_first_moment_proof_boundary.md#stronger-first-jet-refinement-from-the-intrinsic-geometry-november-22)
+already identify the trace target. A geometric extension must explain
+how the prescribed common components persist and disappear across the
+pencil, with their endpoint attachments, beyond the proper first response.
+It should not repeat the known trace calculation. Independent review
+covers the hypersurface restriction sequence and, separately in its
+owner, the dynamic specialization law with its exact hypothesis.
 
 The [same-pair quadric residue calculation](quadric_pencil_endpoint_residues.md)
 tests the restriction mechanism directly. For \(Q_t=V(x_0x_3-tx_1x_2)\),
