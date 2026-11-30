@@ -1,6 +1,6 @@
-# The normalized orbit Chow quotient for weights (0,1,3,4)
+# The orbit Chow quotient for weights (0,1,3,4)
 
-**Status:** explicit calculation using the established toric Chow-quotient/fiber-polytope theorem; includes a concrete obstruction to identifying the quotient graph with the \(V_5\) blow-up. It describes orbit **cycles**, not Hilbert-flat embedded arrangements or STCI equations. No novelty is claimed for the general Chow-quotient theorem.
+**Status:** explicit calculation using the established toric Chow-quotient/fiber-polytope theorem; proves normality of the single-orbit Chow closure and gives a concrete obstruction to identifying the quotient graph with the \(V_5\) blow-up. It describes orbit **cycles**, not Hilbert-flat embedded arrangements or STCI equations. No novelty is claimed for the general Chow-quotient theorem.
 
 ## Established external input
 
@@ -24,7 +24,7 @@ it changes \(r\) and fixes \(U,V\). Its general orbit closure is
 The torus quotient is \(T=(\mathbf G_m)^2\), with section on the dense torus \(r=1\). The rational quotient
 \(q:\mathbf P^3\dashrightarrow T\) has indeterminacy at the coordinate boundary; it is **not** a morphism on the whole projective space.
 
-Write \(S=(\mathbf P^3/\!/_{\rm Chow}H)^\nu\), the **normalized** Chow orbit closure. By KSZ, \(S\) is the projective toric surface with the fiber (equivalently, secondary) fan of the ordered configuration \(0,1,3,4\). The following gives this fan explicitly, in the cocharacter lattice of \(T\).
+Write \(S=\mathbf P^3/\!/_{\rm Chow}H\) for the closure of the single-orbit Chow forms. By KSZ, its normalization is the projective toric surface with the fiber (equivalently, secondary) fan of \(0,1,3,4\). We compute this fan in the cocharacter lattice of \(T\) and [prove that \(S\) is normal](#normality-of-the-chow-orbit-closure).
 
 ## 2. Explicit complete fan of the Chow quotient
 
@@ -88,7 +88,7 @@ For a one-parameter coordinate scaling with generic height in a maximal cone, th
 \]
 Every cycle has degree four. These are statements about fundamental **cycles** and include multiplicity; they do not identify the (possibly nonreduced) flat limit ideal. They are consistent with the existing distinction between the full toric limit and its pure cycle in the [torus-boundary framework](../../frameworks/torus-supported-boundaries/index.md).
 
-The normalized Chow quotient contains one two-dimensional open orbit \(T\), four one-dimensional boundary orbits and the four fixed points of (4). Thus (2) gives a finite, explicit boundary poset for degenerating **one** translate; symmetric powers of this compactification retain sums of single-translate Chow limits but do not automatically retain Hilbert lifts.
+The Chow quotient contains one two-dimensional open orbit \(T\), four one-dimensional boundary orbits and the four fixed points of (4). Thus (2) gives a finite, explicit boundary poset for degenerating **one** translate; symmetric powers of this compactification retain sums of single-translate Chow limits but do not automatically retain Hilbert lifts.
 
 ### Direct verification from the Chow resultant
 
@@ -122,6 +122,21 @@ The four vertex coefficients (up to a common overall scalar and the sign convent
 \tag{4b}
 \]
 These are literally the Chow forms of the four boundary cycles (4): each \(\Delta_{ij}\) is the Chow form of the coordinate line \(L_{ij}\), and the exponents are their cycle multiplicities. This also shows exactly how the secondary/fiber-polytope fan is **dual to the parameter-exponent Newton polygon** of the Chow orbit map. It should not be confused with the full column-weight Chow polytope of R-0074, which classifies a different fiber of the cycle invariant.
+
+### Normality of the Chow orbit closure
+
+The six nonzero coefficient vectors of (4a) have distinct torus weights, so they are linearly independent over the ground field. In their projective span the Chow orbit map is the monomial map \((u,v)\mapsto [u^i v^j]_{(i,j)\in\mathcal E}\). For a vertex \(v_0\) of \(\operatorname{conv}(\mathcal E)\), the chart where its coordinate is nonzero therefore has coordinate ring \(k[\mathbf N(\mathcal E-v_0)]\). The vertex charts cover the closure. The equal-degree relations \(4(1,3)=(0,3)+2(0,4)+(4,1)\) and \(2(2,2)=(0,3)+(4,1)\) give homogeneous monomial relations on the closure. Thus both nonvertex coordinates vanish wherever all vertex coordinates vanish.
+
+In each row below the listed vectors belong to \(\mathcal E-v_0\). The first and last span the extreme rays of the chart cone, and every consecutive pair has determinant \(\pm1\).
+
+| Vertex \(v_0\) | Ordered generators of the unimodular subcones |
+| --- | --- |
+| \((0,3)\) | \((0,1), (1,0), (2,-1), (3,-2)\) |
+| \((0,4)\) | \((0,-1), (1,-1), (4,-3)\) |
+| \((4,1)\) | \((-1,0), (-2,1), (-3,2), (-4,3)\) |
+| \((3,1)\) | \((1,0), (-1,1), (-3,2)\) |
+
+Every lattice point of a chart cone lies in one of these subcones. Its coordinates in that unimodular pair are nonnegative integers, so it belongs to \(\mathbf N(\mathcal E-v_0)\). Thus each chart semigroup is saturated in \(\mathbf Z^2\), and its ring is normal. This proves in every characteristic that the embedded single-orbit Chow closure \(S\) is the toric surface of (2).
 
 ## 4. Graph of the rational quotient versus the \(V_5\) contraction
 
@@ -234,7 +249,7 @@ Thus the **smallest and largest intrinsic weight coefficients of a global surfac
 
 ## 6. What this does and does not settle
 
-**Solved by established theory plus (1)–(8):** the normalized Chow quotient is an explicit toric surface; its four fixed cycles and the eight-ray/twelve-cone normalized graph fan are known; the graph has two canonical global endpoint sections carrying extreme weight data; the open family of one-orbit blow-ups is trivial; the \(V_5\) blow-up does not itself resolve the quotient.
+**Solved by established theory and the calculations above:** the Chow quotient is a normal toric surface; its four fixed cycles and the eight-ray/twelve-cone normalized graph fan are known; the graph has two canonical global endpoint sections carrying extreme weight data; the open family of one-orbit blow-ups is trivial; the \(V_5\) blow-up does not itself resolve the quotient.
 
 **Still open in the current program:** the full fiber ideals and Hilbert-flatness at each boundary stratum of the now-explicit normalized graph; a smooth toric resolution if required; a controlled principalization of \(I_C\) over that refinement and behavior of the \(V_5\) contraction; relative blow-ups for *multiple* orbit fibers across nonflat endpoint-contact strata; descent/realization of two actual projective equations. The [endpoint delta formula](arrangement_endpoint_delta.md) shows why ordinary symmetric powers cannot be used indiscriminately as universal Hilbert families.
 
