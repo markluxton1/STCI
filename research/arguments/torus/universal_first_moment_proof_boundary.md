@@ -1,4 +1,4 @@
-# Universal first moment: exact proof boundary across the active branches
+# Universal first moment: exact proof boundary
 
 **Status:** current mathematical synthesis, including the independently
 reviewed November 23 research-group extensions. Proofs live in their linked
@@ -348,11 +348,11 @@ normal replacement to the entirely-thick alternative.
 
 ## Grassmannian reformulation (provisional)
 
-The [direct sum-pencil and conormal comparison](grassmannian_sum_and_conormal_compatibility.md) expresses the first coefficient as a resolved homogeneous Plücker pencil on a product of relative Grassmannians. Its finite ambient fibers are integral by the graph-chart quadric calculation. The compatible weighted q-form follows from actual spectral membership by the conormal map and Euler identity, so it adds no independent first-moment vanishing condition. For nilpotent Jacobian data, the cycle supplies the scalar lift; the graph equation alone does not determine it at the exceptional boundary. For the specific UM1 question the binary first-normal-jet pairing remains an equivalent equation-level test. The companion construction has a broader purpose: interpreting realization through the orbit quotient, moving transverse neighborhoods, conormal incidence and global extension. Spectral balance is a test of that geometry, not its organizing objective. This provisional account changes no proved coverage.
+The [direct sum-pencil and conormal comparison](grassmannian_sum_and_conormal_compatibility.md) expresses the first coefficient as a resolved homogeneous Plücker pencil on a product of relative Grassmannians. Its finite ambient fibers are integral by the graph-chart quadric calculation. The compatible weighted q-form follows from actual spectral membership by the conormal map and Euler identity, so it adds no independent first-moment vanishing condition. For nilpotent Jacobian data, the cycle supplies the scalar lift; the graph equation alone does not determine it at the exceptional boundary. For the specific UM1 question the binary first-normal-jet pairing remains an equivalent equation-level test. The companion construction has a broader purpose: interpreting realization through the orbit quotient, moving transverse neighborhoods, conormal incidence and global extension. This earlier source model remains available to inform the current UM1 moduli investigation. This provisional account changes no proved coverage.
 
 ## Research decision and stopping condition
 
-Priority is **one source-sensitive implication**:
+The active objective is UM1 through the birational geometry of Chow-coordinate moduli and their forgetful maps, as set out in the [strategic direction](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment). The following equivalent source-sensitive implication records the mathematical target, not a prescribed equation-level research method:
 \[
  \begin{gathered}
  (F_a,G_b)\text{ proper},\quad
@@ -386,7 +386,7 @@ explicit correction modules. Their defects are not a single invariant.
 The whole elliptic inverse-support/source-denominator question, normal
 carrier/APic equality, and entirely thick graph questions retain independent
 mathematical force. The [queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-compares concrete tasks without claiming payoff dominance. Independent proof
+records those other questions as parked resources, not competing active assignments. Independent proof
 review governs the new deductions; completion also requires consistency of
 the resulting account. No all-degree exclusion or UM1 proof is established.
 
