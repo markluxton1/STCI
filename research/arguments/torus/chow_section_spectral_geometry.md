@@ -35,6 +35,39 @@ A spectral root describes an incident joining-line projectivity or, equivalently
 
 This plane realization identifies the interior single-factor space with an open of \(\Pi\). It does not identify the entire normalized orbit Chow surface with \(\Pi\); its boundary and refinements must be kept distinct.
 
+## Homogeneous factors, Plücker restrictions and the special lines
+
+Use homogeneous residual plane representatives \(P_i=[w_i:u_i:v_i]\) (ordered occurrences, so repetitions appear as repeated factors). Then
+\[
+ {\cal C}_Z(X,Y,W)=\prod_{i=1}^m(w_iX+u_iY+v_iW)
+ =\sum_{j=0}^m X^jD_j(Y,W),
+ \quad
+ D_j=\sum_{|I|=j}\prod_{i\in I}w_i\prod_{k\notin I}(u_kY+v_kW).
+\]
+This is degree \(m\) in the line coordinates, multidegree \((1,\ldots,1)\) in the marked homogeneous point representatives, and bidegree \((j,m-j)\) in the \(j\)-th summand for the splitting \(X\mid(Y,W)\). The chart \(w_i=1\) is the original interior; homogenization in \(\mathbf P^2\) does not identify the whole compactified orbit Chow surface with that plane or assert that arbitrary boundary tuples represent translated smooth quartics. The \(D_j\) are the normal Taylor coefficients on the dual-plane pencil \(X=0\), using its chosen splitting (divided derivatives in characteristic zero); they retain positions along the projection rays, not embedded scheme-normal jets of the curves. The pencil-preserving ambient action can be represented by \([w_i:u_i:v_i]\mapsto[\lambda^{-1}w_i:u_i:v_i]\), giving weights \(-j\) on \(D_j\). Since representatives can be independently rescaled, the action on the unnormalized coefficient vector is up to common scalar; normalizing the coefficient of \(W^m\) removes this ambiguity on the interior. This recovers the weight-block description below intrinsically in homogeneous Chow coordinates.
+
+**Dual Plücker convention throughout this subsection.** A line is defined by plane rows \(h,k\), with \(p_{ij}=h_i k_j-h_j k_i\); the relation is \(p_{01}p_{23}-p_{02}p_{13}+p_{03}p_{12}=0\). The plane of lines contained in \(\Pi=V(x_1-x_0)\) has rows \((-1,1,0,0),(X,0,Y,W)\), hence Plücker coordinates in the order \(01,02,03,12,13,23\):
+\[
+ [-X:-Y:-W:Y:W:0].
+\]
+By the classical proper plane-section restriction of the Chow form,
+\[
+ R_Z(-X,-Y,-W,Y,W,0)\doteq W^{3m}{\cal C}_Z(X,Y,W).
+\]
+Thus the normal grading by \(X\) is exactly the \(p_{01}\)-grading on this plane of lines, and the spectral pencil is its line \(p_{01}=0\). The two axis tangent trisecants \(\langle e_0,e_1\rangle,\langle e_2,e_3\rangle\) (intrinsically distinguished by the ramified cubic ruling) give a larger canonical family: all lines joining them, the Segre quadric surface \(\Sigma_{01|23}=V(p_{01},p_{23})\cap\operatorname{Gr}(2,4)\). The above pencil is one ruling line on this surface. With axis coordinates \([a:b]\) and \([c:d]\), use rows \((-b,a,0,0),(0,0,-d,c)\), so the nonzero possible minors are \(p_{02}=bd,\ p_{03}=-bc,\ p_{12}=-ad,\ p_{13}=ac\). The earlier restriction therefore reads
+\[
+ R_Z|_{\Sigma_{01|23}}\doteq p_{03}^{3m} H_Z(p_{03},p_{12}).
+\]
+This is a homogeneous section of degree \(4m\) in the special Plücker coordinates, with the fixed contribution retained. The normalized spectral form is a degree-\(m\) binary form in \(p_{03},p_{12}\); the Plücker relation on the Segre surface is \(p_{03}p_{12}=p_{02}p_{13}\). The line \(\langle e_1,e_2\rangle=V(x_0,x_3)\), disjoint from every interior translated quartic, is the point \(p_{03}\ne0\) with all other coordinates zero. Its complementary line \(\langle e_0,e_3\rangle\) is the point \(p_{12}\ne0\); it meets the two endpoints. Do not conflate the primal line labels with the dual minor indices. The binary projection \([p_{03}:p_{12}]\) has base points on the Segre surface; use the homogeneous section identity rather than assert an everywhere-defined projection.
+
+**Existing special-line jet result recovered.** The earlier [projection-resultant account](../../investigations/trace-residue-projection-geometry/projection_resultants.md#common-center-lvzw) already computed the two complementary ruling contributions at the disjoint line. On the graph chart \(x_0=ax_1+bx_2,\ x_3=cx_1+dx_2\), rows \((1,-a,-b,0),(0,-c,-d,1)\) give \(p_{03}=1,\ p_{01}=-c,\ p_{02}=-d,\ p_{13}=-a,\ p_{23}=-b,\ p_{12}=ad-bc\). In particular on the first Segre surface \(b=c=0\) the normalized classical form is \(H_Z(1,ad)\); on the second \(\Sigma_{02|13}\), \(a=d=0\), it is \(H_Z(1,bc)^3\), by the degree-three complementary projection. The intrinsic longitudinal action of weights \((0,1,3,4)\) gives graph-coordinate weights \((-1,-3,3,1)\), so there is no linear term and no other quadratic monomials. The complete quadratic term is
+\[
+ -M_1(ad+3bc)=-M_1(p_{02}p_{13}+3p_{01}p_{23})\quad(p_{03}=1).
+\]
+The factor three is the degree of the other ruling map. This is a cycle-level identity, already established, not a new CI vanishing theorem. It identifies \(M_1\) as a second-order classical Chow jet at a special line, although it is first order in the binary spectral parameter. The graph-chart Plücker variable \(p_{12}\) is of order two there, not a free tangent coordinate.
+
+The pencil-preserving action on the normalized Plücker chart has weights \(-1\) on \(p_{01}\), \(+1\) on \(p_{23}\), and zero on \(p_{02},p_{13},p_{12}\), by diagonal equivariance of the classical form (divide by the transformed \(p_{03}\)). Thus the original one-sided \(X\)-grading is the restriction of the ambient action to the plane \(p_{23}=0\), while the full Grassmannian has both opposite weights. Both mixed quadratic terms are invariant. This explains how the special-line description retains the symmetry quotient without erasing the two ruling directions. The individual special coordinate lines alone are only points of the Grassmannian and do not determine the polynomial; their joining families and the indicated plane of lines do. No new jet-isotropy proof or new compactification is proposed here.
+
 ## Centroid and completion
 
 In the plane chart \(x_3=1\), the residual points have coordinates \((1/v_i,q_i)\). Their weighted affine centroid is
