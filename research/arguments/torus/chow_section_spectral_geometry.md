@@ -331,16 +331,26 @@ ambient and common-divisor multiplicities on the chosen member.
 Normal thickness makes the first response degenerate and can require
 higher-order departure from the common component.
 
+The [higher-order attachment](quadric_higher_order_attachment.md)
+is the scheme-theoretic meeting of the full persistent vertical part
+with the horizontal flat closure. Existing canonical-ideal duality
+applies to these actual primary groups, with adjunction twist
+\(a+b-2\). The full attachment need not lie in the ordinary special
+fiber. The power-family calculation supplies its exact ideal and unequal
+endpoint lengths through arbitrary orders, while preserving the equal
+horizontal fiber lengths.
+
 The restriction sequence and this dynamic law do not force the first
 spectral coefficient to vanish universally. The
 [ordinary carrier norm](spectral_boundary_modulus.md#2-an-actual-carrier-relation-supplies-an-ordinary-norm)
 and [actual first-jet formula](universal_first_moment_proof_boundary.md#stronger-first-jet-refinement-from-the-intrinsic-geometry-november-22)
-already identify the trace target. A geometric extension must explain
-how the prescribed common components persist and disappear across the
-pencil, with their endpoint attachments, beyond the proper first response.
-It should not repeat the known trace calculation. Independent review
-covers the hypersurface restriction sequence and, separately in its
-owner, the dynamic specialization law with its exact hypothesis.
+already identify the trace target. The dynamic and higher-order accounts
+now describe the attachment object and a full repeated family; the
+attachment/genus budget alone does not constrain the spectral centroid.
+Further geometric work must use the actual attachments beyond that
+budget, without repeating the known trace calculation. Independent
+review covers the hypersurface restriction sequence and, separately in
+their owners, both specialization accounts with their stated scopes.
 
 The [same-pair quadric residue calculation](quadric_pencil_endpoint_residues.md)
 tests the restriction mechanism directly. For \(Q_t=V(x_0x_3-tx_1x_2)\),

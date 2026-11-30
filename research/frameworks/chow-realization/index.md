@@ -161,6 +161,14 @@ no remaining generic thickness normal to that carrier. Actual repeated
 CIs can instead make the common component persist to higher order.
 This applies classical dynamic intersection to the prescribed pencil;
 it is not another formulation of the first-moment residue.
+The [higher-order attachment](../../arguments/torus/quadric_higher_order_attachment.md)
+retains the full persistent vertical part and its meeting with the
+horizontal endpoint family. Applying the existing canonical-ideal
+relation gives its attachment/genus budget; its ordinary fiber and full
+thick attachment must be distinguished. The actual family \((F,G^r)\)
+has explicit ideals and endpoint lengths \(r(12r+1),r(4r+9)\),
+despite equal ordinary fiber lengths \(16r,16r\). This establishes
+higher-order geometric attachment, without a new moment-vanishing claim.
 
 The [spectral Hamiltonian source relation](../../arguments/torus/spectral_hamiltonian_source_compatibility.md)
 combines actual pencil membership with the Jacobian identity. It forces

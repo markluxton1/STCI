@@ -226,6 +226,13 @@ family, but (S6)–(S11) cannot be applied using its first derivative.
 Higher normal terms are needed. This is not repaired by replacing
 \(e_i\) by \(n_i\) in the first-order formula.
 
+The [higher-order attachment account](quadric_higher_order_attachment.md)
+retains the entire persistent vertical scheme and its meeting with the
+horizontal endpoint family. Its full attachment can extend into a thick
+parameter fiber. It applies the existing canonical-ideal relation to
+these actual primary parts and computes the full higher cancellation
+for every power \((F,G^r)\) of the example below.
+
 ## A visible example of the endpoint attachment
 
 Use the known actual reduced \((4,4)\) arrangement
@@ -287,9 +294,10 @@ or reconstruction of the defining surfaces.
 This does not establish universal first-moment vanishing. If the
 properness condition holds on every used member, the CI lies in the
 already-covered scheme-theoretic reduced-pencil class. Its geometric
-description is now more explicit. The unresolved extension concerns
-components that persist under the prescribed quadric motion to higher
-order, as the squared example illustrates. A further investigation
-would have to explain that higher-order appearance and its endpoint
-attachment; another calculation of the known first-moment residue
-would not supply it.
+description is now more explicit. The higher-order account supplies
+the appropriate full attachment scheme when this condition fails,
+and an exact calculation through arbitrary orders in the power family.
+For the squared example its attachment lengths are \(50,34\), while
+the ordinary limiting fiber has lengths \(32,32\); those are different
+schemes. Detailed constraints on general persistent components remain
+to be understood, without substituting the known residue calculation.

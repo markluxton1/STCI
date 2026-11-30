@@ -209,6 +209,12 @@ determined separately. The exact condition is that the common-divisor
 order equals the ambient generic multiplicity on this member; thickness
 normal to the quadric can instead make the component persist to higher
 order under pencil motion.
+The [higher-order calculation](quadric_higher_order_attachment.md)
+retains its full vertical scheme and attachment to the horizontal
+endpoint families. This attachment may live in a thick parameter fiber
+and have unequal endpoint lengths, even though the ordinary horizontal
+fiber has length \(ab\) at each endpoint. The actual power family
+\((F,G^r)\) gives exact ideals and lengths through every order.
 
 The elementary divisor picture already gives a useful constraint.
 No smooth pencil member divides either actual generator: otherwise
