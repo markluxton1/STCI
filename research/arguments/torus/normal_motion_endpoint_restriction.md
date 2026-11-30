@@ -253,6 +253,15 @@ normal-motion sections or their image does not supply that constraint:
 the image calculation is complete, and the prescribed class vanishes
 whenever it can be lifted.
 
+The [joint Hamiltonian follow-up](spectral_hamiltonian_source_compatibility.md)
+tests the full spectral and Jacobian memberships against this obligation.
+It supplies a conditional route to actual ideal invariance, but shows why
+the canonical spectral derivative and all its iterates cannot simply be
+cancelled. The [Hilbert-image surface probe](hilbert_cycle_surface_cover.md)
+also retains the finite cover and possible boundary degeneracy that a
+minimal-resolution argument would have to control. Neither proves (N14)
+for arbitrary repeated sources.
+
 The [earlier centered-differential account](transverse_chow_quadric_graph_gluing.md#centered-differential-and-scalar-part-of-the-spectrum)
 already recorded regularity, the endpoint socle coefficient and the
 centered identity. The argument here independently reconstructs those

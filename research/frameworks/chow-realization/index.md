@@ -151,6 +151,17 @@ is then already zero. The remaining source obligation is
 auxiliary lifting task. Universal gluing remains open, with no expansion
 of proved UM1 coverage.
 
+The [spectral Hamiltonian source relation](../../arguments/torus/spectral_hamiltonian_source_compatibility.md)
+combines actual pencil membership with the Jacobian identity. It forces
+intrinsic ideal invariance when an actual annihilator has nonzerodivisor
+derivative; the canonical cycle derivative instead annihilates the generic
+reduced-support ideal, so its iterates cannot supply that cancellation.
+The [Hilbert-image surface comparison](../../arguments/torus/hilbert_cycle_surface_cover.md)
+shows that a hypothetical nonzero-moment lift must separate its finite
+cycle deck group. Passing directly to the cycle surface's minimal
+symplectic resolution omits that cover and possible degeneracy on the
+added surface boundary. Neither comparison proves universal vanishing.
+
 The reviewed [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
 and [second-layer response theorem](../../arguments/torus/second_layer_source_compatibility.md)
 distinguish restrictions on prescribed first jets from the image of all

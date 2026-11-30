@@ -156,6 +156,16 @@ can have nonzero pulled-back form. The converse above makes it an actual
 global CI already. This is unproved. Dropping
 the quartet condition is explicitly disproved by (HF3).
 
+The [surface-cover comparison](hilbert_cycle_surface_cover.md) gives a
+necessary geometric property of a hypothetical nonzero-moment lift: it
+separates the entire finite deck group of the monomial cycle map, and its
+source is an open chart of the normalized Hilbert-image surface. The
+proper surface is birational over the cycle surface's finite normalization
+in \(k(z,w)\), rather than necessarily over the cycle surface itself.
+An explicit toric cover permits the source chart and boundary degeneracy
+of the form. Properness and the symplectic immersion on the source alone
+therefore do not resolve the missing global implication.
+
 The underlying symplectic construction is classical: Beauville,
 [*Variétés kählériennes dont la première classe de Chern est nulle*](https://math.univ-cotedazur.fr/u/beauvill/pubs/jdg.pdf).
 See §5, Proposition 5 and its proof, pp. 766–767. That construction is

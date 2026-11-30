@@ -32,6 +32,16 @@ Let the orbit-cycle locus be the inverse image under Hilbert–Chow of the image
 
 For the fixed curve the spectral base map is \((z,w)\mapsto(z^3w,zw^3,zw)\). On its torus \([U:T^2]=[z:w]\). Blow up the base origin; on the chart \(w=hz\), the adjacent resolution chart has coordinates \((c,h)=(z^2,h)\) with \((U,V,T)=(c^2h,c^2h^3,ch)\). The opposite chart interchanges \(z,w\). Thus the exceptional base line maps isomorphically to the middle exceptional curve. This statement concerns the reduced orbit lift, not an arbitrary length-\(4m\) scheme.
 
+The [actual Hilbert-image surface comparison](hilbert_cycle_surface_cover.md)
+explains why a nonzero symplectic pullback would not automatically turn
+this calculation into a contradiction. Such a lift must separate the
+finite cycle deck group. Its proper image normalization lies over the
+normalization of the cycle surface in \(k(z,w)\). For the fixed quartet,
+that cover has a smooth toric resolution with the original \(\mathbf A^2\)
+as its middle chart and exceptional chain \((-3,-3)\); the two-form can
+degenerate on the added boundary. This is a comparison model, not an
+actual nonzero-moment Hilbert lift.
+
 ## Simultaneous directions for sole support
 
 Suppose the actual pair has cycle \(m[C_0]\). Let \(\ell\) be the least positive exponent annihilating the nilradical of the generic transverse local algebra of length \(m\) (the last nonzero normal degree is \(\ell-1\)). The separable degree-four extension of the base field does not change this exponent. For each direction \([r:s]\) with \(rs\ne0\), set \((z,w)=(\tau r,\tau s)\). The reduced orbit has the flat family
