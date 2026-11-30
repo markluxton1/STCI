@@ -23,20 +23,15 @@ smooth rational quartic
 The question concerns actual proper homogeneous two-surface intersections
 whose **entire fundamental cycle** is a positive integral sum of these
 translates, with degree exhausted. It allows multiple and nonreduced
-translated components but no other curve components. It is not the
-sole-support problem alone, and it asserts no characteristic-zero STCI result.
+translated components but no other curve components. Use the homogeneous Chow form as the primary cycle coordinates; the torus chart above is auxiliary.
 
 ## Question
 
-For degrees \((a,b)\) and \(m=ab/4\), can the cycle, Hilbert, and actual
-equation-incidence descriptions be connected strongly enough to construct or
-obstruct a proper pair realizing a full translated cycle? In particular, can
-the embedding and boundary conditions lost by the Chow quotient be recovered
-from endpoint data and the same two global equations?
+The active question is UM1 and the birational geometry of Chow-coordinate moduli and their forgetful maps. For degrees \((a,b)\) and \(m=ab/4\), understand marked factor products, subcycle correspondences, their images and fibers, collision strata and the relationship between the cycle, Hilbert and actual equation-incidence spaces. Use existing geometry of the configuration spaces before choosing additional constructions.
 
-### First moment as a test of realization
+### First moment as the active conjecture
 
-One question within the broader realization program is whether the spectral
+The current conjecture asks whether the spectral
 polynomial \(H_\sigma(T,1)=\prod_i(T-u_i/v_i)^{n_i}\) is depressed in
 the distinguished quadric-pencil coordinate for every actual complete
 intersection with full translated support. The target includes arbitrary
@@ -50,10 +45,7 @@ sign-breaking repeated CI controls already exist. The direct conjugate-pair
 fiber product now presents the section defect from the original equations;
 family cohomology and linked-colon base change give other exact comparisons.
 The question concerns their marked multiplication and source maps, not
-existence of an unspecified map or a nonzero abstract defect. The strategic
-queue compares this with endpoint interpolation, the actual carrier norm
-jet and whole elliptic inverse support. Full spectral classification is not
-a prerequisite to UM1, and UM1 is not a prerequisite to those other routes.
+existence of an unspecified map or a nonzero abstract defect. These source comparisons are available when they inform the active moduli question. Full spectral classification is not a prerequisite to UM1. See the [current direction](../proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment).
 
 ## Motivation
 
@@ -156,13 +148,13 @@ provides the equation and cycle interfaces used below.
   complementary contraction for multiple curves across boundary strata is
   not constructed.
 
-The provisional [cycle-first synthesis](../../arguments/torus/transverse_coefficient_realization_synthesis.md) adds complementary product-model equations, moving conormal maps, and the full plane-family criterion; the [marked configuration boundary](../../arguments/torus/marked_chow_configuration_boundary.md) and [two endpoint incidence systems](../../arguments/torus/marked_chow_endpoint_incidence.md) add distinct-marking geometry. The fixed-type plane-CI completion and its degree-labeled generator bundles are separate from the stable extension of marked pairs over collisions. The conductor and corner comparisons recover the same trace scalar and do not force its vanishing. No new UM1 coverage is asserted.
+The provisional [cycle-first synthesis](../../arguments/torus/transverse_coefficient_realization_synthesis.md) adds complementary product-model equations, moving conormal maps, and the full plane-family criterion; the [marked configuration boundary](../../arguments/torus/marked_chow_configuration_boundary.md) and [two endpoint incidence systems](../../arguments/torus/marked_chow_endpoint_incidence.md) add distinct-marking geometry. The fixed-type plane-CI completion and its degree-labeled generator bundles are separate from the stable extension of marked pairs over collisions. The conductor and corner comparisons recover the same trace scalar and do not force its vanishing. The connection to UM1 is the compatibility of these geometric models with actual CI presentations.
 
 ## Remaining questions and bounded tests
 
 The [literature discovery review](../../literature/chow_realization_connections.md) gives an existing wonderful compactification of the character-incidence open over \(\mathbf C\). Compare the base and total layer arrangements to obtain a compatible relative model; endpoint rank strata and stable extension remain separate. The multigraded reconstruction criterion limits what one projection retains. Source-parameter geometry and limiting sectional discriminants give two further bounded tests, with no priority or UM1 conclusion asserted.
 
-The following are **proposed tests**, not a priority ranking:
+The following are retained complementary tests, to pursue only when they inform the active geometric investigation:
 
 - Retain the actual pair and its sign transform, both Koszul presentations,
   their sum and intersection, and the
