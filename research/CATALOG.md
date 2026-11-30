@@ -130,7 +130,7 @@ Untyped source passages do not synthesize proof-route reviews.
 | ID | Title | Review / activity | Scope / format |
 | --- | --- | --- | --- |
 | [STCI-I-0001](investigations/supported-generator-incidence/index.md) | Two-equation incidence on bounded supported attracting families | planned | [scope](investigations/supported-generator-incidence/index.md#scope) |
-| [STCI-I-0002](investigations/quotient-hilbert-comparison/index.md) | Specialization between moving transverse quotients and full Hilbert limits | active | [scope](investigations/quotient-hilbert-comparison/index.md#scope) |
+| [STCI-I-0002](investigations/quotient-hilbert-comparison/index.md) | Specialization between moving transverse quotients and full Hilbert limits | inactive | [scope](investigations/quotient-hilbert-comparison/index.md#scope) |
 | [STCI-I-0005](investigations/stci-equation-search/index.md) | Bounded equation search through the elliptic double inverse | complete | [scope](investigations/stci-equation-search/index.md#scope) |
 | [STCI-I-0006](investigations/chow-quotient-arrangement-bridge/index.md) | Chow arrangements, embedded limits, and equation incidence | active | [scope](investigations/chow-quotient-arrangement-bridge/index.md#scope) |
 | [STCI-I-0007](investigations/trace-residue-projection-geometry/index.md) | Trace residues and simultaneous coordinate projections | complete | [scope](investigations/trace-residue-projection-geometry/index.md#scope) |
