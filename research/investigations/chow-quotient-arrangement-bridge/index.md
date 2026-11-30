@@ -86,7 +86,7 @@ provides the equation and cycle interfaces used below.
   The [boundary-modulus interpretation](../../arguments/torus/spectral_boundary_modulus.md)
   makes depression equivalent to triviality in
   \(J(\mathbf P^1,2\infty)\simeq\mathbf G_a\). The additive target
-  is constructed; compatibility with actual CI/Cartier relations is not.
+  is constructed. Ordinary carrier norm relations exist for every actual pair; the additional doubled-modulus contribution is the known first jet, and its vanishing remains open. Ordinary divisor relations alone do not give that vanishing.
 
 - **UM1 remains a conjecture.** If a proper actual CI \(Z=V(F_a,G_b)\) has
   \[
@@ -150,7 +150,7 @@ provides the equation and cycle interfaces used below.
 
 The provisional [cycle-first synthesis](../../arguments/torus/transverse_coefficient_realization_synthesis.md) adds complementary product-model equations, moving conormal maps, and the full plane-family criterion; the [marked configuration boundary](../../arguments/torus/marked_chow_configuration_boundary.md) and [two endpoint incidence systems](../../arguments/torus/marked_chow_endpoint_incidence.md) add distinct-marking geometry. The fixed-type plane-CI completion and its degree-labeled generator bundles are separate from the stable extension of marked pairs over collisions. The conductor and corner comparisons recover the same trace scalar and do not force its vanishing. The connection to UM1 is the compatibility of these geometric models with actual CI presentations.
 
-## Remaining questions and bounded tests
+## Remaining questions and retained bounded tests
 
 The [literature discovery review](../../literature/chow_realization_connections.md) gives an existing wonderful compactification of the character-incidence open over \(\mathbf C\). Compare the base and total layer arrangements to obtain a compatible relative model; endpoint rank strata and stable extension remain separate. The multigraded reconstruction criterion limits what one projection retains. Source-parameter geometry and limiting sectional discriminants give two further bounded tests, with no priority or UM1 conclusion asserted.
 
