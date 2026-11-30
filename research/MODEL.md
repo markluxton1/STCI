@@ -120,6 +120,22 @@ A known route to a theorem or unrestricted consequence is not an admission condi
 
 For UM1, retain the [necessary-condition target](../AGENTS.md#current-research-direction): actual CI with entire translated cycle implies \(M_1=0\). In task briefs, reassessment and review, distinguish this containment from equality with the balanced locus, sufficiency of cycle conditions, complete realization criteria and universal smoothing. Additional equations on the CI image or balanced cycles outside it do not undermine UM1. Broader geometry can be worth studying, but an auxiliary route's stronger hypotheses and failures must not become requirements or counterexamples to the conjecture itself.
 
+Carry the given source and intended implication through each handoff. For an
+invariant-limit route, identify the actual-source family, the reason the moment
+survives, and the proposed reason for vanishing on its limit; follow the
+[limit guidance](../AGENTS.md#current-research-direction) without adding a
+requirement that the limit remain a CI. At reassessment, distinguish computing
+or preserving the target from establishing the source constraint that kills it.
+
+In task briefs and interpretation, keep the given objects and the question a
+computation or example is meant to illuminate explicit. An identity, control or
+richer description can provide valuable understanding; distinguish that gain
+from evidence for a further implication. Before using an example to explain a
+phenomenon, establish the property on which the explanation depends, such as
+independence of the actual maps, rather than assuming it from the intended
+construction. Let findings refine the question, while making a change of question
+or direction explicit instead of silently answering its converse.
+
 Bound the initial commitment rather than predetermining the outcome. At the
 reassessment point, state what was learned, what remains unknown, and whether
 a consequential next question warrants continuation, redirection or stopping.
@@ -132,6 +148,37 @@ test adds actual source, multiplication, embedding, support, or coverage
 information. Revisit a closed family when the source, hypotheses, boundary
 calculation or coverage genuinely changes. Read the Framework's open steps
 and compare related approaches before choosing a bounded Investigation.
+
+### Preserve the question through continuations
+
+Before proposing or delegating follow-up work, recover the controlling question,
+given objects and hypotheses from the user's request and current mathematical
+owner. Check the direction and scope of the intended implication against the
+proposed task. Distinguish an equivalent reformulation, a sufficient method with
+extra hypotheses, and an auxiliary geometric question; explain that distinction
+when it changes what success or failure would establish. In particular, do not
+silently substitute full reconstruction, classification, vanishing of a larger
+object, or preservation of an unnecessary hypothesis as the required target
+in place of the necessary scalar conclusion.
+
+The agent owns the quality of its proposed continuation. A brief acceptance such
+as "yes," "continue," or a selected suggested reply authorizes the proposed step
+within the established objective; it does not validate hidden premises or adopt
+an unannounced replacement objective. Explicit user redirection remains binding.
+If a mismatch becomes apparent, explain it briefly and correct the task within
+the existing mandate. Ask for a decision only when changing the substantive
+objective or scope requires authority the agent does not already have.
+
+At the existing bounded reassessment, identify what the work actually taught and
+whether the next step addresses a new uncertainty or merely renames the same
+missing implication. Compare with the existing proof owners and parked routes
+before recommending more cases or another formulation. A new map, example or
+geometric explanation can justify continuation without a theorem or known proof
+bridge; another expression for the target alone does not justify an automatic
+follow-up. Reviewers must check proposed next work against the controlling
+question, rather than accept the producer's restatement as the premise. Use the
+ordinary task brief and review; no additional checklist, ledger or approval stage
+is required.
 
 ### Extract implications and track approach gaps
 
@@ -174,6 +221,17 @@ Use bounded workers for coherent clusters when useful. Reuse valid review and
 carry forward unaffected conclusions, but reopen them when a new insight changes
 their interpretation. Full-suite coverage does not require loading every proof
 at once or reproving every theorem on each pass.
+
+Synthesis assignments should actively test what the changed mathematics does to
+older claims, interpretations, controls and proposed missing bridges. Confirming
+that the written Framework accounts remain consistent or repeat the same gaps
+is not that test. For example, reconsider whether a supposedly missing comparison
+is now supplied by an existing construction, or whether its formulation asks for
+more than the research question needs. In the existing review, explain the
+substantive comparisons attempted and what they establish, including meaningful
+negative conclusions. Judge the stopping claim against that work; proof checks
+or consistency coverage alone support only their stated scope. This requires no
+new deduction in every pass, fixed quota or additional review report.
 
 Continue while another pass yields material mathematical understanding. Stop the
 synthesis loop after a full pass finds no material change to justified generality,
