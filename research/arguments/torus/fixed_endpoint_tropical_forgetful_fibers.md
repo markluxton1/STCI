@@ -56,7 +56,7 @@ Tropicalization of a fixed algebraic fiber is not generally the whole fiber of t
 
 The horizontal endpoint residue criterion of the [marked boundary account](marked_chow_configuration_boundary.md#5-differential-forms-and-exact-remaining-gap) gives a genuine algebraic balance condition for the specific logarithmic form if it descends. Ordinary tropical cycle balancing of the orbit lines is automatic and unrelated to that extra cancellation without a bridge. The missing UM1 theorem remains the descent/identity for arbitrary actual CI sources; the new moduli models alone do not supply it. Existing reduced and other covered cases remain unchanged. No stability, flatness or realization-preservation under deleting a factor is inferred.
 
-The [four-pencil scaffold comparison](four_pencil_scaffold_comparison.md) now supplies the generic support comparison, the exact local triple-defect lifting criterion, the same-label fourfold patterns and the mixed-label index-two stacky lattice condition. The next question is the sufficiency of incidence units across nongeneric walls. These deductions remain provisional.
+The [four-pencil scaffold comparison](four_pencil_scaffold_comparison.md) now supplies the generic support comparison, the exact local triple-defect lifting criterion, the same-label fourfold patterns and the mixed-label index-two stacky lattice condition. The [circuit-defect criterion](four_pencil_circuit_fiber_criterion.md) extends the support comparison across nongeneric valuation-position walls in residue characteristic different from two. The next question is the comparison with endpoint interpolation strata and the first spectral Chow coefficient. These deductions remain provisional.
 
 ## 6. Reassessment
 
