@@ -109,6 +109,20 @@ points outside those closures.
 
 ### Stronger first-jet refinement from the intrinsic geometry (November 22)
 
+The reviewed [source-deformation refinement](actual_ci_chow_deformation_geometry.md)
+distinguishes the full CI-to-Chow differential from its first-moment
+projection: actual fixed-cycle sources have different differential images,
+while the first moment is stationary on translated arcs through sources
+with zero first normal layers. Its leading possible term is a quadratic
+residue, whose restriction to the exact translated incidence remains open.
+The [endpoint determinant refinement](opposite_endpoint_moment_compatibility.md)
+factors the missing-coefficient test as \(D_1=M_1D_0\), with \(D_0\)
+the cyclicity determinant. Noncyclic algebras therefore give automatic rank
+loss. Balance transfers from an independently derived depressed divisor
+with proportional actual root lengths, but the two-equation hypothesis has
+not been shown to supply it universally. These refine the proof boundary;
+the unconditional coverage above is unchanged.
+
 The [spectral–Jacobian/Serre-duality argument](spectral_jacobian_first_jet_bridge.md)
 makes the earlier six-layer trace formula **strictly sharper under full
 translated-cycle support**. Set \(A=x_1x_2,B=x_0x_3\),

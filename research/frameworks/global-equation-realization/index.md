@@ -120,6 +120,18 @@ while its characteristic polynomial, central binary CI and first residue
 stay fixed. Thus the endpoint cyclicity hypothesis is genuine embedded
 source data even when the entire paired Chow cycle has been recovered.
 
+The [source differential calculation](../../arguments/torus/actual_ci_chow_deformation_geometry.md)
+strengthens this to different full CI-to-Chow differential images over that
+same cycle, with an actual degree-eight perturbation. The perturbation
+leaves the translated incidence; the source first-moment residue is instead
+critical to first order wherever all first normal layers vanish. Its
+quadratic term must be tested on directions integrating inside the exact
+whole-cycle incidence, not on unrestricted source tangents. The
+[endpoint factorization](../../arguments/torus/opposite_endpoint_moment_compatibility.md)
+likewise shows why missing-coefficient rank loss alone does not recover
+weighted balance when the spectral element fails to generate the actual
+algebra. Neither calculation replaces full translated-support conditions.
+
 The [Hilbert-form control](../../arguments/torus/chow_hilbert_symplectic_form.md)
 shows why axis collapse and a Gorenstein center do not force isotropy.
 Parity projection gives actual sign-invariant CIs with the **same central

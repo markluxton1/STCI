@@ -106,6 +106,19 @@ while its characteristic polynomial, central binary CI and first residue
 stay fixed. Thus the endpoint cyclicity hypothesis is genuine embedded
 source data even when the entire paired Chow cycle has been recovered.
 
+The [missing-coefficient determinant](../../arguments/torus/opposite_endpoint_moment_compatibility.md)
+is exactly the moment times a cyclicity determinant. Its rank changes from
+twelve to fifteen in this actual fixed-cycle family. The minimal polynomial
+records the scheme image of the spectral function, while the characteristic
+divisor retains all generic lengths; replacing the latter by the former
+can lose the weights in the first moment. A depressed source divisor with
+proportional root lengths is sufficient, with uniform finite flatness a
+stronger structural condition. Neither is supplied by endpoint rank loss.
+The [source deformation comparison](../../arguments/torus/actual_ci_chow_deformation_geometry.md)
+also proves different full Chow differential images at the fixed-cycle
+sources; its witness leaves the translated incidence and does not force
+first-moment variation there.
+
 The [opposite quadric–cubic Chow polarization](../../arguments/torus/weighted_chow_quadric_cubic_polarizations.md) sharpens the constant fat-envelope source below: two degree-\((2m,\ldots,3m)\) coefficient chains, sharing the quadric-spectrum term, generate **the same dense-torus ordinary-power envelope** and have combined radical exactly the translated support. Their first opposite polars satisfy a homogeneous syzygy with coefficient \(M_1\). This gives lower-degree input for comparing the **same actual global two-generator quotient** with the moving-quotient and two-endpoint descent theorems. It does **not** extend the sole-supported movement bounds R-0072 to multiple supports, nor prove first-moment vanishing.
 
 **Saturation correction.**

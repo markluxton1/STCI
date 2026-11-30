@@ -583,14 +583,41 @@ the balanced locus when \(b>4\). That stronger closure question cannot be
 identified with UM1, and no balanced non-invariant counterexample in those
 degrees is claimed.
 
-The strongest geometric alternative within UM1 is to study non-isotrivial
-source fibers and full Chow/Hilbert collision families. Compare the provisional
-equal-degree affine Chow fibers with the known unequal-degree complete
-families; neither statement supplies a proper fixed-point argument or a
-smoothing of every repeated-cycle CI. This alternative can reveal embedded
-realization data absent from a weighted cycle. Choose between the two by the
-specific compatibility or geometry a bounded probe could clarify, rather
-than by another conductor layer, nilpotent flag or isotrivial toric limit.
+**Two-question reassessment (November 30; independently reviewed).** The
+[actual-source probe](../../arguments/torus/actual_ci_chow_deformation_geometry.md)
+establishes different full CI-to-Chow differential images over the same
+repeated cycle, using a homogeneous perturbation. It also proves that this
+direction leaves the exact translated incidence and that first-moment
+variation has zero linear term and an explicit possible quadratic term
+at the displayed zero-first-layer sources. The
+[opposite-endpoint probe](../../arguments/torus/opposite_endpoint_moment_compatibility.md)
+factors the missing-coefficient determinant into moment and cyclicity;
+its rank loss alone cannot force balance on noncyclic algebras. An
+independently constructed depressed divisor with proportional actual root
+lengths would suffice, without requiring a full classification or uniform
+module flatness. Neither probe enlarges unconditional UM1 coverage.
+
+Both bounded probes are complete. For the next decision, compare a concrete
+presentation of the **reduced exact whole-translated source incidence** at
+a named source, testing its integrable directions and the residue quadratic,
+against an independently constructed depressed endpoint divisor with actual
+multiplicity control. The first requires full cycle conditions beyond the
+known freely adjustable low jets; the second currently lacks a candidate
+source divisor. A tangent-cone result would give local information only:
+neither every tangent integrates nor every repeated realization is known
+to specialize to these zero-jet sources. Do not start another unrestricted
+trace-response calculation or a general endpoint-flatness campaign.
+
+The neglected full-Hilbert boundary alternative below remains informative:
+does a named actual source acquire a non-ACM pure hull at an intrinsic
+limit? The new differential and rank calculations do not determine that
+hull or its cohomology. This tests different geometry, whereas the exact
+incidence probe directly addresses permitted source motion. Their comparative
+payoff remains unestablished; reassess with the research lead before choosing
+the next investigation. The provisional equal-degree affine fibers and
+unequal-degree complete families remain global comparisons, supplying neither
+a fixed-point argument nor universal smoothing. Conductor layers, nilpotent
+flags and isotrivial toric limits remain parked resources.
 
 ### Retained complementary source comparisons
 
@@ -688,21 +715,18 @@ merely because its preceding layer has been computed.
   unassessed against the marked forgetful-map and collision questions above.
   The low-layer compatibility theorem does not itself select it.
 
-- **Supporting residue and multiplication fibers.** On the explicit fixed-cycle
-  \((8,8)\) family, compare the full ambient-marked residue functional and
-  multiplication as the generic local algebra changes, keeping its central
-  binary CI and all joint spectral moments fixed. The local model already
-  shows a three-factor residue detecting variation invisible to its fixed
-  bilinear matrix; the open geometric question is which corresponding
-  globally homogeneous deformations and endpoint gluings occur beyond the
-  already constructed one-parameter path. A bounded
-  probe should identify a new global compatibility or an informative
-  deformation parameter, then reassess. Recomputing its constant traces
-  adds no understanding. As a separate exploratory alternative, follow
-  spectral-collision strata using the higher second-coordinate moments;
-  cycle recovery there is now established, while source realization is not.
-  Neither task is asserted to outrank the endpoint, carrier or elliptic
-  alternatives below by expected payoff.
+- **Source fibers: completed probe and remaining incidence.** The
+  [actual deformation comparison](../../arguments/torus/actual_ci_chow_deformation_geometry.md)
+  has supplied the requested new homogeneous deformation witness on the
+  fixed-cycle \((8,8)\) source and proved different full Chow differential
+  images. Its trace weight proves that the witness leaves the whole-translated
+  incidence, while the first moment remains critical to first order there.
+  The remaining question is which directions integrate inside the reduced
+  exact incidence and what they do to the residue quadratic, not another
+  example of changing multiplication or constant trace. Higher paired moments
+  already recover collision cycles; they still do not provide these source
+  lifts. The comparison and alternatives are assessed above, without a new
+  automatic task or a claim that local deformation covers every realization.
 
 - **Endpoint algebras.** Impose the
   [whole section-cohomology profile](../../arguments/torus/boundary_section_cohomology.md),
