@@ -238,6 +238,16 @@ the [actual-source lifting problem](../equations/global_lifting_interfaces.md#a-
 without identifying their obstruction spaces or asserting universal
 coverage for a chosen finite-degree source.
 
+The [residual quadric-section comparison](quadric_residual_cartier_geometry.md)
+gives a more specific first-moment target: effective Cartier descent of
+the weighted spectral representatives to a partial normalization that
+retains only the first semigroup gap. It treats arbitrary actual pairs
+through their finite graph correspondence, without a quartic generator.
+The derived restriction of the two-equation Koszul complex has equal
+generic kernel and cokernel contributions, so its virtual cancellation
+does not prove that target. Full descent to the original quartic is
+strictly stronger and fails for an explicit actual balanced CI.
+
 ## Comparing multiplicities on one fixed carrier
 
 Let \(T=V(F_a)\) be integral and regular at the generic points of

@@ -161,6 +161,24 @@ isotropy** on this full source-incidence locus, not merely to
 calculate the residue. The bridge and pairing are covered by the scoped
 independent reconstruction in their proof owner; universal isotropy remains open.
 
+The [joint spectral Hamiltonian calculation](spectral_hamiltonian_source_compatibility.md)
+now gives \(P_A D_0(J)\subset J\) for every actual homogeneous pencil
+annihilator \(P\in J\). If \(P_A\) is a nonzerodivisor, this recognizes
+an actual intrinsic-invariant ideal and invokes existing vanishing coverage.
+For the canonical spectrum, the derivative annihilates the generic
+reduced-support ideal, and iterating the Hamiltonian retains its powers.
+The [minimal-annihilator refinement](minimal_spectral_annihilator_layers.md)
+identifies an invariant pure colon, but its moment can be nonzero even
+for an actual whole-cycle CI. That inclusion follows already from pure
+support; the same-pair cofactor bound and integral transfer add source
+information without yet forcing the endpoint scalar to vanish. The
+[Hilbert-image surface comparison](hilbert_cycle_surface_cover.md) separately
+shows that a hypothetical nonzero-moment lift must separate the finite
+cycle deck group; the correct proper surface is over the resulting finite
+cover, and need not remain symplectic along its added boundary. These
+calculations refine the remaining source question without expanding proved
+UM1 coverage.
+
 The [first-jet source gate](first_jet_source_compatibility.md) and
 [second-layer response theorem](second_layer_source_compatibility.md)
 now distinguish this full-incidence question from its low trace tests.

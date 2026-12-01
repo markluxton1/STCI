@@ -184,6 +184,15 @@ such a pair. The condition \(H\in J\) by itself is too weak:
 but its curve is not a union of the marked translated quartics.
 The second, Jacobian, condition is a genuinely separate test.
 
+The [joint Hamiltonian calculation](spectral_hamiltonian_source_compatibility.md)
+combines both actual memberships: for any homogeneous pencil annihilator
+\(P(A,B)\in J\), it gives \(P_A D_0(J)\subset J\), with \(D_0\)
+the intrinsic scaling derivation up to ordinary Euler. A nonzerodivisor
+\(P_A\) forces actual ideal invariance and hence moment vanishing.
+For the canonical cycle polynomial, however, \(P_A\) annihilates
+the generic reduced-support ideal; this relation and its Hamiltonian
+iterates do not justify cancelling that multiplier.
+
 ## 4. The first moment is a perfect residue pairing of first jets
 
 Assume the hypotheses (2) again. Since \(Y\cap L=\varnothing\),

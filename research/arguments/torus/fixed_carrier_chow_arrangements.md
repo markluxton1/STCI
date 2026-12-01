@@ -77,6 +77,10 @@ This also proves uniqueness. \(\square\)
 This statement requires \(A\) as one actual generator. Merely assuming
 that another, possibly nonreduced CI has its reduced support on \(X\)
 does not put \(A\) in its ideal; that case needs a separate bridge.
+The [quadric attachment comparison](quadric_attachment_positions.md)
+interprets the first missing coefficient as a positional restriction
+on the carrier quadrics, and contrasts it with a relative family whose
+full local endpoint attachments permit arbitrary positions.
 The [restriction and relation interface](fixed_surface_restriction_lifts.md)
 ties translate coordinates to coefficients of arbitrary equations and
 identifies what restricted syzygies recover about their normal extensions.

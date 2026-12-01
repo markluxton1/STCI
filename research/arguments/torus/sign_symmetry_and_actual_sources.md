@@ -37,6 +37,16 @@ the same translated cycle. Its moment is therefore \(2M_1\).
 [Sign-invariant ACM vanishing](chow_acm_parity_vanishing.md#1-the-finite-flat-sign-symmetry-theorem)
 and \(2\ne0\) prove (AS1).
 
+In characteristic zero there is also a
+[direct critical-degree separator proof](critical_degree_quadric_gluing.md#a-direct-separator-from-one-symmetric-defining-equation).
+Avoidance of \(L=V(z,w)\) forces the eigenvalue of the degree-\(a\)
+generator to be \((-1)^a\); its first normal coefficients along \(L\)
+therefore vanish. Thus \(M_{03}|_L=0\), and
+\(N=M_{03}(z,x,y,0)\) glues the required endpoint classes on the
+two planes of \(V(zw)\). This gives the same vanishing conclusion
+using the original pair; the norm proof above retains its broader
+characteristic scope.
+
 Consequently nonzero moment forbids a sign-eigen member of the actual
 smallest generator space. This is weaker symmetry than being an eigenform
 for the full intrinsic torus. The

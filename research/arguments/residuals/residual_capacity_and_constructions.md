@@ -200,6 +200,12 @@ owns LA1--LA6 and TR1--TR7, including the canonical-ideal duality proof,
 BF triple specialization, fourth-order counterexample, and actual auxiliary-cut
 comparison. It uses the attachment-module identities proved above.
 
+The [moving-quadric application](../torus/quadric_higher_order_attachment.md)
+uses this same full attachment relation for the persistent vertical part
+of the actual pencil intersection, with ambient adjunction shift
+\(a+b-2\). Its power-family calculation distinguishes the ordinary
+endpoint fiber from the full attachment in a thick parameter neighborhood.
+
 ## 5. A sharp control: the determinant can be a unit at a real attachment
 
 This is a local explanatory example, not a global homogeneous realization on the fixed quartic. It is used to test exactly the proposed omission of \(\mathcal T_T\), not to launch a case classification.

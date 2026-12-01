@@ -85,6 +85,13 @@ Nonzero cohomology is only a necessary escape from this criterion; it
 neither supplies a counterexample nor proves that the actual source breaks
 symmetry.
 
+The [quadric-gluing interpretation](critical_degree_quadric_gluing.md#how-the-quartic-geometry-can-force-that-actual-equation)
+makes this forcing constructive in characteristic zero: the actual
+eigen-equation supplied by (RS3) has zero first normal row along the
+disjoint line, so the critical endpoint separator is explicitly
+\(M_{03}(z,x,y,0)\) in an adapted generating pair. It changes no
+coverage or hypothesis of the criterion.
+
 ### Source-space parity and residual speciality
 
 The actual-source criterion can be strengthened from nonzero residual
