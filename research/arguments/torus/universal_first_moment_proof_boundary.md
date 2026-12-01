@@ -427,9 +427,14 @@ changes prescribed lifting tests, and the
 previously surviving diagonal models. Neither supplies a universal source
 obstruction. The [ordinary norm relation exists for every actual pair](spectral_boundary_modulus.md),
 after row replacement and normalized hyperplane sections of integral factors.
-Its aggregate first boundary jet is the source residue again; a new
-geometric cancellation condition, rather than another scalar evaluation,
-remains to be found.
+On the [marked spectral cusp](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
+every weighted spectral cycle defines a degree-zero class. For every
+actual pair the ordinary norm trivializes its fourth power on the
+normalization. Its first boundary jet is the source residue. The
+all-cases question is what the actual equations force on descent across
+the cusp. In characteristic zero, a source-imposed torsion relation on
+the cusp class would suffice. The fixed-carrier divisor construction
+tests one way to obtain such a relation.
 Actual-family cohomology and linked-colon specialization have their own
 explicit correction modules. Their defects are not a single invariant.
 

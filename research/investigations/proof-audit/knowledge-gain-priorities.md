@@ -634,11 +634,19 @@ retain different source data. A comparison should keep the actual equations
 and the marking on each, including the point that marks spectral zero in
 the tangent pencil.
 
-**Bounded cuspidal construction.** The [spectral cusp comparison](../../literature/cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
-recovers the disjoint divisor from an actual mate on the fixed cubic
-carrier. At a double mark it requires contact blowups along the cubic.
-This is a concrete way to probe the general CI-to-Chow question.
-Compare the restriction producing the line with the
+**All-cases cuspidal descent.** The [marked spectral cusp](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
+assigns a degree-zero class to every weighted Chow spectrum, including
+repeated marks. Every actual CI gives an ordinary norm for four times the
+marked spectral divisor on the normalization. Ask what the actual
+equations force on descent of its trivialization across the doubled cusp
+boundary, or whether they independently force the cuspidal class to be
+torsion. In characteristic zero either would prove UM1 throughout the
+scope of the source argument.
+
+The [fixed cubic test](../../literature/cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
+supplies one geometric construction, an effective divisor disjoint from
+the cusp boundary. A double mark requires contact blowups along the
+cubic. Compare the restriction that produces this divisor with the
 [fixed-cycle change of slope cyclicity](../../arguments/torus/opposite_endpoint_moment_compatibility.md#3-an-actual-fixed-cycle-family-crosses-the-cyclicity-boundary).
 Ask whether the two global equations yield a section descending through
 the doubled cusp boundary with the actual root lengths, or identify which

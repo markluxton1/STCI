@@ -1,6 +1,17 @@
 # Literature transfer: cuspidal periods, boundary classes, and global residues
 
-Cuspidal periods identify a useful geometric mechanism: an independently supplied ambient divisor disjoint from the marked boundary has trivial restriction there. The relative Koszul construction on a resolved plane section, by contrast, retains exactly the existing first moment; the fiber geometry below proves this before pushforward. The toric residue calculation supplies a separate comparison with the original equations.
+The marked cuspidal cubic provides an all-cases formulation of UM1.
+Every weighted spectral divisor in the translated interior gives a
+degree-zero class on the same marked cubic. Its triviality is equivalent to
+first-moment vanishing. The original equations give an ordinary norm for
+every actual CI, so the source question is whether they force its
+trivialization to descend across the cusp.
+
+An effective divisor disjoint from the boundary gives one way to prove
+that descent. The fixed cubic example below tests this construction. The
+relative Koszul class on a resolved plane section retains the existing
+period, and the toric residue calculation gives another comparison with
+the equations.
 
 ## The spectral cusp and its boundary class
 

@@ -586,11 +586,13 @@ the known framed norm before pushforward. Even the exact weighted
 plane-section pattern of a sole translated support can have nonzero
 additive class in an actual plane CI. A comparison across planes needs
 compatibility from one fixed global pair. The
-[spectral cusp calibration](../../literature/cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
-shows that an actual mate supplies a disjoint divisor on the fixed cubic
-carrier, with successive contact blowups needed at a double mark. The
-transfer question is which part of the source-to-section map persists
-beyond that carrier.
+[marked cusp class](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
+is defined for every weighted Chow spectrum. The actual equations give
+a norm on the normalization in all cases. Descent across the cusp is the
+missing source relation. The fixed cubic construction tests one route:
+the mate produces a disjoint divisor, with successive contact blowups at
+a double mark. The universal formulation also permits a source argument
+through a modulus-compatible norm or an independent torsion relation.
 
 The December 1 review considered seven proof and comparison notes from
 six independent perspectives. Correctness reconstructed the full limit,
