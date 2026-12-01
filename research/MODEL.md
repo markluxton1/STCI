@@ -109,45 +109,50 @@ mathematics warrants, independently of the agent hierarchy.
 
 ## Choosing bounded work
 
-The central characteristic-zero objective for the fixed rational quartic is to construct or obstruct **actual proper homogeneous equation pairs** with sole support, equivalently maximal generic multiplicity. This equivalence follows from intersection-cycle degree exhaustion; it is a problem formulation, not a mechanism for bounding multiplicity. Understanding the relevant geometry is valuable in its own right and advances this objective. Follow the active direction in [AGENTS.md](../AGENTS.md#current-research-direction) and the strategic queue. Do not treat finding an obstruction as the measure of research progress or append routine negative disclaimers to geometric results. Check the strongest applicable literature and repository proofs, then state:
+Choose the mathematical question before the available calculation. Start from
+the active direction in [AGENTS.md](../AGENTS.md#current-research-direction), the
+current mathematical account and strongest applicable literature. Explain the
+phenomenon, actual objects and hypotheses, what is unknown, and the understanding
+that could make the inquiry worthwhile. Compare actual questions by that expected
+understanding; being concrete, computable or a neighboring special case is not
+enough to establish priority.
 
-- **Question and scope:** the phenomenon or uncertainty, relevant objects and hypotheses, the direction of any proposed implication (necessary condition, sufficient condition or equivalence), and the scope of any proposed coverage;
-- **Expected understanding:** what examples, counterexamples, a landscape, a comparison or a new formulation could teach;
-- **Relation to STCI:** why that understanding matters, distinguishing established implications from possible connections; and
-- **Novel gap:** why established theory and the repository's existing Results do not already answer the question.
+Exploration needs no known route to a theorem or unrestricted consequence. A
+construction, example, moduli-space description or account of what a map forgets
+can change our understanding or suggest a better question. Relate bounded cases
+to that learning purpose, establish the property used in an explanatory example,
+and reassess before accumulating further cases. Equivalent formulations may reveal
+new geometry or useful access; state that contribution without counting the same
+condition twice. An unresolved neighboring family alone does not justify a
+classification or an automatic follow-up.
 
-A known route to a theorem or unrestricted consequence is not an admission condition. A supported account of a moduli space, its strata or what a comparison forgets can change the research direction. Prefer new understanding over accumulating cases within an unchanged approach. The full-ideal torus, residual, formal-normal, local-cohomology and fixed-carrier methods are tools, not presumed solutions. An unresolved neighboring family alone does not justify a classification.
+Bound the initial commitment, not the outcome. Use the existing task brief and
+reassessment to decide whether the learning warrants continuation, a different
+question or stopping; no new form or approval step is required. Keep the intended
+implication explicit and declare degree, power, regularity or stratum restrictions
+when making coverage claims. Preserve genuine unknowns instead of inventing a next
+test, and return to the proof owners before reopening a parked route.
 
-For UM1, retain the [necessary-condition target](../AGENTS.md#current-research-direction): actual CI with entire translated cycle implies \(M_1=0\). In task briefs, reassessment and review, distinguish this containment from equality with the balanced locus, sufficiency of cycle conditions, complete realization criteria and universal smoothing. Additional equations on the CI image or balanced cycles outside it do not undermine UM1. Broader geometry can be worth studying, but an auxiliary route's stronger hypotheses and failures must not become requirements or counterexamples to the conjecture itself.
+### UM1 scope and mathematical conventions
 
-Carry the given source and intended implication through each handoff. For an
-invariant-limit route, identify the actual-source family, the reason the moment
-survives, and the proposed reason for vanishing on its limit; follow the
-[limit guidance](../AGENTS.md#current-research-direction) without adding a
-requirement that the limit remain a CI. At reassessment, distinguish computing
-or preserving the target from establishing the source constraint that kills it.
+These conventions preserve the mathematical question when a method is used;
+they do not select the next research task.
 
-In task briefs and interpretation, keep the given objects and the question a
-computation or example is meant to illuminate explicit. An identity, control or
-richer description can provide valuable understanding; distinguish that gain
-from evidence for a further implication. Before using an example to explain a
-phenomenon, establish the property on which the explanation depends, such as
-independence of the actual maps, rather than assuming it from the intended
-construction. Let findings refine the question, while making a change of question
-or direction explicit instead of silently answering its converse.
+**Keep the direction of implication explicit: actual CI with entire translated cycle \(\Longrightarrow M_1=0\).** UM1 asks for a necessary condition. It does **not** assert the converse \(M_1=0\Longrightarrow\) CI realizability. In the [proof-boundary notation](arguments/torus/universal_first_moment_proof_boundary.md#target-and-proved-coverage), the target is \(R_{a,b}\subseteq V(M_1)\), not equality. A hypothetical CI supported solely on the fixed \(C\) would have cycle \(m[C]\) and \(M_1=m\ne0\), so this one necessary condition would exclude it. Balanced cycles that fail to be realizable do not weaken that argument.
 
-Bound the initial commitment rather than predetermining the outcome. At the
-reassessment point, state what was learned, what remains unknown, and whether
-a consequential next question warrants continuation, redirection or stopping.
-The question may evolve; an unresolved main question need not keep the present
-contribution open. Declare degree, power and regularity bounds for coverage
-claims. For computation isolate the mathematical input and its special strata.
+Classifying all realizable cycles, reconstructing every CI presentation, proving sufficiency of cycle conditions, or smoothing every repeated CI into a known family are separate tasks beyond what UM1 requires. Do not silently make them prerequisites or substitutes for UM1. Explore such geometry when a bounded question promises useful understanding, while stating its relation to the necessary implication. Failure of an auxiliary classification, reconstruction or smoothing route limits that route; it does not refute UM1.
 
-Ask whether two tests just express the same numerical budget. A useful next
-test adds actual source, multiplication, embedding, support, or coverage
-information. Revisit a closed family when the source, hypotheses, boundary
-calculation or coverage genuinely changes. Read the Framework's open steps
-and compare related approaches before choosing a bounded Investigation.
+#### Invariant limits
+
+**Keep the purpose of invariant limits explicit.** When using this method, start with an arbitrary actual CI in the stated scope, pass to a full-ideal equivariant flat limit, justify preservation of the distinguished moment, and seek a simpler vanishing argument on the resulting limit. The limit need not itself be a CI. The question is what the original CI forces on its invariant limit, not whether the original scheme was invariant or whether every invariant scheme is realizable. A non-CI limit, extra initial generators, or failure of a particular flatness or ACM hypothesis limits the theorem using that hypothesis; it does not by itself defeat this strategy. Retain the source and degeneration data needed for the proposed vanishing argument.
+
+Preservation is part of that argument, not a consequence of flatness alone. The intrinsic torus fixes the translated cycle; other actions may require a resolved spectral divisor or retained framing. Track the homogeneous coefficient's vanishing, or the ratio \(M_1=-h_1/h_0\) where defined, rather than equating arbitrary projective representatives. Distinguish the full flat limit from the pair of initial generators, and actual-source limits from arbitrary invariant schemes with matching Hilbert data. See the [degeneration controls](arguments/torus/chow_spectral_directional_filtration.md#degeneration-controls-trace-zero-is-a-larger-cycle-locus) and [moment-preserving block action](arguments/torus/relative_tropical_spectral_limits.md#4-the-toric-limit-that-preserves-the-moment).
+
+#### Chow coordinates
+
+**Use Chow polynomials as coordinates.** Represent a cycle by its homogeneous Chow form (the product of component Chow forms, with multiplicities), with the full paired Chow coefficient polynomial as a convenient cycle-coordinate presentation and the binary spectral polynomial as a projection. Do not maintain transverse torus coordinates as a second coordinate language: the relevant arrangement information is already encoded by the Chow polynomial. Retain the torus action as genuine geometric structure, studying its induced action on Chow forms (including weights, characters and equivariant degenerations). Translate existing results into Chow-coordinate statements where natural, preserving their proofs and hypotheses. Introduce another coordinate description only when a specific mathematical need not met by the Chow formulation has been demonstrated. Do not assume a spectral projection retains all cycle or scheme data.
+
+**Retain homogeneous coordinates in all primary formulations.** Use \([w_i:u_i:v_i]\) for residual Chow factors, \([u_i:v_i]\) for spectral marks, and all six homogeneous dual Plücker coordinates for lines in \(\operatorname{Gr}(2,4)\). Express the binary spectral polynomial as \(\prod_i(v_iA-u_iB)^{n_i}\); its first coefficient \(h_1\) is the homogeneous version of the vanishing condition \(M_1=0\). Track projective scaling, multidegrees and torus weights rather than fixing a representative globally. Keep simultaneous ambient symmetries in configuration and incidence constructions; distinguish quotienting them from independently changing components. Affine coordinates are appropriate for explicitly local jets, residues, local rings, or established affine-model comparisons, not as a replacement global coordinate language. See [the homogeneous Chow formulation](arguments/torus/chow_section_spectral_geometry.md#homogeneous-intrinsic-invariants-and-the-classical-chow-factor).
 
 ### Preserve the question through continuations
 
@@ -222,16 +227,17 @@ carry forward unaffected conclusions, but reopen them when a new insight changes
 their interpretation. Full-suite coverage does not require loading every proof
 at once or reproving every theorem on each pass.
 
-Synthesis assignments should actively test what the changed mathematics does to
-older claims, interpretations, controls and proposed missing bridges. Confirming
-that the written Framework accounts remain consistent or repeat the same gaps
-is not that test. For example, reconsider whether a supposedly missing comparison
-is now supplied by an existing construction, or whether its formulation asks for
-more than the research question needs. In the existing review, explain the
-substantive comparisons attempted and what they establish, including meaningful
-negative conclusions. Judge the stopping claim against that work; proof checks
-or consistency coverage alone support only their stated scope. This requires no
-new deduction in every pass, fixed quota or additional review report.
+Start the research-picture assignment from the central question and canonical
+mathematical account, then use the new contributions to test what changes in older
+claims, interpretations, controls and proposed missing bridges. Reconstruct the
+resulting understanding independently of the producer's repair list. Repeating
+consistent accounts or unchanged gap labels is insufficient. Compare a proposed
+construction with existing ones when that comparison determines what it adds;
+resolve the comparison when feasible, or keep its unknown value explicit instead
+of endorsing a new mechanism by assumption. Explain the substantive comparisons
+and what they teach, including negative conclusions and useful reformulations.
+Judge stopping against that understanding. No new deduction in every pass, fixed
+quota or additional report is required.
 
 Continue while another pass yields material mathematical understanding. Stop the
 synthesis loop after a full pass finds no material change to justified generality,
@@ -308,11 +314,13 @@ Proof acceptance, synthesis completion and endorsement of next work are distinct
 judgments. To endorse a proposed or retained priority, review its comparison of
 actual tasks and current coverage. If that comparison was outside review scope,
 report the priority as unassessed rather than validated by the proof review.
-Starting from an affected ordinary entry point, verify that a reader
-can recover what is established, its scope, what remains unresolved and the
-reason for the proposed next work without reconstructing the discovery history.
-Read relevant unchanged summaries, conclusions and open questions against the
-final claims. A materially false scope summary, superseded active task or missing
+On the final integrated head, begin with the central question, canonical synthesis
+and relevant Framework account, then the strategic queue. For UM1 this includes
+the [corpus synthesis](arguments/torus/universal_first_moment_corpus_review.md).
+Verify what a reader would understand, which earlier questions are answered or
+misconceived, and why any proposed next inquiry is worth pursuing. Read relevant
+unchanged conclusions against the final claims; the diff and repaired-finding
+list locate evidence but do not set the review boundary. A materially false scope summary, superseded active task or missing
 propagation that misdirects subsequent research blocks completion even when the
 new proof and structural checks pass. Recheck affected conclusions after review
 revisions; a review of an earlier state does not cover changed implications.
@@ -353,7 +361,7 @@ prior acceptance prose and the producer's preferred strategy are not premises.
 | Seasoned algebraic geometer | Examine the intrinsic geometry, conceptual mechanisms, hidden assumptions and stronger geometric interpretations. |
 | Generalizations, implications and connections | Seek weakest justified conditions, widest applicability, alternative interpretations and deductions using the full body of prior work; distinguish proofs from missing bridges. |
 | Relevant literature | Discover and evaluate transferable mathematics: stronger results, new maps, constructions, invariants, interpretations, counterexamples and consequential questions. Verify primary-source hypotheses and limits, compare existing proofs, and pursue open preprints or related work if access fails. Feed concrete connections into the synthesis; citation checking alone is insufficient. |
-| General research picture | Reassess established coverage, remaining gaps and actual next tasks, including neglected alternatives; identify stale conclusions and unsupported priority claims. |
+| General research picture | Starting from the central question and canonical account, independently reconstruct the research picture on the final integrated head. Identify superseded questions and compare the mathematical value of next inquiries, including reframing or stopping a route. Use the contributions as evidence, not as the review boundary. |
 
 Choose each reviewer's model and reasoning depth for the depth of judgment
 required, using the strongest supported route when warranted. Mathematical
