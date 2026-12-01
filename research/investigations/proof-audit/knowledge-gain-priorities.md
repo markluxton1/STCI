@@ -758,6 +758,11 @@ normalized rank-two conductor quotient, given by the divided difference
 of the nodal ratio. Ordinary nodal torsion leaves that additive
 condition unproved. Known actual norm germs already generate the cusp
 ring, so a fixed smaller target cannot capture every actual norm.
+For a fixed nonempty source there is no torsion section of the
+one-fixed-mark family. The [two-moving-mark correspondence](../../arguments/torus/framed_norm_torsion_coalescence.md)
+allows exact identity arcs, with existence equivalent to ramification
+of the actual norm at infinity. Forcing that ramification from the
+equations and the entire ordered support remains the source question.
 
 The [fixed cubic test](../../literature/cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
 supplies one geometric construction, an effective divisor disjoint from

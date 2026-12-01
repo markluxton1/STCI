@@ -654,6 +654,14 @@ The fixed longitudinal node records the actual fourth-power norm
 of the framed transition. Known actual norms generate the ordinary
 cusp ring after completion. Higher logarithmic coefficients can
 all be nonzero on the same actual pair.
+The [framed torsion comparison](framed_norm_torsion_coalescence.md)
+rules out a torsion section for a fixed nonempty cycle when one
+spectral mark is fixed. Moving both marks yields a finite
+correspondence, and a non-diagonal branch through coalescence
+is equivalent to ramification of the actual norm. The endpoint
+algebras of a balanced cubic–quartic source can have different
+embedding dimensions even though its framed determinant has
+that ramification.
 The [moving-cut calculation](spectral_cusp_pencil_descent.md) gives
 the exact fixed-base-point correction to the carrier norm. It also
 provides ramified slices through the crossing for every actual pair.

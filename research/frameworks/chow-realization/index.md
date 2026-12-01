@@ -346,6 +346,9 @@ The [spectral pole and addition](../../arguments/torus/spectral_cusp_pole_and_ad
 explain how the same residue is read by the cusp differential and by
 the divided difference of a nodal gluing ratio. The ordinary cusp is
 the smallest complete target the known norms permit.
+The [framed torsion comparison](../../arguments/torus/framed_norm_torsion_coalescence.md)
+identifies an exact two-moving-mark nodal identity arc with
+ramification of the norm at spectral infinity on the same source.
 
 [Section parity](../../arguments/torus/chow_section_parity_defect.md)
 identifies a necessary defect for nonzero moment on an invariant pure hull.

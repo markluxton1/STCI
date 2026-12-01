@@ -533,6 +533,11 @@ cusp class and the residue at spectral infinity, up to the stated
 sign and norm degree. Known actual norms already generate the
 ordinary cusp ring in the completion, the smallest possible fixed
 target for universal norm descent.
+For a fixed actual source the [torsion comparison](framed_norm_torsion_coalescence.md)
+rules out generic torsion when one spectral mark remains fixed.
+With two moving marks, torsion surviving coalescence is equivalent
+to ramification of the same norm at infinity. This gives another
+form of the open source implication.
 Actual-family cohomology and linked-colon specialization have their own
 explicit correction modules. Their defects are not a single invariant.
 

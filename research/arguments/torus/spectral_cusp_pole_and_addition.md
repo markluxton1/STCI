@@ -56,6 +56,9 @@ cuspidal fiber.
 For a fixed nonempty spectrum \(h_D\) is nonconstant, so even
 a balanced cusp class need not give the nodal identity as
 \(\delta\) varies.
+The [framed torsion comparison](framed_norm_torsion_coalescence.md)
+shows that a fixed source can have identity along a two-moving-mark
+arc exactly when its norm is ramified at spectral infinity.
 
 ## The two pole orders
 
