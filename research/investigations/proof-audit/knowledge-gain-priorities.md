@@ -776,6 +776,9 @@ of a source orbit remains a separate geometric condition.
 **Lead source comparison on the cuspidal cubic.** Ask how the same
 two homogeneous equations force their weighted spectral divisor \(D\)
 to belong to \(|mO|\) on the [marked spectral cubic](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class).
+The [open question](../../literature/cuspidal_periods_relative_classes.md#open-question-on-recovering-a-spectral-plane-section)
+starts from the required plane section and asks which part of the
+actual mate-to-line construction in type \((3,4)\) could generalize.
 This is a plane-section condition after flex padding, with contact
 orders at repeated marks. The [two-block tangent test](../../literature/cuspidal_periods_relative_classes.md#a-conic-and-a-secant-give-the-mixed-profile-a-tangent-test)
 gives a concrete incidence where the actual once-link singles out the

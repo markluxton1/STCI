@@ -101,6 +101,32 @@ The remaining construction problem is to obtain a section or trivialization
 from both equations after the fixed carrier is lost. A choice that starts
 with the already centered spectral polynomial only recovers the same period.
 
+### Open question on recovering a spectral plane section
+
+Start with an actual proper homogeneous CI in characteristic zero whose
+entire cycle consists of translated quartics. Let \(D\) be its weighted
+spectral divisor on the marked cuspidal cubic \(E\), let \(m=\deg D\),
+and let \(O\) be the flex at \(q=0\). Work backward from a plane
+section with intersection divisor \(D+jO\), where \(j\in\{0,1,2\}\)
+makes \(m+j\) divisible by three. **What map or restriction of the
+actual pair \(F,G\) would supply this section of
+\(\mathcal O_E((m+j)/3)\) with the required vanishing orders?**
+
+Use the fixed \((3,4)\) carrier above as the model. There the carrier
+equation turns the actual quartic mate, after dividing by its fixed
+factor on the torus, into a line section on \(E\). What part of that
+construction gives the section its regularity at the cusp, preserves
+the actual intersection lengths at repeated spectral marks, and makes
+it independent of adding a multiple of the carrier to the mate?
+Which part depends on the fixed cubic, and what could replace it for
+varying carriers?
+
+A source-induced section for a nonzero multiple of \(D\), padded at
+\(O\) as needed, would also suffice by the absence of torsion in
+\(\operatorname{Pic}^0(E)\) in characteristic zero. The known product
+of carrier norms gives the fourfold relation on the normalization.
+A general source-induced section or descent to the cubic remains open.
+
 ### A conic and a secant give the mixed profile a tangent test
 
 In the seven-support \((6,8)\) profile, let \(W\) be the five doubled
