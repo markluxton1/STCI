@@ -128,6 +128,16 @@ are necessary source-space restrictions; satisfying them does not
 construct a nonzero-moment pair. The cohomology is still the same
 postulation quotient in (RS2a), not an independent defect budget.
 
+The [marked Rao-socle refinement](marked_pairing_rao_socle.md) retains
+more of the same source map when all multiplicities are at most two.
+Its determinant factors through \(\operatorname{Tor}_1^{k[z,w]}(S/I_Y,k)\),
+with specific signed markings. Missing signed socles or a common cyclic
+submodule force vanishing even when (RS1) fails. The
+[central-root degree filter](marked_jet_degree_constraints.md) supplies a
+different sufficient condition using actual nilpotence and the generator
+degrees. These refine the marked pairing; they do not replace the residual
+curve by its reduction in higher multiplicity.
+
 ## 2. One repeated component, with arbitrary multiplicity
 
 Assume the translated-cycle hypotheses above, with exactly one component
@@ -234,6 +244,11 @@ If neither cubic parameter repeats, the stronger bound is
 \(r\le\lfloor b/2\rfloor\); hence (RS7) covers every \(b\ge17\),
 as well as the odd values \(11,13,15\). This is a multiplicity-at-most-two
 statement, not an all-mate theorem on arbitrary quartic carriers.
+In characteristic zero the later
+[three-support equation-space theorem](quartic_three_support_vanishing.md)
+removes these degree restrictions for actual quartic-generator sources
+with multiplicities at most two. The conductor bounds retain their stated
+scope in other generator degrees and characteristics.
 
 ## 4. The exact two-double residual in degree one
 

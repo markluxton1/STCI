@@ -36,6 +36,74 @@ The derivative of a section at its zero is well defined without trivialization; 
 
 There is also a useful interpretation of the same map by fixing the longitudinal mark rather than the Chow factor. For \([s:t]\) with \(st\ne0\), \(\Phi_{[s:t]}\) extends to a linear isomorphism \(\mathbf P^2\to\Pi_{[s:t]}=V(sx_1-tx_0)\). Thus for an actual CI of the full translated cycle, the two degree-\(a,b\) homogeneous forms \(\Phi_{[s:t]}^*F,\Phi_{[s:t]}^*G\) on the Chow plane cut a plane CI of length \(ab=4m\), consisting of a fixed endpoint support \([0:0:1]\) of length \(3m\) and residual support at the marked \(P_i\) of respective lengths \(n_i\). This follows by proper Cartier intersection with each normalized quartic, whose plane section is three times the last endpoint plus one transverse point, and by purity of the CI. No constancy of the embedded endpoint scheme or of the residual thickening is asserted. This is the same residual-plane Chow construction with the actual section schemes retained. For reduced cycles the residual scheme is constant; for repeated cycles it can vary. Classical zero-dimensional liaison relates these two disjoint subschemes in a plane CI (Davis–Geramita–Orecchia; see [Cayley–Bacharach and evaluation codes on complete intersections](https://mathcs.holycross.edu/~little/CBsubmitted.pdf), Theorem 1.2). It does not by itself prescribe the variation of the two actual homogeneous sections. The useful geometric question is how the endpoint structure and residual normal incidence are coupled as the longitudinal mark varies, in the prescribed weight systems, not in arbitrary independently chosen plane curves. This is a perspective on the known restriction map, not a new vanishing argument.
 
+## The residual section as a characteristic equation
+
+**Scoped review (November 30, 2026):** an independent reviewer reconstructed
+the residual lengths, the homogeneous multiplication determinants and the
+plane-CI control below. These are applications and comparisons of the
+existing section and norm constructions.
+
+Fix the longitudinal mark \([s:t]=[1:1]\), and let \(R\) be the actual
+length-\(m\) residual scheme in \(\Pi=V(x_1-x_0)\). Put
+\(E=H^0(R,\mathcal O_R)\), \(E_1=H^0(R,\mathcal O_R(1))\).
+Multiplication by the three homogeneous plane coordinates gives
+\(\mu_w,\mu_u,\mu_v:E\to E_1\), corresponding to \(x_0,x_2,x_3\).
+All three are isomorphisms on the stated interior. Define
+\(U=\mu_w^{-1}\mu_u\), \(V=\mu_w^{-1}\mu_v\) and
+\(T=\mu_v^{-1}\mu_u\). Then
+\[
+ \det(XI+YU+WV)
+ =\frac{\prod_i(w_iX+u_iY+v_iW)^{n_i}}{\prod_iw_i^{n_i}},
+ \qquad
+ \det(AI-BT)=\frac{\mathcal H_Z(A,B)}{\prod_iv_i^{n_i}},
+ \qquad \operatorname{Tr}T=M_1.
+\]
+Before choosing the reference multiplication map, the paired determinant
+is \(\det(X\mu_w+Y\mu_u+W\mu_v)\) in
+\(\det E_1\otimes(\det E)^{-1}\). This retains homogeneous coordinates;
+the displayed ratios merely trivialize that determinant line. The paired
+form is the characteristic polynomial in \(X\) of the universal
+endomorphism \(-YU-WV\); the spectral form uses the single operator \(T\).
+The norm formula follows on each Artinian local factor because multiplication
+is its residue value plus a nilpotent operator, with dimension \(n_i\).
+No reducedness or invariant ideal is required. In families the bundle
+description applies on the locus where the residual section is finite flat.
+
+The residual scheme is locally a plane CI. Its Frobenius residue pairing
+\(\langle a,b\rangle=\lambda(ab)\) makes \(T\) self-adjoint, not
+skew-adjoint. With the Jacobian \(J\) in the corresponding residue frame,
+\(\operatorname{Tr}(\mu_h)=\lambda(hJ)\); locally
+\(\lambda_i(J_i)=n_i\) and \((T-q_i)J_i=0\). Thus duality explains the
+weights \(n_iq_i\) without cancelling them. These are the classical
+[residue duality and Jacobian trace formulas, §0 and §4 (4.7)](https://arxiv.org/pdf/alg-geom/9404011),
+compatible with the [generic spectral-duality comparison](self_linkage_spectral_pairing.md#2-generic-duality-preserves-the-spectral-value).
+
+Even the whole plane CI and its exact endpoint length do not force zero
+trace. In homogeneous plane coordinates \([w:u:v]\), choose distinct
+nonzero \(q_1,\ldots,q_4\) with nonzero sum, and take
+\[
+ f=\prod_{i=1}^4(u-q_iw),\qquad g=w^3(w-v).
+\]
+These quartics have no common component. At \([0:0:1]\), their local
+intersection has ideal \((f,w^3)\) and length \(12\): \(f\) is monic
+of degree four in \(u\), so the quotient is free of rank four over
+\(k[w]/(w^3)\). The other four points are the reduced
+\([1:q_i:1]\). All support lies in \(v\ne0\), and multiplication by
+\(u/v\) on the whole length-sixteen section has characteristic polynomial
+\(t^{12}\prod_i(t-q_i)\) and trace \(\sum_iq_i\ne0\).
+Thus a degree-\((4,4)\) plane CI with the precise \(3m:m\) split can
+have nonzero moment. This is a plane-section control, not a homogeneous
+curve CI with entire translated cycle. The same global equations across
+the moving planes impose further compatibility.
+
+For an actual curve CI that compatibility gives the
+[first-jet identity](spectral_jacobian_first_jet_bridge.md#4-the-first-moment-is-a-perfect-residue-pairing-of-first-jets)
+\(2\operatorname{Tr}T=\operatorname{Res}_{f_0,g_0}(ps-qr)\).
+The [equal-degree multiplication blocks](chow_acm_parity_vanishing.md#the-equal-degree-blocks-carry-the-entire-pairing)
+give its operator interpretation and the actual sign-symmetry vanishing
+mechanism. Neither local CI duality nor the single-plane control resolves
+the unrestricted compatibility question.
+
 ## Endpoint recovery by plane liaison
 
 For each longitudinal mark \(\ell=[s:t]\), \(st\ne0\), write the actual plane CI as \(\Gamma_\ell=R_\ell\sqcup E_\ell\), with lengths \(m,3m\). The disjoint supports make these schemes mutually residual in \(\Gamma_\ell\). The established Davis–Geramita–Orecchia theorem (1985), as stated in [Gold–Little–Schenck, Theorem 1.2, p. 3](https://mathcs.holycross.edu/~little/CBsubmitted.pdf) (statement checked in the primary accessible exposition), applies to arbitrary zero-dimensional residual subschemes in a projective complete intersection over an infinite field. For a plane CI of degrees \(a\le b\), it gives

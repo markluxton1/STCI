@@ -1,6 +1,7 @@
 # Literature connections that change the Chow realization question
 
-**Scope.** Focused discovery review, November 26, 2026, for the
+**Scope.** Focused discovery review begun November 26, 2026, with the
+connected source/Chow reassessment on November 30, for the
 characteristic-zero translated rational quartic. Sources were searched
 by the actual questions and followed into accessible primary texts.
 The linked proof owners state the independent review scope of each transfer.
@@ -374,6 +375,84 @@ generated slope algebra loses multiplicities; it supplies neither the
 depressed source relation nor the proportional-length or uniform finite-flat
 source inputs considered there.
 
+## Flat support closure is not simultaneous normalization
+
+Kollár, [Simultaneous normalization and algebra husks](https://arxiv.org/pdf/0910.1076),
+Definition 11, Theorem 12 and Remark 17, makes generic reducedness of the
+fibers essential to the simultaneous-normalization comparison. When two
+full paired factors merge, the flat closure of generic reduced support
+can have a generically nonreduced special fiber. The disjoint marked
+branches then have duplicate sheets over one component, so their special
+map is not its normalization. The theorem does not remove that defect.
+
+The useful retained object is the actual branch map. In the
+[quartic collision control](../arguments/torus/relative_chow_collision_control.md#the-branch-map-explains-the-correction-locally),
+its cokernel is \(R'/(\eta)\); the Tor kernel on specialization is exactly
+the new nilpotent line. This uses the ordinary
+[Tor exact sequence](https://stacks.math.columbia.edu/tag/00M0).
+The same layer restores the missing spectral weight in the actual
+determinant, whose Fitting presentation
+[commutes with base change](https://stacks.math.columbia.edu/tag/07Z6).
+A spectral collision between distinct full paired supports need not
+produce this generic nilpotent layer; forgetting spectral multiplicities
+is a separate loss of information.
+
+The [relative first-jet theorem](../arguments/torus/relative_chow_source_jets.md)
+then gives a stronger comparison than generic flatness alone:
+the sign-invariant support quotient's first projection-normal layer
+commutes with arbitrary coefficient base change. This elementary parity
+argument is proved at its owner; it does not follow from a
+simultaneous-normalization theorem and supplies no higher-normal-order
+base-change assertion.
+
+## Poisson Hilbert geometry and retained boundary ideals
+
+Bottacin, [Poisson structures on Hilbert schemes of points of a surface
+and integrable systems](https://www.math.unipd.it/users/~bottacin/papers/hilbert.pdf),
+Proposition 3.1 and Lemma 3.2, constructs the Hilbert Poisson structure and
+identifies its anchor kernel with
+\(\operatorname{Hom}(I_Z,\operatorname{Tor}_1(\mathcal O_Z,\mathcal O_D))\)
+for the anticanonical degeneracy divisor \(D\). His §4 takes
+\(D=3L_\infty\) on \(\mathbf P^2\), inducing the usual \(dx\wedge dy\)
+on the affine plane. This gives a compactification of the actual symplectic
+surface in the [Hilbert formulation](../arguments/torus/chow_hilbert_symplectic_form.md),
+without replacing it by an unrelated projective symplectic surface.
+
+Matviichuk--Pym--Schedler, [Holonomic Poisson geometry of Hilbert
+schemes](https://arxiv.org/pdf/2212.14763), §2.2, Lemma 2.2, Theorem 3.2
+and Corollary 3.4, retains the boundary object
+\(\mathcal O_Z\otimes^{\mathbf L}\mathcal O_D\), equivalently the
+restricted ideal with its appropriate marking. Connected components of the
+corresponding equivalence classes are symplectic leaves. Ordinary boundary
+intersection can lose this information. Their groupoid statement permits
+nonreduced \(D\); the later reduced-divisor deformation theorems cannot
+be applied to \(3L_\infty\).
+
+For the original finite projection family contained in \(\mathbf A^2\),
+the support is disjoint from \(D=3L_\infty\), so
+\(\mathcal O_Z\otimes^{\mathbf L}\mathcal O_D=0\). This boundary invariant
+supplies no additional constraint on that interior family. It can retain
+new information only after a specified compactification or degeneration
+meets \(D\), followed by comparison with the actual source and intrinsic
+endpoint data.
+
+For an actual plane section, its Koszul presentation restricts to this
+boundary object. Thus the literature supplies a concrete comparison
+retaining ideal maps and Tor, rather than another scalar intersection
+length. It does not identify the anticanonical boundary with our two
+intrinsic endpoints, prove that their correction modules are the same,
+or make a family in a symplectic leaf isotropic. Using it requires a
+specified plane-family boundary and its actual restricted equations.
+The primary statements and the triple-line scope were checked directly;
+this application is a proposed comparison, not a new UM1 theorem.
+
+The [connected synthesis](../arguments/torus/chow_source_compatibility_synthesis.md)
+combines this input with the reviewed first-jet and extension statements.
+Baranovsky's norm construction and the spectral Fitting presentation make
+weights compatible with collision. The generalized-Jacobian modulus keeps
+the boundary trivialization that ordinary principality forgets. None of
+these transfers forces the distinguished coefficient to vanish by itself.
+
 ## Full support and actual marked jets
 
 The focused [full-support literature and repository review](full_support_compatibility_review.md)
@@ -393,10 +472,10 @@ specifies the anticanonical divisor and actual endpoint length split.
 A reviewed plane-CI family with constant derived boundary data still has
 nonzero paired form and paired-scaling contraction. The geometric route
 therefore needs the coupling through the same global equations across
-the whole plane pencil. The focused review also records stronger cubic,
-quartic and marked-degree results in the sibling source checkout, with
-their uncommitted provenance and exact hypotheses; those files have not
-been imported here.
+the whole plane pencil. The focused review records the provenance of
+then-parallel work on smaller generator degrees and marked vanishing. The
+[current proof boundary](../arguments/torus/universal_first_moment_proof_boundary.md)
+records the integrated coverage.
 
 ## Cohomology under the full degeneration
 
@@ -448,6 +527,149 @@ It does not produce a new relation forcing the moment to vanish.
 
 ## Research decision
 
+### The actual cusp graph and its divisorial Fitting ideal
+
+The [intermediate carrier and actual graph](../arguments/torus/quadric_residual_cartier_geometry.md#retaining-both-actual-equations-in-the-comparison)
+give a finite graph module \(M\) over \(S=k[[s^2,s^3,Y]]\). Put
+\(\bar S=k[[s,Y]]\) and \(E=\prod_i(Y-q_i s)^{n_i}\).
+[Hartshorne's \(S_2\) divisor formalism, Remarks 1.8–1.9 and Proposition 2.1](https://arxiv.org/pdf/math/0301162)
+gives a direct comparison with the pure Cartier question:
+\[
+          (\operatorname{Fitt}_{0,S}M)^{**}=(E)\bar S\cap S.
+\]
+Away from the conductor the height-one orders of the Fitting ideal are
+the actual generic lengths in DVRs. At the generic conductor the graph
+is absent. The pure contracted ideal is \(S_2\) and locally free in
+codimension one, so agreement there determines its reflexive ideal.
+This uses the full weights, including colliding spectral marks.
+[Hartshorne–Polini, Theorem 3.1 and Example 6.9](https://arxiv.org/pdf/1301.3222)
+identify the conductor contribution as a principal part on the doubled
+conductor. Here the coefficient of \(s\) in \(E/Y^m\) is
+\(-M_1/Y\). Dualizing \(M\) preserves the height-one lengths and the
+same class. On the projective carrier the additive conductor-unit
+quotient is \(\mathcal O_{\mathbf P^1}(-1)\), as seen from the
+[graded conductor quotient](../arguments/torus/spectral_carrier_genus_and_limits.md#the-missing-gap-changes-the-genus-by-exactly-one).
+Both its first cohomology and its space of global sections vanish, so an
+arbitrary principal part at the marked point extends uniquely over the
+punctured conductor line. Global extension on that line supplies no
+reciprocity constraint on this simple pole.
+
+For the actual graph, the [square-presentation criterion of Kleiman–Lipman–Ulrich, Lemma 2.3](https://www.math.purdue.edu/~jlipman/papers/m-point.pdf)
+is equivalent to freeness over \(R=k[[s^2,s^3]]\). If \(M\) has
+finite projective dimension over \(S\), flatness of \(S\) over \(R\)
+gives finite flat dimension over \(R\). Auslander–Buchsbaum for the
+finite torsion-free \(R\)-module gives \(R\)-freeness. Conversely an
+\(R\)-basis yields \(YI-T\), where \(T\) is multiplication by \(Y\).
+The [actual powered quartet](../arguments/torus/marked_cusp_trace_modules.md#fixed-chow-fiber-powered-equations-and-nonfree-summands)
+has a balanced nonfree graph, so the entire graph cannot supply this
+presentation in general. Any determinant or duality approach must
+explain why the original two equations give Cartier descent despite
+that control.
+
+The [conductor construction](https://perso.imj-prg.fr/olivier-debarre/wp-content/uploads/ferrand-pub/Conducteurs.03.pdf)
+gives a finite jet on which to test a marked comparison. For \(B=M[s]\)
+and \(J=(M:B)\), the quotient \(J/s^2B\) is the maximal
+\(k[s]/(s^2)\)-submodule of \(M/s^2B\). In a cusp-module decomposition
+it is the normalization block modulo \(s^2\). The linear coefficient
+of the trace of \(Y\) on this canonical submodule is \(M_1\). A source
+comparison can target that trace directly, without requiring a free graph
+or an identification of stable summands at both endpoints.
+
+### Self-linkage retains the missing marked presentation
+
+For an all-double actual cycle, the reduced support is self-linked. The
+[residue/spectral comparison](../arguments/torus/self_linkage_spectral_pairing.md)
+identifies the finite cokernel of residue duality with a shifted dual of
+its Rao module. Generic duality preserves the same spectral values, so
+it supplies no sign cancellation in the weighted determinant.
+
+[Casnati–Catanese, *Quadratic sheaves and self-linkage*](https://arxiv.org/pdf/math/0106104),
+Proposition 2.3, Theorem 2.4 and Remark 0.4, supplies a symmetric **vector
+bundle** presentation and a bordered determinant retaining the actual
+equation pair. In \(\mathbf P^3\) no extra dimension-parity condition is
+needed. A split presentation exists exactly when the corresponding
+quadratic sheaf is ACM; here this means the reduced-support Rao module
+vanishes. The nonsplit bundle, border and first normal derivatives are
+therefore the useful transferable data. The owner gives the precise
+degree-dependent border term and allowed generator change.
+
+The [signed-socle pairing](../arguments/torus/marked_pairing_rao_socle.md)
+already proves vanishing in the split case and in some weaker module
+conditions. The [annihilator cross-pairing](../arguments/torus/higher_nilpotent_marked_pairing.md#2-the-annihilator-cross-pairing-is-a-head--socle-map)
+now identifies its residue with twice a socle-to-head evaluation
+(HP6–HP8). In the square-zero case a relevant signed socle lying in
+\((z,w)Q_Y\) suffices even when that socle is nonzero; no equivariance
+of the source residue frame is inferred. The unresolved comparison is
+whether the nonsplit actual presentation and its marked classes satisfy
+this condition or another identity forcing the pairing to vanish outside
+the covered range.
+
+The [auxiliary sign linkage](../arguments/torus/marked_pairing_rao_socle.md#a-residual-cut-by-the-projection-line-forces-a-cyclic-pair)
+shows how classical graded Rao duality can force the marked pairing.
+For coprime \(F,\tau F\) at \(b=2a-2\), the actual all-double source
+self-links \(Y\), and the auxiliary \((a,a)\) CI links \(Y\) to a residual
+\(R\) of degree \(a\). Composing the two graded liaison isomorphisms
+identifies the graded modules through \((Q_R)_d\simeq(Q_Y)_{d+a-2}\).
+The argument uses the module actions and leaves the sign actions
+unspecified. The auxiliary pair cuts a length-\(a\) scheme on the
+projection line, which misses \(Y\). Degree exhaustion makes every
+general plane in the pencil cut that same scheme on \(R\). The ratio
+of two plane equations is then a global unit on \(R\). The resulting
+section calculation either makes the marked degree-zero class vanish
+or puts both marked classes in a single cyclic module, where the
+alternating pairing vanishes. This gives
+[vanishing for all actual simple/double sources with \(b\ge2a-2\)](../arguments/torus/marked_pairing_rao_socle.md#the-square-zero-range-bge2a-2)
+after treating sign eigenfactors and adding the remaining factor cycles.
+Below this range the auxiliary residual can have degree greater than
+the line section, so the pencil argument supplies no global unit.
+
+### Higher layers retain compatible conormal maps
+
+Bănică–Forster, [*Multiplicity Structures on Space Curves*](https://www.math.lmu.de/~forster/eprints/multip_struct.pdf),
+§§3.6–3.8, especially Proposition 3.7, reconstructs the next
+quasi-primitive CM extension from a conormal epimorphism
+\(\beta_j:\nu_{Z_j}|_C\to L^{j+1}(D_{j+1})\). Its composition with the
+natural map from \(L^{j+1}\) must be the prescribed inclusion. The
+epimorphism and this compatibility retain embedded information not
+specified by the layer line bundles or their degrees.
+
+The [higher-nilpotent marked pairing](../arguments/torus/higher_nilpotent_marked_pairing.md)
+uses actual annihilating ideals and a homogeneous generator adjustment
+to reach its head–socle map. The [two-support quartic reduction](../arguments/torus/two_support_quartic_source_reduction.md#the-remaining-row-change-is-global-interpolation-of-a-cofactor-jet)
+makes that adjustment a global cofactor-jet interpolation problem. On
+the one-character loci with a nonzero quartic marking, profile \((3,2)\)
+prescribes a value and profile \((4,1)\) a value and first normal jet;
+they must come from one ambient linear form. Keeping the compatible
+conormal epimorphisms is a way to retain the data needed for this
+comparison. The cited extension
+theorem does not supply that ambient interpolant, the common two
+homogeneous equations, or UM1; the pairing and interpolation
+statements have their separate project proof owners.
+
+### Resulting research use
+
+The [whole-cycle cofactor comparison](../arguments/torus/whole_cycle_cofactor_transfer.md)
+now makes the extension issue precise on integral carriers regular at the
+supported generic points. Generic divisibility leaves a finite-point
+section class and then a cohomology class of \(J:(I_Y\tau F)\).
+Under generic order-one marking this is \(J:I_Y^2\). The critical
+functional can annihilate the actual class without the full lift existing;
+the conormal-extension literature does not force either vanishing.
+
+The [spectral annihilator comparison](../arguments/torus/annihilator_spectral_endomorphisms.md)
+uses the trace section in [Stacks, Lemma 49.12.4](https://stacks.math.columbia.edu/tag/0BWH)
+and its base-change-compatible dualizing identification in
+[Proposition 49.13.2](https://stacks.math.columbia.edu/tag/0FKD).
+For the actual finite free CI projection the relative Jacobian represents
+ordinary trace under the residue duality. Together with the project's
+whole-cycle identity this gives the regular section \(qJ_{xy}=2J_{zw}\).
+The project deduction is its link to the marked cofactor functional and
+the exact global \(q\)-stability boundary for the annihilator. Classical
+norm/characteristic constructions recover the weighted Chow cycle, while
+ordinary traces erase the nilpotent products retained by that functional.
+The cited primary statements were checked directly; they supply the
+duality construction, not a theorem forcing the central section to vanish.
+
 The reviewed transfers clarify different maps: wonderful models and boundary
 valuations recover character-incidence geometry; the CGK and FM comparisons
 identify degeneration data retained by forgetful maps; sparse elimination
@@ -462,27 +684,32 @@ over a fixed cycle, while the first coefficient is quadratically critical
 at the displayed sources. The [endpoint comparison](../arguments/torus/opposite_endpoint_moment_compatibility.md)
 separates a minimal spectral scheme from its characteristic multiplicities.
 The [current queue](../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-asks what the actual source imposes on the Chow image at generic points of
-realization components. The [fixed cubic calibration](cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
-supplies an actual mate-to-section map to test against the full Hilbert
-boundary and repeated sources away from that carrier. The missing input is
-a source construction with the actual spectral lengths in that wider scope.
+asks what the same global two-equation extension imposes on the Chow image
+at generic points of realization components. The
+[weighted Hilbert–Chow form](../arguments/torus/chow_spectral_directional_filtration.md#the-fixed-cycle-directions-are-exactly-the-null-directions)
+descends along the fixed-cycle directions to the weighted configuration
+form. The [Hamiltonian comparison](../arguments/torus/chow_hilbert_symplectic_form.md#4-weighted-chow-configurations-and-hamiltonian-nullity)
+identifies nullity of the simultaneous paired-scaling field as the exact
+condition on the actual image. This can hold without isotropy of the
+entire image. The fixed-cycle directions are already null on the larger
+stratum, so their presence supplies no condition on the horizontal scaling
+field. The [fixed cubic calibration](cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
+exhibits a source-imposed relation. The restriction of the actual mate
+supplies the line section with the actual root lengths even at a tangency. A generalization needs an equation-derived section or
+trivialization with those lengths after the fixed carrier is lost.
 
-The [Hilbert--Chow graph transfer](../arguments/torus/chow_hilbert_source_geometry.md#5-a-flat-transform-retaining-the-actual-degeneration)
+The [Hilbert–Chow graph transfer](../arguments/torus/chow_hilbert_source_geometry.md#5-a-flat-transform-retaining-the-actual-degeneration)
 uses projectivity and equivariant resolution to retain the actual full
-Rees algebra as a finite-flat cyclic quotient on a modified base,
-with no ACM hypothesis on the naive pure hull. Its trace two-form
-still records exactly the original moment. Ordinary exceptional
-vanishing occurs for every scalar; requiring an extra order merely
-restates the target unless a source argument supplies it.
-The [first-order multiplication comparison](../arguments/torus/chow_section_parity_defect.md#5-only-the-first-order-pairing-needs-to-vanish)
-weakens the free-flag route to equality of two trace pairings, but
-does not force that equality. These transfers supply neither universal
-parity nor automatic moment cancellation. A global free filtration,
-universal smoothing, or inclusion in the invariant CI image is not
-required by UM1. The outstanding primary-source and novelty limitations
-above remain explicit.
-The marked inverse-duality transfer supplies additional actual-equation
-data, but its quartic test closes automatic residue-extension and
-determinant-order arguments rather than selecting another calculation
-of the same scalar.
+Rees algebra as a finite-flat cyclic quotient on a modified base. Its
+trace two-form still records the original moment. Ordinary exceptional
+vanishing holds for every scalar, and the marked inverse-duality quartic
+test shows that balanced sources can attain this order with a pole in the
+residue frame. The
+[first-order multiplication comparison](../arguments/torus/chow_section_parity_defect.md#5-only-the-first-order-pairing-needs-to-vanish)
+reduces the free-filtration condition to equality of two trace pairings.
+An actual filtration with traceless subquotients could also replace a
+single depressed divisor with proportional lengths. Both routes still
+need a relation derived from the actual equations in the uncovered
+range. The auxiliary sign linkage above supplies such a relation on the
+square-zero range \(b\ge2a-2\) and gives a concrete example of what global
+source geometry adds.

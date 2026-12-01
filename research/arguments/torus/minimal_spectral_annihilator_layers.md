@@ -217,6 +217,27 @@ cycle length. Neither (L14) nor (L16) contains a spectral centroid
 condition. In the established \((3,4)\) depressed-cubic realizations,
 \(\ell=3,h_q=1\), and (L14) is an equality.
 
+### A single full block on each used quadric in smaller degree at most five
+
+If \(a\le5\), the ruling class gives \(h_q=1\) on every used quadric.
+The nonzero divisor \(F|_{Q_q}\) has class \((a,a)\), so it contains
+exactly one supported quartic \(C_i\) of class \((3,1)\) with order one
+there. It cannot contain two such quartics or one with order at least two.
+At the generic point of \(C_i\), \(F\) and \(xy-q_i zw\) therefore
+generate the ambient normal maximal ideal. On \(F\) the quadric equation
+is a uniformizer. Its multiplication on the actual generic length-\(n_i\)
+algebra has one block of length \(n_i\) over \(k(C_i)\). Equivalently,
+(L15) gives a one-dimensional cokernel over that field and hence a
+cyclic block.
+
+In particular \(\ell=\sum_i n_i=m\), and the derivative colon \(J:P_A\)
+is exactly \(I_Y\) by (L3) and purity. The top layer is the reduced
+support. For a quintic smaller generator, repeated spectral roots in
+the simple/double stratum come exclusively from doubled curves, since
+distinct supports cannot lie in the same used quadric. The actual
+collision in (L7) still shows that the top layer and its complement
+can have individually nonzero moments.
+
 ## An integral transfer that retains the full multiplicity weights
 
 There is also a way to keep all the lengths when passing to the minimal

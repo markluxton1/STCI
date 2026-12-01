@@ -87,3 +87,7 @@ mathematical rank.
 - [STCI-R-0085 — Integral first normal jets constrain supported mixed-characteristic traits](integral_first_jet_lifting.md).
 
 - [STCI-R-0086 — Sign-symmetrized actual sources and their section defect](sign_symmetrized_source_defect.md).
+
+- [STCI-R-0087 — Quartic support equations: all-mate vanishing and two-support carrier reduction](quartic_three_support_vanishing.md).
+
+- [STCI-R-0088 — Whole-cycle cofactors, critical products and spectral annihilator maps](whole_cycle_cofactor_and_spectral_comparison.md).

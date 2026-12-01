@@ -116,7 +116,7 @@ include a distinct ramification phenomenon: the invariant quartic source
 has a double-cover branch even over simple-root spectra, and simultaneous
 coordinate reversal exchanges its generic sheets.
 
-The [literature discovery synthesis](literature/chow_realization_connections.md) connects character-layer compactifications, multigraded reconstruction, actual CI parameter spaces and limiting sectional discriminants. The [provisional equal-degree source argument](arguments/torus/chow_source_parameter_geometry.md) shows that the proper-pencil Chow morphism is affine in equal degrees. The same account constructs complete curves in some unequal-degree translated-cycle fibers. The geometry and realization of arbitrary fibers remain open.
+The [literature discovery synthesis](literature/chow_realization_connections.md) connects character-layer compactifications, multigraded reconstruction, actual CI parameter spaces and limiting sectional discriminants. The [provisional equal-degree source argument](arguments/torus/chow_source_parameter_geometry.md) shows that the proper-pencil Chow morphism is affine in equal degrees. For a nonconstant complete fixed-Chow curve in unequal degrees, the mates vanish on the base of the lower equations. When those equations span a pencil, this forces \(b=ka\) and every ideal is \((F,H^k)\) for an independent pencil member \(H\). A nonconstant complete all-double family in type \((a,2a-2)\), \(a\ge5\), forces \((F,T^2)\) at each integral lower member, with \((F,T)\) cutting out the reduced support. [Moving pencils and square extraction](arguments/torus/chow_source_parameter_geometry.md#what-a-complete-moving-pencil-forces-on-every-mate)
 
 The [Chow realization framework](frameworks/chow-realization/index.md)
 starts with the full translated-cycle incidence. It routes to exact reduced
@@ -136,6 +136,40 @@ and [integral first-jet product](results/integral_first_jet_lifting.md)
 compare different constraints on actual equation sources. The
 [cross-framework synthesis](arguments/torus/universal_first_moment_corpus_review.md)
 tracks their implications for moment vanishing.
+
+For generically repeated sources, the
+[square-zero marked pairing](arguments/torus/marked_pairing_rao_socle.md)
+joins residual cohomology to signed reduced-support Rao socles and their
+actual determinant map. Every simple/double source satisfies UM1 for
+\(a\le b\) with \(b\ge2a-2\), and the lower-degree results cover all such
+sources with \(a\le5\). At the critical bidegree, the auxiliary residual
+for coprime \(F,\tau F\) meets the projection line in its entire degree.
+Two general planes through the line therefore cut the same divisor, and
+their ratio puts the two marked classes in one cyclic module or kills
+the smaller class. [Residual cut and square-zero coverage](arguments/torus/marked_pairing_rao_socle.md#a-residual-cut-by-the-projection-line-forces-a-cyclic-pair)
+
+The [jet-degree filter](arguments/torus/marked_jet_degree_constraints.md)
+and [symmetric self-linkage comparison](arguments/torus/self_linkage_spectral_pairing.md)
+retain complementary source conditions. Their first equation-space probe
+led to the [all-degree quartic three-support theorem](results/quartic_three_support_vanishing.md).
+An actual quartic source with at least three supports has a proper
+invariant full limit with the same cycle. This covers every quartic
+source with multiplicities at most two and leaves potential failures
+among quartic sources with two supports.
+The [two-support continuation](arguments/torus/two_support_quartic_source_reduction.md)
+reduces possible nonzero-moment sources in every mate degree to common-cubic
+carrier forms. The [annihilator comparison](arguments/torus/higher_nilpotent_marked_pairing.md)
+joins higher nilpotent layers to the Rao socle-to-head map and an actual
+ambient cofactor-jet interpolation question. The \((4,5)\) probes remain
+open; their transferable output is this comparison, not a new case queue.
+The [general cofactor/spectral theorem](results/whole_cycle_cofactor_and_spectral_comparison.md)
+supplies generic cofactor divisibility, fixed-mate uniqueness and the
+critical functional on the extension defect under its stated hypotheses.
+The local defect lies in the singular locus of the conjugate carrier
+and can occur at zero moment. Liaison identifies the ambient lifting
+group at a fixed twist on the actual second truncation in the order-one case.
+Its spectral pencil acts on the residue sequence; the regular different
+section links the same functional to the weighted characteristic polynomial.
 
 The [elliptic contact/spectral comparison](arguments/carriers/elliptic_contact_and_spectral_comparison.md)
 keeps all contact strata, full root-conductor gluing, actual-kernel
@@ -227,6 +261,19 @@ track which source data survive those constructions. The
 [Newton defect](arguments/torus/toric_residue_newton_defect.md), and
 [relative plane section](literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
 locate the remaining need for a relation supplied by the same global pair.
+
+The [connected source/Chow synthesis](arguments/torus/chow_source_compatibility_synthesis.md)
+joins these viewpoints through the same homogeneous source: Hamiltonian
+nullity on its actual Chow image, marked linkage-to-jet maps, punctured
+Hilbert extension, and the weighted spectral determinant with boundary
+rigidification. The maps clarify which embedded and multiplicity data must
+survive; none yet forces the common first coefficient to vanish in general.
+The [relative first-jet theorem](arguments/torus/relative_chow_source_jets.md)
+now controls the flat-support comparison across proper-CI traits. The
+[actual collision control](arguments/torus/relative_chow_collision_control.md)
+separates its Tor kernel from new special-reduction jets and identifies
+the discarded nilpotent layer's exact spectral contribution. Marked
+equation residues specialize without an additional correction.
 
 The [paired source determinant](arguments/torus/chow_arrangement_moments.md#a-two-operator-determinant-recovers-the-full-transverse-chow-polynomial)
 recovers the full transverse Chow polynomial on the translated locus and

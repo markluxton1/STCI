@@ -706,86 +706,165 @@ independently constructed depressed divisor with proportional actual root
 lengths would suffice, without requiring a full classification or uniform
 module flatness. Neither probe enlarges unconditional UM1 coverage.
 
-**Current question.** Why does an actual proper CI with entire translated
-cycle have zero first moment? Seek a geometric relation from the same two
-global equations that forces \(h_1=0\) on a class defined by source geometry.
-The relevant image is its first coefficient. Determining which balanced
-spectra have CI lifts is a separate question. A generic
-vanishing extends over its component by the closed Chow-coefficient
-condition. The passage to other components needs its own justification,
-including components with generically repeated support.
+**Current question.** What relation between the moving equations and the
+marked Chow factors explains the first coefficient? A generic relation
+extends throughout its incidence component by the closed condition
+\(h_1=0\). Components with generically repeated support need their own
+argument. The [source and Chow synthesis](../../arguments/torus/chow_source_compatibility_synthesis.md)
+identifies the same question in three forms: the Hamiltonian direction
+on paired Chow configurations, the marked linkage-to-jet map, and descent
+of the weighted spectral determinant. These descriptions guide comparison
+of the maps furnished by the original equations.
 
-For the attachment approach, compare the two marked endpoint maps induced
-by one actual CI and ask which compatibility comes from the global source.
-A shared sign-invariant carrier section can explain why an apparent
-cofactor defect is absent away from the endpoints in a test family. Use the
-common-character two-support quartic models to distinguish what comes from
-the shared cubic and what follows from the source geometry more generally.
-Use a local calculation to explain the phenomenon it exposes. Compare
-with a neighboring construction to see where its hypotheses do work.
-Follow a new geometric distinction where it leads, and stop extending
-the calculation once further cases repeat the same explanation.
+The [relative collision theorem](../../arguments/torus/relative_chow_source_jets.md)
+shows that the first projection-normal layer of the sign-invariant support
+quotient commutes with base change. The induced nilradical jet image can
+lose classes through Tor. Passing from the flat support to the special
+fiber's own reduction can add a different layer. The
+[actual quartic collision](../../arguments/torus/relative_chow_collision_control.md)
+identifies that layer by linkage and the marked branch map. It contributes
+a new quintic jet and restores the missing spectral weight, while the
+actual equation jets specialize without correction. The source stays
+inside the proper finite-flat CI locus. This comparison distinguishes the
+two support extensions in an actual collision. The exact incidence still
+includes components with generically repeated support.
 
-The [selected-block family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
-is a control for this question. It has opposite full limits with the same
-non-ACM pure hull and nonstandard-parity Rao head, but with different
-endpoint corrections. Its sign-eigen generator already forces balance.
-In the \((20,8)\) example, a fixed equal-weight profile also stays balanced
-while its reduced support remains a [reduced \((4,4)\) CI](../../arguments/torus/marked_chow_endpoint_incidence.md#exact-spectral-image-of-the-reduced-realization-locus).
-Use that example to test whether a candidate construction retains the
-marked attachment data. Reopen its incidence germ if there is a concrete
-question about a branch leaving the reduced-CI locus or splitting the
-support. The two-support profiles and the \((20,8)\) germ are controls,
-with no assigned classification or deformation program.
+**What the new source geometry settles.** For simple and double sources,
+the [global conormal incidence](../../arguments/torus/marked_pairing_rao_socle.md#the-conormal-incidence-of-actual-simple-and-double-sources)
+uses the same two equations as the marked Rao pairing. The wedge of their
+normal derivatives vanishes along each marked double, and degree exhaustion
+fixes the multiplicities. At a double the normal rank is one, so the pure
+double comes from the unique common point on the exceptional normal line.
+The conormal description supplies the global incidence. The
+[residual-line comparison](../../arguments/torus/marked_pairing_rao_socle.md#a-residual-cut-by-the-projection-line-forces-a-cyclic-pair)
+supplies vanishing for every such source with smaller degree \(a\) and
+mate degree \(b\ge 2a-2\). For a coprime sign-conjugate pair
+\((F,\tau F)\), its residual to the whole reduced support meets the
+disjoint projection line in length \(a\). At equality it has degree
+\(a\), so two general planes through the line cut the same scheme.
+The ratio of the plane equations then controls both marked Rao classes
+through the two liaison identifications. One class vanishes or both
+belong to one cyclic submodule. Factor additivity covers reducible lower equations.
 
-The full intrinsic limit and the [common translation graph](../../arguments/torus/spectral_translation_projection_graph.md)
-retain different source data. A comparison should keep the actual equations
-and the marking on each, including the point that marks spectral zero in
-the tangent pencil.
+This and the low-degree results give vanishing for **all** actual
+simple/double sources in smaller degree at most five. The
+[quintic comparison](../../arguments/torus/marked_pairing_rao_socle.md#consequence-in-smaller-degree-five)
+uses the line cut to reduce the sign-breaking case to five doubles in
+\((5,8)\), exactly the equality case. The separate intrinsic-orbit link
+when two quintics cut six supports and a residual line identifies an
+ACM reduced support. The
+[quartic three-support theorem](../../results/quartic_three_support_vanishing.md)
+covers any multiplicities with at least three quartic supports, and the
+[cubic continuation](../../arguments/torus/chow_realization_moment_separation.md#multiple-supports-in-every-mate-degree)
+keeps its all-mate scope. For the remaining simple/double question,
+\(a\ge6\) and \(a\le b\le2a-3\), before the other covered classes are removed.
 
-**All-cases cuspidal descent.** The [marked spectral cusp](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
-assigns a degree-zero class to every weighted Chow spectrum, including
-repeated marks. Every actual CI gives an ordinary norm for four times the
-marked spectral divisor on the normalization. Ask what the actual
-equations force on descent of its trivialization across the doubled cusp
-boundary, or whether they independently force the cuspidal class to be
-torsion. In characteristic zero either would prove UM1 throughout the
-scope of the source argument.
+The [complete-family comparison](../../arguments/torus/chow_source_parameter_geometry.md#what-a-complete-moving-pencil-forces-on-every-mate)
+also explains the geometry of known realizations. A nonconstant complete
+unequal-degree family at fixed Chow has a negative higher dual-generator
+degree. The scheme base of the lower span is the common scheme
+intersection of the family. When that span is a pencil, division by
+its exceptional Cartier divisor forces \(b=ka\) and ideals
+\((F,H^k)\) in the pencil. For a moving quartic with four supports two
+intrinsic translates give such a pencil. The
+[complete all-double comparison](../../arguments/torus/chow_source_parameter_geometry.md#extracting-a-square-from-a-complete-all-double-family)
+gives a separate square construction at \(b=2a-2\) under its stated
+hypotheses. This explains
+the reduced CI on that support in addition to its vanishing. Completeness
+of a source orbit remains a separate geometric condition.
 
-The [fixed cubic test](../../literature/cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
-supplies one geometric construction, an effective divisor disjoint from
-the cusp boundary. A double mark requires contact blowups along the
-cubic. Compare the restriction that produces this divisor with the
-[fixed-cycle change of slope cyclicity](../../arguments/torus/opposite_endpoint_moment_compatibility.md#3-an-actual-fixed-cycle-family-crosses-the-cyclicity-boundary).
-Ask whether the two global equations yield a section descending through
-the doubled cusp boundary with the actual root lengths, or identify which
-map or hypothesis is lost. Check that the proposed section or
-trivialization respects changes of generators. Stop if the only
-candidate just rewrites the known spectral polynomial or norm.
-The supported relative Koszul class remains a completed comparison.
+**Next bounded geometric comparison.** Ask how the sign-conjugate
+link changes when its residual degree first exceeds the line-cut length.
+The \((6,8)\) profile with seven distinct supports, if realized on a remaining
+component, has five doubles and two simple supports. After the
+sign-eigen and cubic-factor cases, it has integral \(F\) and the
+coprime auxiliary pair \((F,\tau F)\). Its pure residual to \(Y\)
+has degree eight and cuts the projection line in length six. Compare
+the cuts by two planes through that line and the induced maps on the
+marked Rao classes. The concrete question is whether their two units
+of excess length constrain the relative marked classes, and where the
+plane ratio can fail to be regular. The Cartier property of the line
+section and the degree of a projected map require separate geometric
+arguments. The mixed profile supplies the conormal incidence and the
+graded liaison map. The self-link comparison used at equality required
+an all-double source. Verify first that this profile survives the existing
+vanishing tests. The comparison could explain how the projection center
+controls the marks beyond the equality case, or isolate exactly which
+compatibility is lost there. Stop once the geometry of the two cuts has
+been explained. Choose the next test from the resulting relation.
 
-The [intermediate carrier](../../arguments/torus/quadric_residual_cartier_geometry.md#retaining-both-actual-equations-in-the-comparison)
-gives another all-cases source map for this comparison. Its pure
-representative is effective Cartier precisely at zero moment, and the
-[actual graph order](../../arguments/torus/marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
-detects the same condition by trace descent. This supplies a candidate
-construction beyond the fixed cubic without requiring cusp-flatness.
-The [powered graph comparison](../../arguments/torus/marked_cusp_trace_modules.md#a-binomial-power-family-with-a-nilpotent-filtration)
-has an unexplained feature beyond that calculation: the extra graph
-directions are nilpotent there and make no contribution to trace.
-Compare the graph enlargement and its multiplication with the
-[attachments on used quadrics](../../arguments/torus/quadric_higher_order_attachment.md)
-of the same source. Ask which pieces the equations and the two endpoint
-maps retain, and which pieces depend on the power presentation. This
-comparison can clarify the relation between graph and attachment even
-before it gives a trace statement. The
-[normal-motion residue image](../../arguments/torus/normal_motion_endpoint_restriction.md)
-already recovers the moment condition, so a calculation that only
-recovers that image has explained no further source geometry.
+**Broader comparison across multiplicities.** The
+[marked spectral cusp](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
+assigns a degree-zero class to every weighted spectrum. The ordinary
+actual norm for four times the divisor gives a trivialization on the
+normalization. Descent of that trivialization through the doubled cusp
+boundary, or an independent source-imposed torsion relation on the
+cuspidal class, would give \(h_1=0\) in characteristic zero. The
+[fixed cubic test](../../literature/cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
+constructs an effective divisor disjoint from the cusp after resolving
+contact at a double mark. Its geometric input is the ambient mate.
 
-Provisional equal-degree affine fibers and unequal-degree complete families
-remain global comparisons. Conductor layers, nilpotent flags and the
-isotrivial block-scaling residue calculation remain parked resources.
+For a general source, compare the [actual graph order](../../arguments/torus/marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
+with the [full attachments on its used quadrics](../../arguments/torus/quadric_higher_order_attachment.md#the-all-order-attachment-relation).
+On the unequal \((2,1,1)\) control the reduced quotient and nilpotent
+kernel have opposite nonzero longitudinal trace terms. The equal-weight
+power family explains which graph directions can be invisible to trace,
+while the unequal collision tests whether a proposed map retains their
+coupling. The [relative attachment control](../../arguments/torus/quadric_attachment_positions.md#the-ambient-source-imposes-the-positional-relation)
+allows arbitrary spectral positions with the same local attachment types,
+so compare the marked multiplication modulo the conductor with the
+canonical-ideal injections induced by the same global equations. A
+comparison morphism or a specific failure would explain how far that
+global extension couples the two constructions. The [intermediate
+carrier](../../arguments/torus/quadric_residual_cartier_geometry.md#retaining-both-actual-equations-in-the-comparison)
+works for arbitrary multiplicities and identifies effective Cartier
+descent with the same first moment. It requires a global source argument
+to obtain Cartierness. The cusp comparison is broader than the residual
+probe and can expose a new compatibility even in covered cases. It has
+no established general comparison map. Cusp-flatness, separate branch
+cancellation and a recalculation of the norm do not supply one.
+
+**Higher nilpotence and the source of the cofactor defect.** The
+[whole-cycle cofactor comparison](../../results/whole_cycle_cofactor_and_spectral_comparison.md#what-the-whole-cycle-mate-condition-supplies)
+shows that an integral carrier regular at the marked generic points has
+at most one mate line at fixed Chow. The conjugate mate is generically
+divisible by the conjugate smaller generator on the actual residual.
+The remaining obstructions lie at singular points of the conjugate
+carrier and, after local liftability, in
+\(H^1(\mathcal I_T(2a-4))^\vee\). Under the generic order-one
+hypothesis \(T\) is the actual pure truncation to lengths at most
+two. A balanced actual source has a local cofactor defect. When the
+smaller marked class has zero Rao-head image, the target is the
+critical functional on the actual graded cofactor class. The local
+obstruction can carry that functional only if it first descends through
+the cohomological kernel. The [distinguished different section](../../arguments/torus/annihilator_spectral_endomorphisms.md#3-the-different-supplies-one-distinguished-regular-spectral-product)
+\(qJ_{xy}=2J_{zw}\) identifies the same central scalar. The
+[common-character two-support quartics](../../arguments/torus/two_support_quartic_source_reduction.md)
+offer an explicit comparison sector. Existence of actual sources in the
+remaining one- and two-order interpolation cases is open. Use the
+conditions to distinguish effects of a common cubic from properties of
+the marked global functional.
+
+**A different moving-source test.** The [common translation graph](../../arguments/torus/spectral_translation_projection_graph.md)
+keeps the generic embedded algebra and all root lengths while the
+projected endpoint lattices can change. Its marked zero is supplied by
+the exceptional line in the actual full pullback. The [quartet
+comparison](../../arguments/torus/spectral_translation_quartet_projection.md#the-flat-image-and-its-endpoint-correction)
+shows that projection changes the genus and that flat specialization
+retains the missing length as an endpoint correction. Compare the
+motion of these endpoint lattices with a genuine moving-source direction
+in the exact translated incidence, allowing changes of the generic
+embedding. This can distinguish a projection-induced defect from a
+constraint on the same two ambient equations. Realizability of the motion
+depends on the moving source. The intrinsic torus limit fixes both the
+cycle and the moment and gives a separate comparison of marked
+multiplication. The
+[selected-block family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
+already has two non-ACM pure hulls with nonstandard Rao-head parity.
+Its endpoint corrections can vary at fixed Chow. Use those controls
+when a proposed relation retains the equations and the multiplication
+through the correction, in keeping with the
+[limit guidance](../../../AGENTS.md#current-research-direction).
 
 ### Retained complementary source comparisons
 
@@ -966,16 +1045,13 @@ or exact source-denominator obstruction would be consequential. Restricting
 to the smooth root just because its torsion is easier would lose coverage.
 
 The [relative Koszul comparison](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
-does not leave a new equation-map constraint in the supported relative
-class: it reduces to the finite plane-section class, and its pushed
-determinant is the BM6 framed norm. The exact conic-fiber pattern on one
-plane is also insufficient to force balance. Park this class-level route
-rather than treating its boundary representative as missing source data.
-The independent effective-divisor alternative must construct its required
-class from actual global equations; the marks alone cannot supply it.
-Exact source incidence and full-degeneration attachments retain different
-data about the same actual pair. Compare them where a proposed geometric
-relation connects those data to the Chow image.
+reduces the supported relative class to the finite plane-section class.
+Its pushforward determinant is the known framed norm. An exact weighted
+plane section can have nonzero relative class. The independent
+effective-divisor construction needs the original global equations.
+For the intrinsic limit, the [actual two-sided pure-hull controls](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
+likewise give a test for marked multiplication and attachment from the
+same equations, beyond the ACM status of a hull.
 
 Another independent alternative is the actual normal-cone/marked-Quot comparison on
 a named absorption control. The filtered flag supplies canonical maps;
