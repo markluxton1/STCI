@@ -597,49 +597,47 @@ independently constructed depressed divisor with proportional actual root
 lengths would suffice, without requiring a full classification or uniform
 module flatness. Neither probe enlarges unconditional UM1 coverage.
 
-**Selected bounded probe (December 1).** Study the **reduced exact
-whole-translated source incidence** at the singleton selected-block source
-of type \((20,8)\) in the
-[actual-limit construction](../../arguments/torus/intrinsic_limits_linked_rao_defects.md):
-\(J=(F^5+(H_-+H_+)G,G^2)\), with
-\(F=x^4-z^3w\), \(G=y^4-zw^3\),
-\(H_-=z^{13}x(xy-zw)\), and \(H_+=w^{13}y(xy-zw)\).
-Determine which integrable directions leave the locus of ideals admitting
-a sign-eigen CI generator, and what the exact translated-cycle conditions
-force on their residue quadratic. The displayed family retains \(G^2\)
-and is already balanced by the one-sign-eigen-equation theorem; varying
-its coefficient alone stays within covered sources. The
-[minimal-degree-product reduction](../../arguments/torus/universal_first_moment_proof_boundary.md#minimal-degree-product-and-irreducible-generators)
-focuses a hypothetical UM1 failure on irreducible generators. For any
-integrated deformation, test departure from the sign-eigen locus and the
-irreducible-generator condition separately: a non-eigen generator can
-still factor. This local probe makes no assumption that every remaining
-source specializes to this point. Stop or redirect if the exact incidence
-only recovers the covered family.
-A tangent-cone computation alone does not prove integrability or universal
-vanishing. Do not replace full cycle conditions by the freely adjustable
-low jets or start a general endpoint-flatness campaign.
+**Current question.** What does the morphism from actual proper CI ideals
+with entire translated cycles to paired Chow configurations force at the
+generic point of a realization component? Seek a geometric relation from
+the same two global equations that forces the homogeneous first coefficient
+\(h_1\) to vanish on a class defined by source geometry. A generic
+vanishing extends over its component by the closed Chow-coefficient
+condition. The passage to other components needs its own justification,
+including components with generically repeated support.
+
+For the attachment approach, compare the two marked endpoint maps induced
+by one actual CI and ask which compatibility comes from the global source.
+A shared sign-invariant carrier section can explain why an apparent
+cofactor defect is absent away from the endpoints in a test family. Use the
+common-character two-support quartic models to distinguish what comes from
+the shared cubic and what follows from the source geometry more generally.
+Retain a local calculation when it gives a candidate relation or identifies
+a geometric hypothesis for one. If it only resolves a multiplicity profile
+or depends on the special cubic with no transferable relation, preserve the
+lesson and return to the realization map.
 
 The [selected-block family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
-settles acquisition of non-ACM pure hulls and nonstandard-parity Rao heads
-at both opposite intrinsic limits. Its full initial ideals and endpoint
-correction lengths are also computed: the same pure hull occurs with
-opposite pairs \((70,1064)\) and \((1096,38)\). The remaining source question
-concerns marked multiplication and the attachment maps, not existence of
-the defect or another unmarked Rao classification. Compare the selected
-incidence probe with a concrete constraint on these full intrinsic
-degenerations or on the exceptional-line attachments of the
-[common translation graph](../../arguments/torus/spectral_translation_projection_graph.md).
-An independent effective-divisor construction on the
+is a control for this question. It has opposite full limits with the same
+non-ACM pure hull and nonstandard-parity Rao head, but with different
+endpoint corrections. Its sign-eigen generator already forces balance.
+In the \((20,8)\) example, a fixed equal-weight profile also stays balanced
+while its reduced support remains a [reduced \((4,4)\) CI](../../arguments/torus/marked_chow_endpoint_incidence.md#exact-spectral-image-of-the-reduced-realization-locus).
+Use that example to test whether a candidate construction retains the
+marked attachment data. Reopen its incidence germ if there is a concrete
+question about a branch leaving the reduced-CI locus or splitting the
+support. The two-support profiles and the \((20,8)\) germ are controls,
+with no assigned classification or deformation program.
+
+The full intrinsic limit and the [common translation graph](../../arguments/torus/spectral_translation_projection_graph.md)
+retain different source data. A comparison should keep the actual equations
+and the marking on each, including the point that marks spectral zero in
+the tangent pencil. An independent effective divisor on the
 [spectral cusp model](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-1-periods-from-effective-divisor-classes)
-is a further geometric alternative; a depressed divisor with proportional
-actual multiplicities would suffice, but none is currently constructed.
-The incidence probe leads because it has a named source and a bounded
-question, not because a comparative payoff theorem is known. The
-provisional equal-degree affine fibers and unequal-degree complete
-families remain global comparisons. Conductor layers, nilpotent flags and
-the isotrivial block-scaling residue calculation remain parked resources;
-see the [limit guidance](../../../AGENTS.md#current-research-direction).
+would supply another geometric input if the original equations produce it.
+Provisional equal-degree affine fibers and unequal-degree complete families
+remain global comparisons. Conductor layers, nilpotent flags and the
+isotrivial block-scaling residue calculation remain parked resources.
 
 ### Retained complementary source comparisons
 
@@ -743,12 +741,10 @@ merely because its preceding layer has been computed.
   fixed-cycle \((8,8)\) source and proved different full Chow differential
   images. Its trace weight proves that the witness leaves the whole-translated
   incidence, while the first moment remains critical to first order there.
-  The remaining question is which directions integrate inside the reduced
-  exact incidence and what they do to the residue quadratic, not another
-  example of changing multiplication or constant trace. Higher paired moments
-  already recover collision cycles; they still do not provide these source
-  lifts. The comparison and alternatives are assessed above, without a new
-  automatic task or a claim that local deformation covers every realization.
+  It is a local control for comparing integrable directions in exact
+  translated incidence with unrestricted CI tangents. Higher paired moments
+  already recover collision cycles. Integrability and the generic images of
+  realization components still depend on the actual source.
 
 - **Endpoint algebras.** Impose the
   [whole section-cohomology profile](../../arguments/torus/boundary_section_cohomology.md),
@@ -822,8 +818,9 @@ plane is also insufficient to force balance. Park this class-level route
 rather than treating its boundary representative as missing source data.
 The independent effective-divisor alternative must construct its required
 class from actual global equations; the marks alone cannot supply it.
-The selected exact-incidence probe and full-degeneration attachment
-comparison retain their separate geometric questions.
+Exact source incidence and full-degeneration attachments retain different
+data about the same actual pair. Compare them where a proposed geometric
+relation connects those data to the Chow image.
 
 Another independent alternative is the actual normal-cone/marked-Quot comparison on
 a named absorption control. The filtered flag supplies canonical maps;

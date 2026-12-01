@@ -451,12 +451,12 @@ The new [differential-image comparison](actual_ci_chow_deformation_geometry.md)
 answers the retained request for an informative globally homogeneous
 deformation of this fixed-cycle source: its embedded dependence affects
 the full Chow map. The separate [endpoint factorization](opposite_endpoint_moment_compatibility.md)
-explains the associated evaluation-rank change. Further work on the same
-control must concern directions integrating inside the reduced exact
-translated incidence, rather than another unrestricted tangent or constant
-trace. At zero-first-layer sources the residue quadratic is a first test
-on those directions, not a complete support criterion or an all-component
-reduction. The family's passage from entirely thick to generically
+explains the associated evaluation-rank change. The control distinguishes
+integrable directions in reduced exact translated incidence from
+unrestricted CI tangents. At zero-first-layer
+sources, the residue quadratic is a local test of such directions. The
+generic Chow images of realization components still require a source
+argument. The family's passage from entirely thick to generically
 curvilinear structure gives no universal smoothing theorem; the existing
 normal-replacement hypothesis is still needed.
 
@@ -537,7 +537,9 @@ symmetric-power base and degree-specific spectral images do not determine
 the remaining source incidence. The provisional equal-degree affine fibers
 and unequal-degree complete source curves supply no proper fixed-point or
 universal smoothing argument. The [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-records the selected bounded incidence probe and the conditions for reassessing it.
+prioritizes geometric relations from the same two equations at generic
+points of realization components. The selected-block family tests whether
+a proposed relation retains the marked attachments.
 
 ### Synthesis coverage and stopping judgment
 
@@ -603,7 +605,8 @@ The surviving scope and conclusions are recorded at the individual
 arguments.
 
 The [current research choice](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-is a bounded exact-incidence probe at a named repeated source. The
-graph attachments and full intrinsic degeneration supply different
-source data for comparison. UM1 and unrestricted characteristic-zero
-STCI remain open.
+asks what the actual CI-to-Chow map forces at generic points of realization
+components. The graph attachments and full intrinsic degenerations supply
+different source data for testing a proposed relation. Use special families
+when they identify a transferable constraint or its geometric hypotheses.
+UM1 and unrestricted characteristic-zero STCI remain open.

@@ -436,9 +436,10 @@ explicit correction modules. Their defects are not a single invariant.
 The whole elliptic inverse-support/source-denominator question, normal
 carrier/APic equality, and entirely thick graph questions retain independent
 mathematical force. The [queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-records those other questions as parked resources, not competing active assignments. Independent proof
-review governs the new deductions; completion also requires consistency of
-the resulting account. No all-degree exclusion or UM1 proof is established.
+prioritizes relations from the same actual CI at generic points of its
+realization components. Use the other questions and special examples to
+test those relations and their scope. Independent proof review governs new
+deductions. UM1 and the unrestricted STCI problem remain open.
 
 ## Marked Chow boundary interpretation (provisional)
 

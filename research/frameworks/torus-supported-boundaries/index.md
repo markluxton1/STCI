@@ -562,6 +562,7 @@ ideals are computed, with endpoint correction lengths \((70,1064)\) and
 endpoint corrections differ. These sources retain a sign-eigen generator
 and have zero moment. The remaining question concerns what the original
 equations force on marked multiplication and the full attachment maps.
-The [selected exact-incidence probe](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-tests integrable departures from that covered source locus; existence of
-the section defect is no longer an open task.
+Use the family to test whether a proposed source relation retains those
+marked attachments. The [active investigation](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+asks which such relations govern the Chow image at generic points of
+actual realization components.

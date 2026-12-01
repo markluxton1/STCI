@@ -264,7 +264,10 @@ contractions retain their separate missing steps.
 ## Questions and active work
 
 The [strategic queue](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-records UM1 as the sole active objective, emphasizing the birational geometry of the Chow-coordinate moduli and the forgetful maps. The following links retain open mathematics and resources, not competing active tasks.
+records UM1 as the sole active objective. The question is what the actual
+CI-to-Chow map forces at generic points of realization components. Use the
+following results and examples to test geometric relations and their
+hypotheses.
 
 The [common-quadric boundary theorem](arguments/equations/common_quadric_chow_boundary.md)
 and [resultant blowup calculation](arguments/equations/common_quadric_resultant_blowup.md)

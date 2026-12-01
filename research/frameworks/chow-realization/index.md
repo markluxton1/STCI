@@ -259,7 +259,10 @@ the moment or endpoint different without imposing a sign or cone-jet
 hypothesis. A vanishing theorem would separate the realization locus
 from all single-support cycles. The [strategic
 queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-sets UM1 as the sole active objective and the birational geometry of Chow moduli and forgetful maps as its principal investigation.
+sets UM1 as the sole active objective. Seek geometric relations from the
+same two equations that constrain the paired Chow image at generic points
+of actual realization components. Special families are controls for what
+the maps retain and for the hypotheses of proposed relations.
 
 The [trace and simultaneous-projection
 investigation](../../investigations/trace-residue-projection-geometry/index.md)

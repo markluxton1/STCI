@@ -364,9 +364,7 @@ over a fixed cycle, while the first coefficient is quadratically critical
 at the displayed sources. The [endpoint comparison](../arguments/torus/opposite_endpoint_moment_compatibility.md)
 separates a minimal spectral scheme from its characteristic multiplicities.
 The [current queue](../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-therefore asks for actual translated-incidence directions or an independently
-depressed source divisor retaining those multiplicities, with full Hilbert
-boundary geometry a retained alternative. The transfers supply neither
-input universally, nor a smoothing theorem or inclusion of arbitrary CI
-spectra in the invariant image. The outstanding primary-source and novelty
-limitations above remain explicit.
+asks what the actual source imposes on the Chow image at generic points of
+realization components. An independently depressed source divisor and the
+full Hilbert boundary remain ways to test a proposed relation. The geometric
+input that would force the moment remains open.
