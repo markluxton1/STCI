@@ -451,12 +451,12 @@ The new [differential-image comparison](actual_ci_chow_deformation_geometry.md)
 answers the retained request for an informative globally homogeneous
 deformation of this fixed-cycle source: its embedded dependence affects
 the full Chow map. The separate [endpoint factorization](opposite_endpoint_moment_compatibility.md)
-explains the associated evaluation-rank change. Further work on the same
-control must concern directions integrating inside the reduced exact
-translated incidence, rather than another unrestricted tangent or constant
-trace. At zero-first-layer sources the residue quadratic is a first test
-on those directions, not a complete support criterion or an all-component
-reduction. The family's passage from entirely thick to generically
+explains the associated evaluation-rank change. The control distinguishes
+integrable directions in reduced exact translated incidence from
+unrestricted CI tangents. At zero-first-layer
+sources, the residue quadratic is a local test of such directions. The
+generic Chow images of realization components still require a source
+argument. The family's passage from entirely thick to generically
 curvilinear structure gives no universal smoothing theorem; the existing
 normal-replacement hypothesis is still needed.
 
@@ -510,12 +510,26 @@ of character incidence, and source-sensitive limiting sectional discriminants.
 The cyclic section hull, a plane-family completion, stable extension of
 markings and an embedded CI limit retain different data and hypotheses.
 
-The two completed probes sharpen the next comparison without ranking its
-payoff. An exact translated-incidence deformation calculation would test
-permitted directions against the residue quadratic; an endpoint transfer
-first needs a named independently depressed source divisor and multiplicity
-control. The neglected non-ACM pure-hull limit probe tests a different full
-Hilbert boundary phenomenon, which neither new calculation determines.
+The [selected-block actual CI family](intrinsic_limits_linked_rao_defects.md)
+gives balanced sources with the same non-ACM pure hull in both intrinsic
+directions and a nonstandard-parity Rao head. The full initial ideals
+make the difference in the finite endpoint corrections explicit. Thus
+neither the Chow cycle, the source Hilbert function, nor the shared
+pure hull determines their distribution. The intrinsic action preserves
+the entire cycle and its moment. The unresolved comparison concerns
+the restrictions the original equations impose on marked multiplication
+in the full degeneration. The
+[minimal degree-product reduction](universal_first_moment_proof_boundary.md#minimal-degree-product-and-irreducible-generators)
+shows why these examples, with a reducible generator, do not test the
+narrower minimal-counterexample class.
+
+The [common projection graph](spectral_translation_projection_graph.md)
+puts the marked tangent directions and the exceptional line at the
+spectral origin in the same pencil. The binomial quartet shows directly
+that the spectral shear changes how branches are glued at one endpoint.
+The generic algebra, its commuting operators, and the numerical
+exceptional cycle leave the projected genus undetermined.
+
 The target remains \(R_{a,b}\subseteq V(M_1)\), without a converse or
 complete image classification. Distinct spectra and the first two collision
 excesses in the stated large-degree range are already covered. The known
@@ -523,7 +537,9 @@ symmetric-power base and degree-specific spectral images do not determine
 the remaining source incidence. The provisional equal-degree affine fibers
 and unequal-degree complete source curves supply no proper fixed-point or
 universal smoothing argument. The [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-owns the pending choice and its reassessment with the research lead.
+prioritizes geometric relations from the same two equations at generic
+points of realization components. The selected-block family tests whether
+a proposed relation retains the marked attachments.
 
 ### Synthesis coverage and stopping judgment
 
@@ -564,13 +580,38 @@ the lost multiplicity factor, and show why none of those older maps supplies
 the remaining whole-cycle constraint. A further full framework pass supplied
 no additional justified implication. Carrier/APic, arithmetic, residual and
 root-lift questions retain their distinct hypotheses and owners.
-The next task must be reassessed between an exact translated-incidence
-deformation probe, a named depressed source divisor with multiplicity
-control, and the retained full-Hilbert boundary alternative. No comparative
-payoff ordering follows from these calculations. Neither complete realization
-classification nor universal smoothing is required. Conductor layers,
-quotient flags and isotrivial block limits remain parked resources. Further
-progress requires new geometry or realization evidence, not another summary pass;
-UM1 and unrestricted characteristic-zero STCI remain open. The final
-independent current-state review checks this integrated account and the
-claimed stopping scope against the actual files.
+The [resolved conic-pencil comparison](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
+shows that its supported relative Koszul class is already equivalent to
+the known framed norm before pushforward. Even the exact weighted
+plane-section pattern of a sole translated support can have nonzero
+additive class in an actual plane CI. A comparison across planes needs
+compatibility from one fixed global pair. The
+[marked cusp class](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
+is defined for every weighted Chow spectrum. The actual equations give
+a norm on the normalization in all cases. Descent across the cusp is the
+missing source relation. The fixed cubic construction tests one route:
+the mate produces a disjoint divisor, with successive contact blowups at
+a double mark. The universal formulation also permits a source argument
+through a modulus-compatible norm or an independent torsion relation.
+
+The December 1 review considered seven proof and comparison notes from
+six independent perspectives. Correctness reconstructed the full limit,
+cusp, graph and residue calculations and corrected the scope of the Newton
+face claim. Geometry identified the graph's marked tangent pencil and
+checked the endpoint ranks of the shifted binomial quartet. The
+generality review reconstructed the full initial ideal, the plane
+countercontrol and the factor splitting. Editorial review distinguished
+the elementary calculations from the liaison, duality and toric results
+that supply additional statements. Literature review checked the
+relative cycle class and critical-degree residue theorem against the
+primary sources. The research-picture review identified the completed
+boundary task and re-evaluated its relation to exact source incidence.
+The surviving scope and conclusions are recorded at the individual
+arguments.
+
+The [current research choice](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+asks what the actual CI-to-Chow map forces at generic points of realization
+components. The graph attachments and full intrinsic degenerations supply
+different source data for testing a proposed relation. Use special families
+when they identify a transferable constraint or its geometric hypotheses.
+UM1 and unrestricted characteristic-zero STCI remain open.

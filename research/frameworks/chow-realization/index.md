@@ -109,6 +109,25 @@ images](../../arguments/torus/chow_realization_moment_separation.md#13-complete-
 
 ## First moment and endpoint tests
 
+The [selected-block CI family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
+has explicit full intrinsic limits. The two directions can share a
+non-ACM pure hull with nonstandard Rao parity and have different finite
+endpoint corrections at zero moment. The [marked cusp trace](../../arguments/torus/marked_cusp_trace_modules.md)
+also distinguishes fixed-Chow source presentations. The open geometric
+question concerns source-imposed relations on the marked multiplication.
+
+The [common translation graph](../../arguments/torus/spectral_translation_projection_graph.md)
+places the marked tangent directions and the exceptional line marking
+the spectral origin in the same pencil. A shift of the binomial quartet
+changes the genus through one endpoint projection. The
+[semigroup projection comparison](../../arguments/torus/semigroup_descent_projection_resultants.md)
+returns the known first-jet residue, and the
+[Newton defect](../../arguments/torus/toric_residue_newton_defect.md)
+is presentation-dependent. The
+[relative plane section](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
+already reduces its supported relative class to the spectral moment
+before pushforward.
+
 The reviewed [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
 and [second-layer response theorem](../../arguments/torus/second_layer_source_compatibility.md)
 distinguish restrictions on prescribed first jets from the image of all
@@ -240,7 +259,10 @@ the moment or endpoint different without imposing a sign or cone-jet
 hypothesis. A vanishing theorem would separate the realization locus
 from all single-support cycles. The [strategic
 queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-sets UM1 as the sole active objective and the birational geometry of Chow moduli and forgetful maps as its principal investigation.
+sets UM1 as the sole active objective. Seek geometric relations from the
+same two equations that constrain the paired Chow image at generic points
+of actual realization components. Special families are controls for what
+the maps retain and for the hypotheses of proposed relations.
 
 The [trace and simultaneous-projection
 investigation](../../investigations/trace-residue-projection-geometry/index.md)

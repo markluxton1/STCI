@@ -1,5 +1,7 @@
 # Fixed-carrier Chow arrangements and collisions
 
+The [semigroup and projection comparison](semigroup_descent_projection_resultants.md) explains which parts of the fixed-carrier missing coefficient survive for a general two-equation presentation.
+
 **Review, November 20, 2026:** independent review checked the descent
 criterion, parameter spaces, collision, reduced-generator bridge and quadric
 comparison below.

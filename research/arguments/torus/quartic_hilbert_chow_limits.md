@@ -1,5 +1,7 @@
 # Exceptional quartic Hilbert-over-Chow limits
 
+The [selected-block source family](intrinsic_limits_linked_rao_defects.md) provides a complementary fixed-Chow comparison: the two opposite pure hulls can coincide and be non-ACM, with explicitly linked section defects.
+
 This file owns the Chow-closure, flat-limit and characteristic-two consequences
 of the exceptional quartic pencils classified in
 [Quartic pencils with the fixed Chow polytope](quartic_chow_pencils.md).

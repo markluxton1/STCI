@@ -1,5 +1,12 @@
 # The first moment as a marked boundary class
 
+The [cuspidal period and relative Koszul comparison](../../literature/cuspidal_periods_relative_classes.md)
+shows that on a resolved plane conic pencil the supported relative
+Koszul difference already reduces to this same additive class. A
+plane complete intersection with the exact weighted section of one
+translated quartic can have a nontrivial class. Cancellation needs
+a relation coming from the same global homogeneous pair.
+
 **Status.** Application of the classical generalized Jacobian of a rational
 curve with modulus. The generalizations and algebraic-geometry reviewers
 independently checked the coordinate calculation and norm criterion;

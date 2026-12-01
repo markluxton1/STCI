@@ -10,6 +10,8 @@ exceptional boundary with the actual nonreduced structure remains open.
 
 ## 3. Product geometry: a fixed quadric and the q-translation
 
+The [common projection graph](spectral_translation_projection_graph.md) realizes these translations on the actual generic algebra and computes the exceptional cycles of the original homogeneous equations.
+
 Use the product coordinates
 \[
  a=x/z,\quad b=y/z,\quad q=xy/(zw),\qquad

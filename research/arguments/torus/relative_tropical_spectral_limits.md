@@ -1,5 +1,7 @@
 # Relative tropical arrangement fibers and spectral toric limits
 
+The [resolved spectral endomorphism](resolved_spectral_endomorphism.md) retains the first normal terms and their determinant under the opposite block action. It also gives a particular local ideal whose unmodified special fiber retains mixed spectral coefficients.
+
 **Scoped independent correctness review (2026-11-30):** reconstructed the spectral differential, relative unit counts, toric common refinement and contraction, augmented determinant, constant-character degeneration, and residue pullback on the punctured source family and its resolved center line. Characteristic zero unless explicitly qualified. The object is the Chow cycle of the fixed quartic's translates, not the embedded CI. The question is whether a relative tropicalization of an appropriate toric limit detects the distinguished first Chow moment, and whether this helps explain its vanishing for actual homogeneous pairs (UM1).
 
 ## 1. Spectral configurations, special endpoints, and balancing

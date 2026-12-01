@@ -191,6 +191,22 @@ divisor. Proportional root lengths transfer balance from an independently
 derived depressed divisor; actual sources do not yet supply that input
 in the uncovered cases. No additional UM1 class follows.
 
+The [selected-block limits](arguments/torus/intrinsic_limits_linked_rao_defects.md)
+have explicit full initial ideals. Opposite limits can share a non-ACM
+pure hull and a nonstandard-parity Rao head at zero moment while the
+finite endpoint corrections have different lengths. The
+[common translation graph](arguments/torus/spectral_translation_projection_graph.md)
+reads the spectral marks as tangent directions and locates the
+projection defect for the [shifted binomial quartet](arguments/torus/spectral_translation_quartet_projection.md)
+at one endpoint. The
+[marked cusp trace](arguments/torus/marked_cusp_trace_modules.md) and
+[resolved block limit](arguments/torus/resolved_spectral_endomorphism.md)
+track which source data survive those constructions. The
+[semigroup comparison](arguments/torus/semigroup_descent_projection_resultants.md),
+[Newton defect](arguments/torus/toric_residue_newton_defect.md), and
+[relative plane section](literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
+locate the remaining need for a relation supplied by the same global pair.
+
 The [paired source determinant](arguments/torus/chow_arrangement_moments.md#a-two-operator-determinant-recovers-the-full-transverse-chow-polynomial)
 recovers the full transverse Chow polynomial on the translated locus and
 detects sole support under its finite-pencil hypotheses. Its coefficient of
@@ -248,7 +264,10 @@ contractions retain their separate missing steps.
 ## Questions and active work
 
 The [strategic queue](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-records UM1 as the sole active objective, emphasizing the birational geometry of the Chow-coordinate moduli and the forgetful maps. The following links retain open mathematics and resources, not competing active tasks.
+records UM1 as the sole active objective. The question is what the actual
+CI-to-Chow map forces at generic points of realization components. Use the
+following results and examples to test geometric relations and their
+hypotheses.
 
 The [common-quadric boundary theorem](arguments/equations/common_quadric_chow_boundary.md)
 and [resultant blowup calculation](arguments/equations/common_quadric_resultant_blowup.md)

@@ -275,6 +275,13 @@ Related later work: [Gallardo–González-Anaya–Gonzalez, Polymatroids and mod
 
 ## Sparse elimination and fixed-degree spectral images
 
+The [Newton-defect calculation](../arguments/torus/toric_residue_newton_defect.md)
+makes presentation dependence explicit. The
+[cuspidal period comparison](cuspidal_periods_relative_classes.md)
+identifies an independently supplied divisor disjoint from the cusp as
+a possible geometric input. On the resolved conic pencil, the supported
+relative Koszul class already reduces to the marked additive moment.
+
 [D’Andrea–Jeronimo, Rational formulas for traces in zero-dimensional
 algebras](https://arxiv.org/abs/math/0503721), §2, obtains multiplication
 traces from generalized Chow forms in characteristic zero, including
@@ -357,9 +364,8 @@ over a fixed cycle, while the first coefficient is quadratically critical
 at the displayed sources. The [endpoint comparison](../arguments/torus/opposite_endpoint_moment_compatibility.md)
 separates a minimal spectral scheme from its characteristic multiplicities.
 The [current queue](../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-therefore asks for actual translated-incidence directions or an independently
-depressed source divisor retaining those multiplicities, with full Hilbert
-boundary geometry a retained alternative. The transfers supply neither
-input universally, nor a smoothing theorem or inclusion of arbitrary CI
-spectra in the invariant image. The outstanding primary-source and novelty
-limitations above remain explicit.
+asks what the actual source imposes on the Chow image at generic points of
+realization components. The [fixed cubic calibration](cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
+supplies an actual mate-to-section map to test against the full Hilbert
+boundary and repeated sources away from that carrier. The missing input is
+a source construction with the actual spectral lengths in that wider scope.

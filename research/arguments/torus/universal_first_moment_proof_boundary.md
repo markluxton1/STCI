@@ -93,7 +93,7 @@ bounds for several doubles. The [sign-symmetry theorem](chow_acm_parity_vanishin
 proves vanishing for every sign-invariant ACM translated arrangement,
 regardless of Hilbert numerator. Both invariant pure hulls of a hypothetical
 sole-supported CI must be non-ACM and have the
-[section-parity defect](chow_section_parity_defect.md). The
+[section-parity defect](chow_section_parity_defect.md). The [selected-block actual CI family](intrinsic_limits_linked_rao_defects.md) exhibits both features at zero moment. The
 [quartic–quintic partition analysis](chow_quintic_mate_partitions.md)
 leaves only \((4,1)\) and \((3,2)\) unexcluded in that bidegree in
 characteristic zero. No unrestricted all-degree theorem is known.
@@ -368,15 +368,33 @@ without changing the CI ideal. The converse fails for the
 possible source approach but proves neither regime's moment
 vanishing. The normal-replacement mechanism and its stated generic-embedding-dimension boundary were independently reconstructed on November 23, 2026 at the linked carrier proof owner; neither regime's unrestricted moment vanishing is proved.
 
-If a sole-support STCI exists, choose one of **minimal degree
-product**. The [factor-descent argument in the same source](https://github.com/markluxton1/STCI/blob/e5f97d3b23c7023e6940b752d7fa4112e5706f78/research/arguments/carriers/normal_carrier_divisor_geometry.md#equal-degree-pencils-below-degree-ten-the-sextic-proof-extends-to-octics)
-makes every nonzero member of its actual generator systems integral:
-a positive-degree factor together with the other generator gives a
-smaller sole-support pair. Therefore proving the trace vanishing for
-minimal degree-product sole-support pairs would already settle STCI;
-UM1 for all Chow-matched arrangements is a stronger, potentially
-more geometrically accessible, statement. Do not transfer
-normal replacement to the entirely-thick alternative.
+### Minimal degree product and irreducible generators
+
+Cartier intersection splits a full translated cycle when a generator
+factors. If \(F=F_1F_2\) with both factors of positive degree, properness
+of \((F,G)\) makes each \((F_i,G)\) proper. On \(V(G)\), cutting by the
+product adds the two effective intersection cycles, with their generic
+lengths. For example at a generic support point, multiplication by
+\(F_2\) embeds the quotient by \(F_1\) into the quotient by \(F_1F_2\),
+with cokernel the quotient by \(F_2\). Any component of either subcycle
+therefore already occurs in the original translated cycle. In the finite
+spectral chart \(M_1\) adds under this splitting, with each component
+weighted by its own subcycle length.
+
+A counterexample to UM1 of minimal degree product would consequently
+have irreducible generators in every homogeneous regular sequence
+generating its ideal. Every such sequence has the same degree product,
+the degree of the curve. Thus a reducible member that can serve as a
+generator would give a smaller counterexample. In particular, the
+[selected-block limit family](intrinsic_limits_linked_rao_defects.md) shows
+what can happen for actual sources in general, while its generator
+\(G^2\) places it outside this minimal-counterexample class. The reduction applies to generators of the actual source ideal.
+
+The same splitting preserves sole support and recovers the
+[previous minimal sole-support reduction](https://github.com/markluxton1/STCI/blob/e5f97d3b23c7023e6940b752d7fa4112e5706f78/research/arguments/carriers/normal_carrier_divisor_geometry.md#equal-degree-pencils-below-degree-ten-the-sextic-proof-extends-to-octics).
+Moment vanishing for minimal degree-product sole-support pairs already
+suffices for STCI. The normal-carrier replacement above still requires
+its generic embedding-dimension hypothesis.
 
 ## Grassmannian reformulation (provisional)
 
@@ -409,18 +427,24 @@ changes prescribed lifting tests, and the
 previously surviving diagonal models. Neither supplies a universal source
 obstruction. The [ordinary norm relation exists for every actual pair](spectral_boundary_modulus.md),
 after row replacement and normalized hyperplane sections of integral factors.
-Its aggregate first boundary jet is the source residue again; a new
-geometric cancellation condition, rather than another scalar evaluation,
-remains to be found.
+On the [marked spectral cusp](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
+every weighted spectral cycle defines a degree-zero class. For every
+actual pair the ordinary norm trivializes its fourth power on the
+normalization. Its first boundary jet is the source residue. The
+all-cases question is what the actual equations force on descent across
+the cusp. In characteristic zero, a source-imposed torsion relation on
+the cusp class would suffice. The fixed-carrier divisor construction
+tests one way to obtain such a relation.
 Actual-family cohomology and linked-colon specialization have their own
 explicit correction modules. Their defects are not a single invariant.
 
 The whole elliptic inverse-support/source-denominator question, normal
 carrier/APic equality, and entirely thick graph questions retain independent
 mathematical force. The [queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-records those other questions as parked resources, not competing active assignments. Independent proof
-review governs the new deductions; completion also requires consistency of
-the resulting account. No all-degree exclusion or UM1 proof is established.
+prioritizes relations from the same actual CI at generic points of its
+realization components. Use the other questions and special examples to
+test those relations and their scope. Independent proof review governs new
+deductions. UM1 and the unrestricted STCI problem remain open.
 
 ## Marked Chow boundary interpretation (provisional)
 

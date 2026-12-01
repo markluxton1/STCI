@@ -597,34 +597,67 @@ independently constructed depressed divisor with proportional actual root
 lengths would suffice, without requiring a full classification or uniform
 module flatness. Neither probe enlarges unconditional UM1 coverage.
 
-Both bounded probes are complete. For the next decision, compare a concrete
-presentation of the **reduced exact whole-translated source incidence** at
-a named source, testing its integrable directions and the residue quadratic,
-against an independently constructed depressed endpoint divisor with actual
-multiplicity control. The first requires full cycle conditions beyond the
-known freely adjustable low jets; the second currently lacks a candidate
-source divisor. A tangent-cone result would give local information only:
-neither every tangent integrates nor every repeated realization is known
-to specialize to these zero-jet sources. Do not start another unrestricted
-trace-response calculation or a general endpoint-flatness campaign.
+**Current question.** What does the morphism from actual proper CI ideals
+with entire translated cycles to paired Chow configurations force at the
+generic point of a realization component? Seek a geometric relation from
+the same two global equations that forces the homogeneous first coefficient
+\(h_1\) to vanish on a class defined by source geometry. A generic
+vanishing extends over its component by the closed Chow-coefficient
+condition. The passage to other components needs its own justification,
+including components with generically repeated support.
 
-The full-Hilbert boundary alternative retains the original actual CI and
-asks what it forces on its intrinsic invariant limit, whose cycle and moment
-are unchanged. The limit need not be a CI. A concrete open comparison is
-whether a named actual source acquires a non-ACM pure hull at that limit,
-and what source constraints govern its section-parity defect. Failure of
-ACMness would limit the existing parity theorem, not the invariant-limit
-strategy itself. The new differential and rank calculations do not determine that
-hull or its cohomology. This tests different geometry, whereas the exact
-incidence probe directly addresses permitted source motion. Their comparative
-payoff remains unestablished; reassess with the research lead before choosing
-the next investigation. The provisional equal-degree affine fibers and
-unequal-degree complete families remain global comparisons, supplying neither
-a fixed-point argument nor universal smoothing. Conductor layers, nilpotent
-flags and the isotrivial block-scaling residue calculation remain parked
-resources. That stopping judgment does not close the source-derived intrinsic
-limit question or require its special fiber to remain a CI; see the
-[limit guidance](../../../AGENTS.md#current-research-direction).
+For the attachment approach, compare the two marked endpoint maps induced
+by one actual CI and ask which compatibility comes from the global source.
+A shared sign-invariant carrier section can explain why an apparent
+cofactor defect is absent away from the endpoints in a test family. Use the
+common-character two-support quartic models to distinguish what comes from
+the shared cubic and what follows from the source geometry more generally.
+Retain a local calculation when it gives a candidate relation or identifies
+a geometric hypothesis for one. If it only resolves a multiplicity profile
+or depends on the special cubic with no transferable relation, preserve the
+lesson and return to the realization map.
+
+The [selected-block family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
+is a control for this question. It has opposite full limits with the same
+non-ACM pure hull and nonstandard-parity Rao head, but with different
+endpoint corrections. Its sign-eigen generator already forces balance.
+In the \((20,8)\) example, a fixed equal-weight profile also stays balanced
+while its reduced support remains a [reduced \((4,4)\) CI](../../arguments/torus/marked_chow_endpoint_incidence.md#exact-spectral-image-of-the-reduced-realization-locus).
+Use that example to test whether a candidate construction retains the
+marked attachment data. Reopen its incidence germ if there is a concrete
+question about a branch leaving the reduced-CI locus or splitting the
+support. The two-support profiles and the \((20,8)\) germ are controls,
+with no assigned classification or deformation program.
+
+The full intrinsic limit and the [common translation graph](../../arguments/torus/spectral_translation_projection_graph.md)
+retain different source data. A comparison should keep the actual equations
+and the marking on each, including the point that marks spectral zero in
+the tangent pencil.
+
+**All-cases cuspidal descent.** The [marked spectral cusp](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
+assigns a degree-zero class to every weighted Chow spectrum, including
+repeated marks. Every actual CI gives an ordinary norm for four times the
+marked spectral divisor on the normalization. Ask what the actual
+equations force on descent of its trivialization across the doubled cusp
+boundary, or whether they independently force the cuspidal class to be
+torsion. In characteristic zero either would prove UM1 throughout the
+scope of the source argument.
+
+The [fixed cubic test](../../literature/cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
+supplies one geometric construction, an effective divisor disjoint from
+the cusp boundary. A double mark requires contact blowups along the
+cubic. Compare the restriction that produces this divisor with the
+[fixed-cycle change of slope cyclicity](../../arguments/torus/opposite_endpoint_moment_compatibility.md#3-an-actual-fixed-cycle-family-crosses-the-cyclicity-boundary).
+Ask whether the two global equations yield a section descending through
+the doubled cusp boundary with the actual root lengths, or identify which
+map or hypothesis is lost. Check that the proposed section or
+trivialization respects changes of generators. Stop if the only
+candidate just rewrites the known spectral polynomial or norm.
+The supported relative Koszul class remains a completed comparison.
+
+Provisional equal-degree affine fibers and unequal-degree complete families
+remain global comparisons. Conductor layers, nilpotent flags and the
+isotrivial block-scaling residue calculation remain parked resources.
 
 ### Retained complementary source comparisons
 
@@ -728,12 +761,10 @@ merely because its preceding layer has been computed.
   fixed-cycle \((8,8)\) source and proved different full Chow differential
   images. Its trace weight proves that the witness leaves the whole-translated
   incidence, while the first moment remains critical to first order there.
-  The remaining question is which directions integrate inside the reduced
-  exact incidence and what they do to the residue quadratic, not another
-  example of changing multiplication or constant trace. Higher paired moments
-  already recover collision cycles; they still do not provide these source
-  lifts. The comparison and alternatives are assessed above, without a new
-  automatic task or a claim that local deformation covers every realization.
+  It is a local control for comparing integrable directions in exact
+  translated incidence with unrestricted CI tangents. Higher paired moments
+  already recover collision cycles. Integrability and the generic images of
+  realization components still depend on the actual source.
 
 - **Endpoint algebras.** Impose the
   [whole section-cohomology profile](../../arguments/torus/boundary_section_cohomology.md),
@@ -799,16 +830,17 @@ Picard torsion supplies actual descent. A new restriction, verified survivor
 or exact source-denominator obstruction would be consequential. Restricting
 to the smooth root just because its torsion is easier would lose coverage.
 
-A neglected bounded phenomenon is whether an actual full-translated-cycle
-CI can have an intrinsic limit with non-ACM pure hull, even at zero moment.
-One declared member of the explicit \((8,8)\) control, for example
-\(H=z^3x\) and a fixed exceptional quartic pair, is a concrete initial
-probe. Its expected gain is understanding acquisition of a pure section
-defect from actual sources, not finding a nonzero-moment pair. Stop or
-redirect if it only reproduces the known ACM hull; do not classify all
-odd \(H\) by momentum. This does not become a prerequisite for the
-source-presentation, elliptic or carrier routes, and no strict payoff
-ordering of these tasks has been established.
+The [relative Koszul comparison](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
+does not leave a new equation-map constraint in the supported relative
+class: it reduces to the finite plane-section class, and its pushed
+determinant is the BM6 framed norm. The exact conic-fiber pattern on one
+plane is also insufficient to force balance. Park this class-level route
+rather than treating its boundary representative as missing source data.
+The independent effective-divisor alternative must construct its required
+class from actual global equations; the marks alone cannot supply it.
+Exact source incidence and full-degeneration attachments retain different
+data about the same actual pair. Compare them where a proposed geometric
+relation connects those data to the Chow image.
 
 Another independent alternative is the actual normal-cone/marked-Quot comparison on
 a named absorption control. The filtered flag supplies canonical maps;
