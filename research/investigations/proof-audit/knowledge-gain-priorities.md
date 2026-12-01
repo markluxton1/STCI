@@ -777,10 +777,12 @@ of a source orbit remains a separate geometric condition.
 two homogeneous equations force their weighted spectral divisor \(D\)
 to belong to \(|mO|\) on the [marked spectral cubic](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class).
 The [open question](../../literature/cuspidal_periods_relative_classes.md#open-question-on-recovering-a-spectral-plane-section)
-starts from the required plane section and asks which part of the
-actual mate-to-line construction in type \((3,4)\) could generalize.
-This is a plane-section condition after flex padding, with contact
-orders at repeated marks. The [two-block tangent test](../../literature/cuspidal_periods_relative_classes.md#a-conic-and-a-secant-give-the-mixed-profile-a-tangent-test)
+starts from the actual proper pair and the weighted divisor it
+determines. The plane-section condition after flex padding is the
+conclusion to prove for that divisor, with contact orders at repeated
+marks. The actual mate-to-line construction in type \((3,4)\) is the
+model for a source relation that gives this conclusion. The
+[two-block tangent test](../../literature/cuspidal_periods_relative_classes.md#a-conic-and-a-secant-give-the-mixed-profile-a-tangent-test)
 gives a concrete incidence where the actual once-link singles out the
 doubled block. To seek a uniform construction, compare what the same
 equations force on the spectral graph and its quadric attachments as

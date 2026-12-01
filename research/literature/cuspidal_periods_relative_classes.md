@@ -103,14 +103,20 @@ with the already centered spectral polynomial only recovers the same period.
 
 ### Open question on recovering a spectral plane section
 
-Start with an actual proper homogeneous CI in characteristic zero whose
-entire cycle consists of translated quartics. Let \(D\) be its weighted
-spectral divisor on the marked cuspidal cubic \(E\), let \(m=\deg D\),
-and let \(O\) be the flex at \(q=0\). Work backward from a plane
-section with intersection divisor \(D+jO\), where \(j\in\{0,1,2\}\)
-makes \(m+j\) divisible by three. **What map or restriction of the
-actual pair \(F,G\) would supply this section of
-\(\mathcal O_E((m+j)/3)\) with the required vanishing orders?**
+Start with an actual proper homogeneous CI \(Z=V(F,G)\) in
+characteristic zero whose entire cycle is
+\([Z]=\sum_i n_i[C_i]\), with \(C_i\) translated quartics. This pair
+determines \(D_Z=\sum_i n_iP(q_i)\) on the marked cuspidal cubic \(E\).
+The weights are the actual generic intersection lengths, and the
+marks are the spectral projections of the actual supports. Let
+\(m=\deg D_Z\) and let \(O\) be the flex at \(q=0\).
+
+**What relation furnished by the actual pair forces \(D_Z\sim mO\)
+on \(E\), hence \(M_1(Z)=0\)?** An equivalent conclusion for this
+specific \(D_Z\) is that \(D_Z+jO\) is a plane section of degree
+\((m+j)/3\), where \(j\in\{0,1,2\}\) makes \(m+j\) divisible by three.
+Use the required vanishing orders to identify what a source-induced
+restriction would have to preserve.
 
 Use the fixed \((3,4)\) carrier above as the model. There the carrier
 equation turns the actual quartic mate, after dividing by its fixed
@@ -121,7 +127,7 @@ it independent of adding a multiple of the carrier to the mate?
 Which part depends on the fixed cubic, and what could replace it for
 varying carriers?
 
-A source-induced section for a nonzero multiple of \(D\), padded at
+A source-induced section for a positive multiple of \(D_Z\), padded at
 \(O\) as needed, would also suffice by the absence of torsion in
 \(\operatorname{Pic}^0(E)\) in characteristic zero. The known product
 of carrier norms gives the fourfold relation on the normalization.
