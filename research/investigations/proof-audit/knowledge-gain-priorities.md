@@ -572,12 +572,14 @@ The first moment is already critical to first order at these sources.
 Any local conclusion needs integrable directions, and vanishing of a
 leading term leaves higher orders and other components open.
 
-The expected gain is a constraint on the first coefficient derived from
-the same actual equations. Use a fixed-spectrum comparison to test
-whether the proposed mechanism retains source data and actual weights.
-The moment is already fixed on such a fiber. Continue a deformation
-calculation only when it can test a source constraint on the moment
-itself.
+Use this contrast to learn which embedded information survives the
+passage from the actual equations to the exact translated incidence.
+A fixed-spectrum comparison can distinguish source structures while the
+moment stays fixed. Follow any geometric distinction the comparison
+reveals, including one that bears first on a different construction.
+Reassess when the comparison has explained the observed behavior or
+when further cases repeat the same mechanism. The possible effect on
+the first moment is a question to return to after that comparison.
 
 The [fixed-carrier Cartier/Hodge criteria](../../arguments/carriers/fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices)
 remain substantive global resources. A relative conductor-character
@@ -719,10 +721,10 @@ A shared sign-invariant carrier section can explain why an apparent
 cofactor defect is absent away from the endpoints in a test family. Use the
 common-character two-support quartic models to distinguish what comes from
 the shared cubic and what follows from the source geometry more generally.
-Retain a local calculation when it gives a candidate relation or identifies
-a geometric hypothesis for one. If it only resolves a multiplicity profile
-or depends on the special cubic with no transferable relation, preserve the
-lesson and return to the realization map.
+Use a local calculation to explain the phenomenon it exposes. Compare
+with a neighboring construction to see where its hypotheses do work.
+Follow a new geometric distinction where it leads, and stop extending
+the calculation once further cases repeat the same explanation.
 
 The [selected-block family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
 is a control for this question. It has opposite full limits with the same
@@ -768,13 +770,18 @@ representative is effective Cartier precisely at zero moment, and the
 [actual graph order](../../arguments/torus/marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
 detects the same condition by trace descent. This supplies a candidate
 construction beyond the fixed cubic without requiring cusp-flatness.
-Ask what aspect of the original two-equation source could make the
-trace descend. The [normal-motion residue image](../../arguments/torus/normal_motion_endpoint_restriction.md)
-returns an equivalent scalar condition, so requiring image membership
-needs independent geometric justification. The
+The [powered graph comparison](../../arguments/torus/marked_cusp_trace_modules.md#a-binomial-power-family-with-a-nilpotent-filtration)
+has an unexplained feature beyond that calculation: the extra graph
+directions are nilpotent there and make no contribution to trace.
+Compare the graph enlargement and its multiplication with the
 [attachments on used quadrics](../../arguments/torus/quadric_higher_order_attachment.md)
-retain actual local orders; a general connection to the cusp gluing
-would need a map preserving the same source and weighted lengths.
+of the same source. Ask which pieces the equations and the two endpoint
+maps retain, and which pieces depend on the power presentation. This
+comparison can clarify the relation between graph and attachment even
+before it gives a trace statement. The
+[normal-motion residue image](../../arguments/torus/normal_motion_endpoint_restriction.md)
+already recovers the moment condition, so a calculation that only
+recovers that image has explained no further source geometry.
 
 Provisional equal-degree affine fibers and unequal-degree complete families
 remain global comparisons. Conductor layers, nilpotent flags and the
