@@ -89,7 +89,10 @@ recorded independent reconstruction, retaining the declared inherited inputs. Th
 The [residual criterion](chow_moment_residual_speciality.md) adds the
 one-double class in all degrees and the one-triple class with simple
 companions in all degrees in characteristic zero, plus explicit conductor
-bounds for several doubles. The [sign-symmetry theorem](chow_acm_parity_vanishing.md)
+bounds for several doubles. The [paired endpoint extension](paired_residual_endpoint_bound.md)
+handles mixed residual multiplicities, including spectral collision
+excess at most three when \(b\ge8\), by forcing an original eigen-equation.
+The [sign-symmetry theorem](chow_acm_parity_vanishing.md)
 proves vanishing for every sign-invariant ACM translated arrangement,
 regardless of Hilbert numerator. Both invariant pure hulls of a hypothetical
 sole-supported CI must be non-ACM and have the

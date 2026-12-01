@@ -6,6 +6,10 @@ intersection with the moving quadric fails to descend even as an
 abstract finite scheme. The quadric pencil has a separate obstruction
 at the crossing of its planes at infinity. Weil reciprocity gives the
 exact effect of moving the auxiliary cut used in the carrier norm.
+The [fixed-cut determinant and normalized divisor](ramified_slice_norm_and_endpoint_divisors.md)
+identify what the ramified cut retains from an arbitrary actual source.
+The [two-endpoint contraction](spectral_cusp_endpoint_contraction.md)
+compares the map of the full graph to the cusp with the weighted norm.
 
 Work over an algebraically closed field \(k\) of characteristic zero.
 Let \(V(F_a,G_b)\subset\mathbf P^3_{[z:x:y:w]}\) be a proper homogeneous

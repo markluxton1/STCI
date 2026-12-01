@@ -654,6 +654,16 @@ For the binomial quartet, pointwise descent fails on general transverse
 slices and holds on those ramified slices. The aggregate norm is the
 same in both calculations. Ordinary descent of the full pencil or even
 the full endpoint intersection is a separate, stronger condition.
+The [fixed-cut identity and normalized divisors](ramified_slice_norm_and_endpoint_divisors.md)
+show that the normalized ramified norm is unchanged by carrier row
+replacement to all orders. The carrier divisor can have both signs
+over one endpoint, and fixed pushed endpoint divisors allow nonzero
+individual mixed jets. The [two-endpoint contraction](spectral_cusp_endpoint_contraction.md)
+has a different cusp period from the weighted Chow divisor of an actual
+balanced pair. The [residual separator](paired_residual_endpoint_bound.md)
+uses the two actual thick attachments to force an eigen-equation
+when its conormal degree bound holds. That gives zero mixed jet in
+this range from the original ideal.
 
 The December 1 review considered seven proof and comparison notes from
 six independent perspectives. Correctness reconstructed the full limit,

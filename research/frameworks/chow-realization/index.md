@@ -206,6 +206,17 @@ shows that the full pencil and endpoint scheme can fail ordinary cusp
 descent. Moving a carrier cut changes its norm by explicit fixed-point
 evaluations. Cuts through the crossing give an all-pair ramified model
 for the corrected aggregate norm.
+The [fixed-cut identity](../../arguments/torus/ramified_slice_norm_and_endpoint_divisors.md)
+identifies that normalized norm with \(\det(1-tA_H)\) for spectral
+multiplication \(A_H\) on the actual affine plane section.
+The ordered ruling class forces its
+carrier function to have a nonzero normalized divisor on each generic
+carrier component. The [two-endpoint contraction](../../arguments/torus/spectral_cusp_endpoint_contraction.md)
+does give a map to the cusp. Its contact divisor depends on the actual
+ideal and can have a nonzero period for a balanced Chow cycle.
+The [residual endpoint bound](../../arguments/torus/paired_residual_endpoint_bound.md)
+uses both endpoint attachments to force an original eigen-equation
+for specified mixed multiplicities, and hence zero mixed norm jet.
 
 The [residual Cartier model](../../arguments/torus/quadric_residual_cartier_geometry.md)
 keeps just the first cusp gap and admits a finite graph from every actual
@@ -327,7 +338,7 @@ boundary](../../arguments/torus/universal_first_moment_proof_boundary.md)
 and the [cross-framework
 comparison](../../arguments/torus/universal_first_moment_corpus_review.md).
 
-The [spectral forgetful collision-strata account](../../arguments/torus/spectral_forgetful_collision_strata.md) applies the existing residual-speciality results to the spectral partition: for larger degree at least six, every possible nonzero-moment component of the image closure lies in collision excess at least three. The reduced \((6,6)\) spectral image has dimension at most six before scaling, so a universal hypersurface model is not justified. Whole support-block deletion and its algebraic collision compatibility, not automatic reconstruction of a repeated occurrence, is the relevant comparison. See the [conversation record](../../investigations/spectral-forgetful-chat/README.md).
+The [spectral forgetful collision-strata account](../../arguments/torus/spectral_forgetful_collision_strata.md) applies residual speciality to the spectral partition. For \(b\ge6\), a component with nonzero generic moment has collision excess at least three. For \(b\ge8\), the paired endpoint bound raises this to four. The reduced \((6,6)\) spectral image has dimension at most six before scaling, so a universal hypersurface model is not justified. Whole support-block deletion and its algebraic collision compatibility retain the actual multiplicities. See the [conversation record](../../investigations/spectral-forgetful-chat/README.md).
 
 The [quartet spectral and directional filtration account](../../arguments/torus/chow_spectral_directional_filtration.md) connects the finite multiplication algebra and symplectic pairing with the middle exceptional curve of the \(A_3\) quotient. It records why the CI Hilbert function alone does not force vanishing, why an actual torus limit can lose base flatness, and how simultaneous directional powers constrain the central binary ideal for sole support. Its follow-up identifies the outer nilpotent-layer bundles and a zero-moment multiplication-defect control. Further filtration work is parked pending a meaningful link to the moment.
 

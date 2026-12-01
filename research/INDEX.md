@@ -86,6 +86,10 @@ For the distinction between the cusp norm and the full quadric family,
 use the [pencil descent and moving-cut comparison](arguments/torus/spectral_cusp_pencil_descent.md).
 For the map from the full pencil graph and the gluing of its fixed
 endpoint sections, use the [two-endpoint contraction](arguments/torus/spectral_cusp_endpoint_contraction.md).
+For the actual ramified determinant and its normalized divisors, see
+[ramified slice and endpoint divisors](arguments/torus/ramified_slice_norm_and_endpoint_divisors.md).
+For an equation-forcing range with mixed multiplicities, see the
+[paired residual endpoint bound](arguments/torus/paired_residual_endpoint_bound.md).
 For source variation at fixed Chow cycle, see the
 [strict graph gap](arguments/torus/strict_cusp_graph_gap.md).
 For the varying quadric restrictions, start at the

@@ -51,8 +51,8 @@ ideal \(\mathcal I\) on \(\mathbf P^1\) with
 \[
  \mathcal S=\mathcal O\times_{\mathcal O/\mathcal I}\mathcal O .
 \]
-This defines the reduced Stein factor of the full graph. It is
-distinct from the Stein factor of the reduced graph.
+This defines the reduced Stein factor of the full graph. It can
+differ from the Stein factor of the reduced graph.
 
 For a distinct mark \(q\) in the finite coordinate \(T=u/v\), let
 \(r_q\) be the largest nilpotence index of \(T-q\) on the actual
@@ -151,3 +151,4 @@ contact instead.
 
 Independent review reconstructed the gluing argument, the invariant
 scalar criterion and the transverse algebra of the example.
+An exact elimination in Singular also reproduced the contact polynomial.

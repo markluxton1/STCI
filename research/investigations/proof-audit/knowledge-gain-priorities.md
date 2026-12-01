@@ -680,10 +680,10 @@ Select and reassess the next investigation by its expected contribution to the g
 The leading comparison asks which constraints from the actual two-equation
 source force weighted first-moment vanishing on collision strata, and what
 marked support-block forgetful maps reveal about them. It does not ask for a
-classification of the actual paired-Chow image. Distinct spectra and the
-first two collision excesses in the stated large-degree range already satisfy
-UM1 by existing residual-speciality results, so generic occurrence-deletion
-alone misses the remaining vanishing question.
+classification of the actual paired-Chow image. Distinct spectra already
+satisfy UM1. Residual speciality covers collision excess at most two for
+\(b\ge6\) and at most three for \(b\ge8\). The remaining vanishing question
+concerns the deeper collision strata.
 The known symmetric-power cycle base removes the normalization-only question;
 it does not recover actual CI presentations over its singular strata.
 The [spectral closure degree tests](../../arguments/torus/spectral_closure_degree_tests.md)
@@ -777,6 +777,18 @@ using the same global equations and their entire translated support.
 The full pencil and full endpoint algebra are stronger descent
 objects, even for that balanced quartet.
 
+The [ramified determinant](../../arguments/torus/ramified_slice_norm_and_endpoint_divisors.md)
+fixes the aggregate for any carrier row. The [two-endpoint contraction](../../arguments/torus/spectral_cusp_endpoint_contraction.md)
+separates the period of the actual contact divisor from the period of
+the weighted longitudinal cut. Neither varying the row alone nor
+requiring the contact determinant to descend gives the needed weighted
+vanishing. The [paired residual bound](../../arguments/torus/paired_residual_endpoint_bound.md)
+does use both ends of the actual source to force vanishing: low residual
+speciality makes its smallest-degree equation space invariant. The bound covers
+spectral collision excess at most three for \(b\ge8\). Sharper geometry
+of the residual attachment maps would be relevant if it controls
+speciality beyond the present conormal estimates.
+
 The [intermediate carrier](../../arguments/torus/quadric_residual_cartier_geometry.md#retaining-both-actual-equations-in-the-comparison)
 gives another all-cases source map for this comparison. Its pure
 representative is effective Cartier precisely at zero moment, and the
@@ -829,7 +841,7 @@ while its characteristic polynomial, central binary CI and first residue
 stay fixed. Thus the endpoint cyclicity hypothesis is genuine embedded
 source data even when the entire paired Chow cycle has been recovered.
 
-**Spectral collision-stratum comparison (scoped independent review, November 30).** The [forgetful-map audit](../../arguments/torus/spectral_forgetful_collision_strata.md) shows why generic full-occurrence deletion does not reach the unknown cases: distinct spectra already satisfy UM1, and even the first two collision excesses are covered when the larger degree is at least six. Study weighted support-block deletion and collision compatibility of actual paired Chow images, using the existing endpoint systems and realization controls. Do not assume smoothing of repeated cycles into centered spectra, or that the unknown image is a hypersurface. This is a refinement of the active Chow-moduli investigation, not a separate priority.
+**Spectral collision-stratum comparison.** The [forgetful-map audit](../../arguments/torus/spectral_forgetful_collision_strata.md) shows why generic full-occurrence deletion does not reach the unknown cases. Distinct spectra satisfy UM1, and residual speciality covers excess at most two for \(b\ge6\) and at most three for \(b\ge8\). Study weighted support-block deletion and collision compatibility of actual paired Chow images, using the existing endpoint systems and realization controls. Smoothing into centered spectra and hypersurface structure are separate questions.
 
 **Directional spectral filtration (scoped independent review, November 30).** The [quartet spectral account](../../arguments/torus/chow_spectral_directional_filtration.md#retained-construction-the-saturated-nilpotent-filtration) gives a complementary source-lift probe within the current Chow geometry. The outer layers of the saturated flag on the blown-up projection base have now been described; a balanced actual control exhibits a multiplication defect. Park further investigation of the flag unless a new link to the moment emerges. The known normal-layer and embedded-quotient comparisons remain resources. The scalar Loewy bound and its first-order borderline do not decide the pairing. Preserve the distinction between a flattened flag, its exceptional corrections, and an actual source. Stop if this only reproduces known socle budgets or trace identities. This does not supersede the leading marked configuration/forgetful-map questions.
 

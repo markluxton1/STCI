@@ -12,6 +12,13 @@ proofs:
       state: accepted
       basis: reconstructed
       at: "#review"
+  - name: paired endpoints for mixed residual multiplicities
+    at: "research/arguments/torus/paired_residual_endpoint_bound.md#the-residual-conductor-estimate"
+    using: [STCI-R-0020, STCI-R-0084]
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
 ---
 # Residual speciality and first-moment vanishing
 
@@ -71,6 +78,20 @@ If every multiplicity is at most two, the residual is the reduced union
 The proof states the configuration-sensitive orders and uniform degree
 consequences; this is a sufficient source criterion, not a converse.
 
+In characteristic zero, allow arbitrary mixed residual multiplicities
+and write \(d_i\) for the generic nilpotence index on each nonempty
+residual primary piece. The multiplicity bound \(d_i\le n_i-1\) permits
+using \(n_i-1\) in place of \(d_i\) throughout. Put
+\[
+ \alpha_i=\sum_{j\ne i}d_j(3+\mathbf1_{u_i=u_j}),\qquad
+ \beta_i=\sum_{j\ne i}d_j(3+\mathbf1_{v_i^2/u_i^3=v_j^2/u_j^3}).
+\]
+Then \(4(b-4)\ge\max_i\{\alpha_i+\beta_i+7(d_i-1)\}-1\)
+implies the residual-cohomology vanishing and forces symmetry of the
+original smallest-degree equation space. In particular it suffices that
+\(b\ge8\) and the spectral collision excess is at most three.
+See [the paired endpoint bound](../arguments/torus/paired_residual_endpoint_bound.md).
+
 [Proof and precise boundaries](../arguments/torus/chow_moment_residual_speciality.md).
 
 ## Limitations
@@ -101,3 +122,7 @@ check. The proof retains inherited low-degree and regular-initial inputs.
 The source-parity dimension consequence was independently reconstructed
 in the current contribution, including the one- and two-dimensional
 actual generator spaces and the use of the inherited source identity.
+Independent review of the mixed-multiplicity extension reconstructed
+the pure primary closures, the thick endpoint separators and the
+conormal filtration after its Cartier twists. The same reconstruction
+checked the nilpotence-index version and the uniform small-excess range.
