@@ -91,6 +91,8 @@ For the actual ramified determinant and its normalized divisors, see
 For the disjoint blowup model, weighted longitudinal cuts and the
 original endpoint frames, see the
 [separated longitudinal cut](arguments/torus/separated_longitudinal_cusp_cut.md).
+For first-order transport of the distinguished factor through the
+actual image, see the [spectral shear test](arguments/torus/factorable_frame_shear.md).
 For an equation-forcing range with mixed multiplicities, see the
 [paired residual endpoint bound](arguments/torus/paired_residual_endpoint_bound.md).
 The [paired conormal estimate](arguments/torus/paired_conormal_endpoint_separation.md)
