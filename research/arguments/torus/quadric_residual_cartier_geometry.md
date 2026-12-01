@@ -126,6 +126,13 @@ The theorem includes collisions and unequal multiplicities. Its ring
 calculation works in every characteristic, interpreting the weights
 in the field. Characteristic zero is retained for the UM1 question.
 
+The [genus and flat-limit calculation](spectral_carrier_genus_and_limits.md)
+develops this carrier independently: all pure representatives are ACM
+in \(\mathbf P^4\), while balance raises their arithmetic genus by
+exactly one and makes them \((2,2,m)\) complete intersections.
+A flat family crossing into balance acquires a length-one embedded
+point at the cusp; pure closure does not commute with that limit.
+
 ## Retaining both actual equations in the comparison
 
 Now start with an arbitrary actual proper CI \(Z=V(F_a,G_b)\) whose
@@ -164,6 +171,15 @@ data force the pure residual scheme \(D^\dagger\) to be effective
 Cartier at the cusp point. A locally free presentation of the pushed
 module is not assumed or required as the target; it would be a stronger
 method whose hypotheses would need their own proof.
+
+The [actual cusp-order calculation](finite_graph_cusp_trace.md)
+identifies the graph ring as \(A[s^2,s^3]\), distinct from its
+finite free enlargement \(A[s]\) over \(k[[s]]\). The target is
+descent of its multiplication traces to \(k[[s^2,s^3]]\).
+An actual power family with neither quartic as a generator proves
+this descent despite a nonflat graph module: its nonflat directions
+are nilpotent and do not contribute to the trace. An analogous
+mechanism for arbitrary global equations has not been established.
 
 Two direct attempts do not yet force this scalar condition:
 

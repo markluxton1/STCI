@@ -1,5 +1,15 @@
 # Spectral sheaf presentation and the cores of the endpoint ideals
 
+The [finite graph on the cusp carrier](finite_graph_cusp_trace.md)
+specializes the finite-modification comparison to an explicit order
+\(A[s^2,s^3]\subset A[s]\). Its nonflat power-family calculation
+proves trace descent through nilpotent directions, but supplies no
+general dualizing-frame cancellation. The parked source implication
+below remains open. The separate
+[spectral-representative geometry](spectral_carrier_genus_and_limits.md)
+retains the embedded point created when pure closure fails to commute
+with a flat approach to the balanced locus.
+
 **Scope.** Actual proper homogeneous CI \(Z=V(F_a,G_b)\) in characteristic zero with entire cycle \(\sum_i n_i[C_i]\), \(a\le b\), \(ab=4m\). This continues the [simultaneous-blowup liaison comparison](chow_endpoint_plane_filtrations.md#7-simultaneous-blowup-one-liaison-problem-for-both-endpoints). Retain homogeneous Chow factors \([w_i:u_i:v_i]\), spectral marks \([u_i:v_i]\), and both simultaneous symmetry actions. Local trivializations are used only for local ring and conductor statements. The independently reconstructed applications of the classical inputs are identified in the review scope below.
 
 ## 1. The relative Sylvester module and its spectral quotient

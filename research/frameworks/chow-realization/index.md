@@ -182,6 +182,16 @@ The actual two-equation scheme supplies a finite graph correspondence
 with the same weighted spectral cycle. Its first-order descent remains
 unproved; full descent to the original quartic is stronger and already
 fails for known actual balanced CIs.
+The [actual cusp graph](../../arguments/torus/finite_graph_cusp_trace.md)
+now distinguishes its nonflat order from the free normalization-base
+enlargement. Trace descent is proved directly for a power family with
+both degrees at least eight, using a quotient by a nilpotent ideal, without
+assuming cusp-flatness. This does not enlarge proved UM1 coverage.
+The parallel [carrier geometry](../../arguments/torus/spectral_carrier_genus_and_limits.md)
+shows that all pure spectral representatives are ACM in \(\mathbf P^4\),
+but balance raises their genus by one and gives a \((2,2,m)\) CI.
+Flat approach to that locus retains a length-one embedded point at the
+cusp, giving an explicit distinction between a pure image and a flat limit.
 
 The [spectral Hamiltonian source relation](../../arguments/torus/spectral_hamiltonian_source_compatibility.md)
 combines actual pencil membership with the Jacobian identity. It forces

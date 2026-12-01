@@ -366,6 +366,12 @@ full descent to the original carrier would impose additional conditions
 that actual CIs need not satisfy. Both global equations are retained in
 the finite graph comparison, but universal effective Cartier descent
 at the cusp is not proved.
+Its [geometric development](spectral_carrier_genus_and_limits.md)
+identifies a one-unit genus jump on the balanced locus and a single
+embedded cusp point in the flat limit of unbalanced representatives.
+All pure representatives remain ACM in their new \(\mathbf P^4\)
+embedding; their effective Cartier and complete-intersection structure,
+rather than ACMness alone, distinguish balance.
 
 The synthesis with the modulus, Hamiltonian, residue, normal-structure,
 carrier and interpolation accounts yields the recovery and restriction-rank
