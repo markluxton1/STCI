@@ -773,7 +773,46 @@ hypotheses. This explains
 the reduced CI on that support in addition to its vanishing. Completeness
 of a source orbit remains a separate geometric condition.
 
-**Next bounded geometric comparison.** Ask how the sign-conjugate
+**Lead source comparison across multiplicities.** Ask what
+compatibility the same two homogeneous equations force between the
+spectral graph and its quadric attachments as the Chow factors move.
+The [marked spectral cusp](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
+assigns a degree-zero class to every weighted spectrum. The ordinary
+actual norm for four times the divisor gives a trivialization on the
+normalization. Descent of that trivialization through the doubled cusp
+boundary, or an independent source-imposed torsion relation on the
+cuspidal class, would give \(h_1=0\) in characteristic zero. The
+[fixed cubic test](../../literature/cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
+constructs an effective divisor disjoint from the cusp after resolving
+contact at a double mark. Its geometric input is the ambient mate.
+
+For a general source, compare the [actual graph order](../../arguments/torus/marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
+with the [full attachments on its used quadrics](../../arguments/torus/quadric_higher_order_attachment.md#the-all-order-attachment-relation).
+On the unequal \((2,1,1)\) control the reduced quotient and nilpotent
+kernel have opposite nonzero longitudinal trace terms. The equal-weight
+power family explains which graph directions can be invisible to trace,
+while the unequal collision tests whether a proposed map retains their
+coupling. The [relative attachment control](../../arguments/torus/quadric_attachment_positions.md#the-ambient-source-imposes-the-positional-relation)
+allows arbitrary spectral positions with the same local attachment types,
+so compare the marked multiplication modulo the conductor with the
+canonical-ideal injections induced by the same global equations. First
+match the two projections on the same actual unequal collision and track
+the extension between the nilpotent kernel and the reduced quotient as
+the supports collide, before taking trace. Test any putative comparison
+against the relative arbitrary-spectrum control. Then ask what the
+comparison says on the [one-mark incidence](../../arguments/torus/full_translated_support_compatibility.md#one-spectral-mark-exposes-the-missing-existence-argument),
+where forcing descent would exclude an actual source altogether. A
+comparison morphism or a specific failure would explain how far that
+global extension couples the two constructions. The [intermediate
+carrier](../../arguments/torus/quadric_residual_cartier_geometry.md#retaining-both-actual-equations-in-the-comparison)
+works for arbitrary multiplicities and identifies effective Cartier
+descent with the same first moment. It requires a global source argument
+to obtain Cartierness. The cusp comparison is broader than the residual
+probe and can expose a new compatibility even in covered cases. It has
+no established general comparison map. Cusp-flatness, separate branch
+cancellation and a recalculation of the norm do not supply one.
+
+**Bounded diagnostic for the sign link.** Ask how the sign-conjugate
 link changes when its residual degree first exceeds the line-cut length.
 The \((6,8)\) profile with seven distinct supports, if realized on a remaining
 component, has five doubles and two simple supports. After the
@@ -810,36 +849,10 @@ excess cut. If the image can survive, use the common quotient
 \(S/(F,G,\tau F)\) to retain the actual mate when testing that
 surviving class. A surviving class alone supplies no nonzero moment.
 
-**Broader comparison across multiplicities.** The
-[marked spectral cusp](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
-assigns a degree-zero class to every weighted spectrum. The ordinary
-actual norm for four times the divisor gives a trivialization on the
-normalization. Descent of that trivialization through the doubled cusp
-boundary, or an independent source-imposed torsion relation on the
-cuspidal class, would give \(h_1=0\) in characteristic zero. The
-[fixed cubic test](../../literature/cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
-constructs an effective divisor disjoint from the cusp after resolving
-contact at a double mark. Its geometric input is the ambient mate.
-
-For a general source, compare the [actual graph order](../../arguments/torus/marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
-with the [full attachments on its used quadrics](../../arguments/torus/quadric_higher_order_attachment.md#the-all-order-attachment-relation).
-On the unequal \((2,1,1)\) control the reduced quotient and nilpotent
-kernel have opposite nonzero longitudinal trace terms. The equal-weight
-power family explains which graph directions can be invisible to trace,
-while the unequal collision tests whether a proposed map retains their
-coupling. The [relative attachment control](../../arguments/torus/quadric_attachment_positions.md#the-ambient-source-imposes-the-positional-relation)
-allows arbitrary spectral positions with the same local attachment types,
-so compare the marked multiplication modulo the conductor with the
-canonical-ideal injections induced by the same global equations. A
-comparison morphism or a specific failure would explain how far that
-global extension couples the two constructions. The [intermediate
-carrier](../../arguments/torus/quadric_residual_cartier_geometry.md#retaining-both-actual-equations-in-the-comparison)
-works for arbitrary multiplicities and identifies effective Cartier
-descent with the same first moment. It requires a global source argument
-to obtain Cartierness. The cusp comparison is broader than the residual
-probe and can expose a new compatibility even in covered cases. It has
-no established general comparison map. Cusp-flatness, separate branch
-cancellation and a recalculation of the norm do not supply one.
+This is a test of how a proof fails when its numerical equality is lost.
+Even a vanishing theorem for this profile would leave the central
+higher-multiplicity source problem. Use the case when a wider mechanism
+predicts something about its marked classes.
 
 **Higher nilpotence and the source of the cofactor defect.** The
 [whole-cycle cofactor comparison](../../results/whole_cycle_cofactor_and_spectral_comparison.md#what-the-whole-cycle-mate-condition-supplies)

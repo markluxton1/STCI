@@ -754,9 +754,11 @@ with opposite nonzero kernel and quotient traces tests whether a
 proposed relation retains the extension between pieces.
 
 The [current research choice](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-compares an exact moving conormal incidence in the simple/double range
-with a relation between the cusp conductor and actual quadric
-attachments in all multiplicities. Full intrinsic degenerations
+starts with a possible relation between the cusp conductor and actual
+quadric attachments over moving Chow configurations, in all
+multiplicities. The simple/double conormal and sign-link comparisons
+provide bounded tests of what a more general relation would retain.
+Full intrinsic degenerations
 retain different objects again. The quartic proof gives a situation
 where an actual limit stays in the proper CI locus. The non-ACM
 pure-hull controls give one where even fixing the pure curve and
