@@ -92,6 +92,9 @@ companions in all degrees in characteristic zero, plus explicit conductor
 bounds for several doubles. The [paired endpoint extension](paired_residual_endpoint_bound.md)
 handles mixed residual multiplicities, including spectral collision
 excess at most three when \(b\ge8\), by forcing an original eigen-equation.
+The [paired conormal refinement](paired_conormal_endpoint_separation.md)
+gives the uniform sufficient condition \(4b\ge7e+8\) for spectral
+collision excess at most \(e\), including \(e=4\) when \(b\ge9\).
 The [sign-symmetry theorem](chow_acm_parity_vanishing.md)
 proves vanishing for every sign-invariant ACM translated arrangement,
 regardless of Hilbert numerator. Both invariant pure hulls of a hypothetical

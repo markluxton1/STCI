@@ -149,6 +149,11 @@ back to the [ramified-slice norm](spectral_cusp_pencil_descent.md).
 The determinant of the two-section contraction measures attachment
 contact instead.
 
+The [separated longitudinal cut](separated_longitudinal_cusp_cut.md)
+constructs \(D\) directly on each endpoint of the strict blowup model.
+Its comparison with the original endpoint Cartier ideals identifies
+the frame needed for the weighted norm.
+
 Independent review reconstructed the gluing argument, the invariant
 scalar criterion and the transverse algebra of the example.
 An exact elimination in Singular also reproduced the contact polynomial.

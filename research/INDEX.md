@@ -93,6 +93,8 @@ original endpoint frames, see the
 [separated longitudinal cut](arguments/torus/separated_longitudinal_cusp_cut.md).
 For an equation-forcing range with mixed multiplicities, see the
 [paired residual endpoint bound](arguments/torus/paired_residual_endpoint_bound.md).
+The [paired conormal estimate](arguments/torus/paired_conormal_endpoint_separation.md)
+strengthens its uniform bound and gives weighted separators for mixed residual marks.
 For source variation at fixed Chow cycle, see the
 [strict graph gap](arguments/torus/strict_cusp_graph_gap.md).
 For the varying quadric restrictions, start at the

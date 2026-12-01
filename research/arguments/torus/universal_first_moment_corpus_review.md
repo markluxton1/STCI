@@ -664,6 +664,17 @@ balanced pair. The [residual separator](paired_residual_endpoint_bound.md)
 uses the two actual thick attachments to force an eigen-equation
 when its conormal degree bound holds. That gives zero mixed jet in
 this range from the original ideal.
+The [separated longitudinal cut](separated_longitudinal_cusp_cut.md)
+constructs the actual disjoint-branch model by ordinary blowups
+and pushes both strict endpoint cuts to the weighted spectral divisor.
+Their relation compares that divisor with itself. The two original
+endpoint Cartier ideals recover the weighted period upon keeping the
+frames of the factorable pencil; an unmarked first-order pencil shift
+preserves the ideals and changes the framed norm. The
+[paired conormal argument](paired_conormal_endpoint_separation.md)
+uses a different feature of the same attachments, the complementary
+directions of the shared cubic, to improve the actual eigen-equation
+range.
 
 The December 1 review considered seven proof and comparison notes from
 six independent perspectives. Correctness reconstructed the full limit,

@@ -7,6 +7,8 @@ orders at the two endpoints bound the residual speciality, and in
 the range below they force an eigen-equation in the original
 homogeneous ideal. This makes the mixed ramified norm coefficient
 vanish in that range.
+The [paired conormal refinement](paired_conormal_endpoint_separation.md)
+uses the two endpoint frames to improve the uniform bound below.
 
 ## The two endpoint costs
 

@@ -17,6 +17,10 @@ component of the actual spectral-image closure with nonzero generic
 moment has \(\delta\ge4\), hence ambient collision codimension at least
 four. This uses the same refinement from the actual Chow partition to
 the spectral partition and closedness of the deeper collision locus.
+The [paired conormal refinement](paired_conormal_endpoint_separation.md)
+gives vanishing for \(\delta\le e\) whenever \(4b\ge7e+8\).
+For \(b\ge9\) this takes the lower bound on possible nonzero-moment
+components to ambient collision codimension five.
 
 ## 2. Even the reduced spectral image need not be a hypersurface
 

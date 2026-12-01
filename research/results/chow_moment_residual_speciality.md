@@ -19,6 +19,13 @@ proofs:
       state: accepted
       basis: reconstructed
       at: "#review"
+  - name: paired conormal separation of residual pieces
+    at: "research/arguments/torus/paired_conormal_endpoint_separation.md#the-uniform-estimate"
+    using: [STCI-R-0020, STCI-R-0084]
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
 ---
 # Residual speciality and first-moment vanishing
 
@@ -92,6 +99,16 @@ original smallest-degree equation space. In particular it suffices that
 \(b\ge8\) and the spectral collision excess is at most three.
 See [the paired endpoint bound](../arguments/torus/paired_residual_endpoint_bound.md).
 
+The [paired conormal separation](../arguments/torus/paired_conormal_endpoint_separation.md)
+also gives a uniform sufficient condition using \(d=\sum_i d_i\):
+\(4(b-4)\ge7(d-1)-1\) for nonempty residual. It absorbs the
+extra cost of opposite partners by using the two conormal directions
+of their shared cubic. For spectral collision excess at most \(e\),
+it suffices that \(4b\ge7e+8\), in particular \(b\ge9\) for \(e=4\).
+The same proof gives a stage-dependent bound for matching cubic
+groups, and weighted separators lower the bound further on the
+stated noncollinear mixed-multiplicity loci.
+
 [Proof and precise boundaries](../arguments/torus/chow_moment_residual_speciality.md).
 
 ## Limitations
@@ -126,3 +143,7 @@ Independent review of the mixed-multiplicity extension reconstructed
 the pure primary closures, the thick endpoint separators and the
 conormal filtration after its Cartier twists. The same reconstruction
 checked the nilpotence-index version and the uniform small-excess range.
+Separate independent reviews reconstructed the complementary conormal
+frames, the twisted monomial maps into the actual kernel layers, and
+the reduced remainder argument. The weighted polynomial separators
+and the two mixed-multiplicity applications were checked separately.

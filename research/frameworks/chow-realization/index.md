@@ -217,6 +217,12 @@ ideal and can have a nonzero period for a balanced Chow cycle.
 The [residual endpoint bound](../../arguments/torus/paired_residual_endpoint_bound.md)
 uses both endpoint attachments to force an original eigen-equation
 for specified mixed multiplicities, and hence zero mixed norm jet.
+The [separated longitudinal cut](../../arguments/torus/separated_longitudinal_cusp_cut.md)
+gives the weighted spectral divisor on either strict endpoint cut.
+The original endpoint ideals together with the pencil frames give
+the weighted norm. The [paired conormal refinement](../../arguments/torus/paired_conormal_endpoint_separation.md)
+uses the complementary conormal directions at the two ends to improve
+the uniform eigen-equation bound.
 
 The [residual Cartier model](../../arguments/torus/quadric_residual_cartier_geometry.md)
 keeps just the first cusp gap and admits a finite graph from every actual
@@ -338,7 +344,7 @@ boundary](../../arguments/torus/universal_first_moment_proof_boundary.md)
 and the [cross-framework
 comparison](../../arguments/torus/universal_first_moment_corpus_review.md).
 
-The [spectral forgetful collision-strata account](../../arguments/torus/spectral_forgetful_collision_strata.md) applies residual speciality to the spectral partition. For \(b\ge6\), a component with nonzero generic moment has collision excess at least three. For \(b\ge8\), the paired endpoint bound raises this to four. The reduced \((6,6)\) spectral image has dimension at most six before scaling, so a universal hypersurface model is not justified. Whole support-block deletion and its algebraic collision compatibility retain the actual multiplicities. See the [conversation record](../../investigations/spectral-forgetful-chat/README.md).
+The [spectral forgetful collision-strata account](../../arguments/torus/spectral_forgetful_collision_strata.md) applies residual speciality to the spectral partition. A component with nonzero generic moment has collision excess at least three for \(b\ge6\), at least four for \(b\ge8\), and at least five for \(b\ge9\). The reduced \((6,6)\) spectral image has dimension at most six before scaling, so a universal hypersurface model is not justified. Whole support-block deletion and its algebraic collision compatibility retain the actual multiplicities. See the [conversation record](../../investigations/spectral-forgetful-chat/README.md).
 
 The [quartet spectral and directional filtration account](../../arguments/torus/chow_spectral_directional_filtration.md) connects the finite multiplication algebra and symplectic pairing with the middle exceptional curve of the \(A_3\) quotient. It records why the CI Hilbert function alone does not force vanishing, why an actual torus limit can lose base flatness, and how simultaneous directional powers constrain the central binary ideal for sole support. Its follow-up identifies the outer nilpotent-layer bundles and a zero-moment multiplication-defect control. Further filtration work is parked pending a meaningful link to the moment.
 
