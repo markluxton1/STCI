@@ -544,9 +544,9 @@ The sole current research objective is the universal first-moment conjecture, \(
 
 ### The current Chow question
 
-**Comparison with exact source incidence.** Consider the image of the
-actual homogeneous CI source under the full Chow map, allowing the cycle
-to move. Let \(\mathcal U_{a,b}\) be the proper CI-ideal source,
+**Test the first coefficient on exact source incidence.** Start
+with actual homogeneous CI sources. The question is whether the first
+coefficient vanishes on their entire translated-cycle incidence. Let \(\mathcal U_{a,b}\) be the proper CI-ideal source,
 \(\chi_{a,b}\) its Chow map, and \(\mathcal C_m^{\rm tr}\) the
 entire translated-cycle locus. The controlling space is
 \[
@@ -565,24 +565,19 @@ Use the existing [actual \((8,8)\) family](../../arguments/torus/actual_ci_chow_
 \(I_\tau=(P^2+\tau H Q,Q^2)\) as an initial probe, not as an assumed
 normal form for arbitrary sources. Its full Chow differential changes
 between \(\tau=0\) and \(\tau\ne0\), but the known distinguishing
-direction leaves \(\mathcal T_{8,8}\). Determine whether that embedded
-dependence persists for the actual reduced translated incidence:
-which motions and splittings of its repeated Chow factors lift to
-global source deformations there? Compare the first nonzero cycle-image
-data of the source germs at these two types of point, using tangent or
-normal cones and actual arcs where needed. Ordinary linearized equations
-alone do not certify integrability. The first moment is already critical
-to first order at these sources, so repeating its differential adds nothing.
+direction leaves \(\mathcal T_{8,8}\). The family can test a proposed
+source relation when it distinguishes how \(h_1\) could vary in the
+exact incidence from the variation allowed by unrestricted CI tangents.
+The first moment is already critical to first order at these sources.
+Any local conclusion needs integrable directions, and vanishing of a
+leading term leaves higher orders and other components open.
 
-The expected gain is an actual restriction or description of the local
-realization image, independently of whether it proves moment vanishing.
-Then assess the restriction of \(h_1\); do not impose its vanishing in
-the definition of the deformation problem. A vanishing leading term
-would leave higher orders and other components open. Stop if the probe
-only recovers unrestricted source tangents, the known residue quadratic,
-or a smoothing assumption. No universal classification or deformation
-to this particular family is required. This is a recommendation from
-the review; the new deformation calculation has not been undertaken.
+The expected gain is a constraint on the first coefficient derived from
+the same actual equations. Use a fixed-spectrum comparison to test
+whether the proposed mechanism retains source data and actual weights.
+The moment is already fixed on such a fiber. Continue a deformation
+calculation only when it can test a source constraint on the moment
+itself.
 
 The [fixed-carrier Cartier/Hodge criteria](../../arguments/carriers/fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices)
 remain substantive global resources. A relative conductor-character
@@ -709,11 +704,11 @@ independently constructed depressed divisor with proportional actual root
 lengths would suffice, without requiring a full classification or uniform
 module flatness. Neither probe enlarges unconditional UM1 coverage.
 
-**Current question.** What does the morphism from actual proper CI ideals
-with entire translated cycles to paired Chow configurations force at the
-generic point of a realization component? Seek a geometric relation from
-the same two global equations that forces the homogeneous first coefficient
-\(h_1\) to vanish on a class defined by source geometry. A generic
+**Current question.** Why does an actual proper CI with entire translated
+cycle have zero first moment? Seek a geometric relation from the same two
+global equations that forces \(h_1=0\) on a class defined by source geometry.
+The relevant image is its first coefficient. Determining which balanced
+spectra have CI lifts is a separate question. A generic
 vanishing extends over its component by the closed Chow-coefficient
 condition. The passage to other components needs its own justification,
 including components with generically repeated support.

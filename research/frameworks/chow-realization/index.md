@@ -96,7 +96,12 @@ geometry](../spectral-roots/index.md).
 
 The [homogeneous-coordinate conversation coverage map](../../arguments/torus/chow_homogeneous_endpoint_conversation_coverage.md) records the full development through the [crossed endpoint filtrations and simultaneous liaison](../../arguments/torus/chow_endpoint_plane_filtrations.md) and [spectral Sylvester module and cores](../../arguments/torus/chow_endpoint_spectral_module_and_cores.md). These give useful source-reconstruction tools: the actual module (not the Chow determinant alone) retains embedded data; the two endpoint families jointly recover the degree-\(a\) generator space precisely when the stated liaison cohomology vanishes, equivalently when the two core conditions leave no additional sections. The universal spectral corner conductor and global adjunction comparison alone do not force \(h_1=0\). **Conductor-based investigation is parked** following the research lead's decision; retain it for specific future realization questions rather than as a parallel proof program. Independent correctness review reconstructed these source-recovery and core applications at the scope recorded by their proof owners.
 
-## Constructing and recognizing realizations
+## Fiber geometry and recognition tools
+
+The results below describe which data the source and cycle maps retain.
+They can be used to test a proposed source argument. For UM1 the target is
+the first coefficient of an actual CI, and that coefficient is fixed on
+every spectral fiber.
 
 The [full-Chow fiber classification](../../arguments/torus/full_chow_scheme_fibers.md)
 describes every embedded scheme over a fixed cycle by its generic primary

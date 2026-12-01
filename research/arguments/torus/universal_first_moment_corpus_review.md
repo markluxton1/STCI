@@ -551,9 +551,12 @@ quotients. The [spectral fiber](spectral_chow_fibers.md) is a scheme
 fiber of the symmetric-power projection. Its nilpotents can occur with
 distinct full Chow factors. The
 [central length and socle criterion](chow_fiber_ci_recognition.md)
-recognizes a specified pure lift as a homogeneous CI. It leaves open
-which actual realization components impose \(h_1=0\). A comparison
-confined to a fiber of the spectral polynomial already fixes \(h_1\).
+recognizes a specified pure lift as a homogeneous CI. It can identify
+actual sources for testing a proposed mechanism, but the criterion gives
+no additional constraint on their moment. The spectral polynomial already
+fixes \(h_1\), so comparisons within a fixed spectral fiber only test what
+source data the proposed mechanism retains. The necessary question starts
+with an actual CI and asks what forces \(h_1=0\).
 
 The [finite correspondence to the intermediate carrier](quadric_residual_cartier_geometry.md#retaining-both-actual-equations-in-the-comparison)
 adds an actual-source model to the all-cases cusp formulation. The
