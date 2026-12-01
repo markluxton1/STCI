@@ -101,6 +101,29 @@ The remaining construction problem is to obtain a section or trivialization
 from both equations after the fixed carrier is lost. A choice that starts
 with the already centered spectral polynomial only recovers the same period.
 
+### A conic and a secant give the mixed profile a tangent test
+
+In the seven-support \((6,8)\) profile, let \(W\) be the five doubled
+spectral marks counted once and \(U\) the two simple marks. The actual
+once-link singles out the doubled block, and the full spectral divisor
+is \(2W+U\). Write \(H_E\) for the line class on the marked spectral
+cubic. There is a unique conic cutting \(W+A\) and a unique line
+cutting \(U+B\), for smooth points \(A,B\). Indeed multiplying the
+monic polynomials for the marks in \(W\) and \(U\) by one linear
+factor gives the required missing coefficient in degrees six and
+three. Its residual roots are respectively \(q(A)=-\sum_W q_i\)
+and \(q(B)=-\sum_U q_i\). This uses the prescribed contact orders
+if spectral marks coincide.
+
+The divisor condition \(2W+U\sim4H_E\) is equivalent to
+\(2A+B\sim H_E\). Thus the **third intersection of the tangent at
+\(A\) must be \(B\)**, including flex contact if \(A=B\).
+This is an explicit geometric target for a comparison between the
+actual doubled block and its simple complement. Interpolation from
+their marks always constructs \(A,B\). A source argument must force
+the tangent incidence, for example by inducing the relevant section
+from an ambient equation or a divided cofactor.
+
 ## Transferable argument 2: relative Koszul classes
 
 Take a general plane avoiding the two endpoints and meeting the four base lines of the quadric pencil in four transverse base points with no three collinear. Resolve the restricted conic pencil by blowing up those points: \(p:X\to \mathbf P^1_T\), and set \(B_X=p^*(2\infty)\). The finite plane section \(W\) of the actual CI avoids the base points and \(B_X\). Its pullback Koszul resolution is exact on \(B_X\), giving a relative perfect-complex class in \(K_0(X,B_X)\). Choose a degree-matched reference \(W_0\) supported over \(0\) and avoiding the base points (e.g. a general degree-\(a\) plane form intersecting \(x^b\), with the general plane and form chosen accordingly). Both resolutions use the same line bundles. Thus their absolute classes agree.

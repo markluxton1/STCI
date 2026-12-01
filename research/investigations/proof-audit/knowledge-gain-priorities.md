@@ -773,11 +773,15 @@ hypotheses. This explains
 the reduced CI on that support in addition to its vanishing. Completeness
 of a source orbit remains a separate geometric condition.
 
-**Lead source comparison across multiplicities.** Ask what
-compatibility the same two homogeneous equations force between the
-spectral graph and its quadric attachments as the Chow factors move.
-The [marked spectral cusp](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
-assigns a degree-zero class to every weighted spectrum. The ordinary
+**Lead source comparison on the cuspidal cubic.** Ask how the same
+two homogeneous equations force their weighted spectral divisor \(D\)
+to belong to \(|mO|\) on the [marked spectral cubic](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class).
+This is a plane-section condition after flex padding, with contact
+orders at repeated marks. The [two-block tangent test](../../literature/cuspidal_periods_relative_classes.md#a-conic-and-a-secant-give-the-mixed-profile-a-tangent-test)
+gives a concrete incidence where the actual once-link singles out the
+doubled block. To seek a uniform construction, compare what the same
+equations force on the spectral graph and its quadric attachments as
+the Chow factors move. The ordinary
 actual norm for four times the divisor gives a trivialization on the
 normalization. Descent of that trivialization through the doubled cusp
 boundary, or an independent source-imposed torsion relation on the
