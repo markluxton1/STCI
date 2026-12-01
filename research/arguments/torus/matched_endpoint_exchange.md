@@ -58,6 +58,10 @@ cases. The thick-cut comparison now gives the formula.
 Only the original pair needs the ordered translate hypothesis
 for this argument.
 
+At thickness one the [middle-coordinate reflection criterion](framed_cusp_middle_reflection.md)
+allows an arbitrary binary linear action even when it changes
+\(xy\). It gives a separate sufficient condition fixing both ends.
+
 For \(z\leftrightarrow w\) with \(x,y\) unchanged, \(\alpha=\beta=1\)
 and \(\det M/\det N=-1\). This proves the claimed vanishing,
 including \(M_1\) at thickness one, without requiring either

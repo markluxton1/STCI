@@ -104,6 +104,8 @@ from nodal multiplication to cusp addition, see
 [spectral pole and addition](arguments/torus/spectral_cusp_pole_and_addition.md).
 For torsion through coalescence, including the comparison with both
 marks moving, see [framed norm torsion](arguments/torus/framed_norm_torsion_coalescence.md).
+For framed cusp vanishing with both physical endpoints fixed, see
+the [middle-coordinate reflection](arguments/torus/framed_cusp_middle_reflection.md).
 For an equation-forcing range with mixed multiplicities, see the
 [paired residual endpoint bound](arguments/torus/paired_residual_endpoint_bound.md).
 The [paired conormal estimate](arguments/torus/paired_conormal_endpoint_separation.md)

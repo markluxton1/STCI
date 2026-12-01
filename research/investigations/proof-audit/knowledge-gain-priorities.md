@@ -813,6 +813,11 @@ trivial diagonal stabilizers of both cuts. Compatible binary ideals
 suffice to glue a proper pair. The remaining UM1 question is what an
 actual lift with the entire ordered support forces on the common
 residue of cuts without a sign-changing identification.
+The [middle-coordinate reflection](../../arguments/torus/framed_cusp_middle_reflection.md)
+supplies such an identification even with both endpoints fixed:
+it acts on the mixed normal-row residue before its spectral
+interpretation. The example has unequal normal-row ranks at the
+two ends and lies outside the residual estimate.
 The [intrinsic eigen-cut comparison](../../arguments/torus/intrinsic_eigen_cut_precision.md)
 raises the determined order to \(3\ell-1\) in that sector. The explicit
 monic norm there suggests looking for a common norm presentation in

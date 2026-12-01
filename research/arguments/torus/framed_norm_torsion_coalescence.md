@@ -115,3 +115,6 @@ meet the cusp is still the source-dependent step. In the exact
 this means that the determinant of the two first normal rows
 belongs to the binary ideal of the same equations. The finite
 correspondence gives a geometric form of that condition.
+The [middle-coordinate reflection](framed_cusp_middle_reflection.md)
+forces the degree-two torsion relation on the cusp for actual
+examples beyond the residual bound while fixing both endpoints.

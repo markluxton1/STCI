@@ -229,6 +229,9 @@ force descent under a nontrivial scaling symmetry of one cut.
 The [joint endpoint exchange](../../arguments/torus/matched_endpoint_exchange.md)
 forces vanishing through the preserved thickness even when neither
 individual plane cut has scaling symmetry.
+The [middle-coordinate reflection](../../arguments/torus/framed_cusp_middle_reflection.md)
+fixes both endpoints and forces vanishing from the same residue
+without assuming the action preserves \(xy\).
 For [intrinsic eigen-equations](../../arguments/torus/intrinsic_eigen_cut_precision.md),
 thickness \(\ell\) determines \(3\ell-1\) moments.
 The [single-factor shear](../../arguments/torus/factorable_frame_shear.md)

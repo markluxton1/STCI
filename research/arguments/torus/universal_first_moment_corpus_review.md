@@ -698,6 +698,10 @@ without a residual degree bound. The [joint endpoint exchange](matched_endpoint_
 forces all \(\ell\) moments through the opposite-end residue sign.
 There are actual high-residual examples with this joint exchange and
 trivial diagonal stabilizers on both plane cuts.
+The [middle-coordinate reflection](framed_cusp_middle_reflection.md)
+acts on the residue of the first normal rows and fixes the two
+endpoints. The example has different normal-row ranks at the
+two cuts and has no block-monomial symmetry.
 Compatible cuts on a common proper pair can have a nonzero mixed
 residue at every thickness if the entire translated-support hypothesis
 is dropped.

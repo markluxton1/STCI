@@ -92,6 +92,9 @@ It also applies to a transformed pair with the same cut whose ordered
 support changes. In particular the [joint endpoint exchange](matched_endpoint_exchange.md)
 forces all \(\ell\) determined moments to vanish even if neither
 individual cut has a diagonal symmetry.
+At thickness one the [middle-coordinate reflection](framed_cusp_middle_reflection.md)
+acts on the mixed residue even when it changes the quadric \(xy\).
+It can force vanishing with both endpoints fixed.
 With [intrinsic eigen-equations](intrinsic_eigen_cut_precision.md)
 the same thickness determines \(3\ell-1\) moments, and actual
 examples with a fixed cut give different moments in order \(3\ell\).

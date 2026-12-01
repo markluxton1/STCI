@@ -106,6 +106,11 @@ The [joint endpoint exchange](matched_endpoint_exchange.md) gives
 vanishing through thickness \(\ell\) when exchanging \(z,w\) fixes the
 embedded cut by \((zw)^\ell\). It applies to actual examples beyond the
 residual bound with trivial diagonal stabilizers on both plane cuts.
+An [arbitrary middle-coordinate action](framed_cusp_middle_reflection.md)
+with diagonal longitudinal action suffices at thickness one if
+it preserves the embedded cut and acts on the binary residue by
+a determinant ratio different from one. The reflection example
+has no endpoint exchange and no block-monomial stabilizer.
 The [sign-symmetry theorem](chow_acm_parity_vanishing.md)
 proves vanishing for every sign-invariant ACM translated arrangement,
 regardless of Hilbert numerator. Both invariant pure hulls of a hypothetical
