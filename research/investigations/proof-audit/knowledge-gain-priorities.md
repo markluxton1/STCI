@@ -801,6 +801,15 @@ The comparison can use this explicit once-residual ideal, while
 retaining the possible failure of \(\overline{\tau F}\) to generate
 the nilradical at closed points.
 
+The [equivariant residual comparison](../../arguments/torus/marked_pairing_rao_socle.md#the-two-marked-slots-on-an-excess-two-residual)
+now makes the first test precise. Use the two plane cuts to ask
+whether every even degree-two socle class of \(Q_R\) dies in its
+head for actual auxiliary residuals. The ambient lifts of both
+plane multiples vanish on \(L\), while the ratio can have an
+excess cut. If the image can survive, use the common quotient
+\(S/(F,G,\tau F)\) to retain the actual mate when testing that
+surviving class. A surviving class alone supplies no nonzero moment.
+
 **Broader comparison across multiplicities.** The
 [marked spectral cusp](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
 assigns a degree-zero class to every weighted spectrum. The ordinary

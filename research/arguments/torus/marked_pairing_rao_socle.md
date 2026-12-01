@@ -362,6 +362,51 @@ the marked pairing vanishes. In type \((6,8)\) with seven distinct
 supports, \(e=2\). The projection comparison and the colon
 identification were independently reconstructed.
 
+### The two marked slots on an excess-two residual
+
+In the seven-support \((6,8)\) profile, let \(W\) be the reduced
+union of the five doubled curves and put \(K=(F,\tau F)\).
+The original once-residual is \(W\), so \(J:\tau F=I_W\).
+In the auxiliary CI, \(G\) is zero at the simple generic points of
+\(Y\) and a unit at the generic points of \(R\). Purity gives
+\(K:G=I_R\). Adding the other equation to each CI gives the same
+graded quotient \(S/(F,G,\tau F)\). The two multiplication sequences
+identify its vertex torsion with \(Q_W(-6)\) and \(Q_R(-8)\),
+respectively. This links \(Q_R\) and \(Q_W\) through both original
+equations and the conjugate. The triple ideal need not be
+\(\tau\)-stable, so this identification supplies no sign comparison.
+
+For the sign comparison use the auxiliary link between \(Y\) and
+\(R\). The involution swaps \(F,\tau F\), so equivariant adjunction
+gives \(\omega_{V(K)}\simeq\mathcal O_{V(K)}(8)\otimes\mathrm{sgn}\).
+The ambient determinant is \(+1\). The equivariant Rao duality is
+therefore \((Q_R)_d\simeq (Q_Y)_{8-d}^{\vee}\otimes\mathrm{sgn}\).
+Graded duality exchanges the socle and head and dualizes their
+natural map. The odd socle-to-head tests on \(Y\) in degrees \(4,6\)
+become the even tests on \(R\) in degrees \(4,2\), respectively.
+Vanishing of either whole even image suffices by the
+[head–socle criterion](higher_nilpotent_marked_pairing.md#4-marked-criteria-and-the-square-zero-strengthening).
+
+Here a socle representative \(h\) in degree \(d=2\) or \(4\) still
+satisfies \(h=A_0+(w'/z')A_1\) as rational sections, with \(A_i\)
+ambient forms. In fact an ambient lift of \(z'h\) vanishes on
+\(R\cap L\) of length six, so its degree \(d+1<6\) forces it to
+vanish on \(L\). The same holds for the lift of \(w'h\).
+The remaining question is what regularity and these two ambient
+lifts force on the class of \(h\) at the two units of excess
+intersection length. Off \(L\) a nonempty general projection fiber
+has length at most two. Its even coordinate algebra consists of
+constants. If there are two distinct points, they are exchanged
+by \(\tau\). A double point at the unique fixed point of the affine
+plane has its square-zero direction in the odd part. Consequently,
+on the horizontal generic part, an even section divided by a power
+of a longitudinal linear form reads as a rational function of the
+base parameter. The degree-two even image is the smaller sufficient
+test. It remains to compare extension across the line and any
+components in special planes with extension by ambient quadrics.
+The equivariant and common-quotient comparisons were independently
+checked.
+
 ### The square-zero range \(b\ge2a-2\)
 
 Suppose the multiplicities are at most two and \(F,\tau F\) are
