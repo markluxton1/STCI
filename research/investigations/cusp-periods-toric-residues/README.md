@@ -1,0 +1,74 @@
+# Literature transfer: cuspidal periods, boundary classes, and global residues
+
+**Status (2026-12-01):** provisional record of the November 30–December 1 conversation; not an accepted Result. The mathematical objective is UM1, the necessary implication from a proper actual homogeneous CI with entire translated-quartic cycle to vanishing first spectral moment in characteristic zero. No new unconditional UM1 coverage. Independent six-perspective review, canonical propagation, and repository checks remain pending.
+
+## Existing mathematics and what the conversation corrected
+
+Use the homogeneous Chow spectrum
+\[
+ H(A,B)=\prod_i(v_iA-u_iB)^{n_i},\quad
+ m=\sum_i n_i,\quad q_i=u_i/v_i,\quad M_1=\sum_i n_i q_i,
+ \quad A=xy,\ B=zw.
+\]
+Here ambient coordinates are \([z:x:y:w]\), all marks are interior, and \(q_i\) is the finite spectral chart. Vanishing means \(h_1=0\) for the homogeneous coefficient, not arbitrary translation of the origin. See [spectral boundary modulus](../../arguments/torus/spectral_boundary_modulus.md), [marked Chow endpoint incidence](../../arguments/torus/marked_chow_endpoint_incidence.md), and [plane pencil equation bundles](../../arguments/torus/plane_pencil_equation_bundles.md).
+
+Rosenlicht's generalized Jacobian and Serre's *Algebraic Groups and Class Fields*, Ch. V, give the classical identification
+\[
+ J(\mathbf P^1,2\infty)\simeq \operatorname{Pic}^0(E)\simeq \mathbb G_a,
+\]
+where \(E\) is the rational curve obtained by pinching the doubled point at infinity. The ordinary cuspidal plane cubic is a model: \(P(q)=[q:1:q^3]\) on \(Y^2Z=X^3\), identity \(O=P(0)\), cusp at infinity. Its completed cusp ring is \(R=k[[t^2,t^3]]\), normalization \(N=k[[t]]\), \(t=1/q\). The local quotient \(N^\times/R^\times\) is the additive group via the normalized first coefficient (choice of sign for Abel–Jacobi). For \(D=\sum_i n_iP(q_i)\), the function representing \(D-mO\) on the normalization is
+\[
+ \prod_i(1-q_it)^{n_i}=1-M_1t+O(t^2).
+\]
+Its descent, the triviality of the degree-zero divisor class on \(E\), and the vanishing of the first moment are equivalent. This includes collisions. The underlying degree-zero line bundle on \(\mathbf P^1\) is always trivial; its framing at \(2\infty\) is not. In characteristic zero the additive group has no nonzero torsion; in characteristic \(p\) it is killed by \(p\); this is a compatibility observation, not a characteristic-transfer theorem.
+
+The user pointed out that the modulus formulation was already on main. BM4–BM6 of the boundary-modulus account already produce an ordinary product of carrier norms for **every** actual pair, with normalized product \(H(T,1)^4/T^{4m}\) and first boundary coefficient \(-4M_1\) (using monic finite-chart normalization). The unresolved step is aggregate first-jet cancellation, not existence of a norm. Ordinary rational equivalence forgets exactly this information. The marked endpoint incidence account also already identifies a cuspidal spectral line on a carrier stratum, and a larger quartic linear system factoring through the pinch; the latter image need not itself be an ordinary cuspidal cubic.
+
+## Endpoint cusps versus spectral cusp
+
+Projection of the fixed quartic \([S^4:S^3T:ST^3:T^4]\) from \(p_\infty\), after removal of the common factor, yields \([S^3:S^2T:T^3]\) on \(Y^3=X^2Z\). The same holds after exchanging endpoints and for diagonal translates. In endpoint coordinates \(w=1,\ s=z/x\), a component has \((z,x,y)=(\alpha_i s^4,\alpha_i s^3,q_i s)\), \(\alpha_i,q_i\ne0\). Projection from \(p_\infty\) gives \([z:x:y]=[\alpha_i s^3:\alpha_i s^2:q_i]\), whose cusp has ring \(k[[s^2,s^3]]\). Here \(s\) is longitudinal, not the inverse spectral variable \(t=1/q\). Do not identify the two curves or parameters without a comparison map.
+
+The graph construction in [the separate draft PR #190](https://github.com/markluxton1/STCI/pull/190) uses the longitudinal cusp ring and multiplication \(T\) by \(y\), with generic trace \(sM_1\). Its determinant \(\det(1-T)=\prod_i(1-sq_i)^{n_i}\) defines the same scalar first-order gluing defect. The graph module need not be free; the draft also gives fixed-Chow controls, stable trace and endpoint limitations. A clutching line on an auxiliary cusp can encode that coefficient even for a nonfree module, but this does not identify it with an ambient restriction forced trivial by the original CI. Freeness, stable periodicity and local duality cannot be silently assumed to imply the desired vanishing.
+
+## Transferable argument 1: periods from effective divisor classes
+
+Colombo–van Geemen–Looijenga, [*Del Pezzo Moduli via Root Systems*](https://arxiv.org/abs/math/0702442), §3 (including Theorem 3.1), uses restriction of marked divisor classes orthogonal to the anticanonical cuspidal curve. The additive period is explicit: for distinct smooth points in coordinates \([1:q:q^3]\),
+\[
+ \det(1,q_i,q_i^3)_{i=1}^3
+  =\prod_{i<j}(q_j-q_i)(q_1+q_2+q_3).
+\]
+Collinearity is balance; six points on a conic are balanced, and more generally a length \(3d\) effective Cartier divisor on the smooth locus is in \(|O_E(d)|\) precisely when its moment vanishes, with the chosen flex origin. This follows from \(O_E(1)\simeq O_E(3O)\) and surjectivity of restriction of plane forms. Multiplicities use Cartier divisors rather than repeated evaluation columns.
+
+Sakai, [*Rational Surfaces Associated with Affine Root Systems and Geometry of the Painlevé Equations*](https://repository.kulib.kyoto-u.ac.jp/handle/2433/181435), gives a model for the mechanism: effective divisors disjoint from an anticanonical boundary restrict trivially. Blow up distinct smooth spectral marks on a plane cuspidal cubic, retaining their weights \(n_i\). For \(3\mid m\), with \(h,e_i\) the pullback line and exceptional classes and \(E'\) the strict transform,
+\[
+ \beta=(m/3)h-\sum_i n_ie_i,\quad \beta\cdot E'=0,\quad
+ r_{E'}(\beta)=-M_1.
+\]
+If an effective representative is disjoint from \(E'\), the restriction is trivial. If \(3\nmid m\), pad the divisor with copies of \(O\) (include the corresponding blowup and weight); coalescing marks must be treated with their total weights or compatible infinitely-near markings. The blowup alone does not supply effectiveness/disjointness. Indeed constructing a plane curve cutting the desired divisor from the marks alone is equivalent to balance. The noncircular transfer question is whether the actual two equations induce an ambient divisor of the required class, or an independent vanishing restriction. No such construction has been established.
+
+## Transferable argument 2: relative Koszul classes
+
+Binda–Krishna, [*Zero Cycles with Modulus and Zero Cycles on Singular Varieties*](https://arxiv.org/abs/1512.04847), Binda–Saito, [*Relative Cycles with Moduli and Regulator Maps*](https://arxiv.org/abs/1412.0385), and the classical relative K-theory localization/fiber sequence suggest retaining the boundary trivialization of the Koszul complex rather than only its absolute class.
+
+Take a general plane avoiding the two endpoints and meeting the four base lines of the quadric pencil in four distinct points. Resolve the restricted conic pencil by blowing up those points: \(p:X\to \mathbf P^1_T\), and set \(B_X=p^*(2\infty)\). The finite plane section \(W\) of the actual CI avoids the base points and \(B_X\). Its pullback Koszul resolution is exact on \(B_X\), giving a relative perfect-complex class in \(K_0(X,B_X)\). Choose a degree-matched reference \(W_0\) supported over \(0\) and avoiding the base points (e.g. a general degree-\(a\) plane form intersecting \(x^b\), with the general plane and form chosen accordingly). Both resolutions use the same line bundles. Thus their absolute classes agree.
+
+The proposed proper relative pushforward and determinant use the flat conic fibration, its base change to \(2\infty\), and the compatible derived restriction; the target class is the framed divisor of \(p_*[W]-p_*[W_0]=4(D_q-m[0])\), up to the fixed determinant convention. For the finite-support complexes this follows from the determinant of a torsion module on a smooth curve, with the canonical trivialization away from its support. The relative exact sequence
+\[
+ K_1(X)\longrightarrow K_1(B_X)\longrightarrow K_0(X,B_X)
+ \longrightarrow K_0(X)
+\]
+places the difference in the image of \(K_1(B_X)\), **not** in zero. The open question is what the actual equation maps impose on its boundary class modulo the image of \(K_1(X)\), and whether the additive determinant vanishes. Merely using equal degrees or equal alternating sums discards the framing. This may recover the existing norm calculation; do not promote it to a new vanishing theorem. Full general relative pushforward hypotheses and the precise comparison to BM6 remain to be reviewed.
+
+## Transferable argument 3: toric global residues
+
+The user selected this route for a bounded probe. See [the Newton-defect and residue investigation](toric-residues.md) for the full calculation, known balanced control, presentation-dependence, unbalanced plane control, and precise stopping point.
+
+## Literature and continuity
+
+- Rosenlicht (1954), *Generalized Jacobian Varieties*, and Serre, *Algebraic Groups and Class Fields*, Ch. V: the cusp and doubled modulus are established constructions.
+- Bloch–Esnault, [*An Additive Version of Higher Chow Groups*](https://arxiv.org/abs/math/0112101); Kahn–Saito–Yamazaki, [*Reciprocity sheaves I*](https://webusers.imj-prg.fr/~bruno.kahn/preprints/rec-7.1.pdf): additive cycles and modulus reciprocity; compare BM3 for an already precise sufficient norm condition.
+- Colombo–van Geemen–Looijenga and Sakai: the significant transferable mechanism is an independently effective/disjoint ambient divisor, not another expression of the moment.
+- Relative K-theory: retain the actual Koszul maps and investigate their boundary torsion; this is not a deduction from absolute K-theory.
+- Toric residues: compare the actual boundary dualizing algebras rather than treating Newton counts as a trace constraint. Pure Newton-polytope route should be parked after the bounded test.
+
+The conversation began with the question about \(\mathbb G_a\) as the smooth locus of a cuspidal cubic, then asked to investigate existing references, recalled the already-established \(2\infty\) conjectural formulation, and redirected the investigation toward adapting proof techniques rather than generating equivalent formulations. The user chose the third proposed route (toric global residues), then asked to continue and preserve all the work. The companion note records that branch. No independent review or canonical integration is asserted here.
