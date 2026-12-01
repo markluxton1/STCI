@@ -647,6 +647,13 @@ missing source relation. The fixed cubic construction tests one route:
 the mate produces a disjoint divisor, with successive contact blowups at
 a double mark. The universal formulation also permits a source argument
 through a modulus-compatible norm or an independent torsion relation.
+The [pole and coalescing modulus comparison](spectral_cusp_pole_and_addition.md)
+identifies this class with the pole residue on the actual graph and
+retains it as a divided difference when two spectral marks merge.
+The fixed longitudinal node records the actual fourth-power norm
+of the framed transition. Known actual norms generate the ordinary
+cusp ring after completion. Higher logarithmic coefficients can
+all be nonzero on the same actual pair.
 The [moving-cut calculation](spectral_cusp_pencil_descent.md) gives
 the exact fixed-base-point correction to the carrier norm. It also
 provides ramified slices through the crossing for every actual pair.
@@ -683,6 +690,12 @@ without a residual degree bound. The [joint endpoint exchange](matched_endpoint_
 forces all \(\ell\) moments through the opposite-end residue sign.
 There are actual high-residual examples with this joint exchange and
 trivial diagonal stabilizers on both plane cuts.
+Compatible cuts on a common proper pair can have a nonzero mixed
+residue at every thickness if the entire translated-support hypothesis
+is dropped.
+The [intrinsic eigen-cut comparison](intrinsic_eigen_cut_precision.md)
+uses a transverse determinant to sharpen determination to
+\(3\ell-1\) moments, with actual examples attaining the bound.
 The [single-factor shear](factorable_frame_shear.md)
 cannot yield a flat first-order image of an actual source:
 the plane-cut derivation test is incompatible with its endpoint

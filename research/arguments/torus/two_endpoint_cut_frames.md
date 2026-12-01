@@ -92,6 +92,9 @@ It also applies to a transformed pair with the same cut whose ordered
 support changes. In particular the [joint endpoint exchange](matched_endpoint_exchange.md)
 forces all \(\ell\) determined moments to vanish even if neither
 individual cut has a diagonal symmetry.
+With [intrinsic eigen-equations](intrinsic_eigen_cut_precision.md)
+the same thickness determines \(3\ell-1\) moments, and actual
+examples with a fixed cut give different moments in order \(3\ell\).
 
 ## One fixed cut can force descent
 
@@ -135,12 +138,27 @@ The cycle itself is the already balanced binomial quartet
 with uniform weights. This example tests the source criterion
 without a global sign eigen-equation.
 
-The full ordered-support condition remains necessary in the
-comparison between the mixed residue and the weighted moment.
-The two embedded cuts identify a function on compatible
-endpoint data. The remaining implication is that an actual lift
-with the complete ordered support forces that common residue to
-vanish.
+## Compatible cuts can carry a nonzero mixed residue
+
+For \(e\ge3\), consider the single proper pair
+\[
+ F=x^e+z(x+y)y^{e-2},\qquad G=y^e+w(x+y)x^{e-2}.
+\]
+The binary restrictions are \(x^e,y^e\), and each plane cut
+is supported just at its designated endpoint. On each plane
+the two monomials linear in the endpoint coordinate first
+force the scales of \(x,y\) to agree and then force the
+endpoint scale to agree with them. Both diagonal projective
+stabilizers are trivial. The mixed residue is
+\[
+ \operatorname{Res}_{x^e,y^e}\big((x+y)^2 x^{e-2}y^{e-2}\big)=2.
+\]
+The same global pair gives compatible embedded cuts of every
+thickness. It contains the longitudinal line \(x=y=0\), so
+it lies outside the entire translated-support scope. The
+remaining question is what an actual lift with that entire
+support forces on the common residue in the absence of a
+sign-changing comparison of the cuts.
 
 Independent review reconstructed the generator matching, the
 higher-cut residue comparison and the local symmetry implication.

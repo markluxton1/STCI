@@ -97,6 +97,11 @@ For the framed jet determined by the full cuts and the
 one-end symmetry criterion, see the [embedded endpoint frames](arguments/torus/two_endpoint_cut_frames.md).
 For vanishing through thickness \(\ell\) when the cuts are jointly
 exchanged, see [matched endpoint exchange](arguments/torus/matched_endpoint_exchange.md).
+For the sharper order determined by cuts of eigen-equations, see
+[intrinsic eigen-cut precision](arguments/torus/intrinsic_eigen_cut_precision.md).
+For the pole at spectral infinity, the framed norm and the passage
+from nodal multiplication to cusp addition, see
+[spectral pole and addition](arguments/torus/spectral_cusp_pole_and_addition.md).
 For an equation-forcing range with mixed multiplicities, see the
 [paired residual endpoint bound](arguments/torus/paired_residual_endpoint_bound.md).
 The [paired conormal estimate](arguments/torus/paired_conormal_endpoint_separation.md)

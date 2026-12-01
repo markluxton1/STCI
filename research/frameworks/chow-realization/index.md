@@ -229,6 +229,8 @@ force descent under a nontrivial scaling symmetry of one cut.
 The [joint endpoint exchange](../../arguments/torus/matched_endpoint_exchange.md)
 forces vanishing through the preserved thickness even when neither
 individual plane cut has scaling symmetry.
+For [intrinsic eigen-equations](../../arguments/torus/intrinsic_eigen_cut_precision.md),
+thickness \(\ell\) determines \(3\ell-1\) moments.
 The [single-factor shear](../../arguments/torus/factorable_frame_shear.md)
 has no flat first-order image after blowdown for an actual
 source. The [tilted conormal jets](../../arguments/torus/tilted_endpoint_conormal_jets.md)
@@ -340,6 +342,10 @@ norm](../../arguments/torus/spectral_boundary_modulus.md#every-actual-pair-has-s
 exists for every actual translated-cycle pair. Its aggregate first jet
 recovers the source residue, and a geometric cancellation criterion
 covering all pairs remains open.
+The [spectral pole and addition](../../arguments/torus/spectral_cusp_pole_and_addition.md)
+explain how the same residue is read by the cusp differential and by
+the divided difference of a nodal gluing ratio. The ordinary cusp is
+the smallest complete target the known norms permit.
 
 [Section parity](../../arguments/torus/chow_section_parity_defect.md)
 identifies a necessary defect for nonzero moment on an invariant pure hull.

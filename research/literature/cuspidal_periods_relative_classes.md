@@ -41,6 +41,12 @@ For the moduli \(0+\infty\), \(2\infty\), \(0+2\infty\), and \(2[0]+2[\infty]\),
 
 A positive tensor power of the marked degree-zero cusp class can be trivial in characteristic zero only when the class itself vanishes. Therefore an independently imposed torsion relation on this class would suffice for UM1. The [conditional \((2,12)\) root-surface analysis](../arguments/spectral/conditional_2_12_surface_and_symbol_geometry.md) uses the absence of additive 12-torsion in specific cuspidal strata for a different line bundle. This supplies a precedent for the mechanism. The missing step for the spectral cusp is a source-imposed relation on its own marked class that survives the conductor.
 
+The [coalescing spectral modulus](../arguments/torus/spectral_cusp_pole_and_addition.md)
+keeps the divided difference of the nodal ratio as its two marks
+merge. Its special residue reads the same first coefficient as the
+actual pencil-graph pole. It also identifies the fourth-power norm
+of the framed transition on the original scheme.
+
 ## Endpoint cusps versus spectral cusp
 
 Projection of the fixed quartic \([S^4:S^3T:ST^3:T^4]\) from \(p_\infty\), after removal of the common factor, yields \([S^3:S^2T:T^3]\) on \(Y^3=X^2Z\). The same holds after exchanging endpoints and for diagonal translates. In endpoint coordinates \(w=1,\ s=z/x\), a component has \((z,x,y)=(\alpha_i s^4,\alpha_i s^3,q_i s)\), \(\alpha_i,q_i\ne0\). Projection from \(p_\infty\) gives \([z:x:y]=[\alpha_i s^3:\alpha_i s^2:q_i]\), whose cusp has ring \(k[[s^2,s^3]]\). Here \(s\) is longitudinal, not the inverse spectral variable \(t=1/q\). Do not identify the two curves or parameters without a comparison map.

@@ -527,6 +527,12 @@ all-cases question is what the actual equations force on descent across
 the cusp. In characteristic zero, a source-imposed torsion relation on
 the cusp class would suffice. The fixed-carrier divisor construction
 tests one way to obtain such a relation.
+The [coalescing spectral modulus](spectral_cusp_pole_and_addition.md)
+identifies the divided difference of the nodal ratio with the
+cusp class and the residue at spectral infinity, up to the stated
+sign and norm degree. Known actual norms already generate the
+ordinary cusp ring in the completion, the smallest possible fixed
+target for universal norm descent.
 Actual-family cohomology and linked-colon specialization have their own
 explicit correction modules. Their defects are not a single invariant.
 

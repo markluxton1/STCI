@@ -752,6 +752,13 @@ boundary, or whether they independently force the cuspidal class to be
 torsion. In characteristic zero either would prove UM1 throughout the
 scope of the source argument.
 
+The [spectral pole and coalescing modulus](../../arguments/torus/spectral_cusp_pole_and_addition.md)
+show which relation would survive the coalescence: the identity in the
+normalized rank-two conductor quotient, given by the divided difference
+of the nodal ratio. Ordinary nodal torsion leaves that additive
+condition unproved. Known actual norm germs already generate the cusp
+ring, so a fixed smaller target cannot capture every actual norm.
+
 The [fixed cubic test](../../literature/cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
 supplies one geometric construction, an effective divisor disjoint from
 the cusp boundary. A double mark requires contact blowups along the
@@ -801,6 +808,10 @@ trivial diagonal stabilizers of both cuts. Compatible binary ideals
 suffice to glue a proper pair. The remaining UM1 question is what an
 actual lift with the entire ordered support forces on the common
 residue of cuts without a sign-changing identification.
+The [intrinsic eigen-cut comparison](../../arguments/torus/intrinsic_eigen_cut_precision.md)
+raises the determined order to \(3\ell-1\) in that sector. The explicit
+monic norm there suggests looking for a common norm presentation in
+the absence of an invariant generator frame.
 The [first-order shear proof](../../arguments/torus/factorable_frame_shear.md)
 rules out flat transport by changing one factor on the separated
 model. The [tilted jet test](../../arguments/torus/tilted_endpoint_conormal_jets.md)
