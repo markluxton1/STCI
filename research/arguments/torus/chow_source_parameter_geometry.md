@@ -1,9 +1,45 @@
 # Geometry of actual CI sources over Chow space
 
+**Independent review, November 30, 2026.** The source quotient, line-resultant
+map, reduced-cycle uniqueness, equal-degree affine fibers and explicit
+unequal-degree complete curves were independently reconstructed. These
+statements concern the general map of fixed-type proper homogeneous CIs;
+they do not classify its repeated-cycle image or prove UM1.
+
+## The general map and what its image description provides
+
+Let \(\mathcal U_{a,b}\) parametrize actual CI ideals of type
+\((a,b)\) in a fixed \(\mathbf P^3\), with generator changes
+removed but ambient projective transformations retained. Restricting the
+two equations to a line and taking their binary resultant gives
+\[
+ \chi_{a,b}:\mathcal U_{a,b}\longrightarrow
+                    \operatorname{Chow}_{1,ab}(\mathbf P^3).
+\]
+It is a general construction, independent of translated support. Its
+Chow form is a degree-\(ab\) section on \(\operatorname{Gr}(2,4)\),
+using all six homogeneous dual Plücker coordinates.
+
+Over a reduced full cycle there is at most one geometric CI ideal:
+a CI is pure, and generic multiplicity one then makes it the reduced
+union of the components. See the
+[pure-fiber classification](full_chow_scheme_fibers.md#hilbert-fibers-and-the-reduced-cycle-case).
+Since smooth CIs form a dense nonempty open, in characteristic zero
+\(\chi_{a,b}\) is birational onto its image closure, which is rational
+because the source below is rational. Its generic scheme fiber is a
+single reduced point. Pointwise uniqueness alone is not a claim that
+every scheme fiber over a singular reduced cycle is reduced.
+
+This gives a birational model, not equations recognizing every cycle in
+the actual image. The actual image is constructible and must be
+distinguished from its closure: a Hilbert limit can retain the Chow
+cycle while leaving the fixed-type CI locus. This distinction persists
+when the map is restricted to the translated-cycle locus.
+
 ## Source parameter space and equal-degree Chow fibers
 
-**Provisional elementary transfer, November 26; pending independent
-review.** Benoist's [codimension-two CI parameter space](https://arxiv.org/abs/1212.4862),
+The parameter construction in Benoist's historical
+[codimension-two CI account](https://arxiv.org/abs/1212.4862),
 Introduction and §0.3, separates degree-labeled minimal generators from
 arbitrary ordered presentations. For \(a<b\) it is the proper-pair open
 in the projective bundle over \(\mathbf P(S_a)\) with fiber
@@ -67,8 +103,14 @@ classification of realization fibers is claimed.
 
 ## Complete curves in unequal-degree translated-cycle fibers
 
-Benoist's Corollary 0.10 gives complete curves of proper binary
+Benoist's historical Corollary 0.10 gives complete curves of proper binary
 complete-intersection ideals of type \((p,q)\) for \(1<p<q\).
+The current successor, [*The resultant divisor is negative*](https://arxiv.org/abs/2601.11474),
+Theorems 1.1 and 6.1, strengthens this to a covering by projective curves
+for the binary coprime locus with \(1\le p<q\). Its higher-dimensional
+MMP questions remain open in §1.6. The explicit construction below is
+the independently checked elementary argument used here, not a claimed
+explicit construction from that theorem.
 Over an algebraically closed field of characteristic zero, take a proper
 equal-degree pair \((P,Q)\) of degree \(d\) in \(S\). Substitution of
 \(P,Q\) for the two binary variables sends a binary ideal \((f,g)\)
@@ -93,7 +135,14 @@ the fixed Chow fibers of type \((4p,4q)\), which are nonaffine.
 This disproves a blanket extension of the equal-degree affineness
 statement even on the full translated-cycle locus. The construction
 neither supplies sole support from a multiple-support pencil nor
-covers arbitrary unequal bidegrees.
+covers arbitrary unequal bidegrees within the translated-quartic locus.
+
+For the general CI-to-Chow map, take \(P,Q\) independent linear
+forms and \((p,q)=(a,b)\). The same construction gives a nonconstant
+complete curve over \(ab[V(P,Q)]\) in every unequal type \(a<b\).
+Thus the general unequal-degree Chow morphism is nonaffine in every
+unequal bidegree. This statement uses a multiple line as support and
+does not enlarge the translated-quartic coverage.
 
 An elementary case independent of the binary existence theorem starts
 with the same pencil \(W=\langle P,Q\rangle\). For each line
@@ -108,3 +157,153 @@ For an invariant quartic pencil whose two generators have distinct
 weights, the nonfixed intrinsic-torus orbit in \(\mathbf P(W)\)
 has both endpoints proper, represented by \((P,Q^2)\) and
 \((Q,P^2)\).
+
+## The equivariant restriction is the relevant intermediate generality
+
+Let \(T\) be the longitudinal torus of weights \((0,1,3,4)\).
+The general Chow map is equivariant. Its inverse image
+\[
+ \mathcal U_{a,b}^{\mathrm{cycle}\text{-}T}
+ =\chi_{a,b}^{-1}\bigl(\operatorname{Chow}_{1,ab}(\mathbf P^3)^T\bigr)
+\]
+is not the fixed-ideal locus \(\mathcal U_{a,b}^T\).
+
+Geometrically, a fixed effective one-cycle whose every component meets
+the dense ambient coordinate torus is exactly a sum of translated fixed
+quartics. Connectedness of \(T\) makes it preserve each component;
+an invariant integral curve through an ambient-torus point must equal
+the closure of that point's one-dimensional orbit. That closure is a
+diagonal translate of \([s^4:s^3t:st^3:t^4]\). Conversely every such
+translate is invariant. Thus the translated locus is the dense-torus-support
+open of the fixed-cycle locus; it need not be described by polytope
+coordinates to formulate the problem. No assertion that this is a whole
+irreducible component of the fixed locus is needed.
+
+For reduced cycles, uniqueness of the pure ideal makes any CI lift
+\(T\)-fixed. Repeated cycles permit the torus to move the embedded
+ideal inside a fixed-cycle fiber. The
+[exceptional quartic fiber](quartic_hilbert_chow_limits.md#chow-closure-and-full-opposite-limits)
+already makes
+\[
+ \chi_{a,b}(\mathcal U_{a,b}^T)
+ \subseteq\chi_{a,b}(\mathcal U_{a,b})\cap\operatorname{Chow}^T
+\]
+strict, even after taking the invariant-image closure in that example.
+Its fixed Hilbert limits cease to be proper CIs. Properness of the full
+Hilbert--Chow fiber therefore cannot be used to assert an invariant CI
+lift. The actual image must also remain distinct from its closure.
+
+This organizes the central geometric question: which cycle relations
+are forced by the presence of a homogeneous CI in a fixed-cycle fiber,
+including a CI that is not itself invariant? On the translated interior,
+UM1 asks for the particular relation \(h_1=0\), with the distinguished
+spectral pencil retained. The broader fixed-cycle locus supplies a natural
+boundary setting, not an automatic extension of that spectral formula
+to every curve cycle. The general map geometry above does not prove
+the relation, and studying this restriction does not require classifying
+every general CI image or every embedded thickening.
+
+The orbit identification and the reduced/fixed-ideal distinction were
+independently checked in the November 30 reassessment. The proposed
+research scope is an organizing choice, not a new vanishing theorem.
+
+## Deforming to an invariant boundary and preserving the coefficient
+
+The degeneration question does not require the original ideal to be
+invariant. Fix a translated cycle \(Z\) and a CI point in the
+Hilbert--Chow fiber with the CI Hilbert polynomial. The longitudinal
+torus orbit remains in this fiber, and its closure in the projective
+Hilbert scheme has invariant limits at zero and infinity. Equivariance
+and continuity keep their fundamental cycle equal to \(Z\).
+Consequently their homogeneous spectral form represents the same
+projective point: vanishing of \(h_1\), and the ratio
+\(M_1=-h_1/h_0\) on this translated interior, are unchanged.
+This is stronger than one-way preservation of a closed vanishing
+condition in an arbitrary degeneration. It lets a vanishing computation
+at either limit prove vanishing for the original CI.
+
+What need not survive is two-generation, purity, or ACMness of the full
+limit. None is required merely to preserve the coefficient. Removing
+the maximal zero-dimensional subsheaf gives an invariant pure hull
+with the same cycle. The reviewed
+[ACM parity theorem](chow_acm_parity_vanishing.md#4-consequences-for-full-torus-limits)
+therefore gives the sufficient implication
+\[
+ \text{either invariant pure hull is ACM}
+ \quad\Longrightarrow\quad h_1(Z)=0.
+\]
+No CI, Gorenstein or prescribed Hilbert-numerator condition on that
+hull is needed. The exceptional quartic limits already illustrate this
+route. The [full \((8,8)\) degeneration](chow_spectral_directional_filtration.md#an-actual-boundary-with-an-acm-pure-hull)
+provides another: its full boundary is not flat over \(k[z,w]\)
+and has an embedded endpoint correction of length 128, but its pure hull is the invariant
+\((4,16)\) CI. Losing the full-limit CI condition does not defeat
+deformation to an invariant ideal.
+
+For a non-ACM pure hull with coordinate algebra \(E\), its free
+section hull \(N=E^{**}_{k[z,w]}\) and finite Rao defect \(N/E\)
+retain a more precise question. The
+[section-parity theorem](chow_section_parity_defect.md#2-opposite-signs-in-the-same-degree)
+says that nonzero moment requires opposite signs among generators of
+\(N\) of the same ordinary degree, with a nonstandard-sign class in
+the head of \(N/E\). These missing sections are different from the
+embedded endpoint points removed from the full limit. Their presence
+alone does not force a nonzero moment: the actual coordinate
+multiplication determines their contribution.
+
+Thus the remaining issue is whether an actual CI degeneration can
+produce a nonzero contribution through these mixed-sign sections.
+The [source-specialization sequences](../normal-geometry/source_specialization_and_linkage.md#sections-after-the-pure-hull-correction)
+already locate the defect in the actual family's parameter torsion,
+after the endpoint correction and with the parameter character retained.
+The [head comparison](../normal-geometry/source_specialization_and_linkage.md#the-section-defect-head-survives-endpoint-removal)
+sharpens this: removing endpoints leaves the Rao \(B\)-head unchanged;
+when the full graded special fiber is saturated, this head is exactly
+the character-twisted head of \(H^2_{(z,w)}(A)[t]\). Standard
+parity there suffices, but is not automatic. A
+[free multiplication filtration](chow_section_parity_defect.md#4-a-multiplication-filtration-is-sufficient)
+gives another sufficient condition, even allowing nonstandard signs:
+each quotient needs only one sign in each generator degree. The
+explicit pure non-ACM control demonstrates this weaker criterion but
+is excluded from actual CI boundaries by its Hilbert polynomial.
+The [section-cohomology inequalities](boundary_section_cohomology.md#2-the-whole-section-hull-profile-is-constrained)
+give further necessary restrictions. Neither establishes the needed
+universal vanishing. Showing that one opposite hull is always ACM would suffice,
+but would be stronger than UM1; cancellation in non-ACM hulls could
+also suffice. The additional
+[actual AS7 test](chow_spectral_directional_filtration.md#a-further-actual-source-test)
+again has two ACM hulls. There is still neither a theorem that one
+hull must be ACM nor an actual counterexample in this investigation.
+
+The direct attempt to lift the source's Rao filtration to \(N\)
+has a [structural limitation](../normal-geometry/source_specialization_and_linkage.md#why-lifting-the-rao-filtration-cannot-give-a-free-flag):
+every proper preimage has full rank and a nonzero finite quotient,
+so is nonfree; taking its reflexive hull erases the stage. It cannot
+produce the proposed free flag. A different rank-changing flag is
+not excluded, but is stronger than the scalar conclusion. The
+[first-order comparison](chow_section_parity_defect.md#5-only-the-first-order-pairing-needs-to-vanish)
+shows that a parity flag modulo \((z,w)^2\) already suffices;
+UM1 only needs equality of the two cross-pairings in (SD9).
+The actual specialization maps have not been shown to force that equality.
+
+There is a constructive replacement for demanding an ACM hull:
+the [flat transform of the actual full degeneration](chow_hilbert_symplectic_form.md#5-a-flat-transform-retaining-the-actual-degeneration)
+on a proper modified base is finite flat and still cyclic under the
+original \(x,y\). It is the pullback of the actual Rees algebra
+modulo parameter torsion. Its Hilbert-scheme two-form remains
+\(2M_1\rho_B^*(dz\wedge dw)\), including the parameter direction.
+Neither regularity nor exceptional vanishing makes that scalar zero.
+Thus the missing step is a constraint from the actual two-equation
+source forcing cancellation of the unchanged form. The construction
+retains the source without ACMness; the first-order expression locates
+the same target and does not by itself justify more coefficient expansion.
+
+The subsequent [marked-duality test](chow_flat_transform_marked_duality.md)
+extracts a regular inverse-duality map from the actual ordered equations,
+with their degrees and characters. The exceptional quartic family shows
+that this map can degenerate even where the flat transform is itself CI:
+its marked residue develops a pole and its marked Jacobian has exactly
+the compensating zero. Requiring an additional numerator order, or
+vanishing of the whole weighted residue functional, fails on that actual
+balanced family. This closes those stronger mechanisms while retaining
+the scalar target; it does not add a universal vanishing class.

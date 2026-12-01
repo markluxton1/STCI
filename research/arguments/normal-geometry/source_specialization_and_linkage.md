@@ -74,7 +74,8 @@ is then \(R\otimes k_\chi\), with the same character twist in
 torus involution can send \(t\) to \(-t\). In characteristic different
 from two, the resulting involution eigenspace sequences are exact.
 
-For a sign-invariant translated cycle with nonzero first moment, the
+For a sign-invariant pure-hull ideal with entire translated cycle and
+nonzero first moment, the
 [parity theorem](../torus/chow_section_parity_defect.md#2-opposite-signs-in-the-same-degree)
 requires a nonstandard-sign class in \(D/\mathfrak mD\).
 Equations (SS2)--(SS4) locate its possible sources in the actual family
@@ -83,6 +84,108 @@ cannot survive, and a nonstandard head class is not a converse to
 nonzero moment. This comparison retains CI origin when \(A\) is an
 actual CI degeneration; replacing \(E\) by an arbitrary free algebra
 would discard it.
+
+### The section-defect head survives endpoint removal
+
+The actual specialization maps give a sharper comparison after taking
+the \(B\)-head. Under the hypotheses of (SS1),
+\[
+ \frac{H^1_{\mathfrak m}(A_0)}{\mathfrak mH^1_{\mathfrak m}(A_0)}
+       \ \simeq\ \frac{D}{\mathfrak mD}.                 \tag{SS5}
+\]
+This is canonical, graded, equivariant and compatible with the actual
+coordinate multiplication. Indeed, choose a homogeneous filter-regular
+parameter \(\ell\in\mathfrak m\) of degree \(e>0\) for the finite
+graded module \(T\), of dimension at most one. Its kernel and cokernel
+have finite length, so the local-cohomology sequence makes
+\(\ell:H^1_{\mathfrak m}(T)(-e)\to
+H^1_{\mathfrak m}(T)\) surjective. Thus \(W=\mathfrak mW\),
+and (SS3) induces (SS5). These local-cohomology modules need not be
+finitely generated; \(W=\mathfrak mW\) does not imply \(W=0\).
+
+Suppose additionally that \(A[1/t]\) is the finite free projection
+algebra of the actual generic CI and the **full graded** \(A_0\) is
+saturated. Finiteness over \(B\) and absence of the projection center
+identify its irrelevant radical with \(\sqrt{\mathfrak m A_0}\),
+so \(H^0_{\mathfrak m}(A_0)=0\). The specialization sequence makes
+\(t\) injective on \(H^1_{\mathfrak m}(A)\). Čech localization
+and generic freeness give \(H^1_{\mathfrak m}(A)[1/t]=0\), so every
+element is killed by a power of \(t\). Hence
+\(H^1_{\mathfrak m}(A)=0\), and (SS2), including its character,
+gives
+\[
+ \frac{D}{\mathfrak mD}\ \simeq
+ \frac{H^2_{\mathfrak m}(A)[t]\otimes k_\chi}
+ {\mathfrak m(H^2_{\mathfrak m}(A)[t]\otimes k_\chi)}.    \tag{SS6}
+\]
+Here \(g(t)=\chi(g)t\), and \(t\) has ordinary degree zero.
+Saturation of the pure quotient alone does not justify (SS6).
+Nor does (SS6) identify the entire \(D\) with parameter torsion:
+the endpoint correction disappears only on these heads.
+
+When the pure-hull ideal is invariant under
+\(\tau(z,w,x,y)=(z,w,-x,-y)\) and its entire cycle is translated,
+standard sign
+\((-1)^d\) in each ordinary degree of the **twisted** torsion head
+is therefore sufficient for \(M_1=0\). It does not require \(D=0\).
+If \(\tau(t)=-t\), the corresponding untwisted sign is
+\((-1)^{d+1}\). No argument here forces this parity automatically.
+For a nonsaturated full graded fiber retain both sources in (SS2);
+standard parity in the heads of both \(P\) and \(R\otimes k_\chi\)
+is sufficient, but the simplification (SS6) is unavailable.
+
+All the specialization maps are \(S\)-linear, but they filter \(D\),
+not the free section hull \(N\) by operator-stable free summands.
+The [single-quartic control](../torus/chow_section_parity_defect.md#3-the-single-quartic-control-and-the-remaining-question)
+has \(xD=yD=zD=wD=0\) and still a nonzero moment: the contribution
+uses coefficients linear in \(z,w\) between lifts in \(N\), which
+the head does not record. The
+[filtered parity criterion](../torus/chow_section_parity_defect.md#4-a-multiplication-filtration-is-sufficient)
+specifies additional multiplication structure that would suffice.
+Generic CI duality alone does not supply such a filtration or a perfect
+specialized pairing on \(N\).
+
+Independent review on November 30 reconstructed (SS5)--(SS6), including
+the non-finite-generation issue, saturation hypothesis, character twist
+and the precise sufficient parity test.
+
+### Why lifting the Rao filtration cannot give a free flag
+
+Retain the actual SS4 maps and character. Set
+\(D_1=\operatorname{im}(P\to D)\) and
+\(Q_{\rm src}=D/D_1\), and take the preimage \(N_1\) of
+\(D_1\) under \(N\to D\). This is a canonical submodule stable
+under the actual coordinate multiplication, with
+\[
+ N_1/E=D_1,\qquad
+ 0\to N_1\to N\to Q_{\rm src}\to0.                    \tag{SS7}
+\]
+But \(Q_{\rm src}\) has finite length and \(N\) is free. Thus
+\[
+ N_1^{**}=N,\qquad
+ \operatorname{Ext}^1_B(N_1,\omega_B)
+ \simeq\operatorname{Ext}^2_B(Q_{\rm src},\omega_B)
+ \simeq Q_{\rm src}^{\vee}.                             \tag{SS8}
+\]
+Here \(\omega_B=B\,dz\wedge dw\), with generator degree two
+and intrinsic weight four; the last dual carries the contragredient
+action, including the source character. The first equality follows
+by agreement off the vertex; the others are the dual exact sequence
+and graded local duality. Consequently \(N_1\) is free precisely
+when \(Q_{\rm src}=0\), when \(N_1=N\).
+
+The same argument applies to the preimage of any stage of a finite
+Rao filtration. Every proper stage has full rank and is nonfree;
+reflexive saturation erases it. In the full-saturated case \(P=0\),
+this construction is just \(E\subset N\), and requiring its
+freeness returns to ACMness. Thus this proposed route to the free
+multiplication flag is unavailable whenever it is nontrivial.
+It does not exclude a different flag with rank-changing generic
+subspaces, and such a flag is only a sufficient method for UM1.
+The [first-order comparison](../torus/chow_section_parity_defect.md#5-only-the-first-order-pairing-needs-to-vanish)
+separates that stronger method from the scalar cancellation needed.
+The source-preserving construction and duality in (SS7)--(SS8) were
+independently reconstructed on November 30.
 
 ## Once linkage and the special colon
 

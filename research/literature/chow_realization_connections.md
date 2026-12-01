@@ -119,6 +119,15 @@ homogeneous punctual case \(a<b\) complete curves of proper CI ideals
 exist. The multigraded Hilbert compactification retains all graded Hilbert pieces and
 gives a useful model of movement even with constant support.
 
+**Current-source update, November 30.** That article is explicitly
+superseded by Benoist's [*The resultant divisor is negative*](https://arxiv.org/abs/2601.11474)
+(January 2026). Theorems 1.1 and 6.1 give a projective compactification
+with codimension-two boundary and a covering by projective curves for
+the binary coprime locus in every unequal type. This does not classify
+the \(\mathbf P^3\) CI-to-Chow map; §1.6 retains the higher-dimensional
+MMP questions. The elementary source quotient and resultant arguments
+used here were independently checked without assuming that general MMP.
+
 This directly strengthens our way of thinking about the
 [plane-generator bundles](../arguments/torus/plane_pencil_equation_bundles.md):
 the map to a moduli space of ideals is different from a global frame
@@ -148,6 +157,23 @@ its minimal-generator lines then are. Use the actual non-invariant
 quartic pair as a comparison; do not infer a global realization
 from the punctual family alone. The problem is source descent,
 not another classification of all local complete intersections.
+
+## Embedded schemes over a fixed cycle
+
+For the distinct question of the scheme fiber of the full cycle map, see
+the [generic-ideal and Quot classification](../arguments/torus/full_chow_scheme_fibers.md).
+Ricolfi, [The DT/PT correspondence for smooth curves, Theorem 2
+(arXiv v2)](https://arxiv.org/html/1708.07812v2), identifies over
+\(\mathbf C\) the Hilbert--Chow fiber above a smooth reduced curve with
+the Quot scheme of its ideal, using Rydh's relative Chow functor. This
+upgrades the elementary classification of geometric points to a theorem
+about the fiber scheme in that smooth-support case; repeated or singular
+cycles are outside this transfer. Bayer--Eisenbud,
+[Ribbons and their canonical embeddings, Theorem 1.8](https://www.math.columbia.edu/~bayer/papers/Ribbons_BE95.pdf),
+supplies the conormal-surjection interpretation of embedded ribbons.
+Together with the fixed quartic's balanced conormal bundle it gives the
+explicit spaces of all pure doubles in the linked proof. Neither input
+classifies global homogeneous CI realizations of repeated cycles.
 
 ## Enriching Chow with a limiting discriminant
 
@@ -341,6 +367,78 @@ generated slope algebra loses multiplicities; it supplies neither the
 depressed source relation nor the proportional-length or uniform finite-flat
 source inputs considered there.
 
+## Full support and actual marked jets
+
+The focused [full-support literature and repository review](full_support_compatibility_review.md)
+connects complete remainder equations, residual approximation and Poisson
+boundary geometry to the two remaining compatibility routes. It proves
+that auxiliary support cofactors can be removed by an affine-bundle
+comparison and identifies an exact Hassanzadeh--Naéliton complex for
+the actual sequence \((D,F,G)\), even though the natural enlarged ideal
+fails the CM hypothesis of the stronger residual-duality application.
+The [explicit marked-complex continuation](../arguments/torus/marked_residual_complex_comparison.md)
+constructs the natural support homotopy and the central Tor comparison.
+Its central multiplier kills the target socle automatically; the actual
+mixed cofactor correction still needs a vanishing argument.
+
+The [residual-plane comparison](../arguments/torus/residual_plane_poisson_boundary.md)
+specifies the anticanonical divisor and actual endpoint length split.
+A reviewed plane-CI family with constant derived boundary data still has
+nonzero paired form and paired-scaling contraction. The geometric route
+therefore needs the coupling through the same global equations across
+the whole plane pencil. The focused review also records stronger cubic,
+quartic and marked-degree results in the sibling source checkout, with
+their uncommitted provenance and exact hypotheses; those files have not
+been imported here.
+
+## Cohomology under the full degeneration
+
+Conca–Varbaro, [*Square-free Gröbner degenerations*](https://arxiv.org/pdf/1805.11923),
+Proposition 2.4, the proof of Theorem 1.3 and Remark 2.6, give a
+relevant stronger base-change mechanism. For their flat graded family
+over the parameter DVR, cohomological fullness of the **full special
+coordinate algebra** gives degreewise free Ext modules and equality
+of special and generic graded local-cohomology dimensions. In
+particular a CI generic fiber then has an ACM special fiber. The
+notion and its relation to liftable local cohomology are developed by
+Dao–De Stefani–Ma, [*Cohomologically full rings*](https://arxiv.org/pdf/1806.00536),
+Definition 1.1 and §2.
+
+Ordinary flatness does not supply this hypothesis, and cohomological
+fullness of a pure quotient cannot replace the hypothesis on the full
+special algebra. The known embedded torus limits demonstrate why one
+cannot assume universal preservation of cohomology. The
+[actual-family head comparison](../arguments/normal-geometry/source_specialization_and_linkage.md#the-section-defect-head-survives-endpoint-removal)
+instead singles out the parity of parameter-torsion generators, while
+the [filtered parity criterion](../arguments/torus/chow_section_parity_defect.md#4-a-multiplication-filtration-is-sufficient)
+allows nonzero defects when their multiplication has suitable layers.
+Neither condition has been proved for every actual CI degeneration.
+The primary-source comparison and its full-fiber hypothesis were
+independently checked on November 30.
+
+### Marked inverse duality on the actual flat transform
+
+Brazelton--McKean--Pauli,
+[*Bézoutians and the A1-degree*](https://arxiv.org/pdf/2103.16614),
+§§3--4, identify the divided-difference tensor with inverse
+Scheja--Storch duality for finite complete intersections, including
+nonreduced algebras. Its diagonal image is the Jacobian.
+Elkadi--Mourrain,
+[*Some Applications of Bezoutians in Effective Algebraic Geometry*](https://www3.risc.jku.at/research/theorema/Groebner-Bases-Bibliography/gbbib_files/publication_107.pdf),
+Proposition 4.2, gives the residue transformation under actual changes
+of equations. The [flat-transform application](../arguments/torus/chow_flat_transform_marked_duality.md)
+uses the polynomial tensor and local freeness to extend a regular
+marked map \(\mathscr Q^\vee\to\mathscr Q\) across the boundary.
+This extension is our transfer; perfection on the special algebra is
+not part of the cited theorem or the deduction.
+
+In the actual exceptional quartic family, that map vanishes to exactly
+the same order as the marked mixed Jacobian, while the corresponding
+residue has the reciprocal pole. The comparison distinguishes a
+degenerating source marking from a non-Gorenstein algebra, and rules
+out requiring an extra numerator order for every balanced source.
+It does not produce a new relation forcing the moment to vanish.
+
 ## Research decision
 
 The reviewed transfers clarify different maps: wonderful models and boundary
@@ -357,9 +455,25 @@ over a fixed cycle, while the first coefficient is quadratically critical
 at the displayed sources. The [endpoint comparison](../arguments/torus/opposite_endpoint_moment_compatibility.md)
 separates a minimal spectral scheme from its characteristic multiplicities.
 The [current queue](../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-therefore asks for actual translated-incidence directions or an independently
-depressed source divisor retaining those multiplicities, with full Hilbert
-boundary geometry a retained alternative. The transfers supply neither
-input universally, nor a smoothing theorem or inclusion of arbitrary CI
-spectra in the invariant image. The outstanding primary-source and novelty
-limitations above remain explicit.
+now selects full Hilbert boundary geometry: deform an actual source
+inside its fixed Chow fiber and determine what its origin forces on
+the invariant pure hull's extra sections and multiplication. Actual
+translated-incidence directions and source divisors remain resources.
+The [Hilbert--Chow graph transfer](../arguments/torus/chow_hilbert_symplectic_form.md#5-a-flat-transform-retaining-the-actual-degeneration)
+uses projectivity and equivariant resolution to retain the actual full
+Rees algebra as a finite-flat cyclic quotient on a modified base,
+with no ACM hypothesis on the naive pure hull. Its trace two-form
+still records exactly the original moment. Ordinary exceptional
+vanishing occurs for every scalar; requiring an extra order merely
+restates the target unless a source argument supplies it.
+The [first-order multiplication comparison](../arguments/torus/chow_section_parity_defect.md#5-only-the-first-order-pairing-needs-to-vanish)
+weakens the free-flag route to equality of two trace pairings, but
+does not force that equality. These transfers supply neither universal
+parity nor automatic moment cancellation. A global free filtration,
+universal smoothing, or inclusion in the invariant CI image is not
+required by UM1. The outstanding primary-source and novelty limitations
+above remain explicit.
+The marked inverse-duality transfer supplies additional actual-equation
+data, but its quartic test closes automatic residue-extension and
+determinant-order arguments rather than selecting another calculation
+of the same scalar.

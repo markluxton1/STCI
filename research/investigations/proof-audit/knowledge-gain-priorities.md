@@ -544,6 +544,117 @@ The sole current research objective is the universal first-moment conjecture, \(
 
 ### The current Chow question
 
+**Recommended next probe (December 1, global reassessment).** Return to the
+image of the actual homogeneous CI source under the full Chow map, allowing
+the cycle to move. Let \(\mathcal U_{a,b}\) be the proper CI-ideal source,
+\(\chi_{a,b}\) its Chow map, and \(\mathcal C_m^{\rm tr}\) the
+entire translated-cycle locus. The controlling space is
+\[
+ \mathcal T_{a,b}
+   =\bigl(\chi_{a,b}^{-1}(\mathcal C_m^{\rm tr})\bigr)_{\rm red},
+ \qquad ab=4m.
+\]
+The global source retains the same degree-labelled equations in every
+projective slice, the polarized Koszul resolution, and the requirement
+that the mate be one global Cartier section on its actual carrier.
+The whole-cycle condition excludes all residual curve components.
+These constraints act together in \(\mathcal T_{a,b}\), whereas
+fiberwise duality or a fixed-cycle degeneration can forget that coupling.
+
+Use the existing [actual \((8,8)\) family](../../arguments/torus/actual_ci_chow_deformation_geometry.md#identical-chow-cycles-with-different-actual-source-differentials)
+\(I_\tau=(P^2+\tau H Q,Q^2)\) as an initial probe, not as an assumed
+normal form for arbitrary sources. Its full Chow differential changes
+between \(\tau=0\) and \(\tau\ne0\), but the known distinguishing
+direction leaves \(\mathcal T_{8,8}\). Determine whether that embedded
+dependence persists for the actual reduced translated incidence:
+which motions and splittings of its repeated Chow factors lift to
+global source deformations there? Compare the first nonzero cycle-image
+data of the source germs at these two types of point, using tangent or
+normal cones and actual arcs where needed. Ordinary linearized equations
+alone do not certify integrability. The first moment is already critical
+to first order at these sources, so repeating its differential adds nothing.
+
+The expected gain is an actual restriction or description of the local
+realization image, independently of whether it proves moment vanishing.
+Then assess the restriction of \(h_1\); do not impose its vanishing in
+the definition of the deformation problem. A vanishing leading term
+would leave higher orders and other components open. Stop if the probe
+only recovers unrestricted source tangents, the known residue quadratic,
+or a smoothing assumption. No universal classification or deformation
+to this particular family is required. This is a recommendation from
+the review; the new deformation calculation has not been undertaken.
+
+The [fixed-carrier Cartier/Hodge criteria](../../arguments/carriers/fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices)
+remain substantive global resources. A relative conductor-character
+proposal needs a specified varying-carrier stratum and a new comparison
+before reopening the parked route. Specialization of the actual Sylvester
+module is a worthwhile auxiliary map question, but by itself remains
+within a fixed cycle. Neither alternative presently has a comparably
+concrete new test of which Chow points are realized.
+
+**Preceding boundary investigation (November 30).** Following the research lead's
+correction, this investigation pursued **deformation to invariant ideals**, without requiring
+the original source to be invariant or the limit to remain a CI.
+The [fixed-Chow boundary formulation](../../arguments/torus/chow_source_parameter_geometry.md#deforming-to-an-invariant-boundary-and-preserving-the-coefficient)
+preserves the entire cycle and \(h_1\). The existing ACM parity
+theorem applies to an invariant pure hull; the newly resolved
+[full \((8,8)\) limit](../../arguments/torus/chow_spectral_directional_filtration.md#an-actual-boundary-with-an-acm-pure-hull)
+has a length-128 embedded correction and an ACM \((4,16)\) pure
+hull. The remaining conceptual question is the contribution of
+mixed-sign section defects compatible with an actual CI origin.
+The exact source-specialization maps already exist; automatic
+vanishing of that contribution does not. The bounded comparisons below
+inform the reassessment above; the earlier task comparisons remain resources rather
+than a requirement to reopen coefficient or conductor calculations.
+
+**Boundary follow-through.** The
+[head comparison](../../arguments/normal-geometry/source_specialization_and_linkage.md#the-section-defect-head-survives-endpoint-removal)
+now proves that endpoint removal does not change the Rao \(B\)-head;
+for a saturated full graded fiber it identifies that head with twisted
+parameter torsion in the actual family. The
+[free multiplication filtration criterion](../../arguments/torus/chow_section_parity_defect.md#4-a-multiplication-filtration-is-sufficient)
+allows nonzero Rao defect and opposite signs in equal degrees if those
+signs lie in separate operator-stable layers. Its strictness witness
+is pure and non-ACM but cannot come from a degree-64 CI boundary.
+The [symmetric AS7 probe](../../arguments/torus/chow_spectral_directional_filtration.md#a-further-actual-source-test)
+has both pure hulls ACM; the general one-ACM-hull assertion remains
+unsettled. The subsequent source comparison proves that
+[pulling back the Rao filtration](../../arguments/normal-geometry/source_specialization_and_linkage.md#why-lifting-the-rao-filtration-cannot-give-a-free-flag)
+cannot supply a free flag: proper preimages have full rank and nonzero
+finite quotient, and reflexive saturation erases them. A different
+flag only [modulo the square of the base ideal](../../arguments/torus/chow_section_parity_defect.md#5-only-the-first-order-pairing-needs-to-vanish)
+would suffice, but the needed scalar conclusion is weaker still:
+the two trace cross-pairings must agree. This expresses the known
+moment detector and adds no automatic cancellation from CI origin.
+
+The [flat transform of the actual degeneration](../../arguments/torus/chow_hilbert_symplectic_form.md#5-a-flat-transform-retaining-the-actual-degeneration)
+is a positive replacement for demanding ACMness: on a proper modified
+base it is finite flat, generated by the original \(x,y\), and equal
+to the pullback of the full Rees algebra modulo parameter torsion.
+Its two-form still equals \(2M_1\rho_B^*(dz\wedge dw)\).
+Exceptional vanishing is automatic and does not force \(M_1=0\).
+The bounded comparison stops at the missing source-derived cancellation;
+it does not make a global free flag, one ACM hull, or a further expansion
+of the same pairing into prerequisites or automatic follow-up tasks.
+Further work needs a new compatibility from the actual two-equation
+family, or a distinct geometric question with a stated expected gain.
+
+**Marked-source follow-through.** Review of the existing Koszul, residue,
+contact and degeneration owners preceded the
+[flat-transform duality test](../../arguments/torus/chow_flat_transform_marked_duality.md).
+The actual equations determine a regular inverse-duality map of fixed
+degree and character. On the smallest exceptional quartic control its
+degeneration is a loss of the retained presentation, although the actual
+flat algebra at the strict central generic point is still CI. The
+marked residue pole and Jacobian zero cancel exactly. The entire
+weighted residue functional is nonzero even though its value at the
+unit is zero. Thus neither an extra numerator order nor vanishing of
+that whole functional is a valid replacement target. This completes
+the bounded test of automatic residue extension and determinant orders;
+do not enqueue larger pairing matrices or further pole calculations
+without a distinct source-dependent geometric reason. UM1 remains the
+necessary scalar implication, with unchanged universal coverage.
+
 Use the homogeneous Chow form as coordinates, with component products on the marked space and the full paired coefficient presentation on cycles. The binary spectral form \(\mathcal H_\sigma=\prod_i(v_iA-u_iB)^{n_i}\) is a projection. Its distinguished coefficient is \(h_1=[A^{m-1}B]\mathcal H_\sigma\); on the translated interior \(M_1=-h_1/h_0\). Study the induced torus action on Chow forms where its geometric structure is relevant; do not maintain transverse torus coordinates as a parallel description. Start from [F-0010](../../frameworks/chow-realization/index.md#current-research-direction), [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md), [marked boundary](../../arguments/torus/marked_chow_configuration_boundary.md) and [relative projectivities](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces).
 
 In characteristic zero, the [cycle product isomorphism](../../arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power) identifies the full Chow cycle base with \(\operatorname{Sym}^m S\), including repeated and toric boundary factors. Its plane-section inverse recovers cycle parameters. A comparison with actual source spaces can now use the symmetric-power local rings directly, including along the collision strata.
@@ -608,16 +719,21 @@ neither every tangent integrates nor every repeated realization is known
 to specialize to these zero-jet sources. Do not start another unrestricted
 trace-response calculation or a general endpoint-flatness campaign.
 
-The neglected full-Hilbert boundary alternative below remains informative:
-does a named actual source acquire a non-ACM pure hull at an intrinsic
-limit? The new differential and rank calculations do not determine that
-hull or its cohomology. This tests different geometry, whereas the exact
-incidence probe directly addresses permitted source motion. Their comparative
-payoff remains unestablished; reassess with the research lead before choosing
-the next investigation. The provisional equal-degree affine fibers and
-unequal-degree complete families remain global comparisons, supplying neither
-a fixed-point argument nor universal smoothing. Conductor layers, nilpotent
-flags and isotrivial toric limits remain parked resources.
+The preceding November 30 investigation followed the research lead's
+full-Hilbert boundary alternative: understand invariant limits and their
+pure hulls inside a fixed Chow fiber. The first resolved \((8,8)\) limit
+above has an ACM pure hull
+despite its full coordinate algebra not being flat over the projection
+base. This leaves the possible
+acquisition and contribution of a non-ACM section defect as the substantive
+question. The December 1 [recommended next probe](#the-current-chow-question)
+returns to moving cycles in the reduced exact incidence; the endpoint-divisor
+and fixed-fiber boundary questions remain distinct resources. This is a
+recommendation, with no new deformation calculation or comparative payoff
+theorem claimed. The equal-degree
+affine fibers and unequal-degree complete families remain global
+comparisons; they do not guarantee an invariant CI in every fiber.
+Conductor layers and nilpotent flags remain parked resources.
 
 ### Retained complementary source comparisons
 
@@ -754,6 +870,13 @@ merely because its preceding layer has been computed.
   independent gate. Parameter recovery on distinct spectral support does
   not replace full-chain membership or the norm test. The full Jacobian
   grows with the sources and lies outside the fixed-depth no-go result.
+  The [marked residual-complex comparison](../../arguments/torus/marked_residual_complex_comparison.md)
+  now constructs the natural support homotopy and identifies its central
+  Tor defect. Its central multiplier kills the target socle automatically.
+  The next algebraic input would have to constrain the explicit marked
+  cofactor correction using the full coupled source equations, rather
+  than repeat residual exactness. A different marked construction is not
+  excluded by this calculation.
 
 - **Full plane-family realization (provisional geometry).** The
   [minimal generator bundle comparison](../../arguments/torus/plane_pencil_equation_bundles.md)
@@ -792,16 +915,18 @@ Picard torsion supplies actual descent. A new restriction, verified survivor
 or exact source-denominator obstruction would be consequential. Restricting
 to the smooth root just because its torsion is easier would lose coverage.
 
-A neglected bounded phenomenon is whether an actual full-translated-cycle
-CI can have an intrinsic limit with non-ACM pure hull, even at zero moment.
-One declared member of the explicit \((8,8)\) control, for example
-\(H=z^3x\) and a fixed exceptional quartic pair, is a concrete initial
-probe. Its expected gain is understanding acquisition of a pure section
-defect from actual sources, not finding a nonzero-moment pair. Stop or
-redirect if it only reproduces the known ACM hull; do not classify all
-odd \(H\) by momentum. This does not become a prerequisite for the
-source-presentation, elliptic or carrier routes, and no strict payoff
-ordering of these tasks has been established.
+The bounded full-Hilbert probe has now tested the symmetric
+\(H=z^3x+w^3y\) member of the \((8,8)\) exceptional-pair control.
+Both pure hulls are ACM, by the exact initial-ideal calculation and
+independent Hilbert--Burch verification linked above. A larger iterated
+source calculation supplied no conclusion before being stopped.
+The existence of an actual source with non-ACM pure hulls remains
+interesting, but another odd \(H\) or larger Gröbner calculation is
+not selected merely to continue the examples. The reviewed source comparison
+above now explains why the natural Rao-filtration lift cannot supply a free
+flag and retains the actual source through a flat transform. The missing
+moment cancellation remains explicit; neither result selects another
+coefficient calculation merely to continue this route.
 
 Another independent alternative is the actual normal-cone/marked-Quot comparison on
 a named absorption control. The filtered flag supplies canonical maps;

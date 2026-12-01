@@ -184,6 +184,12 @@ such a pair. The condition \(H\in J\) by itself is too weak:
 but its curve is not a union of the marked translated quartics.
 The second, Jacobian, condition is a genuinely separate test.
 
+For allowed distinct spectral marks, the
+[Jacobian-weighted squarefree version](full_translated_support_compatibility.md#exact-support-recognition-without-multiplicity-powers)
+replaces spectral powers by a lower-degree exact support test on
+heavily repeated strata. It retains the full second membership and
+does not fix generic multiplicities or prove first-moment vanishing.
+
 ## 4. The first moment is a perfect residue pairing of first jets
 
 Assume the hypotheses (2) again. Since \(Y\cap L=\varnothing\),
