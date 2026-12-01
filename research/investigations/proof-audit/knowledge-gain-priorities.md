@@ -764,6 +764,19 @@ trivialization respects changes of generators. Stop if the only
 candidate just rewrites the known spectral polynomial or norm.
 The supported relative Koszul class remains a completed comparison.
 
+The [moving-cut comparison](../../arguments/torus/spectral_cusp_pencil_descent.md)
+now separates the intrinsic norm jet from changes caused by moving a
+slice. After the fixed-point evaluation correction it is independent
+of the choice of cut. A plane through \(V(z,w)\) gives a double-cover
+norm model at infinity for every actual pair. The binomial quartet
+exhibits pointwise descent on that ramified slice and failure on
+general transverse slices. Varying the direction kills the summed
+pure-square contributions. The summed mixed term is still the known
+source residue. A further argument would have to constrain that term
+using the same global equations and their entire translated support.
+The full pencil and full endpoint algebra are stronger descent
+objects, even for that balanced quartet.
+
 The [intermediate carrier](../../arguments/torus/quadric_residual_cartier_geometry.md#retaining-both-actual-equations-in-the-comparison)
 gives another all-cases source map for this comparison. Its pure
 representative is effective Cartier precisely at zero moment, and the
@@ -773,6 +786,13 @@ construction beyond the fixed cubic without requiring cusp-flatness.
 The [powered graph comparison](../../arguments/torus/marked_cusp_trace_modules.md#a-binomial-power-family-with-a-nilpotent-filtration)
 has an unexplained feature beyond that calculation: the extra graph
 directions are nilpotent there and make no contribution to trace.
+The [strict graph gap](../../arguments/torus/strict_cusp_graph_gap.md)
+identifies how its length depends on the actual equations and the
+marked generator. This length can stay constant while the trace
+changes, so the comparison must use the marked multiplication.
+The [ordinary normalization pullback](../../arguments/torus/marked_cusp_trace_modules.md#ordinary-normalization-pullback-cancels-the-marked-first-jet)
+cancels the marked first jet with torsion. Its torsion-free quotient
+retains the jet that needs to be explained.
 Compare the graph enlargement and its multiplication with the
 [attachments on used quadrics](../../arguments/torus/quadric_higher_order_attachment.md)
 of the same source. Ask which pieces the equations and the two endpoint

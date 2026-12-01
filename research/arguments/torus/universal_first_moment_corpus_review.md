@@ -570,6 +570,14 @@ genus by one. The source argument still has to force trace or Cartier
 descent; the graph and genus computation by themselves give no such
 forcing.
 
+The [normalization torsion calculation](marked_cusp_trace_modules.md#ordinary-normalization-pullback-cancels-the-marked-first-jet)
+shows that the first jet cancels on ordinary normalization pullback
+because the removed torsion has the opposite marked action. The
+[first gap of the strict order](strict_cusp_graph_gap.md) varies within
+a single \((8,8)\) Chow fiber. In one of those sources its length stays
+constant under spectral shears although the trace changes. This retains
+the distinction between the marked operator and the size of the quotient.
+
 The [normal-motion image calculation](normal_motion_endpoint_restriction.md)
 is exact but image membership for the prescribed class already amounts
 to zero moment. The [higher-order attachment calculation](quadric_higher_order_attachment.md)
@@ -639,6 +647,13 @@ missing source relation. The fixed cubic construction tests one route:
 the mate produces a disjoint divisor, with successive contact blowups at
 a double mark. The universal formulation also permits a source argument
 through a modulus-compatible norm or an independent torsion relation.
+The [moving-cut calculation](spectral_cusp_pencil_descent.md) gives
+the exact fixed-base-point correction to the carrier norm. It also
+provides ramified slices through the crossing for every actual pair.
+For the binomial quartet, pointwise descent fails on general transverse
+slices and holds on those ramified slices. The aggregate norm is the
+same in both calculations. Ordinary descent of the full pencil or even
+the full endpoint intersection is a separate, stronger condition.
 
 The December 1 review considered seven proof and comparison notes from
 six independent perspectives. Correctness reconstructed the full limit,

@@ -82,6 +82,10 @@ For the remaining full-support and marked-jet implications, use the
 including exact remainder models and the residual-plane boundary comparison.
 For the all-cases cusp formulation on a surface, use the
 [intermediate carrier and actual finite correspondence](arguments/torus/quadric_residual_cartier_geometry.md).
+For the distinction between the cusp norm and the full quadric family,
+use the [pencil descent and moving-cut comparison](arguments/torus/spectral_cusp_pencil_descent.md).
+For source variation at fixed Chow cycle, see the
+[strict graph gap](arguments/torus/strict_cusp_graph_gap.md).
 For the varying quadric restrictions, start at the
 [normal-motion residue image](arguments/torus/normal_motion_endpoint_restriction.md)
 and [higher-order attachment](arguments/torus/quadric_higher_order_attachment.md).

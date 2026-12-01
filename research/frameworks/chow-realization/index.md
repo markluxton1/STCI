@@ -182,8 +182,13 @@ The [selected-block CI family](../../arguments/torus/intrinsic_limits_linked_rao
 has explicit full intrinsic limits. The two directions can share a
 non-ACM pure hull with nonstandard Rao parity and have different finite
 endpoint corrections at zero moment. The [marked cusp trace](../../arguments/torus/marked_cusp_trace_modules.md)
-also distinguishes fixed-Chow source presentations. The open geometric
-question concerns source-imposed relations on the marked multiplication.
+also distinguishes fixed-Chow source presentations. Ordinary
+normalization pullback adds torsion carrying the opposite first jet,
+and its torsion-free quotient retains the marked trace. The
+[strict graph gap](../../arguments/torus/strict_cusp_graph_gap.md)
+varies at fixed bidegree and cycle, and can stay constant when a shear
+changes the moment. The open geometric question concerns source-imposed
+relations on the marked multiplication of the quotient.
 
 The [common translation graph](../../arguments/torus/spectral_translation_projection_graph.md)
 places the marked tangent directions and the exceptional line marking
@@ -196,6 +201,11 @@ is presentation-dependent. The
 [relative plane section](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
 already reduces its supported relative class to the spectral moment
 before pushforward.
+The [quadric-pencil comparison](../../arguments/torus/spectral_cusp_pencil_descent.md)
+shows that the full pencil and endpoint scheme can fail ordinary cusp
+descent. Moving a carrier cut changes its norm by explicit fixed-point
+evaluations. Cuts through the crossing give an all-pair ramified model
+for the corrected aggregate norm.
 
 The [residual Cartier model](../../arguments/torus/quadric_residual_cartier_geometry.md)
 keeps just the first cusp gap and admits a finite graph from every actual
