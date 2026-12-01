@@ -165,6 +165,6 @@ asserted to come from a family of actual ambient CI realizations.
 The carrier geometry now distinguishes balance by effective Cartierness,
 complete-intersection structure on the anticanonical carrier and this
 one-unit genus jump. None follows merely from ACMness of an image. The separate
-[actual graph calculation](finite_graph_cusp_trace.md) retains the source
+[actual graph calculation](marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint) retains the source
 equations; the unrestricted implication from those equations to the
 balanced stratum remains open.

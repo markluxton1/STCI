@@ -268,12 +268,12 @@ explicit pure non-ACM control demonstrates this weaker criterion but
 is excluded from actual CI boundaries by its Hilbert polynomial.
 The [section-cohomology inequalities](boundary_section_cohomology.md#2-the-whole-section-hull-profile-is-constrained)
 give further necessary restrictions. Neither establishes the needed
-universal vanishing. Showing that one opposite hull is always ACM would suffice,
-but would be stronger than UM1; cancellation in non-ACM hulls could
-also suffice. The additional
+universal vanishing. The
 [actual AS7 test](chow_spectral_directional_filtration.md#a-further-actual-source-test)
-again has two ACM hulls. There is still neither a theorem that one
-hull must be ACM nor an actual counterexample in this investigation.
+has two ACM hulls. The [selected-block construction](intrinsic_limits_linked_rao_defects.md)
+gives balanced actual sources with two non-ACM hulls, so an argument
+using the opposite limits needs to allow cancellation with a section
+defect at both ends.
 
 The direct attempt to lift the source's Rao filtration to \(N\)
 has a [structural limitation](../normal-geometry/source_specialization_and_linkage.md#why-lifting-the-rao-filtration-cannot-give-a-free-flag):

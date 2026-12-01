@@ -336,42 +336,20 @@ the cycle-recovery corollary uses the characteristic-zero interpolation
 theorem. The quartics' common ruling class and the requirement of the
 entire translated cycle are essential to that bound.
 
-The [same-pair restriction probe](quadric_pencil_endpoint_residues.md)
-now calculates all six mixed-minor endpoint residues on the entire
-unused quadric pencil, including repeated components. It identifies
-\(M_1\) with the first-order response of the ambient Jacobian
-residue; the intrinsic Jacobian has a compensating term that keeps
-the local intersection length fixed. Global reciprocity cancels the
-opposite endpoint responses and does not force either to vanish.
-The critical-degree separator condition has now been identified with
-\(M_1=0\) by the [normal-motion calculation](normal_motion_endpoint_restriction.md).
-In the balanced case the prescribed endpoint class is already zero.
-Its plane-gluing condition on the reducible infinite quadric is the
-existing first-jet cofactor class, so it is a completed equivalence
-rather than a separate auxiliary lifting problem still to solve.
+For the original equations, the [endpoint residue response](quadric_pencil_endpoint_residues.md)
+and [normal-motion image](normal_motion_endpoint_restriction.md)
+retain the same pair throughout the unused pencil. Reciprocity cancels
+the two endpoint responses in sum. The critical image criterion recovers
+zero moment, and needs an independent source argument to force it.
 
-The [attachment-position comparison](quadric_attachment_positions.md)
-answers a different geometric question. Full local attachments,
-including persistence in the pencil direction, permit arbitrary used
-quadric positions in an explicit relative family. For the actual
-fixed-carrier pairs, the same ambient mate cannot contain the first
-longitudinal term of their product; this forces the weighted mean
-position to vanish. The latter is the established fixed-carrier
-descent proof, now compared directly with the full attachments.
-The [residual-section characterization](quadric_residual_cartier_geometry.md)
-realizes balance for an arbitrary arrangement as effective Cartierness
-of the weighted residual representatives on a fixed partial normalization
-of that quartic carrier. It isolates the first missing coefficient;
-full descent to the original carrier would impose additional conditions
-that actual CIs need not satisfy. Both global equations are retained in
-the finite graph comparison, but universal effective Cartier descent
-at the cusp is not proved.
-Its [geometric development](spectral_carrier_genus_and_limits.md)
-identifies a one-unit genus jump on the balanced locus and a single
-embedded cusp point in the flat limit of unbalanced representatives.
-All pure representatives remain ACM in their new \(\mathbf P^4\)
-embedding; their effective Cartier and complete-intersection structure,
-rather than ACMness alone, distinguish balance.
+[Local attachment types](quadric_attachment_positions.md) allow arbitrary
+quadric positions in a relative family. The
+[intermediate carrier](quadric_residual_cartier_geometry.md) gives the
+all-cases comparison with the cusp, using a finite graph of the actual
+source. Its weighted residual representative is effective Cartier at
+zero moment, and its [genus and flat limits](spectral_carrier_genus_and_limits.md)
+give a geometric test for this distinction. The equations'
+implication to Cartier descent remains open.
 
 The synthesis with the modulus, Hamiltonian, residue, normal-structure,
 carrier and interpolation accounts yields the recovery and restriction-rank

@@ -27,12 +27,11 @@ The homogeneous spectral coefficient \(h_1=[A^{m-1}B]\mathcal H_\sigma\) defines
 
 In characteristic zero the [product Chow image is the symmetric power of the single-orbit Chow surface](../../arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power), including repeated and boundary factors. This supplies the cycle base for comparing forgetful maps with the actual CI source. The [general geometric program](../../investigations/proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) connects the moduli spaces, forgetful maps and realization locus; choose examples when they illuminate these questions, reveal new phenomena or test constructions, rather than treating a particular collision as the research agenda.
 
-## Scope
+### Actual invariant limits and Hilbert boundaries
 
-The [December 1 reassessment](../../investigations/proof-audit/knowledge-gain-priorities.md#the-current-chow-question)
-recommends comparing actual cycle movement in the reduced translated CI
-incidence. That probe has not yet been undertaken. The preceding boundary
-investigation remains a resource:
+The [research queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+compares source-imposed relations on the actual realization image. The
+fixed-cycle boundary investigation supplies a complementary control:
 [deformation to an invariant ideal](../../arguments/torus/chow_source_parameter_geometry.md#deforming-to-an-invariant-boundary-and-preserving-the-coefficient)
 inside a fixed Chow fiber, without requiring an invariant original CI.
 The longitudinal limits preserve the entire Chow point and hence
@@ -50,8 +49,9 @@ cannot give such a free flag: every proper lifted stage is nonfree
 and its reflexive hull is all of \(N\). A different free flag only
 [to first order](../../arguments/torus/chow_section_parity_defect.md#5-only-the-first-order-pairing-needs-to-vanish)
 would suffice, but UM1 needs only the weaker cross-pairing cancellation.
-Neither is known for arbitrary actual CI limits; the one-ACM-hull
-assertion is also unresolved and is not a prerequisite.
+Neither is known for arbitrary actual CI limits. The
+[selected-block family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
+has two non-ACM pure hulls even at zero moment.
 The [actual flat transform](../../arguments/torus/chow_hilbert_source_geometry.md#5-a-flat-transform-retaining-the-actual-degeneration)
 supplies a finite-flat cyclic model on a modified base without requiring
 an ACM pure hull. It retains the full Rees source and unchanged moment,
@@ -62,6 +62,8 @@ quartic comparison separates degeneration of the equation marking from
 loss of Gorensteinness: the residue pole and Jacobian zero cancel even
 on a CI flat transform. No extra numerator order can be required for
 UM1; an actual balanced source fails that stronger condition.
+
+## Scope
 
 For positive degrees \(a,b\) with \(ab=4m\), study the image of actual
 proper homogeneous pairs \((F_a,G_b)\) whose **entire fundamental cycle**
@@ -189,6 +191,19 @@ is presentation-dependent. The
 [relative plane section](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
 already reduces its supported relative class to the spectral moment
 before pushforward.
+
+The [residual Cartier model](../../arguments/torus/quadric_residual_cartier_geometry.md)
+keeps just the first cusp gap and admits a finite graph from every actual
+source. Effective Cartierness of the weighted representative is equivalent
+to zero moment. The [genus and flat-limit comparison](../../arguments/torus/spectral_carrier_genus_and_limits.md)
+exhibits a jump of one and a compensating embedded point for those
+representatives. The source-to-Cartier implication remains the open step.
+The [normal-motion restriction](../../arguments/torus/normal_motion_endpoint_restriction.md)
+and [higher-order attachment](../../arguments/torus/quadric_higher_order_attachment.md)
+retain different parts of the two original equation restrictions.
+The image condition recovers zero moment as an equivalence. A source
+argument would have to force that image condition or another vanishing
+relation.
 
 The [full-support compatibility test](../../arguments/torus/full_translated_support_compatibility.md)
 uses a Jacobian-weighted squarefree spectral equation and the full

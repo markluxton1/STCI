@@ -80,6 +80,11 @@ and [complete scheme-fiber classification for total multiplicity at most four](a
 For the remaining full-support and marked-jet implications, use the
 [focused literature and repository review](literature/full_support_compatibility_review.md),
 including exact remainder models and the residual-plane boundary comparison.
+For the all-cases cusp formulation on a surface, use the
+[intermediate carrier and actual finite correspondence](arguments/torus/quadric_residual_cartier_geometry.md).
+For the varying quadric restrictions, start at the
+[normal-motion residue image](arguments/torus/normal_motion_endpoint_restriction.md)
+and [higher-order attachment](arguments/torus/quadric_higher_order_attachment.md).
 
 For local equation comparison and specialization use [conormal and actual
 quartic symbols](arguments/quartic_specialization_and_symbols.md), the

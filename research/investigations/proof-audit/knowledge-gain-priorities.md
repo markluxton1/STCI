@@ -544,9 +544,9 @@ The sole current research objective is the universal first-moment conjecture, \(
 
 ### The current Chow question
 
-**Recommended next probe (December 1, global reassessment).** Return to the
-image of the actual homogeneous CI source under the full Chow map, allowing
-the cycle to move. Let \(\mathcal U_{a,b}\) be the proper CI-ideal source,
+**Comparison with exact source incidence.** Consider the image of the
+actual homogeneous CI source under the full Chow map, allowing the cycle
+to move. Let \(\mathcal U_{a,b}\) be the proper CI-ideal source,
 \(\chi_{a,b}\) its Chow map, and \(\mathcal C_m^{\rm tr}\) the
 entire translated-cycle locus. The controlling space is
 \[
@@ -589,8 +589,9 @@ remain substantive global resources. A relative conductor-character
 proposal needs a specified varying-carrier stratum and a new comparison
 before reopening the parked route. Specialization of the actual Sylvester
 module is a worthwhile auxiliary map question, but by itself remains
-within a fixed cycle. Neither alternative presently has a comparably
-concrete new test of which Chow points are realized.
+within a fixed cycle. Compare bounded probes by the specific source data
+they retain and what their outcome would tell us about the realization
+image.
 
 **Preceding boundary investigation (November 30).** Following the research lead's
 correction, this investigation pursued **deformation to invariant ideals**, without requiring
@@ -617,8 +618,8 @@ allows nonzero Rao defect and opposite signs in equal degrees if those
 signs lie in separate operator-stable layers. Its strictness witness
 is pure and non-ACM but cannot come from a degree-64 CI boundary.
 The [symmetric AS7 probe](../../arguments/torus/chow_spectral_directional_filtration.md#a-further-actual-source-test)
-has both pure hulls ACM; the general one-ACM-hull assertion remains
-unsettled. The subsequent source comparison proves that
+has both pure hulls ACM. The [selected-block construction](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
+gives actual sources whose two pure hulls are both non-ACM. The subsequent source comparison proves that
 [pulling back the Rao filtration](../../arguments/normal-geometry/source_specialization_and_linkage.md#why-lifting-the-rao-filtration-cannot-give-a-free-flag)
 cannot supply a free flag: proper preimages have full rank and nonzero
 finite quotient, and reflexive saturation erases them. A different
@@ -765,6 +766,20 @@ map or hypothesis is lost. Check that the proposed section or
 trivialization respects changes of generators. Stop if the only
 candidate just rewrites the known spectral polynomial or norm.
 The supported relative Koszul class remains a completed comparison.
+
+The [intermediate carrier](../../arguments/torus/quadric_residual_cartier_geometry.md#retaining-both-actual-equations-in-the-comparison)
+gives another all-cases source map for this comparison. Its pure
+representative is effective Cartier precisely at zero moment, and the
+[actual graph order](../../arguments/torus/marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
+detects the same condition by trace descent. This supplies a candidate
+construction beyond the fixed cubic without requiring cusp-flatness.
+Ask what aspect of the original two-equation source could make the
+trace descend. The [normal-motion residue image](../../arguments/torus/normal_motion_endpoint_restriction.md)
+returns an equivalent scalar condition, so requiring image membership
+needs independent geometric justification. The
+[attachments on used quadrics](../../arguments/torus/quadric_higher_order_attachment.md)
+retain actual local orders; a general connection to the cusp gluing
+would need a map preserving the same source and weighted lengths.
 
 Provisional equal-degree affine fibers and unequal-degree complete families
 remain global comparisons. Conductor layers, nilpotent flags and the

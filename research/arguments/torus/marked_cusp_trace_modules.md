@@ -8,6 +8,27 @@ Let \(k\) be algebraically closed of characteristic zero. A proper homogeneous C
 
 At \(w=1\), let \(s=z/x\) in the generic algebra, \(R=k[[s^2,s^3]]\), and \(N=k[[s]]\). The completed graph algebra \(M\) is obtained by adjoining \(s^2,s^3\) to the actual local CI algebra \(E\) in its generic algebra. On each reduced branch \(s\) is a smooth local parameter. Integrality of \(s^2,s^3\) follows from integrality on the reduced branches and the generic nilradical. As an \(R\)-module \(M\) is finite and torsion-free of rank \(m\). The operator \(T\) given by multiplication by \(y\) has characteristic polynomial \(\prod_i(\lambda-q_i s)^{n_i}\) over \(k((s))\) and trace \(sM_1\).
 
+The graph over the [intermediate carrier](quadric_residual_cartier_geometry.md#retaining-both-actual-equations-in-the-comparison)
+has this same order \(M=E[s^2,s^3]\). Its enlargement \(M^+=E[s]\)
+is finite free over \(N\), of rank \(m\), and \(s^2 M^+\subset M\).
+Indeed \(E\) is finite free of rank \(m\) over \(k[[y]]\), since \(y\)
+has order one on each reduced branch. The characteristic polynomial
+\(\prod_i(T-y/q_i)^{n_i}\) makes \(s\) integral and, rewritten monically
+in \(y\), makes the enlargement finite over \(N\). Torsion-freeness
+then gives freeness.
+The reduced branch values of \(z,x,y\) in this chart have orders
+\(4,3,1\) in \(s\); those of \(s^2,s^3\) start at order two.
+For any element of \(M\), the coefficient of \(s\) in its multiplication
+trace is therefore the common linear-\(y\) coefficient times \(M_1\).
+Trace discards the generic nilpotents with their actual lengths retained
+as multiplicities. In particular,
+\[
+\operatorname{Tr}_{M^+/N}(M)\subset R\quad\Longleftrightarrow\quad M_1=0.
+\]
+This recognizes the cusp gap on the entire actual graph order.
+Integrality over the nonnormal ring \(R\) alone does not give this trace
+descent.
+
 To see where its first coefficient resides, let \(U\) be any finite torsion-free \(R\)-module and put \(\overline U=NU\). This is free over \(N\) and \(s^2\overline U\subset U\). Choose an \(N\)-basis from \(U\) lifting a basis modulo \(s\). The remaining subspace of \(U/s^2\overline U\) in \(s\overline U/s^2\overline U\) can be made coordinate by a constant basis change. This gives \(U\simeq R^a\oplus N^b\). In this decomposition the diagonal blocks of an endomorphism lie in \(\operatorname{Mat}_a(R)\) and \(\operatorname{Mat}_b(N)\). Thus \(\mu(U,T)=[s]\operatorname{Tr}_{k((s))}(T)\) is the first coefficient of the trace on the \(N\)-block. Maps \(N\to N\) factoring through a free \(R\)-module form the conductor \(s^2N\), since \(\operatorname{Hom}_R(N,R)=s^2N\). Equivalently, the stable endomorphism algebra in the chosen decomposition is \(\operatorname{Mat}_b(k[s]/s^2)\), and the first trace coefficient depends only on this marked stable class. In particular \(\mu(M,T)=M_1\).
 
 ## Fixed Chow fiber: powered equations and nonfree summands
@@ -34,6 +55,68 @@ The existing collided quartet \(F=x^4-z^3w,\ G=y^4-4xyw^2+3zw^3\) supplies a str
 \]
 The generic traces on kernel and quotient are \(s\) and \(-s\). Underlying nontrivial extension reduces to the cusp syzygy below; the marked cancellation follows by trace additivity.
 
+### A binomial power family with a nilpotent filtration
+
+The binomial power family also gives a nilpotent-filtration explanation
+for trace descent. In this calculation \(B=M^+\), \(B^\dagger=M\),
+and the cusp and regular base rings are denoted by \(C\) and \(R\),
+respectively.
+
+Take the global pair
+\[
+ ((x^4-z^3w)^r,\ (y^4-zw^3)^e),\qquad r,e\ge2.    \tag{G4}
+\]
+It is a proper CI of degrees \((4r,4e)\), with entire cycle
+\(re\) times each of the four quartics at \(q^4=1\).
+Neither quartic belongs to the ideal as a generator. This uses the
+known quartet and its powers, not a new class of balanced cycles.
+
+On \(w=1\), put \(u=x-s^3\), \(v=y^4-s^4-su\). Then
+\[
+ B=R[u,v,y]/(u^r,v^e,y^4-s^4-su-v),                 \tag{G5}
+\]
+with the finite-algebra completion understood. It is \(R\)-free on
+\(u^iv^jy^k\), where \(i<r,j<e,k<4\). This is the actual pure
+graph enlargement: substitution gives
+\((x^4-z^3)^r=x^{3r}u^r\), \((y^4-z)^e=v^e\).
+The displayed algebra agrees with the graph after inverting \(x\),
+and \(x=s^3+u\) is a nonzerodivisor, so saturation gives equality.
+
+Since \(x=s^3+u\) and \(z=s^4+su\), the smaller actual graph is
+\[
+ B^\dagger=C[u,v,y,su],\qquad
+ \boxed{B^\dagger\simeq C^{4e}\oplus R^{4e(r-1)}}  \tag{G6}
+\]
+as a \(C\)-module. In its unique basis expansion, the coefficients
+with \(i=0\) belong to \(C\), while those with \(i\ge1\) may
+belong to \(R\). This rule is preserved by
+\(y^4=s^4+v+su\), so it defines a subalgebra containing the listed
+generators. Conversely \(R=C+Cs\), and \(u,su\) supply every
+allowed coefficient on a positive power of \(u\).
+
+Its rank is \(4re\), but its minimal number of \(C\)-generators is
+\(4e+8e(r-1)>4re\). Hence it is genuinely nonflat over the cusp
+base. Nevertheless, for an element with basis coefficients \(a_{ijk}\),
+\[
+ \boxed{\operatorname{Tr}_{B/R}(b)=4re\,a_{000}(s)\in C
+                    \quad(b\in B^\dagger).}        \tag{G7}
+\]
+Terms involving \(u\) or \(v\) are nilpotent and have trace zero;
+\(y,y^2,y^3\) also have trace zero. The remaining coefficient is
+in \(C\) by (G6). Equivalently,
+\(\chi_y(T)=(T^4-s^4)^{re}\).
+
+There is a structural reason. The ideal \(uB\subset B^\dagger\)
+is nilpotent, and
+\[
+ B^\dagger/uB=C[v,y]/(v^e,y^4-s^4-v)
+\]
+is free of rank \(4e\) over \(C\). The \(u\)-filtration of
+\(B\) has \(r\) identical generic layers. Its trace is therefore
+\(r\) times the quotient trace: the directions responsible for
+nonflatness do not affect it. No such filtration has been established
+for an arbitrary actual pair.
+
 ## The full pullback and opposite endpoint comparison
 
 Use \(0\to N\xrightarrow{h\mapsto(-s^3h,s^2h)}R^2\xrightarrow{(1,s)}N\to0\). Multiplication by \(s\) lifts as the matrix with rows \((0,s^2),(1,0)\), acting on the kernel by \(-s\). For a general marked module, trace additivity in a free presentation yields \(\mu(\Omega U,\Omega T)=-\mu(U,T)\). A marked stable self-syzygy would suffice, but ordinary two-periodicity does not imply it.
@@ -55,8 +138,21 @@ Finite duality gives
 \omega_M=\operatorname{Hom}_E(M,E)\otimes_E\omega_E
         =\operatorname{Hom}_R(M,R)\,ds/s^2 .
 \]
-Here \(E,R\) are Gorenstein, and \(E\to M\) is finite and birational with the actual generic nilpotents retained. The covector \(a\mapsto\operatorname{Tr}(ya)\,ds/s^2\) has residue \(a(0)M_1\), since all reduced restrictions of \(a\) have the same constant at the graph endpoint. Thus it is regular exactly when \(M_1=0\). On each reduced branch (z=alpha_i s^4) gives (ds/s^2=dz/(4zs)). Multiplication trace kills the nilradical, so trace transitivity on these branches pushes the covector to (amapstooperatorname{Tr}_{E/k((z))}(axy/(4z^2)),dz), using (s=z/x). The CI residue–trace identity and (xyM_{12}=2zM_{03}) then give multiplication by (M_{03}/(2z)) in the relative adjunction frame, up to orientation. This recovers the [endpoint membership criterion](chow_endpoint_spectral_module_and_cores.md) by [finite duality](https://stacks.math.columbia.edu/tag/0BUK). The local quartic CI \((x-y^3,z-y^4)\) on \(w=1\) has \(E=M=N\), \(T=s\), and nonzero moment.
+Here \(E,R\) are Gorenstein, and \(E\to M\) is finite and birational with the actual generic nilpotents retained. The covector \(a\mapsto\operatorname{Tr}(ya)\,ds/s^2\) has residue \(a(0)M_1\), since all reduced restrictions of \(a\) have the same constant at the graph endpoint. Thus it is regular exactly when \(M_1=0\). On each reduced branch, \(z=\alpha_i s^4\) gives
+\(ds/s^2=dz/(4zs)\). Multiplication trace kills the nilradical, so trace
+transitivity on these branches pushes the covector to
+\[
+a\longmapsto \operatorname{Tr}_{E/k((z))}\!\left(\frac{axy}{4z^2}\right) dz,
+\]
+using \(s=z/x\). The CI residue–trace identity and
+\(xyM_{12}=2zM_{03}\) then give multiplication by \(M_{03}/(2z)\)
+in the relative adjunction frame, up to orientation. This recovers the [endpoint membership criterion](chow_endpoint_spectral_module_and_cores.md) by [finite duality](https://stacks.math.columbia.edu/tag/0BUK). The local quartic CI \((x-y^3,z-y^4)\) on \(w=1\) has \(E=M=N\), \(T=s\), and nonzero moment.
 
 ## Assessment
 
+The independently checked graph and binomial power-family calculations
+retain the original generic algebras and their weights.
+[Kleiman–Lipman–Ulrich's square presentation](https://www.math.purdue.edu/~jlipman/papers/m-point.pdf)
+requires relative perfectness of grade one. An argument applying it here
+would still need that hypothesis for the actual graph.
 The cusp identifies \(M_1\) with a marked stable trace, and the powered constructions exhibit different cusp modules in a fixed Chow fiber. A vanishing argument still requires a relation from the original global equations, as in the [opposite endpoint compatibility comparison](opposite_endpoint_moment_compatibility.md). The [invariant-limit calculation](intrinsic_limits_linked_rao_defects.md) tests which structures the actual equations retain in such limits.

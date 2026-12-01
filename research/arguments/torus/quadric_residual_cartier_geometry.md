@@ -122,7 +122,14 @@ Indeed
 \[
                    E=h_0Y^m+h_1Y^{m-1}s\pmod{s^2}. \tag{C5}
 \]
-The theorem includes collisions and unequal multiplicities. Its ring
+Where \(Y\ne0\) on the normalization chart, divide \(E\) by \(h_0Y^m\).
+The result is \(\prod_i(1-q_i s/Y)^{n_i}\). It is precisely the normalized
+function from the [marked spectral cusp](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
+after substituting \(t=s/Y\) for the spectral parameter at infinity.
+The two constructions detect the same missing linear coefficient.
+Here (C5) tests regular Cartier descent at \(s=Y=0\), where the division
+by \(Y^m\) is only a rational comparison. The theorem includes collisions
+and unequal multiplicities. Its ring
 calculation works in every characteristic, interpreting the weights
 in the field. Characteristic zero is retained for the UM1 question.
 
@@ -172,7 +179,7 @@ Cartier at the cusp point. A locally free presentation of the pushed
 module is not assumed or required as the target; it would be a stronger
 method whose hypotheses would need their own proof.
 
-The [actual cusp-order calculation](finite_graph_cusp_trace.md)
+The [actual cusp-order calculation](marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
 identifies the graph ring as \(A[s^2,s^3]\), distinct from its
 finite free enlargement \(A[s]\) over \(k[[s]]\). The target is
 descent of its multiplication traces to \(k[[s^2,s^3]]\).

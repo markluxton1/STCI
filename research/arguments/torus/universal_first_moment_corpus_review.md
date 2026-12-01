@@ -172,7 +172,7 @@ The table compares all ten frameworks. The source/residue statements retain the 
 | [F-0007 Residual construction](../../frameworks/residual-construction/index.md) | Once-link source recovery and its Ext specialization differ from full-primary attachment; geometric absorption/graph questions retain independent content. |
 | [F-0008 Spectral roots](../../frameworks/spectral-roots/index.md) | Full-root Picard torsion includes conductor gluing and still needs ambient source lifts; elliptic contact strata separate these conditions and saturation. |
 | [F-0009 Local cohomology](../../frameworks/local-cohomology/index.md) | Actual annihilator layers dualize attachment, not finite vertex Rao. A positive bounded quartic-ancestor pair has residual outside the translated-cycle incidence; that source question remains independent. |
-| [F-0010 Chow realization](../../frameworks/chow-realization/index.md) | The product cycle base is the symmetric power of the single-orbit Chow surface, including collisions and boundary factors. Exact realization/norm tests and the degree-specific spectral images do not determine actual CI fibers over that base. General repeated-cycle realization and UM1 remain open. |
+| [F-0010 Chow realization](../../frameworks/chow-realization/index.md) | The full-Chow fiber is described pointwise by embedded generic ideals and finite quotients. The spectral projection forgets the longitudinal position and has scheme fibers with collision nilpotents. The central length and socle test recognizes a specified CI lift. The generic image of the actual CI locus in arbitrary degree remains open. |
 
 ## III. Relevant literature, strongest applicable statements and non-implications
 
@@ -540,6 +540,49 @@ universal smoothing argument. The [strategic queue](../../investigations/proof-a
 prioritizes geometric relations from the same two equations at generic
 points of realization components. The selected-block family tests whether
 a proposed relation retains the marked attachments.
+
+### Chow fibers and the all-cases cusp comparison
+
+The actual embedded CI, its full Chow form and its spectral polynomial
+determine successively less. The
+[full-Chow classification](full_chow_scheme_fibers.md) is at the level
+of geometric points and retains generic embedded ideals and finite
+quotients. The [spectral fiber](spectral_chow_fibers.md) is a scheme
+fiber of the symmetric-power projection. Its nilpotents can occur with
+distinct full Chow factors. The
+[central length and socle criterion](chow_fiber_ci_recognition.md)
+recognizes a specified pure lift as a homogeneous CI. It leaves open
+which actual realization components impose \(h_1=0\). A comparison
+confined to a fiber of the spectral polynomial already fixes \(h_1\).
+
+The [finite correspondence to the intermediate carrier](quadric_residual_cartier_geometry.md#retaining-both-actual-equations-in-the-comparison)
+adds an actual-source model to the all-cases cusp formulation. The
+[normalized cusp period](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
+and the local Cartier equation detect the same first gap. The original
+CI gives a finite graph, whose [whole-order multiplication trace](marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
+descends exactly at zero moment. A power family shows that descent
+can hold on a nonflat graph. The [genus comparison](spectral_carrier_genus_and_limits.md)
+shows on the pure representative that the first gap changes arithmetic
+genus by one. The source argument still has to force trace or Cartier
+descent; the graph and genus computation by themselves give no such
+forcing.
+
+The [normal-motion image calculation](normal_motion_endpoint_restriction.md)
+is exact but image membership for the prescribed class already amounts
+to zero moment. The [higher-order attachment calculation](quadric_higher_order_attachment.md)
+retains the way the same equations restrict at used quadrics, including
+when first-order departure is insufficient.
+[Local attachment types allow arbitrary positions](quadric_attachment_positions.md#the-ambient-source-imposes-the-positional-relation)
+until an ambient equation condition is imposed. A proposed general
+comparison should give a source map from those restrictions to the
+cusp trace and explain how it retains the generic weights. The
+[plane Poisson control](residual_plane_poisson_boundary.md)
+also shows why retaining data on a single cut cannot substitute for
+coupling across the actual equation pencil. The
+[marked residual complex](marked_residual_complex_comparison.md)
+exhibits the source-dependent correction lost in an unmarked central
+homotopy. These are tests of a proposed common-source relation, and
+supply no further class of proved moment vanishing.
 
 ### Synthesis coverage and stopping judgment
 

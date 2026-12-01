@@ -95,6 +95,13 @@ the balanced locus for \(b>4\); they do not construct a balanced
 non-invariant counterexample. The actual realization image and its
 embedded source fibers remain distinct from this now identified cycle base.
 
+The [intermediate quadric carrier](arguments/torus/quadric_residual_cartier_geometry.md)
+gives a finite correspondence from every actual source to a model that
+retains the first cusp gap. Its pure weighted representative is effective
+Cartier exactly at zero moment. The [actual graph trace](arguments/torus/marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
+uses the full source multiplication, including nonfree graph orders.
+Whether the equations force trace descent on that graph remains open.
+
 The [full-Chow scheme fibers](arguments/torus/full_chow_scheme_fibers.md)
 are classified pointwise by embedded generic ideals and finite point defects;
 pure doubles of the smooth quartic have explicit conormal-quotient spaces.
