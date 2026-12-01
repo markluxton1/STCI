@@ -95,6 +95,8 @@ For first-order transport of the distinguished factor through the
 actual image, see the [spectral shear test](arguments/torus/factorable_frame_shear.md).
 For the framed jet determined by the full cuts and the
 one-end symmetry criterion, see the [embedded endpoint frames](arguments/torus/two_endpoint_cut_frames.md).
+For vanishing through thickness \(\ell\) when the cuts are jointly
+exchanged, see [matched endpoint exchange](arguments/torus/matched_endpoint_exchange.md).
 For an equation-forcing range with mixed multiplicities, see the
 [paired residual endpoint bound](arguments/torus/paired_residual_endpoint_bound.md).
 The [paired conormal estimate](arguments/torus/paired_conormal_endpoint_separation.md)

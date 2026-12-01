@@ -102,6 +102,10 @@ subject to the stated jet-rank or equal-degree condition.
 The [embedded endpoint frames](two_endpoint_cut_frames.md)
 also give vanishing when one cut is invariant under a nontrivial
 scaling of its endpoint coordinate, with the opposite cut fixed.
+The [joint endpoint exchange](matched_endpoint_exchange.md) gives
+vanishing through thickness \(\ell\) when exchanging \(z,w\) fixes the
+embedded cut by \((zw)^\ell\). It applies to actual examples beyond the
+residual bound with trivial diagonal stabilizers on both plane cuts.
 The [sign-symmetry theorem](chow_acm_parity_vanishing.md)
 proves vanishing for every sign-invariant ACM translated arrangement,
 regardless of Hilbert numerator. Both invariant pure hulls of a hypothetical

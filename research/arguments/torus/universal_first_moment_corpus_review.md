@@ -679,7 +679,11 @@ The [embedded endpoint comparison](two_endpoint_cut_frames.md)
 shows that the two static embedded cuts already determine the
 framed first moment. Thicker cuts by \((zw)^\ell\) determine the
 first \(\ell\) power sums. One-end scaling symmetry forces descent
-without a residual degree bound. The [single-factor shear](factorable_frame_shear.md)
+without a residual degree bound. The [joint endpoint exchange](matched_endpoint_exchange.md)
+forces all \(\ell\) moments through the opposite-end residue sign.
+There are actual high-residual examples with this joint exchange and
+trivial diagonal stabilizers on both plane cuts.
+The [single-factor shear](factorable_frame_shear.md)
 cannot yield a flat first-order image of an actual source:
 the plane-cut derivation test is incompatible with its endpoint
 lengths \(m,3m\). The [tilted endpoint jet comparison](tilted_endpoint_conormal_jets.md)

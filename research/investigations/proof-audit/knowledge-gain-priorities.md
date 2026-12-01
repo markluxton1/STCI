@@ -794,11 +794,13 @@ scheme retains the marked norm if both endpoint frames are kept.
 A source relation forcing that framed norm to descend would extend
 vanishing beyond the residual estimates.
 The [embedded endpoint frame comparison](../../arguments/torus/two_endpoint_cut_frames.md)
-now identifies the scalar directly from the two original cuts and
-gives one-end scaling symmetry as such a source condition. Compatible
-binary ideals suffice to glue a proper pair. The remaining UM1
-question is what an actual lift with the entire ordered support
-forces on the common residue of the cuts.
+identifies the scalar directly from the two original cuts and
+gives one-end scaling symmetry as a source condition. The [joint endpoint exchange](../../arguments/torus/matched_endpoint_exchange.md)
+also forces vanishing through the preserved thickness, even with
+trivial diagonal stabilizers of both cuts. Compatible binary ideals
+suffice to glue a proper pair. The remaining UM1 question is what an
+actual lift with the entire ordered support forces on the common
+residue of cuts without a sign-changing identification.
 The [first-order shear proof](../../arguments/torus/factorable_frame_shear.md)
 rules out flat transport by changing one factor on the separated
 model. The [tilted jet test](../../arguments/torus/tilted_endpoint_conormal_jets.md)

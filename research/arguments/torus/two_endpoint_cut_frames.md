@@ -87,6 +87,12 @@ weighted power sums. Equivalently their normalized framed norms
 agree through order \(\ell\). See [the endpoint response](quadric_pencil_endpoint_residues.md)
 and [Cattani–Dickenstein–Sturmfels](https://arxiv.org/abs/alg-geom/9404011).
 
+The comparison of formal residues precedes their spectral interpretation.
+It also applies to a transformed pair with the same cut whose ordered
+support changes. In particular the [joint endpoint exchange](matched_endpoint_exchange.md)
+forces all \(\ell\) determined moments to vanish even if neither
+individual cut has a diagonal symmetry.
+
 ## One fixed cut can force descent
 
 Suppose the embedded \(w=0\) cut is preserved under the

@@ -226,6 +226,9 @@ the uniform eigen-equation bound.
 The [embedded endpoint frames](../../arguments/torus/two_endpoint_cut_frames.md)
 determine the first moment from the two complete static cuts and
 force descent under a nontrivial scaling symmetry of one cut.
+The [joint endpoint exchange](../../arguments/torus/matched_endpoint_exchange.md)
+forces vanishing through the preserved thickness even when neither
+individual plane cut has scaling symmetry.
 The [single-factor shear](../../arguments/torus/factorable_frame_shear.md)
 has no flat first-order image after blowdown for an actual
 source. The [tilted conormal jets](../../arguments/torus/tilted_endpoint_conormal_jets.md)
