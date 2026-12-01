@@ -27,6 +27,42 @@ The homogeneous spectral coefficient \(h_1=[A^{m-1}B]\mathcal H_\sigma\) defines
 
 In characteristic zero the [product Chow image is the symmetric power of the single-orbit Chow surface](../../arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power), including repeated and boundary factors. This supplies the cycle base for comparing forgetful maps with the actual CI source. The [general geometric program](../../investigations/proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) connects the moduli spaces, forgetful maps and realization locus; choose examples when they illuminate these questions, reveal new phenomena or test constructions, rather than treating a particular collision as the research agenda.
 
+### Actual invariant limits and Hilbert boundaries
+
+The [research queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+compares source-imposed relations on the actual realization image. The
+fixed-cycle boundary investigation supplies a complementary control:
+[deformation to an invariant ideal](../../arguments/torus/chow_source_parameter_geometry.md#deforming-to-an-invariant-boundary-and-preserving-the-coefficient)
+inside a fixed Chow fiber, without requiring an invariant original CI.
+The longitudinal limits preserve the entire Chow point and hence
+\(h_1\). An invariant ACM **pure hull** is already enough to compute
+its vanishing, even when the full limit is non-CI and has embedded
+points. The remaining source-dependent question concerns the contribution
+of the section-parity defect when the pure hull is non-ACM.
+The [specialization head comparison](../../arguments/normal-geometry/source_specialization_and_linkage.md#the-section-defect-head-survives-endpoint-removal)
+identifies its actual-family source under the full-fiber saturation
+hypothesis. A [free multiplication filtration](../../arguments/torus/chow_section_parity_defect.md#4-a-multiplication-filtration-is-sufficient)
+is sufficient even with mixed signs and nonzero defect. Its explicit
+strictness control is not a possible CI boundary. The
+[natural lift of the Rao filtration](../../arguments/normal-geometry/source_specialization_and_linkage.md#why-lifting-the-rao-filtration-cannot-give-a-free-flag)
+cannot give such a free flag: every proper lifted stage is nonfree
+and its reflexive hull is all of \(N\). A different free flag only
+[to first order](../../arguments/torus/chow_section_parity_defect.md#5-only-the-first-order-pairing-needs-to-vanish)
+would suffice, but UM1 needs only the weaker cross-pairing cancellation.
+Neither is known for arbitrary actual CI limits. The
+[selected-block family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
+has two non-ACM pure hulls even at zero moment.
+The [actual flat transform](../../arguments/torus/chow_hilbert_source_geometry.md#5-a-flat-transform-retaining-the-actual-degeneration)
+supplies a finite-flat cyclic model on a modified base without requiring
+an ACM pure hull. It retains the full Rees source and unchanged moment,
+but no automatic vanishing of its pulled-back two-form is proved.
+The [marked inverse-duality map](../../arguments/torus/chow_flat_transform_marked_duality.md)
+is additional structure supplied by the actual equations. Its explicit
+quartic comparison separates degeneration of the equation marking from
+loss of Gorensteinness: the residue pole and Jacobian zero cancel even
+on a CI flat transform. No extra numerator order can be required for
+UM1; an actual balanced source fails that stronger condition.
+
 ## Scope
 
 For positive degrees \(a,b\) with \(ab=4m\), study the image of actual
@@ -60,7 +96,40 @@ geometry](../spectral-roots/index.md).
 
 The [homogeneous-coordinate conversation coverage map](../../arguments/torus/chow_homogeneous_endpoint_conversation_coverage.md) records the full development through the [crossed endpoint filtrations and simultaneous liaison](../../arguments/torus/chow_endpoint_plane_filtrations.md) and [spectral Sylvester module and cores](../../arguments/torus/chow_endpoint_spectral_module_and_cores.md). These give useful source-reconstruction tools: the actual module (not the Chow determinant alone) retains embedded data; the two endpoint families jointly recover the degree-\(a\) generator space precisely when the stated liaison cohomology vanishes, equivalently when the two core conditions leave no additional sections. The universal spectral corner conductor and global adjunction comparison alone do not force \(h_1=0\). **Conductor-based investigation is parked** following the research lead's decision; retain it for specific future realization questions rather than as a parallel proof program. Independent correctness review reconstructed these source-recovery and core applications at the scope recorded by their proof owners.
 
-## Constructing and recognizing realizations
+## Fiber geometry and recognition tools
+
+The results below describe which data the source and cycle maps retain.
+They can be used to test a proposed source argument. For UM1 the target is
+the first coefficient of an actual CI, and that coefficient is fixed on
+every spectral fiber.
+
+The [full-Chow fiber classification](../../arguments/torus/full_chow_scheme_fibers.md)
+describes every embedded scheme over a fixed cycle by its generic primary
+ideals, their unique pure contraction, and a finite-length quotient of that
+pure ideal. It includes the complete conormal-quotient classification of
+pure doubles of a smooth translated quartic. The
+[spectral fiber classification](../../arguments/torus/spectral_chow_fibers.md)
+adds the cycle choices: over roots of multiplicities \(m_j\), its reduced
+cycle fiber is \(\prod_j\operatorname{Sym}^{m_j}\mathbf G_m\), while the
+actual symmetric-power fiber has coinvariant nilpotents and generic
+multiplicity \(\prod_jm_j!\). These parameter-space nilpotents do not mean
+that the corresponding quartics coincide or that their union is nonreduced.
+Global homogeneous two-generation is a further condition on the pure ideal.
+
+For a specified pure lift, the
+[central-length and socle test](../../arguments/torus/chow_fiber_ci_recognition.md)
+decides that condition and constructs its equations: the graded Artin
+reduction at the fixed disjoint line must have length \(4m\) and socle
+dimension one. For arbitrary multiplicity, asking whether these two tests
+force \(h_1=0\) is [exactly UM1](../../arguments/torus/chow_fiber_ci_recognition.md#arbitrary-multiplicity-and-the-first-moment-question),
+still unresolved. The [conditional Hilbert-image geometry](../../arguments/torus/chow_hilbert_source_geometry.md#4-why-a-hypothetical-lift-need-not-be-a-symplectic-resolution)
+explains why a hypothetical nonzero-moment lift does not supply a
+birational symplectic resolution. The [explicit CI fibers for \(m\le4\)](../../arguments/torus/low_degree_ci_chow_fibers.md)
+classify actual schemes, including uniqueness over the cubic-cycle families
+and the invariant/exceptional quartic fibers. After removing its common
+scaling parameter, the invariant quartic source is a double cover of the
+centered spectral coefficient space, with branches exchanged by coordinate
+reversal. Its ramification is different from spectral-root collision.
 
 For a reduced cycle, the CI would be reduced by purity, so its invariant
 ideal gives actual weight eigenforms. [Weighted evaluation and the
@@ -127,6 +196,39 @@ is presentation-dependent. The
 [relative plane section](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
 already reduces its supported relative class to the spectral moment
 before pushforward.
+
+The [residual Cartier model](../../arguments/torus/quadric_residual_cartier_geometry.md)
+keeps just the first cusp gap and admits a finite graph from every actual
+source. Effective Cartierness of the weighted representative is equivalent
+to zero moment. The [genus and flat-limit comparison](../../arguments/torus/spectral_carrier_genus_and_limits.md)
+exhibits a jump of one and a compensating embedded point for those
+representatives. The source-to-Cartier implication remains the open step.
+The [normal-motion restriction](../../arguments/torus/normal_motion_endpoint_restriction.md)
+and [higher-order attachment](../../arguments/torus/quadric_higher_order_attachment.md)
+retain different parts of the two original equation restrictions.
+The image condition recovers zero moment as an equivalence. A source
+argument would have to force that image condition or another vanishing
+relation.
+
+The [full-support compatibility test](../../arguments/torus/full_translated_support_compatibility.md)
+uses a Jacobian-weighted squarefree spectral equation and the full
+spectral--Jacobian identity, with exact finite coefficient conditions
+depending on the degrees and number of distinct marks. It identifies the
+remaining actual-source radical-containment question. Its full-support
+degree-eight control also shows that higher-multiplicity Tor classes,
+even with the correct degrees and signs, do not determine the marked
+first-jet residue.
+
+Its [complete remainder model](../../arguments/torus/full_translated_support_compatibility.md#removing-cofactors-without-discarding-compatibility)
+removes auxiliary cofactors by a locally trivial affine bundle. The
+[residual-approximation comparison](../../arguments/torus/full_translated_support_compatibility.md#which-residual-intersection-complex-applies)
+supplies an exact complex for the actual sequence \((D,F,G)\), without
+the CM hypothesis that fails for the natural enlarged ideal. Its
+[explicit marked comparison](../../arguments/torus/marked_residual_complex_comparison.md)
+retains the actual equation derivatives and central Tor defect. The
+natural support homotopy detects only \(K_0P\), already zero by socle
+degree; the actual mixed cofactor correction still needs a vanishing
+argument on the full source incidence.
 
 The reviewed [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
 and [second-layer response theorem](../../arguments/torus/second_layer_source_compatibility.md)
@@ -280,7 +382,15 @@ and [endpoint incidence systems](../../arguments/torus/marked_chow_endpoint_inci
 describe distinct-marking models. Their open steps are stable extension
 across collisions and comparison with actual nonreduced CI structures.
 
-The [literature discovery comparison](../../literature/chow_realization_connections.md) supplies a toric wonderful model for the character-incidence open, a multigraded reconstruction dimension test, and Benoist's actual CI parameter-space geometry. It also identifies a provisional [affineness comparison](../../arguments/torus/chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) in equal degrees, and a separate source-sensitive direction through limiting Hurwitz forms. The latter cannot be recovered from a weighted Chow cycle alone; the needed deformation and projection corrections remain open. The remaining link is to relate this geometry to the distinguished moment on actual realizations.
+The reviewed [residual-plane boundary model](../../arguments/torus/residual_plane_poisson_boundary.md)
+shows that even the correct plane-CI length split and constant derived
+boundary data do not imply the needed paired-scaling nullity. A comparison
+must retain the same global equations throughout the pencil. The focused
+[full-support literature review](../../literature/full_support_compatibility_review.md)
+compares this geometric route with the exact residual-equation complex
+and identifies applicable work in the parallel source checkout.
+
+The [literature discovery comparison](../../literature/chow_realization_connections.md) supplies a toric wonderful model for the character-incidence open, a multigraded reconstruction dimension test, and Benoist's actual CI parameter-space geometry. The independently checked [general source-map comparison](../../arguments/torus/chow_source_parameter_geometry.md) gives generic birationality, affine equal-degree fibers and complete curves in unequal-degree fibers. A separate source-sensitive direction uses limiting Hurwitz forms, which cannot be recovered from a weighted Chow cycle alone; the needed deformation and projection corrections remain open. These general map properties do not by themselves constrain the first spectral coefficient on the actual translated-cycle image.
 
 The [cross-ratio source note](https://chatgpt.com/space/page_d434441dcb688191999bf266b13c4c11)
 records a relative-projectivity interpretation of reduced moment balance,

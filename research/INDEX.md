@@ -50,7 +50,7 @@ in its stated large-degree range.
 For pairs in the fixed Chow-polytope fiber, start with the
 [Chow realization framework](frameworks/chow-realization/index.md).
 It routes to the [exact reduced and repeated-cycle
-criteria](frameworks/chow-realization/index.md#constructing-and-recognizing-realizations),
+criteria](frameworks/chow-realization/index.md#fiber-geometry-and-recognition-tools),
 [trace and endpoint tests](frameworks/chow-realization/index.md#first-moment-and-endpoint-tests),
 and [arrangement families and open realization
 questions](frameworks/chow-realization/index.md#bridges).
@@ -68,6 +68,23 @@ translated-cycle support remains additional information. The
 places these source comparisons within the active Chow-geometric investigation.
 For the cycle base itself see the [symmetric-power product isomorphism](arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power);
 for degree-specific spectral images see the [cubic and quartic degree tests](arguments/torus/spectral_closure_degree_tests.md).
+
+For schemes sharing a polynomial, use the
+[full-Chow classification by generic ideals and point defects](arguments/torus/full_chow_scheme_fibers.md)
+and the [spectral fibers, including their nilpotent structure](arguments/torus/spectral_chow_fibers.md).
+The latter separates the choice of a full cycle over a fixed spectrum from
+the choice of an embedded scheme over that cycle.
+For the actual CI schemes within them, use the
+[constructive recognition tests](arguments/torus/chow_fiber_ci_recognition.md)
+and [complete scheme-fiber classification for total multiplicity at most four](arguments/torus/low_degree_ci_chow_fibers.md).
+For the remaining full-support and marked-jet implications, use the
+[focused literature and repository review](literature/full_support_compatibility_review.md),
+including exact remainder models and the residual-plane boundary comparison.
+For the all-cases cusp formulation on a surface, use the
+[intermediate carrier and actual finite correspondence](arguments/torus/quadric_residual_cartier_geometry.md).
+For the varying quadric restrictions, start at the
+[normal-motion residue image](arguments/torus/normal_motion_endpoint_restriction.md)
+and [higher-order attachment](arguments/torus/quadric_higher_order_attachment.md).
 
 For local equation comparison and specialization use [conormal and actual
 quartic symbols](arguments/quartic_specialization_and_symbols.md), the

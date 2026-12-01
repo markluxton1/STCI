@@ -107,6 +107,43 @@ The equation \(M_1=0\) is a regular hypersurface equation on the interior
 Chow closure of each covered locus. No closure argument can recover
 points outside those closures.
 
+The [central length and socle criterion](chow_fiber_ci_recognition.md#arbitrary-multiplicity-and-the-first-moment-question)
+recognizes actual CIs among all pure lifts in a Chow fiber. Therefore
+requiring central length \(4m\) and socle dimension one and then asking
+for \(M_1=0\) is exactly UM1, not a smaller source class. The missing
+condition is vanishing of the actual first-jet class in that socle.
+The [conditional Hilbert-image analysis](chow_hilbert_source_geometry.md#4-why-a-hypothetical-lift-need-not-be-a-symplectic-resolution)
+likewise supplies no new vanishing class: a hypothetical sole-support
+source would give a locally closed affine-plane Hilbert image mapping
+with generic degree two to its cycle surface, with a ramified boundary
+on a proper model, rather than a birational symplectic resolution.
+
+The [full-support compatibility refinement](full_translated_support_compatibility.md)
+compresses support recognition to \(K_s(xy,zw)M_{12}\in(F,G)\)
+and \(xyM_{12}-2zwM_{03}\in(F,G)\), where \(K_s\) lists allowed
+distinct spectral marks. These are exact full memberships, testable
+through base order \(a+b+2s-2\); they do not prescribe multiplicities.
+On a one-mark stratum they force a hypothetical source's first-jet class
+to be nonzero, so UM1 requires emptiness of that source incidence.
+The same account gives a full-support \((8,8)\) example where even
+zero Tor classes in the required degrees and signs admit representatives
+with nonzero determinant residue. Actual equation markings remain
+essential; the example does not violate UM1.
+
+The [subsequent literature comparison](../../literature/full_support_compatibility_review.md)
+removes the auxiliary cofactors by complete remainder sections and finds
+an exact residual-approximation complex retaining the actual equations.
+The [explicit marked comparison](marked_residual_complex_comparison.md)
+constructs the natural support homotopy, but its central conclusion is
+\(K_0P=0\), automatic in top socle degree. The central Tor correction
+and mixed derivative identity locate the remaining actual-source gap;
+no unrestricted vanishing follows. On the
+geometric route, a [constant-boundary plane-CI control](residual_plane_poisson_boundary.md)
+shows that one plane's derived boundary data is insufficient; the coupling
+through the whole global equation pencil is still needed. These advances
+refine the source model and the missing implication, not the unrestricted
+vanishing coverage.
+
 ### Stronger first-jet refinement from the intrinsic geometry (November 22)
 
 The reviewed [source-deformation refinement](actual_ci_chow_deformation_geometry.md)
@@ -160,6 +197,24 @@ Thus the actual remaining obstacle is to prove **first-jet
 isotropy** on this full source-incidence locus, not merely to
 calculate the residue. The bridge and pairing are covered by the scoped
 independent reconstruction in their proof owner; universal isotropy remains open.
+
+The [joint spectral Hamiltonian calculation](spectral_hamiltonian_source_compatibility.md)
+now gives \(P_A D_0(J)\subset J\) for every actual homogeneous pencil
+annihilator \(P\in J\). If \(P_A\) is a nonzerodivisor, this recognizes
+an actual intrinsic-invariant ideal and invokes existing vanishing coverage.
+For the canonical spectrum, the derivative annihilates the generic
+reduced-support ideal, and iterating the Hamiltonian retains its powers.
+The [minimal-annihilator refinement](minimal_spectral_annihilator_layers.md)
+identifies an invariant pure colon, but its moment can be nonzero even
+for an actual whole-cycle CI. That inclusion follows already from pure
+support; the same-pair cofactor bound and integral transfer add source
+information without yet forcing the endpoint scalar to vanish. The
+[Hilbert-image surface comparison](hilbert_cycle_surface_cover.md) separately
+shows that a hypothetical nonzero-moment lift must separate the finite
+cycle deck group; the correct proper surface is over the resulting finite
+cover, and need not remain symplectic along its added boundary. These
+calculations refine the remaining source question without expanding proved
+UM1 coverage.
 
 The [first-jet source gate](first_jet_source_compatibility.md) and
 [second-layer response theorem](second_layer_source_compatibility.md)
@@ -317,6 +372,26 @@ finite-free trace or proper invariant degeneration.
    guarantee a proper invariant initial pair. The
    [rank-two descent counterexample on main](equivariant_set_theoretic_descent.md#a-rank-two-counterexample-with-a-complete-intersection-origin)
    independently prevents a general equivariant two-generation claim.
+   This does not prevent deformation to an invariant ideal: the full
+   invariant Hilbert limits exist and retain the Chow point. An
+   [ACM pure hull suffices](chow_source_parameter_geometry.md#deforming-to-an-invariant-boundary-and-preserving-the-coefficient)
+   for vanishing, as in the exceptional quartic and the full
+   \((8,8)\) degeneration with length-128 embedded correction.
+   The [specialization head comparison and free multiplication criterion](chow_source_parameter_geometry.md#deforming-to-an-invariant-boundary-and-preserving-the-coefficient)
+   give sufficient tests beyond ACMness. Their required torsion parity
+   or filtration is not known for every actual CI limit. In fact the
+   [direct Rao-filtration lift](../normal-geometry/source_specialization_and_linkage.md#why-lifting-the-rao-filtration-cannot-give-a-free-flag)
+   cannot give a nontrivial free flag. The first-order pairing needs
+   only scalar cancellation, still unproved for arbitrary sources.
+   The [actual flat transform](chow_hilbert_source_geometry.md#5-a-flat-transform-retaining-the-actual-degeneration)
+   preserves the full source and cyclicity on a modified base without
+   ACMness, but its unchanged two-form is not automatically zero.
+   The [marked-duality control](chow_flat_transform_marked_duality.md)
+   shows an exact residue pole/Jacobian-zero cancellation on an actual
+   balanced quartic family, even where the flat algebra remains CI.
+   Demanding an extra numerator order or a zero weighted functional
+   would be stronger than UM1 and fails on that family.
+   The pure non-ACM strictness control is not an actual CI boundary.
 2. **The trace is not constrained by endpoint concentration alone.**
    The [explicit quartic control](https://github.com/markluxton1/STCI/blob/f6fc360da20168c91071ed3044adf4f289f0fd8a/research/arguments/torus/fixed_surface_and_endpoint_algebras.md#8-all-three-boundary-supports-are-compatible-with-zero-first-trace)
    has the prescribed endpoint and quadric restrictions but residual

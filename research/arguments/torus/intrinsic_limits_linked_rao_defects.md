@@ -81,25 +81,26 @@ For example, \(D=C_1,n=5\) gives the type \((20,8)\), cycle \(10\sum[C_\zeta]\) 
 ## Independent selections and finite source jets
 
 The weight calculation depends on the two extreme terms separately.
-Choose (D_-) and (D_+) independently, allowing the empty block, and take (n)
-large enough to bracket (4n) in both directions. Formula (1) gives
-(Y_{D_-}) and (Y_{D_+}) at the two ends, with (Y_arnothing=V(G,F^N)).
-The actual degree and cycle are independent of the two selections.
+Choose \(D_-\) and \(D_+\) independently, allowing the empty block, and
+take \(n\) large enough to bracket \(4n\) in both directions. Formula (1)
+gives \(Y_{D_-}\) and \(Y_{D_+}\) at the two ends, with
+\(Y_{\varnothing}=V(G,F^N)\). The actual degree and cycle are independent
+of the two selections.
 
 The same construction gives a finite-jet comparison as the degree grows.
-For any fixed jet order (j), take (k>j) and replace the monomial factors
-by (z^{L-k}x^k) and (w^{L-k}y^k), using (L=4n-4-2r) for each selected
-block. For sufficiently large (n), (L-k>j) and the extreme weights
-(k+4r+12) and (16n-4-k-4r) still bracket (4n).
+For a fixed jet order \(j\), take \(k>j\) and replace the monomial factors
+by \(z^{L-k}x^k\) and \(w^{L-k}y^k\), using \(L=4n-4-2r\) for each
+selected block. For sufficiently large \(n\), \(L-k>j\) and the extreme
+weights \(k+4r+12\) and \(16n-4-k-4r\) still bracket \(4n\).
 Each monomial factor is a unit at the generic points of the four branches.
-At either endpoint it vanishes to order greater than (j) in ambient
-coordinates, and along (V(z,w)) it belongs to ((z,w)^{j+1}).
-Compare the empty and singleton choices at the same such (n). Both actual
-sources agree with ((F^n,G^2)) modulo the corresponding ideal powers, and
-have the same type and Chow cycle. Their opposite pure hulls are ACM for
-the empty choice and non-ACM for the singleton. Fixed-order jets at these
-three loci therefore fail to determine the intrinsic pure hull uniformly
-in degree, even for entire translated support.
+At either endpoint it vanishes to order greater than \(j\) in ambient
+coordinates, and along \(V(z,w)\) it belongs to \((z,w)^{j+1}\).
+Compare the empty and singleton choices at the same such \(n\). Both
+actual sources agree with \((F^n,G^2)\) modulo the corresponding ideal
+powers, and have the same type and Chow cycle. Their opposite pure hulls
+are ACM for the empty choice and non-ACM for the singleton. Fixed-order
+jets at these three loci therefore fail to determine the intrinsic pure
+hull uniformly in degree, even for entire translated support.
 
 ## What the link determines
 

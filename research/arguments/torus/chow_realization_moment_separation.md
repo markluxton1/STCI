@@ -222,6 +222,13 @@ The double-root locus is the discriminant of the depressed cubic;
 the triple-root cusp is outside the nonzero-constant-term open.
 The projected containment conditions alone never exclude \(D_3\).
 
+Each full cycle in these two families in fact has a unique actual
+\((3,4)\) CI ideal, including the \((2,1)\) stratum. The
+[scheme-fiber proof](low_degree_ci_chow_fibers.md#cubic-spectra-two-families-and-unique-schemes-over-each-full-cycle)
+uses the unique containing cubic and compares both mate divisors on its
+finite normalization. Thus over a fixed centered cubic spectrum the
+actual schemes, as well as their cycles, form two \(\mathbf G_m\) families.
+
 ## 5. Quartic pencils with at least two distinct supports
 
 For \(m=4\) the following proves

@@ -156,6 +156,24 @@ can have nonzero pulled-back form. The converse above makes it an actual
 global CI already. This is unproved. Dropping
 the quartet condition is explicitly disproved by (HF3).
 
+The [surface-cover comparison](hilbert_cycle_surface_cover.md) gives a
+necessary geometric property of a hypothetical nonzero-moment lift: it
+separates the entire finite deck group of the monomial cycle map, and its
+source is an open chart of the normalized Hilbert-image surface. The
+proper surface is birational over the cycle surface's finite normalization
+in \(k(z,w)\), rather than necessarily over the cycle surface itself.
+An explicit toric cover permits the source chart and boundary degeneracy
+of the form. Properness and the symplectic immersion on the source alone
+therefore do not resolve the missing global implication.
+
+The [Hilbert-image and flat-transform comparison](chow_hilbert_source_geometry.md)
+treats the projective boundary and the actual equivariant degeneration.
+The graph preserves the cyclic algebra on a modified base and keeps the
+original trace form. Its ordinary exceptional vanishing imposes no
+additional source constraint.
+
+## Sources and review scope
+
 The underlying symplectic construction is classical: Beauville,
 [*Variétés kählériennes dont la première classe de Chern est nulle*](https://math.univ-cotedazur.fr/u/beauvill/pubs/jdg.pdf).
 See §5, Proposition 5 and its proof, pp. 766–767. That construction is
@@ -167,3 +185,11 @@ Kuznetsov, [*Quiver varieties and Hilbert schemes*](https://arxiv.org/abs/math/0
 is relevant to actual equivariant ideals, not a replacement for the missing
 equivariance of an arbitrary nonreduced CI lift. Here we apply the classical
 form through the explicit source-residue identity and endpoint countercontrol.
+
+The additional conditional geometry in Section 4 was independently
+reviewed on November 30, 2026: the degree-two function-field extension,
+the two branch valuations, the pulled-back surface form, and the precise
+open-chart scope of the immersion. A second reviewer reconstructed the
+graded-chart argument for arbitrary central ideals and degrees. The
+projective twist is reused from its existing owner. This extension proves
+no new UM1 vanishing class and constructs no sole-supported CI.

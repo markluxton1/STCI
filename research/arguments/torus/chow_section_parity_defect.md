@@ -102,3 +102,187 @@ The [selected-block actual CI family](intrinsic_limits_linked_rao_defects.md) ac
 The consequential next question concerns the constraints imposed on
 (SD2–SD3) by the original two equations and their degeneration; arbitrary
 free replacement discards exactly that information.
+
+## 4. A multiplication filtration is sufficient
+
+The pure hull need not be ACM for the trace to vanish. More generally,
+suppose its free section hull has a filtration
+\[
+ 0=N_0\subset N_1\subset\cdots\subset N_r=N
+                                                               \tag{SD4}
+\]
+by graded free \(B\)-direct summands, preserved by multiplication
+by \(x,y\) and by \(\tau\). Suppose, for every quotient
+\(Q_j=N_j/N_{j-1}\) and every ordinary degree \(d\), that
+\((Q_j/\mathfrak mQ_j)_d\) has only one sign. The sign can depend
+on \(j,d\); it need not be \((-1)^d\). Then \(M_1=0\).
+
+**Proof.** Graded splitting and averaging under \(\tau\) give an
+adapted homogeneous eigenbasis. Both coordinate multiplication matrices
+and their differentials are block triangular in that basis, so
+\[
+ \operatorname{Tr}(dX\wedge dY)
+       =\sum_j\operatorname{Tr}(dX_j\wedge dY_j).
+\]
+Within one block, paired entry degrees sum to two. A nonzero
+differentiated pair requires both degrees one, hence equal generator
+degrees. Their signs would have to be opposite, contrary to the
+hypothesis on that quotient. Every block contributes zero, and (SD1)
+gives the conclusion. \(\square\)
+
+This criterion retains multiplication. A flag in \(N/\mathfrak mN\),
+a rational triangularization, or a filtration with nonfree quotients
+does not suffice. Opposite signs in the same degree may occur in
+different layers. Neither (SS1)--(SS4) nor generic CI self-duality has
+been shown to construct (SD4) for every actual CI limit. The
+[specialization head comparison](../normal-geometry/source_specialization_and_linkage.md#the-section-defect-head-survives-endpoint-removal)
+gives a different sufficient test directly on actual-family torsion.
+
+The filtration criterion was independently reconstructed on November 30,
+including its integral freeness and operator-stability requirements.
+
+### A non-ACM control with mixed signs and zero contribution
+
+In characteristic zero put
+\[
+ f=x^4-z^3w,\quad g=y^8-z^2w^6,\quad C=S/(f,g),
+ \qquad E=S/\bigl((f,g)^2+(w^5f-zg)\bigr).             \tag{SD5}
+\]
+The reduced CI \(C\) consists of the eight quartics with residual
+marks \([1:u:1]\), \(u^8=1\). It is free over \(B\) on
+\(x^iy^j\), \(0\le i<4,0\le j<8\). Its generic algebra is
+reduced by separability; freeness excludes nilpotents supported only
+over the base boundary.
+
+Introduce a module generator \(\varepsilon\) of ordinary degree three
+and intrinsic weight four, hence positive sign. The conormal quotient
+\([f]\mapsto z\varepsilon,\ [g]\mapsto w^5\varepsilon\)
+gives an exact sequence
+\[
+ 0\longrightarrow (z,w^5)C\varepsilon
+ \longrightarrow E\longrightarrow C\longrightarrow0.       \tag{SD6}
+\]
+Its kernel computation uses the regular sequence \(z,w^5\) on the
+free \(B\)-module \(C\). The sequence splits as graded
+\(B\)-modules. Both terms are torsion-free over \(B\), and their
+associated primes are minimal primes of \(C\). Thus \(E\) is
+saturated and pure. It has depth one because \((z,w^5)B\) does,
+so it is not ACM.
+
+Taking the double dual produces the operator-stable filtration
+\[
+ 0\longrightarrow C\varepsilon\longrightarrow N
+ \longrightarrow C\longrightarrow0,
+ \qquad D=N/E=C/(z,w^5)C\varepsilon.                    \tag{SD7}
+\]
+The two free quotients' \(B\)-generator spaces have signs
+\((-1)^{d-3}\) and \((-1)^d\) in generator degree \(d\),
+respectively. Hence (SD4) applies, although
+\(N\) has both signs in generator degrees three through ten.
+Moreover \(\dim_kD=160\), and
+\(D/\mathfrak mD=k[x,y]/(x^4,y^8)\varepsilon\) has the
+nonstandard sign in every nonzero degree. This proves that the
+filtered criterion is strictly less restrictive than ACMness or the
+standard-parity defect-head test. Directly its cycle is twice the
+eight-component cycle of \(C\), consistently with zero moment.
+
+This control is **not an actual CI boundary**. Its Hilbert polynomial
+is \(64n-352\), from those of \(C\) and \(C(-3)\), whereas
+every degree-64 CI has polynomial \(64n-\kappa\) with
+\(\kappa=32(a+b-4)\ge384\). A finite embedded correction to
+this pure curve would require length \(352-\kappa<0\).
+It therefore establishes the scope of the weaker multiplication
+criterion, without answering whether arbitrary actual CI limits admit
+such a filtration. The conormal presentation, purity, double dual,
+signs, defect length and CI-boundary exclusion were independently
+reconstructed on November 30.
+
+## 5. Only the first-order pairing needs to vanish
+
+Keep the actual full intrinsic degeneration, its pure quotient and
+section hull as in the [source comparison](../normal-geometry/source_specialization_and_linkage.md).
+Put \(V=N/\mathfrak mN\). In a homogeneous eigenbasis write
+\[
+ X=X_0+zX_z+wX_w,\qquad
+ Y=Y_0+zY_z+wY_w\pmod{\mathfrak m^2}.
+\]
+The two pairs \(\eta_s=(X_s,Y_s)\), \(s=z,w\), are cocycles
+in the commuting-operator complex
+\[
+ \operatorname{End}(V)\xrightarrow{h\mapsto([X_0,h],[Y_0,h])}
+ \operatorname{End}(V)^2
+ \xrightarrow{(a,b)\mapsto[X_0,b]-[Y_0,a]}
+ \operatorname{End}(V).
+                                                               \tag{SD8}
+\]
+The relevant map degrees are \(-1,0,1\); the cocycle classes
+belong to \(\operatorname{Ext}^1_{k[x,y]}(V,V)_{-1}\).
+This complex follows from the free Koszul resolution using the
+commuting operators \(x-X_0,y-Y_0\). A change of basis
+\(1+zh_z+wh_w\) changes the cocycles by its coboundaries.
+
+For homogeneous \(v\), define the adjusted involution
+\(\pi(v)=(-1)^{\deg v}\tau(v)\), and write
+\(V=V_+\oplus V_-\) for its eigenspaces. The central operators
+preserve these two \(k[x,y]\)-modules, whereas their linear
+coefficients exchange them. Thus each \(\eta_s\) has two classes
+\[
+ \alpha_s\in\operatorname{Ext}^1(V_+,V_-)_{-1},\qquad
+ \beta_s\in\operatorname{Ext}^1(V_-,V_+)_{-1}.
+\]
+Define the Yoneda trace pairing, with the chosen orientation, by
+\[
+ \langle\alpha,\beta\rangle
+ =\operatorname{Tr}_{V_-}(\alpha_x\beta_y-\alpha_y\beta_x).
+\]
+It descends to the classes: pairing a coboundary with a cocycle
+gives the trace of its cocycle equation, hence zero. Expanding
+the two diagonal blocks of the trace in (SD1) gives
+\[
+ 2M_1=\langle\alpha_z,\beta_w\rangle
+            -\langle\alpha_w,\beta_z\rangle.           \tag{SD9}
+\]
+All operators here come from the actual limiting section hull;
+no change of the original equations or replacement of their
+specialization maps is made.
+
+A graded operator-stable free lift of the canonical summand \(V_+\)
+over \(B/\mathfrak m^2\) exists exactly when
+\(\alpha_z=\alpha_w=0\): the two graph corrections are the
+degree-minus-one maps in (SD8). These corrections can be chosen
+\(\tau\)-equivariant: a map of degree minus one between opposite
+adjusted parities preserves the original \(\tau\)-sign.
+Lifting \(V_-\) instead requires
+\(\beta_z=\beta_w=0\). Either condition is sufficient for
+vanishing. More generally the graded, \(\tau\)-stable free parity flag of §4 is needed
+only over \(B/\mathfrak m^2\), not to all orders: block
+triangularity kills the first-order trace, and homogeneity makes
+the full two-form constant.
+
+The necessary scalar conclusion is weaker: the two cross-pairings
+in (SD9) need only agree. Neither individual extension classes nor
+the individual pairings have to vanish. The source's Rao filtration
+[cannot supply the free flag by taking preimages](../normal-geometry/source_specialization_and_linkage.md#why-lifting-the-rao-filtration-cannot-give-a-free-flag).
+Even modulo \(\mathfrak m^2\),
+\(\operatorname{Tor}^B_1(D,B/\mathfrak m^2)\) occurs before
+\(E\otimes_B B/\mathfrak m^2\to N\otimes_B B/\mathfrak m^2\);
+the source image is not automatically a free summand.
+
+Flat commutative deformation supplies the cocycle equations and
+their higher compatibility, not an identity equating (SD9)'s two
+pairings. The intrinsic weights also permit the scalar: both
+\(dx\wedge dy\) and \(dz\wedge dw\) have ordinary degree two
+and intrinsic weight four. The single-quartic control has nonzero
+cross-pairing difference; (SD5) has a free flag and zero difference.
+Neither is an actual CI-boundary counterexample.
+
+This refines the proof boundary rather than adding a vanishing
+condition on actual sources. Equation (SD9) is the existing
+first-moment detector expressed on a possibly noncyclic invariant
+section hull. No actual-source homotopy forcing its cancellation
+has been established. Expanding this expression alone is not a
+new continuation; a further step needs additional compatibility
+from the given source and its full degeneration.
+
+Independent review on November 30 reconstructed the complex, its grading,
+the trace pairing and signs, and the equivariant first-order graph criterion.
