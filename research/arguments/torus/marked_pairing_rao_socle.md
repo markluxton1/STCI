@@ -333,6 +333,35 @@ is larger, two planes through \(L\) can cut different divisors
 and the ratio need not be a global unit. If \(F,\tau F\) share a
 factor, this auxiliary linkage is unavailable.
 
+### A small excess controls the conjugate normal directions
+
+Let the actual reduced support have \(r\) distinct translates, and
+assume \(F,\tau F\) are coprime. The auxiliary residual \(R\) has degree
+\(a^2-4r\) and \(R\cap L\) has length \(a\). A general plane through \(L\)
+therefore cuts at most \(e=a^2-4r-a\) units of length off \(L\).
+Every translated quartic misses \(L\) and contributes four to such a
+cut, counted with its generic multiplicity. Thus when \(e<4\) the
+auxiliary residual contains no translated quartic. The auxiliary CI
+then has generic length one on every marked curve, so \(F,\tau F\)
+give independent normal directions at its generic point.
+
+In the simple/double range this also identifies the once-residual
+ideal of the **original** \(J=(F,G)\). The class of \(\tau F\) lies
+in \(D=I_Y/J\). By the independent normal directions, it generates
+the generic nilradical on each doubled curve, and the nilradical is
+zero on the simple curves. The associated primes of \(S/J\) are
+the marked generic primes. Testing multiplication there gives
+\(\operatorname{Ann}_{S/J}(\overline{\tau F})
+=\operatorname{Ann}_{S/J}(D)\), hence
+\[
+                         J:\tau F=J:I_Y .
+\]
+This identifies the residual ideal without asserting that
+\(\overline{\tau F}\) generates \(D\) at the closed points or that
+the marked pairing vanishes. In type \((6,8)\) with seven distinct
+supports, \(e=2\). The projection comparison and the colon
+identification were independently reconstructed.
+
 ### The square-zero range \(b\ge2a-2\)
 
 Suppose the multiplicities are at most two and \(F,\tau F\) are

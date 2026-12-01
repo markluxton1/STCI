@@ -793,6 +793,14 @@ controls the marks beyond the equality case, or isolate exactly which
 compatibility is lost there. Stop once the geometry of the two cuts has
 been explained. Choose the next test from the resulting relation.
 
+The [small-excess bound](../../arguments/torus/marked_pairing_rao_socle.md#a-small-excess-controls-the-conjugate-normal-directions)
+already gives independent generic normal directions for \(F,\tau F\)
+on all seven curves, since a shared translated component would cost
+four units of excess. Thus \(J:\tau F=J:I_Y\) in the original CI.
+The comparison can use this explicit once-residual ideal, while
+retaining the possible failure of \(\overline{\tau F}\) to generate
+the nilradical at closed points.
+
 **Broader comparison across multiplicities.** The
 [marked spectral cusp](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
 assigns a degree-zero class to every weighted spectrum. The ordinary
