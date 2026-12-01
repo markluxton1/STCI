@@ -236,6 +236,9 @@ The [first-order endpoint reflection](../../arguments/torus/nilpotent_endpoint_r
 can be confined to a single full nilpotent endpoint algebra
 over the dual numbers, with the ordered residue and minor
 retained. Actual examples distinguish bare and framed lifts.
+The [mixed Jacobian transfer](../../arguments/torus/endpoint_jacobian_transfer.md)
+can force local vanishing without an involution by comparing
+the marked ambient minor through nested complete intersections.
 For [intrinsic eigen-equations](../../arguments/torus/intrinsic_eigen_cut_precision.md),
 thickness \(\ell\) determines \(3\ell-1\) moments.
 The [single-factor shear](../../arguments/torus/factorable_frame_shear.md)

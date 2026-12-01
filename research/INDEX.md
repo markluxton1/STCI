@@ -108,6 +108,8 @@ For framed cusp vanishing with both physical endpoints fixed, see
 the [middle-coordinate reflection](arguments/torus/framed_cusp_middle_reflection.md).
 For reflections confined to the full nilpotent endpoint schemes
 over the first-order pencil, see [nilpotent endpoint reflections](arguments/torus/nilpotent_endpoint_reflections.md).
+For a direct endpoint calculation on the pair without local
+involutions, see [mixed Jacobian transfer](arguments/torus/endpoint_jacobian_transfer.md).
 For an equation-forcing range with mixed multiplicities, see the
 [paired residual endpoint bound](arguments/torus/paired_residual_endpoint_bound.md).
 The [paired conormal estimate](arguments/torus/paired_conormal_endpoint_separation.md)

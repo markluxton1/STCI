@@ -823,6 +823,12 @@ allows a purely local framed lift on the full nilpotent algebra,
 but actual balanced sources need not admit even a bare involution.
 A general argument through the local algebras must account for
 the frame without imposing those involutions.
+The [mixed Jacobian transfer](../../arguments/torus/endpoint_jacobian_transfer.md)
+provides such a comparison for nested sources with uniform
+generic length ratio. In the nonreflecting control it gives
+divisibility by \((zw)^3\) modulo the actual two equations.
+For nonuniform ratios, a determinant inclusion still exists
+and the transferred ambient numerator retains the unequal weights.
 The [intrinsic eigen-cut comparison](../../arguments/torus/intrinsic_eigen_cut_precision.md)
 raises the determined order to \(3\ell-1\) in that sector. The explicit
 monic norm there suggests looking for a common norm presentation in

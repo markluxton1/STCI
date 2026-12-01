@@ -707,7 +707,12 @@ identifies local covariance sufficient to kill the linear ambient
 Jacobian response. It gives an actual two-endpoint framed lift
 over the first-order base and a balanced control without any such
 bare lift. A proper quotient of the special algebra erases the
-socle carrying the residue.
+socle carrying the residue. The [mixed Jacobian transfer](endpoint_jacobian_transfer.md)
+computes the marked residue on that control without a reflection.
+The two local responses follow by transferring the ambient minor
+from the smaller binomial complete intersection. For nested
+translated complete intersections with uniform multiplicity ratio,
+relative trace gives the same transfer for all ambient minors.
 Compatible cuts on a common proper pair can have a nonzero mixed
 residue at every thickness if the entire translated-support hypothesis
 is dropped.

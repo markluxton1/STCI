@@ -145,7 +145,9 @@ by \(y^6\). At \(p_\infty\) the \(G\)-row has
 \((y^{23},P'+y^{18}+x^{20})\) since degree \(22\)
 initial relations there are divisible by \(x^3\).
 Hence neither end admits even the unmarked first-order
-reflection. The pair is balanced with or without this test.
+reflection. The [mixed Jacobian transfer](endpoint_jacobian_transfer.md)
+computes balance directly on both full endpoint schemes using the
+same defining equations and no spectral roots.
 
 ## The longitudinal thickening gives a different test
 

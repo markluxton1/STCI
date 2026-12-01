@@ -116,7 +116,10 @@ only requires a first-order algebra involution at one endpoint
 with compatible residue and minor frames. One actual pair admits
 such lifts at both ends through the first-order pencil. Another
 balanced actual pair excludes even bare first-order involutions
-at both ends.
+at both ends. On that control the [mixed Jacobian transfer](endpoint_jacobian_transfer.md)
+gives a separate source relation. The mixed minor is divisible
+by \((zw)^3\) modulo the actual equations, so its restriction
+vanishes on each full special endpoint algebra.
 The [sign-symmetry theorem](chow_acm_parity_vanishing.md)
 proves vanishing for every sign-invariant ACM translated arrangement,
 regardless of Hilbert numerator. Both invariant pure hulls of a hypothetical
