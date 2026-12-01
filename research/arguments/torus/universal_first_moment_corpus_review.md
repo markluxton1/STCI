@@ -9,6 +9,11 @@ an exhaustive originality assessment. New deductions have their independent
 reconstruction scopes at their owners.
 The [Chow realization framework](../../frameworks/chow-realization/index.md)
 routes to the exact realization conditions and first-moment results.
+The [connected source/Chow synthesis](chow_source_compatibility_synthesis.md)
+reconciles these formulations through their actual maps: weighted Hamiltonian
+geometry, homogeneous Hilbert extension, filtered linkage classes, and the
+same multiplicity-bearing determinant. Use it to read the mechanisms below
+as interacting descriptions of one source, rather than independent programs.
 
 For an actual proper homogeneous pair with entire cycle
 \[
@@ -82,6 +87,13 @@ forces this saturation torsion to be nonzero, but that fact may be cheap:
 if \(K^{\rm sat}=I_C\), its low-degree equations already supply torsion.
 The useful question concerns the full presentation and multiplication,
 not just existence, length, or an abstract Rao module.
+The [filtered linkage comparison](sign_symmetry_and_actual_sources.md#linkage-and-the-filtered-parity-generated-inclusion)
+now identifies the map to the first-jet detector: the parity-generated
+submodule lies in \(I_Y/J\), whose graded pieces are residual cohomology
+duals; its first filtered image contains the two marked classes paired by
+the residue. Saturation of that same inclusion gives the union defect.
+This is a fixed-source comparison, not an arbitrary collision base-change
+theorem or an identification of the different modules.
 
 Actual sign-breaking repeated CIs also exist: for an exceptional even
 quartic pair and a nonzero odd quartic \(H\),
@@ -92,6 +104,11 @@ with central binary CI already gives the global prescribed-degree pair;
 there is no further generator gate once those hypotheses hold.
 
 ### 2. Supported divisor cycles and class-group relations: a distinct route
+
+The distinction concerns mathematical objects, not an independent research
+program. Their norm and modulus comparison below joins them to the source
+residue; the [spectral module determinant](opposite_endpoint_moment_compatibility.md)
+also retains actual collision weights without cyclicity.
 
 On a specified generically regular carrier, actual downstairs almost-Cartier
 relations and the normalized Hodge kernel give an exact mate monoid.
@@ -510,12 +527,22 @@ of character incidence, and source-sensitive limiting sectional discriminants.
 The cyclic section hull, a plane-family completion, stable extension of
 markings and an embedded CI limit retain different data and hypotheses.
 
-The two completed probes sharpen the next comparison without ranking its
-payoff. An exact translated-incidence deformation calculation would test
-permitted directions against the residue quadratic; an endpoint transfer
-first needs a named independently depressed source divisor and multiplicity
-control. The neglected non-ACM pure-hull limit probe tests a different full
-Hilbert boundary phenomenon, which neither new calculation determines.
+The [connected source/Chow synthesis](chow_source_compatibility_synthesis.md)
+reconciles the completed probes with the Hilbert, linkage and boundary
+descriptions. The weighted configuration form makes UM1 equivalent to one
+Hamiltonian null direction on the actual image; the filtered linkage map
+identifies the marked jets carrying the same scalar. Punctured cyclic lifts
+and their free hulls locate the remaining extension conditions at the
+projection origin. Spectral Fitting modules and boundary norms retain the
+same determinant with its actual multiplicities. Source-derived traceless
+subquotients suffice without proportionality to one smaller divisor.
+These are connected parts of one source-compatibility question.
+The [relative first-jet theorem](relative_chow_source_jets.md) and
+[actual quartic collision](relative_chow_collision_control.md) now carry
+that comparison through specialization. They distinguish a Tor kernel
+from the additional special-reduction layer; the latter has a nonzero
+quintic jet and exactly the spectral weight lost by reduction. The marked
+equation residue and actual Hilbert extension remain compatible.
 The target remains \(R_{a,b}\subseteq V(M_1)\), without a converse or
 complete image classification. Distinct spectra and the first two collision
 excesses in the stated large-degree range are already covered. The known
@@ -564,13 +591,120 @@ the lost multiplicity factor, and show why none of those older maps supplies
 the remaining whole-cycle constraint. A further full framework pass supplied
 no additional justified implication. Carrier/APic, arithmetic, residual and
 root-lift questions retain their distinct hypotheses and owners.
-The next task must be reassessed between an exact translated-incidence
-deformation probe, a named depressed source divisor with multiplicity
-control, and the retained full-Hilbert boundary alternative. No comparative
-payoff ordering follows from these calculations. Neither complete realization
-classification nor universal smoothing is required. Conductor layers,
-quotient flags and isotrivial block limits remain parked resources. Further
-progress requires new geometry or realization evidence, not another summary pass;
-UM1 and unrestricted characteristic-zero STCI remain open. The final
-independent current-state review checks this integrated account and the
-claimed stopping scope against the actual files.
+The subsequent connected synthesis added independently reconstructed
+Hamiltonian/collision calculations, a punctured cyclic lift and section-hull
+comparison, the filtered linkage-to-jet map, and the spectral
+Fitting/determinant/filtration comparison. Written-state reviewers checked
+their exact hypotheses and the resulting connections; this is bounded review
+of those additions, not a new six-perspective audit of the entire corpus.
+The literature comparison retains ideal and Tor data at a Poisson boundary
+without identifying that boundary with the intrinsic endpoints.
+
+The subsequent bounded relative investigation reconstructed the universal
+first-layer parity lemma, its precise Tor correction, and specialization
+of the marked residue. Independent review also checked the same actual
+collision through reduction, once-linkage, an explicit quintic jet,
+branch-map Tor and the weighted determinant. Review corrected the
+generalized jet statement to retain base-change compatibility of the
+ambient first layer in addition to its flatness. Its main finite-free
+source hypothesis already supplies both.
+
+The completed comparison resolves the proposed relative first-image gap.
+It does not claim that every repeated source specializes from known
+balanced sources or that a collision correction forces generic nullity.
+The relative comparison alone supplied no further vanishing implication.
+The subsequent marked investigation did: the
+[square-zero descent](marked_pairing_rao_socle.md) gives a source-dependent
+alternating map on signed reduced-support Rao socles, with missing-piece
+and cyclic-submodule vanishing criteria. The
+[actual-nilpotence degree filter](marked_jet_degree_constraints.md) constrains
+the central binary roots and includes its critical degree. Independent
+written review reconstructed both proofs, the full Koszul representatives
+and the nonzero-residual-cohomology control.
+
+The first equation-space probe then proved the
+[quartic three-support theorem](quartic_three_support_vanishing.md), with
+arbitrary multiplicities and mate degree. An irreducible extreme
+component gives a proper invariant full limit of the original ideal.
+Independent checks verified the full weight table, the factor and
+special-stratum arguments and the shorter irreducibility proof. The
+[cubic all-mate continuation](chow_realization_moment_separation.md#multiple-supports-in-every-mate-degree)
+retains its separate review.
+Hence no uncovered multiplicity-at-most-two source remains in smaller
+degree at most four. Quartic candidates now have exactly two supports;
+the \((4,5)\) partitions \((4,1)\), \((3,2)\) remain unexcluded, not
+constructed. The proposed three-double marked-target calculation is retired.
+
+The [literature comparison](self_linkage_spectral_pairing.md) supplies
+the all-double symmetric vector bundle, actual equation border and normal
+derivatives. Independent review checked its primary-source hypotheses,
+global residue sequence and twists. It gives no opposite-eigenvalue
+cancellation and no automatic equivariant self-duality of the signed
+socles. Mixed simple/double sources are outside this self-linkage
+specialization, while retaining the marked Tor pairing.
+
+The [two-support continuation](two_support_quartic_source_reduction.md)
+then reduced possible nonzero-moment quartic sources in every mate degree
+to common-cubic loci with explicit carrier forms. Generic curvilinearity
+and the actual mate-order system identify the relevant higher layers.
+The [annihilator comparison](higher_nilpotent_marked_pairing.md) supplies
+the missing general module map: the cross-pairing is a natural Rao
+socle-to-head evaluation. In the square-zero range this strengthens the
+signed-socle criteria, including rank at most one of the signed head map
+in equal degrees. At higher nilpotence it requires an actual ambient
+row transfer, or control of the specified critical-degree products.
+
+On exact one-character loci the transfer is cofactor-jet interpolation
+by one ambient polynomial. The \((3,2)\) and \((4,1)\) profiles require
+one value and a value plus first normal jet, respectively. Common-\(U\),
+common-\(h\), and overlap quartic markings are already zero in the Tor
+module, so transfer there needs no further head-map test. Common-\(\eta\)
+markings explain why generic curvilinearity alone does not give annihilation.
+Neither profile is excluded or constructed, and the transfer condition is
+not necessary for moment vanishing.
+
+Independent extension and endpoint reviewers reconstructed these maps,
+carrier forms and written scopes. The synthesis review compared them with
+the exact fixed-carrier Hodge/APic criterion, residual-speciality,
+first-symbol geometry and the literature's embedded extension maps.
+Mate existence and the particular marked row adjustment remain distinct.
+The [general whole-cycle continuation](whole_cycle_cofactor_transfer.md)
+resolves part of that interpolation question: for an integral carrier
+regular at the supported generic points, the cofactor exists generically
+and the fixed-cycle mate kernel is zero- or one-dimensional. Actual ambient
+extension first has an obstruction confined to the conjugate carrier's
+singular locus. The second group is a Rao dual at degree \(2a-4\)
+by liaison, on the pure actual double truncation when the marking
+has generic order one. Under the zero-head-image hypothesis, the marked
+pairing is a functional on the actual graded cofactor defect. The balanced
+\((12,16)\) source shows that this value can vanish even when the first
+extension obstruction is nonzero.
+
+The [spectral annihilator comparison](annihilator_spectral_endomorphisms.md)
+joins this to the actual characteristic polynomial and weighted trace
+element. The homogeneous pencil preserves the residue sequence, but a
+regular \(q\)-action on the entire annihilator would force all spectral
+values to agree. What the source does supply universally is the regular
+section \(qJ_{xy}=2J_{zw}\); the residue of \(J_{zw}\) is the same
+marked scalar \(2M_1\).
+The trace-form map retains multiplicities, while ordinary traces erase
+the nilpotent products needed for the cofactor functional. Thus spectral
+data does not by itself settle the remaining extension compatibility.
+
+Distinct extension and endpoint reviewers reconstructed these general
+claims and checked both written proof owners. The partial-normalization
+[cusp comparison](../../literature/chow_realization_connections.md#the-actual-cusp-graph-and-its-divisorial-fitting-ideal)
+supplies an intrinsic Fitting ideal whose local invertibility is the
+same condition. Finite duality keeps its divisor class. Layerwise
+vanishing fails on an actual unequal collision, and a square
+presentation for the entire graph fails on an actual balanced power.
+The
+[current queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+prioritizes the global conormal incidence on a moving simple/double
+stratum surviving the signed head tests. The broader alternative compares
+the cusp conductor jet with actual attachments from the same pair. A
+final synthesis checked both against carrier descent, residual liaison,
+the full intrinsic limits and the normal-symbol and arithmetic lift
+hypotheses. These comparisons localized the source step, and another
+comparison of the existing trace formulas would leave it unchanged.
+UM1 and unrestricted characteristic-zero STCI remain open.

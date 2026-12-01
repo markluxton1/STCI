@@ -97,6 +97,51 @@ sole-supported CI must be non-ACM and have the
 [quartic–quintic partition analysis](chow_quintic_mate_partitions.md)
 leaves only \((4,1)\) and \((3,2)\) unexcluded in that bidegree in
 characteristic zero. No unrestricted all-degree theorem is known.
+The subsequent [quartic three-support theorem](quartic_three_support_vanishing.md)
+gives a proper invariant full limit of the same degree type and cycle
+for every \((4,b)\), \(b\ge4\), actual source with at least three distinct
+supports, with arbitrary multiplicities. Consequently all
+quartic-generator sources with multiplicities at most two are covered.
+The quartic frontier is now exactly two distinct supports with distinct
+spectral marks, after the inherited sole-support exclusion; no such
+uncovered realization is asserted to exist.
+The [two-support reduction](two_support_quartic_source_reduction.md)
+further places any possible nonzero moment, in every mate degree, on
+the common-\(U\), common-\(h\) or common-\(\eta\) cubic loci of the
+homogeneous paired Chow factors. It supplies the actual quartic forms
+and generic curvilinearity; it does not exclude all such sources.
+The [degree-independent cubic continuation](chow_realization_moment_separation.md#multiple-supports-in-every-mate-degree)
+also proves UM1 for every \((3,b)\) source with at least two supports.
+Thus the remaining multiplicity-at-most-two question starts at smaller
+generator degree at least five.
+
+The [marked Rao-socle theorem](marked_pairing_rao_socle.md) supplies further
+source criteria for every degree pair with multiplicities at most two.
+The determinant descends to an alternating module map on
+\(T=\operatorname{Tor}_1^{k[z,w]}(S/I_Y,k)\), identified with the shifted
+socle of the entire reduced support's Rao module. Vanishing of either
+specified signed piece, a one-dimensional piece in equal degrees, or
+membership of the marked classes in one cyclic submodule forces UM1.
+The [annihilator comparison](higher_nilpotent_marked_pairing.md)
+strengthens this to vanishing of the corresponding signed socle-to-head
+map, or rank at most one in equal degrees. For higher nilpotence it
+provides an exact ambient row-transfer test into \(\operatorname{Ann}D\)
+and then the same head-map evaluation. Neither that transfer nor the
+alternative restricted-product vanishing is automatic for actual sources.
+The [general cofactor theorem](whole_cycle_cofactor_transfer.md) gives
+generic divisibility and fixed-mate uniqueness on integral carriers regular
+at the supported generic points, followed by exact local and cohomological
+extension tests. Under the zero-head-image hypothesis the marked scalar
+factors through the cofactor defect, so complete interpolation is stronger
+than needed. The [spectral annihilator theorem](annihilator_spectral_endomorphisms.md)
+identifies the same scalar with the central class of \(J_{zw}\), where
+\(qJ_{xy}=2J_{zw}\) is already regular. None of these comparisons forces
+that central class to vanish on every actual component.
+The [nilpotence/degree criterion](marked_jet_degree_constraints.md) also
+forces vanishing in the square-zero range \(b\ge2a-2\) when the smaller
+binary central form has \(\sum\lfloor e_L/2\rfloor\le1\).
+These are proved sufficient conditions; they do not establish that every
+remaining actual component satisfies one of them.
 For CI realization, these conclusions concern the **entire actual cycle**;
 arbitrary reduced support, a containing surface or an uncontrolled flat
 Hilbert limit does not supply the stated hypotheses.
@@ -160,6 +205,14 @@ Thus the actual remaining obstacle is to prove **first-jet
 isotropy** on this full source-incidence locus, not merely to
 calculate the residue. The bridge and pairing are covered by the scoped
 independent reconstruction in their proof owner; universal isotropy remains open.
+
+Here the needed vanishing is the particular **marked pair**. In the
+square-zero formulation it is exactly \(\beta(t_F,t_G)=0\), since the
+residue is an isomorphism on the binary socle. Nullity of \(\beta\) on
+all of \(\bigwedge^2T\) is stronger than UM1. For all-double sources,
+the [symmetric self-linkage presentation](self_linkage_spectral_pairing.md)
+retains the relevant nonsplit bundle and equation border; duality alone
+preserves spectral values and does not annihilate this marked class.
 
 The [first-jet source gate](first_jet_source_compatibility.md) and
 [second-layer response theorem](second_layer_source_compatibility.md)
@@ -414,6 +467,26 @@ geometric cancellation condition, rather than another scalar evaluation,
 remains to be found.
 Actual-family cohomology and linked-colon specialization have their own
 explicit correction modules. Their defects are not a single invariant.
+
+The [connected source/Chow synthesis](chow_source_compatibility_synthesis.md)
+now gives precise comparisons without identifying those defects. The
+weighted paired-configuration form makes UM1 equivalent to nullity of its
+simultaneous paired-scaling field on the reduced actual image. A filtered
+linkage map retains the marked first jets, and the endpoint Fitting module
+retains the multiplicities in the same boundary determinant. Every translated
+cycle has a punctured cyclic Hilbert lift; extension through the origin still
+requires generation by the retained coordinates and a central binary CI.
+The explicit invariant lift does not exhaust possible lifts. These
+reconciliations do not enlarge the proved vanishing classes.
+
+The [relative first-jet theorem](relative_chow_source_jets.md) resolves a
+specific specialization gap: parity makes the first layer of the
+sign-invariant support quotient commute with coefficient base change.
+The induced flat-support jet image has a Tor kernel but no new-image
+cokernel. Special reduction can add jets, as the
+[explicit collision](relative_chow_collision_control.md) shows, yet those
+new classes add no term to the pairing of the marked family equations.
+This gives no smoothing or component-coverage theorem for actual sources.
 
 The whole elliptic inverse-support/source-denominator question, normal
 carrier/APic equality, and entirely thick graph questions retain independent

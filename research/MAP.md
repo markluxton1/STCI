@@ -116,6 +116,32 @@ compare different constraints on actual equation sources. The
 [cross-framework synthesis](arguments/torus/universal_first_moment_corpus_review.md)
 tracks their implications for moment vanishing.
 
+For generically repeated sources, the
+[square-zero marked pairing](arguments/torus/marked_pairing_rao_socle.md)
+joins residual cohomology to signed reduced-support Rao socles and their
+actual determinant map. The [jet-degree filter](arguments/torus/marked_jet_degree_constraints.md)
+and [symmetric self-linkage comparison](arguments/torus/self_linkage_spectral_pairing.md)
+retain complementary source conditions. Their first equation-space probe
+led to the [all-degree quartic three-support theorem](results/quartic_three_support_vanishing.md).
+An actual quartic source with at least three supports has a proper
+invariant full limit with the same cycle. This covers every quartic
+source with multiplicities at most two and leaves potential failures
+among quartic sources with two supports.
+The [two-support continuation](arguments/torus/two_support_quartic_source_reduction.md)
+reduces possible nonzero-moment sources in every mate degree to common-cubic
+carrier forms. The [annihilator comparison](arguments/torus/higher_nilpotent_marked_pairing.md)
+joins higher nilpotent layers to the Rao socle-to-head map and an actual
+ambient cofactor-jet interpolation question. The \((4,5)\) probes remain
+open; their transferable output is this comparison, not a new case queue.
+The [general cofactor/spectral theorem](results/whole_cycle_cofactor_and_spectral_comparison.md)
+supplies generic cofactor divisibility, fixed-mate uniqueness and the
+critical functional on the extension defect under its stated hypotheses.
+The local defect lies in the singular locus of the conjugate carrier
+and can occur at zero moment. Liaison identifies the ambient lifting
+group at a fixed twist on the actual second truncation in the order-one case.
+Its spectral pencil acts on the residue sequence; the regular different
+section links the same functional to the weighted characteristic polynomial.
+
 The [elliptic contact/spectral comparison](arguments/carriers/elliptic_contact_and_spectral_comparison.md)
 keeps all contact strata, full root-conductor gluing, actual-kernel
 saturation and ambient descent separate. Its birational carriers break sign
@@ -190,6 +216,19 @@ distinguishes the minimal spectral scheme from the weighted characteristic
 divisor. Proportional root lengths transfer balance from an independently
 derived depressed divisor; actual sources do not yet supply that input
 in the uncovered cases. No additional UM1 class follows.
+
+The [connected source/Chow synthesis](arguments/torus/chow_source_compatibility_synthesis.md)
+joins these viewpoints through the same homogeneous source: Hamiltonian
+nullity on its actual Chow image, marked linkage-to-jet maps, punctured
+Hilbert extension, and the weighted spectral determinant with boundary
+rigidification. The maps clarify which embedded and multiplicity data must
+survive; none yet forces the common first coefficient to vanish in general.
+The [relative first-jet theorem](arguments/torus/relative_chow_source_jets.md)
+now controls the flat-support comparison across proper-CI traits. The
+[actual collision control](arguments/torus/relative_chow_collision_control.md)
+separates its Tor kernel from new special-reduction jets and identifies
+the discarded nilpotent layer's exact spectral contribution. Marked
+equation residues specialize without an additional correction.
 
 The [paired source determinant](arguments/torus/chow_arrangement_moments.md#a-two-operator-determinant-recovers-the-full-transverse-chow-polynomial)
 recovers the full transverse Chow polynomial on the translated locus and

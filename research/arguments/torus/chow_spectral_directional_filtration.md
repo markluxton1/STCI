@@ -32,6 +32,49 @@ Let the orbit-cycle locus be the inverse image under Hilbert–Chow of the image
 
 For the fixed curve the spectral base map is \((z,w)\mapsto(z^3w,zw^3,zw)\). On its torus \([U:T^2]=[z:w]\). Blow up the base origin; on the chart \(w=hz\), the adjacent resolution chart has coordinates \((c,h)=(z^2,h)\) with \((U,V,T)=(c^2h,c^2h^3,ch)\). The opposite chart interchanges \(z,w\). Thus the exceptional base line maps isomorphically to the middle exceptional curve. This statement concerns the reduced orbit lift, not an arbitrary length-\(4m\) scheme.
 
+### The fixed-cycle directions are exactly the null directions
+
+**Scoped review (November 30, 2026):** a distinct reviewer reconstructed
+the following form, dimension and smooth-locus qualifications. Work with
+the reduced fixed-multiplicity stratum of \(r\) distinct free orbits of the
+actual symplectic action \(\zeta(x,y)=(\zeta x,\zeta^{-1}y)\), with
+multiplicities \(n_i\) and \(m=\sum_i n_i\). Locally after ordering the
+support, its inverse image in \(\operatorname{Hilb}^{4m}(\mathbf A^2)\)
+is the orbit-configuration base times
+\(\prod_{i,\zeta}\operatorname{Hilb}^{n_i}_0(\mathbf A^2)\).
+The base has dimension \(2r\); each punctual factor has dimension \(n_i-1\).
+The classical product and dimension inputs are
+[Nakajima, §3.2, (3.6) and Theorem 3.7](https://member.ipmu.jp/hiraku.nakajima/TeX/hokkaido.pdf).
+
+For one cluster write \(X=aI+N_x,\ Y=bI+N_y\), where the two nilpotent
+matrices commute. Their traces vanish, eliminating the mixed terms in
+\(\operatorname{Tr}(dX\wedge dY)\). The purely nilpotent term vanishes
+on the smooth reduced punctual locus by simultaneous triangularization
+over its function field and the established gauge invariance. Hence on
+the smooth locus with submersive support projection the restricted form is
+\[
+ \omega_H=\sum_i n_i\sum_{\zeta\in\mu_4}
+       dx_{i,\zeta}\wedge dy_{i,\zeta}
+       =4\sum_i n_i\,dx_i\wedge dy_i.
+\]
+It has rank \(2r\), total stratum dimension \(4m-2r\), and radical exactly
+the vertical fixed-cycle directions, of dimension \(4m-4r\). Freeness of
+an arbitrary group action would not suffice: preservation of \(dx\wedge dy\)
+by the specified action is essential.
+
+Thus changing embedded punctual structure at a fixed cycle cannot change
+the horizontal form. For the actual quartet map its pullback remains
+\(2M_1\,dz\wedge dw\), in agreement with the
+[nilpotent-filtration calculation](chow_acm_parity_vanishing.md#nilpotent-layers-preserve-the-pairing-without-alternating-signs).
+The generic orbit-cycle locus is not isotropic. This calculation does not
+extend a smooth-stratum tangent argument to the singular central collision.
+The additional condition relevant to UM1 is extension of the same horizontal
+motion through a homogeneous binary-CI point as an actual cyclic flat family;
+the [central-CI converse](chow_hilbert_symplectic_form.md#a-central-binary-ci-gives-the-global-two-equation-source)
+identifies such an extension with a global CI. This probe proves no new
+vanishing class and does not replace that extension condition by a choice
+of invariant punctual structures.
+
 ## Simultaneous directions for sole support
 
 Suppose the actual pair has cycle \(m[C_0]\). Let \(\ell\) be the least positive exponent annihilating the nilradical of the generic transverse local algebra of length \(m\) (the last nonzero normal degree is \(\ell-1\)). The separable degree-four extension of the base field does not change this exponent. For each direction \([r:s]\) with \(rs\ne0\), set \((z,w)=(\tau r,\tau s)\). The reduced orbit has the flat family

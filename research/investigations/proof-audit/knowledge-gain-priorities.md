@@ -597,28 +597,152 @@ independently constructed depressed divisor with proportional actual root
 lengths would suffice, without requiring a full classification or uniform
 module flatness. Neither probe enlarges unconditional UM1 coverage.
 
-Both bounded probes are complete. For the next decision, compare a concrete
-presentation of the **reduced exact whole-translated source incidence** at
-a named source, testing its integrable directions and the residue quadratic,
-against an independently constructed depressed endpoint divisor with actual
-multiplicity control. The first requires full cycle conditions beyond the
-known freely adjustable low jets; the second currently lacks a candidate
-source divisor. A tangent-cone result would give local information only:
-neither every tangent integrates nor every repeated realization is known
-to specialize to these zero-jet sources. Do not start another unrestricted
+Both bounded probes are complete. The research lead's subsequent direction
+is to reconcile the viewpoints, including the literature, rather than pursue
+them as independent paths. The [connected source/Chow synthesis](../../arguments/torus/chow_source_compatibility_synthesis.md)
+now identifies a common question: does extension as the same cyclic
+homogeneous CI force the distinguished Hamiltonian direction to be null on
+the actual Chow image? The marked linkage-to-jet map, multiplicity-preserving
+spectral Fitting module and rigidified boundary norm retain different parts
+of this compatibility. Their comparison is more informative than another
+evaluation of the already identified scalar.
+
+**Relative collision comparison completed.** The
+[first-layer parity theorem](../../arguments/torus/relative_chow_source_jets.md)
+makes the sign-invariant support quotient's first projection-normal layer
+commute with arbitrary coefficient base change. For an actual proper-CI
+trait, its induced nilradical jet image can lose classes through Tor but
+cannot acquire new images from the flat-support specialization. Passing
+to the special fiber's own reduction adds a different nilpotent layer.
+The [quartic collision control](../../arguments/torus/relative_chow_collision_control.md)
+identifies that layer by linkage and by the marked branch map, exhibits
+a new quintic jet, and shows exactly how its spectral weight restores
+the actual zero moment. The actual source and Hilbert extension remain
+free, and its marked equation jets specialize without correction.
+
+This settles the proposed relative comparison without forcing generic
+nullity on an uncovered actual-image component. Further collision
+bookkeeping is warranted only if a new question requires data beyond
+these maps. The remaining source-image question concerns generically
+repeated strata and the marked alternating pairing, with no assumed
+smoothing to a covered family. The known \((8,8)\) square/shear family is a control with an
+eigen-generator; the displayed family is already covered by UM1. Only new
+directions beyond it could address the remaining question. A tangent-cone
+calculation would still be local: neither every tangent integrates nor every
+repeated realization is known to specialize to those zero-jet sources.
+Source-derived traceless endpoint subquotients give a complementary sufficient
+condition without requiring one depressed divisor with proportional lengths;
+the source must supply their traces. Do not start another unrestricted
 trace-response calculation or a general endpoint-flatness campaign.
+
+**Marked repeated-source investigation completed.** The
+[square-zero pairing theorem](../../arguments/torus/marked_pairing_rao_socle.md)
+joins the residual module to signed Rao socles of the entire reduced
+support, retaining a source-dependent alternating module map. The
+[nilpotence/degree filter](../../arguments/torus/marked_jet_degree_constraints.md)
+adds central-root constraints. The
+[self-linkage comparison](../../arguments/torus/self_linkage_spectral_pairing.md)
+retains the actual symmetric bundle presentation and explains why spectral
+duality preserves weights rather than cancelling them.
+
+The first support-equation probe proved the
+[quartic three-support theorem](../../results/quartic_three_support_vanishing.md)
+for every mate degree and arbitrary multiplicities. The shorter proof
+gives a proper invariant limit of the actual ideal with the same cycle. The independently
+reviewed [cubic continuation](../../arguments/torus/chow_realization_moment_separation.md#multiple-supports-in-every-mate-degree)
+has the same degree-independent interpretation. Every source with
+multiplicities at most two and smaller degree at most four is now covered.
+Retire the proposed \((4,6)\) three-double vanishing calculation; it is
+not an uncovered component on which to test the new pairing criterion.
+
+**Two-support probe completed; stop the special-case sequence.** The
+[carrier reduction](../../arguments/torus/two_support_quartic_source_reduction.md)
+places every possible nonzero-moment quartic source, in every mate degree,
+on common-\(U\), common-\(h\) or common-\(\eta\) cubic loci and retains
+the actual quartic forms. Generic curvilinearity eliminates the need for
+a separate local-algebra classification. The
+[annihilator comparison](../../arguments/torus/higher_nilpotent_marked_pairing.md)
+identifies the marked cross-pairing with the natural Rao socle-to-head map
+and gives its exact ambient row-transfer condition. In the exact
+one-character \((4,5)\) loci, the two profiles ask for an ambient linear
+form interpolating one cofactor value or that value and its first normal
+jet. Neither profile is excluded or constructed; no automatic global
+interpolant has been proved. Failure of this sufficient transfer route
+would not imply a nonzero moment.
+
+**General whole-cycle comparison completed.** The
+[cofactor theorem](../../results/whole_cycle_cofactor_and_spectral_comparison.md)
+now proves, on an integral carrier regular at the supported generic points,
+generic cofactor divisibility and uniqueness of the fixed-cycle mate line.
+The first extension obstruction is confined to the singular locus of
+the conjugate carrier and can occur on a balanced actual source even
+under the critical functional's hypotheses. The second group is
+\(H^1(\mathcal I_T(2a-4))^\vee\) by CI liaison. With generic order-one
+marking \(T\) is the pure actual truncation to lengths at most two.
+These descriptions locate the defect while retaining the actual source.
+
+More directly relevant to UM1, the critical pairing factors through the
+marked cofactor defect when the smaller-generator marking is zero in Tor, or more
+generally when its Rao head image is zero. Only the value of that functional
+on the actual mate class must vanish; complete interpolation is stronger.
+The [spectral comparison](../../arguments/torus/annihilator_spectral_endomorphisms.md)
+identifies the same vanishing condition with the central class of the distinguished
+regular section \(qJ_{xy}=2J_{zw}\). The full annihilator is preserved
+by \(q\) only when all spectral values agree, so imposing that stability
+is not a viable general substitute. Ordinary traces kill the nilpotent
+critical products and cannot replace their residue functional.
+One-sided scalar descent is exactly \(F_{\rm op}D\subseteq(z,w)^2A\),
+which isolates the marked product ideal rather than all of \(D^2\).
+It still leaves the surviving marked Tor value to be controlled.
+
+The cofactor question is whether a source relation kills the critical
+functional on the actual graded class. The balanced control rules out
+universal local liftability. A proposed functional on the finite-point
+image must first descend through the cohomological kernel. The
+fixed-carrier Hodge/APic criterion supplies mate existence, and its
+hypotheses do not identify that graded class with the cusp class.
+
+**Next source comparison.** On one moving simple/double stratum in smaller
+degree at least five that survives the signed head criteria, compare the
+[global conormal incidence](../../arguments/torus/marked_pairing_rao_socle.md#the-conormal-incidence-of-actual-simple-and-double-sources)
+with \(\beta(t_F,t_G)\) on the reduced proper source locus. The conormal
+conditions and degree exhaustion impose the exact profile using the same
+equations as the marked residue. A useful outcome is a geometric
+factorization of the marked pairing through those constraints, or a
+specific failure of that comparison. The marks must vary because the
+scalar is already fixed in a single Chow fiber. Geometric containment
+of the reduced proper incidence in \(V(h_1)\) suffices. A linear
+identity with the wedge equations would be stronger.
+All-double sources also retain the nonsplit symmetric border. Mixed
+simple/double sources use the same incidence without invoking self-linkage.
+This test compares whole-curve conormal sections with a projection-line
+pairing on one stratum, with no smoothing assumption.
+
+The strongest broader alternative is the
+[cusp-graph comparison](../../literature/chow_realization_connections.md#the-actual-cusp-graph-and-its-divisorial-fitting-ideal).
+Relate the marked multiplication modulo the conductor to the limiting
+attachments of the same original pair. The unequal \((2,1,1)\) control
+has opposite nonzero traces on its reduced quotient and its nilpotent
+kernel, so a useful relation must retain their connection. This route
+covers arbitrary multiplicities, while the conormal equations already
+give an exact source condition in the simple/double range. A comparison
+map or a precise failure of one would justify revisiting that priority.
 
 The full-Hilbert boundary alternative retains the original actual CI and
 asks what it forces on its intrinsic invariant limit, whose cycle and moment
-are unchanged. The limit need not be a CI. A concrete open comparison is
-whether a named actual source acquires a non-ACM pure hull at that limit,
-and what source constraints govern its section-parity defect. Failure of
-ACMness would limit the existing parity theorem, not the invariant-limit
-strategy itself. The new differential and rank calculations do not determine that
-hull or its cohomology. This tests different geometry, whereas the exact
-incidence probe directly addresses permitted source motion. Their comparative
-payoff remains unestablished; reassess with the research lead before choosing
-the next investigation. The provisional equal-degree affine fibers and
+are unchanged. The
+[published actual controls](https://github.com/markluxton1/STCI/blob/4f3961cc/research/arguments/torus/intrinsic_limits_linked_rao_defects.md)
+give two non-ACM pure hulls and nonstandard Rao-head parity. The remaining
+question is what the two original equations force on the marked coordinate
+multiplication through the retained endpoint corrections. The completed collision stays inside the
+proper finite-flat CI open, where the actual source already supplies its
+free hull; it does not model a limit leaving that open. The punctured cyclic lift and section-hull comparison
+now connect this boundary question to the same extension problem, while the
+exact incidence comparison tests permitted source motion. The literature's
+derived restriction to an anticanonical boundary is a possible model for
+retaining lost ideal data, not an established identification with our
+intrinsic endpoints or a vanishing theorem. No specific stratum is prescribed
+by this synthesis. The provisional equal-degree affine fibers and
 unequal-degree complete families remain global comparisons, supplying neither
 a fixed-point argument nor universal smoothing. Conductor layers, nilpotent
 flags and the isotrivial block-scaling residue calculation remain parked
@@ -799,16 +923,11 @@ Picard torsion supplies actual descent. A new restriction, verified survivor
 or exact source-denominator obstruction would be consequential. Restricting
 to the smooth root just because its torsion is easier would lose coverage.
 
-A neglected bounded phenomenon is whether an actual full-translated-cycle
-CI can have an intrinsic limit with non-ACM pure hull, even at zero moment.
-One declared member of the explicit \((8,8)\) control, for example
-\(H=z^3x\) and a fixed exceptional quartic pair, is a concrete initial
-probe. Its expected gain is understanding acquisition of a pure section
-defect from actual sources, not finding a nonzero-moment pair. Stop or
-redirect if it only reproduces the known ACM hull; do not classify all
-odd \(H\) by momentum. This does not become a prerequisite for the
-source-presentation, elliptic or carrier routes, and no strict payoff
-ordering of these tasks has been established.
+The [actual two-sided pure-hull controls](https://github.com/markluxton1/STCI/blob/4f3961cc/research/arguments/torus/intrinsic_limits_linked_rao_defects.md)
+settle existence of non-ACM hulls at zero moment. Use them to test a proposed
+relation on the marked multiplication or endpoint attachment from the same
+two equations. Another determination of ACMness for a sign shear would
+leave that relation untested.
 
 Another independent alternative is the actual normal-cone/marked-Quot comparison on
 a named absorption control. The filtered flag supplies canonical maps;

@@ -9,6 +9,14 @@ colon control were independently reconstructed during the November 23,
 2026 synthesis; the linked comparison and attachment results retain
 their own stated review scopes.
 
+The later [relative Chow-source first-jet comparison](../torus/relative_chow_source_jets.md)
+separates flat generic-support specialization from special reduction,
+and uses sign symmetry to control the first projection-normal image.
+Its Tor terms are not the section or colon/Ext terms below. The
+[actual collision control](../torus/relative_chow_collision_control.md)
+has compatible once-linkage and an actual new reduced-support jet,
+while the marked source residue specializes without correction.
+
 ## Sections after the pure-hull correction
 
 Let \(V\) be a DVR with uniformizer \(t\) and residue field \(k\).

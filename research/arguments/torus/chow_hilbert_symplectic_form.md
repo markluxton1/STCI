@@ -141,9 +141,11 @@ For the provisional directional refinement, including the middle exceptional cur
 
 Every generic translated quartet is an orbit of
 \(\mu_4\) acting by \((x,y)\mapsto(ix,-iy)\). The quotient coordinates
-\(X=x^4,Y=y^4,T=xy\) satisfy \(XY=T^4\), and one quartet has
+\(X=x^4,Y=y^4,T=xy\) satisfy \(XY=T^4\). For a homogeneous paired factor
+\([w_i:u_i:v_i]\), one quartet has
 \[
- X=v^{-1}z^3w,\quad Y=u^4v^{-3}zw^3,\quad T=(u/v)zw.
+ X=(w_i/v_i)z^3w,\quad
+ Y=\frac{u_i^4}{w_iv_i^3}zw^3,\quad T=(u_i/v_i)zw.
 \]
 Hence the symmetric-product cycle map has an exact finite-group symmetry
 absent from (HF3). Repeated schemes need not have invariant ideals.
@@ -155,6 +157,158 @@ Hilbert lift of this full quartet-cycle map, with central Gorenstein fiber,
 can have nonzero pulled-back form. The converse above makes it an actual
 global CI already. This is unproved. Dropping
 the quartet condition is explicitly disproved by (HF3).
+
+## 4. Weighted Chow configurations and Hamiltonian nullity
+
+**Review scope of §§4–6.** The weighted-form, collision-rank and actual-image
+nullity calculations were independently reconstructed by the source and
+moduli reviewers. An independent extension reviewer reconstructed the
+punctured-extension, section-hull and central-fiber comparisons. Written-state
+review checked the formulas, finite-quotient qualifications and the scope of
+the parity application to invariant lifts.
+These comparisons do not establish new universal moment vanishing.
+
+Retain homogeneous factors \([w_i:u_i:v_i]\) with positive weights \(n_i\).
+On their interior write \(\alpha_i=w_i/v_i\), \(q_i=u_i/v_i\), solely as
+ratios of these Chow coordinates. On the marked paired-distinct configuration
+stratum the form
+\[
+ \theta_n=\sum_i n_i\,d\log(w_i/v_i)\wedge d(u_i/v_i)
+          =\sum_i n_i\,d\log\alpha_i\wedge dq_i                 \tag{HF5}
+\]
+is symplectic. It is invariant under the simultaneous scaling
+\(\alpha_i\mapsto\lambda\alpha_i\). For its vector field \(V\), and
+the common spectral-scaling field \(W\),
+\[
+ V=\sum_i\alpha_i\partial_{\alpha_i},\quad
+ W=\sum_iq_i\partial_{q_i},\quad
+ \iota_V\theta_n=dM_1,\qquad dM_1(W)=M_1.                    \tag{HF6}
+\]
+The inverse scaling convention changes the moment map's sign only. Thus
+the balanced marked configurations modulo this simultaneous symmetry form
+a Hamiltonian reduction of dimension \(2r-2\), when nonempty, for \(r\)
+paired-distinct supports. Before this scaling quotient, weight-preserving
+permutation unmarking is free on the paired-distinct open, hence finite
+étale and smooth in characteristic zero. Quotient singularities can appear
+on extended strata with stabilizers, or after combining the two quotients.
+
+The quartet factor is explicit. On \(Y=\{XY=T^4\}\), the quotient of
+\(\mathbf A^2_{x,y}\) by \((x,y)\mapsto(ix,-iy)\), put
+\(X=x^4,T=xy\). The descended form is
+\(\omega_Y=dX\wedge dT/(4X)\). A quartet contributes
+\(4\omega_Y=d\log X\wedge dT\). For a fixed Chow factor,
+\[
+ X_i=\alpha_i z^3w,\quad T_i=q_i zw,\qquad
+ d\log X_i\wedge dT_i=2q_i\,dz\wedge dw.                    \tag{HF7}
+\]
+Weights therefore recover the factor \(2M_1\) in (HF2). Conversely, with
+\(z,w\ne0\) fixed, the quartet configuration form pulls back to
+\(zw\theta_n\). The ambient anti-diagonal action
+\((x,y)\mapsto(t x,t^{-1}y)\) induces \(\alpha_i\mapsto t^4\alpha_i\),
+consistent with its Hamiltonian \(\operatorname{Tr}(xy)=4zwM_1\).
+The [weighted Hilbert–Chow leaf form](chow_spectral_directional_filtration.md#the-fixed-cycle-directions-are-exactly-the-null-directions)
+gives the same pullback on smooth test bases with repeated supports.
+The source-residue proof of (HF2) identifies this cycle form with the
+first jets of the actual homogeneous equations.
+
+There is a weaker condition than isotropy of the entire actual paired image.
+Let \(R\) be the reduced closure, in a fixed marked multiplicity stratum,
+of that image, and work componentwise on a smooth dense open. The two
+simultaneous scalings above come from ambient diagonal symmetries, so their
+fields are tangent to \(R\). Then
+\[
+ M_1|_R=0\quad\Longleftrightarrow\quad
+ V\text{ lies in the kernel of }\theta_n|_{R^{\rm sm}}.       \tag{HF8}
+\]
+Indeed contraction restricts to \(d(M_1|_R)\); conversely evaluate it on
+\(W\) and use (HF6). Dense vanishing extends to the reduced closure.
+UM1 asks for this nullity on actual images, not for \(R\) to be isotropic
+or Lagrangian. The construction retains the simultaneous ambient symmetry.
+
+## 5. Spectral collision strata and their characteristic directions
+
+Partition the \(r\) paired-distinct supports into \(s\) spectral blocks
+\(B\), with \(q_i=q_B\), and put
+\(N_B=\sum_{i\in B}n_i\), \(A_B=\prod_{i\in B}\alpha_i^{n_i}\).
+Restriction of (HF5) gives
+\[
+ \theta_n|_{\rm coll}=\sum_B d\log A_B\wedge dq_B,\qquad
+ M_1=\sum_B N_Bq_B.                                        \tag{HF9}
+\]
+Its rank is \(2s\) and its kernel has dimension \(r-s\): these are
+the internal paired motions fixing each weighted product \(A_B\).
+After imposing balance and quotienting common \(\alpha\)-scaling, the
+stratum has dimension \(r+s-2\), form rank \(2s-2\), and characteristic
+dimension \(r-s\). It is consequently coisotropic of codimension \(r-s\)
+in the marked balanced reduction. For \(s=1\) that balanced interior is
+empty in characteristic zero, since \(N_Bq_B\ne0\).
+
+These quotient statements are local on the marked open. The monomial
+\(A_B\) need not be a primitive character when the \(n_i\) in its block
+have a common divisor: use the primitive exponent vector for the connected
+characteristic quotient and retain the finite isogenies/stabilizers in a
+global quotient. Ranks are unaffected. Spectral collisions need not be
+Hilbert–Chow leaf collisions: different \(\alpha_i\) at the same \(q_i\)
+still give distinct paired supports. Genuine paired collisions instead add
+their weights, compatibly with (HF5). Deleting a block changes \(M_1\),
+so it does not automatically define a map between balanced reductions.
+Compare the [weighted support-block maps](spectral_forgetful_collision_strata.md).
+
+The primary geometric inputs are the partition strata and punctual-factor
+description in Nakajima, [*Quiver varieties and McKay correspondence*,
+§§3.1–3.2](https://member.ipmu.jp/hiraku.nakajima/TeX/hokkaido.pdf), and
+the Poisson leaf/formal-slice framework of Kaledin,
+[*Symplectic singularities from the Poisson point of view*, Theorem 2.3
+and Lemma 2.9](https://arxiv.org/pdf/math/0310186). The weighted formulas
+above are direct calculations on the specified Chow strata.
+
+## 6. Punctured cyclic lifts and the origin extension
+
+For any fixed translated cycle \(\sigma\), its quartet-cycle map
+\(c_\sigma:\mathbf A^2\to\operatorname{Sym}^{4m}\mathbf A^2\) is regular:
+the quartet traces of monomials are polynomials in \(z,w\). Both axes map
+to \(4m[0]\). Over \(zw\ne0\), an explicit cyclic lift is the intersection
+of the disjoint-support ideals
+\[
+ \bigl((x^4-\alpha_i z^3w)^{n_i},\ xy-q_i zw\bigr).           \tag{HF10}
+\]
+Each quotient has rank \(4n_i\): \(xy=q_i zw\) makes \(x\) invertible,
+and the remaining monic relation has degree \(4n_i\) and unit constant
+term. Distinct paired factors give disjoint supports, so the Chinese
+remainder theorem gives rank \(4m\). The raw equations are standard
+homogeneous. This supplies some lift for every cycle; it does not describe
+every possible lift or prescribe a global degree pair.
+
+Hilbert–Chow is proper. Applied to the pullback by \(c_\sigma\), its
+valuative criterion extends this rational section at every codimension-one
+point of the smooth base. Its indeterminacy is therefore a finite set.
+Diagonal homogeneity makes that set \(\mathbf G_m\)-invariant, so it can
+contain only the origin. Thus the chosen lift extends uniquely over
+\(U=\mathbf A^2\setminus\{0\}\). The remaining question is extension
+across the origin with central binary Gorenstein fiber; for specified
+\((a,b)\), require the corresponding central Hilbert series. The converse
+in §1 then gives the global pair without any further generator condition.
+
+There is also a precise section-hull bridge. For any such homogeneous
+finite-flat cyclic algebra \(E^*\) on \(U\), its unique reflexive extension
+\(N=j_*E^*\) is coherent: extend a coherent module across the missing
+point and take its double dual. On the regular surface it is locally free,
+and its grading makes it a finite graded free \(k[z,w]\)-module.
+Multiplication, unit and the retained coordinate sections extend by
+Hartogs; their identities hold on the dense open, hence everywhere. Set
+\(C=\operatorname{im}(k[z,w,x,y]\to N)\). This is finite over \(k[z,w]\),
+agrees with \(N\) on \(U\), and \(D=N/C\) has finite length.
+The origin gap is precisely cyclic generation \(C=N\), together with the
+separate central Gorenstein condition. The hull can have negative graded
+pieces or \(N_0\ne k\); equality \(C=N\) already removes these anomalies.
+The standard graded \(B\)-torsion-free algebra \(C\) defines a saturated
+pure curve. For (HF10) its ideal is sign-invariant: uniqueness preserves
+the sign action over \(U\), and Hartogs preserves it in \(N\) and \(C\).
+For this sign-invariant chosen lift, the
+[section-parity theorem](chow_section_parity_defect.md#2-opposite-signs-in-the-same-degree)
+forces a nonstandard-parity class in \(D/(z,w)D\) when \(M_1\ne0\).
+This connects the extension question to the existing defect, rather than
+adding a gate after an actual cyclic homogeneous lift has been obtained.
 
 The underlying symplectic construction is classical: Beauville,
 [*Variétés kählériennes dont la première classe de Chern est nulle*](https://math.univ-cotedazur.fr/u/beauvill/pubs/jdg.pdf).

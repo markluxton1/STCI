@@ -163,6 +163,62 @@ actual root lengths would transfer balance, but no universal source theorem
 supplies it. These comparisons sharpen the realization gap without enlarging
 the proved UM1 classes.
 
+The [connected source/Chow synthesis](../../arguments/torus/chow_source_compatibility_synthesis.md)
+reconciles these descriptions: UM1 is a distinguished Hamiltonian nullity
+condition on the actual paired-Chow image; filtered linkage maps its marked
+source jets, while spectral Fitting modules and boundary norms retain the
+same weighted determinant. Every translated cycle has a punctured cyclic
+Hilbert lift, but extension through the projection origin must preserve
+coordinate generation and the central binary CI. These comparisons locate
+one source-compatibility question, with no new unconditional vanishing class.
+The subsequent [relative first-jet theorem](../../arguments/torus/relative_chow_source_jets.md)
+proves arbitrary base-change compatibility for the sign-invariant quotient's
+first projection-normal layer. On actual proper-CI traits it separates
+classes lost through Tor from new special-reduced-support classes. The
+[quartic collision control](../../arguments/torus/relative_chow_collision_control.md)
+follows the latter layer through linkage, its explicit quintic jet and
+its spectral determinant. It restores the weight discarded by reduction
+while the actual marked residue specializes unchanged.
+
+The [marked repeated-source investigation](../../arguments/torus/marked_pairing_rao_socle.md)
+now factors the square-zero determinant through signed Rao socles of the
+entire reduced support. Missing signed pieces or a common cyclic module
+force the marked pairing to vanish, even with nonzero residual cohomology.
+The [jet-degree criterion](../../arguments/torus/marked_jet_degree_constraints.md)
+uses actual nilpotence and central binary roots as a complementary test.
+Combining the equation-space comparison with existing extreme-component
+geometry gives a [proper invariant limit with the same entire cycle](../../results/quartic_three_support_vanishing.md)
+in every mate degree for three or more quartic supports, with arbitrary multiplicities. Every quartic source
+with multiplicities at most two is therefore covered; the proposed
+three-double probe is retired as an open vanishing task. The remaining
+quartic candidates have two supports. In higher degrees the source-dependent
+marked map remains, with the [nonsplit self-linkage presentation](../../arguments/torus/self_linkage_spectral_pairing.md)
+providing additional global data on the all-double locus.
+
+The [higher-nilpotent pairing](../../arguments/torus/higher_nilpotent_marked_pairing.md)
+identifies the annihilator cross-pairing with the Rao socle-to-head map,
+strengthening square-zero tests and isolating the ambient row-transfer
+condition for larger multiplicities. The
+[two-support carrier reduction](../../arguments/torus/two_support_quartic_source_reduction.md)
+places possible nonzero-moment quartic sources, for every mate degree, on
+three common-cubic loci. Its actual mate-order system and cofactor jets
+connect the equation-space and higher-layer formulations. The two
+\((4,5)\) profiles remain open; the completed probe stops at this
+global interpolation question rather than expanding into special cases.
+
+The [general whole-cycle comparison](../../results/whole_cycle_cofactor_and_spectral_comparison.md)
+now proves generic cofactor existence and fixed-mate uniqueness on integral
+carriers regular at the support's generic points. Its exact extension
+classes and the critical functional retain the marked products. The
+first class is confined to the singular locus of the conjugate carrier
+and can be nonzero on a balanced actual source. The second has a
+fixed-twist Rao description by liaison. The same
+scalar is the central residue of \(J_{zw}\), with
+\(qJ_{xy}=2J_{zw}\) regular even when \(q\) does not preserve the
+annihilator lattice.
+Characteristic polynomials retain the weighted cycle; the residual lift
+and nilpotent multiplication still carry additional source information.
+
 The reviewed [relative tropical spectral limit](../../arguments/torus/relative_tropical_spectral_limits.md) uses a Losev–Manin spectral forgetful fiber, a full dual probe on the paired Chow quotient, and a one-ray toric refinement preserving the binary polynomial under a common diagonal projective action. The unaugmented tropical arrangement and ordinary fixed Chow limit lose the trace condition; the augmented contracted matroid detects its vanishing exactly. The actual first-jet residue is unchanged by the action, and the resolved source-line cocycle is isotrivial. The [two-sided boundary jet control](../../arguments/torus/spectral_toric_boundary_jet_control.md) shows that the full initial ideals and arbitrarily deep finite boundary jets in the opposite block-action directions do not determine the source pairing uniformly in degree among proper containing pairs. These controls have residual support. The remaining question is whether exact support incidence supplies a new compatibility across the two-dimensional spectral-character kernel, beyond the existing intrinsic-torus framework, or whether a non-isotrivial source degeneration preserves the normalized coefficient. The stated toric and two-slot control calculations have independent correctness review.
 
 The first moment \(M_1=\sum_i n_i u_i/v_i\) is a linear Chow-coefficient

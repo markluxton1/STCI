@@ -81,6 +81,75 @@ forms inject under that extension. Repeated multiplicities contribute
 their Artin lengths in the trace, not independently labeled moving
 nilpotent points.
 
+### The equal-degree blocks carry the entire pairing
+
+**Scoped review (November 30, 2026):** a distinct reviewer reconstructed
+the following degree argument and its basis-independence qualification.
+For this paragraph drop sign invariance: let \(E\) be any finite graded
+free \(B=k[z,w]\)-algebra with commuting degree-one multiplication
+operators \(X,Y\). Choose a homogeneous basis \(e_i\) of degrees \(d_i\).
+With column matrices,
+\[
+ \deg X_{ij}=d_j+1-d_i,\qquad
+ \deg Y_{ji}=d_i+1-d_j.
+\]
+The degrees sum to two. A negative-degree entry is zero and a constant
+entry has zero differential, so \(dX_{ij}\wedge dY_{ji}\) can survive
+only when both degrees are one, equivalently \(d_i=d_j\). Write the
+equal-degree blocks as
+\[
+ X_{dd}=zA_d+wB_d,\qquad Y_{dd}=zC_d+wD_d.
+\]
+Here the four block matrices have constant entries. Then
+\[
+ \operatorname{Tr}(dX\wedge dY)
+ =\sum_d\operatorname{Tr}(A_dD_d-B_dC_d)\,dz\wedge dw.
+\]
+For the entire translated cycle, (AP4) identifies the scalar sum with
+\(2M_1\). Individual blocks and summands depend on the homogeneous
+basis; their total is invariant by (AP2). This uses no CI or Gorenstein
+hypothesis. For an actual CI it agrees with the
+[first-normal-jet residue](spectral_jacobian_first_jet_bridge.md#4-the-first-moment-is-a-perfect-residue-pairing-of-first-jets).
+Symmetric Frobenius duality makes multiplication self-adjoint and does
+not supply a sign cancellation. Actual sign symmetry, as below, eliminates
+every equal-degree block. Symmetry of the cycle alone does not do so.
+
+### Nilpotent layers preserve the pairing without alternating signs
+
+**Scoped review (November 30, 2026):** an independent reviewer reconstructed
+the generic filtration argument, separable descent and the distinction from
+the central residue below. Work in characteristic zero for this comparison.
+Over \(K=k(z,w)\), pass to a finite separable extension splitting the reduced
+algebra of \(E_K\). In each local Artinian factor choose a basis adapted to
+the powers of its nilradical \(D_i\). This rational, parameter-dependent
+basis is allowed by (AP2). The multiplication matrices and their differentials
+are block triangular, so their ordinary trace adds over the diagonal blocks.
+On \(D_i^j/D_i^{j+1}\), multiplication by \(x,y\) is scalar with the
+reduced sheet values \(x_i,y_i\). Consequently
+\[
+ \operatorname{Tr}(dX\wedge dY)
+ =\sum_{i,j}\dim(D_i^j/D_i^{j+1})\,dx_i\wedge dy_i.
+\]
+The dimensions sum to the local length. A translated quartic contributes
+four sheets, each with \(dx_i\wedge dy_i=(u_i/2v_i)\,dz\wedge dw\),
+so this calculation reproduces (AP4). Differential forms inject after the
+separable field extension, giving descent. No global flatness of nilradical
+powers or compatibility with specialization is asserted. Splitting the
+nilpotent filtration therefore retains the same positive length weights;
+it supplies no alternating cancellation of the equal-degree block sum.
+
+For an actual CI, the remaining condition is the
+[central different-section criterion](annihilator_spectral_endomorphisms.md#3-the-different-supplies-one-distinguished-regular-spectral-product):
+\(M_1=0\) exactly when \(J_{zw}\in((z,w)E)_{a+b-2}\), where
+\(J_{zw}=F_zG_w-F_wG_z\). Full translated support already puts
+\(J_{zw}\) in \(\operatorname{Ann}_E\operatorname{Nil}(E)\).
+If every component is repeated, this annihilator is contained in the
+nilradical: generically each socle lies in the maximal ideal of its
+nonfield Artinian factor, and purity extends the inclusion. Thus
+\(J_{zw}\) is already nilpotent in that case. Its ordinary multiplication
+trace is zero, whereas its Frobenius residue is \(2M_1\), whose vanishing
+remains the question. These are different functionals.
+
 ## 3. Homogeneous parity forces the differential to vanish
 
 Choose a homogeneous basis of \(E/(z,w)E\) and lift it to a homogeneous

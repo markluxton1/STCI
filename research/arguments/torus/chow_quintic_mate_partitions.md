@@ -109,3 +109,23 @@ Sole partition \((5)\) is excluded by the
 Only \((4,1)\) and \((3,2)\) remain unexcluded here. Neither is asserted
 nonempty. These are finite-degree probes; their exclusion alone would
 not resolve the all-degree first-moment conjecture.
+
+The later [quartic three-support theorem](quartic_three_support_vanishing.md)
+gives a proper invariant limit of the same degree type for every actual
+quartic source with at least three supports in characteristic zero.
+In type \((4,5)\), Section 1 then excludes those sources directly.
+The two-support possibilities remain. The multiplicity-at-most-two
+Rao-socle descent does not apply to either of them; their actual higher
+nilpotence and marked equation incidence must be retained.
+
+The [two-support source reduction](two_support_quartic_source_reduction.md)
+places every actual \((4,5)\) source on a common-cubic locus and supplies
+its actual quartic normal form. Both generic thickened components are
+curvilinear. On the exact one-character loci with nonzero quartic marking,
+an ambient row change into the nilradical annihilator requires one
+cofactor value on the triple component of \((3,2)\), or the value and
+first normal jet on the quadruple component of \((4,1)\). The same
+ambient linear form must supply these data. The common-\(U,h\) overlap
+retains the general row-transfer quotient instead of this uniformizer test.
+This identifies a general interpolation question; it does not settle
+either profile or prescribe a further case-elimination sequence.

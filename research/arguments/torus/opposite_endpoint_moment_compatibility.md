@@ -201,6 +201,78 @@ would simply assume the desired conclusion; a useful application must
 derive \(P\) independently from the actual opposite incidence systems,
 as happens in the known reduced carrier examples.
 
+## The actual spectral module and its determinant
+
+The characteristic divisor can be recovered directly from the actual
+module, without cyclicity or a proportional-length hypothesis. Retain
+the generic endpoint field \(K\), let \(Q\) be multiplication by \(q\)
+on \(E\), and regard \(E\) as a \(K[T]\)-module by \(T e=qe\).
+There is an exact presentation
+\[
+0\longrightarrow K[T]^m\xrightarrow{\,TI-Q\,}K[T]^m
+ \longrightarrow E\longrightarrow0.
+\]
+The cokernel map evaluates a vector polynomial at \(Q\); division by
+the monic matrix relation proves its kernel description. The first map
+is injective because its determinant is monic. Hence
+\[
+ \operatorname{Fitt}_0^{K[T]}(E)
+   =(\det(TI-Q))=(\chi_q)=(H(T,1)/h_0),
+ \qquad \operatorname{Ann}_{K[T]}(E)=(p_q).
+\]
+The Fitting divisor retains the total actual length at every spectral
+value, including collisions; the annihilator retains the largest
+nilpotence index of \(Q-q_jI\) on that spectral block. The former therefore supplies the natural
+weighted divisor automatically. Its depression remains exactly UM1.
+[Fitting ideals](https://stacks.math.columbia.edu/tag/07Z6), Lemmas
+15.8.2 and 15.8.4, give presentation independence and arbitrary base
+change. That base-change assertion concerns Fitting ideals; the minimal
+polynomial and annihilator need not commute with specialization.
+The characteristic-polynomial identification with a family's Chow form
+still requires the actual family-level hypothesis stated after (EC1).
+
+Use \(z=1/T\) only as the local parameter at spectral infinity. The
+normalized characteristic determinant is
+\[
+ s_E(z)=\det(1-zQ)=1-M_1z+O(z^2).
+\]
+Thus its first boundary jet represents
+\([D_\sigma-m[0]]\in J(\mathbf P^1,2\infty)\), with the distinguished
+marking and sign convention of the
+[boundary-modulus account](spectral_boundary_modulus.md#1-depression-is-a-first-order-boundary-trivialization).
+For every actual homogeneous pair, the normalized product of carrier
+norms constructed there is \(s_E(z)^4\). In particular its boundary
+trace is \(-4M_1\), the same scalar as \(-2\Theta(F,G)\).
+A [finite locally free norm](https://stacks.math.columbia.edu/tag/0BD2)
+is the determinant of multiplication; this explains the compatibility
+without requiring the endpoint algebra to be cyclic. The norm relation
+retains the boundary jet but does not make it trivial. The
+[actual/spectral duality comparison](chow_endpoint_spectral_module_and_cores.md#6-global-comparison-of-the-dualizing-frames)
+likewise supplies compatible modules and frames, not an extension theorem
+for the particular logarithmic section whose descent is equivalent to
+\(M_1=0\).
+
+There is also a transfer through exact sequences, weaker in its module
+requirements than freeness of uniform rank over one spectral divisor.
+For a \(q\)-stable filtration \(0=E_0\subset\cdots\subset E_s=E\), put
+\(V_\alpha=E_\alpha/E_{\alpha-1}\). Block triangular matrices give
+\[
+ \chi_E=\prod_\alpha\chi_{V_\alpha},\qquad
+ \operatorname{Tr}_E(q)=\sum_\alpha\operatorname{Tr}_{V_\alpha}(q),
+ \qquad s_E=\prod_\alpha s_{V_\alpha}.
+\]
+If the quotients are cyclic, \(V_\alpha\simeq K[T]/(P_\alpha)\)
+with monic \(P_\alpha\), independent depression of each \(P_\alpha\)
+therefore implies balance. No cyclicity of \(E\), or proportionality
+of its root lengths to those of a single divisor, is needed. Uniform
+freeness over one depressed divisor is the special case of identical
+cyclic factors. Depression of every quotient is stronger than aggregate
+trace cancellation, and an arbitrary cyclic decomposition does not
+provide it. A useful application must derive the filtration and its
+coefficient constraints independently from the actual source equations.
+These determinant compatibilities preserve the multiplicities lost by
+the scheme image; they add no unconditional UM1 coverage.
+
 ## 5. Consequence for the compatibility question and stopping point
 
 The two opposite spectral evaluations concern the same ambient rational
@@ -228,9 +300,10 @@ finite-flat source map would transfer the reduced missing-coefficient
 mechanism without requiring cyclicity. What remains missing is an
 actual-source theorem providing the indicated depressed relation with
 the required multiplicity control for presently uncovered repeated
-realizations. Uniform finite flatness is a sufficient structural route,
+realizations, or independent trace cancellation on source-derived
+subquotients. Uniform finite flatness is a sufficient structural route,
 not a proposed prerequisite for UM1.
-An admissible next probe first needs a candidate divisor \(P\) constructed
+For the divisor-transfer route, a probe first needs \(P\) constructed
 from the actual opposite source systems independently of \(H\); one can then
 check proportional actual root lengths. An algebra map and uniform flatness,
 verified through a module presentation and Fitting ideals, are one structural
@@ -242,8 +315,8 @@ already characterizes \(h_1=0\); (EC1) explains why actual repeated
 evaluation can acquire an additional factor, but supplies no source
 condition forcing that descent or forcing the opposite image to drop rank.
 The known reduced, residual-speciality and low collision-excess coverage
-is unchanged. Further endpoint-rank computation without such a source
-relation and multiplicity comparison would repeat the same gap, so the
+is unchanged. Further endpoint-rank computation without an independent
+source condition retaining the multiplicities would repeat the same gap, so the
 bounded probe stops here.
 
 ## Independent review scope
@@ -261,3 +334,10 @@ chain equivalence, and endorsed the stated stopping point absent an
 independently constructed source divisor. None of these reviews establishes
 that actual two-equation compatibility supplies that divisor or its
 multiplicity control.
+
+An independent moduli review checked the spectral-module presentation,
+the Fitting/annihilator distinction and base-change qualification, the
+normalized determinant's agreement with the carrier norm, and exact
+filtration additivity. It distinguished quotientwise depression from
+aggregate cancellation. This reconciliation adds no source theorem
+forcing either condition and changes no proved UM1 coverage.

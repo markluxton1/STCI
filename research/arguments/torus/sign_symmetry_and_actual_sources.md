@@ -132,6 +132,119 @@ retain stronger graded information and their separate characteristic scope.
 Neither a bare Rao module nor its length recovers the first-moment value;
 the algebra inclusion and multiplication remain part of the comparison.
 
+### Linkage and the filtered parity-generated inclusion
+
+**Independent reconstruction (November 30, 2026).** The module identities,
+filtered jet map and marked residue comparison below were independently
+checked against linkage and finite-flat residue duality. This is a comparison
+for a fixed actual source; no family or arbitrary-base-change assertion is made.
+The [relative first-jet comparison](relative_chow_source_jets.md) gives the
+subsequent family statement: parity controls the first filtered image,
+while separate Tor and special-reduction terms retain the missing data.
+It does not promote the linkage identification itself to arbitrary base change.
+
+Assume characteristic zero and fix an ordered proper homogeneous CI
+\(J=(F_a,G_b)\), \(a\le b\), whose entire reduced support \(Y\) is a union
+of translated quartics. Put \(R=V(J:I_Y)\), the residual removing one
+layer on every component, and \(\mathfrak m=(z,w)\subset B\). Inside the
+actual finite free algebra \(A=S/J\), consider the marked inclusion
+\[
+ \mathcal P=(J+\tau J)/J\ \subset
+ \mathcal D=I_Y/J=\operatorname{Nil}(A).
+ \tag{AS6c}
+\]
+The inclusion holds because \(\tau\) preserves every component of \(Y\).
+The nilradical equality uses the **entire** reduced support hypothesis.
+
+The [linkage identification](chow_moment_residual_speciality.md#1-a-low-degree-symmetry-criterion-from-linkage)
+gives \(\widetilde{\mathcal D}\simeq\omega_R(4-a-b)\), and in every degree
+\[
+ \mathcal D_d\simeq H^0(R,\omega_R(d+4-a-b))
+ \simeq H^1(R,\mathcal O_R(a+b-4-d))^\vee.
+ \tag{AS6d}
+\]
+Indeed the CI Koszul sequence and vanishing of intermediate line-bundle
+cohomology on \(\mathbf P^3\) give \(H^1(\mathcal J(d))=0\) in every
+twist. Saturation identifies ideal sections with graded ideal pieces, so
+taking sections of the linkage sequence proves the first isomorphism;
+Serre duality on the locally Cohen--Macaulay residual gives the second.
+An empty residual has zero module. At \(d=a\), this is precisely the
+residual-speciality space in (RS2a), now retaining its source submodule.
+
+With \(K,Q,T\) as in (AS2), the same inclusion also gives
+\[
+ \boxed{\quad T=H^0_{\mathfrak m}(\mathcal D/\mathcal P)
+ =\operatorname{sat}_{\mathcal D,\mathfrak m}(\mathcal P)/\mathcal P.\quad}
+ \tag{AS6e}
+\]
+Here saturation means \(\{d\in\mathcal D:\mathfrak m^N d\subseteq
+\mathcal P\text{ for some }N\}\). To prove (AS6e), use
+\(0\to I_Y/K\to S/K\to S/I_Y\to0\) and
+\(I_Y/K=\mathcal D/\mathcal P\). The reduced ring \(S/I_Y\) is
+\(B\)-torsion-free because every component dominates the finite-projection
+base. Its \(\mathfrak m\)-torsion is therefore zero. Taking torsion gives
+the equality with \(T\); the last equality is the definition of relative
+saturation. Thus (AS3)--(AS6) identify the union's section defect, with
+their sign twist, from saturation of this same inclusion.
+
+To retain the normal information, put \(\bar A=A/\mathfrak mA=k[x,y]/(f,g)\).
+The embedded module \(\mathcal D\subset A\) has canonical filtered maps
+\[
+ j_d:(\mathcal D\cap\mathfrak mA)_d
+ \longrightarrow(\mathfrak mA/\mathfrak m^2A)_d
+ \simeq\bar A_{d-1}\otimes\langle z,w\rangle,
+ \qquad\ker j_d=(\mathcal D\cap\mathfrak m^2A)_d.
+ \tag{AS6f}
+\]
+Flatness supplies the displayed associated-graded identification. A
+representative with zero restriction to \(L\) computes \(j_d\) by its two
+first normal coefficients modulo \((f,g)\). This is **not** an ordinary
+jet map on \((I_Y)_d/J_d\): the zero class represented by \(F\) can have
+nonzero raw first jets. If a zero-center representative belongs to \(J\),
+its central cofactors satisfy \(\alpha_0f+\beta_0g=0\). Regularity gives
+\((\alpha_0,\beta_0)=h(g,-f)\), making its first coefficients zero in
+\(\bar A\). This also verifies the representative computation directly.
+
+Write \(F=f+zp+wq+O(\mathfrak m^2)\) and
+\(G=g+zr+ws+O(\mathfrak m^2)\). The marked parity generators
+\[
+ F_{\rm op}=\tfrac12(F-(-1)^a\tau F),\qquad
+ G_{\rm op}=\tfrac12(G-(-1)^b\tau G)
+\]
+lie in \(\mathcal P\cap\mathfrak mA\) and map under (AS6f) to
+\(([p],[q])\) and \(([r],[s])\). Their determinant pairing is exactly
+\[
+ \operatorname{Res}_{f,g}(ps-qr)=2M_1(A),
+ \tag{AS6g}
+\]
+by the [first-jet Serre formula](spectral_jacobian_first_jet_bridge.md#4-the-first-moment-is-a-perfect-residue-pairing-of-first-jets).
+The two classes retain the ordered source marking; they do not separately
+descend as intrinsic vectors under changes of generators. Their residue
+comparison transforms compatibly with the equation presentation. For
+\(a=b\), this is an alternating pairing on the image of \(j_a\); nonzero
+moment requires a nonisotropic image of the marked source plane there.
+For unequal degrees it pairs the images in degrees \(a\) and \(b\).
+
+This connects residual cohomology, parity mixing and the section defect
+through one marked inclusion. Vanishing of \(\mathcal D_a\) recovers the
+known symmetry criterion; more generally zero or isotropic relevant jet
+image forces (AS6g) to vanish even when residual speciality is nonzero.
+What remains unknown is whether the full actual translated-support
+conditions force the particular marked value (AS6g) to vanish on every
+remaining source component; nullity of the whole image is unnecessary.
+A cohomology dimension or the saturation quotient alone does not establish
+it. The [square-zero refinement](marked_pairing_rao_socle.md) descends the
+determinant to signed Rao socles of the entire reduced support and proves
+new sufficient module criteria. The [jet-degree filter](marked_jet_degree_constraints.md)
+uses actual nilpotence and the binary center. Ordinary products
+of the two first layers see \(ps+qr\), whereas (AS6g) uses \(ps-qr\).
+
+The original and union moments must still be distinguished. Additivity
+in (AS4) gives \(M_1(E)=2M_1(A)-M_1(Q)\), where \(M_1(Q)\) uses its
+one-dimensional fundamental cycle and ignores vertex torsion. Thus the
+section-hull parity theorem detects the union moment, not automatically
+the scalar in (AS6g). This reconciliation adds no unconditional UM1 coverage.
+
 ### A signed hull profile that is already forced
 
 Even the signed free-generator profile can be automatic. Suppose the

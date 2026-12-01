@@ -54,6 +54,12 @@ of the image of the trace Gram map is \(B^\vee\), and its saturation
 quotient is \(B^\vee/\Gamma(B)\). This identifies the saturation of
 \(E\Delta\) with the annihilator of the nilradical under the duality.
 
+The [global spectral comparison](annihilator_spectral_endomorphisms.md)
+retains this weighted trace inclusion over the two-variable projection
+base, distinguishes its possible divisorial cokernel from the finite Rao
+defect, and identifies the regular section \(qJ_{xy}=2J_{zw}\), with
+\(\lambda(J_{zw})=2M_1\) giving the marked residue.
+
 On each normalized branch, \(w=v_i x^4\). Over \(k[[w]]\), the basis
 \(1,x,x^2,x^3\) gives elementary exponents \(0,1,1,1\) for its
 weighted trace pairing, since \(4n_i\) and \(v_i\) are units.
@@ -185,9 +191,10 @@ The established finite-CI different/trace identity used above gives
 For the normalization lattice, choose parameter vectors
 \((u_i^\alpha v_i^\beta)_i\) greedily in increasing weight
 \((d-1)\alpha+d\beta\). Powers of a general linear form in
-\((u,v)\) separate the \(r\) distinct points. Hence the \(j\)-th
-selected vector can be chosen among monomials of ordinary degree at
-most \(j-1\), and therefore at weight at most \(d(j-1)\).
+\((u,v)\) with distinct values at the \(r\) points give \(j\) independent
+evaluation vectors in weights at most \(d(j-1)\), using powers from
+zero through \(j-1\). Hence the \(j\)-th greedy weight is at most
+\(d(j-1)\).
 Exactly as in the quartic calculation,
 \[
  \boxed{\ \delta\le \frac d2r(r-1).\ } \tag{D3}

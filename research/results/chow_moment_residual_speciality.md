@@ -1,13 +1,34 @@
 ---
 id: STCI-R-0083
 type: result
-title: Residual-cohomology vanishing forces first-moment vanishing on repeated arrangements
+title: Residual cohomology and marked jets force first-moment vanishing on repeated arrangements
 scope: "#scope"
 statement: "#statement"
 proofs:
   - name: low-degree linkage symmetry and conormal filtration
     at: "research/arguments/torus/chow_moment_residual_speciality.md#1-a-low-degree-symmetry-criterion-from-linkage"
     using: [STCI-R-0020, STCI-R-0084]
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
+  - name: square-zero marked determinant and signed Rao socles
+    at: "research/arguments/torus/marked_pairing_rao_socle.md#2-the-determinant-descends-before-taking-residue"
+    using: []
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
+  - name: actual nilpotence and central-root degree constraints
+    at: "research/arguments/torus/marked_jet_degree_constraints.md#a-nilpotence-exponent-gives-a-root-degree-filter"
+    using: [STCI-R-0084]
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
+  - name: annihilator transfer and the Rao socle-to-head map
+    at: "research/arguments/torus/higher_nilpotent_marked_pairing.md#2-the-annihilator-cross-pairing-is-a-head--socle-map"
+    using: []
     review:
       state: accepted
       basis: reconstructed
@@ -70,8 +91,72 @@ If every multiplicity is at most two, the residual is the reduced union
 \]
 The proof states the configuration-sensitive orders and uniform degree
 consequences; this is a sufficient source criterion, not a converse.
+For quartic generators in characteristic zero, the later
+[three-support theorem](quartic_three_support_vanishing.md) gives all-mate
+coverage when multiplicities are at most two, independently of these
+conductor inequalities.
 
 [Proof and precise boundaries](../arguments/torus/chow_moment_residual_speciality.md).
+
+### Marked pairing refinements in characteristic zero
+
+For the entire translated cycle with every multiplicity at most two, put
+\(A=S/(F_a,G_b)\), \(B=k[z,w]\), \(\mathfrak m=(z,w)\),
+\(C=S/I_Y\), and \(Q_Y=C_B^{**}/C\). The nilradical satisfies \(D^2=0\).
+The [marked determinant](../arguments/torus/marked_pairing_rao_socle.md)
+descends to an alternating \(\bar A\)-bilinear map of degree \(-2\),
+\[
+ \beta:\bigwedge^2_{\bar A}T\longrightarrow\bar A,
+ \qquad T=\operatorname{Tor}_1^B(C,k)
+       =\operatorname{soc}_{\mathfrak m}(Q_Y)(-2),
+ \qquad 2M_1=\operatorname{Res}_{f,g}\beta(t_F,t_G).
+\]
+Here \(\bar A=k[x,y]/(f_a,g_b)\) is the actual binary center. The marked
+classes have degrees \(a,b\) and signs \((-1)^{a-1},(-1)^{b-1}\).
+Either corresponding signed socle being zero forces vanishing. In equal
+degrees, dimension at most one suffices. More generally the two marked
+classes lying in one cyclic \(\bar A\)-submodule suffices. The support
+determines \(T\); the pairing and markings retain the actual source.
+This can apply while residual cohomology is nonzero.
+
+The [annihilator comparison](../arguments/torus/higher_nilpotent_marked_pairing.md)
+strengthens the support test: it suffices that either indicated signed
+socle be contained in \(\mathfrak mQ_Y\). In equal degrees, rank at
+most one of the signed socle-to-head map suffices. A nonzero pairing
+therefore requires surviving socle-to-head classes in both degrees,
+equivalently corresponding direct \(k\)-summands as graded \(B\)-modules.
+Their presence is not sufficient for a nonzero moment or a realization.
+
+For arbitrary nilpotence put \(L=\operatorname{Ann}_A D\).
+The determinant descends on \(T_L\times T_D\), where
+\(T_I=(I\cap\mathfrak mA)/\mathfrak mI\). Its residue factors through
+the natural socle-to-head map of \(Q_Y\). An actual row adjustment
+\(G\mapsto G-HF\), \(H\in S_{b-a}\), puts the mate's marking in \(L\)
+exactly when
+\[
+ [G_{\rm op}]=0\quad\text{in}\quad
+ D_b/\bigl((D\cap L)_b+S_{b-a}F_{\rm op}\bigr).
+\]
+Once this holds, vanishing follows if the signed socle-to-head map kills
+the marked \(F\) class; in particular \(F_{\rm op}\in\mathfrak mD\)
+suffices. This row-transfer condition is sufficient together with the
+module condition, not necessary for UM1. Without an annihilating-ideal
+transfer, the exact failure of scalar descent is a contraction of the
+restricted products \(D_{a-1}(D\cap\mathfrak mA)_b\) and its counterpart
+in degree \(a+b-1\); higher nilpotence alone does not kill them.
+The [whole-cycle cofactor comparison](whole_cycle_cofactor_and_spectral_comparison.md)
+factors the scalar through the actual marked row defect under the zero-head-image
+hypothesis, and relates its extension to an explicit residual colon ideal.
+It supplies general source information without making full interpolation
+a necessary condition for UM1.
+
+The separate [degree filter](../arguments/torus/marked_jet_degree_constraints.md)
+uses actual nilpotence \(D^\nu=0\). If \(\nu(a-1)<b\) and the smaller
+central form \(f\) is squarefree, the smaller generator is an actual
+sign eigenform. If all multiplicities are at most two,
+\(b\ge2a-2\), and \(f=\prod L^{e_L}\) satisfies
+\(\sum_L\lfloor e_L/2\rfloor\le1\), the marked determinant vanishes.
+These are roots of the binary central form, not spectral marks.
 
 ## Limitations
 
@@ -80,6 +165,10 @@ counterexample. Higher residual structures cannot be replaced by their
 reduction. The sufficient single-component bound gives no new sole-support
 exclusion in smaller-generator degree at least three. UM1 and unrestricted
 characteristic-zero STCI remain open.
+The new pairing criteria do not assert generic vanishing of the signed
+socle-to-head images on every actual incidence component. The original
+square-zero descent does not extend to higher nilpotence without the
+additional annihilator or restricted-product condition above.
 
 ## Review
 
@@ -101,3 +190,17 @@ check. The proof retains inherited low-degree and regular-initial inputs.
 The source-parity dimension consequence was independently reconstructed
 in the current contribution, including the one- and two-dimensional
 actual generator spaces and the use of the inherited source identity.
+
+On November 30 a distinct extension reviewer independently reconstructed
+the written square-zero determinant, signed Koszul/Rao identifications,
+cyclic-submodule criterion and equation-space formula, including the
+nonzero-residual-cohomology control. A separate degree reviewer and that
+extension reviewer reconstructed the nilpotence/root filter, full
+sign-eigen conclusion, and critical case \(b=2a-2\). These are scoped
+reviews of the new proof routes, not a replacement audit of inherited inputs.
+The same independent extension reviewer reconstructed the annihilating-ideal
+determinant, the residue comparison including its factor and orientation,
+the actual row-change formula, restricted-product correction and equal-degree
+rank refinement. Written-state checking retained the lack of a universal
+transfer theorem. A distinct synthesis reviewer checked the generality,
+connections and stopping boundary of the two-support application.
