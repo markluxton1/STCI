@@ -675,6 +675,16 @@ preserves the ideals and changes the framed norm. The
 uses a different feature of the same attachments, the complementary
 directions of the shared cubic, to improve the actual eigen-equation
 range.
+The [embedded endpoint comparison](two_endpoint_cut_frames.md)
+shows that the two static embedded cuts already determine the
+framed first moment. Thicker cuts by \((zw)^\ell\) determine the
+first \(\ell\) power sums. One-end scaling symmetry forces descent
+without a residual degree bound. The [single-factor shear](factorable_frame_shear.md)
+cannot yield a flat first-order image of an actual source:
+the plane-cut derivation test is incompatible with its endpoint
+lengths \(m,3m\). The [tilted endpoint jet comparison](tilted_endpoint_conormal_jets.md)
+uses the actual common-normal directions to force additional
+degree-eight and higher-index residual cases.
 
 The December 1 review considered seven proof and comparison notes from
 six independent perspectives. Correctness reconstructed the full limit,

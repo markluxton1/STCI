@@ -173,6 +173,11 @@ factorable quadric in the original problem. Thus neither individual
 endpoint lines nor their automatic product cancellation supplies a
 vanishing argument. The problem uses the distinguished global frame
 on the comparison between the two endpoint divisors.
+The [spectral shear calculation](factorable_frame_shear.md)
+shows why changing one of the two factors on the separated
+model cannot give a flat first-order image. The
+[embedded endpoint frames](two_endpoint_cut_frames.md) use the
+original \(xy\) frame instead and identify its jet from the actual cuts.
 
 Independent proof reconstruction checked the ordinary blowup charts,
 the full scheme closure and its weighted cuts, and the ordered

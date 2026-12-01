@@ -26,6 +26,13 @@ proofs:
       state: accepted
       basis: reconstructed
       at: "#review"
+  - name: coupled conormal jet evaluation at the endpoints
+    at: "research/arguments/torus/tilted_endpoint_conormal_jets.md#two-degree-eight-consequences"
+    using: [STCI-R-0020, STCI-R-0084]
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
 ---
 # Residual speciality and first-moment vanishing
 
@@ -109,6 +116,16 @@ The same proof gives a stage-dependent bound for matching cubic
 groups, and weighted separators lower the bound further on the
 stated noncollinear mixed-multiplicity loci.
 
+For \(b=8\), two repeated supports of multiplicities \((4,2)\)
+or \((3,3)\), with simple companions and distinct cubic
+parameters at both ends, have residual speciality at most one.
+It vanishes off the paired jet-rank divisor stated in the proof.
+Thus the moment vanishes off the divisor and throughout the
+distinct-cubic locus if \(a=b=8\), by the source-parity criterion.
+The same jet proof gives a separate higher-index range with
+one reduced neighboring residual piece.
+See [the tilted endpoint calculation](../arguments/torus/tilted_endpoint_conormal_jets.md).
+
 [Proof and precise boundaries](../arguments/torus/chow_moment_residual_speciality.md).
 
 ## Limitations
@@ -147,3 +164,6 @@ Separate independent reviews reconstructed the complementary conormal
 frames, the twisted monomial maps into the actual kernel layers, and
 the reduced remainder argument. The weighted polynomial separators
 and the two mixed-multiplicity applications were checked separately.
+The tilted jet proof received independent reconstruction of its
+actual source-lattice comparison, common degree-eight blocks, zero
+tilts and higher-index simple-neighbor sufficiency.

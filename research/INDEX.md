@@ -93,10 +93,14 @@ original endpoint frames, see the
 [separated longitudinal cut](arguments/torus/separated_longitudinal_cusp_cut.md).
 For first-order transport of the distinguished factor through the
 actual image, see the [spectral shear test](arguments/torus/factorable_frame_shear.md).
+For the framed jet determined by the full cuts and the
+one-end symmetry criterion, see the [embedded endpoint frames](arguments/torus/two_endpoint_cut_frames.md).
 For an equation-forcing range with mixed multiplicities, see the
 [paired residual endpoint bound](arguments/torus/paired_residual_endpoint_bound.md).
 The [paired conormal estimate](arguments/torus/paired_conormal_endpoint_separation.md)
 strengthens its uniform bound and gives weighted separators for mixed residual marks.
+The [tilted endpoint jets](arguments/torus/tilted_endpoint_conormal_jets.md)
+give further forcing when the two sets of coefficient conditions couple.
 For source variation at fixed Chow cycle, see the
 [strict graph gap](arguments/torus/strict_cusp_graph_gap.md).
 For the varying quadric restrictions, start at the

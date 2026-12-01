@@ -6,6 +6,8 @@ the balanced conormal frame at each end. A separator on the
 actual residual can spend those two directions on complementary
 conormal powers. This removes the extra opposite-branch cost
 from the uniform residual bound.
+The [tilted endpoint calculation](tilted_endpoint_conormal_jets.md)
+couples the two evaluation maps in a more specific range.
 
 ## Statement and paired frames
 

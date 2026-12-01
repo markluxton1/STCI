@@ -95,6 +95,13 @@ excess at most three when \(b\ge8\), by forcing an original eigen-equation.
 The [paired conormal refinement](paired_conormal_endpoint_separation.md)
 gives the uniform sufficient condition \(4b\ge7e+8\) for spectral
 collision excess at most \(e\), including \(e=4\) when \(b\ge9\).
+The [tilted endpoint jets](tilted_endpoint_conormal_jets.md)
+give additional \(b=8\) coverage for \((4,2)\) and \((3,3)\)
+with simple companions and distinct endpoint cubic parameters,
+subject to the stated jet-rank or equal-degree condition.
+The [embedded endpoint frames](two_endpoint_cut_frames.md)
+also give vanishing when one cut is invariant under a nontrivial
+scaling of its endpoint coordinate, with the opposite cut fixed.
 The [sign-symmetry theorem](chow_acm_parity_vanishing.md)
 proves vanishing for every sign-invariant ACM translated arrangement,
 regardless of Hilbert numerator. Both invariant pure hulls of a hypothetical
