@@ -702,6 +702,12 @@ The [middle-coordinate reflection](framed_cusp_middle_reflection.md)
 acts on the residue of the first normal rows and fixes the two
 endpoints. The example has different normal-row ranks at the
 two cuts and has no block-monomial symmetry.
+The [nilpotent endpoint comparison](nilpotent_endpoint_reflections.md)
+identifies local covariance sufficient to kill the linear ambient
+Jacobian response. It gives an actual two-endpoint framed lift
+over the first-order base and a balanced control without any such
+bare lift. A proper quotient of the special algebra erases the
+socle carrying the residue.
 Compatible cuts on a common proper pair can have a nonzero mixed
 residue at every thickness if the entire translated-support hypothesis
 is dropped.

@@ -128,6 +128,9 @@ mark fixed, \(H(\delta)-1\) has order four and its divided
 difference has order three.
 For a general cut without the reflection or another relation on
 the mixed normal rows, the source implication remains open.
+The [first-order endpoint test](nilpotent_endpoint_reflections.md)
+can instead use an involution of a single completed local pencil
+algebra carrying the ordered residue and marked Jacobian minor.
 
 Independent review checked residue covariance, the entire
 scheme cycle, both normal row spaces and the stabilizer analysis.

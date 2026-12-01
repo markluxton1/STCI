@@ -111,6 +111,12 @@ with diagonal longitudinal action suffices at thickness one if
 it preserves the embedded cut and acts on the binary residue by
 a determinant ratio different from one. The reflection example
 has no endpoint exchange and no block-monomial stabilizer.
+The [local reflection criterion](nilpotent_endpoint_reflections.md)
+only requires a first-order algebra involution at one endpoint
+with compatible residue and minor frames. One actual pair admits
+such lifts at both ends through the first-order pencil. Another
+balanced actual pair excludes even bare first-order involutions
+at both ends.
 The [sign-symmetry theorem](chow_acm_parity_vanishing.md)
 proves vanishing for every sign-invariant ACM translated arrangement,
 regardless of Hilbert numerator. Both invariant pure hulls of a hypothetical

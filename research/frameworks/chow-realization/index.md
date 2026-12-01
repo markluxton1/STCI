@@ -232,6 +232,10 @@ individual plane cut has scaling symmetry.
 The [middle-coordinate reflection](../../arguments/torus/framed_cusp_middle_reflection.md)
 fixes both endpoints and forces vanishing from the same residue
 without assuming the action preserves \(xy\).
+The [first-order endpoint reflection](../../arguments/torus/nilpotent_endpoint_reflections.md)
+can be confined to a single full nilpotent endpoint algebra
+over the dual numbers, with the ordered residue and minor
+retained. Actual examples distinguish bare and framed lifts.
 For [intrinsic eigen-equations](../../arguments/torus/intrinsic_eigen_cut_precision.md),
 thickness \(\ell\) determines \(3\ell-1\) moments.
 The [single-factor shear](../../arguments/torus/factorable_frame_shear.md)

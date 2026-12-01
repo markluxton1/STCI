@@ -106,6 +106,8 @@ For torsion through coalescence, including the comparison with both
 marks moving, see [framed norm torsion](arguments/torus/framed_norm_torsion_coalescence.md).
 For framed cusp vanishing with both physical endpoints fixed, see
 the [middle-coordinate reflection](arguments/torus/framed_cusp_middle_reflection.md).
+For reflections confined to the full nilpotent endpoint schemes
+over the first-order pencil, see [nilpotent endpoint reflections](arguments/torus/nilpotent_endpoint_reflections.md).
 For an equation-forcing range with mixed multiplicities, see the
 [paired residual endpoint bound](arguments/torus/paired_residual_endpoint_bound.md).
 The [paired conormal estimate](arguments/torus/paired_conormal_endpoint_separation.md)

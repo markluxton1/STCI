@@ -818,6 +818,11 @@ supplies such an identification even with both endpoints fixed:
 it acts on the mixed normal-row residue before its spectral
 interpretation. The example has unequal normal-row ranks at the
 two ends and lies outside the residual estimate.
+The [first-order endpoint comparison](../../arguments/torus/nilpotent_endpoint_reflections.md)
+allows a purely local framed lift on the full nilpotent algebra,
+but actual balanced sources need not admit even a bare involution.
+A general argument through the local algebras must account for
+the frame without imposing those involutions.
 The [intrinsic eigen-cut comparison](../../arguments/torus/intrinsic_eigen_cut_precision.md)
 raises the determined order to \(3\ell-1\) in that sector. The explicit
 monic norm there suggests looking for a common norm presentation in
