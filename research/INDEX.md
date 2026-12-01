@@ -50,7 +50,7 @@ in its stated large-degree range.
 For pairs in the fixed Chow-polytope fiber, start with the
 [Chow realization framework](frameworks/chow-realization/index.md).
 It routes to the [exact reduced and repeated-cycle
-criteria](frameworks/chow-realization/index.md#constructing-and-recognizing-realizations),
+criteria](frameworks/chow-realization/index.md#fiber-geometry-and-recognition-tools),
 [trace and endpoint tests](frameworks/chow-realization/index.md#first-moment-and-endpoint-tests),
 and [arrangement families and open realization
 questions](frameworks/chow-realization/index.md#bridges).
