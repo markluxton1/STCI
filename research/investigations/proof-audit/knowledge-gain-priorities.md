@@ -632,9 +632,21 @@ with no assigned classification or deformation program.
 The full intrinsic limit and the [common translation graph](../../arguments/torus/spectral_translation_projection_graph.md)
 retain different source data. A comparison should keep the actual equations
 and the marking on each, including the point that marks spectral zero in
-the tangent pencil. An independent effective divisor on the
-[spectral cusp model](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-1-periods-from-effective-divisor-classes)
-would supply another geometric input if the original equations produce it.
+the tangent pencil.
+
+**Bounded cuspidal construction.** The [spectral cusp comparison](../../literature/cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
+recovers the disjoint divisor from an actual mate on the fixed cubic
+carrier. At a double mark it requires contact blowups along the cubic.
+This is a concrete way to probe the general CI-to-Chow question.
+Compare the restriction producing the line with the
+[fixed-cycle change of slope cyclicity](../../arguments/torus/opposite_endpoint_moment_compatibility.md#3-an-actual-fixed-cycle-family-crosses-the-cyclicity-boundary).
+Ask whether the two global equations yield a section descending through
+the doubled cusp boundary with the actual root lengths, or identify which
+map or hypothesis is lost. Check that the proposed section or
+trivialization respects changes of generators. Stop if the only
+candidate just rewrites the known spectral polynomial or norm.
+The supported relative Koszul class remains a completed comparison.
+
 Provisional equal-degree affine fibers and unequal-degree complete families
 remain global comparisons. Conductor layers, nilpotent flags and the
 isotrivial block-scaling residue calculation remain parked resources.

@@ -365,6 +365,7 @@ at the displayed sources. The [endpoint comparison](../arguments/torus/opposite_
 separates a minimal spectral scheme from its characteristic multiplicities.
 The [current queue](../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
 asks what the actual source imposes on the Chow image at generic points of
-realization components. An independently depressed source divisor and the
-full Hilbert boundary remain ways to test a proposed relation. The geometric
-input that would force the moment remains open.
+realization components. The [fixed cubic calibration](cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
+supplies an actual mate-to-section map to test against the full Hilbert
+boundary and repeated sources away from that carrier. The missing input is
+a source construction with the actual spectral lengths in that wider scope.

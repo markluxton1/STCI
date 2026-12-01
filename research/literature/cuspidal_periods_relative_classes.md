@@ -50,7 +50,45 @@ Sakai, [*Rational Surfaces Associated with Affine Root Systems and Geometry of t
  \beta=(m/3)h-\sum_i n_ie_i,\quad \beta\cdot E'=0,\quad
  r_{E'}(\beta)=-M_1.
 \]
-An independently constructed effective representative disjoint from \(E'\) would therefore force balance. If \(3\nmid m\), pad the divisor with copies of \(O\) (include the corresponding blowup and weight); coalescing marks must be treated with their total weights or compatible infinitely-near markings. Neither the blowup nor orthogonality to \(E'\) supplies that representative. Constructing a plane curve cutting the desired divisor from the spectral marks alone is equivalent to balance. The useful transfer question is whether the original two equations independently construct the required disjoint divisor, or another vanishing restriction. No such construction has been established.
+An independently constructed effective representative disjoint from \(E'\)
+forces balance. If \(3\nmid m\), pad the divisor with copies of \(O\)
+and include them in the marking. Orthogonality determines the degree of
+the restriction. Its triviality still requires an independent argument.
+Interpolating a plane curve from the marks with the prescribed intersection
+divisor is equivalent to balance.
+
+### An actual mate gives a line, including at a collision
+
+In the [fixed cubic \((3,4)\) construction](../arguments/torus/chow_realization_moment_separation.md#4-the-cubicquartic-case),
+divide the actual quartic mate by \(zw^3\) on the torus. The carrier
+equation \(z^2y=\lambda x^3\) turns \(y^4/(zw^3)\) into \(\lambda q^3\),
+so the restriction is \(\lambda q^3+Bq+D\). Adding a multiple of the
+cubic to the mate leaves this restriction unchanged. On the plane cusp
+\(P(q)=[q:1:q^3]\), this comes from the line
+\(\lambda Z+BX+DY=0\). Its coefficients come from the actual mate, and
+the torus calculation gives their intersection multiplicities as the actual
+cycle lengths. With three distinct marks, blowing up their points separates
+the strict transforms of the cubic and the line. This recovers the
+effective divisor from the equations on the known carrier family.
+
+When the divisor is \(2P(a)+P(-2a)\), the line is tangent at \(P(a)\).
+On the blowup of the two distinct points, the class
+\(h-2e_a-e_{-2a}\) has no effective representative. A degree-one effective
+plane image is a line with multiplicity at most one at \(P(a)\), and adding
+effective exceptional components cannot increase that multiplicity in the
+strict-transform class. Blow up a second time at the remaining intersection
+above \(P(a)\) on the strict transform of the cubic. The line and cubic then
+separate, and the line has class \(h-e_{a,1}-e_{a,2}-e_{-2a}\) in the
+total-transform basis. This distinguishes spectral contact order from
+ambient point multiplicity in the proposed surface construction. Independent
+review checked the restriction of the mate and the two blowup models.
+
+The fixed-carrier [endpoint interpolation](../arguments/torus/spectral_resonance_endpoint_interpolation.md#3-actual-endpoint-interpolation-gives-the-resonance-arrangement-on-a-fixed-cubic-carrier)
+explains the linear system after collision. The [opposite-endpoint test](../arguments/torus/opposite_endpoint_moment_compatibility.md#4-a-conditional-transfer-that-also-permits-noncyclic-algebras)
+shows why transporting it further must retain actual root lengths.
+The remaining construction problem is to obtain a section or trivialization
+from both equations after the fixed carrier is lost. A choice that starts
+with the already centered spectral polynomial only recovers the same period.
 
 ## Transferable argument 2: relative Koszul classes
 
