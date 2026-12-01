@@ -58,12 +58,18 @@ Binda–Krishna, [*Zero Cycles with Modulus and Zero Cycles on Singular Varietie
 
 Take a general plane avoiding the two endpoints and meeting the four base lines of the quadric pencil in four distinct points. Resolve the restricted conic pencil by blowing up those points: \(p:X\to \mathbf P^1_T\), and set \(B_X=p^*(2\infty)\). The finite plane section \(W\) of the actual CI avoids the base points and \(B_X\). Its pullback Koszul resolution is exact on \(B_X\), giving a relative perfect-complex class in \(K_0(X,B_X)\). Choose a degree-matched reference \(W_0\) supported over \(0\) and avoiding the base points (e.g. a general degree-\(a\) plane form intersecting \(x^b\), with the general plane and form chosen accordingly). Both resolutions use the same line bundles. Thus their absolute classes agree.
 
-The proposed proper relative pushforward and determinant use the flat conic fibration, its base change to \(2\infty\), and the compatible derived restriction; the target class is the framed divisor of \(p_*[W]-p_*[W_0]=4(D_q-m[0])\), up to the fixed determinant convention. For the finite-support complexes this follows from the determinant of a torsion module on a smooth curve, with the canonical trivialization away from its support. The relative exact sequence
+For these two Koszul complexes, the derived pushforwards are the torsion sheaves \(p_*\mathcal O_W\) and \(p_*\mathcal O_{W_0}\) in degree zero since the restrictions of \(p\) to the finite supports are finite. Both sheaves vanish on a neighborhood of \(2\infty\), giving the canonical frames there. The determinant of a torsion sheaf on a smooth curve has divisor given by its local lengths. A general plane cuts each translated quartic in degree four, with the cycle multiplicities retained, and the entire reference has length \(ab=4m\) over \(0\). With the determinant convention taking the difference in this order, the resulting framed divisor is
+\[
+ p_*[W]-p_*[W_0]=4(D_q-m[0]).
+\]
+Its rational function normalized to have value one at infinity is \(H(T,1)^4/T^{4m}\), with \(H(T,1)\) monic. Its expansion gives the frame through \(2\infty\). This is exactly the [BM6 framed norm](../arguments/torus/spectral_boundary_modulus.md#every-actual-pair-has-such-a-product-of-norms). The opposite determinant convention inverts the function.
+
+The relative exact sequence
 \[
  K_1(X)\longrightarrow K_1(B_X)\longrightarrow K_0(X,B_X)
  \longrightarrow K_0(X)
 \]
-places the difference in the image of \(K_1(B_X)\), **not** in zero. The open question is what the actual equation maps impose on its boundary class modulo the image of \(K_1(X)\), and whether the additive determinant vanishes. Merely using equal degrees or equal alternating sums discards the framing. This may recover the existing norm calculation; do not promote it to a new vanishing theorem. Full general relative pushforward hypotheses and the precise comparison to BM6 remain to be reviewed.
+places the difference in the image of \(K_1(B_X)\). The open question is what the original equation maps force on this relative class on \(X\), before pushforward. Equivalently, seek a constraint on its boundary representative in \(K_1(B_X)/\operatorname{im}K_1(X)\) that forces the additive determinant component to vanish. Equality of the absolute classes supplies the boundary representative. The calculation on the spectral base already identifies its determinant with the known first-jet invariant.
 
 ## Transferable argument 3: toric global residues
 

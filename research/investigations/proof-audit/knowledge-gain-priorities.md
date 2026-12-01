@@ -796,13 +796,15 @@ or exact source-denominator obstruction would be consequential. Restricting
 to the smooth root just because its torsion is easier would lose coverage.
 
 The [relative Koszul boundary class](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
-retains the original equation maps and their boundary framing. A bounded
-comparison would ask whether it encodes source information beyond the
-existing BM6 norm. The transfer currently lacks a source condition on the
-boundary class, so exact whole-translated incidence remains the concrete
-local probe. The two-sided source-limit example settles existence of
-non-ACM pure hulls and shifts that comparison to marked multiplication in
-the full degeneration.
+retains the original equation maps and their boundary framing. For the two
+finite-support complexes its pushed determinant is exactly the BM6 framed
+norm. A bounded follow-up would test what the actual maps force on the
+relative class on the resolved plane before pushforward, or equivalently on
+its boundary representative modulo classes extending from the surface.
+A constraint annihilating the additive determinant there would yield the
+required first-jet cancellation. Exact whole-translated incidence remains
+the concrete local probe. The two-sided source-limit comparison concerns
+marked multiplication in the full degeneration.
 
 Another independent alternative is the actual normal-cone/marked-Quot comparison on
 a named absorption control. The filtered flag supplies canonical maps;

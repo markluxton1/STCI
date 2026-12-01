@@ -510,12 +510,17 @@ of character incidence, and source-sensitive limiting sectional discriminants.
 The cyclic section hull, a plane-family completion, stable extension of
 markings and an embedded CI limit retain different data and hypotheses.
 
-The two completed probes sharpen the next comparison without ranking its
-payoff. An exact translated-incidence deformation calculation would test
-permitted directions against the residue quadratic; an endpoint transfer
-first needs a named independently depressed source divisor and multiplicity
-control. The neglected non-ACM pure-hull limit probe tests a different full
-Hilbert boundary phenomenon, which neither new calculation determines.
+The [selected-block actual CI family](intrinsic_limits_linked_rao_defects.md)
+gives balanced sources with the same non-ACM pure hull in both intrinsic
+directions. The singleton block also gives a nonstandard-parity Rao-head
+class in both hulls. The intrinsic action preserves the whole cycle and its
+moment. The full-Hilbert follow-up is to determine what the original equations
+force on marked multiplication in the full degeneration, including its finite
+endpoint corrections. Exact translated-source incidence instead tests which
+local source directions integrate and how they restrict the residue quadratic.
+An endpoint transfer needs a named independently depressed divisor with the
+actual weighted multiplicities. These three tasks ask for different source
+data, and their comparative payoff remains undetermined.
 The target remains \(R_{a,b}\subseteq V(M_1)\), without a converse or
 complete image classification. Distinct spectra and the first two collision
 excesses in the stated large-degree range are already covered. The known
@@ -564,13 +569,14 @@ the lost multiplicity factor, and show why none of those older maps supplies
 the remaining whole-cycle constraint. A further full framework pass supplied
 no additional justified implication. Carrier/APic, arithmetic, residual and
 root-lift questions retain their distinct hypotheses and owners.
-The next task must be reassessed between an exact translated-incidence
-deformation probe, a named depressed source divisor with multiplicity
-control, and the retained full-Hilbert boundary alternative. No comparative
-payoff ordering follows from these calculations. Neither complete realization
-classification nor universal smoothing is required. Conductor layers,
-quotient flags and isotrivial block limits remain parked resources. Further
-progress requires new geometry or realization evidence, not another summary pass;
-UM1 and unrestricted characteristic-zero STCI remain open. The final
-independent current-state review checks this integrated account and the
-claimed stopping scope against the actual files.
+The December 1 comparison adds the paired pure-hull controls and the
+[relative Koszul determinant](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes).
+The latter recovers the BM6 framed norm on the spectral base. Any additional
+constraint must use the relative class on the resolved plane before
+pushforward. The next-task comparison therefore concerns integrable directions
+in exact translated-source incidence, an independently depressed divisor with
+multiplicity control, and source constraints on marked multiplication in the
+full intrinsic degeneration. The examples and determinant comparison leave
+the relative merits of those tasks open. Exact whole-cycle incidence remains
+a concrete local probe. UM1 and unrestricted characteristic-zero STCI remain
+open.
