@@ -1,0 +1,51 @@
+// Exact characteristic-zero replay of the symmetric AS7 boundary.
+// Run: Singular -q research/arguments/torus/chow_spectral_directional_filtration.support/as7_boundary.sing
+// Owner: ../chow_spectral_directional_filtration.md, "A further actual-source test".
+// Expected: initial numerator (1-q^8)^2; both compact-ideal reductions zero;
+// pure numerator 1-q^3-2q^22+q^23+q^24; resolution shifts as in the proof.
+// This checks one source. It does not prove that arbitrary pure hulls are ACM.
+LIB "elim.lib";
+ring R=0,(z,x,y,w),(a(4,3,1,0),dp);
+intvec W=4,3,1,0;
+poly AA=x3-z2*y;
+poly BB=y3-x*w2;
+poly DD=x2*y2-z2*w2;
+poly F=y*AA+x*BB;
+poly G=DD+x*AA+y*BB;
+poly H=z3*x+w3*y;
+ideal I=F^2+H*G,G^2;
+ideal GG=std(I);
+// Maximal complement weight equals minimum intrinsic weight on each degree.
+proc ini(poly f,intvec ww)
+{
+  int d=deg(f,ww);
+  poly ans=0;
+  poly m;
+  while(f!=0)
+  {
+    m=lead(f);
+    if(deg(m,ww)==d){ans=ans+m;}
+    f=f-m;
+  }
+  return(ans);
+}
+ideal J;
+int i;
+for(i=1;i<=size(GG);i++){J[i]=ini(GG[i],W);}
+J=std(J);
+print("FULL_INITIAL_HILBERT_NUMERATOR");
+hilb(J,1);
+// All projective embedded points are endpoints: see the owning argument.
+// In elim.lib, sat returns the ideal, not a list whose first entry is the ideal.
+ideal K=std(sat(J,ideal(z*w)));
+ideal L=std(sat(ideal(AA,BB^8),ideal(z*x*y*w)));
+print("COMPACT_EQUALITY_REDUCTIONS");
+reduce(L,K);
+reduce(K,L);
+print("PURE_DIMENSION_AND_HILBERT_NUMERATOR");
+dim(K);
+hilb(K,1);
+print("PURE_MINIMAL_RESOLUTION_BETTI");
+resolution rr=mres(K,0);
+betti(rr);
+quit;

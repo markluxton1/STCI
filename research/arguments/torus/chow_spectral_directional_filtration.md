@@ -96,13 +96,122 @@ Haiman–Sturmfels' [multigraded Hilbert schemes](https://escholarship.org/uc/it
 \[
  f=x^4-z^3w,\quad g=y^4-zw^3,\quad I=(f^2,g^2+z^4f).
 \]
-The reduced intersection \((f,g)\) consists of four distinct quartics (the possible values of \(xy/(zw)\) are fourth roots of unity). The displayed pair is proper with the same radical and total degree 64. Under minimum intrinsic weight its full initial ideal contains \(f^2,z^4f\), but not \(f\), by ordinary degree. Its graded quotient therefore has \(z\)-torsion and is not \(A\)-flat. This does not decide whether its saturated projective pure hull is ACM. Compare the [existing full-limit controls](../torus_hilbert_boundary.md).
+The reduced intersection \((f,g)\) consists of four distinct quartics (the possible values of \(xy/(zw)\) are fourth roots of unity). The displayed pair is proper with the same radical and total degree 64. Its full minimum-weight limit is calculated below: it has \(z\)-torsion and is not \(A\)-flat, but its pure hull is the invariant CI \((f,g^4)\), hence ACM. Thus the failure of flatness of the full boundary is compatible with applying the parity theorem after removing its embedded endpoint correction. Compare the [existing full-limit controls](../torus_hilbert_boundary.md).
 
 Even the ordinary CI Hilbert function plus invariance and translated support is insufficient for moment vanishing in the graded Hilbert scheme. On the smooth quadric \(Q=V(Q_0)\), \(Q_0=zw-xy\), take the Cartier divisor \(D=4C_0\), of class \((4,12)\) up to exchange, degree 16 and arithmetic genus 33. Thus its Hilbert polynomial is the \((4,4)\) polynomial, but \(M_1=4\). The graded Hilbert-function difference \(h_{(4,4)}-h_D\), beginning at degree two, is
 \[
  1,4,8,12,15,16,15,12,7,0,\ldots .
 \]
 Indeed \(h_D(n)=(n+1)^2-h^0(Q,\mathcal O_Q(n-4,n-12))\), by the surjection onto quadric sections, and the CI function follows from its Koszul series. This difference, shifted back by two, is an O-sequence by Macaulay's growth criterion (and is zero thereafter). Choose an Artinian monomial ideal \(K\) of the four-variable polynomial ring with that quotient Hilbert function. Put \(J=Q_0K+(I_D)_{\ge12}\). Below degree 12 the only equations of \(D\) are multiples of \(Q_0\); from degree 12 onward \(J=I_D\). Thus \(J\) is bihomogeneous for the intrinsic weights, has exactly the \((4,4)\) graded Hilbert function, and saturates to \(I_D\). Its moment is nonzero. This is a nonsaturated graded ideal, not a demonstrated degeneration of an actual CI. The example rules out the stronger Hilbert-function-only proposal, not the conjecture for actual limits. It complements the [existing Cartier-quadruple control](../quartic_specialization_and_symbols.md#6-what-the-symmetric-algebra-does-and-does-not-explain).
+
+### An actual boundary with an ACM pure hull
+
+The preceding \((8,8)\) example follows from a general elementary
+flat-limit calculation. Let \(P,Q,H\) be a homogeneous regular
+sequence in \(S=k[z,w,x,y]\), with degrees \(p,q,2q-p>0\).
+For an integer \(r>0\), take the closure of the proper pairs
+\[
+                  (P^2,HP+t^rQ^2),\qquad t\ne0.
+\]
+The full special ideal, its pure hull, and their quotient are
+\[
+ \begin{aligned}
+ J&=(P^2,HP,PQ^2,Q^4),& I_X&=(P,Q^4),\\
+ 0\longrightarrow S/(P,H,Q^2)(-p)&\longrightarrow S/J
+       \longrightarrow S/(P,Q^4)\longrightarrow0.       \tag{DG1}
+ \end{aligned}
+\]
+The first map is multiplication by \(P\). The height-three hypothesis
+on \((P,Q,H)\) is essential to the finite-point correction.
+
+**Proof.** Parameter saturation gives \(PQ^2\) from
+\(P(HP+t^rQ^2)-HP^2\), then \(Q^4\) from
+\(Q^2(HP+t^rQ^2)-H(PQ^2)\), dividing by \(t^r\) each time.
+Thus the displayed \(J\) is contained in the full special ideal.
+Since \(\gcd(P,Q)=1\),
+\(J:P=(P,H,Q^2)\): in a relation modulo the first three
+generators, divisibility of \(Q^4e\) by \(P\) forces
+\(P\mid e\). This proves (DG1).
+Its first and last terms are CM of dimensions one and two, so
+\(\operatorname{depth}S/J\ge1\) and \(J\) is saturated.
+With Hilbert-series variable \(v\), the numerator of (DG1) is
+\[
+ (1-v^p)(1-v^{4q})+
+ v^p(1-v^p)(1-v^{2q-p})(1-v^{2q})
+                    =(1-v^{2p})(1-v^{2q}).
+\]
+It is exactly the generic CI\((2p,2q)\) numerator. Degreewise
+flatness of the parameter-saturated closure forces equality of its
+special ideal with \(J\). The kernel sheaf in (DG1) is
+zero-dimensional of length \(2pq(2q-p)\), and its quotient is pure,
+proving the pure-hull claim. Both cycles are \(4[V(P,Q)]\).
+If the forms are torus eigenforms and \(HP\) has smaller weight
+than \(Q^2\), the family with \(r\) equal to the weight gap
+is the minimum-weight orbit degeneration. \(\square\)
+
+For \(P=f,Q=g,H=z^4,p=q=4\), their weights are \(4,12,0\),
+so \(r=20\). Consequently
+\[
+ \operatorname{in}_{\min T}I=(f^2,z^4f,fg^2,g^4),\qquad
+ I_X=(f,g^4).
+\]
+The pure hull is an invariant CI of type \((4,16)\). The embedded
+correction \(S/(f,z^4,g^2)(-4)\) has length \(128\) at
+\(p_\infty=[0:0:0:1]\). It changes the Hilbert polynomial from
+\(64n-512\) for the pure hull to \(64n-384\) for the full
+\((8,8)\) limit, without changing its cycle. The opposite limit is
+the proper invariant CI \((f^2,g^2)\).
+
+This explains why the full boundary can lose projection flatness while
+its invariant pure hull still computes zero moment by the ACM parity
+theorem. It resolves the earlier uncertainty about this example's pure
+hull, not the arbitrary-limit question. Vanishing for the original pair
+was already covered by its sign-eigen generator. Independent review on
+November 30 reconstructed (DG1), parameter saturation, the Hilbert
+numerator, purity, the degree generalization and the length-128 correction.
+
+### A further actual-source test
+
+The symmetric AS7 control tests a source built on the non-invariant
+exceptional quartic pair, beyond the eigenform hypothesis of (DG1).
+Set
+\[
+ A=x^3-z^2y,\quad B=y^3-xw^2,\quad D=x^2y^2-z^2w^2,
+\]
+\[
+ F=yA+xB,\quad G=D+xA+yB,\quad H=z^3x+w^3y,
+ \qquad I=(F^2+HG,G^2).
+\]
+This is the [actual AS7 construction](sign_source_controls.md#1-breaking-ideal-symmetry-while-retaining-an-eigen-generator)
+with cycle \(8[C_{1,1}]+8[C_{1,-1}]\). Reversal
+\((z,x,y,w)\mapsto(w,y,x,z)\) fixes the source and exchanges
+its two intrinsic limits. An exact characteristic-zero
+[replay](chow_spectral_directional_filtration.support/as7_boundary.sing)
+computes the full minimum-weight initial ideal, with numerator
+\((1-q^8)^2\), and identifies its pure hull as
+\[
+ K=(A,B^8):(zxyw)^\infty,
+ \qquad
+ 0\to S(-23)\oplus S(-24)
+ \to S(-3)\oplus S(-22)^2\to K\to0.
+\]
+Saturation by \(zw\) removes exactly the projective embedded
+endpoint contributions and any irrelevant torsion. There can be no
+isolated embedded point in the coordinate torus, since its longitudinal
+orbit is one-dimensional and the associated-point set is finite.
+The resolution proves that **both pure hulls are ACM**. Their polynomial
+is \(64n-650\), so each full limit has total embedded correction
+266. Reversal exchanges limits; it does not determine how that length
+is distributed between the two endpoints of a single limit.
+
+A distinct reviewer replayed the full initial and saturation calculation,
+checked its geometric interpretation and reconstructed a Hilbert--Burch
+certificate. This bounded probe does not establish that one pure hull
+is always ACM. A direct calculation for the iterated AS7b source was
+stopped as it became substantially more expensive, with no result for
+that candidate. The completed examples favor retaining the source's
+multiplication maps as the next structural question, rather than
+expanding a sequence of larger initial ideals.
 
 ## Follow-up: canonical outer layers, and reassessment
 

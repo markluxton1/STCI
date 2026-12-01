@@ -69,6 +69,18 @@ places these source comparisons within the active Chow-geometric investigation.
 For the cycle base itself see the [symmetric-power product isomorphism](arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power);
 for degree-specific spectral images see the [cubic and quartic degree tests](arguments/torus/spectral_closure_degree_tests.md).
 
+For schemes sharing a polynomial, use the
+[full-Chow classification by generic ideals and point defects](arguments/torus/full_chow_scheme_fibers.md)
+and the [spectral fibers, including their nilpotent structure](arguments/torus/spectral_chow_fibers.md).
+The latter separates the choice of a full cycle over a fixed spectrum from
+the choice of an embedded scheme over that cycle.
+For the actual CI schemes within them, use the
+[constructive recognition tests](arguments/torus/chow_fiber_ci_recognition.md)
+and [complete scheme-fiber classification for total multiplicity at most four](arguments/torus/low_degree_ci_chow_fibers.md).
+For the remaining full-support and marked-jet implications, use the
+[focused literature and repository review](literature/full_support_compatibility_review.md),
+including exact remainder models and the residual-plane boundary comparison.
+
 For local equation comparison and specialization use [conormal and actual
 quartic symbols](arguments/quartic_specialization_and_symbols.md), the
 [filtered equation defect](results/local_filtration_comparison_defect.md),

@@ -95,6 +95,20 @@ the balanced locus for \(b>4\); they do not construct a balanced
 non-invariant counterexample. The actual realization image and its
 embedded source fibers remain distinct from this now identified cycle base.
 
+The [full-Chow scheme fibers](arguments/torus/full_chow_scheme_fibers.md)
+are classified pointwise by embedded generic ideals and finite point defects;
+pure doubles of the smooth quartic have explicit conormal-quotient spaces.
+The [spectral cycle fibers](arguments/torus/spectral_chow_fibers.md) have
+rational reductions of dimension equal to total multiplicity, but acquire
+coinvariant nilpotents at repeated spectral roots. This separates
+ramification of the configuration map from nonreduced embedded curves.
+The [central-length and binary-socle criterion](arguments/torus/chow_fiber_ci_recognition.md)
+connects these lifts to actual equations, separating failure of ACMness
+from failure of two-generation. The [complete low-degree CI fibers](arguments/torus/low_degree_ci_chow_fibers.md)
+include a distinct ramification phenomenon: the invariant quartic source
+has a double-cover branch even over simple-root spectra, and simultaneous
+coordinate reversal exchanges its generic sheets.
+
 The [literature discovery synthesis](literature/chow_realization_connections.md) connects character-layer compactifications, multigraded reconstruction, actual CI parameter spaces and limiting sectional discriminants. The [provisional equal-degree source argument](arguments/torus/chow_source_parameter_geometry.md) shows that the proper-pencil Chow morphism is affine in equal degrees. The same account constructs complete curves in some unequal-degree translated-cycle fibers. The geometry and realization of arbitrary fibers remain open.
 
 The [Chow realization framework](frameworks/chow-realization/index.md)

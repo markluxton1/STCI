@@ -193,6 +193,12 @@ For the canonical cycle polynomial, however, \(P_A\) annihilates
 the generic reduced-support ideal; this relation and its Hamiltonian
 iterates do not justify cancelling that multiplier.
 
+For allowed distinct spectral marks, the
+[Jacobian-weighted squarefree version](full_translated_support_compatibility.md#exact-support-recognition-without-multiplicity-powers)
+replaces spectral powers by a lower-degree exact support test on
+heavily repeated strata. It retains the full second membership and
+does not fix generic multiplicities or prove first-moment vanishing.
+
 ## 4. The first moment is a perfect residue pairing of first jets
 
 Assume the hypotheses (2) again. Since \(Y\cap L=\varnothing\),
