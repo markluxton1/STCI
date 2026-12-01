@@ -191,6 +191,8 @@ divisor. Proportional root lengths transfer balance from an independently
 derived depressed divisor; actual sources do not yet supply that input
 in the uncovered cases. No additional UM1 class follows.
 
+The [selected-block liaison limits](arguments/torus/intrinsic_limits_linked_rao_defects.md) exhibit paired non-ACM pure hulls with a nonstandard-parity Rao head at zero moment. The [marked cusp trace](arguments/torus/marked_cusp_trace_modules.md), [common translation graph](arguments/torus/spectral_translation_projection_graph.md), and [resolved block limit](arguments/torus/resolved_spectral_endomorphism.md) distinguish what the spectrum retains from the embedded source data. The [semigroup comparison](arguments/torus/semigroup_descent_projection_resultants.md) and [Newton defect](arguments/torus/toric_residue_newton_defect.md) describe where projection and sparse elimination return the known residue or require additional source information.
+
 The [paired source determinant](arguments/torus/chow_arrangement_moments.md#a-two-operator-determinant-recovers-the-full-transverse-chow-polynomial)
 recovers the full transverse Chow polynomial on the translated locus and
 detects sole support under its finite-pencil hypotheses. Its coefficient of

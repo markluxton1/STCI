@@ -144,9 +144,7 @@ has no sign-eigen member of its source plane and still has zero moment.
 The [section-parity refinement](chow_section_parity_defect.md) identifies
 what nonzero moment requires in a non-ACM invariant pure hull: opposite
 signs among equal-degree generators of its finite free section hull, and
-a nonstandard-sign class in the head of its finite Rao defect. Such a
-defect occurs for the single quartic; its compatibility with actual CI
-limits remains unproved.
+a nonstandard-sign class in the head of its finite Rao defect. The [selected-block actual CI family](intrinsic_limits_linked_rao_defects.md) exhibits such a defect at both opposite intrinsic pure hulls even when the moment is zero.
 
 The matrix differential is the classical commuting-matrix expression of
 the Hilbert-scheme form, and (AP4) extends the

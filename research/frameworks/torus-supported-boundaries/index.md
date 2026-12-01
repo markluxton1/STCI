@@ -69,7 +69,7 @@ be non-ACM. More precisely their finite section defects must contain a
 In fact every pure constant-orbit image with sole translated support has
 this non-ACMness and parity defect in characteristic zero, without CI
 origin. Their presence is automatic on the proposed endpoint algebras;
-the source question concerns their compatible realization and multiplication.
+the source question concerns their compatible realization and multiplication. [Balanced actual sources](../../arguments/torus/intrinsic_limits_linked_rao_defects.md) can acquire both properties at both opposite intrinsic limits.
 This section defect \(D=N/(S/I_Y)\), at the cone vertex of the pure hull
 \(Y\), is distinct from the full limit's finite embedded correction
 \(T=I_Y/I_L\) at projective endpoints. There is already a canonical

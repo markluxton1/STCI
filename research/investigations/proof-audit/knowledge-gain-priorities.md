@@ -608,22 +608,18 @@ neither every tangent integrates nor every repeated realization is known
 to specialize to these zero-jet sources. Do not start another unrestricted
 trace-response calculation or a general endpoint-flatness campaign.
 
-The full-Hilbert boundary alternative retains the original actual CI and
-asks what it forces on its intrinsic invariant limit, whose cycle and moment
-are unchanged. The limit need not be a CI. A concrete open comparison is
-whether a named actual source acquires a non-ACM pure hull at that limit,
-and what source constraints govern its section-parity defect. Failure of
-ACMness would limit the existing parity theorem, not the invariant-limit
-strategy itself. The new differential and rank calculations do not determine that
-hull or its cohomology. This tests different geometry, whereas the exact
-incidence probe directly addresses permitted source motion. Their comparative
-payoff remains unestablished; reassess with the research lead before choosing
-the next investigation. The provisional equal-degree affine fibers and
-unequal-degree complete families remain global comparisons, supplying neither
-a fixed-point argument nor universal smoothing. Conductor layers, nilpotent
-flags and the isotrivial block-scaling residue calculation remain parked
-resources. That stopping judgment does not close the source-derived intrinsic
-limit question or require its special fiber to remain a CI; see the
+The full-Hilbert boundary alternative retains the actual source and its
+intrinsic invariant limit, whose cycle and moment agree. The
+[selected-block CI family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
+gives the same non-ACM pure hull in both opposite directions, including a
+nonstandard-parity Rao-head class in the singleton case. The next question
+is what constraints the actual equations and full degeneration impose on
+the marked multiplication and parity defect. The source-incidence probe
+instead addresses permitted source motion directly. Their comparative
+payoff remains unestablished. The provisional equal-degree affine fibers
+and unequal-degree complete families remain global comparisons. Conductor
+layers, nilpotent flags and the isotrivial block-scaling residue calculation
+remain parked resources; see the
 [limit guidance](../../../AGENTS.md#current-research-direction).
 
 ### Retained complementary source comparisons
@@ -799,16 +795,14 @@ Picard torsion supplies actual descent. A new restriction, verified survivor
 or exact source-denominator obstruction would be consequential. Restricting
 to the smooth root just because its torsion is easier would lose coverage.
 
-A neglected bounded phenomenon is whether an actual full-translated-cycle
-CI can have an intrinsic limit with non-ACM pure hull, even at zero moment.
-One declared member of the explicit \((8,8)\) control, for example
-\(H=z^3x\) and a fixed exceptional quartic pair, is a concrete initial
-probe. Its expected gain is understanding acquisition of a pure section
-defect from actual sources, not finding a nonzero-moment pair. Stop or
-redirect if it only reproduces the known ACM hull; do not classify all
-odd \(H\) by momentum. This does not become a prerequisite for the
-source-presentation, elliptic or carrier routes, and no strict payoff
-ordering of these tasks has been established.
+The [relative Koszul boundary class](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
+retains the original equation maps and their boundary framing. A bounded
+comparison would ask whether it encodes source information beyond the
+existing BM6 norm. The transfer currently lacks a source condition on the
+boundary class, so exact whole-translated incidence remains the concrete
+local probe. The two-sided source-limit example settles existence of
+non-ACM pure hulls and shifts that comparison to marked multiplication in
+the full degeneration.
 
 Another independent alternative is the actual normal-cone/marked-Quot comparison on
 a named absorption control. The filtered flag supplies canonical maps;

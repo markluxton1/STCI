@@ -1,5 +1,7 @@
 # The first moment as a marked boundary class
 
+The [cuspidal period and relative Koszul comparison](../../literature/cuspidal_periods_relative_classes.md) relates this same boundary class to ambient divisor restrictions and to the framing of the original equation maps.
+
 **Status.** Application of the classical generalized Jacobian of a rational
 curve with modulus. The generalizations and algebraic-geometry reviewers
 independently checked the coordinate calculation and norm criterion;

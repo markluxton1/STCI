@@ -1,6 +1,6 @@
 # Toric Euler–Jacobi, endpoint mixed-volume defect and presentation dependence
 
-**Status (2026-12-01):** provisional bounded investigation, companion to [literature transfer](README.md). No new unconditional UM1 coverage. The calculations below reconstruct the conversation and specify its scope. Independent review is pending.
+In the degree-one projection the Newton defect equals the excess endpoint intersection multiplicity over a generic pair with the same supports. The defect depends on the actual generators. In the degree-four projection Bernstein saturation holds, and the spectral residue reaches the critical face.
 
 ## 1. Classical results and relevant hypotheses
 
@@ -20,7 +20,7 @@ Use ambient coordinates \([z:x:y:w]\), homogeneous spectral factors \(v_iA-u_iB\
 \[
  ab\leq \operatorname{MV}(P_F,P_G)\leq ab.
 \]
-Thus saturation holds. Using the established [spectral–Jacobian bridge](../../arguments/torus/spectral_jacobian_first_jet_bridge.md), write \(M_{ij}=F_iG_j-F_jG_i\). In the actual CI ring,
+Thus saturation holds. Using the established [spectral–Jacobian bridge](spectral_jacobian_first_jet_bridge.md), write \(M_{ij}=F_iG_j-F_jG_i\). In the actual CI ring,
 \[
  A M_{xy}=2B M_{zw}.
 \]
@@ -32,6 +32,8 @@ Consequently the torus residue with \(q=A/B\) satisfies
 The numerator has total degree at most \(a+b\), with highest homogeneous part \(xy(ps-qr)\) for the first normal coefficients \(p,q,r,s\) of the existing binary CI jet formula (these four letters here are jet labels, not spectral or longitudinal variables). This lies on the critical face \(i+j=a+b\) whenever nonzero. Strict interior of the actual Minkowski sum is contained in the strict degree bound; no new vanishing follows merely from saturation. The obstacle is precisely the known critical residue, not an omitted boundary point of this projection.
 
 ## 3. Degree-one projection and exact Newton defect
+
+For each actual pair in the stated translated-cycle scope, the Newton defect of its degree-one section equals the difference between the actual and generic endpoint lengths for its monomial supports.
 
 On the local chart \(w=1\), set \(s=z/x\), now a longitudinal parameter. Work over \(K=k(s)\). The plane \(z=sx\) meets each translated quartic at \(p_\infty\) with multiplicity three and at a unique torus point \((z,x,y)=(\alpha_i s^4,\alpha_i s^3,q_i s)\) with multiplicity one. It misses \(p_0\) and all other points at infinity. Intersecting the actual pure CI cycle with this plane, the polynomials
 \[
@@ -95,7 +97,7 @@ It has degree four, nonzero constant, and value 1 at \(y=-1\), so all four roots
 
 ## 6. Interior representative dichotomy and stopping rule
 
-Under the finite compactified intersection and indecomposability hypotheses of D'Andrea–Dickenstein, use a simplicial refinement without new rays as in their Lemma 6.1 and proof of Thm. 1.4. Theorem 6.4 identifies the critical-degree image on all local algebras by the sole sum-of-residues relation. Projecting to the torus factors, one obtains the following conditional dichotomy:
+Under the finite compactified intersection and indecomposability hypotheses of D'Andrea–Dickenstein, the complete toric surface is already simplicial. Theorem 6.4(ii) identifies the critical-degree image on all local algebras by the sole sum-of-residues relation. Projecting to the torus factors, one obtains the following conditional dichotomy:
 - If every intersection lies in the torus, the image of interior Laurent polynomials is the kernel of the torus residue.
 - If any compactified intersection is on the boundary, its nonzero local residue functional can supply the missing scalar, so projection of the critical-degree hyperplane to the torus factors is surjective.
 
@@ -105,6 +107,4 @@ In the second case the existence of an interior representative for an arbitrary 
 
 The exact defect formula, its change-of-generators example, and the unbalanced saturated plane control are the substantive gains of the bounded probe. No new case of UM1 is obtained. Pure Newton counts and unrestricted interior-representative searches should be deprioritized: even an adapted saturated presentation requires extra geometric input to force the trace.
 
-A more focused open transfer from D'Andrea–Dickenstein is the full critical-degree restriction to local dualizing algebras. Seek an actual-CI-induced global representative with the prescribed spectral torus trace and independently controlled boundary residues, rather than reconstructing an arbitrary interior polynomial. Compare the existing longitudinal cusp graph, stable traces in PR #190, BM6 boundary norm, and first-jet residue formula; a re-expression of the same scalar is not a new argument. A valid bridge must use the original global equations and entire translated cycle, not merely endpoint multiplicity, generic Newton supports, or local Gorenstein structure.
-
-The user selected this toric route from the literature-transfer options and approved the subsequent endpoint-mixed-volume probe. Their request was to preserve the work, not to merge or designate new accepted Results. The alternate period-map and relative-K approaches are retained in the companion note for later comparison.
+A more focused open transfer from D'Andrea–Dickenstein is the full critical-degree restriction to local dualizing algebras. Seek an actual-CI-induced global representative with the prescribed spectral torus trace and independently controlled boundary residues, rather than reconstructing an arbitrary interior polynomial. Compare the [longitudinal cusp and stable trace](marked_cusp_trace_modules.md), the [BM6 boundary norm](spectral_boundary_modulus.md), and the [first-jet residue](spectral_jacobian_first_jet_bridge.md); a re-expression of the same scalar is not a new argument. A valid bridge must use the original global equations and entire translated cycle, not merely endpoint multiplicity, generic Newton supports, or local Gorenstein structure.

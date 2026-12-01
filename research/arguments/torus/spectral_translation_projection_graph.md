@@ -1,6 +1,6 @@
 # The marked spectral endomorphism and its common projection graph
 
-**Status (December 1, 2026):** provisional continuation of the [cusp and liaison investigation](README.md). The elementary algebra and exceptional-cycle arguments are reconstructed here for review. The centralizer and support-block comparisons clarify why the source hypothesis cannot be replaced by generic spectral data. No new unconditional UM1 coverage; no independent review or full integration claimed.
+The fixed-algebra spectral pencil and the ambient spectral translation have different realization conditions. A single projective graph retains the original equations and shows exactly which exceptional cycles persist after translation.
 
 ## 1. Actual operator versus support blocks
 
@@ -15,7 +15,7 @@ Use the full homogeneous Chow form and its spectral specialization
 \mathcal H(A,B_2)=\prod_i(v_i A-u_i B_2)^{n_i},\qquad
 A=xy,\quad B_2=zw.
 \]
-On the spectral interior \(q_i=u_i/v_i\), \(M_1=\sum_i n_iq_i=-h_1/h_0\). The [established operator account](../../arguments/torus/transverse_coefficient_realization_synthesis.md#2-the-endomorphisms-arise-from-the-configuration-itself) constructs multiplication by \(T\) on the degree-\(m\) spectral-divisor algebra, whose characteristic polynomial is the monic normalization of \(\mathcal H(\lambda,1)\). That algebra is not the actual CI algebra.
+On the spectral interior \(q_i=u_i/v_i\), \(M_1=\sum_i n_iq_i=-h_1/h_0\). The [established operator account](transverse_coefficient_realization_synthesis.md#2-the-endomorphisms-arise-from-the-configuration-itself) constructs multiplication by \(T\) on the degree-\(m\) spectral-divisor algebra, whose characteristic polynomial is the monic normalization of \(\mathcal H(\lambda,1)\). That algebra is not the actual CI algebra.
 
 The projection center \(V(z,w)\) misses the entire support, so \(E\) is finite graded free over \(B\) of rank \(ab\) by Cohen–Macaulayness. Multiplication by \(x,y\), written \(X,Y\), commutes and has cyclic unit \(1\). The integral marked operator is \(U=XY:E\to E(2)\). For \(K=\operatorname{Frac}B\),
 \[
@@ -28,7 +28,7 @@ XY=zwI+N,\qquad N^m=0.
 \]
 The quadratic equation itself cannot vanish in the actual algebra (see §2).
 
-**Why weighted support blocks are secondary.** For \(3[C_1]+2[C_2]+[C_3]\), a weighted support block is one entire distinct Chow factor with its multiplicity, not one occurrence of that factor. Forgetting a single occurrence of a repeated factor reconstructs its location automatically; forgetting an entire block avoids this triviality, but does not preserve CI realizability. If \(q_1=q_2=\alpha,\ q_3=\beta\), the spectral polynomial is \((\lambda-\alpha)^5(\lambda-\beta)\): the first two distinct full Chow factors merge into one spectral block. The primary decomposition \(E_K=\bigoplus_q\ker((U/(zw)-qI)^m)\) is the classical Chinese remainder decomposition; it generally cannot extend to a product decomposition at the common endpoints. For example, even a reduced quartet CI has individual non-ACM rational-quartic components. Recovering full support blocks requires additional commuting operators. The conjectural sole-supported CI has just one support block, so inter-block mechanisms alone cannot cover the target. The [existing collision-stratum comparison](../../arguments/torus/spectral_forgetful_collision_strata.md) remains useful descriptive geometry, not a new prerequisite.
+**Why weighted support blocks are secondary.** For \(3[C_1]+2[C_2]+[C_3]\), a weighted support block is one entire distinct Chow factor with its multiplicity, not one occurrence of that factor. Forgetting a single occurrence of a repeated factor reconstructs its location automatically; forgetting an entire block avoids this triviality, but does not preserve CI realizability. If \(q_1=q_2=\alpha,\ q_3=\beta\), the spectral polynomial is \((\lambda-\alpha)^5(\lambda-\beta)\): the first two distinct full Chow factors merge into one spectral block. The primary decomposition \(E_K=\bigoplus_q\ker((U/(zw)-qI)^m)\) is the classical Chinese remainder decomposition; it generally cannot extend to a product decomposition at the common endpoints. For example, even a reduced quartet CI has individual non-ACM rational-quartic components. Recovering full support blocks requires additional commuting operators. The conjectural sole-supported CI has just one support block, so inter-block mechanisms alone cannot cover the target. The [existing collision-stratum comparison](spectral_forgetful_collision_strata.md) remains useful descriptive geometry, not a new prerequisite.
 
 On \(\mathbf P^1_{[z:w]}\), \(\mathcal E=\pi_*\mathcal O_Z\) has two commuting degree-one twisted multiplication maps, whose product is degree two. The geometric precedent is Beauville–Narasimhan–Ramanan, [*Spectral curves and the generalised theta divisor*](https://doi.org/10.1515/crll.1989.398.169) (1989), and Gallego–García-Prada–Narasimhan, [*Higgs bundles twisted by a vector bundle*](https://arxiv.org/abs/2105.05543). For arbitrary nonreduced spectral schemes the basic module correspondence follows from the relative affine spectrum of the symmetric algebra: a twisted operator defines a module, not automatically a rank-one spectral sheaf. No integrality, stability, or generic rank-one hypothesis of a more specialized BNR theorem is assumed. The essential extra structure here is the original cyclic algebra and its two homogeneous equations, not the twisted bundle alone.
 
@@ -68,13 +68,13 @@ Indeed substitution on a normalized branch gives the same degree-four parametriz
 \[
 M_1(Z_c)=M_1(Z)+mc.
 \]
-The parameters for which a mark hits zero leave this interior and require a separate analysis. This is the geometric realization of the affine origin-forgetting and centering operation already considered in [marked Chow forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md) and [product geometry](../../arguments/torus/transverse_chow_product_models.md#3-product-geometry-a-fixed-quadric-and-the-q-translation). It retains the actual generic algebra, not merely shifted cycle coordinates.
+The parameters for which a mark hits zero leave this interior and require a separate analysis. This is the geometric realization of the affine origin-forgetting and centering operation already considered in [marked Chow forgetful geometry](marked_arrangement_forgetful_geometry.md) and [product geometry](transverse_chow_product_models.md#3-product-geometry-a-fixed-quadric-and-the-q-translation). It retains the actual generic algebra, not merely shifted cycle coordinates.
 
 Inside \(E_K\) compare the two graded lattices
 \[
 E=B[x,y],\qquad E_c=B[x,y+c zw/x].
 \]
-They agree on \(x\ne0\); the difference is global extension across the coordinate boundary and possibly the cone vertex. For a reduced balanced quartet, the shifted images at nonzero interior parameters are pure reduced and invariant, with nonzero moment, so they are non-ACM by the already established [parity theorem](../../arguments/torus/chow_acm_parity_vanishing.md). This does not prove non-ACMness for an arbitrary non-invariant repeated source.
+They agree on \(x\ne0\); the difference is global extension across the coordinate boundary and possibly the cone vertex. For a reduced balanced quartet, the shifted images at nonzero interior parameters are pure reduced and invariant, with nonzero moment, so they are non-ACM by the already established [parity theorem](chow_acm_parity_vanishing.md). This does not prove non-ACMness for an arbitrary non-invariant repeated source.
 
 ## 4. Resolve the entire translation family in one quadric threefold
 
@@ -82,7 +82,7 @@ In the generic algebra adjoin the degree-one element \(h=zw/x\). On each reduced
 \[
 h^4=(v_i/w_i)z w^3.
 \]
-Consequently a product of the corresponding monic polynomials vanishes on the generic reduction, and a sufficiently high power annihilates the generic nilradical value. This gives a monic homogeneous relation over \(B\) for \(h\). Thus \(\widehat E=E[h]\subset E_K\) is a finite graded \(E\)-algebra, finite and torsion-free over \(B\). It is the closure of the graph on \(x\ne0\), equivalently the quotient by the \(x\)-saturation of the actual pullback ideal below. The induced curve \(\widehat Z=\operatorname{Proj}\widehat E\) is pure: over the smooth base \(\mathbf P^1\) the finite algebra is torsion-free, excluding zero-dimensional associated points. It has the same fundamental degree \(ab\) with the degree-one polarization (its finite projection to \(Z\) is generically an isomorphism on the actual generic algebras).
+Consequently a product of the corresponding monic polynomials vanishes on the generic reduction, and a sufficiently high power annihilates the generic nilradical value. This gives a monic homogeneous relation over \(B\) for \(h\). Thus \(\widehat E=E[h]\subset E_K\) is a finite graded \(E\)-algebra, finite and torsion-free over \(B\). It is the closure of the graph on \(x\ne0\), equivalently the quotient by the \(x\)-saturation of the actual pullback ideal below. The induced curve \(\widehat Z=\operatorname{Proj}\widehat E\) is pure: over the smooth base \(\mathbf P^1\) the finite algebra is locally free by torsion-freeness, excluding zero-dimensional associated points. This gives no graded freeness assertion over \(B\). It has the same fundamental degree \(ab\) with the degree-one polarization (its finite projection to \(Z\) is generically an isomorphism on the actual generic algebras).
 
 It lies on the rank-four quadric threefold
 \[
@@ -95,6 +95,8 @@ The linear projections
 have centers \(p_c=[0:0:-c:0:1]\) on \(\ell=V(z,x,w)\). The whole line is disjoint from \(\widehat Z\) by finiteness over the base \(z,w\) (the support has no point with both zero). The homogeneous coordinate ring of the scheme image is \(E_c\), finite over \(B\), and the projections are finite, generically actual-algebra isomorphisms on the translated interior. Hence the images retain multiplicities and have the shifted Chow cycles. No assertion that \(\widehat E\) or \(E_c\) is free over \(B\), or that its projective ideal is a CI, is made.
 
 ## 5. Retain the full original equations and the exceptional lines
+
+The full pullback \(\Gamma\) is a proper CI of type \((a,b,2)\). Its cycle is \([\widehat Z]+m[L_0]+3m[L_\infty]\), where \(\widehat Z\) retains the actual generic algebra. The original projection contracts both exceptional lines, and every nonzero shift maps them to lines.
 
 The graph must not be substituted for the full pullback
 \[

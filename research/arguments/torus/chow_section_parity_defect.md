@@ -98,9 +98,7 @@ and \(h,y\), each contribute \(dz\wedge dw\). Thus (SD1) is
 
 Consequently a hypothetical characteristic-zero sole-supported CI must
 have this kind of parity defect in **both** invariant pure hulls.
-The defect is possible for invariant pure curves, as the control shows.
-No proof here prevents its acquisition in a flat embedded CI limit,
-and presence of a nonstandard sign is not a converse to nonzero moment.
+The [selected-block actual CI family](intrinsic_limits_linked_rao_defects.md) acquires this defect in both opposite intrinsic pure hulls at zero moment.
 The consequential next question concerns the constraints imposed on
 (SD2–SD3) by the original two equations and their degeneration; arbitrary
 free replacement discards exactly that information.

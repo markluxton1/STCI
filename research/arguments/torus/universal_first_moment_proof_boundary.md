@@ -93,7 +93,7 @@ bounds for several doubles. The [sign-symmetry theorem](chow_acm_parity_vanishin
 proves vanishing for every sign-invariant ACM translated arrangement,
 regardless of Hilbert numerator. Both invariant pure hulls of a hypothetical
 sole-supported CI must be non-ACM and have the
-[section-parity defect](chow_section_parity_defect.md). The
+[section-parity defect](chow_section_parity_defect.md). The [selected-block actual CI family](intrinsic_limits_linked_rao_defects.md) exhibits both features at zero moment. The
 [quartic–quintic partition analysis](chow_quintic_mate_partitions.md)
 leaves only \((4,1)\) and \((3,2)\) unexcluded in that bidegree in
 characteristic zero. No unrestricted all-degree theorem is known.

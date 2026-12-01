@@ -109,6 +109,10 @@ images](../../arguments/torus/chow_realization_moment_separation.md#13-complete-
 
 ## First moment and endpoint tests
 
+The [selected-block CI family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md) realizes non-ACM pure hulls with nonstandard Rao parity at both intrinsic limits of a balanced source. The [marked cusp trace](../../arguments/torus/marked_cusp_trace_modules.md) varies the underlying graph module at fixed Chow data. These controls leave the source-induced marked multiplication as the relevant extra structure.
+
+The [common spectral translation graph](../../arguments/torus/spectral_translation_projection_graph.md) pulls back the same equations through a single finite projection model and identifies the exceptional lines that reappear under a nonzero shift. The [semigroup projection comparison](../../arguments/torus/semigroup_descent_projection_resultants.md) recovers the known first-jet residue from the opposite resultants. The [toric residue calculation](../../arguments/torus/toric_residue_newton_defect.md) identifies the presentation-dependent Newton defect and the extra condition needed beyond saturation.
+
 The reviewed [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
 and [second-layer response theorem](../../arguments/torus/second_layer_source_compatibility.md)
 distinguish restrictions on prescribed first jets from the image of all

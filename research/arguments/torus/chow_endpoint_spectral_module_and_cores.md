@@ -1,5 +1,7 @@
 # Spectral sheaf presentation and the cores of the endpoint ideals
 
+The [longitudinal cusp trace comparison](marked_cusp_trace_modules.md) uses a different finite graph. Actual powered presentations in one Chow fiber distinguish free and nonfree graph lattices and retain the marked operator.
+
 **Scope.** Actual proper homogeneous CI \(Z=V(F_a,G_b)\) in characteristic zero with entire cycle \(\sum_i n_i[C_i]\), \(a\le b\), \(ab=4m\). This continues the [simultaneous-blowup liaison comparison](chow_endpoint_plane_filtrations.md#7-simultaneous-blowup-one-liaison-problem-for-both-endpoints). Retain homogeneous Chow factors \([w_i:u_i:v_i]\), spectral marks \([u_i:v_i]\), and both simultaneous symmetry actions. Local trivializations are used only for local ring and conductor statements. The independently reconstructed applications of the classical inputs are identified in the review scope below.
 
 ## 1. The relative Sylvester module and its spectral quotient
