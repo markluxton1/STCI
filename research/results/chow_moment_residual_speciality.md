@@ -119,8 +119,8 @@ stated noncollinear mixed-multiplicity loci.
 For \(b=8\), two repeated supports of multiplicities \((4,2)\)
 or \((3,3)\), with simple companions and distinct cubic
 parameters at both ends, have residual speciality at most one.
-It vanishes off the paired jet-rank divisor stated in the proof.
-Thus the moment vanishes off the divisor and throughout the
+It vanishes off the paired jet-rank locus stated in the proof.
+Thus the moment vanishes off that locus and throughout the
 distinct-cubic locus if \(a=b=8\), by the source-parity criterion.
 The same jet proof gives a separate higher-index range with
 one reduced neighboring residual piece.

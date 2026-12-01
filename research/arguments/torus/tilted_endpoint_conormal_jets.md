@@ -92,10 +92,10 @@ bound truncates or shortens the source lattice calculation.
 The remaining single piece has zero \(H^1\) by its conormal
 filtration. Thus \(H^1(\mathcal O_R(4))=0\) if
 \(\lambda\lambda'\ne1\) and its dimension is at most one on
-the exceptional divisor. Off the divisor linkage forces the
-original smallest-degree space invariant. In bidegree \((8,8)\)
+the auxiliary rank locus in the paired marks. Off that locus
+linkage forces the original smallest-degree space invariant. In bidegree \((8,8)\)
 the [source-space parity criterion](chow_moment_residual_speciality.md#source-space-parity-and-residual-speciality)
-forces an actual sign eigen-equation even on the divisor.
+forces an actual sign eigen-equation even on the rank locus.
 All these forcing conclusions give \(M_1=0\). The rank drop
 on the source does not assert an actual nonzero \(H^1\).
 

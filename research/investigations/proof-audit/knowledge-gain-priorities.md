@@ -796,9 +796,10 @@ vanishing beyond the residual estimates.
 The [embedded endpoint frame comparison](../../arguments/torus/two_endpoint_cut_frames.md)
 now identifies the scalar directly from the two original cuts and
 gives one-end scaling symmetry as such a source condition. Compatible
-binary ideals already suffice to glue a proper pair, so the missing
-general condition is which embedded cuts admit a lift with the
-entire ordered support. The [first-order shear proof](../../arguments/torus/factorable_frame_shear.md)
+binary ideals suffice to glue a proper pair. The remaining UM1
+question is what an actual lift with the entire ordered support
+forces on the common residue of the cuts.
+The [first-order shear proof](../../arguments/torus/factorable_frame_shear.md)
 rules out flat transport by changing one factor on the separated
 model. The [tilted jet test](../../arguments/torus/tilted_endpoint_conormal_jets.md)
 uses the actual common-normal directions to improve vanishing in

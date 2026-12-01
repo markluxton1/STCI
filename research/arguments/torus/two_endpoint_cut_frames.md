@@ -132,8 +132,9 @@ without a global sign eigen-equation.
 The full ordered-support condition remains necessary in the
 comparison between the mixed residue and the weighted moment.
 The two embedded cuts identify a function on compatible
-endpoint data. Which of those data extend to an actual pair
-with the complete ordered support is the remaining source problem.
+endpoint data. The remaining implication is that an actual lift
+with the complete ordered support forces that common residue to
+vanish.
 
 Independent review reconstructed the generator matching, the
 higher-cut residue comparison and the local symmetry implication.
