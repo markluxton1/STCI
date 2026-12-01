@@ -1,37 +1,10 @@
 # Toric Euler–Jacobi, endpoint mixed-volume defect and presentation dependence
 
-In the degree-one projection the Newton defect equals the excess endpoint intersection multiplicity over a generic pair with the same supports. The defect depends on the actual generators. In the degree-four projection Bernstein saturation holds, and the spectral residue reaches the critical face.
+A plane section puts length \(3m\) at the common endpoint and length \(m\) in the torus. A generic pair with the same monomial supports puts length \(\nu\) at the endpoint and mixed volume \(\operatorname{MV}\) in the torus. Comparing these two Bézout counts gives \(\operatorname{MV}-m=3m-\nu\). This defect depends on the generators. The degree-four projection always attains its mixed-volume bound, but that count alone gives no residue vanishing.
 
-## 1. Classical results and relevant hypotheses
+## 1. Setup and the two intersection counts
 
-For Laurent polynomials \(f,g\), Newton polygons \(P_f,P_g\), and a finite intersection in the two-dimensional torus, put \(P=P_f+P_g\), and define the logarithmic Jacobian
-\[
- J_{\log}=\det\begin{pmatrix}xf_x&yf_y\\xg_x&yg_y\end{pmatrix}.
-\]
-The torus residue uses \(dx/x\wedge dy/y\); for a reduced intersection it is the sum of \(h/J_{\log}\) at the roots. In characteristic zero, the residue–trace formula \(\operatorname{Res}^{\mathbb T}(hJ_{\log})=\operatorname{Tr}(h)\) includes multiplicities.
-
-Bernstein's theorem bounds the length by the normalized mixed volume \(\operatorname{MV}(P_f,P_g)=\operatorname{Area}(P_f+P_g)-\operatorname{Area}(P_f)-\operatorname{Area}(P_g)\). Saturation with a finite torus intersection is equivalent to absence of common zeros of the nonzero-weight initial forms (the usual BKK nondegeneracy at infinity). Under the no-boundary-intersection hypothesis toric Euler–Jacobi gives zero residue on Laurent polynomials supported in \(\operatorname{int}(P)\). Soprunov, [*Global Residues for Sparse Polynomial Systems*](https://arxiv.org/abs/math/0511684), Thm. 3.1, also gives a converse for generic sparse systems with full-dimensional Newton polytopes: every zero-sum function on the finite reduced root set is represented by \(h/J_{\log}\) with interior support. Mondal, [*Intersection multiplicity, Milnor number and Bernstein's theorem*](https://arxiv.org/abs/1607.04860), gives the broader local Newton-diagram and generic-versus-actual intersection perspective.
-
-D'Andrea–Dickenstein, [*Toric Euler-Jacobi vanishing theorem and zeros at infinity*](https://arxiv.org/html/2601.13977v1) (Jan. 2026), Thm. 6.4(i–ii), identifies the image of the critical-degree restriction to the full finite intersection on a complete toric variety as a codimension-one hyperplane of local dual coordinates; on the simplicial locus the defining relation is the sum of local residues. Their hypotheses include nef Cartier divisor degrees with indecomposable polytope sequence, and a finite intersection in the complete toric variety. Thm. 1.4 applies to nonempty finite torus intersection with zero-dimensional compactified intersection, under indecomposability. The results are stated over \(\mathbb C\); use over \(k(s)\) below is understood via a characteristic-zero finitely generated field of definition embedded in \(\mathbb C\), and descent of linear identities, or via the classical algebraic theorem when sufficient. No assumption of simple roots in Thm. 6.4.
-
-## 2. Degree-four projection: exact saturation but critical face
-
-Use ambient coordinates \([z:x:y:w]\), homogeneous spectral factors \(v_iA-u_iB\), \(A=xy,\ B=zw\), finite marks \(q_i=u_i/v_i\), weights \(n_i\), \(m=\sum n_i=ab/4\). Work with an actual proper homogeneous CI of degrees \((a,b)\) with entire translated cycle in characteristic zero. Fix generic nonzero \(z,w\) in the established finite projection. The length of its torus intersection is \(4m=ab\). Since \(P_F\subseteq a\Delta,P_G\subseteq b\Delta\), monotonicity and BKK give
-\[
- ab\leq \operatorname{MV}(P_F,P_G)\leq ab.
-\]
-Thus saturation holds. Using the established [spectral–Jacobian bridge](spectral_jacobian_first_jet_bridge.md), write \(M_{ij}=F_iG_j-F_jG_i\). In the actual CI ring,
-\[
- A M_{xy}=2B M_{zw}.
-\]
-Consequently the torus residue with \(q=A/B\) satisfies
-\[
- 4M_1=\operatorname{Res}^{\mathbb T}(qJ_{\log})
-      =2\operatorname{Res}^{\mathbb T}(xy M_{zw}).
-\]
-The numerator has total degree at most \(a+b\), with highest homogeneous part \(xy(ps-qr)\) for the first normal coefficients \(p,q,r,s\) of the existing binary CI jet formula (these four letters here are jet labels, not spectral or longitudinal variables). This lies on the critical face \(i+j=a+b\) whenever nonzero. Strict interior of the actual Minkowski sum is contained in the strict degree bound; no new vanishing follows merely from saturation. The obstacle is precisely the known critical residue, not an omitted boundary point of this projection.
-
-## 3. Degree-one projection and exact Newton defect
+Use ambient coordinates \([z:x:y:w]\), homogeneous spectral factors \(v_iA-u_iB\), \(A=xy,\ B=zw\), finite marks \(q_i=u_i/v_i\), weights \(n_i\), and \(m=\sum n_i=ab/4\). Work with an actual proper homogeneous CI of degrees \((a,b)\) whose entire cycle consists of the translated quartics, over an algebraically closed field of characteristic zero.
 
 For each actual pair in the stated translated-cycle scope, the Newton defect of its degree-one section equals the difference between the actual and generic endpoint lengths for its monomial supports.
 
@@ -53,13 +26,44 @@ Translation of either polygon by extracting its monomial factor leaves mixed vol
 \[
  \boxed{\delta_{\rm Newt}(F,G)=\operatorname{MV}(P_f,P_g)-m=3m-\nu.}
 \]
-Saturation in this projection is equivalent to the endpoint having the generic local intersection length for its supports. This is not a Chow-cycle invariant. The residue target is
-\[
- M_1=\operatorname{Res}^{\mathbb T}_{f,g}((y/s)J_{\log})
-\]
-using the degree-one torus section (and recomputing the logarithmic Jacobian if monomial factors are removed).
+Saturation in this projection is equivalent to the endpoint having the generic local intersection length for its supports. This is not a Chow-cycle invariant. The degree-one trace target is multiplication by \(y/s\) on the length-\(m\) torus algebra.
 
-## 4. Known balanced quartet and generator-change counterexample
+## 2. Degree-four projection: saturation and the residue numerator
+
+For Laurent polynomials \(f,g\), Newton polygons \(P_f,P_g\), and a finite intersection in the two-dimensional torus, put \(P=P_f+P_g\), and define the logarithmic Jacobian
+\[
+ J_{\log}=\det\begin{pmatrix}xf_x&yf_y\\xg_x&yg_y\end{pmatrix}.
+\]
+The torus residue uses \(dx/x\wedge dy/y\); for a reduced intersection it is the sum of \(h/J_{\log}\) at the roots. In characteristic zero, the residue–trace formula \(\operatorname{Res}^{\mathbb T}(hJ_{\log})=\operatorname{Tr}(h)\) includes multiplicities. In the degree-one section this gives \(M_1=\operatorname{Res}^{\mathbb T}_{f,g}((y/s)J_{\log})\); recompute \(J_{\log}\) if monomial factors are removed.
+
+Bernstein's theorem bounds the length by the normalized mixed volume \(\operatorname{MV}(P_f,P_g)=\operatorname{Area}(P_f+P_g)-\operatorname{Area}(P_f)-\operatorname{Area}(P_g)\). Saturation with a finite torus intersection is equivalent to absence of common zeros of the nonzero-weight initial forms (the usual BKK nondegeneracy at infinity). Under the no-boundary-intersection hypothesis toric Euler–Jacobi gives zero residue on Laurent polynomials supported in \(\operatorname{int}(P)\). Soprunov, [*Global Residues for Sparse Polynomial Systems*](https://arxiv.org/abs/math/0511684), Thm. 3.1, also gives a converse for generic sparse systems with full-dimensional Newton polytopes: every zero-sum function on the finite reduced root set is represented by \(h/J_{\log}\) with interior support. Mondal, [*Intersection multiplicity, Milnor number and Bernstein's theorem*](https://arxiv.org/abs/1607.04860), gives the broader local Newton-diagram and generic-versus-actual intersection perspective.
+
+Fix generic nonzero \(z,w\) in the established finite projection. The length of its torus intersection is \(4m=ab\). Since \(P_F\subseteq a\Delta,P_G\subseteq b\Delta\), monotonicity and BKK give
+\[
+ ab\leq \operatorname{MV}(P_F,P_G)\leq ab.
+\]
+Thus saturation holds. Using the established [spectral–Jacobian bridge](spectral_jacobian_first_jet_bridge.md), write \(M_{ij}=F_iG_j-F_jG_i\). In the actual CI ring,
+\[
+ A M_{xy}=2B M_{zw}.
+\]
+Consequently the torus residue with \(q=A/B\) satisfies
+\[
+ 4M_1=\operatorname{Res}^{\mathbb T}(qJ_{\log})
+      =2\operatorname{Res}^{\mathbb T}(xy M_{zw}).
+\]
+The numerator has total degree at most \(a+b\), with degree-\((a+b)\) part \(xy(ps-qr)\) for the first normal coefficients \(p,q,r,s\) of the existing binary CI jet formula. These letters are jet labels. A nonzero term on \(i+j=a+b\) cannot be strictly interior to \(P_F+P_G\subseteq(a+b)\Delta\). However, the displayed representative need not even be supported in the actual Minkowski sum: the equality used to obtain it holds in the CI quotient and does not preserve Newton support.
+
+For an actual example, put \(F_0=x^4-z^3w,\ G_0=y^4-zw^3\), \(K=F_0^2+zx^3G_0\), and take
+\[
+ F=K^2,\qquad G=G_0^4+wy^7K.
+\]
+This is a proper \((16,16)\) CI with the binomial quartet as its entire support: \(\sqrt{(F,G)}=\sqrt{(K,G_0)}=\sqrt{(F_0,G_0)}\). At \(z=w=0\), the restrictions are \(x^{16},y^{16}\), and the first normal terms are
+\[
+ p=2x^{11}y^4,\quad s=x^8y^7,\quad q=r=0.
+\]
+The degree-32 face of the actual Minkowski sum is the single point \((16,16)\), whereas \(xy(ps-qr)=2x^{20}y^{12}\) lies outside it. Thus the total-degree face and the actual Newton face must be distinguished. Finding an interior representative of the spectral residue requires information about its quotient class beyond saturation.
+
+## 3. Known balanced quartet and generator-change counterexample
 
 Use the known actual reduced quartet
 \[
@@ -83,7 +87,7 @@ Now replace the homogeneous generators by \(F'=F+G,\ G'=F-G\), an invertible cha
 \]
 Its area is 6, hence \(\operatorname{MV}(Q,Q)=12\), and \(\delta_{\rm Newt}=8\), \(\nu=4\). For weight \((4,1)\) taking the minimum, the two face polynomials are \(y^4-sx\) and its negative, with a common torus zero. The excess mixed volume is caused by changing generators alone. An adapted presentation theorem or presentation-independent formulation would be needed before a universal saturation assertion could be made.
 
-## 5. Saturation is not a moment condition: plane control
+## 4. Saturation is not a moment condition: plane control
 
 The plane system
 \[
@@ -95,15 +99,18 @@ also has degrees \((4,4)\), endpoint length 12, and no intersections at projecti
 \]
 It has degree four, nonzero constant, and value 1 at \(y=-1\), so all four roots with multiplicities belong to the torus. Its Newton mixed volume is four: intersecting a generic affine line with the degree-four sparse second polynomial gives four torus intersections (nonzero axes and projective infinity are generically avoided). Yet \(\operatorname{Tr}(y)=-3/2\). This is a plane-only countercontrol, **not** a homogeneous translated-quartic pair or a counterexample to UM1. It separates accounting for the endpoint excess from forcing the residual first coefficient.
 
-## 6. Interior representative dichotomy and stopping rule
+## 5. The conditional interior-representative converse
 
-Under the finite compactified intersection and indecomposability hypotheses of D'Andrea–Dickenstein, the complete toric surface is already simplicial. Theorem 6.4(ii) identifies the critical-degree image on all local algebras by the sole sum-of-residues relation. Projecting to the torus factors, one obtains the following conditional dichotomy:
+D'Andrea–Dickenstein, [*Toric Euler-Jacobi vanishing theorem and zeros at infinity*](https://arxiv.org/html/2601.13977v1) (Jan. 2026), Thm. 6.4(i–ii), identifies the image of the critical-degree restriction to the full finite intersection on a complete toric variety as a codimension-one hyperplane of local dual coordinates; on the simplicial locus the defining relation is the sum of local residues. Their hypotheses include nef Cartier divisor degrees with indecomposable polytope sequence, and a finite intersection in the complete toric variety. Thm. 1.4 applies to nonempty finite torus intersection with zero-dimensional compactified intersection, under indecomposability. The results are stated over \(\mathbb C\); use over \(k(s)\) in this note is understood via a characteristic-zero finitely generated field of definition embedded in \(\mathbb C\), and descent of linear identities, or via the classical algebraic theorem when sufficient. No assumption of simple roots in Thm. 6.4.
+
+Under these finite compactified intersection and indecomposability hypotheses, the complete toric surface is already simplicial. Theorem 6.4(ii) identifies the critical-degree image on all local algebras by the sole sum-of-residues relation. A nonzero residue functional on one boundary factor can offset any prescribed sum on the torus factors. Projection of the residue hyperplane therefore gives the following conditional dichotomy:
+
 - If every intersection lies in the torus, the image of interior Laurent polynomials is the kernel of the torus residue.
 - If any compactified intersection is on the boundary, its nonzero local residue functional can supply the missing scalar, so projection of the critical-degree hyperplane to the torus factors is surjective.
 
 In the second case the existence of an interior representative for an arbitrary torus-algebra element is not a vanishing certificate. In the first, the existence of an interior representative for \((y/s)J_{\log}\) is equivalent to \(M_1=0\). Do not use the converse without checking compactified finiteness (a torus-finite intersection alone does not guarantee it for arbitrary supports). The theorem concerns the full local dualizing algebras and includes nonreduced roots.
 
-## 7. Synthesis and follow-up
+## 6. Synthesis and follow-up
 
 The exact defect formula, its change-of-generators example, and the unbalanced saturated plane control are the substantive gains of the bounded probe. No new case of UM1 is obtained. Pure Newton counts and unrestricted interior-representative searches should be deprioritized: even an adapted saturated presentation requires extra geometric input to force the trace.
 

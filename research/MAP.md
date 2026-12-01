@@ -191,7 +191,21 @@ divisor. Proportional root lengths transfer balance from an independently
 derived depressed divisor; actual sources do not yet supply that input
 in the uncovered cases. No additional UM1 class follows.
 
-The [selected-block liaison limits](arguments/torus/intrinsic_limits_linked_rao_defects.md) exhibit paired non-ACM pure hulls with a nonstandard-parity Rao head at zero moment. The [marked cusp trace](arguments/torus/marked_cusp_trace_modules.md), [common translation graph](arguments/torus/spectral_translation_projection_graph.md), and [resolved block limit](arguments/torus/resolved_spectral_endomorphism.md) distinguish what the spectrum retains from the embedded source data. The [semigroup comparison](arguments/torus/semigroup_descent_projection_resultants.md) and [Newton defect](arguments/torus/toric_residue_newton_defect.md) describe where projection and sparse elimination return the known residue or require additional source information.
+The [selected-block limits](arguments/torus/intrinsic_limits_linked_rao_defects.md)
+have explicit full initial ideals. Opposite limits can share a non-ACM
+pure hull and a nonstandard-parity Rao head at zero moment while the
+finite endpoint corrections have different lengths. The
+[common translation graph](arguments/torus/spectral_translation_projection_graph.md)
+reads the spectral marks as tangent directions and locates the
+projection defect for the [shifted binomial quartet](arguments/torus/spectral_translation_quartet_projection.md)
+at one endpoint. The
+[marked cusp trace](arguments/torus/marked_cusp_trace_modules.md) and
+[resolved block limit](arguments/torus/resolved_spectral_endomorphism.md)
+track which source data survive those constructions. The
+[semigroup comparison](arguments/torus/semigroup_descent_projection_resultants.md),
+[Newton defect](arguments/torus/toric_residue_newton_defect.md), and
+[relative plane section](literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
+locate the remaining need for a relation supplied by the same global pair.
 
 The [paired source determinant](arguments/torus/chow_arrangement_moments.md#a-two-operator-determinant-recovers-the-full-transverse-chow-polynomial)
 recovers the full transverse Chow polynomial on the translated locus and

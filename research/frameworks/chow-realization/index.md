@@ -109,9 +109,24 @@ images](../../arguments/torus/chow_realization_moment_separation.md#13-complete-
 
 ## First moment and endpoint tests
 
-The [selected-block CI family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md) realizes non-ACM pure hulls with nonstandard Rao parity at both intrinsic limits of a balanced source. The [marked cusp trace](../../arguments/torus/marked_cusp_trace_modules.md) varies the underlying graph module at fixed Chow data. These controls leave the source-induced marked multiplication as the relevant extra structure.
+The [selected-block CI family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
+has explicit full intrinsic limits. The two directions can share a
+non-ACM pure hull with nonstandard Rao parity and have different finite
+endpoint corrections at zero moment. The [marked cusp trace](../../arguments/torus/marked_cusp_trace_modules.md)
+also distinguishes fixed-Chow source presentations. The open geometric
+question concerns source-imposed relations on the marked multiplication.
 
-The [common spectral translation graph](../../arguments/torus/spectral_translation_projection_graph.md) pulls back the same equations through a single finite projection model and identifies the exceptional lines that reappear under a nonzero shift. The [semigroup projection comparison](../../arguments/torus/semigroup_descent_projection_resultants.md) recovers the known first-jet residue from the opposite resultants. The [toric residue calculation](../../arguments/torus/toric_residue_newton_defect.md) identifies the presentation-dependent Newton defect and the extra condition needed beyond saturation.
+The [common translation graph](../../arguments/torus/spectral_translation_projection_graph.md)
+places the marked tangent directions and the exceptional line marking
+the spectral origin in the same pencil. A shift of the binomial quartet
+changes the genus through one endpoint projection. The
+[semigroup projection comparison](../../arguments/torus/semigroup_descent_projection_resultants.md)
+returns the known first-jet residue, and the
+[Newton defect](../../arguments/torus/toric_residue_newton_defect.md)
+is presentation-dependent. The
+[relative plane section](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
+already reduces its supported relative class to the spectral moment
+before pushforward.
 
 The reviewed [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
 and [second-layer response theorem](../../arguments/torus/second_layer_source_compatibility.md)

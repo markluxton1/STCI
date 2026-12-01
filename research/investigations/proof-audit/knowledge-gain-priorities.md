@@ -597,30 +597,49 @@ independently constructed depressed divisor with proportional actual root
 lengths would suffice, without requiring a full classification or uniform
 module flatness. Neither probe enlarges unconditional UM1 coverage.
 
-Both bounded probes are complete. For the next decision, compare a concrete
-presentation of the **reduced exact whole-translated source incidence** at
-a named source, testing its integrable directions and the residue quadratic,
-against an independently constructed depressed endpoint divisor with actual
-multiplicity control. The first requires full cycle conditions beyond the
-known freely adjustable low jets; the second currently lacks a candidate
-source divisor. A tangent-cone result would give local information only:
-neither every tangent integrates nor every repeated realization is known
-to specialize to these zero-jet sources. Do not start another unrestricted
-trace-response calculation or a general endpoint-flatness campaign.
+**Selected bounded probe (December 1).** Study the **reduced exact
+whole-translated source incidence** at the singleton selected-block source
+of type \((20,8)\) in the
+[actual-limit construction](../../arguments/torus/intrinsic_limits_linked_rao_defects.md):
+\(J=(F^5+(H_-+H_+)G,G^2)\), with
+\(F=x^4-z^3w\), \(G=y^4-zw^3\),
+\(H_-=z^{13}x(xy-zw)\), and \(H_+=w^{13}y(xy-zw)\).
+Determine which integrable directions leave the locus of ideals admitting
+a sign-eigen CI generator, and what the exact translated-cycle conditions
+force on their residue quadratic. The displayed family retains \(G^2\)
+and is already balanced by the one-sign-eigen-equation theorem; varying
+its coefficient alone stays within covered sources. The
+[minimal-degree-product reduction](../../arguments/torus/universal_first_moment_proof_boundary.md#minimal-degree-product-and-irreducible-generators)
+focuses a hypothetical UM1 failure on irreducible generators. For any
+integrated deformation, test departure from the sign-eigen locus and the
+irreducible-generator condition separately: a non-eigen generator can
+still factor. This local probe makes no assumption that every remaining
+source specializes to this point. Stop or redirect if the exact incidence
+only recovers the covered family.
+A tangent-cone computation alone does not prove integrability or universal
+vanishing. Do not replace full cycle conditions by the freely adjustable
+low jets or start a general endpoint-flatness campaign.
 
-The full-Hilbert boundary alternative retains the actual source and its
-intrinsic invariant limit, whose cycle and moment agree. The
-[selected-block CI family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
-gives the same non-ACM pure hull in both opposite directions, including a
-nonstandard-parity Rao-head class in the singleton case. The next question
-is what constraints the actual equations and full degeneration impose on
-the marked multiplication and parity defect. The source-incidence probe
-instead addresses permitted source motion directly. Their comparative
-payoff remains unestablished. The provisional equal-degree affine fibers
-and unequal-degree complete families remain global comparisons. Conductor
-layers, nilpotent flags and the isotrivial block-scaling residue calculation
-remain parked resources; see the
-[limit guidance](../../../AGENTS.md#current-research-direction).
+The [selected-block family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
+settles acquisition of non-ACM pure hulls and nonstandard-parity Rao heads
+at both opposite intrinsic limits. Its full initial ideals and endpoint
+correction lengths are also computed: the same pure hull occurs with
+opposite pairs \((70,1064)\) and \((1096,38)\). The remaining source question
+concerns marked multiplication and the attachment maps, not existence of
+the defect or another unmarked Rao classification. Compare the selected
+incidence probe with a concrete constraint on these full intrinsic
+degenerations or on the exceptional-line attachments of the
+[common translation graph](../../arguments/torus/spectral_translation_projection_graph.md).
+An independent effective-divisor construction on the
+[spectral cusp model](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-1-periods-from-effective-divisor-classes)
+is a further geometric alternative; a depressed divisor with proportional
+actual multiplicities would suffice, but none is currently constructed.
+The incidence probe leads because it has a named source and a bounded
+question, not because a comparative payoff theorem is known. The
+provisional equal-degree affine fibers and unequal-degree complete
+families remain global comparisons. Conductor layers, nilpotent flags and
+the isotrivial block-scaling residue calculation remain parked resources;
+see the [limit guidance](../../../AGENTS.md#current-research-direction).
 
 ### Retained complementary source comparisons
 
@@ -795,16 +814,16 @@ Picard torsion supplies actual descent. A new restriction, verified survivor
 or exact source-denominator obstruction would be consequential. Restricting
 to the smooth root just because its torsion is easier would lose coverage.
 
-The [relative Koszul boundary class](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
-retains the original equation maps and their boundary framing. For the two
-finite-support complexes its pushed determinant is exactly the BM6 framed
-norm. A bounded follow-up would test what the actual maps force on the
-relative class on the resolved plane before pushforward, or equivalently on
-its boundary representative modulo classes extending from the surface.
-A constraint annihilating the additive determinant there would yield the
-required first-jet cancellation. Exact whole-translated incidence remains
-the concrete local probe. The two-sided source-limit comparison concerns
-marked multiplication in the full degeneration.
+The [relative Koszul comparison](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
+does not leave a new equation-map constraint in the supported relative
+class: it reduces to the finite plane-section class, and its pushed
+determinant is the BM6 framed norm. The exact conic-fiber pattern on one
+plane is also insufficient to force balance. Park this class-level route
+rather than treating its boundary representative as missing source data.
+The independent effective-divisor alternative must construct its required
+class from actual global equations; the marks alone cannot supply it.
+The selected exact-incidence probe and full-degeneration attachment
+comparison retain their separate geometric questions.
 
 Another independent alternative is the actual normal-cone/marked-Quot comparison on
 a named absorption control. The filtered flag supplies canonical maps;

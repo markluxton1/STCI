@@ -512,15 +512,24 @@ markings and an embedded CI limit retain different data and hypotheses.
 
 The [selected-block actual CI family](intrinsic_limits_linked_rao_defects.md)
 gives balanced sources with the same non-ACM pure hull in both intrinsic
-directions. The singleton block also gives a nonstandard-parity Rao-head
-class in both hulls. The intrinsic action preserves the whole cycle and its
-moment. The full-Hilbert follow-up is to determine what the original equations
-force on marked multiplication in the full degeneration, including its finite
-endpoint corrections. Exact translated-source incidence instead tests which
-local source directions integrate and how they restrict the residue quadratic.
-An endpoint transfer needs a named independently depressed divisor with the
-actual weighted multiplicities. These three tasks ask for different source
-data, and their comparative payoff remains undetermined.
+directions and a nonstandard-parity Rao head. The full initial ideals
+make the difference in the finite endpoint corrections explicit. Thus
+neither the Chow cycle, the source Hilbert function, nor the shared
+pure hull determines their distribution. The intrinsic action preserves
+the entire cycle and its moment. The unresolved comparison concerns
+the restrictions the original equations impose on marked multiplication
+in the full degeneration. The
+[minimal degree-product reduction](universal_first_moment_proof_boundary.md#minimal-degree-product-and-irreducible-generators)
+shows why these examples, with a reducible generator, do not test the
+narrower minimal-counterexample class.
+
+The [common projection graph](spectral_translation_projection_graph.md)
+puts the marked tangent directions and the exceptional line at the
+spectral origin in the same pencil. The binomial quartet shows directly
+that the spectral shear changes how branches are glued at one endpoint.
+The generic algebra, its commuting operators, and the numerical
+exceptional cycle leave the projected genus undetermined.
+
 The target remains \(R_{a,b}\subseteq V(M_1)\), without a converse or
 complete image classification. Distinct spectra and the first two collision
 excesses in the stated large-degree range are already covered. The known
@@ -528,7 +537,7 @@ symmetric-power base and degree-specific spectral images do not determine
 the remaining source incidence. The provisional equal-degree affine fibers
 and unequal-degree complete source curves supply no proper fixed-point or
 universal smoothing argument. The [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-owns the pending choice and its reassessment with the research lead.
+records the selected bounded incidence probe and the conditions for reassessing it.
 
 ### Synthesis coverage and stopping judgment
 
@@ -569,14 +578,32 @@ the lost multiplicity factor, and show why none of those older maps supplies
 the remaining whole-cycle constraint. A further full framework pass supplied
 no additional justified implication. Carrier/APic, arithmetic, residual and
 root-lift questions retain their distinct hypotheses and owners.
-The December 1 comparison adds the paired pure-hull controls and the
-[relative Koszul determinant](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes).
-The latter recovers the BM6 framed norm on the spectral base. Any additional
-constraint must use the relative class on the resolved plane before
-pushforward. The next-task comparison therefore concerns integrable directions
-in exact translated-source incidence, an independently depressed divisor with
-multiplicity control, and source constraints on marked multiplication in the
-full intrinsic degeneration. The examples and determinant comparison leave
-the relative merits of those tasks open. Exact whole-cycle incidence remains
-a concrete local probe. UM1 and unrestricted characteristic-zero STCI remain
-open.
+The [resolved conic-pencil comparison](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
+shows that its supported relative Koszul class is already equivalent to
+the known framed norm before pushforward. Even the exact weighted
+plane-section pattern of a sole translated support can have nonzero
+additive class in an actual plane CI. A comparison across planes needs
+compatibility from one fixed global pair. An independently effective
+divisor disjoint from a cuspidal boundary would supply a different
+geometric input if the source produced it.
+
+The December 1 review considered seven proof and comparison notes from
+six independent perspectives. Correctness reconstructed the full limit,
+cusp, graph and residue calculations and corrected the scope of the Newton
+face claim. Geometry identified the graph's marked tangent pencil and
+checked the endpoint ranks of the shifted binomial quartet. The
+generality review reconstructed the full initial ideal, the plane
+countercontrol and the factor splitting. Editorial review distinguished
+the elementary calculations from the liaison, duality and toric results
+that supply additional statements. Literature review checked the
+relative cycle class and critical-degree residue theorem against the
+primary sources. The research-picture review identified the completed
+boundary task and re-evaluated its relation to exact source incidence.
+The surviving scope and conclusions are recorded at the individual
+arguments.
+
+The [current research choice](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+is a bounded exact-incidence probe at a named repeated source. The
+graph attachments and full intrinsic degeneration supply different
+source data for comparison. UM1 and unrestricted characteristic-zero
+STCI remain open.

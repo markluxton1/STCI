@@ -1,6 +1,6 @@
 # Literature transfer: cuspidal periods, boundary classes, and global residues
 
-Cuspidal periods suggest two ways to retain first-order boundary data: restriction of actual ambient divisor classes and relative classes of the two equation maps. The toric residue calculation provides a separate test of how much the original equations contribute.
+Cuspidal periods identify a useful geometric mechanism: an independently supplied ambient divisor disjoint from the marked boundary has trivial restriction there. The relative Koszul construction on a resolved plane section, by contrast, retains exactly the existing first moment; the fiber geometry below proves this before pushforward. The toric residue calculation supplies a separate comparison with the original equations.
 
 ## The spectral cusp and its boundary class
 
@@ -43,33 +43,54 @@ Colombo–van Geemen–Looijenga, [*Del Pezzo Moduli via Root Systems*](https://
  \det(1,q_i,q_i^3)_{i=1}^3
   =\prod_{i<j}(q_j-q_i)(q_1+q_2+q_3).
 \]
-Collinearity is balance; six points on a conic are balanced, and more generally a length \(3d\) effective Cartier divisor on the smooth locus is in \(|O_E(d)|\) precisely when its moment vanishes, with the chosen flex origin. This follows from \(O_E(1)\simeq O_E(3O)\) and surjectivity of restriction of plane forms. Multiplicities use Cartier divisors rather than repeated evaluation columns.
+Collinearity is balance; six points on a conic are balanced, and more generally a length \(3d\) effective Cartier divisor on the smooth locus is in \(|O_E(d)|\) precisely when its moment vanishes, with the chosen flex origin. This extension follows directly from \(O_E(1)\simeq O_E(3O)\) and surjectivity of restriction of plane forms. Multiplicities use Cartier divisors rather than repeated evaluation columns. The paper's moduli theorem, Theorem 3.1, concerns marked Fano surfaces of degrees \(2,3,4,5\); it is not a theorem about arbitrary weighted spectral blowups.
 
 Sakai, [*Rational Surfaces Associated with Affine Root Systems and Geometry of the Painlevé Equations*](https://repository.kulib.kyoto-u.ac.jp/handle/2433/181435), gives a model for the mechanism: effective divisors disjoint from an anticanonical boundary restrict trivially. Blow up distinct smooth spectral marks on a plane cuspidal cubic, retaining their weights \(n_i\). For \(3\mid m\), with \(h,e_i\) the pullback line and exceptional classes and \(E'\) the strict transform,
 \[
  \beta=(m/3)h-\sum_i n_ie_i,\quad \beta\cdot E'=0,\quad
  r_{E'}(\beta)=-M_1.
 \]
-If an effective representative is disjoint from \(E'\), the restriction is trivial. If \(3\nmid m\), pad the divisor with copies of \(O\) (include the corresponding blowup and weight); coalescing marks must be treated with their total weights or compatible infinitely-near markings. The blowup alone does not supply effectiveness/disjointness. Indeed constructing a plane curve cutting the desired divisor from the marks alone is equivalent to balance. The noncircular transfer question is whether the actual two equations induce an ambient divisor of the required class, or an independent vanishing restriction. No such construction has been established.
+An independently constructed effective representative disjoint from \(E'\) would therefore force balance. If \(3\nmid m\), pad the divisor with copies of \(O\) (include the corresponding blowup and weight); coalescing marks must be treated with their total weights or compatible infinitely-near markings. Neither the blowup nor orthogonality to \(E'\) supplies that representative. Constructing a plane curve cutting the desired divisor from the spectral marks alone is equivalent to balance. The useful transfer question is whether the original two equations independently construct the required disjoint divisor, or another vanishing restriction. No such construction has been established.
 
 ## Transferable argument 2: relative Koszul classes
 
-Binda–Krishna, [*Zero Cycles with Modulus and Zero Cycles on Singular Varieties*](https://arxiv.org/abs/1512.04847), Binda–Saito, [*Relative Cycles with Moduli and Regulator Maps*](https://arxiv.org/abs/1412.0385), and the classical relative K-theory localization/fiber sequence suggest retaining the boundary trivialization of the Koszul complex rather than only its absolute class.
+Take a general plane avoiding the two endpoints and meeting the four base lines of the quadric pencil in four transverse base points with no three collinear. Resolve the restricted conic pencil by blowing up those points: \(p:X\to \mathbf P^1_T\), and set \(B_X=p^*(2\infty)\). The finite plane section \(W\) of the actual CI avoids the base points and \(B_X\). Its pullback Koszul resolution is exact on \(B_X\), giving a relative perfect-complex class in \(K_0(X,B_X)\). Choose a degree-matched reference \(W_0\) supported over \(0\) and avoiding the base points (e.g. a general degree-\(a\) plane form intersecting \(x^b\), with the general plane and form chosen accordingly). Both resolutions use the same line bundles. Thus their absolute classes agree.
 
-Take a general plane avoiding the two endpoints and meeting the four base lines of the quadric pencil in four distinct points. Resolve the restricted conic pencil by blowing up those points: \(p:X\to \mathbf P^1_T\), and set \(B_X=p^*(2\infty)\). The finite plane section \(W\) of the actual CI avoids the base points and \(B_X\). Its pullback Koszul resolution is exact on \(B_X\), giving a relative perfect-complex class in \(K_0(X,B_X)\). Choose a degree-matched reference \(W_0\) supported over \(0\) and avoiding the base points (e.g. a general degree-\(a\) plane form intersecting \(x^b\), with the general plane and form chosen accordingly). Both resolutions use the same line bundles. Thus their absolute classes agree.
+**Fiber reduction.** Proper pushforward induces an isomorphism
+\[
+ p_*:\mathrm{CH}_0(X\mid B_X)
+       \xrightarrow{\sim}\mathrm{CH}_0(\mathbf P^1\mid2\infty).
+\]
+Indeed any exceptional curve of the blowup is a section \(s\), with \(s^*B_X=2\infty\), so \(p_*s_*=1\). Every fiber off infinity is a smooth rational curve or a connected union of two rational curves meeting at one point. Within a smooth fiber, a rational function relates any point to the section point. In a reducible fiber, apply this argument on each component through their meeting point. These curves are disjoint from \(B_X\), so their principal-divisor relations satisfy the modulus condition. Therefore every point \(r\in X\setminus B_X\) is equivalent to \(s(p(r))\), giving \(s_*p_*=1\). The degree-zero part of this group is consequently \(\mathbb G_a(k)\), with coordinate \(\sum_j e_jp(r_j)\) for \(\sum_j e_j=0\), in the distinguished finite spectral chart.
 
-For these two Koszul complexes, the derived pushforwards are the torsion sheaves \(p_*\mathcal O_W\) and \(p_*\mathcal O_{W_0}\) in degree zero since the restrictions of \(p\) to the finite supports are finite. Both sheaves vanish on a neighborhood of \(2\infty\), giving the canonical frames there. The determinant of a torsion sheaf on a smooth curve has divisor given by its local lengths. A general plane cuts each translated quartic in degree four, with the cycle multiplicities retained, and the entire reference has length \(ab=4m\) over \(0\). With the determinant convention taking the difference in this order, the resulting framed divisor is
+Binda–Krishna, [*Zero Cycles with Modulus and Zero Cycles on Singular Varieties*](https://arxiv.org/html/1512.04847), §5.2, gives the proper modulus pushforwards used here; Theorem 13.4(1) identifies the zero-cycle subgroup by the exact sequence
+\[
+ 0\longrightarrow\mathrm{CH}_0(X\mid B_X)
+ \longrightarrow K_0(X,B_X)
+ \longrightarrow\operatorname{Pic}(X,B_X)\longrightarrow0.
+\]
+Its hypotheses hold: \(X\) is a smooth projective surface over an algebraically closed field and \(B_X\) is an effective Cartier divisor. Filtering each finite sheaf \(\mathcal O_W\) by residue fields, all supported away from \(B_X\), identifies its canonical supported Koszul class with its local-length zero-cycle class. Hence the difference for \(W,W_0\) already lies in the subgroup computed by the fiber reduction. It retains no further information about the equation maps within relative \(K_0\).
+
+A general plane cuts each translated quartic in degree four, retaining the cycle multiplicities, and the reference has length \(ab=4m\) over zero. Thus
 \[
  p_*[W]-p_*[W_0]=4(D_q-m[0]).
 \]
-Its rational function normalized to have value one at infinity is \(H(T,1)^4/T^{4m}\), with \(H(T,1)\) monic. Its expansion gives the frame through \(2\infty\). This is exactly the [BM6 framed norm](../arguments/torus/spectral_boundary_modulus.md#every-actual-pair-has-such-a-product-of-norms). The opposite determinant convention inverts the function.
-
-The relative exact sequence
+The relative class has additive coordinate \(4M_1\), so in characteristic zero its vanishing is equivalent to \(M_1=0\). Equivalently, the pushforward determinant has normalized rational function
 \[
- K_1(X)\longrightarrow K_1(B_X)\longrightarrow K_0(X,B_X)
- \longrightarrow K_0(X)
+ \frac{H(T,1)^4}{T^{4m}}=1-4M_1/T+O(T^{-2}),
 \]
-places the difference in the image of \(K_1(B_X)\). The open question is what the original equation maps force on this relative class on \(X\), before pushforward. Equivalently, seek a constraint on its boundary representative in \(K_1(B_X)/\operatorname{im}K_1(X)\) that forces the additive determinant component to vanish. Equality of the absolute classes supplies the boundary representative. The calculation on the spectral base already identifies its determinant with the known first-jet invariant.
+with \(H(T,1)\) monic. This is the [BM6 framed norm](../arguments/torus/spectral_boundary_modulus.md#every-actual-pair-has-such-a-product-of-norms). The opposite determinant convention inverts the function. The full relative \(K\)-group need not be exhausted by this additive subgroup; the supported Koszul difference considered here is.
+
+**Exact weighted plane control.** Fix one translated quartic \(C\) with spectral mark \(q\ne0\). For a general plane \(H\), its section consists of four distinct points on the smooth conic \(H\cap V(xy-qzw)\). No three are collinear. Two different pairings of the four points give products of secant lines \(Q,R\), whose intersection is exactly those four points, transversely. Therefore the plane CI
+\[
+ W=V(Q^2,R^2),\qquad \deg Q^2=\deg R^2=4,
+ \qquad [W]=4[H\cap C]
+\]
+has local length four at each point and exactly the weighted section cycle of a hypothetical type-\((4,4)\) CI with sole cycle \(4[C]\). It avoids the pencil base points and \(B_X\). Compared with a type-\((4,4)\) reference over zero, its pushforward is \(16([q]-[0])\), with normalized function
+\[
+ (T-q)^{16}/T^{16}=1-16q/T+O(T^{-2}).
+\]
+Thus even this exact weighted plane section, its two equations, equal absolute Koszul class and canonical doubled-boundary frame coexist with a nonzero relative class. This construction is a plane CI; it does not supply global equations for \(4[C]\) in \(\mathbf P^3\). Any further vanishing argument must use a constraint from that original global source. There is no additional unknown cycle class on this resolved plane section to recover by further relative-\(K_0\) calculations.
 
 ## Transferable argument 3: toric global residues
 
@@ -80,5 +101,5 @@ See [the Newton-defect and residue argument](../arguments/torus/toric_residue_ne
 - Rosenlicht (1954), *Generalized Jacobian Varieties*, and Serre, *Algebraic Groups and Class Fields*, Ch. V: the cusp and doubled modulus are established constructions.
 - Bloch–Esnault, [*An Additive Version of Higher Chow Groups*](https://arxiv.org/abs/math/0112101); Kahn–Saito–Yamazaki, [*Reciprocity sheaves I*](https://webusers.imj-prg.fr/~bruno.kahn/preprints/rec-7.1.pdf): additive cycles and modulus reciprocity; compare BM3 for an already precise sufficient norm condition.
 - Colombo–van Geemen–Looijenga and Sakai: the significant transferable mechanism is an independently effective/disjoint ambient divisor, not another expression of the moment.
-- Relative K-theory: retain the actual Koszul maps and investigate their boundary torsion; this is not a deduction from absolute K-theory.
+- Relative Koszul classes on this conic-pencil surface reduce to the marked spectral divisor by the rational fibers. The weighted plane control shows why a new source constraint must use the original global presentation.
 - Toric residues: compare the actual boundary dualizing algebras rather than treating Newton counts as a trace constraint. Pure Newton-polytope route should be parked after the bounded test.

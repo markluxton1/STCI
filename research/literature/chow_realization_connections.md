@@ -275,7 +275,12 @@ Related later work: [Gallardo–González-Anaya–Gonzalez, Polymatroids and mod
 
 ## Sparse elimination and fixed-degree spectral images
 
-The [Newton-defect calculation](../arguments/torus/toric_residue_newton_defect.md) makes presentation dependence explicit. The [cuspidal period comparison](cuspidal_periods_relative_classes.md) records the independent ambient restriction and relative boundary-class questions.
+The [Newton-defect calculation](../arguments/torus/toric_residue_newton_defect.md)
+makes presentation dependence explicit. The
+[cuspidal period comparison](cuspidal_periods_relative_classes.md)
+identifies an independently supplied divisor disjoint from the cusp as
+a possible geometric input. On the resolved conic pencil, the supported
+relative Koszul class already reduces to the marked additive moment.
 
 [D’Andrea–Jeronimo, Rational formulas for traces in zero-dimensional
 algebras](https://arxiv.org/abs/math/0503721), §2, obtains multiplication

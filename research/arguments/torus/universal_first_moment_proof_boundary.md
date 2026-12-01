@@ -368,15 +368,33 @@ without changing the CI ideal. The converse fails for the
 possible source approach but proves neither regime's moment
 vanishing. The normal-replacement mechanism and its stated generic-embedding-dimension boundary were independently reconstructed on November 23, 2026 at the linked carrier proof owner; neither regime's unrestricted moment vanishing is proved.
 
-If a sole-support STCI exists, choose one of **minimal degree
-product**. The [factor-descent argument in the same source](https://github.com/markluxton1/STCI/blob/e5f97d3b23c7023e6940b752d7fa4112e5706f78/research/arguments/carriers/normal_carrier_divisor_geometry.md#equal-degree-pencils-below-degree-ten-the-sextic-proof-extends-to-octics)
-makes every nonzero member of its actual generator systems integral:
-a positive-degree factor together with the other generator gives a
-smaller sole-support pair. Therefore proving the trace vanishing for
-minimal degree-product sole-support pairs would already settle STCI;
-UM1 for all Chow-matched arrangements is a stronger, potentially
-more geometrically accessible, statement. Do not transfer
-normal replacement to the entirely-thick alternative.
+### Minimal degree product and irreducible generators
+
+Cartier intersection splits a full translated cycle when a generator
+factors. If \(F=F_1F_2\) with both factors of positive degree, properness
+of \((F,G)\) makes each \((F_i,G)\) proper. On \(V(G)\), cutting by the
+product adds the two effective intersection cycles, with their generic
+lengths. For example at a generic support point, multiplication by
+\(F_2\) embeds the quotient by \(F_1\) into the quotient by \(F_1F_2\),
+with cokernel the quotient by \(F_2\). Any component of either subcycle
+therefore already occurs in the original translated cycle. In the finite
+spectral chart \(M_1\) adds under this splitting, with each component
+weighted by its own subcycle length.
+
+A counterexample to UM1 of minimal degree product would consequently
+have irreducible generators in every homogeneous regular sequence
+generating its ideal. Every such sequence has the same degree product,
+the degree of the curve. Thus a reducible member that can serve as a
+generator would give a smaller counterexample. In particular, the
+[selected-block limit family](intrinsic_limits_linked_rao_defects.md) shows
+what can happen for actual sources in general, while its generator
+\(G^2\) places it outside this minimal-counterexample class. The reduction applies to generators of the actual source ideal.
+
+The same splitting preserves sole support and recovers the
+[previous minimal sole-support reduction](https://github.com/markluxton1/STCI/blob/e5f97d3b23c7023e6940b752d7fa4112e5706f78/research/arguments/carriers/normal_carrier_divisor_geometry.md#equal-degree-pencils-below-degree-ten-the-sextic-proof-extends-to-octics).
+Moment vanishing for minimal degree-product sole-support pairs already
+suffices for STCI. The normal-carrier replacement above still requires
+its generic embedding-dimension hypothesis.
 
 ## Grassmannian reformulation (provisional)
 

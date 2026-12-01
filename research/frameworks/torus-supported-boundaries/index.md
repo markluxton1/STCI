@@ -554,10 +554,14 @@ The cohomology exclusion is characteristic free. For diagonal models with
 \(n\ge a+b-2\), their complete splitting profile passes every such
 inequality, so testing further twists gives no additional exclusion.
 
-The known exceptional quartic limits have ACM pure hulls, and the
-\((16,16)\) equation-layer control has a CI pure hull, despite their
-nonzero endpoint corrections. A bounded alternative is to construct or
-exclude an actual full-translated-cycle CI boundary with \(D\ne0\),
-including moment-zero cases where parity contributions might cancel.
-This asks about the section hull's attainability; noninvariance of an
-actual CI and nonzero \(T\) are already realized phenomena.
+The [selected-block actual CI family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
+settles the contrasting case: both opposite intrinsic limits have the
+same non-ACM pure hull with a nonstandard-parity Rao head. The full initial
+ideals are computed, with endpoint correction lengths \((70,1064)\) and
+\((1096,38)\), respectively. Thus the pure hull can agree while its full
+endpoint corrections differ. These sources retain a sign-eigen generator
+and have zero moment. The remaining question concerns what the original
+equations force on marked multiplication and the full attachment maps.
+The [selected exact-incidence probe](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+tests integrable departures from that covered source locus; existence of
+the section defect is no longer an open task.
