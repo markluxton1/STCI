@@ -6,8 +6,10 @@ cycle \(\Longrightarrow h_1=0\). The comparisons below join the configuration,
 Hilbert, residue, linkage, endpoint-module and boundary-modulus formulations.
 They supply more precise maps and a smaller common question. The subsequent
 marked-pairing investigation also proves new sufficient vanishing criteria
-and the quartic three-support theorem below. The linked proof owners record
-their independent reconstruction scopes.
+and the quartic three-support theorem below. The [geometric synthesis](geometry_of_translated_intersections.md)
+explains what the projections, carrier sections and endpoint cuts
+retain. This account develops their actual source maps. The linked
+proof owners record the independent reconstruction scopes.
 
 ## The configuration and source must move together
 

@@ -538,7 +538,7 @@ The [BF triple and actual-pair attachment TR1--TR4](../../arguments/residuals/la
 
 ## Current choice and reassessment
 
-The sole current research objective is the universal first-moment conjecture, \(M_1=0\) for the entire translated-cycle locus of actual proper homogeneous pairs in characteristic zero. The leading geometric question is the birational geometry of the moduli and their forgetful maps. The choice is research-lead guidance, not a claim of a comparative payoff theorem. The prior task comparisons below are retained as mathematical resources; they do not authorize independent work on other lanes.
+The sole current research objective is the universal first-moment conjecture, \(M_1=0\) for the entire translated-cycle locus of actual proper homogeneous pairs in characteristic zero. Within the birational geometry of the moduli and their forgetful maps, the leading question is what the actual equation families force on their weighted Chow images. The prior task comparisons below are retained as mathematical resources; they do not authorize independent work on other lanes.
 
 **Logical target.** In the [proof-boundary notation](../../arguments/torus/universal_first_moment_proof_boundary.md#target-and-proved-coverage), prove \(R_{a,b}\subseteq V(M_1)\) for every degree pair; no converse or equality is sought. For the fixed \(C\), a hypothetical sole-supported CI has cycle \(m[C]\) and \(M_1=m\ne0\), giving the intended contradiction. A balanced cycle without a CI realization, further necessary equations on the image, or failure of a proposed smoothing does not refute UM1. Complete image descriptions, sufficient realization criteria and universal smoothing are auxiliary questions, not missing parts of this proof obligation. Bound any such exploration by the understanding it could supply.
 
@@ -561,34 +561,32 @@ The whole-cycle condition excludes all residual curve components.
 These constraints act together in \(\mathcal T_{a,b}\), whereas
 fiberwise duality or a fixed-cycle degeneration can forget that coupling.
 
-Use the existing [actual \((8,8)\) family](../../arguments/torus/actual_ci_chow_deformation_geometry.md#identical-chow-cycles-with-different-actual-source-differentials)
-\(I_\tau=(P^2+\tau H Q,Q^2)\) as an initial probe, not as an assumed
-normal form for arbitrary sources. Its full Chow differential changes
-between \(\tau=0\) and \(\tau\ne0\), but the known distinguishing
-direction leaves \(\mathcal T_{8,8}\). The family can test a proposed
-source relation when it distinguishes how \(h_1\) could vary in the
-exact incidence from the variation allowed by unrestricted CI tangents.
-The first moment is already critical to first order at these sources.
-Any local conclusion needs integrable directions, and vanishing of a
-leading term leaves higher orders and other components open.
+The [geometric synthesis](../../arguments/torus/geometry_of_translated_intersections.md)
+identifies what an actual source would have to provide. The effective
+Cartier criterion on the intermediate surface and the separator on
+the two endpoint planes give concrete forms of the same conclusion.
+In the known carrier cases, the mate supplies a regular section
+before its boundary coefficient is read. In the successful sign
+link, the two plane cuts on an auxiliary residual coincide as
+divisors, and their ratio identifies the marked classes. Look for
+an analogous geometric relation imposed across slices by one actual
+pair. The fixed-carrier Cartier/Hodge criteria handle a specified
+carrier's mate problem and provide exact input where their
+hypotheses hold.
 
-Use this contrast to learn which embedded information survives the
-passage from the actual equations to the exact translated incidence.
-A fixed-spectrum comparison can distinguish source structures while the
-moment stays fixed. Follow any geometric distinction the comparison
-reveals, including one that bears first on a different construction.
-Reassess when the comparison has explained the observed behavior or
-when further cases repeat the same mechanism. The possible effect on
-the first moment is a question to return to after that comparison.
-
-The [fixed-carrier Cartier/Hodge criteria](../../arguments/carriers/fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices)
-remain substantive global resources. A relative conductor-character
-proposal needs a specified varying-carrier stratum and a new comparison
-before reopening the parked route. Specialization of the actual Sylvester
-module is a worthwhile auxiliary map question, but by itself remains
-within a fixed cycle. Compare bounded probes by the specific source data
-they retain and what their outcome would tell us about the realization
-image.
+The [actual source differential](../../arguments/torus/actual_ci_chow_deformation_geometry.md)
+shows that two embedded sources over the same paired Chow point
+have different Chow differentials in the ambient CI space. Its
+distinguishing direction exits the exact translated incidence. Use
+that result to test whether a proposed map forgets essential source
+data. An investigation of the realization image
+itself should explain how the marked scheme restricts the
+integrable directions on generically repeated components, or
+how an actual specialization transfers a vanishing condition to
+the component. A computation within a fixed cycle already has the
+coefficient fixed, and another computation of unrestricted
+tangents adds evidence only if it distinguishes a constraint on
+the exact translated incidence.
 
 **Preceding boundary investigation (November 30).** Following the research lead's
 correction, this investigation pursued **deformation to invariant ideals**, without requiring
@@ -822,23 +820,25 @@ improves jet determination in the intrinsic eigenframe. General
 cuts still lack a source relation that forces the common residue
 to vanish.
 
-For a bounded actual-source test, compare the [actual graph order](../../arguments/torus/marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
-with the [full attachments on used quadrics](../../arguments/torus/quadric_higher_order_attachment.md#the-all-order-attachment-relation).
-Start with the unequal \((2,1,1)\) control, where the reduced
-quotient and nilpotent kernel have opposite nonzero trace terms.
-The power-family comparison gives trace-invisible directions when
-the weights are uniform. The [strict graph gap](../../arguments/torus/strict_cusp_graph_gap.md)
-can stay constant when the trace changes, and ordinary
-normalization pullback can cancel the jet with torsion. Match the
-marked multiplication and canonical-ideal injections before
-tracing, and test any map against [the arbitrary-position
-attachment control](../../arguments/torus/quadric_attachment_positions.md#the-ambient-source-imposes-the-positional-relation).
-The [intermediate carrier](../../arguments/torus/quadric_residual_cartier_geometry.md#retaining-both-actual-equations-in-the-comparison)
-extends the Cartier formulation across all multiplicities.
-Its actual-source-to-Cartier step is still open.
-The payoff of this bounded comparison relative to the explicit
-[two-support quartics](../../arguments/torus/two_support_quartic_source_reduction.md)
-and the crossed-carrier comparison remains provisional.
+The structural comparison is between the
+[actual graph order](../../arguments/torus/marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
+and the
+[full attachments on used quadrics](../../arguments/torus/quadric_higher_order_attachment.md#the-all-order-attachment-relation).
+Look for a map of the marked objects from the same equations before
+taking their traces. A useful map must explain how the global
+ambient sections constrain their simultaneous restrictions as
+the quadric and its marked factors move. Local attachment schemes
+can have those types at arbitrary positions on a relative pencil.
+Ordinary normalization pullback can cancel the first jet with
+torsion, and a strict graph gap of constant length can carry a
+varying trace. These give concrete ways to check what a proposed
+map retains. The [unequal collision](../../arguments/torus/marked_cusp_trace_modules.md#fixed-chow-fiber-powered-equations-and-nonfree-summands)
+is useful when testing a map that ought to retain the terms lost
+by reduction. The comparison has substance when it determines
+an ambient relation or explains why the relevant extension map
+fails. Recovery of the known determinant or of an attachment
+length settles neither question.
+[Arbitrary positions with fixed local attachment types](../../arguments/torus/quadric_attachment_positions.md#the-ambient-source-imposes-the-positional-relation)
 
 The [exact crossed-parity incidence](../../arguments/torus/sign_source_controls.md#exact-translated-cycle-incidence-in-the-parity-family)
 gives a complementary source check. At nonzero moment, each curve

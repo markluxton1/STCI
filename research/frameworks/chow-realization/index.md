@@ -27,6 +27,12 @@ The homogeneous spectral coefficient \(h_1=[A^{m-1}B]\mathcal H_\sigma\) defines
 
 In characteristic zero the [product Chow image is the symmetric power of the single-orbit Chow surface](../../arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power), including repeated and boundary factors. This supplies the cycle base for comparing forgetful maps with the actual CI source. The [general geometric program](../../investigations/proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) connects the moduli spaces, forgetful maps and realization locus; choose examples when they illuminate these questions, reveal new phenomena or test constructions, rather than treating a particular collision as the research agenda.
 
+The [geometric synthesis](../../arguments/torus/geometry_of_translated_intersections.md)
+distinguishes the extension of the ambient coordinate algebra from the
+extension of the marked section on the cusp or the endpoint planes.
+The known vanishing proofs explain why that section extends under their
+respective carrier, symmetry or linkage hypotheses.
+
 ### Actual invariant limits and Hilbert boundaries
 
 The [research queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)

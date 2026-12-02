@@ -1,187 +1,25 @@
 # Universal first moment across the research frameworks and literature
 
-**Scope.** Cross-framework synthesis of the reviewed source/residue results
-and their integration with the current homogeneous Chow-geometric direction. The [inherited Result crosswalk](universal_first_moment_result_crosswalk.md)
-is a historical inventory, not the present proof boundary. Frameworks and
-catalogs located the mathematics; comparisons below follow the actual proof
-owners. This is neither a line-by-line audit of every historical proof nor
-an exhaustive originality assessment. New deductions have their independent
-reconstruction scopes at their owners.
-The [Chow realization framework](../../frameworks/chow-realization/index.md)
-routes to the exact realization conditions and first-moment results.
-The [connected source/Chow synthesis](chow_source_compatibility_synthesis.md)
-reconciles these formulations through their actual maps: weighted Hamiltonian
-geometry, homogeneous Hilbert extension, filtered linkage classes, and the
-same multiplicity-bearing determinant. Use it to read the mechanisms below
-as interacting descriptions of one source, rather than independent programs.
+The [geometry of actual translated-curve intersections](geometry_of_translated_intersections.md)
+explains how the carrier proofs and the endpoint proofs get a section
+from the two equations, why projection loses information when the
+curves meet, and where a general extension argument still falls short.
+The comparisons below trace those conclusions through the frameworks
+and their proof owners. The [historical Result crosswalk](universal_first_moment_result_crosswalk.md)
+locates earlier statements.
 
-For an actual proper homogeneous pair with entire cycle
-\[
- [V(F_a,G_b)]=\sum_i n_i[C_{[w_i:u_i:v_i]}],\qquad ab=4\sum_i n_i,
-\]
-use the homogeneous Chow form \([\prod_i R_{C_i}^{n_i}]\) as cycle
-coordinates. The residual paired presentation is
-\(\prod_i(w_iX+u_iY+v_iW)^{n_i}\); its spectral projection is
-\(\mathcal H_\sigma(A,B)=\prod_i(v_iA-u_iB)^{n_i}\).
-UM1 asks whether \(h_1=[A^{m-1}B]\mathcal H_\sigma=0\) in
-characteristic zero, equivalently \(M_1=-h_1/h_0=\sum_i n_i u_i/v_i=0\)
-on the translated interior. The affine residue comparisons below use this
-established interior chart.
-UM1 would exclude sole support, where \(M_1\) is the multiplicity
-times the nonzero spectral mark.
+For a proper homogeneous pair with entire translated cycle, UM1 asks
+that \(h_1=[A^{m-1}B]\prod_i(v_iA-u_iB)^{n_i}=0\) in characteristic
+zero. In the interior this is \(M_1=\sum_i n_i u_i/v_i=0\).
+For a hypothetical sole-supported pair this sum would be nonzero.
+[Exact proof boundary](universal_first_moment_proof_boundary.md#target-and-proved-coverage)
 
-The [proved coverage](universal_first_moment_proof_boundary.md#target-and-proved-coverage)
-includes reduced cycles, sign-eigen generators, and substantial
-simple/double and low-collision ranges. The common gap is how the same
-two global equations constrain the weighted Chow image on the remaining
-incidence components. The cusp expresses this as a marked descent
-condition. The [parity-family comparison](sign_source_controls.md#exact-translated-cycle-incidence-in-the-parity-family)
-shows that some natural deformations are too restrictive to test the
-general question: when the cycle has no nonempty balanced subcycle,
-the reduced translated incidence in the parity slice is finite.
+## I. What the geometric arguments explain
 
-A major changed interface concerns **homogeneous generation and its actual
-presentations**. This does not replace exact fixed-carrier existence criteria
-by a new universal generation problem: on the accepted Hodge/APic locus,
-descent and source lifting are already discharged by that theorem. The same generic cycle can have a free section hull while
-the retained ambient coordinates fail to generate that hull. Several
-constructions now give exact presentations of this failure. Their defect
-modules are not interchangeable, and merely exhibiting a nonzero defect
-is generally insufficient.
-
-## I. Three candidate mechanisms and their missing inputs
-
-### 1. Source trace and Chow norm
-
-Every center-avoiding homogeneous CI gives a finite flat algebra
-\(E=k[z,w,x,y]/(F,G)\) over \(B=k[z,w]\). Its graded module is fixed
-by the degrees; its multiplication is not. On the entire translated-cycle
-locus,
-\[
- \operatorname{Tr}(xy)=4M_1zw,
- \qquad \operatorname{Tr}(dX\wedge dY)=2M_1\,dz\wedge dw.
-\]
-Outside that locus the two coefficients are different invariants. The
-[integral first-jet identity](../arithmetic/integral_first_jet_lifting.md)
-expresses the second as \(\operatorname{Res}_{f_0,g_0}(ps-qr)\) for
-**every** center-avoiding pair, and puts it in the product of the two
-first-normal-jet coefficient ideals. Its actual-trait consequence excludes
-unramified lifts of the specified non-eigen \((16,p)\) sources. It does
-not give an all-degree support detector: the
-[fixed-depth controls](../../results/fixed_depth_determinant_incidence.md)
-retain their actual residual examples.
-
-The [sign theorem](chow_acm_parity_vanishing.md) is a generation obstruction:
-standard central generation fixes generator parity and kills the matrix
-differential. It covers invariant ACM schemes without CI or Gorenstein
-hypotheses. The [one-sign-eigen-carrier norm](sign_symmetry_and_actual_sources.md)
-further forces vanishing for a pair with only one sign-eigen generator,
-including entirely thick carriers. Equal-degree nonzero-moment sources
-must project injectively to both parity spaces of the reduced support;
-[residual speciality at most one](chow_moment_residual_speciality.md)
-therefore already forces vanishing in equal degrees.
-
-There is a direct actual-source presentation, without first degenerating.
-Put \(J' =\tau J\), \(U=J\cap J'\), \(K=J+J'\),
-\(A=S/J\), \(A'=S/J'\), \(Q=S/K\), and \(T=H^0_{\rm irr}(Q)\).
-Then
-\[
- S/U=A\times_Q A',\quad
- (S/U)^{**}_B=A\times_{Q/T}A',\quad
- D_U\simeq(K^{\rm sat}/K)\otimes\mathrm{sgn}.
-\]
-The [source-defect theorem](../../results/sign_symmetrized_source_defect.md)
-retains the actual algebra inclusions and the character twist. Sole support
-forces this saturation torsion to be nonzero, but that fact may be cheap:
-if \(K^{\rm sat}=I_C\), its low-degree equations already supply torsion.
-The useful question concerns the full presentation and multiplication,
-not just existence, length, or an abstract Rao module.
-The [filtered linkage comparison](sign_symmetry_and_actual_sources.md#linkage-and-the-filtered-parity-generated-inclusion)
-now identifies the map to the first-jet detector: the parity-generated
-submodule lies in \(I_Y/J\), whose graded pieces are residual cohomology
-duals; its first filtered image contains the two marked classes paired by
-the residue. Saturation of that same inclusion gives the union defect.
-This is a fixed-source comparison, not an arbitrary collision base-change
-theorem or an identification of the different modules.
-
-Actual sign-breaking repeated CIs also exist: for an exceptional even
-quartic pair and a nonzero odd quartic \(H\),
-\((F^2+HG,G^2)\) has four times its cycle and is not sign invariant.
-Thus breaking symmetry is not itself a new realization frontier.
-A [homogeneous cyclic Hilbert lift](chow_hilbert_symplectic_form.md)
-with central binary CI already gives the global prescribed-degree pair;
-there is no further generator gate once those hypotheses hold.
-
-### 2. Supported divisor cycles and class-group relations: a distinct route
-
-The distinction concerns mathematical objects, not an independent research
-program. Their norm and modulus comparison below joins them to the source
-residue; the [spectral module determinant](opposite_endpoint_moment_compatibility.md)
-also retains actual collision weights without cyclicity.
-
-On a specified generically regular carrier, actual downstairs almost-Cartier
-relations and the normalized Hodge kernel give an exact mate monoid.
-Normalization indices or numerical equality alone do not replace that test.
-The full conductor criterion also retains all inverse branches in the
-entirely thick setting. These remain independent all-degree mechanisms.
-
-The [marked-boundary calculation](spectral_boundary_modulus.md) identifies
-\(M_1\) with the class in \(J(\mathbf P^1,2\infty)\), but ordinary
-rational equivalence forgets its first jet. An actual pair already supplies
-an ordinary norm relation **universally**. Replace one generator to avoid
-the four pencil-base lines, factor it, and take normalized general
-hyperplane curves on its integral factors. On each curve the mate is an
-actual downstairs section, so normalization preserves its Cartier cycle;
-no surface-normality or generic-order-one hypothesis is needed. The
-product of the normalized norms is
-\[
- \prod_j\operatorname{Nm}(g_j)^{e_j}
- =H_\sigma(T)^4/T^{ab}.
-\]
-The aggregate boundary trace is \(-4M_1=-2\Theta(F,G)\), where
-\(\Theta=\operatorname{Res}_{f_0,g_0}(ps-qr)\). Evaluating the norm
-jet again therefore gives the same detector, not independent evidence.
-The missing assertion is a geometric condition forcing its cancellation.
-Conductor descent remains essential when constructing a mate from
-upstairs data; it is not a missing correction to the norm of a section
-already defined downstairs. Pointwise modulus congruence remains a stronger
-sufficient condition.
-
-The [classified cuspidal carrier](fixed_carrier_chow_arrangements.md)
-shows what a full gluing group can retain beyond \(M_1\):
-\[
- (1+zk[z]/z^6)/\{1+b_3z^3+b_4z^4\}.
-\]
-Its first additive quotient is the moment; its deeper classes explain the
-exact characteristic-dependent powers. This is a carrier-specific group
-with actual polarized descent, not a universal replacement for source
-conditions. Other cubic controls retain polarization-frame obstructions.
-
-### 3. Normal structures, multiplication and global realization
-
-For a full intrinsic limit \(L\), keep both its projective embedded
-correction \(T_{\rm end}\) and its pure hull's vertex section defect
-\(D\). Contact tests the former; sign parity and multiplication in the
-free section hull test the latter. The
-[full cohomology profile](boundary_section_cohomology.md) constrains the
-pure hull independently of either scalar length. It excludes diagonal
-\(9C\) and \(10C\) as endpoint hulls in types \((6,6)\), \((5,8)\),
-even with their required endpoint corrections.
-
-The [actual-family specialization sequences](../normal-geometry/source_specialization_and_linkage.md)
-already compare full-limit Rao classes with \(D\), and identify the
-once-linked special-colon error as an Ext parameter-torsion module.
-Thus there are concrete maps to analyze. Their existence does not imply
-that a required parity class vanishes; weighted-parameter character
-shifts and embedded corrections remain part of the maps.
-
-Formal-normal comparison \(\Delta\), residual attachment \(Q_1\),
-vertex Rao \(D\), and root/conductor gluing record different failures.
-Actual controls separate their vanishing directions. On the
-[normal-flat generic-initial-CI locus](../../results/normal_flat_comparison_specialization.md),
-the formerly open punctual \(\Delta\) subcase closes; outside normal
-flatness its question remains. Attachment duality describes actual
-residual support, and does not force universal positive attachment.
+The [geometric synthesis](geometry_of_translated_intersections.md)
+owns the explanation of the actual-source mechanisms. The comparisons
+below retain the different proof scopes, in particular for fixed
+carriers, full limits, and the residuals of actual pairs.
 
 ## II. Framework-by-Framework assessment
 
@@ -518,7 +356,8 @@ active Chow-geometric question, include:
 
 - Test a surviving endpoint algebra by its full two-lattice interpolation,
   section splitting, actual multiplication, contact correction and fixed-involution movement,
-  rather than only its total index. The diagonal examples above are closed.
+  rather than only its total index. The diagonal length-nine and length-ten
+  examples are closed by the [full endpoint cohomology profile](boundary_section_cohomology.md).
 - On a named source family, seek a geometric cancellation condition for the
   existing norm jet. Its equality with the source residue is already known
   for all actual translated-cycle pairs. Computing that same scalar again
@@ -930,10 +769,19 @@ The subsequent pass through those relationships changed neither
 coverage nor the choice of question. Earlier proof and exact-replay
 evidence remains scoped to its owners.
 
-The December 2 deep dive used the six review perspectives to compare
-both new bounds with the actual source incidence. The one-plane
-Koszul class, fixed-cycle Chow differential and cusp attachment
-divisor provide no extension to arbitrary source directions. The
-Cartier limit argument uses the line bundle supplied by the invariant
-mate. These comparisons narrow the available probes while leaving
-the general same-equation implication as the leading question.
+The [geometric synthesis](geometry_of_translated_intersections.md)
+reconsiders the proof mechanisms through the sections they actually
+construct. The Cartier proof supplies a regular mate in a fixed
+linear system. The critical sign-link proves dependence of the
+marked variations through the common plane-cut divisor of an actual
+residual. Ordinary norm identities, Hilbert--Chow recovery and
+duality with allowed logarithmic poles were compared against these
+two forms of extension. They retain the target coefficient but
+supply no analogue of the needed section for arbitrary sources.
+The local attachment control identifies the source information that
+a further map must use. Each individual restriction can have the
+same geometry at arbitrary positions when the sections are allowed
+to vary in the relative pencil. The current question is what changes
+when both restrictions come from the same global equations.
+The first-moment proof coverage is as above. The detailed statements
+and their checks stay with the proof owners.

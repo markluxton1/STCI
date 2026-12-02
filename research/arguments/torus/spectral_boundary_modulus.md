@@ -242,7 +242,7 @@ claim for generalized Jacobians or reciprocity is made.
 
 This interpretation supplies a concrete additive target retaining the
 marked boundary, improving the formulation of the
-[open divisor-functional route](universal_first_moment_corpus_review.md#2-supported-divisor-cycles-and-class-group-relations-a-distinct-route).
+[open divisor-functional route](geometry_of_translated_intersections.md#2-the-mate-section-on-its-carrier-and-under-projection).
 The ordinary norm relation exists for every actual translated-support
 pair by Section 2; its aggregate first-jet cancellation remains unproved.
 Thus the marked

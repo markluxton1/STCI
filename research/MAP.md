@@ -4,7 +4,7 @@
 
 For the fixed rational quartic \(C_0\subset\mathbf P^3\) in characteristic zero, the unrestricted question concerns **actual homogeneous pairs** \(F\in I_{C_0}(a)\), \(G\in I_{C_0}(b)\) forming a proper intersection. Its effective cycle is \([V(F,G)]=m_{C_0}[C_0]+R\), where \(ab=4m_{C_0}+\deg R\). Thus maximal generic multiplicity \(m_{C_0}=ab/4\) is equivalent to sole support. This is classical degree exhaustion and a reformulation of STCI, **not** a new obstruction or a reason to assume a degree-independent bound exists.
 
-The active research focus is **UM1 through the birational geometry of Chow-coordinate moduli and forgetful maps**. The [Chow realization framework](frameworks/chow-realization/index.md#current-research-direction) describes the coordinate convention and mathematical starting points. The other frameworks below remain available for connections; they are not parallel active objectives. Seek structural understanding, not a prescribed obstruction mechanism.
+The active research focus is **UM1 through the birational geometry of Chow-coordinate moduli and forgetful maps**. The [Chow realization framework](frameworks/chow-realization/index.md#current-research-direction) describes the coordinate convention and mathematical starting points. The [geometric synthesis](arguments/torus/geometry_of_translated_intersections.md) explains how actual mate sections, projection and endpoint gluing bear on this question. The other frameworks below supply complementary geometric constructions and proof tools.
 
 Use the [research index](INDEX.md) for exact proof routes and the
 [active front door](investigations/proof-audit/open-items.md) for current work.
