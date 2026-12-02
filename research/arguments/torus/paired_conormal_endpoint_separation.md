@@ -174,3 +174,43 @@ suffices on this locus.
 Independent reviewers reconstructed the balanced frames, the
 monomial maps and their finite cokernels, and the reduced-remainder
 step. The proof includes all generic Artin types.
+
+## Five reduced residual branches in type (6,8)
+
+Suppose an actual \((6,8)\) CI has an entire simple/double cycle
+with seven distinct translated supports. Its original linked
+residual \(R\) to the whole reduced support is the reduced union
+of the five doubled curves. Indeed its generic lengths are
+\(n_i-1\) and the residual is pure. This is the degree-twenty
+residual of the original pair. When the sign-conjugate auxiliary
+pair is coprime, its degree-eight residual is a separate scheme.
+
+Assume that no four of the five doubled affine marks are collinear
+at either endpoint. At a given end and for a given target, partition
+the other four points by their joining lines through the target.
+Each part has size at most two. The possibilities \((2,2)\),
+\((2,1,1)\), and \((1,1,1,1)\) admit two disjoint pairs across
+different parts. Their two joining lines miss the target. The
+product of the line equations lifts by the weighted separator
+construction above with order eight on the target and vanishes on
+the other four reduced curves. With \(U_i=u_i/w_i\) and
+\(V_i=v_i/w_i\), this argument applies separately to
+\((U_i,V_i)\) and \((V_i^2/U_i^3,V_i^3/U_i^4)\).
+
+On each target the two local separators put
+\(\mathcal O_{\mathbf P^1}(-8p_0-8p_\infty)\) in the image of
+\(\mathcal O_R\) inside its normalization, supported only on that
+target. The direct sum over all five targets has finite cokernel.
+Twisting by \(\mathcal O_R(4)\) gives degree zero on each summand,
+since each quartic has degree four. Thus
+\[
+                  H^1(\mathcal O_R(4))=0,
+\]
+and the [original linkage criterion](chow_moment_residual_speciality.md#1-a-low-degree-symmetry-criterion-from-linkage)
+forces \(M_1=0\). Any remaining nonzero-moment source of this profile
+must have four collinear doubled marks at some endpoint. Realization
+of those remaining configurations is unverified.
+
+Independent review reconstructed the matching criterion, the two
+weighted separators, and the cohomology argument on the original
+residual.

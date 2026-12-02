@@ -1,116 +1,30 @@
-# Endpoint extension, residual support, and stopping decision
+# Simultaneous endpoint restrictions and moving cuts
 
-Companion to [realization and periods](realization-and-periods.md) and
-[conductor and common quotient](conductor-and-common-quotient.md).
-This note preserves the final part of the December 1 discussion and
-cross-references the parallel chat. Not independently reviewed.
-
-## 1. Endpoint extension and the parallel chat
-
-The research lead proposed studying which functions on the arrangement
-extend to the endpoints, using their restrictions from the two actual
-surfaces. Globally this is a question about sections of line bundles.
-The tensor product description \(O_Z=O_{V(F)}\otimes_{O_{\mathbf P^3}}O_{V(G)}\)
-and finite modifications provide two accounts of the same actual
-scheme. The aim was to understand their interaction, not to posit
-an independent local CI obstruction.
-
-The parallel December 1 conversation, **Branch · Cuspidal Cubic Family**,
-was retrieved in part when preparing this note. Its reported results:
-- Endpoint extension, framed line bundles and multiplication by \(q=A/B\)
-  give related but different information; the framed norm
-  \(h_D(\epsilon)^4=1-4M_1\epsilon\) for \(\epsilon^2=0\) is not
-  triviality of the underlying unframed line.
-- With \(B_Z=V_Z(zw)\) a Cartier divisor, the branch reported a
-  unified cohomology class \(\gamma_q\in H^1(Z,O_Z(-B_Z))\)
-  represented in the two-chart cover by \(xy/(z^2w^2)\).
-  Here the fraction has homogeneous degree -2, as required under
-  \(O_Z(-B_Z)\simeq O_Z(-2)\). Its trace is represented by
-  \(4M_1/(zw)\) in \(H^1(\mathbf P^1,O(-2))\).
-  The branch reported a Koszul/local-duality comparison using
-  \(xyJ_{12}=2zwJ_{03}\) modulo \((F,G)\), yielding the class
-  \(2[J_{03}/(zwFG)]\) in the ambient cohomology description.
-  This is a reported synthesis pending independent review;
-  check the orientation and connecting maps before using it.
-- On a carrier curve, variation of a mate gives the boundary
-  reciprocity formula
-  \(\operatorname{Tr}_{D_s}(q)-\operatorname{Tr}_{D'_s}(q)
-   =-\sum_{B_s}\operatorname{Res}(q\,d\log(G/G'))\).
-  On \(w=sz\) the spectral function is \(q=xy/(sz^2)\);
-  its poles lie over the center \(L=V(z,w)\). The boundary jets
-  determine trace differences and can be expressed by moduli.
-  This does not supply a vanishing reference class.
-
-Only these summaries of the branched conversation were recovered when
-this note was originally prepared. The later companion
-[endpoint framing and crossed carrier](endpoint-framing-and-crossed-carrier.md)
-now reconstructs the mathematical progression of that branch through its
-final crossed-intersection and independent parity-pencil calculations,
-including the framed connecting map, reciprocity, and branch allocation
-under parity coprimality. The
-[crossed-pencil proof](../../arguments/torus/sign_source_controls.md#4-fixed-and-moving-components-of-the-crossed-pencil)
-gives the generic drop for a hypothetical sole-support source.
-Compare the existing
-[boundary modulus](../../arguments/torus/spectral_boundary_modulus.md),
-[marked cusp modules](../../arguments/torus/marked_cusp_trace_modules.md),
-and [first-jet Serre class](../../arguments/torus/spectral_jacobian_first_jet_bridge.md#serre-duality-makes-the-pairing-intrinsic-to-the-disjoint-line).
-
-## 2. Two-surface extension criterion and marked lattices
-
-For the actual proper homogeneous CI, Koszul and vanishing of
-intermediate cohomology on \(\mathbf P^3\) give surjectivity
-\(H^0(\mathbf P^3,O(d))\to H^0(Z,O_Z(d))\).
-Since \(B=zw\) is a nonzerodivisor on entire translated support,
-a homogeneous rational section \(H/B^r\) of degree \(d\) extends
-globally iff
-\[
- H=B^rP+FU+GV
-\]
-with homogeneous degrees as required. This is an exact consequence
-of saturation/ACM, not new constraints on the source.
-Taking \(q=A/B\) to extend globally is too strong:
-\(H^0(O_Z)=k\) would give \(A-cB\in(F,G)\), impossible when both
-degrees exceed two. Even balanced sources fail this condition.
-
-For \(\pi:Z\to\mathbf P^1_{[z:w]}\), finite flat of rank \(4m\),
-let \(\Lambda\) be the endpoint lattice over the DVR with parameter
-\(t=w/z\) at \(w=0\), in chart \(z=1\).
-Multiplication by \(q\) is \(\Phi=t^{-1}X_1X_2\).
-Its first extension defect is
-\[
- (\Lambda+\Phi\Lambda)/\Lambda
- \simeq\operatorname{im}(X_1X_2:\Lambda/t\Lambda\to\Lambda/t\Lambda).
-\]
-Multiply by \(t\) to identify the quotient with its image.
-This is a plane CI multiplication map on the actual algebra, not
-an abstract order. But replacing \(\Phi\) by \(\Phi+cI\) leaves
-that quotient unchanged while changing its trace by \(4mc\).
-Unframed cohomology similarly forgets a globally regular constant.
-The distinguished origin and the factorization \(A=xy\) are essential.
-
-On the doubled endpoint plane, the exact full-support trace
-identity is \(\operatorname{Tr}(X_1X_2)=4M_1t\bmod t^2\).
-The ordinary endpoint lattice measures the extension defect; the
-doubled lattice retains its first-order marked trace.
-This is a detector, not a new necessary constraint.
+This note retains the simultaneous restrictions of the actual equations,
+the moving-cut calculation, and the decision about reference cuts from
+the December 1 cuspidal-family discussion. For the other endpoint
+questions, see [two-surface function extension](endpoint-framing-and-crossed-carrier.md#1-actual-functions-and-endpoint-extension),
+[framed Čech classes](endpoint-framing-and-crossed-carrier.md#2-ordinary-versus-framed-cech-classes),
+and [endpoint lattices and trace](endpoint-framing-and-crossed-carrier.md#3-endomorphism-lattices-and-the-commuting-trace-square).
 
 ## 3. Simultaneous endpoint restrictions and their limitation
 
-The two doubled planes \(D_0=V(z^2),D_\infty=V(w^2)\) meet on
+The two doubled planes \(D_z=V(z^2),D_w=V(w^2)\) meet on
 \(L^{(2,2)}=V(z^2,w^2)\), disjoint from \(Z\). The standard exact
-sequence for a union of closed subschemes gives gluing of restrictions:
+sequence for a union of closed subschemes describes the gluing.
 \[
-0\to O_{D_0\cup D_\infty}\to O_{D_0}\oplus O_{D_\infty}
+0\to O_{D_z\cup D_w}\to O_{D_z}\oplus O_{D_w}
  \to O_{L^{(2,2)}}\to0.
 \]
 The structure sheaf of \(Z\) restricts to zero on the overlap.
 Any nontrivial condition must use the marked equations rather
 than just the endpoint structure sheaves.
 
-Expand \(F=f+zp+wq'+zwf_{11}+\cdots\),
+Expand \(F=f+zp+wp'+zwf_{11}+\cdots\),
 \(G=g+zr+ws+zwg_{11}+\cdots\).
-The known first-jet theorem on entire translated support gives
-\(2M_1=\operatorname{Res}_{f,g}(ps-q'r)\). Thus the restrictions
+The [first-jet theorem](../../arguments/torus/spectral_jacobian_first_jet_bridge.md)
+on entire translated support gives
+\(2M_1=\operatorname{Res}_{f,g}(ps-p'r)\). Thus the restrictions
 of the two actual equations to the ordinary planes already determine
 the scalar on that locus; the doubled planes are not required to
 recover it there. The six-layer formula for a general center-avoiding
@@ -124,7 +38,7 @@ Q_0=zw-xy,\quad
 \]
 The pair contains the fixed quartic, avoids the center,
 and intersects each endpoint plane only at the distinguished
-endpoint. Nevertheless \(ps-q'r=x^3y^3\) has residue 1.
+endpoint. The mixed term \(ps-p'r=x^3y^3\) has residue 1.
 It has residual curves, so the entire-support first-jet
 interpretation must not be applied to it as if it were an
 actual translated-only cycle. This rules out gluing,
@@ -200,48 +114,14 @@ The value of the period and its variation are distinct.
 
 ## 5. Decision at the end of the first pass: park the speculative reference-cut route
 
-The lead asked whether looking for a distinguished reference cut
-was a good path or guesswork. The assistant explicitly acknowledged
-that this was guesswork: no independent construction shows that
-the actual pair supplies such a cut or a vanishing framed class.
-The moving-cut diagnostic has no known bridge from CI to absolute
-vanishing. Do not turn that speculation into an active task.
+The research lead questioned whether the pair supplies a distinguished
+reference cut. That suggestion was parked because the moving-cut
+diagnostic controls variation and there is no construction giving a
+vanishing framed class from the actual pair.
 
-The broader results worth preserving are the common partial
-normalization of invariant carrier curves, the actual realization
-branching independent of root collision, and the conductor
-specialization with ambient frames (including its loss of
-information in the nonreduced case). The negative results matter:
-ordinary duality gives equal traces, global reciprocity cancels
-opposite ends, extension obstructions forget constants, the
-ordinary norm forgets framing, and gluing two equations does
-not control residual support.
-
-The active objective remains the necessary implication UM1,
-not classification of realizations. No class of potential
-counterexamples has been excluded beyond the existing theorems.
-Further work on singular curves/relative Picard groups/simultaneous
-partial normalization should only reopen this approach if the
-literature supplies a genuinely new link between global embedded
-realization and conductor descent, with a specific use of the
-actual two-equation hypothesis and a plausible stronger consequence.
-This is a selection criterion, not a claim that such a theorem
-exists. The [second-pass audit](relative-conductor-realization-audit.md)
-found a concrete new relationship within the actual invariant carrier
-family: a relative Picard-zero description of the mate realization
-chart. It keeps the broader direction open without reviving the
-unsupported reference-cut suggestion. Do not pursue more degree examples, Gorenstein identities,
-or reference cuts merely to keep this investigation running.
-
-## Preservation and review scope
-
-These three original files preserve the mathematical substance and chronology,
-including superseded or unproductive suggestions and explicit
-limitations. They are not a verbatim transcript. They use known
-repository proofs as owners, and do not change established theorem
-statements or the main research agenda. Corrections made during
-consolidation include the proper length-two group degeneration
-versus the whole stabilizer, the regular-\(b\) restriction on
-the boundary contraction, marked versus unmarked traces, and
-normalization versus a chosen finite modification. Consult the linked
-proof owners for independently reviewed claims.
+The [relative Picard-zero mate chart](relative-conductor-realization-audit.md#4-actual-quartic-carrier-why-the-relative-zero-is-the-mate-fiber)
+gives a concrete link between invariant embedded realization and conductor
+descent. A continuation toward UM1 would need a corresponding use of the
+actual two equations to obtain a descended section or a stronger geometric
+consequence. The [coverage map](coverage-and-second-pass.md#6-connections-worth-keeping-available)
+retains this direction alongside the crossed-carrier branch problem.

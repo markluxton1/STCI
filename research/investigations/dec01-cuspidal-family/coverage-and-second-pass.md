@@ -28,7 +28,7 @@ supplies the [degree-three projection and its pinch](../../arguments/torus/spect
 The [asymmetric actual control](../../arguments/torus/framed_norm_torsion_coalescence.md)
 uses the original marked norm and has a different role.
 
-| Phenomenon or question | Where preserved | What it explains / what it does not |
+| Phenomenon or question | Where preserved | Scope and consequence |
 |---|---|---|
 | Cuspidal cubic as the opposite endpoint carrier for fixed u | [Realization and periods, §1](realization-and-periods.md#1-spectral-cusp-and-elliptic-comparison) | Additive group law on the smooth locus; collinearity, Cartier weights and first moment |
 | Elliptic smoothing, rank-one matrix, paired endpoint polynomial resultant | [Realization and periods, §1](realization-and-periods.md#1-spectral-cusp-and-elliptic-comparison) | Why the missing linear jet occurs in the invariant endpoint chart; not a deformation of arbitrary embedded CIs |
@@ -43,20 +43,20 @@ uses the original marked norm and has a different role.
 | Actual nonreduced finite modification, complement to conductor defect, 24=12+12 control | [Conductor and common quotient, §4](conductor-and-common-quotient.md#4-actual-nonreduced-finite-modification-and-its-complementary-module) | The defect can retain only part of the spectral trace; not the normalization of the full family |
 | Duality, contact differential, opposite logarithmic residues | [Conductor and common quotient, §5](conductor-and-common-quotient.md#5-why-duality-and-the-alternating-pairing-do-not-supply-cancellation) | Equal rather than opposite dual traces, scalar allowed by the twist |
 | Local two-surface function gluing and global homogeneous lifting | [Endpoint framing and crossed carrier, §1](endpoint-framing-and-crossed-carrier.md#1-actual-functions-and-endpoint-extension) | Actual CI compatibility; global extension of q is too strong |
-| Ordinary versus framed Cech class; lifts to both surfaces | [Endpoint framing and crossed carrier, §2](endpoint-framing-and-crossed-carrier.md#2-ordinary-versus-framed-cech-classes) | Ordinary extension forgets constants; even framed ambient lifts exist automatically |
-| Four coordinate-divisor filtrations, endpoint multiplication and double fibers | [Endpoint framing and crossed carrier, §3](endpoint-framing-and-crossed-carrier.md#3-endomorphism-lattices-and-the-commuting-trace-square), and §3 below | The ratio of two equal-colength ideals recovers the endomorphism, not its trace from the unmarked defect |
-| Two doubled endpoint planes, common thickened center, source jets | [Endpoint extension and reassessment, §3](endpoint-extension-and-reassessment.md#3-simultaneous-endpoint-restrictions-and-their-limitation) | The actual embedded equations matter on the overlap, even though the CI itself misses it |
-| Naturality of trace, infinitesimal line-bundle norm, Koszul generalized fraction | [Endpoint framing and crossed carrier, §§3–4](endpoint-framing-and-crossed-carrier.md#4-simultaneous-equation-compatibility-and-pole-reduction) | A single extension-class comparison; the translated-support Jacobian identity reduces pole orders |
-| Varying the cut on an actual curve and Rosenlicht regularity | [Endpoint extension and reassessment, §4](endpoint-extension-and-reassessment.md#4-moving-a-cut-detects-residual-variation-not-the-absolute-period) | Differential detects some residual variation; singularities and constant spectral residuals can conceal it |
+| Ordinary and framed Čech classes, ambient lifts to both surfaces | [Endpoint framing and crossed carrier, §2](endpoint-framing-and-crossed-carrier.md#2-ordinary-versus-framed-cech-classes) | The ordinary class forgets constants. The framed lifts exist for every such actual CI. |
+| Four coordinate-divisor filtrations, endpoint multiplication and doubled fibers | [Endpoint framing and crossed carrier, §3](endpoint-framing-and-crossed-carrier.md#3-endomorphism-lattices-and-the-commuting-trace-square) | The ratio of equal-colength ideals gives the marked endomorphism. The unmarked defect forgets shifts of its trace. |
+| Two doubled endpoint planes, common thickened center, source jets | [Simultaneous endpoint restrictions, §3](endpoint-extension-and-reassessment.md#3-simultaneous-endpoint-restrictions-and-their-limitation) | The actual embedded equations matter on the overlap, even though the CI itself misses it. |
+| Trace naturality, infinitesimal norm and Koszul pole reduction | [Framed trace and norm, §3](endpoint-framing-and-crossed-carrier.md#3-endomorphism-lattices-and-the-commuting-trace-square) and [Koszul comparison, §4](endpoint-framing-and-crossed-carrier.md#4-simultaneous-equation-compatibility-and-pole-reduction) | The translated-support Jacobian identity reduces pole orders. The ordered connecting-map conventions in the archival comparison require a separate check. |
+| Varying the cut on an actual curve and Rosenlicht regularity | [Simultaneous endpoint restrictions, §4](endpoint-extension-and-reassessment.md#4-moving-a-cut-detects-residual-variation-not-the-absolute-period) | The differential detects some residual variation. Singularities and constant spectral residuals can conceal it. |
 | Varying the mate on a fixed carrier curve, generalized Jacobian with modulus | [Endpoint framing and crossed carrier, §5](endpoint-framing-and-crossed-carrier.md#5-carrier-reciprocity-and-mixed-boundary-residue) | Boundary jet functional for a difference of divisor traces, not the absolute zero |
-| Binary reference pair and two routes; mixed Parshin boundary term | Same §5, and §4 below | Interaction of first normal jets; individual contributions can use second layers |
+| Binary reference pair and two routes, mixed Parshin boundary term | [Carrier reciprocity, §5](endpoint-framing-and-crossed-carrier.md#5-carrier-reciprocity-and-mixed-boundary-residue) and [sign check, §4](#4-check-on-the-two-reciprocity-routes-and-their-signs) | The mixed term uses first normal jets. Individual contributions can use second layers. |
 | Individual versus mixed traces; Hamiltonian response and exceptional centers | [Endpoint framing and crossed carrier, §6](endpoint-framing-and-crossed-carrier.md#6-what-the-second-layer-theorem-already-settles) | Existing arbitrary-center flexibility prevents a first/second-jet-only proof |
 | Applying the intrinsic involution to just one equation | Same §6 | Crossed intersection flips the first-jet symplectic residue; only entire translated cycles admit its moment interpretation |
 | Independent parity pencils, hyperbola locus and fixed carrier | [Endpoint framing and crossed carrier, §7](endpoint-framing-and-crossed-carrier.md#7-independent-parity-pencils-and-the-fixed-carrier) | Retains the two actual equations and all possible component multiplicities |
-| Generic residual support and normalization branch excess | Same §8 and §5 below | Sole-support generic drop and distinct conjugate excess branches under parity coprimality |
-| Relative conductor algebra and generalized Picard-zero realization scheme | [Relative conductor realization audit, §§2–4](relative-conductor-realization-audit.md#2-one-conductor-algebra-over-the-whole-parameter-line) | A concrete positive result for the normalized invariant carrier chart, including base change |
+| Generic residual support and normalization branch excess | [Divisorial branches, §8](endpoint-framing-and-crossed-carrier.md#8-divisorial-branches-and-a-precise-remaining-problem) and [fixed-carrier qualifications, §5](#5-fixed-carrier-retain-all-potential-failure-modes) | The generic drop applies to sole support. Distinct conjugate excess branches also use parity coprimality. |
+| Relative conductor algebra and generalized Picard-zero realization scheme | [Relative conductor algebra, §2](relative-conductor-realization-audit.md#2-one-conductor-algebra-over-the-whole-parameter-line) and [mate realization theorem, §4](relative-conductor-realization-audit.md#4-actual-quartic-carrier-why-the-relative-zero-is-the-mate-fiber) | The normalized invariant mate chart is the Picard-zero scheme, including over nonreduced coefficient bases. |
 | Ramification from relative conductor, persistent canonical differential | [Relative conductor realization audit, §§5–6](relative-conductor-realization-audit.md#5-ramification-derived-from-the-conductor-rather-than-guessed) | The cubic and quadratic fibers have a common descent explanation; common differential is -dq |
-| Reference-cut speculation and its stopping decision | [Endpoint extension and reassessment, §5](endpoint-extension-and-reassessment.md#5-decision-at-the-end-of-the-first-pass-park-the-speculative-reference-cut-route) | No independent vanishing reference was constructed; this does not close the broader cusp, moduli or crossed-source geometry |
+| Reference-cut speculation and its stopping decision | [Simultaneous endpoint restrictions, §5](endpoint-extension-and-reassessment.md#5-decision-at-the-end-of-the-first-pass-park-the-speculative-reference-cut-route) | A vanishing reference cut would require a construction from the actual pair. |
 
 The last two rows of positive relative geometry and the crossed-source
 construction are complementary, not competing claims to have solved UM1.
@@ -109,59 +109,10 @@ geometric spectral-negation map between the two intersection cycles.
 
 ## 3. Full coordinate-divisor and extension dictionary
 
-For the four ambient hyperplanes H_i, the reduced orders on each
-normalized translated quartic are:
-
-| Hyperplane | p_0 | p_infty |
-|---|---:|---:|
-| H_0 | 0 | 4 |
-| H_1 | 1 | 3 |
-| H_2 | 3 | 1 |
-| H_3 | 4 | 0 |
-
-All four come from O(1), but their embedded Cartier divisors on
-the actual CI need not agree even when their reduced orders agree.
-In particular H_1+H_2 and H_0+H_3 restrict to the same divisor
-on each reduced normalization; the meromorphic ratio q on Z
-compares the two actual Cartier divisors. At p_0 the family of
-local ideals (x^i y^j w^ell) has reduced order i+3j+4ell and actual
-quotients A_local/(F,G,x^i y^j w^ell). At the opposite endpoint
-use w=1 and reverse the weights. These quotients are governed by
-the same homogeneous F,G, not by arbitrary independent local
-choices. The corresponding lengths are the orders times m, but
-the quotient structures and multiplication operators need not agree.
-
-This is the local version of the endomorphism account. There are
-two distinct obstructions:
-
-* Does q lie in the actual endpoint ring? Equivalently the
-  product-coordinate lattice equals the base-coordinate lattice.
-* Can q be split into a difference of functions extending over
-  opposite endpoint charts? The obstruction is the ordinary
-  Cech class; retaining both trivializations gives its framed lift.
-
-The first does not determine the second, and neither unframed
-quantity can remember a spectral origin. The relative trace
-naturality gives the chain
-\[
- xy\longmapsto \delta_Z(xy)=\gamma_q
- \longmapsto 4M_1[1/(zw)].
-\]
-Multiplication by J_xy and the two CI connecting maps give the
-top local-cohomology fraction in the companion note. Reduction
-of its pole order gives 2[J_zw/(zwFG)] and then the scalar
-2 Res_{f,g}(ps-p'r)=4M_1. These two paths are compatible
-through Serre trace, not an identification of all intervening
-cohomology spaces or Picard functors.
-
-The infinitesimal rigidified Picard group on the longitudinal
-base (two reduced endpoints, ordinary group G_m) has additive
-tangent coordinate; the spectral generalized Jacobian with
-modulus 2 infinity is itself G_a. Their first-order numerical
-comparison must not be promoted to a group isomorphism.
-The ordinary endpoint extension class can be nonzero even
-on a balanced actual CI, and on a hypothetical sole-support
-CI it is supported in the nonreduced information.
+The [coordinate orders, actual endpoint ideals, and trace square](endpoint-framing-and-crossed-carrier.md#3-endomorphism-lattices-and-the-commuting-trace-square)
+are in the framed account. Its [Čech calculation](endpoint-framing-and-crossed-carrier.md#2-ordinary-versus-framed-cech-classes)
+gives the ordinary and framed classes and the comparison between
+the longitudinal and spectral groups.
 
 ## 4. Check on the two reciprocity routes and their signs
 
@@ -200,8 +151,10 @@ orientation. Singular branches are handled by normalization
 and their valuations. The two residue reciprocity laws
 are classical on a smooth proper algebraic surface; see
 [Osipov, Adelic constructions of direct images for differentials and symbols](https://arxiv.org/abs/math/9802112).
-The local normal computation in the companion then eliminates
-second jets of the mixed term. This check is still self-review.
+The independent mathematical and literature checks recovered these two
+signs and the unit condition at the \(f\)-zero flags. The independent
+local calculation recovered the [normal-first differential](endpoint-framing-and-crossed-carrier.md#5-carrier-reciprocity-and-mixed-boundary-residue),
+where only the first jets survive in the mixed term.
 
 For comparison, in the known [twisted-cubic plus line control](../../arguments/torus/chow_hilbert_symplectic_form.md#2-endpoint-collapse-and-a-gorenstein-center-do-not-force-isotropy),
 F=x^2-zy, G=y^2-wx, f=x^2, g=y^2. On x=1, xi=y/x,
@@ -288,12 +241,11 @@ have to account for the special fiber multiplicities.
 
 ## 7. Review and preservation boundary
 
-This second pass preserves the topics and mathematical decisions
-from the available December 1 notes and the complete visible
-endpoint-extension/crossed-carrier branch, including ideas whose
-importance is unresolved. It is not a full literal transcript of
-all past chats. There is no new unconditional UM1 coverage.
-The relative conductor audit retains the bounded invariant
-chart. The generalized fractions and mixed residue conventions
-remain provisional. The generic-drop deduction in §5 is
-proved in the linked crossed-pencil argument.
+The [relative mate chart](relative-conductor-realization-audit.md#4-actual-quartic-carrier-why-the-relative-zero-is-the-mate-fiber)
+and the [generic residual support deduction](../../arguments/torus/sign_source_controls.md#4-fixed-and-moving-components-of-the-crossed-pencil)
+have the scopes of their linked proofs. The normal-first mixed residue
+sign and local differential were independently reconstructed in the
+scope of §4. The ordered Čech-to-Koszul conventions and the
+moving-cut application of Rosenlicht retain their qualifications in
+the respective companion notes. The broader descent and branch
+questions in §6 remain open.

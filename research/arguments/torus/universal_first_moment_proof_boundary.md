@@ -94,6 +94,11 @@ excess at most three when \(b\ge8\), by forcing an original eigen-equation.
 The [paired conormal refinement](paired_conormal_endpoint_separation.md)
 gives the uniform sufficient condition \(4b\ge7e+8\) for spectral
 collision excess at most \(e\), including \(e=4\) when \(b\ge9\).
+In the [\((6,8)\) seven-support simple/double case](paired_conormal_endpoint_separation.md#five-reduced-residual-branches-in-type-68),
+two joining lines at each end separate each doubled curve at total
+order sixteen if neither endpoint has four collinear doubled marks.
+The original residual then has \(H^1(\mathcal O_R(4))=0\),
+forcing \(M_1=0\) on that locus.
 The [tilted endpoint jets](tilted_endpoint_conormal_jets.md)
 give additional \(b=8\) coverage for \((4,2)\) and \((3,3)\)
 with simple companions and distinct endpoint cubic parameters,

@@ -201,9 +201,14 @@ is presentation-dependent. The
 [relative plane section](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
 already reduces its supported relative class to the spectral moment
 before pushforward.
+On the [normalized invariant quartic-carrier chart](../../investigations/dec01-cuspidal-family/relative-conductor-realization-audit.md#4-actual-quartic-carrier-why-the-relative-zero-is-the-mate-fiber),
+the realization scheme for degree-\(d\) mates of weight \(3d\) is the
+zero scheme of a relative Picard class, including over nonreduced
+coefficient bases. The common cusp quotient records the first descent
+equation.
 The [cuspidal-family coverage map](../../investigations/dec01-cuspidal-family/coverage-and-second-pass.md)
-routes to the scheme-level Picard-zero comparison on the normalized
-invariant mate chart and the independent crossed-parity pencil.
+also traces the independent crossed-parity pencil and the open
+question of extending conductor descent to arbitrary actual pairs.
 The [quadric-pencil comparison](../../arguments/torus/spectral_cusp_pencil_descent.md)
 shows that the full pencil and endpoint scheme can fail ordinary cusp
 descent. Moving a carrier cut changes its norm by explicit fixed-point

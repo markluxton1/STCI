@@ -565,8 +565,12 @@ quintic jet and exactly the spectral weight lost by reduction. The marked
 equation residue and actual Hilbert extension remain compatible.
 
 The target remains \(R_{a,b}\subseteq V(M_1)\), without a converse or
-complete image classification. Distinct spectra and the first two collision
-excesses in the stated large-degree range are already covered. The known
+complete image classification. Spectral collision excess zero is covered. The
+[paired endpoint bound](paired_residual_endpoint_bound.md)
+covers spectral collision excess at most three for \(b\ge8\).
+The [paired conormal refinement](paired_conormal_endpoint_separation.md)
+gives the sufficient bound \(4b\ge7e+8\) for spectral collision excess
+at most \(e\), including excess at most four for \(b\ge9\). The known
 symmetric-power base and degree-specific spectral images do not determine
 the remaining source incidence. The provisional equal-degree affine fibers
 and unequal-degree complete source curves supply no proper fixed-point or
@@ -759,6 +763,12 @@ the plane-cut derivation test is incompatible with its endpoint
 lengths \(m,3m\). The [tilted endpoint jet comparison](tilted_endpoint_conormal_jets.md)
 uses the actual common-normal directions to force additional
 degree-eight and higher-index residual cases.
+In the [\((6,8)\) simple/double profile with seven supports](paired_conormal_endpoint_separation.md#five-reduced-residual-branches-in-type-68),
+the original residual is the reduced union of the five doubles.
+If neither endpoint has four collinear doubled marks, two joining
+lines at each end force residual-cohomology vanishing and \(M_1=0\).
+The separate sign-conjugate diagnostic starts on the remaining
+configurations, whose realization is unverified.
 
 The [relative invariant carrier audit](../../investigations/dec01-cuspidal-family/relative-conductor-realization-audit.md#4-actual-quartic-carrier-why-the-relative-zero-is-the-mate-fiber)
 identifies a normalized quartic-carrier mate chart with the

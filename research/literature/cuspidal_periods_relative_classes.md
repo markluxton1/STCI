@@ -141,7 +141,7 @@ A general source-induced section or descent to the cubic remains open.
 
 ### A conic and a secant give the mixed profile a tangent test
 
-In the seven-support \((6,8)\) profile, let \(W\) be the five doubled
+In the seven-support simple/double \((6,8)\) profile, let \(W\) be the five doubled
 spectral marks counted once and \(U\) the two simple marks. The actual
 once-link singles out the doubled block, and the full spectral divisor
 is \(2W+U\). Write \(H_E\) for the line class on the marked spectral
@@ -158,9 +158,11 @@ The divisor condition \(2W+U\sim4H_E\) is equivalent to
 \(A\) must be \(B\)**, including flex contact if \(A=B\).
 This is an explicit geometric target for a comparison between the
 actual doubled block and its simple complement. Interpolation from
-their marks always constructs \(A,B\). A source argument must force
-the tangent incidence, for example by inducing the relevant section
-from an ambient equation or a divided cofactor.
+their marks always constructs \(A,B\). The [paired endpoint separators](../arguments/torus/paired_conormal_endpoint_separation.md#five-reduced-residual-branches-in-type-68)
+already force the tangent incidence when neither endpoint has four
+collinear doubled marks. On the remaining configurations, a source
+argument could force it by inducing the relevant section from an
+ambient equation or a divided cofactor.
 
 ## Transferable argument 2: relative Koszul classes
 

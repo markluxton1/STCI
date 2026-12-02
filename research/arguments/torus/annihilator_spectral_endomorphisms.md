@@ -72,10 +72,12 @@ the [quartic factor representative](chow_section_spectral_geometry.md#homogeneou
 This is the framed full Chow form to the fourth power; the rank-\(m\)
 endpoint norm gives the product itself. It is a norm of an
 operator-valued polynomial, not the characteristic polynomial of \(Q\)
-alone. To normalize its coefficient at \(p_{03}^4\) to one, divide
-each displayed factor by \(w_i/v_i\), equivalently use
-\(R^{-1}\Phi_{[R:Q:1]}\). Both operators are units here. The primary
-marks remain homogeneous; these frames only specify scalar representatives.
+alone. In the frame \(v=1\), the coefficient of \(p_{03}^4\) in each
+quartic factor is \(w_i/v_i\). Divide each factor by \(w_i/v_i\),
+equivalently take the norm of \(R^{-1}\Phi_{[R:Q:1]}\). This gives
+coefficient one at \(p_{03}^{16m}\) in the full projection norm and at
+\(p_{03}^{4m}\) in the endpoint norm. Both operators are units here.
+These frames only specify scalar representatives of the homogeneous marks.
 
 These constructions are classical finite-algebra norms, not new spectral
 existence theorems: [Baranovsky, §§2.2, 3.1 and 5](https://arxiv.org/pdf/0902.4763)

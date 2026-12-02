@@ -165,9 +165,13 @@ In particular every cubic source with multiplicities at most two is
 covered: \(4\mid3b\) forces \(b\ge4\), and total multiplicity
 \(3b/4\ge3\) forces at least two supports. Together with the
 [quartic three-support theorem](quartic_three_support_vanishing.md), this
-places the remaining multiplicity-at-most-two question in smaller degree
-at least five. The exact \((3,4)\) image and diagonal argument below
-retain their narrower statements.
+covers smaller degree at most four. The [quintic support cap](chow_source_parameter_geometry.md#a-quintic-generator-can-contain-at-most-four-supports)
+makes the simple/double locus empty for \(a=5\). The
+[residual-line criterion](marked_pairing_rao_socle.md#the-square-zero-range-bge2a-2)
+covers \(b\ge2a-2\), so the remaining range is
+\(6\le a\le b<2a-2\), subject to the other vanishing criteria.
+The exact \((3,4)\) image and diagonal argument below retain
+their narrower statements.
 
 ### The exact cubic–quartic image
 

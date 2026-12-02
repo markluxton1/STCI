@@ -108,14 +108,23 @@ In characteristic zero the one-triple class is covered in every degree:
 the remaining \((4,5)\) case follows from residual genus, endpoint ranks
 and an irreducible extreme component of the actual quartic generator.
 
-If every multiplicity is at most two, the residual is the reduced union
-\(D\) of doubled components. Explicit endpoint conductor orders
-\(\alpha_i,\beta_i\) give the sufficient condition
-\(4(b-4)\ge\max_i(\alpha_i+\beta_i)-1\). For two doubled components,
+For a translated component with homogeneous mark \([w_i:u_i:v_i]\),
+put \(U_i=u_i/w_i\) and \(V_i=v_i/w_i\). Its affine endpoint marks
+are \((U_i,V_i)\) and \((V_i^2/U_i^3,V_i^3/U_i^4)\). If every
+multiplicity is at most two, the residual is the reduced union \(D\)
+of doubled components. The endpoint separators have orders
+\[
+ \alpha_i=\sum_{j\ne i}(3+[U_i=U_j]),\qquad
+ \beta_i=\sum_{j\ne i}(3+[V_i^2/U_i^3=V_j^2/U_j^3]),
+\]
+where \(j\) runs over the doubled components and brackets denote integer
+indicators. For nonempty \(D\), the inequality
+\(4(b-4)\ge\max_i(\alpha_i+\beta_i)-1\) suffices for \(M_1=0\).
+For two doubled components,
 \[
  h^1(\mathcal O_D(1))
- =[u_1=u_2]+[v_1^2/u_1^3=v_2^2/u_2^3]
-              +[u_1^2/v_1=u_2^2/v_2].
+ =[U_1=U_2]+[V_1^2/U_1^3=V_2^2/U_2^3]
+              +[U_1^2/V_1=U_2^2/V_2].
 \]
 The proof states the configuration-sensitive orders and uniform degree
 consequences; this is a sufficient source criterion, not a converse.
@@ -134,8 +143,8 @@ generic nilpotence index on each residual primary piece. The multiplicity
 bound \(d_i\le n_i-1\) permits using \(n_i-1\) in place of \(d_i\)
 throughout. Sum over the residual pieces and put
 \[
- \alpha_i=\sum_{j\ne i}d_j(3+\mathbf1_{u_i=u_j}),\qquad
- \beta_i=\sum_{j\ne i}d_j(3+\mathbf1_{v_i^2/u_i^3=v_j^2/u_j^3}).
+ \alpha_i=\sum_{j\ne i}d_j(3+[U_i=U_j]),\qquad
+ \beta_i=\sum_{j\ne i}d_j(3+[V_i^2/U_i^3=V_j^2/U_j^3]).
 \]
 Then \(4(b-4)\ge\max_i\{\alpha_i+\beta_i+7(d_i-1)\}-1\)
 implies the residual-cohomology vanishing and forces symmetry of the
@@ -152,6 +161,11 @@ it suffices that \(4b\ge7e+8\), in particular \(b\ge9\) for \(e=4\).
 The same proof gives a stage-dependent bound for matching cubic
 groups, and weighted separators lower the bound further on the
 stated noncollinear mixed-multiplicity loci.
+
+For an actual \((6,8)\) source whose entire translated cycle has seven
+supports of multiplicities one or two, five are doubled. If neither
+endpoint has four collinear affine marks among those five, \(M_1=0\) by the
+[five-branch residual estimate](../arguments/torus/paired_conormal_endpoint_separation.md#five-reduced-residual-branches-in-type-68).
 
 For \(b=8\), two repeated supports of multiplicities \((4,2)\)
 or \((3,3)\), with simple companions and distinct cubic

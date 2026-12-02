@@ -111,6 +111,8 @@ Picard of the normalized projective line. The quotient is
 smooth of relative dimension three; the unit schemes are
 opens in rank-six and rank-three affine bundles and the
 inclusion is a closed subgroup in the unit scheme.
+[Brion, Corollary 2.3](https://arxiv.org/pdf/1310.0186#page=5) gives the
+relative Picard sequence for pinching in terms of these unit schemes.
 
 The common partial normalization is the constant ordinary
 cuspidal family \(E\), with chart \(A+t^2A[t]\subset N\).
@@ -224,7 +226,12 @@ reduces to \(c_2+\beta c_3+\beta^2c_4=0\), exactly LC9
  t^8\equiv 4\beta^3t^5-3\beta^4t^4\pmod{t^4(t-\beta)^2}.
 \]
 RC2 gives the ideal \((\beta^3,\beta^6)=(\beta^3)\), exactly the
-threefold realization fiber found earlier. For the slice
+threefold realization fiber found earlier. In the smooth
+relative Picard group, the section defined by this \(h_D\)
+meets the identity section with scheme-theoretic contact order
+three near \(\beta=0\). Its pullback of the identity ideal is
+\((\beta^3)\).
+For the slice
 \(h_D=1-3h^2t^2+4ht^5-t^8\), RC2 gives
 \((h-\beta^3,h^2-\beta^6)=(h-\beta^3)\).
 These are not additional examples offered as a research

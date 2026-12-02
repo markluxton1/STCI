@@ -822,7 +822,7 @@ improves jet determination in the intrinsic eigenframe. General
 cuts still lack a source relation that forces the common residue
 to vanish.
 
-For a general source, compare the [actual graph order](../../arguments/torus/marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
+For a bounded actual-source test, compare the [actual graph order](../../arguments/torus/marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
 with the [full attachments on used quadrics](../../arguments/torus/quadric_higher_order_attachment.md#the-all-order-attachment-relation).
 Start with the unequal \((2,1,1)\) control, where the reduced
 quotient and nilpotent kernel have opposite nonzero trace terms.
@@ -836,6 +836,9 @@ attachment control](../../arguments/torus/quadric_attachment_positions.md#the-am
 The [intermediate carrier](../../arguments/torus/quadric_residual_cartier_geometry.md#retaining-both-actual-equations-in-the-comparison)
 extends the Cartier formulation across all multiplicities.
 Its actual-source-to-Cartier step is still open.
+The payoff of this bounded comparison relative to the explicit
+[two-support quartics](../../arguments/torus/two_support_quartic_source_reduction.md)
+and the crossed-carrier comparison remains provisional.
 
 The [crossed parity pencil](../../arguments/torus/sign_source_controls.md#4-fixed-and-moving-components-of-the-crossed-pencil)
 provides a complementary check. For a hypothetical sole-support
@@ -848,21 +851,27 @@ and its framed contributions do under that specialization.
 
 **Bounded diagnostic for the sign link.** Ask how the sign-conjugate
 link changes when its residual degree first exceeds the line-cut length.
-The \((6,8)\) simple/double profile with seven distinct supports,
-if realized on a remaining component, has five doubles and two
-simple supports. After the sign-eigen and cubic-factor cases, it
-has integral \(F\) and the
-coprime auxiliary pair \((F,\tau F)\). Its pure residual to \(Y\)
-has degree eight and cuts the projection line in length six. Compare
-the cuts by two planes through that line and the induced maps on the
+The \((6,8)\) simple/double profile with seven distinct supports
+has five doubles and two simple supports. Its original residual
+to the reduced support is the reduced union of the five doubles.
+The [two-line endpoint separators](../../arguments/torus/paired_conormal_endpoint_separation.md#five-reduced-residual-branches-in-type-68)
+cover the locus where neither endpoint has four collinear doubled
+marks. Start the diagnostic only where at least one endpoint has
+four collinear doubled marks and the other vanishing criteria
+leave the case open. Realization there is unverified.
+
+After the sign-eigen and cubic-factor cases, the remaining source
+would have integral \(F\) and a coprime auxiliary pair \((F,\tau F)\).
+The auxiliary pure residual to \(Y\) has degree eight and cuts the
+projection line in length six. Compare the cuts by two planes
+through that line and the induced maps on the
 marked Rao classes. The concrete question is whether their two units
 of excess length constrain the relative marked classes, and where the
 plane ratio can fail to be regular. The Cartier property of the line
 section and the degree of a projected map require separate geometric
 arguments. The mixed profile supplies the conormal incidence and the
 graded liaison map. The self-link comparison used at equality required
-an all-double source. Verify first that this profile survives the existing
-vanishing tests. The comparison could explain how the projection center
+an all-double source. The comparison could explain how the projection center
 controls the marks beyond the equality case, or isolate exactly which
 compatibility is lost there. Stop once the geometry of the two cuts has
 been explained. Choose the next test from the resulting relation.

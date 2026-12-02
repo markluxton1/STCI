@@ -366,7 +366,7 @@ identification were independently reconstructed.
 
 ### The two marked slots on an excess-two residual
 
-In the seven-support \((6,8)\) profile, let \(W\) be the reduced
+In the seven-support simple/double \((6,8)\) profile, let \(W\) be the reduced
 union of the five doubled curves and put \(K=(F,\tau F)\).
 The original once-residual is \(W\), so \(J:\tau F=I_W\).
 In the auxiliary CI, \(G\) is zero at the simple generic points of
@@ -394,9 +394,12 @@ satisfies \(h=A_0+(w'/z')A_1\) as rational sections, with \(A_i\)
 ambient forms. In fact an ambient lift of \(z'h\) vanishes on
 \(R\cap L\) of length six, so its degree \(d+1<6\) forces it to
 vanish on \(L\). The same holds for the lift of \(w'h\).
-The remaining question is what regularity and these two ambient
-lifts force on the class of \(h\) at the two units of excess
-intersection length. Off \(L\) a nonempty general projection fiber
+The [two-line separators on \(W\)](paired_conormal_endpoint_separation.md#five-reduced-residual-branches-in-type-68)
+already give \(M_1=0\) when neither endpoint has four collinear
+doubled marks. On the remaining configurations, the question is
+what regularity and the two ambient lifts force on the class of
+\(h\) at the two units of excess intersection length.
+Off \(L\) a nonempty general projection fiber
 has length at most two. Its even coordinate algebra consists of
 constants. If there are two distinct points, they are exchanged
 by \(\tau\). A double point at the unique fixed point of the affine

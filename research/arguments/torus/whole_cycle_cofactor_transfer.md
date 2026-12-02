@@ -324,8 +324,12 @@ Normality away from the prescribed components is not required.
 This bounds the fixed-profile mate kernel, not the whole space
 \(S_b/FS_c\). The original mate's existence and ambient lift do not
 annihilate (WC11) or (WC12), which concern different quotient sheaves.
-Row changes preserve \(J,R,K\) and these obstruction classes; varying
-the actual mate outside the fixed line changes those objects. The
+Row changes preserve \(J,R,K\) and these obstruction classes. Varying
+the actual mate outside the fixed line changes \(J\) and can change
+\(R,K\) and the obstruction classes. For example, the pairs
+\((x^4-z^3w,y^4-tzw^3)\) with \(t\ne0\) cut reduced quartets whose
+translated components vary with \(t\). Their once-residual curves are
+empty, so both obstruction classes vanish throughout this family. The
 whole-cycle condition therefore forces generic divisibility and removes
 arbitrary mate freedom, but leaves a finite-point and global cofactor
 extension problem. When (WC6) applies, only its critical functional on

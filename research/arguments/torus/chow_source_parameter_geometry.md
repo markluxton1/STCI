@@ -232,12 +232,17 @@ the smaller generator \(F_a\) is irreducible. If its line moves under
 the intrinsic torus, choose two distinct members \(F,F'\) of the orbit.
 They are irreducible and coprime and contain all \(r\) distinct supports.
 Bézout gives \(4r\le a^2\), without counting the multiplicities of the
-original mate. For \(a=4\) or \(5\) irreducibility is automatic. Any
-factorization would have a factor of degree at most two. A plane
-cannot contain a translate. A quadric containing a translate is its
-unique smooth quadric and the subpair on it would cut a section of
-class \((b,b)\) supported on curves of class \((3,1)\), which is
-impossible. If the bound fails, \(F\) is an intrinsic eigenform.
+original mate. Since \(F_a\) and \(G_b\) are coprime, every irreducible
+factor \(H\) of \(F_a\) gives a proper CI \(V(H,G_b)\subset V(F_a,G_b)\).
+Its entire cycle is a nonempty translated subcycle of the original
+one. A plane cannot contain a translate. A degree-two factor containing
+a translate must be its unique smooth quadric. The mate cuts a divisor
+of class \((b,b)\) on this quadric, while the supported translates all have
+class \((3,1)\) in the same ruling order. No positive sum of these
+classes equals \((b,b)\). Every reducible form of degree four or five
+has an irreducible factor of degree one or two, so in those degrees
+the actual generator is irreducible. If the bound fails, \(F\) is an
+intrinsic eigenform.
 The [proper-initial criterion](chow_realization_moment_separation.md#3-cycle-preserving-regular-initial-sequences)
 then gives moment vanishing.
 
@@ -313,12 +318,13 @@ also extends the [invariant quartic–quintic argument](chow_quintic_mate_partit
 to every mate degree for an invariant quintic generator.
 
 Now suppose an actual quintic source contains at least five distinct
-supports and choose five of them. A quartic through those five, paired
-with the actual irreducible quintic \(F\), would cut their reduced
-union by degree exhaustion and purity. That would be an actual
-reduced \((4,5)\) pair with a translated cycle. Its reduced ideal
-would be invariant, which is impossible. There is therefore no
-quartic through the five. Every quintic through them is irreducible.
+supports and choose five of them. The factor argument above makes the
+actual quintic \(F\) irreducible. A quartic through those five, paired
+with \(F\), would cut their reduced union by degree exhaustion and
+purity. That would be an actual reduced \((4,5)\) pair with a translated
+cycle. Its reduced ideal would be invariant, which is impossible. There
+is therefore no quartic through the five. Every quintic through them is
+irreducible.
 A plane factor would leave a quartic through all five. A quadric
 factor contains at most one of them by the
 [ruling argument](minimal_spectral_annihilator_layers.md#a-single-full-block-on-each-used-quadric-in-smaller-degree-at-most-five),
