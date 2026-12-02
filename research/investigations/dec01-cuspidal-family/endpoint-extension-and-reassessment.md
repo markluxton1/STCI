@@ -41,9 +41,14 @@ was retrieved in part when preparing this note. Its reported results:
   determine trace differences and can be expressed by moduli.
   This does not supply a vanishing reference class.
 
-Only these summaries of the branched conversation were recovered here,
-not its complete transcript. Do not represent this note as a full
-integration of that separate chat. Compare the existing
+Only these summaries of the branched conversation were recovered when
+this note was originally prepared. The later companion
+[endpoint framing and crossed carrier](endpoint-framing-and-crossed-carrier.md)
+now reconstructs the mathematical progression of that branch through its
+final crossed-intersection and independent parity-pencil calculations,
+including the framed connecting map, reciprocity, and conditional
+normalization-branch statement. Neither note is a verbatim transcript.
+Compare the existing
 [boundary modulus](../../arguments/torus/spectral_boundary_modulus.md),
 [marked cusp modules](../../arguments/torus/marked_cusp_trace_modules.md),
 and [first-jet Serre class](../../arguments/torus/spectral_jacobian_first_jet_bridge.md#serre-duality-makes-the-pairing-intrinsic-to-the-disjoint-line).
