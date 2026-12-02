@@ -136,7 +136,7 @@ general fixed-point theorem on these open fibers is available.
 
 ### Source parameter space and equal-degree Chow fibers
 
-The [focused source-parameter argument](chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) records a provisional deduction from the resultant linear system: the Chow morphism from the proper equal-degree pencil locus is affine. In particular a nonconstant fixed-cycle orbit cannot have both limiting pencils proper. This explains the need for non-CI boundary points without proving moment vanishing. The unequal-degree source geometry is different.
+The [independently reviewed resultant argument](chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) proves that the Chow morphism from the equal-degree proper-pencil locus is affine. A nonconstant complete fixed-Chow curve must leave that locus. In particular, a nonconstant intrinsic-torus orbit at fixed Chow cannot have both limiting pencils proper. The general fixed-point question in proper Chow fibers and the universal smoothing question within the translated-cycle locus remain open.
 
 ## 4. The cubic–quartic case
 

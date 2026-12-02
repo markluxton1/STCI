@@ -344,9 +344,12 @@ criterion is not conductor descent for a mate on a normalized carrier.
 Likewise, the nilpotent quotient flag on a blown-up projection base is not
 the conormal filtration along \(C\). The final endpoint dualizing-frame
 comparison is adjunction, and its logarithmic scalar criterion is again
-\(h_1=0\). Conductor layers, quotient flags and isotrivial limit calculations
-are parked as independent programs; their source information remains
-available for a specified realization or collision question.
+\(h_1=0\). The November 30 decision parked further endpoint and
+corner-conductor calculations that reproduce this criterion. Quotient flags
+and isotrivial limit calculations are also parked as independent programs.
+Their source information remains available for a specified realization or
+collision question. The [actual-equation comparison to cusp descent](#chow-fibers-and-the-all-cases-cusp-comparison)
+remains open.
 
 **Embedded structure changes the source map, but its moment can be critical.**
 The [actual CI deformation calculation](actual_ci_chow_deformation_geometry.md)
@@ -575,9 +578,11 @@ gives the sufficient bound \(4b\ge7e+8\) for spectral collision excess
 at most \(e\), including excess at most four for \(b\ge9\). The
 [low-degree simple/double reduction](chow_realization_moment_separation.md#multiple-supports-in-every-mate-degree)
 retains its separate hypotheses. The known symmetric-power base and degree-specific spectral images do not determine
-the remaining source incidence. The provisional equal-degree affine fibers
-and unequal-degree complete source curves supply no proper fixed-point or
-universal smoothing argument. The [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+the remaining source incidence. The [equal-degree Chow morphism](chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers)
+is affine on the proper-pencil locus. A nonconstant map from a connected
+reduced complete curve at fixed Chow must leave that locus. The general
+fixed-point question in proper Chow fibers and the universal smoothing
+question within the translated-cycle locus remain open. The [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
 prioritizes geometric relations from the same two equations at generic
 points of realization components. The selected-block family tests whether
 a proposed relation retains the marked attachments.
