@@ -848,9 +848,10 @@ and its framed contributions do under that specialization.
 
 **Bounded diagnostic for the sign link.** Ask how the sign-conjugate
 link changes when its residual degree first exceeds the line-cut length.
-The \((6,8)\) profile with seven distinct supports, if realized on a remaining
-component, has five doubles and two simple supports. After the
-sign-eigen and cubic-factor cases, it has integral \(F\) and the
+The \((6,8)\) simple/double profile with seven distinct supports,
+if realized on a remaining component, has five doubles and two
+simple supports. After the sign-eigen and cubic-factor cases, it
+has integral \(F\) and the
 coprime auxiliary pair \((F,\tau F)\). Its pure residual to \(Y\)
 has degree eight and cuts the projection line in length six. Compare
 the cuts by two planes through that line and the induced maps on the

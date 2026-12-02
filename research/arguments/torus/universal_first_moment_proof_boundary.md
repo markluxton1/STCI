@@ -151,9 +151,10 @@ For sources with every multiplicity at most two, the
 [residual cut by the projection line](marked_pairing_rao_socle.md#a-residual-cut-by-the-projection-line-forces-a-cyclic-pair)
 proves UM1 whenever \(a\le b\) and \(b\ge2a-2\). Combined with the
 [smaller-degree cases](marked_pairing_rao_socle.md#consequence-in-smaller-degree-five),
-this covers every such source with \(a\le5\). Thus in this multiplicity
-range only \(6\le a\le b<2a-2\) can remain, subject to the other
-vanishing criteria.
+this covers every such source with \(a\le4\). The [quintic support cap](chow_source_parameter_geometry.md#a-quintic-generator-can-contain-at-most-four-supports)
+excludes the simple/double locus at \(a=5\). Thus only
+\(6\le a\le b<2a-2\) can remain in this multiplicity range,
+subject to the other vanishing criteria.
 
 The [marked Rao-socle theorem](marked_pairing_rao_socle.md) supplies further
 source criteria for every degree pair with multiplicities at most two.
