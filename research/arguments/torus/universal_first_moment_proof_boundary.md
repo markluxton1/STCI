@@ -89,7 +89,38 @@ recorded independent reconstruction, retaining the declared inherited inputs. Th
 The [residual criterion](chow_moment_residual_speciality.md) adds the
 one-double class in all degrees and the one-triple class with simple
 companions in all degrees in characteristic zero, plus explicit conductor
-bounds for several doubles. The [sign-symmetry theorem](chow_acm_parity_vanishing.md)
+bounds for several doubles. The [paired endpoint extension](paired_residual_endpoint_bound.md)
+handles mixed residual multiplicities, including spectral collision
+excess at most three when \(b\ge8\), by forcing an original eigen-equation.
+The [paired conormal refinement](paired_conormal_endpoint_separation.md)
+gives the uniform sufficient condition \(4b\ge7e+8\) for spectral
+collision excess at most \(e\), including \(e=4\) when \(b\ge9\).
+The [tilted endpoint jets](tilted_endpoint_conormal_jets.md)
+give additional \(b=8\) coverage for \((4,2)\) and \((3,3)\)
+with simple companions and distinct endpoint cubic parameters,
+subject to the stated jet-rank or equal-degree condition.
+The [embedded endpoint frames](two_endpoint_cut_frames.md)
+also give vanishing when one cut is invariant under a nontrivial
+scaling of its endpoint coordinate, with the opposite cut fixed.
+The [joint endpoint exchange](matched_endpoint_exchange.md) gives
+vanishing through thickness \(\ell\) when exchanging \(z,w\) fixes the
+embedded cut by \((zw)^\ell\). It applies to actual examples beyond the
+residual bound with trivial diagonal stabilizers on both plane cuts.
+An [arbitrary middle-coordinate action](framed_cusp_middle_reflection.md)
+with diagonal longitudinal action suffices at thickness one if
+it preserves the embedded cut and acts on the binary residue by
+a determinant ratio different from one. The reflection example
+has no endpoint exchange and no block-monomial stabilizer.
+The [local reflection criterion](nilpotent_endpoint_reflections.md)
+only requires a first-order algebra involution at one endpoint
+with compatible residue and minor frames. One actual pair admits
+such lifts at both ends through the first-order pencil. Another
+balanced actual pair excludes even bare first-order involutions
+at both ends. On that control the [mixed Jacobian transfer](endpoint_jacobian_transfer.md)
+gives a separate source relation. The mixed minor is divisible
+by \((zw)^3\) modulo the actual equations, so its restriction
+vanishes on each full special endpoint algebra.
+The [sign-symmetry theorem](chow_acm_parity_vanishing.md)
 proves vanishing for every sign-invariant ACM translated arrangement,
 regardless of Hilbert numerator. Both invariant pure hulls of a hypothetical
 sole-supported CI must be non-ACM and have the
@@ -510,6 +541,17 @@ all-cases question is what the actual equations force on descent across
 the cusp. In characteristic zero, a source-imposed torsion relation on
 the cusp class would suffice. The fixed-carrier divisor construction
 tests one way to obtain such a relation.
+The [coalescing spectral modulus](spectral_cusp_pole_and_addition.md)
+identifies the divided difference of the nodal ratio with the
+cusp class and the residue at spectral infinity, up to the stated
+sign and norm degree. Known actual norms already generate the
+ordinary cusp ring in the completion, the smallest possible fixed
+target for universal norm descent.
+For a fixed actual source the [torsion comparison](framed_norm_torsion_coalescence.md)
+rules out generic torsion when one spectral mark remains fixed.
+With two moving marks, torsion surviving coalescence is equivalent
+to ramification of the same norm at infinity. This gives another
+form of the open source implication.
 Actual-family cohomology and linked-colon specialization have their own
 explicit correction modules. Their defects are not a single invariant.
 

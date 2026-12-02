@@ -163,6 +163,9 @@ If \(4t-7j\ge-1\), this quotient has zero \(H^1\): in its kernel
 sequence the source has zero \(H^1\) and the kernel has zero \(H^2\).
 This remains valid if \(\mathcal G_j\) has torsion; no normal-flatness
 or line-bundle hypothesis on the layers is imposed.
+The [paired residual endpoint bound](paired_residual_endpoint_bound.md)
+extends this filtration to arbitrary mixed multiplicities by separating
+the actual residual primary pieces at both endpoints.
 
 It follows by the finite filtration that
 \[

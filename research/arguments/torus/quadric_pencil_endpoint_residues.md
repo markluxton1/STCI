@@ -173,6 +173,11 @@ The ambient minor \(M_{12}\) has a compensating response:
 In the [canonical-quadric interpretation](canonical_quadric_pencil_geometry.md#second-fundamental-forms-at-the-two-avoided-vertices),
 this measures the same weighted quadratic bending. Equation (6)
 uses the exact \(3:1\) quartic branching, not just endpoint confinement.
+The [first-order endpoint reflection](nilpotent_endpoint_reflections.md)
+gives a sufficient condition for the linear coefficient in (8) to
+vanish on the full local algebra with its original frame. Such
+reflections can exist to first order and fail to preserve the
+framed response at higher order.
 
 ## What global reciprocity establishes
 

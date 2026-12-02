@@ -182,8 +182,13 @@ The [selected-block CI family](../../arguments/torus/intrinsic_limits_linked_rao
 has explicit full intrinsic limits. The two directions can share a
 non-ACM pure hull with nonstandard Rao parity and have different finite
 endpoint corrections at zero moment. The [marked cusp trace](../../arguments/torus/marked_cusp_trace_modules.md)
-also distinguishes fixed-Chow source presentations. The open geometric
-question concerns source-imposed relations on the marked multiplication.
+also distinguishes fixed-Chow source presentations. Ordinary
+normalization pullback adds torsion carrying the opposite first jet,
+and its torsion-free quotient retains the marked trace. The
+[strict graph gap](../../arguments/torus/strict_cusp_graph_gap.md)
+varies at fixed bidegree and cycle, and can stay constant when a shear
+changes the moment. The open geometric question concerns source-imposed
+relations on the marked multiplication of the quotient.
 
 The [common translation graph](../../arguments/torus/spectral_translation_projection_graph.md)
 places the marked tangent directions and the exceptional line marking
@@ -196,6 +201,50 @@ is presentation-dependent. The
 [relative plane section](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
 already reduces its supported relative class to the spectral moment
 before pushforward.
+The [quadric-pencil comparison](../../arguments/torus/spectral_cusp_pencil_descent.md)
+shows that the full pencil and endpoint scheme can fail ordinary cusp
+descent. Moving a carrier cut changes its norm by explicit fixed-point
+evaluations. Cuts through the crossing give an all-pair ramified model
+for the corrected aggregate norm.
+The [fixed-cut identity](../../arguments/torus/ramified_slice_norm_and_endpoint_divisors.md)
+identifies that normalized norm with \(\det(1-tA_H)\) for spectral
+multiplication \(A_H\) on the actual affine plane section.
+The ordered ruling class forces its
+carrier function to have a nonzero normalized divisor on each generic
+carrier component. The [two-endpoint contraction](../../arguments/torus/spectral_cusp_endpoint_contraction.md)
+does give a map to the cusp. Its contact divisor depends on the actual
+ideal and can have a nonzero period for a balanced Chow cycle.
+The [residual endpoint bound](../../arguments/torus/paired_residual_endpoint_bound.md)
+uses both endpoint attachments to force an original eigen-equation
+for specified mixed multiplicities, and hence zero mixed norm jet.
+The [separated longitudinal cut](../../arguments/torus/separated_longitudinal_cusp_cut.md)
+gives the weighted spectral divisor on either strict endpoint cut.
+The original endpoint ideals together with the pencil frames give
+the weighted norm. The [paired conormal refinement](../../arguments/torus/paired_conormal_endpoint_separation.md)
+uses the complementary conormal directions at the two ends to improve
+the uniform eigen-equation bound.
+The [embedded endpoint frames](../../arguments/torus/two_endpoint_cut_frames.md)
+determine the first moment from the two complete static cuts and
+force descent under a nontrivial scaling symmetry of one cut.
+The [joint endpoint exchange](../../arguments/torus/matched_endpoint_exchange.md)
+forces vanishing through the preserved thickness even when neither
+individual plane cut has scaling symmetry.
+The [middle-coordinate reflection](../../arguments/torus/framed_cusp_middle_reflection.md)
+fixes both endpoints and forces vanishing from the same residue
+without assuming the action preserves \(xy\).
+The [first-order endpoint reflection](../../arguments/torus/nilpotent_endpoint_reflections.md)
+can be confined to a single full nilpotent endpoint algebra
+over the dual numbers, with the ordered residue and minor
+retained. Actual examples distinguish bare and framed lifts.
+The [mixed Jacobian transfer](../../arguments/torus/endpoint_jacobian_transfer.md)
+can force local vanishing without an involution by comparing
+the marked ambient minor through nested complete intersections.
+For [intrinsic eigen-equations](../../arguments/torus/intrinsic_eigen_cut_precision.md),
+thickness \(\ell\) determines \(3\ell-1\) moments.
+The [single-factor shear](../../arguments/torus/factorable_frame_shear.md)
+has no flat first-order image after blowdown for an actual
+source. The [tilted conormal jets](../../arguments/torus/tilted_endpoint_conormal_jets.md)
+use one coupled evaluation map to improve the separation range.
 
 The [residual Cartier model](../../arguments/torus/quadric_residual_cartier_geometry.md)
 keeps just the first cusp gap and admits a finite graph from every actual
@@ -303,6 +352,13 @@ norm](../../arguments/torus/spectral_boundary_modulus.md#every-actual-pair-has-s
 exists for every actual translated-cycle pair. Its aggregate first jet
 recovers the source residue, and a geometric cancellation criterion
 covering all pairs remains open.
+The [spectral pole and addition](../../arguments/torus/spectral_cusp_pole_and_addition.md)
+explain how the same residue is read by the cusp differential and by
+the divided difference of a nodal gluing ratio. The ordinary cusp is
+the smallest complete target the known norms permit.
+The [framed torsion comparison](../../arguments/torus/framed_norm_torsion_coalescence.md)
+identifies an exact two-moving-mark nodal identity arc with
+ramification of the norm at spectral infinity on the same source.
 
 [Section parity](../../arguments/torus/chow_section_parity_defect.md)
 identifies a necessary defect for nonzero moment on an invariant pure hull.
@@ -317,7 +373,7 @@ boundary](../../arguments/torus/universal_first_moment_proof_boundary.md)
 and the [cross-framework
 comparison](../../arguments/torus/universal_first_moment_corpus_review.md).
 
-The [spectral forgetful collision-strata account](../../arguments/torus/spectral_forgetful_collision_strata.md) applies the existing residual-speciality results to the spectral partition: for larger degree at least six, every possible nonzero-moment component of the image closure lies in collision excess at least three. The reduced \((6,6)\) spectral image has dimension at most six before scaling, so a universal hypersurface model is not justified. Whole support-block deletion and its algebraic collision compatibility, not automatic reconstruction of a repeated occurrence, is the relevant comparison. See the [conversation record](../../investigations/spectral-forgetful-chat/README.md).
+The [spectral forgetful collision-strata account](../../arguments/torus/spectral_forgetful_collision_strata.md) applies residual speciality to the spectral partition. A component with nonzero generic moment has collision excess at least three for \(b\ge6\), at least four for \(b\ge8\), and at least five for \(b\ge9\). The reduced \((6,6)\) spectral image has dimension at most six before scaling, so a universal hypersurface model is not justified. Whole support-block deletion and its algebraic collision compatibility retain the actual multiplicities. See the [conversation record](../../investigations/spectral-forgetful-chat/README.md).
 
 The [quartet spectral and directional filtration account](../../arguments/torus/chow_spectral_directional_filtration.md) connects the finite multiplication algebra and symplectic pairing with the middle exceptional curve of the \(A_3\) quotient. It records why the CI Hilbert function alone does not force vanishing, why an actual torus limit can lose base flatness, and how simultaneous directional powers constrain the central binary ideal for sole support. Its follow-up identifies the outer nilpotent-layer bundles and a zero-moment multiplication-defect control. Further filtration work is parked pending a meaningful link to the moment.
 

@@ -225,6 +225,10 @@ Triviality modulo \(z^{r+1}\) is equivalent to the first \(r\) power
 sums vanishing. This identifies higher retained information; it predicts
 no higher universal CI vanishings and imposes no classification requirement
 on the first-moment investigation.
+The [spectral pole comparison](spectral_cusp_pole_and_addition.md)
+realizes the additive coefficient as the divided difference of the
+nodal ratio and as a residue. Two actual norm germs generate the
+ordinary cusp ring, giving a sharp fixed target for universal descent.
 
 ## Sources and scope
 

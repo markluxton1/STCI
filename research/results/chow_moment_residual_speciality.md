@@ -12,6 +12,27 @@ proofs:
       state: accepted
       basis: reconstructed
       at: "#review"
+  - name: paired endpoints for mixed residual multiplicities
+    at: "research/arguments/torus/paired_residual_endpoint_bound.md#the-residual-conductor-estimate"
+    using: [STCI-R-0020, STCI-R-0084]
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
+  - name: paired conormal separation of residual pieces
+    at: "research/arguments/torus/paired_conormal_endpoint_separation.md#the-uniform-estimate"
+    using: [STCI-R-0020, STCI-R-0084]
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
+  - name: coupled conormal jet evaluation at the endpoints
+    at: "research/arguments/torus/tilted_endpoint_conormal_jets.md#two-degree-eight-consequences"
+    using: [STCI-R-0020, STCI-R-0084]
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
 ---
 # Residual speciality and first-moment vanishing
 
@@ -71,6 +92,40 @@ If every multiplicity is at most two, the residual is the reduced union
 The proof states the configuration-sensitive orders and uniform degree
 consequences; this is a sufficient source criterion, not a converse.
 
+In characteristic zero, allow arbitrary mixed residual multiplicities
+and write \(d_i\) for the generic nilpotence index on each nonempty
+residual primary piece. The multiplicity bound \(d_i\le n_i-1\) permits
+using \(n_i-1\) in place of \(d_i\) throughout. Put
+\[
+ \alpha_i=\sum_{j\ne i}d_j(3+\mathbf1_{u_i=u_j}),\qquad
+ \beta_i=\sum_{j\ne i}d_j(3+\mathbf1_{v_i^2/u_i^3=v_j^2/u_j^3}).
+\]
+Then \(4(b-4)\ge\max_i\{\alpha_i+\beta_i+7(d_i-1)\}-1\)
+implies the residual-cohomology vanishing and forces symmetry of the
+original smallest-degree equation space. In particular it suffices that
+\(b\ge8\) and the spectral collision excess is at most three.
+See [the paired endpoint bound](../arguments/torus/paired_residual_endpoint_bound.md).
+
+The [paired conormal separation](../arguments/torus/paired_conormal_endpoint_separation.md)
+also gives a uniform sufficient condition using \(d=\sum_i d_i\):
+\(4(b-4)\ge7(d-1)-1\) for nonempty residual. It absorbs the
+extra cost of opposite partners by using the two conormal directions
+of their shared cubic. For spectral collision excess at most \(e\),
+it suffices that \(4b\ge7e+8\), in particular \(b\ge9\) for \(e=4\).
+The same proof gives a stage-dependent bound for matching cubic
+groups, and weighted separators lower the bound further on the
+stated noncollinear mixed-multiplicity loci.
+
+For \(b=8\), two repeated supports of multiplicities \((4,2)\)
+or \((3,3)\), with simple companions and distinct cubic
+parameters at both ends, have residual speciality at most one.
+It vanishes off the paired jet-rank locus stated in the proof.
+Thus the moment vanishes off that locus and throughout the
+distinct-cubic locus if \(a=b=8\), by the source-parity criterion.
+The same jet proof gives a separate higher-index range with
+one reduced neighboring residual piece.
+See [the tilted endpoint calculation](../arguments/torus/tilted_endpoint_conormal_jets.md).
+
 [Proof and precise boundaries](../arguments/torus/chow_moment_residual_speciality.md).
 
 ## Limitations
@@ -101,3 +156,14 @@ check. The proof retains inherited low-degree and regular-initial inputs.
 The source-parity dimension consequence was independently reconstructed
 in the current contribution, including the one- and two-dimensional
 actual generator spaces and the use of the inherited source identity.
+Independent review of the mixed-multiplicity extension reconstructed
+the pure primary closures, the thick endpoint separators and the
+conormal filtration after its Cartier twists. The same reconstruction
+checked the nilpotence-index version and the uniform small-excess range.
+Separate independent reviews reconstructed the complementary conormal
+frames, the twisted monomial maps into the actual kernel layers, and
+the reduced remainder argument. The weighted polynomial separators
+and the two mixed-multiplicity applications were checked separately.
+The tilted jet proof received independent reconstruction of its
+actual source-lattice comparison, common degree-eight blocks, zero
+tilts and higher-index simple-neighbor sufficiency.

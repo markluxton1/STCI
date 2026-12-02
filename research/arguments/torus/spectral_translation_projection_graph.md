@@ -58,6 +58,10 @@ To include repeated structures, let \(A_\infty\) be the completed local algebra 
 
 ## 4. The fixed algebra marks the same origin
 
+The [first-order shear comparison](factorable_frame_shear.md)
+shows that the one-sided shift cannot descend to a flat
+embedded deformation with the given original CI as special fiber.
+
 In \(E\), multiplication by \(U=xy\) is a degree-two operator. Its characteristic polynomial over \(K\) is \(\prod_i(\lambda-q_i zw)^{4n_i}\) and its trace is \(4M_1zw\), since projection to \([z:w]\) has degree four on each component. The spectral relation \(\mathcal H(U,zwI)=0\) holds by the generic local lengths and torsion-freeness. For sole support on the fixed quartic, \(U=zwI+N\) with \(N^m=0\).
 
 There is no linear or quadratic form in the actual ideal. A translated quartic spans \(\mathbf P^3\) and has a unique smooth quadric carrier. A quadratic form in the CI ideal would be a generator and a common carrier. All supported quartics on it have the same ruling class \((1,3)\) up to a common interchange, so their positive sum cannot be the divisor of type \((b,b)\) cut by a second generator. In particular \(E_1,E_2\) agree with the ambient polynomial ring in those degrees.
