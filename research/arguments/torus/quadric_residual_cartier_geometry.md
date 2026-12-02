@@ -140,6 +140,35 @@ exactly one and makes them \((2,2,m)\) complete intersections.
 A flat family crossing into balance acquires a length-one embedded
 point at the cusp; pure closure does not commute with that limit.
 
+### The spectral cusp as a curve of directions
+
+The same intermediate surface gives a rational map to the spectral
+cuspidal cubic \(E_{\mathrm{sp}}:Y_E^2 Z_E=X_E^3\). Its three global cubic
+sections are
+\[
+ [Ybw:xw^2:Y^3]=[Yh^2:h^3:Y^3].
+\]
+On the normalization this is the cusp parametrization
+\(P(q)=[q:1:q^3]\) with \(q=Y/h\). On the chart \(w=1\) at the
+point \(s=Y=0\), the normalized arcs \(Y=q s\) approach the same point
+with different constant images \(P(q)\), so the map cannot extend at
+this point. On the blowup of the normalized chart at \((s,Y)=(0,0)\),
+\([Y:s]\) is a morphism to the slope line, and its restriction to the
+exceptional line gives the normalization map of \(E_{\mathrm{sp}}\).
+Thus the spectral curve models a line of directions at the point of
+the longitudinal cusp surface.
+
+On the blowup chart with \(t=s/Y\), the normalized equation of the weighted
+divisor is \(h_0Y^m\prod_i(1-q_i t)^{n_i}\). Dividing the exceptional
+factor \(Y^m\) gives the spectral divisor on the exceptional line together
+with its normalized first-neighborhood function at \(q=\infty\). This
+division is regular in the blowup chart. Descent of the weighted divisor
+on the original cusp surface still requires (C4). The construction gives
+a map of directions and a comparison of functions, with \(s\) along the
+curve and \(t=s/Y\) along the slope line.
+Independent review checked the cubic sections, the two blowup charts
+and the preservation of the weighted divisor on the exceptional line.
+
 ## Retaining both actual equations in the comparison
 
 Now start with an arbitrary actual proper CI \(Z=V(F_a,G_b)\) whose

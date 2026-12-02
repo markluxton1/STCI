@@ -171,6 +171,11 @@ division it descends even for an unbalanced spectrum. Division
 as a regular section is exactly the extra assertion needed.
 
 The norm comparison places the same gap on the spectral line.
+On the normalized intermediate chart, blowing up the point where the
+weighted curves meet makes the spectral line the exceptional line of
+directions. The [map from that line to the cuspidal cubic](spectral_cusp_pole_and_addition.md#the-marked-slope-line-and-its-divisor-class)
+turns the weighted cycle into a degree-zero class in \(\mathbb G_a\)
+relative to the distinguished slope zero.
 For every actual pair, a generator replacement avoiding the
 pencil base lines, followed by factorization and normalized
 general plane cuts, supplies ordinary principality. The

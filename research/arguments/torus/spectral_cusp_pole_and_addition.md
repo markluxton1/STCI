@@ -7,6 +7,52 @@ nodal ratio becomes this additive period. The calculation keeps the
 first derivative of the ratio, which is the information retained
 by the two equation frames after blowdown.
 
+## The marked slope line and its divisor class
+
+The spectral pencil gives \(q=xy/(zw)\). On the
+[strict projection graph at the physical endpoint](spectral_translation_projection_graph.md#3-the-marked-tangent-directions-at-the-endpoint),
+the two tangent coordinates on \(w=1\) are \(h=z/x\) and \(y\). A branch
+of mark \(q_i\) has \(y=q_i h\), and an exceptional line of the full
+equation pullback marks slope zero. Thus the spectral line has a tangent
+interpretation with a distinguished zero. Pinching its doubled infinity
+to one point gives the marked spectral cubic \(E_{\rm sp}\). Equivalently
+the normalization map is \([Q:S]\mapsto[QS^2:S^3:Q^3]\). Near infinity
+it keeps \(t^2,t^3\) for \(t=S/Q\). On the
+[intermediate cusp surface](quadric_residual_cartier_geometry.md#the-spectral-cusp-as-a-curve-of-directions),
+the same map is supplied by three cubic sections. The blowup of the
+normalized endpoint chart exhibits the spectral line as its exceptional
+line of directions.
+
+For the marked origin \(O=P(0)\), the Abel map
+\(P(q)\mapsto[\mathcal O_{E_{\rm sp}}(P(q)-O)]\) is an isomorphism of the
+smooth locus with \(\operatorname{Pic}^0(E_{\rm sp})\simeq\mathbb G_a\).
+The group is the quotient of the normalization units by the units of the
+cusp. A normalized unit has the form \(1+bt\) modulo \(t^2\), and
+multiplication adds \(b\). Choose the sign for which the point \(P(q)\)
+has coordinate \(q\). For \(D=\sum_i n_iP(q_i)\) of positive degree \(m\),
+its class relative to \(mO\) is then \(M_1\). In characteristic zero,
+\(D\sim mP(M_1/m)\), with a unique smooth point in this role. UM1 says
+that this center of the full weighted divisor is the geometrically
+marked zero. Sending the center back along the pencil gives the
+[mean quadric](canonical_quadric_pencil_geometry.md#a-mean-quadric-and-an-infinitesimal-intersection-criterion),
+the unique repeated member matching the weighted arrangement on the
+doubled infinity quadric. Equivalently the divisor belongs to \(|mO|\),
+which records the full Cartier multiplicities on the smooth locus. The familiar
+collinearity criterion is its degree-three plane form. The
+[actual fixed cubic carrier](../../literature/cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
+supplies such a line from its mate, also when roots coincide.
+
+The [full pencil graph](spectral_cusp_endpoint_contraction.md#from-the-arrangement-to-the-pencil)
+maps to \(E_{\rm sp}\) through the spectral line, keeping the two
+horizontal endpoint sections. A transverse longitudinal cut pushes
+the actual cycle to \(4D\). In contrast, the two-section Stein gluing
+may give a different divisor of contact multiplicities. The
+[explicit balanced control](spectral_cusp_endpoint_contraction.md#a-nonzero-gluing-period-for-a-balanced-pair)
+has a nonzero contact period. The cycle pushforward and the gluing
+construction measure different data even on the same pencil graph.
+[Rosenlicht's generalized Jacobian](https://www.jstor.org/stable/1969715)
+gives the group interpretation of the pinch.
+
 ## The rank-two modulus
 
 Work in characteristic zero. For the weighted spectral divisor
@@ -98,6 +144,26 @@ If the embedded cut is invariant under the
 [matched endpoint exchange](matched_endpoint_exchange.md), it
 gives the stronger equality that forces their individual vanishing.
 
+The connection with the two actual equations can be seen before taking
+any trace. The quartic tangent identities in the actual CI make the
+Jacobian of the restriction to \(zw=txy\) at the first endpoint equal to
+\(M_{xy}-2tM_{zw}\), where \(M_{ij}=F_iG_j-F_jG_i\). Its residue is the
+constant intersection length. The ambient minor \(M_{xy}\) has residue
+derivative \(4M_1\) there, which is exactly the compensation for the
+term \(-2tM_{zw}\). At \(t=0\), \(M_{zw}\) on either full endpoint cut
+is \(2M_1/(ab)\) times its plane Jacobian in the local frame. The
+residue signs are opposite with the global orientation. Equivalently
+\(M_{zw}/(zw)\) gives on the normalized physical branches the logarithmic
+forms with residues \(2n_iq_i\) at one end and \(-2n_iq_i\) at the other.
+Regularity on the arrangement asks for the sum at each physical endpoint
+to vanish. On the spectral cusp the same class is read by the single
+residue against \(dq\). This compares the two residue obstructions via
+the actual lengths and tangent identities. The two physical signs alone
+give their sum, whereas a source argument must give one-sided regularity,
+equivalently \(M_{zw}\in(F,G,zw)\).
+[Moving endpoint Jacobian](quadric_pencil_endpoint_residues.md#why-constant-intersection-length-does-not-give-stationarity)
+and [the full endpoint socle](normal_motion_endpoint_restriction.md#the-actual-jacobian-class-is-already-an-endpoint-socle-class).
+
 ## Addition from the actual scheme to the cusp
 
 Adding weighted cycles multiplies their \(h_D\)'s. At the scheme
@@ -129,6 +195,17 @@ the top layer has moment \(-1\) and its complementary quotient
 has moment \(+1\). Both contributions belong to the same marked
 determinant comparison. Passing only to the normalized reduction
 requires restoring the cycle weights separately.
+
+The ordinary first-order movement of the two endpoint divisors on the
+original scheme gives opposite classes \([q]\) and \(-[q]\) in
+\(H^1(\mathcal O_Z)\), up to orientation. The class \([q]\) is the
+connecting image of \(xy\) for the pencil \((z,w)\) and is nonzero on
+an actual entirely translated CI. The framed determinant can still have
+zero first coefficient. Replacing \(xy\) by \(xy+c zw\) leaves those
+endpoint divisors and their ordinary classes unchanged to first order,
+while the normalized determinant coefficient changes by \(-4mc\).
+Thus the class on the spectral cusp uses the distinguished lift of the
+pencil direction. [The two Cartier divisors and their framed norm](separated_longitudinal_cusp_cut.md#the-framed-comparison-on-the-original-scheme)
 
 Over characteristic zero the additive class has no nonzero torsion.
 A source relation making the **framed** class torsion would therefore
