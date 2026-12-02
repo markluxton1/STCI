@@ -318,4 +318,7 @@ forgetting the carrier would be substantive. No such general
 map is known. The proved invariant coverage is unchanged.
 
 This investigation supplements the existing fixed-carrier and LC9
-proofs. The relative presentation concerns the chart of §4.
+proofs. The relative presentation concerns the chart of §4. The
+[Cartier boundary calculation](../../literature/cuspidal_periods_relative_classes.md#cartier-limits-in-the-invariant-mate-chart)
+uses its fixed divisor class to control Cartier Hilbert limits and
+the possible local orders at the conductor, including coalescence.

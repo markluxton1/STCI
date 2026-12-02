@@ -294,6 +294,13 @@ is only the first possible test, and its vanishing is not a higher-order or
 all-component theorem. Generic component analysis can use weighted strata;
 local analysis must include their possible splitting branches.
 
+The [exact crossed-parity incidence](sign_source_controls.md#exact-translated-cycle-incidence-in-the-parity-family)
+tests reduced directions in a different slice of the actual equations.
+Translated members have fixed reduced support there. At nonzero
+moment a positive-dimensional component gives a fixed-Chow hyperbola,
+which forces an actual balanced subcycle. In the absence of a balanced
+subcycle the slice gives no moving reduced translated source.
+
 The [literature comparison](../../literature/chow_realization_connections.md)
 supplies compatible norm functors, symplectic Hilbert geometry and a
 boundary-restriction model retaining Tor and ideal maps. It does not

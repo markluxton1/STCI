@@ -135,7 +135,11 @@ The [conjugate-pair section hull](results/sign_symmetrized_source_defect.md),
 and [integral first-jet product](results/integral_first_jet_lifting.md)
 compare different constraints on actual equation sources. The
 [cross-framework synthesis](arguments/torus/universal_first_moment_corpus_review.md)
-tracks their implications for moment vanishing.
+tracks their implications for moment vanishing. The
+[exact crossed-parity incidence](arguments/torus/sign_source_controls.md#exact-translated-cycle-incidence-in-the-parity-family)
+is finite on the reduced parameter torus for a cycle without a
+nonempty balanced subcycle. A moving probe for such sources needs
+equation changes beyond parity rescaling.
 
 For generically repeated sources, the
 [square-zero marked pairing](arguments/torus/marked_pairing_rao_socle.md)

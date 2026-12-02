@@ -124,11 +124,11 @@ at both ends. On that control the [mixed Jacobian transfer](endpoint_jacobian_tr
 gives a separate source relation. The mixed minor is divisible
 by \((zw)^3\) modulo the actual equations, so its restriction
 vanishes on each full special endpoint algebra.
-The [crossed-parity pencil](sign_source_controls.md#4-fixed-and-moving-components-of-the-crossed-pencil)
-forces a hypothetical sole-support source to acquire residual
-support in the generic member of \(st=1\). This distinguishes
-the original source from its deformation and supplies no
-new vanishing claim on the original pair.
+The [exact crossed-parity incidence](sign_source_controls.md#exact-translated-cycle-incidence-in-the-parity-family)
+forces a hypothetical sole-support source of type \((a,b)\) to
+have at most \(a+b\) sole-supported parameters in its independent
+parity family, all on \(st=1\). The bound controls deformations in
+this slice of the original equations.
 The [sign-symmetry theorem](chow_acm_parity_vanishing.md)
 proves vanishing for every sign-invariant ACM translated arrangement,
 regardless of Hilbert numerator. Both invariant pure hulls of a hypothetical

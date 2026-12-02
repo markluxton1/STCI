@@ -219,6 +219,59 @@ reconstructed from the [crossed-carrier investigation](../../investigations/dec0
 The deduction concerns the generic deformation. It gives no
 vanishing for the original pair on its own.
 
+### Exact translated-cycle incidence in the parity family
+
+Assume \(Z_{1,1}=V(F,G)\) has entire translated cycle with reduced
+support \(Y\). For \(s,t\ne0\), any translated quartic in \(Z_{s,t}\)
+is fixed by \(\tau\), so it is also in \(Z_{-s,-t}\). Adding and
+subtracting the two restrictions of each row shows that all four
+parity parts vanish on it. Conversely, applying the same argument at
+\((1,1)\) shows that \(Y\) is contained in the common zero set of the
+parity parts, hence in every \(Z_{s,t}\). In particular, every member
+with entire translated cycle has support \(Y\). This is the
+[fixed-support observation](../../investigations/dec01-cuspidal-family/endpoint-framing-and-crossed-carrier.md#7-independent-parity-pencils-and-the-fixed-carrier)
+from the crossed-carrier investigation.
+
+There are finitely many cycles with support \(Y\) and total
+multiplicity \(ab/4\). The reduced translated incidence in
+\((\mathbf G_m)^2\) is the inverse image of these points under
+the full Chow morphism, so it is closed in that parameter torus.
+The ordered first-jet residue scales by \(st\) because the first
+projection-normal layer of each row comes from its nonstandard
+parity part. On the translated incidence this gives
+\[
+                       M_1(Z_{s,t})=st\,M_1(Z_{1,1}).
+\]
+If \(M_1(Z_{1,1})\ne0\), there are only finitely many values of \(st\)
+on the incidence. Each positive-dimensional component is then a whole
+hyperbola \(st=c\), and its full Chow cycle is constant. The crossed
+specialization above forces both gcds \(A,B\) to have positive degree
+if such a hyperbola occurs. The resulting \(V(A,B)\) is a nonempty
+actual balanced subcycle of \(Z_{1,1}\), since \(F,G\) belong to
+\((A,B)\). Thus the reduced translated incidence is finite if no
+nonzero multiplicity vector \(0\le n'_i\le n_i\) on the original
+cycle has weighted moment zero.
+
+For sole support, every translated member has the same full cycle
+\(m[C]\), with \(M_1=mq(C)\ne0\), so all such parameters lie on
+\(st=1\). There are at most \(a+b\) geometric parameters there.
+Normalize the [full line resultant](chow_source_parameter_geometry.md#the-general-map-and-what-its-image-description-provides)
+by its value on \(L=V(z,w)\), which is nonzero and constant
+because the binary center is fixed. On any fixed line \(\ell\), the normalized
+resultant for \(Z_{s,1/s}\) has Laurent exponents between \(-a\)
+and \(b\) by bihomogeneity of the resultant in the two rows.
+The Chow map on this hyperbola is nonconstant by the generic
+residual support conclusion. Thus on some line the difference
+from the normalized Chow form of \(Z_{1,1}\) is a nonzero Laurent
+polynomial. Multiplying it by \(s^a\) gives a polynomial of degree
+at most \(a+b\) vanishing at every parameter with sole support.
+
+Independent correctness review on December 2 reconstructed the
+fixed-support argument, Chow closedness, application of the crossed
+specialization, and resultant bound. The conclusion concerns the
+reduced incidence in this slice of a fixed pair. Directions in the
+full space of homogeneous equations remain outside the bound.
+
 ## 5. The reduced quartet has directional Hilbert indeterminacy
 
 There is a geometric explanation of the reduced quartic's cyclic defect,

@@ -27,9 +27,18 @@ UM1 asks whether \(h_1=[A^{m-1}B]\mathcal H_\sigma=0\) in
 characteristic zero, equivalently \(M_1=-h_1/h_0=\sum_i n_i u_i/v_i=0\)
 on the translated interior. The affine residue comparisons below use this
 established interior chart.
-It would exclude sole support, but is stronger than necessary for STCI.
-A contained translate, a translated fundamental cycle, a pure embedded
-scheme, and an actual pair remain different objects.
+UM1 would exclude sole support, where \(M_1\) is the multiplicity
+times the nonzero spectral mark.
+
+The [proved coverage](universal_first_moment_proof_boundary.md#target-and-proved-coverage)
+includes reduced cycles, sign-eigen generators, and substantial
+simple/double and low-collision ranges. The common gap is how the same
+two global equations constrain the weighted Chow image on the remaining
+incidence components. The cusp expresses this as a marked descent
+condition. The [parity-family comparison](sign_source_controls.md#exact-translated-cycle-incidence-in-the-parity-family)
+shows that some natural deformations are too restrictive to test the
+general question: when the cycle has no nonempty balanced subcycle,
+the reduced translated incidence in the parity slice is finite.
 
 A major changed interface concerns **homogeneous generation and its actual
 presentations**. This does not replace exact fixed-carrier existence criteria
@@ -786,12 +795,19 @@ class remain open, as does realization of these configurations.
 The [relative invariant carrier audit](../../investigations/dec01-cuspidal-family/relative-conductor-realization-audit.md#4-actual-quartic-carrier-why-the-relative-zero-is-the-mate-fiber)
 identifies a normalized quartic-carrier mate chart with the
 Picard-zero locus, including nonreduced parameter directions.
-The [crossed-parity comparison](sign_source_controls.md#4-fixed-and-moving-components-of-the-crossed-pencil)
-forces a balanced actual subcycle if the generic deformation
-stays on the original translated support. In the sole-support
-case it must instead acquire residual curves. These comparisons
-use distinct source constructions and leave the general
-same-pair implication open.
+The [Cartier boundary calculation](../../literature/cuspidal_periods_relative_classes.md#cartier-limits-in-the-invariant-mate-chart)
+shows that Hilbert limits in this fixed divisor class stay Cartier
+and computes the allowed local orders at the conductor. The fixed
+class comes from the invariant mate proof for this chart.
+The [exact crossed-parity incidence](sign_source_controls.md#exact-translated-cycle-incidence-in-the-parity-family)
+has fixed reduced support throughout its translated locus. At a
+nonzero-moment source, each curve component of that locus is a whole
+fixed-Chow hyperbola and forces an actual balanced subcycle. Without
+a balanced subcycle the reduced incidence is finite in this family.
+In the sole-support case there are at most \(a+b\) geometric
+parameters. The bound concerns scalar rescalings of the two
+nonstandard parity rows. The general source incidence and cusp
+descent remain open.
 
 The [marked residual complex](marked_residual_complex_comparison.md#central-specialization-is-not-recomputation-of-the-cycle-module)
 and the [Rao-socle pairing](marked_pairing_rao_socle.md) concern the same
@@ -913,3 +929,11 @@ bounded source question against the broader cusp alternative.
 The subsequent pass through those relationships changed neither
 coverage nor the choice of question. Earlier proof and exact-replay
 evidence remains scoped to its owners.
+
+The December 2 deep dive used the six review perspectives to compare
+both new bounds with the actual source incidence. The one-plane
+Koszul class, fixed-cycle Chow differential and cusp attachment
+divisor provide no extension to arbitrary source directions. The
+Cartier limit argument uses the line bundle supplied by the invariant
+mate. These comparisons narrow the available probes while leaving
+the general same-equation implication as the leading question.

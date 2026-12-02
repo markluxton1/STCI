@@ -419,7 +419,11 @@ The [crossed-pencil specialization](../../arguments/torus/sign_source_controls.m
 forces generic residual support on \(st=c\ne0\) whenever the
 original cycle has no nonempty balanced subcycle. For a
 hypothetical sole-support source this gives generic multiplicity
-on \(C\) less than \(m=ab/4\) along \(st=1\).
+on \(C\) less than \(m=ab/4\) along \(st=1\). The
+[later exact-incidence comparison](../../arguments/torus/sign_source_controls.md#exact-translated-cycle-incidence-in-the-parity-family)
+uses Chow closedness to show finiteness in the parity-parameter torus
+when the original cycle has no nonempty balanced subcycle. The
+sole-support specialization also gives a resultant degree bound.
 
 Assume now that the parity parts of \(F\) are coprime, as in the
 Cartier comparison in §7, or use \(G\) when its parity parts

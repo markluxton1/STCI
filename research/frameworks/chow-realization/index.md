@@ -209,8 +209,12 @@ zero scheme of a relative Picard class, including over nonreduced
 coefficient bases. The common cusp quotient records the first descent
 equation.
 The [cuspidal-family coverage map](../../investigations/dec01-cuspidal-family/coverage-and-second-pass.md)
-also traces the independent crossed-parity pencil and the open
-question of extending conductor descent to arbitrary actual pairs.
+also traces the open question of extending conductor descent to
+arbitrary actual pairs. The
+[exact crossed-parity incidence](../../arguments/torus/sign_source_controls.md#exact-translated-cycle-incidence-in-the-parity-family)
+keeps the reduced support fixed throughout its translated locus.
+For a cycle without a nonempty balanced subcycle, that reduced
+parameter locus is finite.
 The [quadric-pencil comparison](../../arguments/torus/spectral_cusp_pencil_descent.md)
 shows that the full pencil and endpoint scheme can fail ordinary cusp
 descent. Moving a carrier cut changes its norm by explicit fixed-point

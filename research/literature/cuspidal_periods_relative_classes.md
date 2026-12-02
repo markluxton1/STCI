@@ -208,6 +208,59 @@ Thus even this exact weighted plane section, its two equations, equal absolute K
 
 See [the Newton-defect and residue argument](../arguments/torus/toric_residue_newton_defect.md) for the full calculation, known balanced control, presentation-dependence, unbalanced plane control, and precise stopping point.
 
+## Cartier limits in the invariant mate chart
+
+[Melo–Rapagnetta–Viviani, Equation (2.5) and Proposition 2.5](https://arxiv.org/abs/1406.2299)
+use twisted Abel maps \(D\mapsto I_D\otimes L\) to describe the
+compactified Jacobian locally for a connected reduced Gorenstein
+curve. For the integral plane quartics \(\Gamma_\beta\) of the
+[relative carrier audit](../investigations/dec01-cuspidal-family/relative-conductor-realization-audit.md#3-the-relative-picard-interpretation),
+the map distinguishes a fixed invertible ideal class from a
+general rank-one torsion-free ideal approaching the conductor.
+The known actual mate chart lies in \(|mO|\), where \(O\) is the smooth
+point at \(t=\infty\).
+
+Let the carrier parameter \(\beta\) extend over a DVR and let the
+generic divisor in this chart have degree \(m\). The relative line
+bundle is \(\mathcal O(mO)\). Its sections are precisely the
+polynomials in \(R\) with degree at most \(m\) in \(t\), by the
+normalization chart at \(O\); their monic distinct-degree basis is
+(RC3) of the carrier audit. Rescale the generic section so its basis
+coefficients are integral with at least one unit. Its special section
+is nonzero because the specialized basis still has distinct leading
+degrees. Since the fibers are integral, this extended section cuts
+a relative effective Cartier divisor, finite flat of degree \(m\).
+It is the unique Hilbert limit of the generic divisor by separatedness.
+This argument gives the relative fixed-class extension directly.
+
+The conductor ring (RC1) now restricts which boundary collisions can
+be Hilbert limits in this chart. If the special value of \(\beta\) is
+nonzero and the divisor meets the conductor point, the constants at
+\(0\) and \(\beta\) both vanish. Write its local equation as
+\(aX+bY\bmod X^2N\). At \(0\) the leading terms through degree three
+are \(-a\beta t^2+(a-b\beta)t^3\). At \(\beta\), the coefficient of
+\(t-\beta\) is \(\beta^2(a+b\beta)\). The possible positive
+normalization orders on the two branches are therefore
+\[
+ (2,j)\ (j\ge1),\qquad (3,1),\qquad (i,j)\ (i\ge4,\ j\ge2).
+\]
+The conductor ideal permits independent higher terms starting at
+order four on the first branch and order two on the second. Thus
+each pair in the list occurs for a completed local Cartier equation. At \(\beta=0\), the local ring is
+\(k[[t^3,t^4]]\), so the positive order is \(3,4\), or at least \(6\).
+Length at the singular point is the sum of the normalization orders,
+by comparing multiplication by the local equation on the curve ring,
+its normalization and their finite quotient. In particular a length-five
+limit supported at the coalesced conductor point is excluded in the
+fixed class. These restrictions are local. They do not construct
+global mates for every order in the list.
+
+This boundary calculation uses the fixed line bundle supplied by
+the actual invariant mate. The Abel-map theorem does not assign that
+line bundle to an arbitrary pair of homogeneous equations. Independent
+geometry review on December 2 reconstructed the relative Cartier limit
+and the local conductor orders, with the finite-degree restriction above.
+
 ## Literature and continuity
 
 - Rosenlicht (1954), *Generalized Jacobian Varieties*, and Serre, *Algebraic Groups and Class Fields*, Ch. V: the cusp and doubled modulus are established constructions.

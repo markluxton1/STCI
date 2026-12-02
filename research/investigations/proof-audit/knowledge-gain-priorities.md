@@ -840,14 +840,16 @@ The payoff of this bounded comparison relative to the explicit
 [two-support quartics](../../arguments/torus/two_support_quartic_source_reduction.md)
 and the crossed-carrier comparison remains provisional.
 
-The [crossed parity pencil](../../arguments/torus/sign_source_controls.md#4-fixed-and-moving-components-of-the-crossed-pencil)
-provides a complementary check. For a hypothetical sole-support
-CI the generic hyperbola member must develop residual support.
-Otherwise the two crossed gcds cut a balanced parity-eigen CI
-subcycle of the fixed quartic. With several supports such an
-inner CI can occur, and its comparison determinant is constant
-along the hyperbola. The remaining question is what the residual
-and its framed contributions do under that specialization.
+The [exact crossed-parity incidence](../../arguments/torus/sign_source_controls.md#exact-translated-cycle-incidence-in-the-parity-family)
+gives a complementary source check. At nonzero moment, each curve
+component of translated parameters is a whole fixed-Chow hyperbola
+and forces an actual balanced subcycle. Without a balanced subcycle
+the reduced parameter locus is finite. For hypothetical sole support
+all such parameters are on \(st=1\), with at most \(a+b\) values.
+A moving reduced probe for such sources needs changes to the
+equation rows beyond independent parity rescaling. The bounded
+cusp comparison above can test a different source map by checking
+the marked residual attachments before taking traces.
 
 **Bounded diagnostic for the sign link.** Ask how the sign-conjugate
 link changes when its residual degree first exceeds the line-cut length.
