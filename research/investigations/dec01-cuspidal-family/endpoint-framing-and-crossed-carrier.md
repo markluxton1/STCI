@@ -349,8 +349,13 @@ on C along st=1 is k<m, then both s=1 and s=-1 have excess m-k.
 These excesses require distinct divisorial branches over C on
 the normalization of K_1, assigned to the two different parameter
 values. By tau the fibers at the sign corners are conjugate.
-There is no established generic-drop theorem. A sufficient
-condition is that rho be nonconstant on a carrier component on
+There is no established universal generic-drop theorem. The
+[second-pass coverage audit](coverage-and-second-pass.md#5-fixed-carrier-retain-all-potential-failure-modes)
+adds a sufficient condition for hypothetical sole support: if either
+cross-parity boundary pair (F_+,G_-) or (F_-,G_+) is coprime,
+proper CI specialization forces a generic drop along st=1. This
+conditional observation is self-checked, not independently reviewed.
+Another sufficient condition is that rho be nonconstant on a carrier component on
 which the ratios define it: the generic parameter fiber then has
 a curve outside the finite fixed base curves, and a nonconstant
 rho cannot be generically constant with a prescribed scalar
