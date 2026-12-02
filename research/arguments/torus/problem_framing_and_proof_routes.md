@@ -94,26 +94,26 @@ and to compatibility imposed by one pair across different slices.
   nonzero-moment example must extend with the original coordinates
   generating the algebra and a binary CI at the origin.
   [The central extension requirement](geometry_of_translated_intersections.md#1-projection-separates-the-curves-before-it-asks-them-to-meet)
-- **For direct exclusion, use the common quadric where it adds geometry.**
-  The ruling argument is an all-degree starting point for understanding
-  what worse singularities are forced by an actual mate. Normal
-  replacement alone allows higher \(A\)-type points at simple moving zeros
-  of the first symbol in the curvilinear regime. Entirely-thick sources
-  require control of generically singular carriers. On powers of a smooth
-  quadric the two rulings also give a Picard obstruction, but actual
-  source modules can have both curve and finite-point defects. A useful
-  next comparison would bound the contributions of the actual
-  higher-index points to the weighted Cartier intersection, or show how
-  the actual two-column ideal controls those defects. The exact intersection
-  correction required by a single curve is larger at high degree than the
-  minimum needed by a collection filling the ruling capacity. If estimating
-  the correction becomes the decisive step, it can be worth returning to the
-  singleton directly, where the existing index theorem already excludes
-  normal integral carriers with every marked index at most four.
-  [The required intersection correction](../carriers/quadric_rulings_and_nodal_carriers.md#consequence-for-actual-equation-families),
-  [singleton low-index exclusion](../carriers/normal_carrier_symbolic_torsion.md#6-primitive-symbolic-triple-contradiction),
-  [normal replacement and its moving zeros](../carriers/normal_carrier_divisor_geometry.md#47-all-degree-actual-normal-carrier-replacement),
-  [punctual extensions on quadric powers](../normal-geometry/punctual_quadric_extensions.md)
+- **Use the one-quadric exclusion to test a source argument.** The nodal
+  theorem has uniform degree coverage within its carrier class. The
+  proposed extension by enlarging the class has the same feasibility
+  problem as the old carrier program. In degree four, normal quartics and
+  the three nonnormal sectional genera provided a finite exhaustion. For
+  quintics, excluding toric and Gorenstein normalizations still leaves
+  cases open. Here a simple moving zero of one generator's normal symbol
+  already gives a marked \(A_{m-1}\) singularity with one gradient zero and
+  intersection correction \(1-1/m\), with \(m\) the length of the CI.
+  The resulting gradient estimate has slack even for a singleton. The
+  existing identities already recover the exact Cartier equality for a
+  curvilinear singleton on a normal carrier. A productive use of the common quadric
+  would need a global relation from both equations, such as a comparison
+  of their restricted residual divisors that controls the full normal
+  contact. Isolated marked germs are compatible with the quadric. In the
+  entirely-thick case the normal calculation gives no comparison.
+  [Feasibility of the correction estimate](../carriers/quadric_rulings_and_nodal_carriers.md#where-the-gradient-estimate-loses-its-force),
+  [quartic exhaustion](../carriers/quartic_carrier_proof.md#7-exhaustion-useful-alternatives-and-what-remains-unproved),
+  [remaining quintic cases](../../investigations/proof-audit/knowledge-gain-priorities.md#kg06-the-nonnormal-quintic-gap),
+  [global restrictions to the same quadric pencil](canonical_quadric_pencil_geometry.md)
 - **Use the global reformulations where they supply another constraint.**
   Hartshorne–Polini's coregularity criterion asks for a simultaneous
   condition on the two sections. In the fixed quartic's usual model the
@@ -132,11 +132,8 @@ and to compatibility imposed by one pair across different slices.
   [projective boundary criterion](../equations/global_equations_and_constructions.md#p-007-an-exact-affine-to-projective-boundary-criterion),
   [complement pencil](../equations/global_equations_and_constructions.md#2-the-exact-complement-equivalence-and-its-topological-scope)
 
-These comparisons retain UM1 as the active question and give the one-mark
-stratum a sharper role in testing actual carrier geometry. Neither generic
-high-degree replacement nor another evaluation of the first coefficient
-supplies a proof route on its own. The carrier route would move up if a
-degree-uniform constraint controlled the worse singularities with their
-actual mate, or covered the entirely-thick regime. A source-to-section
-construction on the full translated locus would address the stronger
-balance claim directly.
+Keep the one-mark stratum as a test for global constraints on actual
+pairs. It gives an intermediate exclusion target and a way to check
+what a proposed argument uses. A systematic widening of carrier classes
+has no present degree-uniform mechanism. A source-to-section construction
+on the full translated locus would address the balance claim directly.

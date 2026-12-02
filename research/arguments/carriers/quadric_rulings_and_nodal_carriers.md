@@ -126,12 +126,46 @@ The nodal calculation caps the weighted correction on the left at
 Thus in a higher-singularity calculation the many-curve case can require
 stronger estimates than the original single-curve question.
 
-The available [actual normal replacement](normal_carrier_divisor_geometry.md#47-all-degree-actual-normal-carrier-replacement)
-can produce higher local indices, even at simple moving first-symbol
-zeros. Extending the inequality to the actual worse singularities would
-require controlling their correction to the weighted Cartier intersection.
-In the entirely-thick regime the carriers can be singular generically on
-the support, where this normal-surface calculation does not apply.
+## Where the gradient estimate loses its force
+
+The [moving-root theorem](normal_carrier_divisor_geometry.md#the-global-moving-root-theorem-the-larger-normal-carrier-has-index-m)
+gives local index \(m\) at a simple moving first-symbol zero of an actual
+curvilinear sole-support pair of length \(m\). The new carrier has equation
+\(tx+z^m=0\) and mate \(x=0\) in completed
+coordinates. The ideal is \((x,z^m)\). The fixed smooth quadric is compatible
+with this local model: choose \(z\) as its equation, with the curve given
+by \((x,z)\). The carrier cuts \(xt=0\) there, so the residual ruling
+divisor can meet the curve transversely at the same point. This uses the
+model locally. The choice of \(z\) as the quadric coordinate is possible
+where the smooth mate and quadric have independent normals.
+
+The normal derivative costs one zero there. The curve meets the end of
+the \(A_{m-1}\) exceptional chain once. The coefficients making its
+numerical pullback orthogonal to the chain are \((m-i)/m\) on the
+components numbered from the marked end, by the chain intersection
+equations. The resulting self-intersection correction is \((m-1)/m\),
+approaching one per zero. For a singleton on a degree-\(d\) carrier with
+degree-\(c\) mate, the gradient bound from the quadric allows \(4d-6\)
+zeros. At this local rate it allows \((4d-6)(1-1/m)\), with \(m=dc/4\).
+This upper estimate exceeds the required \(4d-14+16/d\) for \(d,c\ge5\):
+the difference is \(8-16/d-16/c+24/(dc)>0\). The same comparison
+has slack with the sharper \(4d-7\) bound from the balanced conormal
+splitting of the fixed rational quartic. These are limits of the
+gradient estimate. The global distribution of these roots is additional
+data of the actual pair.
+
+For an actual curvilinear sole-support CI with a normal generator, the
+[common first-symbol and top multiplication identities](normal_carrier_divisor_geometry.md#the-exact-defect-budget-is-concentrated-at-common-singularities)
+already account for moving roots. In the notation of that argument,
+\((A_P+D_{r_P,P})/r_P=(A_P+D_{\rm top,P})/m\) at each point. The degrees
+\(\deg A=4d-14+\ell\) and
+\(\deg D_{\rm top}=(m-1)\ell-4(c+d)+14\) give the exact fixed-carrier
+equality \(\sum_P(A_P+D_{r_P,P})/r_P=\ell-16/d\). Reusing this
+accounting on members of the same generator system recovers that
+equality. A degree-uniform improvement needs an independent constraint
+on the actual pair and its global contact, beyond permission for
+individual local types. The entirely-thick case also lies beyond the
+normal-near-support calculation.
 
 ## Review scope
 
@@ -139,3 +173,5 @@ Independent reconstruction checked the resolution and conormal comparisons,
 the weighted summation and both ruling thresholds. The comparison with
 full translated support and the existing normal-replacement theorem was
 reviewed separately in the [proof-route reassessment](../torus/problem_framing_and_proof_routes.md).
+The feasibility review separately checked the marked-chain correction and
+its agreement with the exact sole-support normal-symbol identities.

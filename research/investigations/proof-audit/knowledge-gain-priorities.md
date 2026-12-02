@@ -545,13 +545,13 @@ The sole current research objective is the universal first-moment conjecture, \(
 The [reassessment of proof routes](../../arguments/torus/problem_framing_and_proof_routes.md)
 distinguishes the original question from the balance law. Excluding one
 spectral mark would already suffice for STCI. The new ruling proof makes
-this an all-degree carrier comparison: an integral actual generator would
-need worse singularities than nodes on at least part of the support.
-Study those singularities where their contributions can be tied to the
-actual mate. High-degree auxiliary Cartier replacement loses the
-hyperplane multiple and supplies no such tie. For the full translated
-locus, an actual section comparison across slices remains the more
-general target.
+this an all-degree comparison for smooth or nodal actual carriers. The
+[feasibility check](../../arguments/carriers/quadric_rulings_and_nodal_carriers.md#where-the-gradient-estimate-loses-its-force)
+shows why widening those classes is not the next investigation. Moving
+zeros of an actual generator can already make the gradient bound too
+weak at unrestricted degree. Use the one-mark stratum to test global
+relations supplied by both equations. For the full translated locus, the
+target remains an actual section comparison across slices.
 
 ### The current Chow question
 

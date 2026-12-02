@@ -501,9 +501,12 @@ the polarization. The subsequent synthesis tested these deductions against
 the normal-replacement and thick-quadric cases, the exact one-mark
 Jacobian identities, source deformation and opposite-cut comparisons, and
 the affine, coregular and complement formulations. It found no transfer to
-all worse singularities or to the multi-mark balance law. The restricted
-carrier route and the broader source-to-section question therefore have
-different jobs in the current research direction.
+all worse singularities or to the multi-mark balance law. A
+[feasibility check on moving generator roots](../carriers/quadric_rulings_and_nodal_carriers.md#where-the-gradient-estimate-loses-its-force)
+shows that the gradient estimate loses its strict inequality already for
+the local singularities produced by a curvilinear normal replacement.
+Use the nodal result to test new pair-level relations on the one-mark
+stratum. The wider source-to-section comparison remains the active route.
 
 The combined November 30 integration examined all ten framework accounts
 conceptually through the map, catalog and framework statements, following
