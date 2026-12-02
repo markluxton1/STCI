@@ -3,8 +3,10 @@
 **Status:** retrospective of the Cuspidal Cubic Family conversation, including its
 negative results. New calculations are provisional, self-checked in this
 consolidation but not independently reviewed. Do not promote this investigation to
-an established Result or infer a new unconditional UM1 class. The user explicitly
-requested preserving the work and stopping the speculative continuation.
+an established Result or infer a new unconditional UM1 class. The user requested preservation after questioning the speculative continuation;
+the assistant recommended parking the reference-cut route. The subsequent
+[second-pass audit](relative-conductor-realization-audit.md) reopens the
+relative carrier/realization geometry.
 Characteristic zero, algebraically closed ground field.
 
 ## Objective and outcome
