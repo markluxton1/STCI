@@ -272,6 +272,13 @@ specialization, and resultant bound. The conclusion concerns the
 reduced incidence in this slice of a fixed pair. Directions in the
 full space of homogeneous equations remain outside the bound.
 
+For the product-norm identities on the actual endpoint cuts and
+the branch-level residual budget at the crossed corner, see
+[crossed endpoint residues](crossed_endpoint_residue_geometry.md).
+[Twisted inversion](inversion_twisted_crosses.md) is a different
+comparison: its crossed trace need not be invariant under a
+change of the ordered presentation of the same source.
+
 ## 5. The reduced quartet has directional Hilbert indeterminacy
 
 There is a geometric explanation of the reduced quartic's cyclic defect,

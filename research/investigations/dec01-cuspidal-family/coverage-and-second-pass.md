@@ -239,6 +239,28 @@ have to account for the special fiber multiplicities.
   possible routes; no reason has been established to discard
   either or rank them definitively.
 
+## December 2 continuation
+
+The follow-through now lives with the proof owners rather than in a
+second copy of the investigation:
+
+- [Full Chow fibers](../../arguments/torus/full_chow_scheme_fibers.md) and
+  [CI recognition](../../arguments/torus/chow_fiber_ci_recognition.md)
+  separate fixed support, fixed cycle and actual realization.
+  [Fixed-cycle boundary representatives](../../arguments/torus/chow_source_parameter_geometry.md#deforming-to-an-invariant-boundary-and-preserving-the-coefficient)
+  and the [mixed ACM/non-ACM example](../../arguments/torus/intrinsic_limits_linked_rao_defects.md#linked-rao-modules-and-fixed-chow-variation)
+  distinguish the closure of one orbit from variation within the CI fiber.
+- [Liftable translated splittings](../../arguments/torus/actual_ci_chow_deformation_geometry.md#the-fixed-chow-point-does-not-determine-liftable-translated-splittings)
+  separate two actual sources over one Chow point.
+- [Sign products, framed reflections, branch residues and the moving-root control](../../arguments/torus/crossed_endpoint_residue_geometry.md)
+  track what the sign cross retains.
+- [Twisted inversion and the generator-shear criterion](../../arguments/torus/inversion_twisted_crosses.md)
+  give varying residual cycles in every type \((4r,4s)\) for \(2\le r<s\),
+  with otherwise fixed translated part on the generic parameter open.
+
+The [current proof boundary](../../arguments/torus/universal_first_moment_proof_boundary.md#a-weaker-target-sufficient-for-stci-and-its-two-regimes)
+explains why these comparisons do not enlarge unconditional UM1 coverage.
+
 ## 7. Review and preservation boundary
 
 The [relative mate chart](relative-conductor-realization-audit.md#4-actual-quartic-carrier-why-the-relative-zero-is-the-mate-fiber)

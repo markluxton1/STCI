@@ -141,6 +141,15 @@ is finite on the reduced parameter torus for a cycle without a
 nonempty balanced subcycle. A moving probe for such sources needs
 equation changes beyond parity rescaling.
 
+The [crossed endpoint calculation](arguments/torus/crossed_endpoint_residue_geometry.md)
+turns that residual support into a signed branch budget on each
+plane, but the moving-root control separates it from the ruling
+correction. The [inversion and shear calculation](arguments/torus/inversion_twisted_crosses.md)
+records how a crossed cycle and its trace vary for a fixed original
+CI ideal. Use the [geometric synthesis](arguments/torus/geometry_of_translated_intersections.md#crossed-residue-is-not-a-carrier-correction)
+to compare the two constructions without treating either as a
+cycle-level vanishing criterion.
+
 For generically repeated sources, the
 [square-zero marked pairing](arguments/torus/marked_pairing_rao_socle.md)
 joins residual cohomology to signed reduced-support Rao socles and their

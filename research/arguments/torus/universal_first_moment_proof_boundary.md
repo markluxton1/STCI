@@ -565,6 +565,17 @@ excludes the single-mark stratum whenever one integral actual carrier
 is smooth or nodal along the entire support. The two rulings constrain
 the Cartier sum independently of the value of its first moment.
 
+The [sign-cross residue budget](crossed_endpoint_residue_geometry.md#locate-the-crossed-residual-contribution)
+adds a constraint on the residual intersection over each *whole*
+endpoint plane, not a new exclusion for the original pair. Its
+[moving-root comparison](crossed_endpoint_residue_geometry.md#moving-a-type-roots-can-be-residue-silent)
+shows why a local numerical correction need not appear in that
+budget at the corresponding point. The
+[inversion controls](inversion_twisted_crosses.md#higher-degrees-and-an-exact-generator-change-test)
+vary the residual cycle with fixed translated part and detect a
+presentation-dependent scalar. They do not force balance or
+replace the simultaneous source condition.
+
 The [all-degree normal-replacement theorem in PR #172](https://github.com/markluxton1/STCI/blob/e5f97d3b23c7023e6940b752d7fa4112e5706f78/research/arguments/carriers/normal_carrier_divisor_geometry.md#47-unequal-degree-pairs-can-acquire-an-actual-normal-carrier)
 uses classical Bertini and \(R_1+S_2\): if each component has
 generic transverse embedding dimension at most one, an actual

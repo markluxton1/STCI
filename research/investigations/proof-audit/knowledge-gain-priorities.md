@@ -553,6 +553,17 @@ weak at unrestricted degree. Use the one-mark stratum to test global
 relations supplied by both equations. For the full translated locus, the
 target remains an actual section comparison across slices.
 
+The [crossed-branch calculation](../../arguments/torus/crossed_endpoint_residue_geometry.md#locate-the-crossed-residual-contribution)
+separates the marked endpoint from the rest of its plane. It also
+separates simple moving roots, which can be residue-silent, from
+the simultaneous singularities of the actual pair. A bounded
+one-mark probe may test whether a comparison of the common
+singular locus retains the marked residue. Counting moving
+roots, imposing symmetry on the special endpoint algebra alone,
+or averaging the presentation-dependent
+[inversion trace](../../arguments/torus/inversion_twisted_crosses.md#higher-degrees-and-an-exact-generator-change-test)
+would not provide that comparison.
+
 ### The current Chow question
 
 **Test the first coefficient on exact source incidence.** Start

@@ -33,6 +33,14 @@ extension of the marked section on the cusp or the endpoint planes.
 The known vanishing proofs explain why that section extends under their
 respective carrier, symmetry or linkage hypotheses.
 
+The [sign-cross and branch comparison](../../arguments/torus/crossed_endpoint_residue_geometry.md)
+places the mixed residue on the whole endpoint plane and distinguishes
+it from an exceptional carrier correction. The
+[inversion-twist comparison](../../arguments/torus/inversion_twisted_crosses.md)
+and [translated splitting test](../../arguments/torus/actual_ci_chow_deformation_geometry.md#the-fixed-chow-point-does-not-determine-liftable-translated-splittings)
+give two ways the actual equations retain information invisible at a
+fixed Chow point. Neither enlarges the proved vanishing locus.
+
 The [ordinary blowup dictionary](../../arguments/torus/separated_longitudinal_cusp_cut.md#an-ordinary-blowup-model-of-the-separated-scheme)
 and the [marked conductor gluing](../../arguments/torus/tropical_thickenings_and_endpoint_duality.md#functions-marked-actions-and-tangent-data-in-the-gluing-diagram)
 retain the actual separated algebra and its contraction at both ends.

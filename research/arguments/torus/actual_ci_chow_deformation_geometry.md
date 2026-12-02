@@ -194,6 +194,29 @@ compares actual ideals in it, rather than changing components
 independently. No assertion about the dimension or equality of the
 tangent images of the translated incidence itself is made.
 
+### The fixed Chow point does not determine liftable translated splittings
+
+For (D3) at \(\tau=0\), the family
+\[
+ (P^2,Q^2-t^2(zw^3)^2)
+\]
+splits each weight-four component into two weight-two translates, all
+on \(P=0\). Indeed each \((P,Q\pm tzw^3)\) has cycle given by the
+four roots for \(y^4=(1\mp t)zw^3\); the four translated quartics
+exhaust its degree, and Cartier additivity gives the weights. The
+displayed pair is a relative CI: the central sequence is regular, and
+over the completed parameter the quotient is flat by the regular
+sequence criterion. For \(\tau\ne0\) that same Chow arc cannot lift
+through \(I_\tau\), even allowing both generators to move. At one of the
+original points on \(z=w=1\), choose formal coordinates \(P,Q\)
+(their respective \(x,y\) derivatives are nonzero). In any putative
+lift, an equation limiting to \(P^2+\tau HQ\) exists by lifting the
+degree-eight generator space. Its special \(Q\)-derivative is nonzero.
+Hence it determines a single formal \(Q\) for every \(P,t\); the two
+prescribed branches have the same \(P=0\) and distinct \(Q\). This
+distinguishes actual liftable splittings, not values of \(M_1\) on the
+fixed fiber. The exhibited moving cycle is balanced.
+
 ## The first spectral coefficient is quadratically critical at zero-jet sources
 
 For an arbitrary proper homogeneous source avoiding \(V(z,w)\), write

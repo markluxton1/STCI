@@ -85,6 +85,10 @@ For the all-cases cusp formulation on a surface, use the
 The [cuspidal-family coverage map](investigations/dec01-cuspidal-family/coverage-and-second-pass.md)
 connects the relative invariant mate chart and crossed-carrier
 investigation to the later actual-source proofs.
+For the [sign-cross residue and moving-root correction](arguments/torus/crossed_endpoint_residue_geometry.md)
+and [inversion-twisted residual families](arguments/torus/inversion_twisted_crosses.md),
+start with the distinction in the
+[geometric synthesis](arguments/torus/geometry_of_translated_intersections.md#crossed-residue-is-not-a-carrier-correction).
 For the distinction between the cusp norm and the full quadric family,
 use the [pencil descent and moving-cut comparison](arguments/torus/spectral_cusp_pencil_descent.md).
 For the map from the full pencil graph and the gluing of its fixed

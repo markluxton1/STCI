@@ -344,6 +344,31 @@ one ambient polynomial across the pencil that matters.
 [Normal motion and residual contact](quadric_common_component_specialization.md#the-normal-speed-is-forced-by-the-pencil),
 [the arbitrary-position control](quadric_attachment_positions.md#a-position-test-retaining-the-full-interior-attachment-schemes)
 
+### Crossed residue is not a carrier correction
+
+The [four-cut sign square](crossed_endpoint_residue_geometry.md#the-sign-product-square-and-its-endpoint-form)
+transfers the marked residue by product and ordered duality, without
+identifying the mixed cuts with the original scheme. On a one-mark
+source the [branch formula](crossed_endpoint_residue_geometry.md#locate-the-crossed-residual-contribution)
+forces the residual curve in the sign cross to carry
+(-2(m+b)q) over the entire plane (w=0), where (m) is the
+original weight and (b) is the translated weight retained by
+the cross. This need not be a residue at the marked endpoint.
+A [moving A-type root](crossed_endpoint_residue_geometry.md#moving-a-type-roots-can-be-residue-silent)
+can change the numerical correction on the mate while its new
+crossed branch contributes zero. This separates the ruling
+correction, which can vary under a generator shear, from the
+marked residue comparison. The simultaneous singular locus
+survives that shear; its relation to the crossed residue is open.
+
+[Twisted inversion](inversion_twisted_crosses.md) compares
+opposite endpoint planes and can move the crossed residual
+cycle with the translated part fixed. Its scalar trace can
+vary even between presentations of one original ideal. The
+generator-change formula marks exactly that freedom. The
+comparison is geometric data of an ordered pair, not a new
+invariant of its Chow point.
+
 ## 4. What a further comparison needs to explain
 
 We have a cycle space, a description of what the Chow map forgets,

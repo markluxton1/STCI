@@ -174,6 +174,15 @@ on the actual pair and its global contact, beyond permission for
 individual local types. The entirely-thick case also lies beyond the
 normal-near-support calculation.
 
+The [crossed endpoint comparison](../torus/crossed_endpoint_residue_geometry.md#moving-a-type-roots-can-be-residue-silent)
+tests a different proposed payment: at a fixed endpoint where the
+other carrier has mixed conormal, a simple moving (A_{m-1}) root
+produces a genuine crossed branch with zero residue. Its exceptional
+correction is still ((m-1)/m). A generator shear can create that
+root without changing the CI or the crossed residue at that point.
+This rules out a pointwise identification with the marked residue,
+not a global comparison retaining the two actual equations.
+
 ## Review scope
 
 Independent reconstruction checked the resolution and conormal comparisons,

@@ -107,7 +107,10 @@ and to compatibility imposed by one pair across different slices.
   existing identities already recover the exact Cartier equality for a
   curvilinear singleton on a normal carrier. The local models on the
   fixed quadric have the same residual equations, and any fixed normal
-  truncation can agree while the numerical correction varies. Use the
+  truncation can agree while the numerical correction varies. The
+  [sign cross](crossed_endpoint_residue_geometry.md#moving-a-type-roots-can-be-residue-silent)
+  can acquire a branch with zero endpoint residue at such a root, so
+  it does not give a pointwise replacement for the ruling correction. Use the
   one-quadric locus as a test of an independently obtained global
   source relation. The residual-divisor comparison on its own supplies
   no reason to pursue a separate search for such a relation. In the
