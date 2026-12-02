@@ -134,7 +134,92 @@ sole support either. One must retain the varying factors \(S/J_\lambda\),
 \(S/\tau J_\lambda\) and their marked maps in the fiber product. This
 is not an example of two translated-cycle sources with different moments.
 
-## 4. The reduced quartet has directional Hilbert indeterminacy
+## 4. Fixed and moving components of the crossed pencil
+
+Work over an algebraically closed field of characteristic zero.
+Write \(F=F_++F_-\) and \(G=G_++G_-\) for the two
+degree-normalized parity decompositions above. Assume both
+parts of each equation are nonzero, as is necessary for a
+hypothetical sole-support pair by the one-eigen-generator theorem.
+Set \(F_s=F_++sF_-\)
+and \(G_t=G_++tG_-\). All finite members are proper because
+their binary restrictions are the same coprime \(f_0,g_0\).
+For fixed \(c\ne0\), use \(t=c/s\). The whole hyperbola lies on
+\[
+ K_c=F_+G_+-cF_-G_-.
+\]
+Let \(A=\gcd(F_+,G_-)\), \(B=\gcd(F_-,G_+)\), and write
+\(F_+=AP,\ F_-=BQ,\ G_+=BR,\ G_-=AS\). The determinant
+of the rows of \((F_s,G_{c/s})\) in \((A,B)\) is \(PR-cQS\),
+independent of \(s\), and \(K_c=AB(PR-cQS)\). When \(A,B\)
+have positive degree, this gives a fixed proper inner CI
+on the entire hyperbola. Indeed a common prime of \(A,B\)
+would divide \(F,G\). If both entire cycles are translated
+and have the same reduced support,
+the [marked Jacobian transfer](endpoint_jacobian_transfer.md#what-general-nesting-retains)
+uses this determinant with the stated uniform branch-length
+ratio hypothesis.
+
+Suppose the generic hyperbola member stays on a fixed finite
+list of curves disjoint from \(V(z,w)\). At \(s=0\), the
+rescaled equations specialize to \((F_+,G_-)\). If \(A\)
+were constant, this proper pair would give a flat boundary
+fiber containing a point of \(V(z,w)\) where \(f_0=0\).
+Flatness follows from regularity of the specialized sequence.
+Its support lies in the closure of the generic support,
+contradicting disjointness. The \(s=\infty\) chart gives
+the same contradiction if \(B\) is constant.
+
+When the fixed list is the entire original translated support,
+\(V(A,B)\) is an actual parity
+eigenform CI contained in \(V(F,G)\). Its cycle is a nonempty
+balanced subcycle of the original cycle, with generic lengths
+bounded by those of \(V(F,G)\). Each gcd is an eigenform
+because its principal gcd ideal is sign invariant. The
+[one-eigen-generator theorem](../../results/chow_acm_parity_vanishing.md)
+then gives balance. A sole-support cycle has no such subcycle
+in characteristic zero. Thus a hypothetical sole-support pair
+must develop residual support in the generic member of each
+hyperbola \(st=c\ne0\), in particular the one through the original pair.
+The same conclusion holds for any translated cycle with no
+nonempty balanced integer subcycle.
+
+One can also read movement directly on the fixed carrier.
+An irreducible surface \(H\) in \(K_c=0\) that divides neither
+\(A\) nor \(B\) has at least one row with both parity parts
+generically nonzero on \(H\). Otherwise the equation \(K_c=0\)
+forces a crossed common factor. The ratio of the two parts
+in that row defines the parameter \(s\) on a dense open of
+\(H\). If it were constant, \(H\) would divide both equations
+of a finite member, contrary to properness. Its generic
+fiber is therefore a curve outside any fixed finite list
+of curves. Conversely, if all irreducible factors of \(K_c\)
+divide \(AB\), all members are supported on \(AB=0\). On
+either \(A=0\) or \(B=0\), their set-theoretic conditions
+are independent of \(s\), so their support is fixed. For
+example, if both \(f_0,g_0\) are squarefree, \(K_c\) is
+squarefree by restriction to the binary line. The gcd \(A\)
+restricts nontrivially to the line but \(G_-\) vanishes there,
+so \(\deg A\le b-1\). Similarly \(\deg B\le a-1\).
+Since \(\deg AB<\deg K_c\), the carrier has a moving component.
+
+For a fixed-support control, take the sign-even binomial
+quartets \(f=x^4-z^3w,\ g=y^4-zw^3\) and the sign-odd quartics
+\(H=z^3x,\ T=w^3y\). Set \(G=g^2+Hf,\ F=f^3+TG\).
+Both parity parts of both equations are nonzero and
+\[
+ F_s-sT G_{1/s}=f^3,\qquad G_{1/s}=g^2+s^{-1}Hf.
+\]
+Every member of \(st=1\) therefore has the same four translated
+quartics with generic lengths \(3\cdot2=6\). This realizes
+the fixed-support alternative with several translated components.
+
+The boundary argument and balanced subcycle were independently
+reconstructed from the [crossed-carrier investigation](../../investigations/dec01-cuspidal-family/endpoint-framing-and-crossed-carrier.md#7-independent-parity-pencils-and-the-fixed-carrier).
+The deduction concerns the generic deformation. It gives no
+vanishing for the original pair on its own.
+
+## 5. The reduced quartet has directional Hilbert indeterminacy
 
 There is a geometric explanation of the reduced quartic's cyclic defect,
 valid in characteristic different from two. Its coordinate algebra and

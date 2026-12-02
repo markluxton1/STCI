@@ -5,9 +5,10 @@ endpoint-extension branch. The research lead requested a thorough account
 because the importance of the various ideas is not yet clear. The purpose
 of this index is to retain the alternatives, including ones that did not
 give a new implication, rather than select one as the sole research agenda.
-The five companion notes are mathematical reconstructions, not verbatim
-transcripts. The calculations below are a further self-check, not the
-independent review required by AGENTS.md.
+The five companion notes reconstruct the mathematics of the discussion.
+The family discussion and its branch are represented by those
+reconstructions. Full transcript coverage of the two could not be verified.
+The linked proof owners give the scope of the independent checks.
 
 Throughout, retain the entire weighted cycle of an actual proper
 homogeneous CI unless otherwise indicated. Use [z:x:y:w]=[x0:x1:x2:x3],
@@ -16,6 +17,16 @@ m=sum n_i=ab/4, M_1=sum n_i q_i. The field is algebraically closed of
 characteristic zero unless a cited owner explicitly extends the scope.
 
 ## 1. Navigation and conversation coverage
+
+The later [actual-source synthesis](../../arguments/torus/universal_first_moment_corpus_review.md)
+integrates the local source and linkage results with the framed endpoint
+proofs. Use the [mixed Jacobian transfer](../../arguments/torus/endpoint_jacobian_transfer.md)
+for the direct cancellation at both endpoints of the nonreflecting control
+and the [crossed-parity proof](../../arguments/torus/sign_source_controls.md#4-fixed-and-moving-components-of-the-crossed-pencil)
+for the generic residual support conclusion. The separate endpoint discussion
+supplies the [degree-three projection and its pinch](../../arguments/torus/spectral_cusp_endpoint_contraction.md#an-abstract-map-identifying-the-spectral-origin-and-cusp).
+The [asymmetric actual control](../../arguments/torus/framed_norm_torsion_coalescence.md)
+uses the original marked norm and has a different role.
 
 | Phenomenon or question | Where preserved | What it explains / what it does not |
 |---|---|---|
@@ -42,7 +53,7 @@ characteristic zero unless a cited owner explicitly extends the scope.
 | Individual versus mixed traces; Hamiltonian response and exceptional centers | [Endpoint framing and crossed carrier, §6](endpoint-framing-and-crossed-carrier.md#6-what-the-second-layer-theorem-already-settles) | Existing arbitrary-center flexibility prevents a first/second-jet-only proof |
 | Applying the intrinsic involution to just one equation | Same §6 | Crossed intersection flips the first-jet symplectic residue; only entire translated cycles admit its moment interpretation |
 | Independent parity pencils, hyperbola locus and fixed carrier | [Endpoint framing and crossed carrier, §7](endpoint-framing-and-crossed-carrier.md#7-independent-parity-pencils-and-the-fixed-carrier) | Retains the two actual equations and all possible component multiplicities |
-| Normalization branch excess and conductor of the fixed carrier | Same §8 and §5 below | A meaningful conditional branch-allocation problem, not a universal branch-count theorem |
+| Generic residual support and normalization branch excess | Same §8 and §5 below | Sole-support generic drop and distinct conjugate excess branches under parity coprimality |
 | Relative conductor algebra and generalized Picard-zero realization scheme | [Relative conductor realization audit, §§2–4](relative-conductor-realization-audit.md#2-one-conductor-algebra-over-the-whole-parameter-line) | A concrete positive result for the normalized invariant carrier chart, including base change |
 | Ramification from relative conductor, persistent canonical differential | [Relative conductor realization audit, §§5–6](relative-conductor-realization-audit.md#5-ramification-derived-from-the-conductor-rather-than-guessed) | The cubic and quadratic fibers have a common descent explanation; common differential is -dq |
 | Reference-cut speculation and its stopping decision | [Endpoint extension and reassessment, §5](endpoint-extension-and-reassessment.md#5-decision-at-the-end-of-the-first-pass-park-the-speculative-reference-cut-route) | No independent vanishing reference was constructed; this does not close the broader cusp, moduli or crossed-source geometry |
@@ -222,55 +233,26 @@ On K_c=F_+G_+-cF_-G_-, tau preserves the carrier and sends
 rho=-F_+/F_- to -rho wherever the ratio is defined.
 After normalization the two conjugate branch contributions
 are thus related by tau, not by a spectral-negation map.
-If a branch contributes a jump at a nonzero parameter, it
-cannot contribute another jump at the opposite parameter.
-A nonconstant residue of rho on a divisorial branch over
-C_i cannot give cancellation at any single scalar parameter.
-With coprime F parity parts, the actual multiplicities are
-obtained by subtracting the same fixed cycle from the
-normalized weighted Cartier pushforward. Both generic
-multiplicities and special excesses must be retained.
+With coprime F parity parts (or the analogous hypothesis on G),
+subtracting one fixed cycle from the normalized weighted Cartier
+pushforward recovers the actual multiplicities. Each divisorial
+branch can jump at only one nonzero parameter, so conjugate excesses
+require distinct branches under that coprimality hypothesis.
 
-A useful bounded refinement of the outstanding generic-drop
-question is available without classifying K_c. It uses only
-proper complete-intersection specialization (the Koszul flatness
-criterion) and the fact that the entire original translated support
-misses L. Suppose the original pair has sole support and the generic
-member of st=1 still has sole support with multiplicity m.
-Compactify that hyperbola by s in P^1 and use near s=0 the
-pair
-\[
- F_++sF_-,\qquad sG_++G_-.
-\]
-If F_+ and G_- were coprime, the central pair would be proper;
-the two equations would give a flat projective family of CIs
-near zero. The generic cycle is m[C], so the special support
-would be contained in C (flatness excludes vertical components),
-with the same degree. But the central pair meets L, because
-G_- vanishes identically there and F_+ has positive binary
-degree. This is impossible. The same argument at s=infty
-uses F_-,G_+. Thus the no-drop alternative forces both
-cross-parity gcds to be nontrivial. Equivalently coprimality
-of either boundary pair is a sufficient generic-drop condition.
-This is a self-checked conditional observation from the
-existing family, not a general exclusion. Its natural owners
-if independently reviewed are the crossed-carrier note and
-the [existing parity homotopy](../../arguments/torus/sign_source_controls.md).
-The flatness input is the same regular-sequence/fiberwise
-properness criterion used in
-[crossed endpoint plane filtrations](../../arguments/torus/chow_endpoint_plane_filtrations.md).
+The [crossed-pencil specialization](../../arguments/torus/sign_source_controls.md#4-fixed-and-moving-components-of-the-crossed-pencil)
+now gives generic residual support for a hypothetical sole-support
+source. More generally, if generic support remains translated,
+both cross-parity boundary gcds are nonconstant and cut out a
+balanced subcycle. The
+[cross-parity factorization](endpoint-framing-and-crossed-carrier.md#cross-parity-factors)
+identifies the determinant governing the nested equations when
+both gcds are present.
 
-There is another way to see the geometric issue: removing the
-gcd of F_+G_+ and F_-G_- from K_c gives the moving part of the
-pencil of carriers. The gcd may meet the residual pencil at a
-special c, and its factors can recur with increased multiplicity.
-Consequently this removal is not, by itself, proof that K_1
-has a component with a nonconstant rho. The case of nontrivial
-cross-parity gcds and special carrier factorization remains
-open. Likewise distinct branch excesses do not alone show
-that the conductor disallows the two fibers. Both are concrete
-questions about the original equation pair, rather than
-generic statements about arbitrary normalizations.
+Removing the common divisor of the two terms defining \(K_c\)
+gives a pencil of remaining carriers whose factors can still
+recur with increased multiplicity at a special \(c\).
+The normalization and conductor of the actual carrier still
+have to account for the special fiber multiplicities.
 
 ## 6. Connections worth keeping available
 
@@ -311,11 +293,7 @@ from the available December 1 notes and the complete visible
 endpoint-extension/crossed-carrier branch, including ideas whose
 importance is unresolved. It is not a full literal transcript of
 all past chats. There is no new unconditional UM1 coverage.
-The relative conductor audit, generalized fractions, mixed
-residue conventions and the crossed-carrier conditional statements
-remain subject to independent review. The sufficient generic-drop
-condition in §5 is an additional elementary specialization
-check, not an independently reviewed result. Repository-local
-structural and mathematical checks have not been run here.
-No established result owner, research priority, or PR status
-has been changed by this preservation pass.
+The relative conductor audit retains the bounded invariant
+chart. The generalized fractions and mixed residue conventions
+remain provisional. The generic-drop deduction in §5 is
+proved in the linked crossed-pencil argument.

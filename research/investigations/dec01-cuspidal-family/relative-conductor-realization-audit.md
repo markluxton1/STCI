@@ -1,7 +1,7 @@
 # Second-pass audit: relative conductor and actual realization fibers
 
-**Status (December 1, 2026):** additional self-checked investigation,
-not independently reviewed. This is a bounded sharpening of
+**Status (December 1, 2026):** bounded investigation of
+the invariant carrier chart, supplementing
 [realization and periods](realization-and-periods.md) and
 [conductor and common quotient](conductor-and-common-quotient.md).
 It does not claim a new unconditional UM1 class. The research lead
@@ -29,8 +29,9 @@ The classical inputs are Rosenlicht–Serre's normalization-unit
 description, and Ferrand, [Conducteur, descente et pincement](https://www.numdam.org/articles/10.24033/bsmf.2455/):
 for a finite pinching of a proper curve, the units on the conductor
 and its inverse image compare the Picard groups. The normalization
-and conductor algebras below are finite and flat over the parameter
-line, allowing the unit comparison relatively (fppf Picard functors).
+morphism \(\mathbf P^1_A\to\Gamma\) is finite. The conductor quotients
+\(C=N/X^2N\) and \(U=R/X^2N\) are finite free over \(A=k[\beta]\),
+so their unit groups give the relative comparison of fppf Picard functors.
 The literature probe found the general framework but no published
 statement of this particular actual-source family. No novelty
 priority beyond this scoped calculation is claimed.
@@ -98,8 +99,8 @@ The projective family Gamma is the plane quartic
  Y^3 Z=X^4+\beta XY^2Z
 \]
 with parametrization \([Z:X:Y]=[S^4:S T^2(T-\beta S):T^3(T-\beta S)]\).
-It is flat, integral on geometric fibers, with simultaneous
-finite normalization \(\mathbf P^1_A\). At infinity the coordinate
+It is flat, integral on geometric fibers, with finite simultaneous
+normalization \(\mathbf P^1_A\to\Gamma\). At infinity the coordinate
 \(X/Y=S/T\) gives a smooth chart. Near the conductor it is the
 pinch of the finite scheme \(C\) onto \(U\).
 The relative generalized Picard group of degree zero is the
@@ -156,9 +157,9 @@ of \(y^d\). Every such mate is a linear combination of
  z^j x^i y^{d-3i-4j}w^{2i+3j},\qquad
  i,j\ge0,\quad 3i+4j\le d.
 \]
-After dividing by the appropriate longitudinal monomial its
-restriction on the carrier is \(g(X,Y)\), with weighted degree
-at most d for weights 3 and 4, and constant coefficient 1.
+After dividing by \(y^d\), put \(X=xw^2/y^3\) and \(Y=zw^3/y^4\).
+The restriction on the carrier is \(g(X,Y)\), with weighted
+degree at most d for weights 3 and 4, and constant coefficient 1.
 
 There is no hidden linear-system condition on this subring:
 \[
@@ -171,14 +172,21 @@ weighted degree. The remaining monomials have distinct t-degrees
 \(3i+4j\) and leading coefficient one. Thus a polynomial with
 degree at most d cannot involve any remaining basis monomial
 of larger weight. This argument works over base algebras
-with nilpotents too. Modulo carrier multiples, this is exactly
-the mate restriction module; the displayed monic reductions
-come from the carrier equation multiplied by suitable monomials
-in the original homogeneous ring (or use restriction to the
-dense torus and the prime carrier ideal on geometric fibers).
-For the scheme chart, use the canonical reduced representative
-\(j<3\), and do not count arbitrary additions of \(F_\beta\)
-as additional realizations.
+with nilpotents too. To identify the restriction kernel over
+an arbitrary \(A\)-algebra, use the ambient identity
+\[
+ Y^3-X^4-\beta XY^2=-w^8F_\beta/y^{12}.
+\]
+In reducing \(y^dX^iY^j\) with \(j\ge3\), the multiplier of
+\(-F_\beta\) is
+\(z^{j-3}x^iy^{d-3i-4j}w^{2i+3j-1}\), with all exponents
+nonnegative by the mate weight bound. Conversely the substitution
+\((z,x,y,w)=(t-\beta,t-\beta,1,t)\) kills \(F_\beta\) and
+sends \(X,Y\) to the expressions in §2. The reduced monomials
+have distinct leading degrees with leading coefficient one
+under this substitution. Thus the kernel consists exactly of
+carrier multiples in the mate space, and the scheme chart
+uses the unique representative with \(j<3\).
 
 For \(m=d\) and \(h_D\) of degree d with constant 1 and leading
 coefficient nonzero, an actual invariant mate exists iff
@@ -301,8 +309,5 @@ actual source into a relative Picard-zero incidence before
 forgetting the carrier would be substantive. No such general
 map is known. The proved invariant coverage is unchanged.
 
-This is a provisional note, not independent six-perspective
-review. It should be integrated with the existing fixed-carrier
-and LC9 proof owners only after that review. The broader
-cuspidal-family direction remains worth understanding;
-do not turn the above bounded gap into a presumed theorem.
+This investigation supplements the existing fixed-carrier and LC9
+proofs. The relative presentation concerns the chart of §4.

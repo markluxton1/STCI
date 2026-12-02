@@ -82,6 +82,9 @@ For the remaining full-support and marked-jet implications, use the
 including exact remainder models and the residual-plane boundary comparison.
 For the all-cases cusp formulation on a surface, use the
 [intermediate carrier and actual finite correspondence](arguments/torus/quadric_residual_cartier_geometry.md).
+The [cuspidal-family coverage map](investigations/dec01-cuspidal-family/coverage-and-second-pass.md)
+connects the relative invariant mate chart and crossed-carrier
+investigation to the later actual-source proofs.
 For the distinction between the cusp norm and the full quadric family,
 use the [pencil descent and moving-cut comparison](arguments/torus/spectral_cusp_pencil_descent.md).
 For the map from the full pencil graph and the gluing of its fixed

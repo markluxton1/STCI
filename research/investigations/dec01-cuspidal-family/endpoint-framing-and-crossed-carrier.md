@@ -326,8 +326,45 @@ The same construction can be made with G if its parity parts
 are coprime. No coprimality is assumed for the earlier hyperbola
 necessary condition.
 
+### Cross-parity factors
+
+Set \(A=\gcd(F_+,G_-)\) and \(B=\gcd(F_-,G_+)\) in this
+factorization. When both gcds are nonconstant, \(V(A,B)\)
+is a proper CI of parity eigenforms and cuts out a balanced
+subcycle of the original source. Since \(nq(C)\ne0\) for
+\(n>0\) in characteristic zero, at least one gcd is constant
+for a hypothetical sole-support source. See the
+[crossed-pencil proof](../../arguments/torus/sign_source_controls.md#4-fixed-and-moving-components-of-the-crossed-pencil).
+
+When both factors have positive degree, write
+\(F_+=AP,\ F_-=BQ,\ G_+=BR,\ G_-=AS\). The two equations
+along \(st=c\) are rows \((P,sQ)\), \((tS,R)\) applied to
+\((A,B)\). Their determinant \(PR-cQS\) is independent of the
+position on the hyperbola, and
+\[
+ K_c=AB(PR-cQS).
+\]
+Off the determinant the row operation is invertible and the
+actual local ideal is \((A,B)\). This identifies the fixed
+piece and the locus where further branch contributions can
+occur. For the
+[endpoint Jacobian transfer](../../arguments/torus/endpoint_jacobian_transfer.md#what-general-nesting-retains),
+the outer fiber and \(V(A,B)\) must both have entire translated
+cycles on the same reduced support. A single scalar transfer
+then requires the ratio of outer to inner generic local
+lengths to equal the same number \(N\) on every branch.
+
 ## 8. Divisorial branches and a precise remaining problem
 
+The [crossed-pencil specialization](../../arguments/torus/sign_source_controls.md#4-fixed-and-moving-components-of-the-crossed-pencil)
+forces generic residual support on \(st=c\ne0\) whenever the
+original cycle has no nonempty balanced subcycle. For a
+hypothetical sole-support source this gives generic multiplicity
+on \(C\) less than \(m=ab/4\) along \(st=1\).
+
+Assume now that the parity parts of \(F\) are coprime, as in the
+Cartier comparison in §7, or use \(G\) when its parity parts
+are coprime.
 Normalize each reduced irreducible component of K_c and retain
 its surface multiplicity. Along a prime divisor E mapping onto
 a marked quartic, use the DVR valuations of the two sections
@@ -344,32 +381,31 @@ normalizations with residue-field degrees and carrier weights;
 subtract the fixed cycle in section 7 to recover the actual
 generic intersection multiplicities.
 
-For a hypothetical sole-support pair, if the generic multiplicity
-on C along st=1 is k<m, then both s=1 and s=-1 have excess m-k.
-These excesses require distinct divisorial branches over C on
-the normalization of K_1, assigned to the two different parameter
-values. By tau the fibers at the sign corners are conjugate.
-There is no established universal generic-drop theorem. The
-[second-pass coverage audit](coverage-and-second-pass.md#5-fixed-carrier-retain-all-potential-failure-modes)
-adds a sufficient condition for hypothetical sole support: if either
-cross-parity boundary pair (F_+,G_-) or (F_-,G_+) is coprime,
-proper CI specialization forces a generic drop along st=1. This
-conditional observation is self-checked, not independently reviewed.
-Another sufficient condition is that rho be nonconstant on a carrier component on
-which the ratios define it: the generic parameter fiber then has
-a curve outside the finite fixed base curves, and a nonconstant
-rho cannot be generically constant with a prescribed scalar
-on any of the finitely many marked curves. The resulting moving
-curve is residual. But one must prove such a component exists;
-K_c may factor, and fixed components or maps constant on
-components must not be ignored.
+Under this parity coprimality hypothesis, if the generic
+multiplicity on \(C\) along \(st=1\) is \(k<m\) for a
+hypothetical sole-support source, then both \(s=1\) and \(s=-1\)
+have excess \(m-k\). These excesses require distinct divisorial
+branches over \(C\) on the normalization of \(K_1\), assigned
+to the two parameter values. The involution \(\tau\) exchanges
+the conjugate fibers.
 
-Next bounded question: describe the normalization/conductor and
-fiber distribution for this *specific* determinantal carrier
-K_1 from the same actual equations, or prove generic movement
-under a meaningful hypothesis. Determine whether the two
-conjugate fibers can recover their full multiplicities through
-distinct branches compatibly with the original two equations.
+On the open \(F_-G_+\ne0\) of a carrier component the
+hyperbola fibers are the fibers of \(\rho\). If \(\rho\) is
+nonconstant there, its generic fiber has dimension one.
+A fixed marked curve in the open either maps to one scalar
+or meets the generic fiber in dimension zero. The finitely
+many marked curves therefore cannot account for the generic
+curve fiber. In particular, on a component where all four
+parity parts are generically nonzero, \(\rho\) is nonconstant:
+a constant nonzero value would place the whole component
+in one of the proper CIs. This gives a sufficient condition
+for generic residual support, with existence of the requisite
+component a separate issue.
+
+For the actual determinantal carrier \(K_1\), the remaining
+question is whether its normalization and conductor can
+accommodate the distinct branches needed to recover the full
+multiplicities of the two conjugate fibers.
 Use existing [fixed carrier descent and Cartier models](../../arguments/carriers/fixed_carrier_descent_and_cartier_models.md)
 and [fixed-surface multiplicity comparisons](../../arguments/torus/fixed_surface_restriction_lifts.md)
 before any new carrier classification. Do not infer impossibility
@@ -390,10 +426,8 @@ moment vanishing or STCI exclusion was obtained. In particular
 ordinary Picard triviality, compatible framed lifts, opposite
 logarithmic residues, or a low-order jet calculation are not
 the missing global constraint. The spectral cusp and longitudinal
-frame are not the same group scheme. The fixed-carrier conclusion
-uses explicit coprimality and the branch-excess conclusion is
-conditional on a generic multiplicity drop. The mixed residue
-and generalized-fraction conventions still need independent
-review. No repo-local checks or independent six-perspective
-review were performed in this chat. Keep draft status and do
-not promote these notes to established result owners yet.
+frame are not the same group scheme. The generic drop applies to
+a hypothetical sole-support source. The Cartier comparison and
+the distinct-branch conclusion also require coprimality of the
+two parity parts of a generator. The mixed residue and
+generalized-fraction conventions still need independent review.

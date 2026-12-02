@@ -140,6 +140,37 @@ The [focused source-parameter argument](chow_source_parameter_geometry.md#source
 
 ## 4. The cubic–quartic case
 
+### Multiple supports in every mate degree
+
+**Scoped independent reconstruction, November 30, 2026.** The following
+extension was independently reconstructed by a distinct extension reviewer,
+including its use of the regular-initial lemma above. In characteristic
+zero, every proper \((3,b)\) pair, \(b\ge3\), with entire translated
+cycle and at least two distinct supports has \(M_1=0\), with arbitrary
+positive multiplicities.
+
+Indeed the actual cubic is irreducible: a reducible cubic has a plane
+factor whose proper subpair would have to contain a translated quartic
+inside that plane. Two supports with the same spectral mark would force
+their common quadric to divide the cubic, since a \((3,3)\) section on
+the quadric cannot contain their sum of class \((2,6)\). Thus their
+spectral marks are distinct. The cubic table below leaves only weights
+3, 6 and 9. Weight 6 cannot coexist with 3 or 9 on distinct paired
+supports; alone it contains the projection line, which every positive-
+degree mate meets. The actual cubic therefore has an irreducible extreme
+binomial of weight 3 or 9. The regular-initial lemma applies for every
+mate degree and gives the conclusion.
+
+In particular every cubic source with multiplicities at most two is
+covered: \(4\mid3b\) forces \(b\ge4\), and total multiplicity
+\(3b/4\ge3\) forces at least two supports. Together with the
+[quartic three-support theorem](quartic_three_support_vanishing.md), this
+places the remaining multiplicity-at-most-two question in smaller degree
+at least five. The exact \((3,4)\) image and diagonal argument below
+retain their narrower statements.
+
+### The exact cubic–quartic image
+
 For \(ab=12\), write \(B(h)\subset A_3\) for configurations all of whose
 support points have the same value of the indicated character \(h\).
 The four cubic containment families are \(B(u),B(q),B(uq),B(uq^2)\).

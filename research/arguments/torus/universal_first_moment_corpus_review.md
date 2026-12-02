@@ -9,6 +9,11 @@ an exhaustive originality assessment. New deductions have their independent
 reconstruction scopes at their owners.
 The [Chow realization framework](../../frameworks/chow-realization/index.md)
 routes to the exact realization conditions and first-moment results.
+The [connected source/Chow synthesis](chow_source_compatibility_synthesis.md)
+reconciles these formulations through their actual maps: weighted Hamiltonian
+geometry, homogeneous Hilbert extension, filtered linkage classes, and the
+same multiplicity-bearing determinant. Use it to read the mechanisms below
+as interacting descriptions of one source, rather than independent programs.
 
 For an actual proper homogeneous pair with entire cycle
 \[
@@ -82,6 +87,13 @@ forces this saturation torsion to be nonzero, but that fact may be cheap:
 if \(K^{\rm sat}=I_C\), its low-degree equations already supply torsion.
 The useful question concerns the full presentation and multiplication,
 not just existence, length, or an abstract Rao module.
+The [filtered linkage comparison](sign_symmetry_and_actual_sources.md#linkage-and-the-filtered-parity-generated-inclusion)
+now identifies the map to the first-jet detector: the parity-generated
+submodule lies in \(I_Y/J\), whose graded pieces are residual cohomology
+duals; its first filtered image contains the two marked classes paired by
+the residue. Saturation of that same inclusion gives the union defect.
+This is a fixed-source comparison, not an arbitrary collision base-change
+theorem or an identification of the different modules.
 
 Actual sign-breaking repeated CIs also exist: for an exceptional even
 quartic pair and a nonzero odd quartic \(H\),
@@ -92,6 +104,11 @@ with central binary CI already gives the global prescribed-degree pair;
 there is no further generator gate once those hypotheses hold.
 
 ### 2. Supported divisor cycles and class-group relations: a distinct route
+
+The distinction concerns mathematical objects, not an independent research
+program. Their norm and modulus comparison below joins them to the source
+residue; the [spectral module determinant](opposite_endpoint_moment_compatibility.md)
+also retains actual collision weights without cyclicity.
 
 On a specified generically regular carrier, actual downstairs almost-Cartier
 relations and the normalized Hodge kernel give an exact mate monoid.
@@ -163,15 +180,15 @@ The table compares all ten frameworks. The source/residue statements retain the 
 
 | Framework | Revised role and exact remaining question |
 |---|---|
-| [F-0001 Torus boundaries](../../frameworks/torus-supported-boundaries/index.md) | Keep endpoint correction, section-hull multiplication and cohomology profile together; test their joint CI origin, not a scalar endpoint budget. |
-| [F-0002 Embedded quotients](../../frameworks/embedded-torus-quotients/index.md) | Mixed residues recover the paired cycle, while flat actual sources show that the moving quotient multiplication can still vary. Endpoint interpolation and fixed-involution movement retain embedded data absent from that cycle. |
-| [F-0003 Formal normal geometry](../../frameworks/formal-normal-geometry/index.md) | The all-center two-jet compatibility theorem delimits specified low source tests. The disjoint-line jets differ from normal filtrations along the quartic; normal-flat punctual comparison and the remaining specialization questions retain their own hypotheses. |
+| [F-0001 Torus boundaries](../../frameworks/torus-supported-boundaries/index.md) | In the simple/double range both full limits retain a flat quotient of the fixed conormal sheaf. The two non-ACM pure-hull controls show why the actual quotient and endpoint corrections matter. The new vanishing proof uses a different residual in a proper auxiliary CI. |
+| [F-0002 Embedded quotients](../../frameworks/embedded-torus-quotients/index.md) | Mixed residues recover the paired cycle, while embedded multiplication can still vary over it. On each used quadric in smaller degree at most five there is one generic spectral block per supported curve. The reduced top layer still can have a nonzero moment. |
+| [F-0003 Formal normal geometry](../../frameworks/formal-normal-geometry/index.md) | At a doubled component one transverse intersection survives the first blowup. It specifies the generic ribbon direction. The disjoint-line jets instead give the marked pairing, and simultaneous extension of those directions at shared endpoints is a separate condition. |
 | [F-0004 Arithmetic](../../frameworks/arithmetic-supported-lifts/index.md) | Integral first jets constrain non-eigen unramified sources; conductor-group depth, polarized descent and strong-root precision remain distinct. |
 | [F-0005 Carrier normalization](../../frameworks/carrier-normalization/index.md) | Exact downstairs mate monoids persist; ordinary source-derived norm relations exist for all actual pairs, and their boundary trace is the same source residue; fixed-carrier Hodge/APic criteria remain independent. |
-| [F-0006 Global realization](../../frameworks/global-equation-realization/index.md) | Direct symmetrization presents a concrete source defect; actual cyclic homogeneous Hilbert lifts with binary-CI center already realize the two generators. |
-| [F-0007 Residual construction](../../frameworks/residual-construction/index.md) | Once-link source recovery and its Ext specialization differ from full-primary attachment; geometric absorption/graph questions retain independent content. |
+| [F-0006 Global realization](../../frameworks/global-equation-realization/index.md) | Complete fixed-Chow lower pencils force the higher generator to be a power on the fiber. At the critical all-double degree a wider complete family can also force a square at an integral carrier. The full realization locus has other sources, including ones without a complete orbit. |
+| [F-0007 Residual construction](../../frameworks/residual-construction/index.md) | The successful use of liaison is a two-link comparison retaining the marked Rao module and a fixed divisor on the auxiliary residual. The older once-link specialization and the cofactor interpolation concern different residuals and keep their own extension requirements. |
 | [F-0008 Spectral roots](../../frameworks/spectral-roots/index.md) | Full-root Picard torsion includes conductor gluing and still needs ambient source lifts; elliptic contact strata separate these conditions and saturation. |
-| [F-0009 Local cohomology](../../frameworks/local-cohomology/index.md) | Actual annihilator layers dualize attachment, not finite vertex Rao. A positive bounded quartic-ancestor pair has residual outside the translated-cycle incidence; that source question remains independent. |
+| [F-0009 Local cohomology](../../frameworks/local-cohomology/index.md) | The marked Tor module is the socle of the finite reduced-support Rao module. The new linkage computes enough of two degrees of that socle. The bounded quartic-ancestor pair whose residual leaves the translated locus tests a different ambient source condition. |
 | [F-0010 Chow realization](../../frameworks/chow-realization/index.md) | The full-Chow fiber is described pointwise by embedded generic ideals and finite quotients. The spectral projection forgets the longitudinal position and has scheme fibers with collision nilpotents. The central length and socle test recognizes a specified CI lift. The generic image of the actual CI locus in arbitrary degree remains open. |
 
 ## III. Relevant literature, strongest applicable statements and non-implications
@@ -530,6 +547,23 @@ that the spectral shear changes how branches are glued at one endpoint.
 The generic algebra, its commuting operators, and the numerical
 exceptional cycle leave the projected genus undetermined.
 
+The [connected source/Chow synthesis](chow_source_compatibility_synthesis.md)
+reconciles the completed probes with the Hilbert, linkage and boundary
+descriptions. The weighted configuration form makes UM1 equivalent to one
+Hamiltonian null direction on the actual image; the filtered linkage map
+identifies the marked jets carrying the same scalar. Punctured cyclic lifts
+and their free hulls locate the remaining extension conditions at the
+projection origin. Spectral Fitting modules and boundary norms retain the
+same determinant with its actual multiplicities. Source-derived traceless
+subquotients suffice without proportionality to one smaller divisor.
+These are connected parts of one source-compatibility question.
+The [relative first-jet theorem](relative_chow_source_jets.md) and
+[actual quartic collision](relative_chow_collision_control.md) now carry
+that comparison through specialization. They distinguish a Tor kernel
+from the additional special-reduction layer; the latter has a nonzero
+quintic jet and exactly the spectral weight lost by reduction. The marked
+equation residue and actual Hilbert extension remain compatible.
+
 The target remains \(R_{a,b}\subseteq V(M_1)\), without a converse or
 complete image classification. Distinct spectra and the first two collision
 excesses in the stated large-degree range are already covered. The known
@@ -726,24 +760,133 @@ lengths \(m,3m\). The [tilted endpoint jet comparison](tilted_endpoint_conormal_
 uses the actual common-normal directions to force additional
 degree-eight and higher-index residual cases.
 
-The December 1 review considered seven proof and comparison notes from
-six independent perspectives. Correctness reconstructed the full limit,
-cusp, graph and residue calculations and corrected the scope of the Newton
-face claim. Geometry identified the graph's marked tangent pencil and
-checked the endpoint ranks of the shifted binomial quartet. The
-generality review reconstructed the full initial ideal, the plane
-countercontrol and the factor splitting. Editorial review distinguished
-the elementary calculations from the liaison, duality and toric results
-that supply additional statements. Literature review checked the
-relative cycle class and critical-degree residue theorem against the
-primary sources. The research-picture review identified the completed
-boundary task and re-evaluated its relation to exact source incidence.
-The surviving scope and conclusions are recorded at the individual
-arguments.
+The [relative invariant carrier audit](../../investigations/dec01-cuspidal-family/relative-conductor-realization-audit.md#4-actual-quartic-carrier-why-the-relative-zero-is-the-mate-fiber)
+identifies a normalized quartic-carrier mate chart with the
+Picard-zero locus, including nonreduced parameter directions.
+The [crossed-parity comparison](sign_source_controls.md#4-fixed-and-moving-components-of-the-crossed-pencil)
+forces a balanced actual subcycle if the generic deformation
+stays on the original translated support. In the sole-support
+case it must instead acquire residual curves. These comparisons
+use distinct source constructions and leave the general
+same-pair implication open.
+
+The [marked residual complex](marked_residual_complex_comparison.md#central-specialization-is-not-recomputation-of-the-cycle-module)
+and the [Rao-socle pairing](marked_pairing_rao_socle.md) concern the same
+\(\operatorname{Tor}_1^{k[z,w]}(S/I_Y,k)\). The former locates that module
+as the kernel of specialization of the actual Koszul cycles and lifts
+the two equation markings into it. The latter explains when the
+determinant of the lifted first jets factors through that module.
+The square-zero hypothesis kills products with the nilradical in the
+first layer, which makes the class independent of representatives.
+At higher nilpotence the same specialization kernel still exists,
+and the [restricted products](higher_nilpotent_marked_pairing.md#5-the-exact-failure-for-general-marked-nilpotents)
+measure exactly what can survive a change of representative. The direct
+colon sequence explains the underlying module. The differentiated
+identities earn their place by exhibiting the actual markings and the
+central multiplier that a surviving source argument must control.
+
+The [quartic support-space result](quartic_three_support_vanishing.md)
+turns an equation-space restriction into a proper full invariant limit
+while preserving the entire original cycle. This applies in every mate
+degree when there are at least three distinct supports. The
+[two-support reduction](two_support_quartic_source_reduction.md) retains
+the exceptional common-cubic forms, where the same conclusion from an
+extreme component is unavailable. The quartic proof therefore explains
+why spanning enough distinct full Chow marks matters to the *actual
+equation*, even when the multiplicities are large. The cubic and
+quartic conclusions cover simple/double sources of smaller degree
+at most four. The
+[sign-linked projection-line proof](marked_pairing_rao_socle.md#a-residual-cut-by-the-projection-line-forces-a-cyclic-pair)
+covers the whole range \(b\ge2a-2\), including every simple/double
+source of smaller degree five. Two classical links are essential:
+they put the marked classes in degrees \(0,a-2\) on the auxiliary
+residual, and the projection-line length makes the two planes cut
+the same divisor there at equality. Their ratio either annihilates
+the smaller socle or places both marks in a cyclic module.
+
+Fixed-Chow source curves explain a different feature.
+[The complete-pencil comparison](chow_source_parameter_geometry.md#what-a-complete-moving-pencil-forces-on-every-mate)
+uses the negative degree of the mate line to determine the fixed
+base of the lower system. When the lower image is a pencil, the
+exceptional divisor and the resultant degree force the mate to be
+a power of another member. The related square extraction recovers
+the embedded ideal under the all-double and complete-family hypotheses.
+The plane-ratio argument applies without a complete family.
+Revisiting their apparent quintic test yields a stronger elementary
+conclusion: [an actual quintic generator can have at most four supports](chow_source_parameter_geometry.md#a-quintic-generator-can-contain-at-most-four-supports),
+with arbitrary multiplicities. Five supports force either a forbidden
+reduced \((4,5)\) CI or an irreducible extreme quintic whose invariant
+limit has a plane factor by the vertex test. Thus the entire quintic
+simple/double locus is empty. This uses the older bidegree-specific
+exclusion in the small-degree geometry while leaving the general
+complete-family and liaison conclusions in force.
+
+The [cofactor comparison](whole_cycle_cofactor_transfer.md) now gives a
+geometric limit to a stronger proposed explanation. On an integral
+carrier regular along the supported generic points, the fixed-cycle mate
+space is at most a line and generic cofactor division always holds.
+The local failure is confined to the singular locus of the conjugate
+carrier. If that failure vanishes, liaison identifies the lifting
+group at twist \(2a-4\) on a linked scheme. Under generic order-one
+marking it is the pure truncation to multiplicities at most two.
+The independently reconstructed balanced \((12,16)\) control has a
+nonzero local cofactor defect. It separates vanishing of the marked
+evaluation on the actual class from regular interpolation of that class.
+A classical divisor-existence theorem on the chosen carrier addresses
+the original mate and gives no such interpolation theorem.
+
+The [divisorial Fitting comparison](../../literature/chow_realization_connections.md#the-actual-cusp-graph-and-its-divisorial-fitting-ideal)
+gives a second local extension problem, on the intermediate spectral
+carrier. It takes the actual graph to the ideal of the pure weighted
+divisor, including all collision weights. Its local invertibility and
+the marked residue on the original CI detect the same scalar.
+The two extension objects are different. The cofactor defect depends
+on a chosen carrier and marking and can be nonzero even at a Cartier
+cusp image. The cusp Fitting class is fixed by the weighted spectrum,
+and duality of the graph preserves it. The paired comparison therefore
+needs a relation from the original equations before either local
+description supplies vanishing. The [collision control](marked_cusp_trace_modules.md)
+with opposite nonzero kernel and quotient traces tests whether a
+proposed relation retains the extension between pieces.
 
 The [current research choice](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-asks what the actual CI-to-Chow map forces at generic points of realization
-components. The graph attachments and full intrinsic degenerations supply
-different source data for testing a proposed relation. Use special families
-when they identify a transferable constraint or its geometric hypotheses.
-UM1 and unrestricted characteristic-zero STCI remain open.
+starts with a possible relation between the cusp conductor and actual
+quadric attachments over moving Chow configurations, in all
+multiplicities. The simple/double conormal and sign-link comparisons
+provide bounded tests of what a more general relation would retain.
+Full intrinsic degenerations
+retain different objects again. The quartic proof gives a situation
+where an actual limit stays in the proper CI locus. The non-ACM
+pure-hull controls give one where even fixing the pure curve and
+Chow cycle leaves endpoint corrections to be retained. Results about
+normal orders, inverse root support and integral traits enter through
+their precise hypotheses available on a proposed source, with no
+general identification of their defects. UM1 and unrestricted
+characteristic-zero STCI remain open.
+
+In the final cross-framework pass, the successful sign-link was
+compared with both the fixed-conormal Quot of the full intrinsic
+limits and the cusp Fitting class. The limits retain a quotient and
+its embedded corrections but supply neither of the two graded
+liaison identifications. The cusp graph retains the weighted
+divisor class but has no constructed map to the marked Rao pair.
+Conversely, the plane-ratio proof uses equality of the residual degree
+with the length of its intersection with the projection line.
+Below the critical mate degree, a general plane can have additional
+intersection length and the ratio need not extend. This is a
+geometric failure of the argument, rather than a missing
+re-evaluation of the scalar. Higher nilpotence also changes the
+pairing before this comparison could be used.
+
+The independent correctness and geometry passes reconstructed the
+linkage, the critical degree and the complete-family proofs. The
+editorial pass kept the weighted Hilbert–Chow and actual equation
+residue arguments for the different information they explain.
+The literature pass compared the conductor and resultant inputs
+with the actual objects, including the limits of a square
+presentation. The connections and research-picture passes traced
+the changed coverage to the affected frameworks and reassessed the
+bounded source question against the broader cusp alternative.
+The subsequent pass through those relationships changed neither
+coverage nor the choice of question. Earlier proof and exact-replay
+evidence remains scoped to its owners.

@@ -115,7 +115,14 @@ For varying ratios, the dual of the quotient \(A\to D\) is
 still the determinant inclusion in the chosen residue frames.
 It gives the annihilator of the kernel of the quotient. The
 trace comparison on a generic branch now uses its own ratio
-of lengths. A single scalar for the relative Jacobian exists
+of lengths. The ambient minors annihilate the nilradical by
+the generic mixed-minor identities and torsion-freeness over
+the longitudinal base. Each therefore has a unique preimage
+under the determinant inclusion, whose generic value is the
+inner minor multiplied by the corresponding branch ratio.
+This gives a regular reweighted numerator in the inner
+algebra even when the ratios themselves do not glue.
+A single scalar for the relative Jacobian exists
 exactly when those ratios are constant, by testing the
 generic block idempotents. After restriction to a full local pencil
 cut, the intrinsic Jacobian of that cut always transfers with
@@ -125,6 +132,9 @@ ambient minor \(M_{03}\) needs its own comparison. More generally
 a transferred mixed numerator must have independently controlled residue.
 The existence of a determinant inclusion alone supplies no
 such condition. [Finite flat duality](https://stacks.math.columbia.edu/tag/0BVI)
+The algebraic relative Jacobian trace and determinant
+transformation are also given by
+[Nayak–Sastry, Theorem 9.1.8 and §10.1](https://arxiv.org/abs/1903.01783).
 
 Independent review checked the wedge identity, determinant
 transfer, both local residue signs, and the scope of the

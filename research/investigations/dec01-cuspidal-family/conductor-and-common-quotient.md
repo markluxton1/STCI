@@ -58,9 +58,16 @@ length or gap count was proved.
 For a finite map \(p:\widetilde\Gamma\to\mathbf P^1_q\) of normalized
 proper carrier curves, generalized Jacobian norm gives a pushforward
 \(J(\widetilde\Gamma,2p^*\infty)\to J(\mathbf P^1,2\infty)\).
-The source modulus must dominate the pullback; ordinary principal
-divisors do not suffice. See Rosenlicht–Serre and the references
-in [boundary modulus](../../arguments/torus/spectral_boundary_modulus.md).
+The pullback \(2p^*\infty\) suffices for the modulus norm. In
+characteristic zero, the additive target already factors through
+the smaller modulus \(\sum_{P\mid\infty}(e_P+1)[P]\), where
+\(e_P=\operatorname{ord}_P(1/q)\). Indeed, if \(f\) is one modulo
+\(\mathfrak m_P^{e_P+1}\), the differential \(q\,d\log f\) has
+zero residue at \(P\). Global residue reciprocity then makes the
+additive coordinate of \(p_*\operatorname{div}f\) zero. An ordinary
+principal divisor can have nonzero additive pushforward. See the
+[carrier reciprocity calculation](endpoint-framing-and-crossed-carrier.md#5-carrier-reciprocity-and-mixed-boundary-residue)
+and [boundary modulus](../../arguments/torus/spectral_boundary_modulus.md).
 The geometric identity on the parameter chart is
 \[
  (t,b)\mapsto(t^2b,t^3b).

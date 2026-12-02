@@ -26,9 +26,8 @@ The primary condition is the vanishing homogeneous coefficient
 The investigation connects the cuspidal period to the opposite endpoint
 linear systems, ramification of actual realization maps, degenerations of
 embedded quartics, and framed specialization. It does not enlarge the
-proved scope of UM1. The final assessment was to park this route: a new
-formulation or a distinguished reference cut without an independent
-construction does not justify continued investigation.
+proved scope of UM1. The first pass set aside the reference-cut
+proposal because the actual source had supplied no such cut.
 
 ## Existing inputs and navigation
 

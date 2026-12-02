@@ -157,3 +157,37 @@ the frame needed for the weighted norm.
 Independent review reconstructed the gluing argument, the invariant
 scalar criterion and the transverse algebra of the example.
 An exact elimination in Singular also reproduced the contact polynomial.
+
+## An abstract map identifying the spectral origin and cusp
+
+On the marked plane cubic \(E=V(Y^2Z-X^3)\), the pencil
+\([X:Y+Z]\) defines a finite map to \(\mathbf P^1\). Its center
+\(X=Y+Z=0\) misses \(E\), and a fiber is a line section of degree
+three. On the normalization \([X:Y:Z]=[t^2:t^3:1]\) near the cusp,
+the target coordinate is \(u=t^2/(1+t^3)\). The fiber over \(u=0\)
+contains the reduced origin \(O=[0:1:0]\) and a length-two subscheme
+at the cusp. Indeed the cusp local quotient by \(u\) is
+\(k[[t^2,t^3]]/(t^2)\), with basis \(1,t^3\).
+
+Every pulled-back target germ restricts to a constant on the
+normalization conductor subscheme \(\operatorname{Spec} k[t]/(t^2)\).
+The target therefore forgets the first spectral jet that measures
+the additive divisor class.
+
+The projection factors through the Ferrand pinch \(E'\) that
+identifies the two reduced points \(P\) (the cusp) and \(O\), since
+both have image \([0:1]\). The completed ring at their common image
+in \(E'\) is \(R'=k[[t^2,t^3]]\times_k k[[v]]\), with \(v=1/t\)
+near \(O\). Its normalization is \(N'=k[[t]]\oplus k[[v]]\).
+The quotient \(N'/R'\) has dimension two, given by the missing
+linear term in \(t\) and the difference of constant terms. Thus
+the point has \(\delta=2\).
+[Pushouts of curves](https://stacks.math.columbia.edu/tag/0E35)
+
+The normalization of \(E'\) is \(\mathbf P^1\), so the normalization
+unit sequence gives \(\operatorname{Pic}^0(E')\simeq N'^\times/R'^\times
+\simeq\mathbf G_a\times\mathbf G_m\). The two coordinates are the
+normalized \(t\)-linear coefficient and the ratio of constant terms.
+The projection and pinch both use the abstract marked spectral
+cubic. The two-section gluing above uses the full pencil graph of
+the actual equations and records attachment contact.

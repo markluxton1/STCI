@@ -46,8 +46,10 @@ this note was originally prepared. The later companion
 [endpoint framing and crossed carrier](endpoint-framing-and-crossed-carrier.md)
 now reconstructs the mathematical progression of that branch through its
 final crossed-intersection and independent parity-pencil calculations,
-including the framed connecting map, reciprocity, and conditional
-normalization-branch statement. Neither note is a verbatim transcript.
+including the framed connecting map, reciprocity, and branch allocation
+under parity coprimality. The
+[crossed-pencil proof](../../arguments/torus/sign_source_controls.md#4-fixed-and-moving-components-of-the-crossed-pencil)
+gives the generic drop for a hypothetical sole-support source.
 Compare the existing
 [boundary modulus](../../arguments/torus/spectral_boundary_modulus.md),
 [marked cusp modules](../../arguments/torus/marked_cusp_trace_modules.md),
@@ -241,7 +243,5 @@ statements or the main research agenda. Corrections made during
 consolidation include the proper length-two group degeneration
 versus the whole stabilizer, the regular-\(b\) restriction on
 the boundary contraction, marked versus unmarked traces, and
-normalization versus a chosen finite modification. No independent
-six-perspective review or repository-local structural checks were
-run in this chat. Keep this PR in draft and in the investigation
-workspace pending the project's normal review/integration workflow.
+normalization versus a chosen finite modification. Consult the linked
+proof owners for independently reviewed claims.

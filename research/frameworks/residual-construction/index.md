@@ -57,6 +57,17 @@ surfaces in \(\mathbf P^3\). [Quintic exclusion](../../results/toric_quintic_car
 
 ### Actual sources, once linkage and full attachment
 
+The [sign-linked projection-line theorem](../../arguments/torus/marked_pairing_rao_socle.md#a-residual-cut-by-the-projection-line-forces-a-cyclic-pair)
+uses a second, proper CI made from a smaller source equation and its
+sign conjugate. It links the entire reduced support to an auxiliary
+residual. At \(b=2a-2\) in the all-double profile, each general
+plane through the projection line cuts the same fixed divisor on
+the auxiliary residual.
+Two graded Rao dualities then identify the degree comparison that
+makes the original marked pair cyclic. This is separate from
+once-link specialization and from attachment to the complement of
+a full primary component.
+
 Three complementary objects retain different parts of absorption. A
 persistent lower thickening is a flat marked witness; the full primary
 component records actual attachment but need not remain flat when its
