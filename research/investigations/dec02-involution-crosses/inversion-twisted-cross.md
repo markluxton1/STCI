@@ -113,6 +113,69 @@ has no first normal jets. The comparison must retain the two actual
 rows, not just the ideal. This is why a parity average of crossed
 values is not a canonical invariant of the original Chow point.
 
+## Higher degrees and an exact generator-change test
+
+The control extends to every type \((4r,4s)\) with \(2\le r<s\).
+With the same \(A=P+2Q\), \(B=P+Q\), set
+\[
+ F=A^r+zx^{4r-5}B,\qquad
+ G=B^s+zx^3y^{4(s-r)-4}F.
+\]
+Removing the multiple of \(F\) gives \((F,B^s)\), and restriction
+modulo \(B\) then gives \(A^r\). Hence the proper pair has cycle
+\(rs\) times the reduced quartet. Its binary restrictions are
+\(a^r,b^s\) with \(a=x^4+2y^4,\ b=x^4+y^4\). At the untwisted
+inversion cross the binary pair remains \(a^r,b^s\), and the first
+normal determinant is
+\[
+ x^3y^3(x^4)^{s-3}\,b\,(a^\rho)^r
+ =x^3y^3(2b-a)^{s-3}\,b\,(3b-a)^r.
+\]
+Indeed the two sole first jets of the original rows are the
+\(z\)-jets; inversion moves the second one into the \(w\) slot.
+The ordered Jacobian is
+\(-16rs\,x^3y^3a^{r-1}b^{s-1}\) and its residue equals \(16rs\).
+Thus the crossed trace is minus the coefficient of
+\(a^{r-1}b^{s-1}\) in \((2b-a)^{s-3}b(3b-a)^r\).
+The coefficient has sign \((-1)^{r-1}\) and is nonzero: after
+replacing \(a\) by \(-a\), the contributing coefficients are
+positive. The traces for \((8,12),(8,16),(12,16)\) are \(6,21,-45\).
+The opposite twist negates each value.
+
+The generic translated part is again precisely the reduced quartet.
+The odd part of \(F\) forces \(B=0\) on any translate it contains,
+then the even part forces \(A=0\). Each of the quartet lies on
+the cross; at its generic points the nonzero first normal forms
+of the crossed pair are proportional to \(P+Q\) and
+\(\lambda^8P+Q\), by the same calculation as above. For
+\(\lambda^8\ne1\) they are independent. Thus the residual degree is
+\(16(rs-1)\), and its trace varies with the twist once the parameter
+values failing the binary resultant condition are removed.
+
+For the presentation dependence, take any \(F,G\) of degrees
+\(d<e\) with coprime original and crossed binary restrictions.
+Write \(f,g\) for their binary restrictions, \(p,q\) for the
+\(z,w\) jets of \(F\), and \(\sigma\) for the binary swap \(x\leftrightarrow y\). In the crossed algebra
+\(D=k[x,y]/(f,\sigma g)\) the change
+\(G\mapsto G+(zK+wL)F\), for binary \(K,L\) of degree
+\(e-d-1\), leaves the original ideal and the crossed binary
+algebra fixed. After inversion it adds
+\((w\,\sigma K+z\,\sigma L)\sigma f\) to the first jets
+of the second row. In particular the crossed trace changes by
+\[
+ \operatorname{Res}_{f,\sigma g}
+ \bigl((p\,\sigma K-q\,\sigma L)\sigma f\bigr).
+\]
+By perfect residue duality between \(D_{2d-1}\) and
+\(D_{e-d-1}\), this change vanishes for all \(K,L\) exactly when
+\(p\,\sigma f=q\,\sigma f=0\) in \(D\). Otherwise the changes
+span the scalar field. The test covers these shears with a fixed
+first row, not arbitrary changes of an equal-degree pencil.
+For the sign involution the corresponding factor is a scalar
+multiple of \(f\), so the shear has no effect on the crossed trace.
+Thus the freedom seen in the inversion example is not intrinsic to
+every involution.
+
 ## What to retain from the comparison
 
 The useful difference between the two involutions is exact. Negation
