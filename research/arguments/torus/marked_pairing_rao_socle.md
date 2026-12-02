@@ -389,6 +389,48 @@ become the even tests on \(R\) in degrees \(4,2\), respectively.
 Vanishing of either whole even image suffices by the
 [head–socle criterion](higher_nilpotent_marked_pairing.md#4-marked-criteria-and-the-square-zero-strengthening).
 
+#### The auxiliary plane-cut dichotomy
+
+The pure auxiliary residual \(R\) has degree eight, and \(D_L=R\cap L\)
+has length six. Near \(L\), \(R\) is the auxiliary CI itself since
+\(Y\) misses \(L\). For a general plane through \(L\), let \(s=0\)
+cut \(L\) on the plane and let \(t\) be a local coordinate on \(L\)
+at a root \(p\) of \(f=F|_L\), of multiplicity \(m_p\). Choose local
+coordinates with \(\tau(t,s)=(t,-s)\). The even and odd parts of \(F\)
+give the completed plane-cut ideal \((P(t,s^2),sQ(t,s^2))\).
+
+Put \(B_p=k[[t,u]]/(P(t,u))\), with \(u=s^2\). The even and odd summands
+of the cut algebra are \(B_p/uQB_p\) and \(s(B_p/QB_p)\), respectively,
+by the free basis \(1,s\) before imposing the equations. The element
+\(u\) is regular on \(B_p\) since \(P(t,0)\) is nonzero. Multiplication by \(u\)
+gives an exact sequence
+\[
+ 0\longrightarrow B_p/QB_p\xrightarrow{\ u\ }B_p/uQB_p
+ \longrightarrow B_p/uB_p\longrightarrow0.
+\]
+The local plane-cut length is therefore \(m_p+2\ell(B_p/QB_p)\).
+An excess occurs at \(p\) precisely when \(Q(0,0)=0\). For a general
+direction this happens exactly when the odd linear normal term of
+\(F\) at \(p\) vanishes in both directions, so the set of excess roots
+is independent of the general plane. Since \(\sum_p m_p=6\) and a general
+plane cuts a Cartier divisor on \(R\) of length eight, there are two cases.
+
+- **Off-line length two.** Each plane cut agrees locally with \(D_L\)
+  at every point of \(D_L\). In particular, \(D_L\) is effective Cartier
+  on \(R\), and the ratio \(w'/z'\) of two general independent planes
+  is a unit along \(D_L\). Removing this fixed divisor from the pencil
+  gives a morphism to \(\mathbf P^1\) with general fiber of length two.
+- **Off-line length zero.** Both units of excess lie at one binary root.
+  There \(I_{D_L}=(z',w')\) cannot be principal. If it were principal,
+  a general linear combination of the two generators would generate it
+  locally and cut exactly \(D_L\). Regularity of \(w'/z'\) there would
+  also give \(w'\in(z')\), again contradicting the length gap. At the
+  other roots the plane cuts agree with \(D_L\) and the ratio is a unit.
+  Each reduced component of \(R\) lies in a plane through \(L\), since
+  the projection on \(R\setminus L\) has empty general fiber.
+
+#### What the Rao class still has to satisfy
+
 Here a socle representative \(h\) in degree \(d=2\) or \(4\) still
 satisfies \(h=A_0+(w'/z')A_1\) as rational sections, with \(A_i\)
 ambient forms. In fact an ambient lift of \(z'h\) vanishes on
@@ -396,21 +438,26 @@ ambient forms. In fact an ambient lift of \(z'h\) vanishes on
 vanish on \(L\). The same holds for the lift of \(w'h\).
 The [two-line separators on \(W\)](paired_conormal_endpoint_separation.md#five-reduced-residual-branches-in-type-68)
 already give \(M_1=0\) when neither endpoint has four collinear
-doubled marks. On the remaining configurations, the question is
-what regularity and the two ambient lifts force on the class of
-\(h\) at the two units of excess intersection length.
-Off \(L\) a nonempty general projection fiber
-has length at most two. Its even coordinate algebra consists of
+doubled marks. In the off-line length-two case the general projection
+fiber has length two. Its even coordinate algebra consists of
 constants. If there are two distinct points, they are exchanged
 by \(\tau\). A double point at the unique fixed point of the affine
 plane has its square-zero direction in the odd part. Consequently,
-on the horizontal generic part, an even section divided by a power
-of a longitudinal linear form reads as a rational function of the
-base parameter. The degree-two even image is the smaller sufficient
-test. It remains to compare extension across the line and any
-components in special planes with extension by ambient quadrics.
-The equivariant and common-quotient comparisons were independently
-checked.
+on the horizontal generic part in that case, an even section divided by
+a power of a longitudinal linear form reads as a rational function of
+the base parameter.
+
+On the remaining configurations, the question is whether the even
+degree-two \(k[z,w]\)-socle-to-head map of \(Q_R\),
+\[
+ (0:_{Q_R}(z,w))_2^+ \longrightarrow (Q_R/(z,w)Q_R)_2^+,
+\]
+has zero image. The two ambient lifts must be compatible with regularity
+in the relevant plane-cut case, including any components in special
+planes. If the image survives, the common quotient \(S/(F,G,\tau F)\)
+retains the actual mate for comparison with \(Q_W\). Realization of these
+remaining configurations is unverified. The equivariant and common-quotient
+comparisons and the plane-cut dichotomy were independently checked.
 
 ### The square-zero range \(b\ge2a-2\)
 

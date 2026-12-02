@@ -46,7 +46,7 @@ uses the original marked norm and has a different role.
 | Ordinary and framed Čech classes, ambient lifts to both surfaces | [Endpoint framing and crossed carrier, §2](endpoint-framing-and-crossed-carrier.md#2-ordinary-versus-framed-cech-classes) | The ordinary class forgets constants. The framed lifts exist for every such actual CI. |
 | Four coordinate-divisor filtrations, endpoint multiplication and doubled fibers | [Endpoint framing and crossed carrier, §3](endpoint-framing-and-crossed-carrier.md#3-endomorphism-lattices-and-the-commuting-trace-square) | The ratio of equal-colength ideals gives the marked endomorphism. The unmarked defect forgets shifts of its trace. |
 | Two doubled endpoint planes, common thickened center, source jets | [Simultaneous endpoint restrictions, §3](endpoint-extension-and-reassessment.md#3-simultaneous-endpoint-restrictions-and-their-limitation) | The actual embedded equations matter on the overlap, even though the CI itself misses it. |
-| Trace naturality, infinitesimal norm and Koszul pole reduction | [Framed trace and norm, §3](endpoint-framing-and-crossed-carrier.md#3-endomorphism-lattices-and-the-commuting-trace-square) and [Koszul comparison, §4](endpoint-framing-and-crossed-carrier.md#4-simultaneous-equation-compatibility-and-pole-reduction) | The translated-support Jacobian identity reduces pole orders. The ordered connecting-map conventions in the archival comparison require a separate check. |
+| Trace naturality, infinitesimal norm and Koszul pole reduction | [Framed trace and norm, §3](endpoint-framing-and-crossed-carrier.md#3-endomorphism-lattices-and-the-commuting-trace-square) and [Koszul comparison, §4](endpoint-framing-and-crossed-carrier.md#4-simultaneous-equation-compatibility-and-pole-reduction) | The ordered Čech-to-Koszul comparison gives the positive fraction. The translated-support Jacobian identity reduces pole orders. |
 | Varying the cut on an actual curve and Rosenlicht regularity | [Simultaneous endpoint restrictions, §4](endpoint-extension-and-reassessment.md#4-moving-a-cut-detects-residual-variation-not-the-absolute-period) | The differential detects some residual variation. Singularities and constant spectral residuals can conceal it. |
 | Varying the mate on a fixed carrier curve, generalized Jacobian with modulus | [Endpoint framing and crossed carrier, §5](endpoint-framing-and-crossed-carrier.md#5-carrier-reciprocity-and-mixed-boundary-residue) | Boundary jet functional for a difference of divisor traces, not the absolute zero |
 | Binary reference pair and two routes, mixed Parshin boundary term | [Carrier reciprocity, §5](endpoint-framing-and-crossed-carrier.md#5-carrier-reciprocity-and-mixed-boundary-residue) and [sign check, §4](#4-check-on-the-two-reciprocity-routes-and-their-signs) | The mixed term uses first normal jets. Individual contributions can use second layers. |
@@ -245,7 +245,7 @@ The [relative mate chart](relative-conductor-realization-audit.md#4-actual-quart
 and the [generic residual support deduction](../../arguments/torus/sign_source_controls.md#4-fixed-and-moving-components-of-the-crossed-pencil)
 have the scopes of their linked proofs. The normal-first mixed residue
 sign and local differential were independently reconstructed in the
-scope of §4. The ordered Čech-to-Koszul conventions and the
-moving-cut application of Rosenlicht retain their qualifications in
-the respective companion notes. The broader descent and branch
-questions in §6 remain open.
+scope of §4. The [ordered Čech-to-Koszul sign](endpoint-framing-and-crossed-carrier.md#4-simultaneous-equation-compatibility-and-pole-reduction)
+was also independently checked. The moving-cut application of
+Rosenlicht retains its qualification in the companion note. The
+broader descent and branch questions in §6 remain open.

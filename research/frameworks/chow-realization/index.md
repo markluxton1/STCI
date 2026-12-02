@@ -383,6 +383,13 @@ then removes a proposed small-degree application: an actual quintic
 has at most four distinct supports, so the simple/double quintic
 locus is empty.
 
+For the seven-support \((6,8)\) simple/double profile, the [coprime sign-conjugate link](../../arguments/torus/marked_pairing_rao_socle.md#the-auxiliary-plane-cut-dichotomy)
+has general off-line length two with a Cartier line section and unit
+plane ratio there, or length zero with one root where the line section
+is non-Cartier and the ratio fails to extend. After [endpoint separation](../../arguments/torus/paired_conormal_endpoint_separation.md#five-reduced-residual-branches-in-type-68),
+the remaining test is the even degree-two Rao socle-to-head image and
+what the actual mate forces if the image survives.
+
 The [higher-nilpotent pairing](../../arguments/torus/higher_nilpotent_marked_pairing.md)
 identifies the annihilator cross-pairing with the Rao socle-to-head map,
 strengthening square-zero tests and isolating the ambient row-transfer

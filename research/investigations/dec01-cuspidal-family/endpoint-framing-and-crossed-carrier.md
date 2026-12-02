@@ -172,6 +172,18 @@ representative is [xy/(z^2w^2FG)]. This means the local-cohomology
 fraction on the affine cone (equivalently the iterated connecting
 class), not a rational section of the indicated line bundle on all
 of projective space. The radical of (z,w,F,G) is the vertex ideal.
+
+For the ordered comparison take the affine cover in the order
+\(z,w,F,G\) and the Koszul maps \((-G,F)\) and \((F,G)\). Set
+\(H=xy/(z^2w^2)\). The cochain supported on \(zw\) with entry \(H\)
+has alternating Čech boundary \(H\) on both \(zwF\) and \(zwG\).
+Lift the two entries through \((F,G)\) to \((H/F,0)\) and
+\((0,H/G)\). The next boundary on \(zwFG\) is
+\[
+ (0,H/G)-(H/F,0)=(-G,F)H/(FG),
+\]
+which gives the positive ordered fraction.
+
 Pairing gamma_q with the relative Jacobian J_xy under adjunction
 gives the top-degree Serre class
 \[
@@ -181,24 +193,27 @@ gives the top-degree Serre class
 The equality is the established full-support identity
 xy J_xy=2zw J_zw mod (F,G); adding multiples of F,G kills the
 corresponding generalized fractions. Here J_ij=F_iG_j-F_jG_i.
-This is a pole-order reduction at both endpoint planes. Under
-compatible residue orientations the Serre trace is 4M_1, not an
-identification of H^1 on different bases prior to applying trace.
+This reduces the pole order at both endpoint planes. Normalize the
+ambient Serre trace by \([1/(zxyw)]\mapsto 1\). The order \(z,w,x,y\)
+differs by an even permutation. After pole reduction the change of
+denominators from \((z,w,F,G)\) to \((z,w,f,g)\) has determinant one,
+so the Serre trace of the reduced fraction uses the binary residue
+in the order \(x,y\).
 
 Expand at the disjoint line:
 \[
  F=f+zp+wp'+F_2+\cdots,\qquad G=g+zr+ws+G_2+\cdots .
 \]
 The established [spectral-Jacobian first-jet bridge](../../arguments/torus/spectral_jacobian_first_jet_bridge.md)
-gives Theta=Res_{f,g}(ps-p'r)=2M_1. The centered
+gives Theta=Res_{f,g}(ps-p'r)=2M_1, hence the ambient Serre trace is
+\(2\Theta=4M_1\). The centered
 [differential and endpoint-socle theorem](../../arguments/torus/normal_motion_endpoint_restriction.md)
 already shows that J_zw on the full endpoint scheme is the socle
 class (2M_1/ab)J_xy in the appropriate local frames; the logarithmic
 differential on the normalized components is 2n_iq_i dlog(r_i)
 with opposite residues. Hence further pole cancellation is exactly
 the missing UM1 condition, not a consequence of the usual residue
-theorem. The Čech-to-Koszul comparison uses an ordered sequence of
-connecting maps whose sign conventions still require independent review.
+theorem. The ordered Čech-to-Koszul sign was independently checked.
 The [centered Serre pairing](../../arguments/torus/spectral_jacobian_first_jet_bridge.md#serre-duality-makes-the-pairing-intrinsic-to-the-disjoint-line)
 gives the established scalar. For generalized fractions see
 Cattani–Dickenstein–Sturmfels,

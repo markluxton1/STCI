@@ -297,7 +297,8 @@ the existence of a vanishing reference cut for arbitrary CIs.
 - The old relative Picard note described the singularity and
   common quotient fiberwise, but omitted RC1–RC3, the relative
   unit quotient and the canonical differential comparison.
-  These are now explicit and subject to independent review.
+  The literature review checked the relative unit quotient and the
+  order-three contact interpretation of \((\beta^3)\) on this chart.
 
 ## 8. Strategic consequence
 

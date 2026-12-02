@@ -767,8 +767,13 @@ In the [\((6,8)\) simple/double profile with seven supports](paired_conormal_end
 the original residual is the reduced union of the five doubles.
 If neither endpoint has four collinear doubled marks, two joining
 lines at each end force residual-cohomology vanishing and \(M_1=0\).
-The separate sign-conjugate diagnostic starts on the remaining
-configurations, whose realization is unverified.
+On the remaining configurations, the [coprime sign-conjugate link](marked_pairing_rao_socle.md#the-auxiliary-plane-cut-dichotomy)
+has general off-line length two or zero. The line section is Cartier
+and the plane ratio is a unit along it in the length-two case. In the
+length-zero case there is one excess root, where the line section is
+non-Cartier and the ratio is nonregular. The even degree-two Rao
+socle-to-head image and the actual mate's effect on any surviving
+class remain open, as does realization of these configurations.
 
 The [relative invariant carrier audit](../../investigations/dec01-cuspidal-family/relative-conductor-realization-audit.md#4-actual-quartic-carrier-why-the-relative-zero-is-the-mate-fiber)
 identifies a normalized quartic-carrier mate chart with the

@@ -862,19 +862,13 @@ leave the case open. Realization there is unverified.
 
 After the sign-eigen and cubic-factor cases, the remaining source
 would have integral \(F\) and a coprime auxiliary pair \((F,\tau F)\).
-The auxiliary pure residual to \(Y\) has degree eight and cuts the
-projection line in length six. Compare the cuts by two planes
-through that line and the induced maps on the
-marked Rao classes. The concrete question is whether their two units
-of excess length constrain the relative marked classes, and where the
-plane ratio can fail to be regular. The Cartier property of the line
-section and the degree of a projected map require separate geometric
-arguments. The mixed profile supplies the conormal incidence and the
-graded liaison map. The self-link comparison used at equality required
-an all-double source. The comparison could explain how the projection center
-controls the marks beyond the equality case, or isolate exactly which
-compatibility is lost there. Stop once the geometry of the two cuts has
-been explained. Choose the next test from the resulting relation.
+The auxiliary pure residual \(R\) has degree eight and meets the
+projection line \(L\) in length six. The [plane-cut parity calculation](../../arguments/torus/marked_pairing_rao_socle.md#the-auxiliary-plane-cut-dichotomy)
+gives two cases. If the general fiber off \(L\) has length two, the
+line section is Cartier and the ratio of general planes is a unit
+along \(L\). If the general fiber is empty, both excess units lie at
+one binary root. The line section is non-Cartier and the plane ratio
+fails to be regular there.
 
 The [small-excess bound](../../arguments/torus/marked_pairing_rao_socle.md#a-small-excess-controls-the-conjugate-normal-directions)
 already gives independent generic normal directions for \(F,\tau F\)
@@ -884,14 +878,14 @@ The comparison can use this explicit once-residual ideal, while
 retaining the possible failure of \(\overline{\tau F}\) to generate
 the nilradical at closed points.
 
-The [equivariant residual comparison](../../arguments/torus/marked_pairing_rao_socle.md#the-two-marked-slots-on-an-excess-two-residual)
-now makes the first test precise. Use the two plane cuts to ask
-whether every even degree-two socle class of \(Q_R\) dies in its
-head for actual auxiliary residuals. The ambient lifts of both
-plane multiples vanish on \(L\), while the ratio can have an
-excess cut. If the image can survive, use the common quotient
-\(S/(F,G,\tau F)\) to retain the actual mate when testing that
-surviving class. A surviving class alone supplies no nonzero moment.
+The [equivariant residual comparison](../../arguments/torus/marked_pairing_rao_socle.md#what-the-rao-class-still-has-to-satisfy)
+asks whether the even degree-two \(k[z,w]\)-socle-to-head image of
+\(Q_R\) vanishes. The ambient lifts of both plane multiples vanish
+on \(L\). Use the ratio's regularity in the relevant case to test
+whether a class dies in the head. If the image survives, use the common
+quotient \(S/(F,G,\tau F)\) to test what the actual mate forces on that
+class. The marked moment still depends on the specific classes of the
+actual pair.
 
 This is a test of how a proof fails when its numerical equality is lost.
 Even a vanishing theorem for this profile would leave the central
