@@ -142,6 +142,24 @@ Only \(T\cap V(\tau)\) is necessarily a subscheme of
 \(0\to\tau\mathcal O_T\to\mathcal O_T
 \to\mathcal O_{T\cap V(\tau)}\to0\).
 
+The successive cancellations can be read without choosing a pair of
+representative rows. In \(\mathcal O_{\mathscr Z}\), set
+\(K_j=\ker(\tau^j)=(\mathcal I_{\mathscr Z}:\tau^j)/\mathcal I_{\mathscr Z}\).
+Multiplication by \(\tau^{j-1}\) identifies
+\[
+ K_j/K_{j-1}\simeq\ker(\tau)\cap\operatorname{im}(\tau^{j-1}).
+\]
+Here the equality denotes the image under the indicated map: an
+element mapping to zero belongs to \(K_{j-1}\), and if
+\(\tau^{j-1}x\) is killed by \(\tau\) then \(x\in K_j\).
+At a generic vertical block the lengths of these layers count the
+spectral Jordan blocks of size at least \(j\). Their sum gives the
+generic length, while the first layer counts only the number of blocks.
+This makes precise the difference between taking a first cancellation
+and looking at the first nonzero result after higher orders. Saturating
+the whole ideal gives the horizontal closure; the ranks of the generic
+layers alone leave the actual finite attachment \(T\) to be determined.
+
 When there is no persistence beyond first order, \(V=D\subset Q\).
 Quadric adjunction turns (H4) into
 \(\mathcal O_D(D-(a+b)L)\hookrightarrow\mathcal O_D\),

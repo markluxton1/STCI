@@ -236,6 +236,25 @@ requires a relation from the actual source.
 [Moving four-point maps and the cotangent line](marked_arrangement_forgetful_geometry.md#a-moving-cross-ratio-gives-the-balance-section-on-stable-curves),
 [zero locus on the moving embedded cuts](quadric_pencil_endpoint_residues.md#the-cuts-with-one-sided-extension-are-the-zeros-of-a-log-differential)
 
+There is a way to bring the weighted spectral points to a physical
+endpoint before applying these maps. The actual finite longitudinal
+slice has (xy=qzw) on its reduced sheets. Adjoining the ratio to the
+finite endpoint algebra before specializing the longitudinal parameter
+keeps its multiplication operator and the weighted spectral cycle. For
+the full intrinsic torus family, saturation at the longitudinal
+parameter identifies the two orders of this operation, and the comparison
+exhibits the discarded endpoint torsion. On the spectral side, two heavy
+marks give a compactification in which the end component reads the first
+surviving block of the balance equation. Adding pairwise differences
+gives a finer tropical compactification of the distinct balanced marks.
+These are different operations. The slope characteristic polynomial
+retains the moments, the truncated endpoint algebra can test a marked
+source action, and the spectral compactifications describe collisions
+of the marked slopes. A transfer that uses the actual pair must account
+for the torsion at the physical ends.
+[Spectral division and the full endpoint limit](relative_tropical_spectral_limits.md#moving-a-finite-slice-to-a-physical-endpoint-with-its-slopes-marked),
+[the two heavy marks and the difference arrangement](fixed_endpoint_tropical_forgetful_fibers.md#balance-on-the-chain-with-two-heavy-endpoints)
+
 Here are the two geometric reasons this can work even when no
 fixed carrier equation is given.
 

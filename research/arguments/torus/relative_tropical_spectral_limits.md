@@ -119,6 +119,96 @@ The resolved source cocycle and its full-ideal compatibility are resources for a
 
 The [two-sided toric boundary jet control](spectral_toric_boundary_jet_control.md) supplies proper containing pairs with the same full block-action limits and arbitrarily many matching boundary jets in both directions as a known reduced translated CI, yet arbitrary first-jet pairing. Its two-slot strengthening also matches all five linear/quadratic trace values and the leading spectral–Jacobian class. These pairs have residual support. Thus neither those tests nor those boundary jets together recover the pairing uniformly in degree. A source-compatible boundary argument would have to use a further full-support or cross-lift relation.
 
+### Moving a finite slice to a physical endpoint with its slopes marked
+
+At \(p_0\) set \(s=w/z\), \(U=xy/z^2\), and let \(E\) be the completed
+actual endpoint algebra. The finite projection \([z:w]\) makes \(E\)
+free of rank \(ab=4m\) over \(k[[s]]\). On the punctured base let
+\(Q=U/s\). The [spectral polynomial identity](spectral_translation_projection_graph.md#4-the-fixed-algebra-marks-the-same-origin)
+gives a monic annihilator of degree \(m\) for \(Q\), and its characteristic
+polynomial is \(\prod_i(T-q_i)^{4n_i}\). Thus adjoining the ratio gives a
+finite, torsion-free algebra \(E^+=E[Q]\subset E[1/s]\). It is free over
+the same DVR and has the same generic algebra. Its special fiber carries
+\(Q\) with the same characteristic polynomial. This is a finite slice
+specialized to the endpoint on the graph of the ratio. It keeps the
+weighted slope divisor; it may separate blocks that meet at a single
+point before the graph construction. The same construction works at
+\(p_\infty\) with \(s=z/w\), \(U=xy/w^2\).
+
+One can compute the entire new special algebra by exact division in the
+old endpoint algebra. If \(e\) is at least the degree of a monic
+annihilator minus one, put
+\[
+ J=s^eE^+=\sum_{j=0}^e s^{e-j}U^j E\subset E.
+\]
+The algebra is \(J/sJ\) with unit \(s^e\), product \((u,v)\mapsto uv/s^e\)
+and marked multiplication by \(Q\) given by \(u\mapsto Uu/s\). The divisions
+exist in \(E\) for the indicated inputs and are unique since \(E\) is free
+over the DVR. The marked truncation \(E/(s^{2e+2})\) suffices for this
+calculation. In fact \(s^{e+1}E\subset sJ\), so determine the results
+of division modulo \(s^{e+1}\) before quotienting by \(sJ\). Errors of
+order \(2e+2\) stay past that threshold after dividing by \(s^e\) or \(s\).
+This is a sufficient depth, including \(e=0\), with no minimality claim.
+
+An action on that marked truncation which sends \((s,U)\) to
+\((a s,b U)\) for nonzero scalars induces the action on \(J/sJ\) by
+\(u\mapsto a^{-e}\sigma(u)\). It therefore scales \(Q\) by \(b/a\) on
+the specialized graph. The entire weighted spectrum must be invariant
+under that scaling. For the first moment alone the
+[trace test modulo \(s^2\)](nilpotent_endpoint_reflections.md#the-longitudinal-thickening-gives-a-different-test)
+is enough. The comparison explains the danger of requiring that the
+short marked action lift to all these layers. A sign action on \(Q\) in
+the specialized graph would make all odd moments vanish. The actual
+cubic–quartic source with polynomial \(q^3-q-1\) has a nonzero third
+moment despite its [first-order moving-quadric reflections](nilpotent_endpoint_reflections.md#an-actual-pair-with-both-local-framed-reflections).
+The two reflection tests use distinct families.
+The intrinsic torus itself gives both \(s\) and \(U\) weight four on this
+chart, so its action on \(Q\) is trivial. To obtain a nontrivial
+spectral scaling by this method one needs an additional marked endpoint
+action.
+
+For a full flat intrinsic torus limit, write \(u\) for its base parameter
+and use \(s\) for the longitudinal parameter as before. On the finite
+projection chart let \(\mathscr E\) be the total algebra and set
+\(\mathscr E^+=\mathscr E[Q]\subset\mathscr E[1/s]\). The spectral
+annihilator holds on the whole punctured longitudinal chart because
+it holds for \(u\ne0\) and the full family is \(u\)-flat. Adjoining \(Q\)
+is thus finite. If \(E_0=\mathscr E/u\mathscr E\), the comparison map
+\[
+ \mathscr E^+/u\mathscr E^+\longrightarrow E_0[1/s]
+\]
+has image \((E_0/\ker(E_0\to E_0[1/s]))[Q]\). After inverting \(s\)
+it is an isomorphism, since adjoining \(Q\) had no effect there and
+localization commutes with reduction modulo \(u\). Its kernel is
+therefore exactly the \(s\)-power torsion. In this sense adjoining the
+slope and taking the full intrinsic limit commute after removal of the
+endpoint torsion. The full comparison keeps a possible torsion module
+at the physical endpoint. It gives a specific module to retain in the
+limit as well as the slope data on the saturated part.
+Independent review checked the exact divisions, the marked action on
+the finite truncation and the kernel and image of the torus-limit map.
+
+There is also an exact length comparison for this torsion. Write
+\(C=\mathscr E^+\), \(D=C/\mathscr E\), and \(C_0=C/uC\). The total algebra
+\(\mathscr E\) embeds after localizing in \(s\), since it is flat over \(u\)
+and has no longitudinal torsion for generic \(u\). The inclusion
+\(s^e C\subset\mathscr E\) makes \(D\) finite over \(k[[u]]\).
+Let \(T_E,T_C\) be the longitudinal torsion of \(E_0,C_0\), respectively,
+and \(D_0^{\rm pur}=(C_0/T_C)/(E_0/T_E)\). Tensoring the quotient sequence
+with \(k[[u]]/(u)\), then comparing the torsion and pure quotients, gives
+\[
+ 0\to D[u]\to T_E\to T_C\to D/uD\to D_0^{\rm pur}\to0.
+\]
+Indeed \(D/uD\) maps onto the pure quotient, and a representative in the
+kernel can be changed by an element of \(E_0\) to lie in \(T_C\). Thus
+\[
+ \ell(T_C)-\ell(T_E)=\operatorname{rank}_{k[[u]]}(D)-\ell(D_0^{\rm pur}).
+\]
+The difference in endpoint torsion lengths is the difference between
+the required ratio extension on the generic fiber and on the pure
+limit. This is a length comparison. A comparison of the marked action
+still requires the actual modules and operators.
+
 ## Literature and scope
 
 - Losev–Manin, *New moduli spaces of pointed curves and pencils of flat connections*; [Nabijou, Toric configuration spaces: the bipermutahedron and beyond](https://doi.org/10.1007/s00209-024-03608-3), universal curve via the permutohedral forgetful map. [Ulirsch, Tropical geometry of moduli spaces of weighted stable curves](https://doi.org/10.1112/jlms/jdv032), weighted tropical skeleton and tautological maps. These supply the spectral compactification with special endpoints, not a CI realization theorem.

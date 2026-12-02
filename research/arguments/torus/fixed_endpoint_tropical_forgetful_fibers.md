@@ -30,6 +30,100 @@ balance of the positions retracted to the infinity component. This
 uses the stable tree geometry, in addition to the cyclic-product and
 Losev–Manin comparisons above.
 
+### Balance on the chain with two heavy endpoints
+
+The two **spectral** endpoints can be heavy marks of weight one and the
+remaining labels light with positive stability weights of sum at most
+one. These stability weights are separate from the multiplicities
+\(n_i\) in the balance equation. Under the
+[Hassett reduction](https://arxiv.org/abs/math/0205009), contracting the
+tails off the chain between the heavy marks leaves the component carrying
+\(\infty\) intact. It either carries both heavy marks and some light weight,
+or carries one heavy mark, the chain node and some light weight. Stability
+before contraction guarantees this light weight, counting each attached
+light subtree. The reduction is thus an isomorphism near the heavy
+sections in the fibers, with the same relative cotangent line there.
+
+The moving-probe cotangent evaluation is defined on Losev–Manin itself.
+Forget to the two heavy marks, one retained light mark \(i\) and the
+light probe. This has a projective-line cross-ratio target, with \(i=P\)
+allowed at \(\lambda=1\), and the heavy infinity section still maps to
+\(\lambda=0\). Therefore the values of \(-d_{\rm rel}\log(1-\lambda_i)\)
+at infinity are regular and pull back to the stable-curve values. On a
+chain, marks on earlier components retract to the node toward zero and
+contribute zero. The balance section only uses the light marks on the
+last component, allowing equal positions there. This is the geometric
+version of the initial weighted sum on the minimum-valuation block of
+the coordinates \(q_i\). Its equation is also valid when the chain has one
+component, with the heavy mark itself as origin.
+
+On the coordinate torus the weighted hyperplane is a linear-space
+complement. The braid fan refines the tropical hyperplane described by
+attainment of the minimum by at least two labels, assuming trivial
+coefficient valuation. The subfan supported on that tropical hyperplane
+gives a tropical compactification of the balanced coordinate open.
+Equivalently, the closure in the full Losev–Manin space misses the other
+torus orbits. This last open allows light collisions. The initial
+polynomials on the relevant torus orbits are sums of distinct monomials
+with nonzero coefficients, and give smooth hypersurfaces there. The
+general schön refinement statement applies to this linear-space case.
+[Tevelev's construction](https://arxiv.org/abs/math/0412329) and
+[the supported-fan comparison](https://arxiv.org/abs/0902.2009).
+
+### Keeping differences as well as coordinates
+
+For *distinct* spectral marks with \(O,\infty\) fixed, the configuration
+space modulo common scaling is the projective complement of
+\(q_i=0\) and \(q_i-q_j=0\). This is the braid arrangement for the
+labels \(O,1,\ldots,r\), with \(q_O=0\). Put the coordinate and difference
+forms together into the projective torus embedding. The balanced open is
+the complement of their restrictions to the hyperplane
+\(\sum n_i q_i=0\). For \(r\ge2\) this furnishes a second explicit tropical
+compactification, retaining differences even when the coordinate
+valuations agree.
+
+The matroid of the restricted forms is the rank-\((r-1)\) truncation of
+the graphic matroid of \(K_{r+1}\). Indeed the common kernel of a set of
+the forms groups labels into blocks on which their positions agree. The
+block containing \(O\) has coordinate zero. On every nonzero kernel the
+balance functional is nonzero because its coefficients on the other
+blocks are their positive total weights. Restricting to the balance
+hyperplane therefore leaves the rank of any set of forms of rank below
+\(r\) unchanged, and takes full rank \(r\) to \(r-1\). The Bergman or
+nested-set construction for this restricted arrangement applies in the
+trivially valued setting. Parallel forms, if present, can be retained as
+labels or identified when forming the complement.
+[Feichtner–Sturmfels on the two compactifications](https://arxiv.org/abs/math/0411260).
+
+This describes a spectral quotient of the paired arrangement space.
+The four-pencil complement on the full quotient also records differences
+in the other characters, and carries the pairing of the marks. There is
+no identification here between either spectral compactification and an
+embedded flat family of actual CI limits. Even on the spectral side,
+retaining only the braid fan of the coordinate valuations forgets the
+difference data kept by the second embedding.
+
+On the distinct four-character open there is also an explicit paired
+very-affine model over the punctured spectral one. Anchor one label by
+simultaneous torus translation so \((q_1,\eta_1)=(1,1)\). In addition to
+the other \((q_i,\eta_i)\), use torus coordinates
+\(D_{\chi,ij}=\chi_i/\chi_j-1\) for \(i<j\) and
+\(\chi\in\{q,\eta,u,\alpha\}\). The open is the closed graph of these
+binomials in that torus. Its balanced locus is cut by \(\sum_i n_iq_i=0\).
+Since \(q_i-q_j=q_jD_{q,ij}\), forgetting to the spectral difference
+embedding is a torus morphism on these anchored coordinates. It follows
+that a tropical compactification of the paired balanced open can be
+refined to map to the spectral Bergman compactification: take a tropical
+fan and subdivide it using inverse images of the spectral fan. The
+image of its support is in the spectral tropicalization, and tropical
+compactification is preserved under such a fan subdivision. This is an
+existence statement using Tevelev's toric refinement theorem. Specific
+cones of the paired model, its compatibility with all subconfiguration
+maps, and the extension of the embedded equation families are separate
+questions.
+Independent review checked the reduction at the heavy sections, the
+arrangement truncation and the torus morphism on the paired open.
+
 ## 3. Exact reconstruction and a higher-dimensional universal family
 
 Let \(T_3\) be the projective dense torus of \(\mathbf P^3\) and \(\pi:T_3\to T\) the quotient. Over an algebraically closed nonarchimedean valued field \(K\) (or after valued extension), an arrangement of interior orbits associated to a marked zero-cycle \(\sum n_i[s_i]\) has tropical cycle on the dense torus

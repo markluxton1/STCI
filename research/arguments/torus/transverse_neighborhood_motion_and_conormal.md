@@ -114,6 +114,32 @@ For example the stationary equation supplied by the spectral cycle satisfies, on
 \]
 Its class in \(I_W/I_W^2\) is the stationary transverse class \([h(q)]\) multiplied by \(t^{4m}v^m\). Its differential on \(W\) is \(t^{4m}v^m h'(q)dq\), since \(h(q)=0\) on \(W\). Likewise \(zw\,d(xy)-xy\,d(zw)\) pulls back to \(t^8uv\,d\log q\). The homogeneous weights simply account for the extension of the transverse relation through the contraction. The analogous statement in the reversed chart uses \(q^-=q\), but the projective trivialization has changed. These formulas hold without assuming reducedness.
 
+### The sum and difference of the endpoint forms
+
+Write \(r,r^-\) for the two longitudinal coordinates with \(rr^-=q\).
+In the common logarithmic cotangent space, put
+\(\theta_+=q\,d\log r\), \(\theta_-=q\,d\log r^-\). Then
+\[
+ \theta_++\theta_-=dq,\qquad
+ \theta_+-\theta_-=2q\,d\log r-dq.
+\]
+Relative to the spectral parameters, \(dq=0\) on the reduced fibers.
+In that comparison the longitudinal terms cancel in the sum and double
+in the difference. With residue normalized to \(n_iq_i\) at the first
+end on branch \(i\), the oriented difference of the two total endpoint
+residues is \(2M_1\). For absolute variation over the marked base, the
+weighted sum of the exact terms is \(\sum_i n_i\,dq_i=dM_1\).
+
+For a finite flat realization with invertible multiplication matrix
+\(Q\), this base-direction identity is
+\(\operatorname{Tr}(Q(Q^{-1}dQ))=d\operatorname{Tr}(Q)\), computed in a
+local basis. A change of basis adds a commutator inside the trace.
+This uses ordinary matrix trace on the coefficient base, so permits
+nilpotents in the algebra. It requires no trace on the full Kähler
+differentials of a non-étale algebra. The exact term describes variation
+of the trace across the family. The constant of integration remains
+the marked residue, which a source comparison would still need to fix.
+
 ## 7. The differential defect of an endpoint
 
 Let \(R=k[[t]]\) and \(A\subset B\) be the endpoint function lattices (at infinity use \(t^-\) and the adapted transverse coordinates). Write \(B=R[u^{\pm1},v^{\pm1}]/J\) and \(A=R[t^3u,t^4v]\subset B\). For a finite flat separated family the completed algebra is finite over \(R\). At infinity the change from \(\tau=1/t\) to \(t^-=q\tau\) preserves the parameter ideals in \(B\); completeness and finiteness modulo that parameter give finiteness over \(k[[t^-]]\), and regularity gives flatness. The two local descriptions need not give the same relative family.

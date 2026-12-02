@@ -343,6 +343,17 @@ Independent review checked the normalization inclusion, both endpoint
 socle coefficients, the saturated ideal comparison and the root count,
 including the reducible member at \(t=0\).
 
+For higher terms at an unused cut \(t_0\), expand in the same marked
+frame with \(q_i'=q_i/(1-t_0q_i)\). The coefficient of \(v^j\) in
+\(\Phi(t_0+v)\) is \(\sum_i n_i(q_i')^{j+1}\). The order of the first
+nonzero coefficient is at most \(r-1\), by the numerator degree. Dividing
+by that power of \(v\) and evaluating reads the first surviving framed
+response of the same actual equations. This is a Taylor coefficient on
+the **unused** part of the pencil. At a **used** member, where a component
+of the actual CI persists, the analogous division takes place in the
+[colon filtration of the full ideal](quadric_higher_order_attachment.md#the-all-order-attachment-relation).
+The two orders measure different things.
+
 ### Outcome and next mathematical issue
 
 The calculation tests an actual-source mechanism, including the
