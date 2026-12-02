@@ -120,8 +120,8 @@ For fixed nonzero \(b\), the local image ring and its normalization are
 \[
  R=k[(a')^2,(a')^3,c',a'c']\subset N=k[a',c'],\quad t=a'c'.
 \]
-Here \(N/R=k[a']\) as a one-dimensional vector space spanned by the
-class of \(a'\) (not a polynomial ring); the conductor is
+Here \(N/R=k\cdot[a']\) is the one-dimensional vector space spanned by the
+class of \(a'\); the conductor is
 \(((a')^2,c')N\). Thus \(N/\mathfrak c=k[a']/(a')^2\),
 \(R/\mathfrak c=k\), and specialization of \(0\to R\to N\to
 N/R\to0\) gives
