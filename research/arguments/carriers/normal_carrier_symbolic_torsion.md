@@ -281,6 +281,11 @@ Its normal surface singularities away from `C0` remain unrestricted.
 This is a new structural closure; it is not a rerun of an old
 degree-by-degree nodal certificate.
 
+For several distinct translates on one smooth quadric, only the weighted
+sum needs to be Cartier. The [ruling and gradient proof](quadric_rulings_and_nodal_carriers.md)
+handles that sum in every degree and allows arbitrary singularities away
+from its support.
+
 #### A bounded-index carrier class
 
 More generally, if all local indices divide a fixed integer `L`,

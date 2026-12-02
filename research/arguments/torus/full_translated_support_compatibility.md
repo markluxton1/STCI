@@ -173,6 +173,12 @@ nonzero value that such a hypothetical source would have. One mark may
 contain several distinct full Chow factors; this is not restricted to
 sole support on one fixed quartic.
 
+The [ruling intersection argument](../carriers/quadric_rulings_and_nodal_carriers.md)
+uses different data and excludes this stratum whenever an integral actual
+carrier is smooth or nodal on the support. It controls the weighted
+Cartier sum even when its distinct underlying curves have different
+local classes.
+
 ## Why reduced-support Tor classes lose the marked determinant
 
 Let \(Y\) be the entire reduced support of an actual translated-cycle

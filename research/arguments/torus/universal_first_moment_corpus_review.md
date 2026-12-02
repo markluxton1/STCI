@@ -491,6 +491,20 @@ supply no further class of proved moment vanishing.
 
 ### Synthesis coverage and stopping judgment
 
+The December 2 [reassessment of the problem and proof routes](problem_framing_and_proof_routes.md)
+compared full balance with excluding the full Chow diagonal and the entire
+single-mark stratum. The ruling and local intersection comparison now
+gives a uniform exclusion in the latter when one integral actual carrier
+is smooth or nodal along the support. The high-degree Cartier comparison
+explains why changing the carrier through the same CI does not transport
+the polarization. The subsequent synthesis tested these deductions against
+the normal-replacement and thick-quadric cases, the exact one-mark
+Jacobian identities, source deformation and opposite-cut comparisons, and
+the affine, coregular and complement formulations. It found no transfer to
+all worse singularities or to the multi-mark balance law. The restricted
+carrier route and the broader source-to-section question therefore have
+different jobs in the current research direction.
+
 The combined November 30 integration examined all ten framework accounts
 conceptually through the map, catalog and framework statements, following
 proof owners where a changed comparison depended on exact hypotheses.

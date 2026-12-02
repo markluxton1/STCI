@@ -30,7 +30,9 @@ which has \(M_1=mq_1\ne0\).
 The [corpus review](universal_first_moment_corpus_review.md) follows
 the implications through the other frameworks. The
 [connected source/Chow account](chow_source_compatibility_synthesis.md)
-develops the equation-space and family maps.
+develops the equation-space and family maps. The
+[reassessment of proof routes](problem_framing_and_proof_routes.md) compares
+UM1 with excluding sole support or an entire cycle on one smooth quadric.
 
 ## 1. Projection separates the curves before it asks them to meet
 
@@ -115,6 +117,12 @@ preserving the actual ideal is available under the generically
 curvilinear hypothesis.
 [Exact carrier criterion](../carriers/fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices),
 [normal replacement](../carriers/normal_carrier_divisor_geometry.md#47-all-degree-actual-normal-carrier-replacement)
+
+The polarization matters when the carrier changes. A general high-degree
+surface through the fixed actual CI keeps it Cartier, but its class
+differs from a hyperplane multiple by a disjoint coefficient divisor.
+Keeping the embedded scheme therefore permits a change in the class
+of its mate. [Exact class relation on the new carrier](../carriers/general_carrier_through_lci.md#what-happens-to-the-polarization-of-an-equation-pair)
 
 There is a particularly instructive case where the Cartier section
 really explains balance. When \(x^4-z^3w\) is an actual generator,

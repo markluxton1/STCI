@@ -13,7 +13,7 @@ exceptional contact, and the residual projective cycle play different
 roles. Sole support is the case \(R=0\).
 
 For current research decisions and proof opportunities, start at the [active front door](investigations/proof-audit/open-items.md). The sole active direction is [UM1 through Chow-coordinate moduli and forgetful maps](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment); the other KG entries and frameworks are retained mathematical resources.
-For the geometric synthesis of UM1, see [what the proofs explain about actual translated-curve intersections](arguments/torus/geometry_of_translated_intersections.md). Use the [framework map](MAP.md) to compare and follow the individual approaches.
+For the geometric synthesis of UM1, see [what the proofs explain about actual translated-curve intersections](arguments/torus/geometry_of_translated_intersections.md) and [how that changes the choice of proof routes](arguments/torus/problem_framing_and_proof_routes.md). Use the [framework map](MAP.md) to follow the individual approaches.
 For the embedding itself, see the [fixed curve geometry](arguments/curve/fixed_quartic_geometry.md)
 and [special plane and line sections](arguments/curve/special_plane_and_line_sections.md).
 Find exact claims in the [catalog](CATALOG.md) and external sources in the

@@ -557,6 +557,14 @@ the same actual source equations; numerical coincidences are insufficient.
 
 ## A weaker target sufficient for STCI and its two regimes
 
+Excluding every actual cycle on **one smooth spectral quadric** would
+already suffice for the fixed quartic. It would exclude more than the full
+Chow diagonal \(m[C]\) while leaving the multi-mark part of UM1 open.
+The [ruling proof](../carriers/quadric_rulings_and_nodal_carriers.md)
+excludes the single-mark stratum whenever one integral actual carrier
+is smooth or nodal along the entire support. The two rulings constrain
+the Cartier sum independently of the value of its first moment.
+
 The [all-degree normal-replacement theorem in PR #172](https://github.com/markluxton1/STCI/blob/e5f97d3b23c7023e6940b752d7fa4112e5706f78/research/arguments/carriers/normal_carrier_divisor_geometry.md#47-unequal-degree-pairs-can-acquire-an-actual-normal-carrier)
 uses classical Bertini and \(R_1+S_2\): if each component has
 generic transverse embedding dimension at most one, an actual

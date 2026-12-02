@@ -542,6 +542,17 @@ The sole current research objective is the universal first-moment conjecture, \(
 
 **Logical target.** In the [proof-boundary notation](../../arguments/torus/universal_first_moment_proof_boundary.md#target-and-proved-coverage), prove \(R_{a,b}\subseteq V(M_1)\) for every degree pair; no converse or equality is sought. For the fixed \(C\), a hypothetical sole-supported CI has cycle \(m[C]\) and \(M_1=m\ne0\), giving the intended contradiction. A balanced cycle without a CI realization, further necessary equations on the image, or failure of a proposed smoothing does not refute UM1. Complete image descriptions, sufficient realization criteria and universal smoothing are auxiliary questions, not missing parts of this proof obligation. Bound any such exploration by the understanding it could supply.
 
+The [reassessment of proof routes](../../arguments/torus/problem_framing_and_proof_routes.md)
+distinguishes the original question from the balance law. Excluding one
+spectral mark would already suffice for STCI. The new ruling proof makes
+this an all-degree carrier comparison: an integral actual generator would
+need worse singularities than nodes on at least part of the support.
+Study those singularities where their contributions can be tied to the
+actual mate. High-degree auxiliary Cartier replacement loses the
+hyperplane multiple and supplies no such tie. For the full translated
+locus, an actual section comparison across slices remains the more
+general target.
+
 ### The current Chow question
 
 **Test the first coefficient on exact source incidence.** Start

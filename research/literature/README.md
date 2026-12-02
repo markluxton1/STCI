@@ -564,6 +564,16 @@ entirely-thick mates nor forces the first transverse trace
 first prove a suitable genericity/semicontinuity or actual
 divisor-descent bridge, not merely invoke Picard rank one.
 
+**Cartierness for an actual thickening.** Conjecture 5.9 in §5 asks for
+Cartierness on the very general high-degree surface through a complete
+intersection curve. The [rank-two conormal argument](../arguments/carriers/general_carrier_through_lci.md)
+proves the assertion as stated and extends it to lci curves. For an
+actual global pair the new Cartier class is numerically independent of
+the hyperplane class. This separates the literal Cartier question from
+preserving an ambient mate. The [earlier theorem for a reduced base](https://arxiv.org/abs/0806.1243)
+likewise calibrates the special mate relation: on a very general
+high-degree carrier the reduced support classes and the hyperplane class
+are independent in the class group.
 
 For quintic carriers, Andreatta–Sommese's sectional-genus classification
 describes polarized surfaces. The fixed quartic and its projection center
