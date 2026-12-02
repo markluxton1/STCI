@@ -36,7 +36,9 @@ birational morphism \(E\to\Gamma_\beta\) induces a surjection
  \operatorname{Pic}^0(E)\simeq\mathbb G_a.
 \]
 This is a common quotient of actual carrier-dependent singular curves,
-not just a numerical analogy. It does not apply to arbitrary non-invariant
+not just a numerical analogy. The [second-pass audit](relative-conductor-realization-audit.md)
+identifies its full relative conductor algebra and the actual invariant mate
+realization chart, including scheme-theoretic ramification. It does not apply to arbitrary non-invariant
 carrier curves without a new map.
 
 For a divisor supported away from the singularities and normalized at
