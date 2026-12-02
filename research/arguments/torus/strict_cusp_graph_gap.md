@@ -106,3 +106,49 @@ Independent review reconstructed the coefficient quotient, the
 saturation presentations, and the difference between the original
 sources and their sheared orders. Exact ideal reduction in Singular
 also reproduced the three \(J_2\) presentations.
+
+## Comparing the actual and canonical orders when the spectrum is cyclic
+
+There is an inclusion of orders, not an equality, in the generically
+cyclic case. Keep \(M\subset B\) as above and let \(\mathcal C=R[y]\subset M\)
+and \(\mathcal C^+=N[y]\subset B\) (finite subalgebras, completed at the endpoint).
+If \(y\) generates the generic rank-\(m\) algebra, the characteristic
+polynomial is also minimal. Then \(\mathcal C\) is the completed
+[canonical weighted spectral representative](spectral_carrier_genus_and_limits.md#comparison-with-actual-paired-sources)
+and \(\mathcal C^+=N[Y]/(E)\), with \(h=s\) and \(Y\) acting as \(y\).
+The two inclusions have finite-length quotients. Filtering \(B/\mathcal C\)
+in the two ways through \(M\) and \(\mathcal C^+\) gives
+\[
+ \operatorname{length}(M/\mathcal C)-\operatorname{length}(B/\mathcal C^+)
+ =\operatorname{length}(\mathcal C^+/\mathcal C)-\operatorname{length}(B/M)
+ = m-\boldsymbol 1_{M_1\ne0}-e .
+ \tag{CG}
+\]
+Lengths here are at the longitudinal cusp, with residue field \(k\).
+The last equality is the [conductor calculation](spectral_carrier_genus_and_limits.md#the-missing-gap-changes-the-genus-by-exactly-one);
+the finite algebra \(\mathcal C^+\) includes the weights even at a repeated
+spectral root. Without generic cyclicity the canonical weighted order
+maps to \(R[y]\) with a generic kernel and (CG) does not compare
+finite-length quotients.
+
+In the last two actual presentations above, \(y\) is generically cyclic.
+Indeed at each root \(q^4=1\), \(y^4-s^4\) has leading term \(su\)
+in the generic nilradical, \(u\) has index four, and the other three
+linear factors of \(y^4-s^4\) are units there. Write \(d=y^4-s^4\).
+A basis of \(\mathcal C^+\) over \(N\) is \(d^iy^k\), \(0\le i,k<4\).
+In the strict \(B\)-bases above the change of basis is triangular in
+the \(u\)-filtration. For \(h=z^3x\) its diagonal over the four powers
+of \(u\) is \(1,s,s^2,s^3\), repeated for each \(k\). For \(h=z^4\)
+it is \(1,s,s^2,s^4\), since \(u^3=sU\) in that presentation
+(\(U\) there denotes the auxiliary element \(u^3/s\)).
+Thus \(\operatorname{length}(B/\mathcal C^+)\) is respectively \(24\) and \(28\).
+Both have \(m=16,M_1=0,e=4\), so (CG) gives
+\(\operatorname{length}(M/\mathcal C)=36,40\).
+
+This is a fixed-cycle comparison even after imposing generic cyclicity:
+the same canonical representative and the same strict cusp gap length
+can have different indices in the actual orders. The relative
+embedded-point correction of the canonical representative cannot be
+substituted for either index. The identity is a length comparison, not
+a marked map on dualizing lattices or an inference that the trace
+descends for a general actual pair.

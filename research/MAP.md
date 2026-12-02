@@ -9,6 +9,7 @@ The active research focus is **UM1 through the birational geometry of Chow-coord
 Use the [research index](INDEX.md) for exact proof routes and the
 [active front door](investigations/proof-audit/open-items.md) for current work.
 The map routes to mathematical owners; the strategic queue alone ranks tasks.
+Start with the [source-to-cycle synthesis](arguments/torus/actual_pair_to_chow_transfers.md) to see which constructions combine, which forget different data, and which section comparison remains open.
 
 | Framework | Mechanism and connection to other approaches |
 | --- | --- |
@@ -100,7 +101,7 @@ gives a finite correspondence from every actual source to a model that
 retains the first cusp gap. Its pure weighted representative is effective
 Cartier exactly at zero moment. The [actual graph trace](arguments/torus/marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
 uses the full source multiplication, including nonfree graph orders.
-Whether the equations force trace descent on that graph remains open.
+The [relative spectral image](arguments/torus/spectral_carrier_genus_and_limits.md#the-relative-image-and-its-exact-base-change-defect) computes the exact cusp correction under base change. Even when the generic spectrum is cyclic, [comparison of orders](arguments/torus/strict_cusp_graph_gap.md#comparing-the-actual-and-canonical-orders-when-the-spectrum-is-cyclic) shows that the actual indices can differ at fixed cycle and fixed strict cusp gap length. Whether the equations force trace descent on the actual graph remains open.
 
 The [full-Chow scheme fibers](arguments/torus/full_chow_scheme_fibers.md)
 are classified pointwise by embedded generic ideals and finite point defects;

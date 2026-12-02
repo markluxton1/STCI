@@ -12,7 +12,7 @@ an obstruction shared across proof families.
 ## Current source comparisons
 
 The [renewed synthesis](../../arguments/torus/universal_first_moment_corpus_review.md)
-compares actual homogeneous generation across the frameworks, including the later Chow realization interface. Several
+compares actual homogeneous generation across the frameworks, including the later Chow realization interface. Its [transfer comparison](../../arguments/torus/actual_pair_to_chow_transfers.md) gives the current connections between the source, the canonical spectral image and an actual residual. Several
 previously described missing maps now have explicit constructions:
 
 - [Conjugate-source fiber products](../../results/sign_symmetrized_source_defect.md)

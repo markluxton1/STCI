@@ -52,6 +52,8 @@ concerns the prescribed powered-quartic source and actual traits.
 
 ## Bridges
 
+The [one-gap spectral family](../../arguments/torus/spectral_carrier_genus_and_limits.md#the-relative-image-and-its-exact-base-change-defect) clarifies the difference between a vanishing first coefficient after reduction and descent through the original conductor. The family correction uses only the first coefficient. For a singleton cycle that coefficient is killed when the characteristic divides its weight, even if the original quartic still has a missing higher coefficient. The integral residue constrains actual source traits separately.
+
 The first-jet product and root extraction now place source and specialization
 conditions on the same hypothetical trait. For the prescribed powered
 source, the maximum unramified strong precision is already exactly

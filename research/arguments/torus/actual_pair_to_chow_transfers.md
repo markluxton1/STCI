@@ -1,0 +1,73 @@
+# What transfers from the actual pair to Chow space
+
+This synthesis compares the older proof mechanisms with the current
+Chow realization question in characteristic zero. The
+[proof boundary](universal_first_moment_proof_boundary.md#target-and-proved-coverage)
+records exact coverage; the [framework audit](universal_first_moment_corpus_review.md)
+retains the evidence and literature behind the comparisons.
+
+## Follow the same pair through the forgetful maps
+
+Start with the actual \((a,b)\) ideal, not a choice of abstract generic
+Artin algebra or its cycle. There are two maps out of this source:
+the homogeneous Chow form records its **weighted** cycle; the finite
+projection retains its quotient algebra with the original coordinate
+multiplications. Specializing the full ideal, passing to the normalization
+of a fixed carrier, cutting a residual, and taking an endpoint graph
+are different operations on the second side. Some have the same
+effect on the first side, but their scheme errors do not agree.
+
+The organizing comparison is
+\[
+  (F,G)\quad\longmapsto\quad
+  \text{embedded CI ideal}\quad\longmapsto\quad
+  \text{full paired Chow cycle}\quad\longmapsto\quad
+  \mathcal H(A,B)\quad\longmapsto\quad h_1 .
+\]
+The first arrow forgets changes of generators (including higher
+equation shears), the second forgets embedded transverse structure,
+and the third forgets positions within each smooth spectral quadric.
+The fiber of each arrow is a different object. The last coefficient
+can also be read *before* forgetting: the binary CI residue is
+\(\Theta=2M_1=-2h_1/h_0\), the Hilbert pullback is
+\(\Theta\,dz\wedge dw\), and the trace of \(y\) on the longitudinal cusp
+graph is \(sM_1\). On the cycle side, the degree-one boundary class of
+the normalized norm and effective Cartier descent on \(X^\dagger\)
+give the same test. These are equivalent readouts, not independent
+equations on the image. See the [first-jet theorem](residue_cycle_and_scheme.md),
+[Hilbert projection](chow_hilbert_symplectic_form.md), [actual order](marked_cusp_trace_modules.md),
+and [Cartier test](quadric_residual_cartier_geometry.md).
+
+| Operation on the source | What the older work transfers | Where the transfer stops |
+|---|---|---|
+| **Restrict a mate to its carrier** (carrier normalization, spectral roots, global equations) | For an actual fixed carrier, a mate gives one polarized Cartier equation with its full inverse support. The [toric quartic](fixed_carrier_chow_arrangements.md#exact-realization-by-a-mate-on-x) forces the three gaps \(1,2,5\). The [intermediate carrier](quadric_residual_cartier_geometry.md#a-surface-that-retains-exactly-the-first-gap) retains precisely gap \(1\); unlike the original quartic's conductor, it tests just UM1 for any spectrum. The [elliptic root comparison](../carriers/elliptic_contact_and_spectral_comparison.md) shows where a full Picard class, actual kernel saturation and ambient source lift are separate. | The actual mate on its own carrier has not been transferred to a section cutting the weighted representative on \(X^\dagger\). A factorization after normalization or torsion of a class does not furnish this section. |
+| **Take the full intrinsic limit at fixed Chow cycle** (torus limits, embedded quotients, normal geometry) | The moment is constant. An invariant ACM pure hull, or an operator-stable free filtration satisfying the parity criterion, then suffices. The [full-ideal comparison](../normal-geometry/source_specialization_and_linkage.md) identifies the section-defect head with actual-family torsion under its hypotheses; the [flat transform](chow_hilbert_source_geometry.md#5-a-flat-transform-retaining-the-actual-degeneration) retains the original multiplication operators. | Both opposite pure hulls of an actual balanced CI can be non-ACM. A normal initial ideal along \(C\), graded section hull, and finite endpoint quotient retain different filtrations; neither the known Rao head nor flatness of a modified base cancels the marked pairing. |
+| **Remove a layer or link to a proper residual** (residual construction, local cohomology, normal geometry) | The [actual attachment identity](../local-cohomology/actual_pair_coregularity.md#actual-attachment-equation-modules-are-the-dual-annihilator-layers) identifies attachment equation modules with linked dual-annihilator layers. The [square-zero two-link calculation](marked_pairing_rao_socle.md) identifies the marked Rao classes by *the same divisor cut by both planes* in the covered range. It is an example of getting the section comparison before taking a trace. | An arbitrary deletion of Chow factors has no such residual scheme or pairing. Common support, a similar filtration length, or the local-cohomology detector \(Q_1\) does not construct it. At higher nilpotent order the [actual annihilator/cofactor comparison](higher_nilpotent_marked_pairing.md) needs ambient interpolation and the actual marked lifts. |
+| **Cross the carriers by an involution** (embedded quotients, carrier geometry, residues) | Product and link identities are additive on weighted cycles whenever the cuts are proper. A single sign-eigen equation makes the norm cut invariant without importing a new component. In general the [sign-cross residue](crossed_endpoint_residue_geometry.md) counts all branches over the relevant plane, including nontranslated ones. The one-quadric [ruling calculation](../carriers/quadric_rulings_and_nodal_carriers.md) independently excludes smooth/nodal actual carriers along that support. | Simple moving singularities can change the ruling correction without a crossed residue. The [inversion trace](inversion_twisted_crosses.md) can change even under an allowed generator shear of a fixed ideal. The raw trace therefore cannot be a function on the source-ideal space; seeking an invariant comparison must precede averaging. |
+| **Specialize a family through the balanced locus** (Chow forgetful geometry, conductor, arithmetic) | The [relative spectral image](spectral_carrier_genus_and_limits.md#the-relative-image-and-its-exact-base-change-defect) computes the precise Tor term behind its one embedded cusp point. The formula includes root collisions without choosing their labels. On actual integral characteristic-zero source bases the jumping parameter is the marked residue. [Integral first jets](../../results/integral_first_jet_lifting.md) separately control that source scalar on mixed-characteristic traits. | The weighted image and the actual graph are different: the ring generated by the actual endpoint operator sees a minimal polynomial, while the weighted representative sees the characteristic polynomial. Even when they agree generically, the [cyclic order comparison](strict_cusp_graph_gap.md#comparing-the-actual-and-canonical-orders-when-the-spectrum-is-cyclic) shows their integral indices can vary at fixed cycle and fixed strict cusp gap length. In positive characteristic a multiplicity divisible by \(p\) kills the first coefficient while deeper fixed-carrier gaps can remain; neither this cancellation nor the Tor calculation lifts the equations. |
+
+### What to use together
+
+For a proposed boundary or factor-deletion argument, name the
+**actual embedded family**, which limit or colon is taken, and which
+map carries the residue frame or the polarized section across it.
+Test that map against the
+[fixed-cycle sources with different liftable translated arcs](actual_ci_chow_deformation_geometry.md#the-fixed-chow-point-does-not-determine-liftable-translated-splittings),
+the [both-non-ACM limit control](intrinsic_limits_linked_rao_defects.md),
+and the [generator-change control](inversion_twisted_crosses.md).
+Together these distinguish losing the embedded ideal, losing flat
+sections, and failing to descend through generator changes. None can be
+repaired by just retaining more coefficients of the same cycle.
+
+The first positive model to reuse is the proper two-link comparison: it
+produces a common divisor before reading either endpoint residue. The
+relative cusp calculation identifies the exact one-dimensional change a
+successful family comparison should explain. It does **not** imply that
+the two-link construction and the cusp image have the same defect.
+The bounded next question is whether an actual operation (a proper link
+or a source-preserving specialization) gives a map of marked orders or
+residue frames that transports the common section. The one-mark stratum
+is a sharp test: there the source identities give \(\Theta=2mq\ne0\)
+if a source exists, while the new map would have to force zero. There
+is no need to classify all embedded lifts, prove that balanced cycles
+are realizable, or enlarge the carrier case list to run that test.

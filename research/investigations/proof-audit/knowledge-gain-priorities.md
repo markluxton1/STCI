@@ -596,6 +596,8 @@ pair. The fixed-carrier Cartier/Hodge criteria handle a specified
 carrier's mate problem and provide exact input where their
 hypotheses hold.
 
+The [integrated transfer comparison](../../arguments/torus/actual_pair_to_chow_transfers.md) narrows this question further. On the spectral side the [family error](../../arguments/torus/spectral_carrier_genus_and_limits.md#the-relative-image-and-its-exact-base-change-defect) is one explicit Tor module on the balancing divisor. On the actual side even cyclic longitudinal orders with the same cusp gap can have different indices. Use the known two-link common divisor as a positive control: can the same proper residual or an actual specialization supply a **map of marked orders or residue frames** carrying a section between cuts? Formulate and test that map at one mark before adding numerical cases. Matching defect lengths or adding another formula for the same coefficient would not supply it.
+
 The [moving-cut comparison](../../arguments/torus/quadric_pencil_endpoint_residues.md#the-cuts-with-one-sided-extension-are-the-zeros-of-a-log-differential)
 formulates the same source question on the pencil. The spectral log
 differential locates the cuts admitting the separator, and the actual

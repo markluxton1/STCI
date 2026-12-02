@@ -16,10 +16,11 @@ For a hypothetical sole-supported pair this sum would be nonzero.
 
 ## I. What the geometric arguments explain
 
-The [geometric synthesis](geometry_of_translated_intersections.md)
+The [source-to-Chow transfer comparison](actual_pair_to_chow_transfers.md)
+follows one actual pair through its carrier, residual and boundary
+constructions. The [geometric synthesis](geometry_of_translated_intersections.md)
 owns the explanation of the actual-source mechanisms. The comparisons
-below retain the different proof scopes, in particular for fixed
-carriers, full limits, and the residuals of actual pairs.
+below retain the different proof scopes and review history.
 
 ## II. Framework-by-Framework assessment
 

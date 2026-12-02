@@ -287,6 +287,8 @@ and the ADE quintic-octic problem separate.
 
 ## Connections to other frameworks
 
+The [spectral partial normalization](../../arguments/torus/spectral_carrier_genus_and_limits.md#the-relative-image-and-its-exact-base-change-defect) keeps only the first gap of the toric quartic carrier and makes its family correction explicit. This tests the weighted Chow representative, not the full inverse-support or conductor conditions for a mate on its original carrier. See the [restriction comparison](../../arguments/torus/actual_pair_to_chow_transfers.md) for when these uses of descent connect.
+
 This normalization lens interfaces with
 [formal normal geometry](../formal-normal-geometry/index.md), which records
 infinitesimal and simultaneous-realization constraints along \(C_0\), and

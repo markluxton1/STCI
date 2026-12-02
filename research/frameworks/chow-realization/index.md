@@ -290,7 +290,7 @@ keeps just the first cusp gap and admits a finite graph from every actual
 source. Effective Cartierness of the weighted representative is equivalent
 to zero moment. The [genus and flat-limit comparison](../../arguments/torus/spectral_carrier_genus_and_limits.md)
 exhibits a jump of one and a compensating embedded point for those
-representatives. The source-to-Cartier implication remains the open step.
+representatives. The [relative formula](../../arguments/torus/spectral_carrier_genus_and_limits.md#the-relative-image-and-its-exact-base-change-defect) describes that correction as Tor on the balancing divisor, including at repeated roots, and compares it with the actual cusp order. The source-to-Cartier implication remains the open step.
 The [normal-motion restriction](../../arguments/torus/normal_motion_endpoint_restriction.md)
 and [higher-order attachment](../../arguments/torus/quadric_higher_order_attachment.md)
 retain different parts of the two original equation restrictions.

@@ -78,6 +78,15 @@ and to compatibility imposed by one pair across different slices.
 [One-mark identities](full_translated_support_compatibility.md#one-spectral-mark-exposes-the-missing-existence-argument),
 [geometric synthesis](geometry_of_translated_intersections.md#3-why-opposite-cuts-sometimes-glue)
 
+The [cross-framework transfer comparison](actual_pair_to_chow_transfers.md)
+follows this missing section through carrier, residual and Chow geometry.
+The [relative spectral correction](spectral_carrier_genus_and_limits.md#the-relative-image-and-its-exact-base-change-defect)
+is visible at the coefficient divisor, but the
+[actual graph indices](strict_cusp_graph_gap.md#comparing-the-actual-and-canonical-orders-when-the-spectrum-is-cyclic)
+vary even with the cycle and the strict cusp gap fixed. This rules out
+identifying the two comparisons by their defect lengths. A transfer
+should carry the marked section or pairing, not just a numerical index.
+
 ## How to compare the remaining routes
 
 - **For general balance, seek a section from the actual pair.** The most

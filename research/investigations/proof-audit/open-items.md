@@ -5,7 +5,7 @@ explanations for the fixed quartic \(C_0=[s^4:s^3t:st^3:t^4]\). Its unrestricted
 characteristic-zero STCI status remains open. The current research focus is UM1 through the birational geometry of Chow-coordinate moduli and forgetful maps; the other recorded questions are parked resources. This index makes no independent mathematical claims.
 
 - **Start active research:** [KG02 and the current choice](knowledge-gain-priorities.md#current-choice-and-reassessment) direct the sole UM1 investigation toward what actual CI sources force on the paired Chow image at generic points of realization components. Special families test candidate geometric relations. Other KG entries remain available as mathematical resources.
-- **Compare mechanisms:** the [cross-framework audit](cross-repo-audit.md) records possible bridges and their missing hypotheses, including the precise quartic/quintic boundary.
+- **Compare mechanisms:** the [source-to-cycle synthesis](../../arguments/torus/actual_pair_to_chow_transfers.md) follows a pair through carrier restrictions, limits, liaison and Chow projection. The [fixed-carrier audit](cross-repo-audit.md) retains the precise quartic/quintic boundary.
 - **Read or change mathematics:** the [framework map](../../MAP.md), [proof routes](../../INDEX.md#find-a-statement-proof-or-open-question) and canonical Argument/Result/Framework owners control all claims.
 - **Improve a proof explanation:** use the [proof-dependency workbench](README.md) only for a current owner and a specific explanatory payoff, not as 44 outstanding tasks.
 
