@@ -95,6 +95,7 @@ separate the reduced/invariant \((4,b)\) spectral image closure from
 the balanced locus for \(b>4\); they do not construct a balanced
 non-invariant counterexample. The actual realization image and its
 embedded source fibers remain distinct from this now identified cycle base.
+The [subcycle linkage comparison](arguments/torus/spectral_subcycle_linkage.md) connects those fibers with residual duality. A split lifts within a specified actual CI; strict graphs preserve the colons and the conductor controls transfer of the frame. Flat specialization of the canonical spectral colons can instead lose a punctual class.
 
 The [intermediate quadric carrier](arguments/torus/quadric_residual_cartier_geometry.md)
 gives a finite correspondence from every actual source to a model that

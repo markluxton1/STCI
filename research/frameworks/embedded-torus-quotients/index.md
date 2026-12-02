@@ -266,6 +266,7 @@ The provisional [moving neighborhood/conormal comparison](../../arguments/torus/
 ## Bridges
 
 The [cyclic cusp comparison](../../arguments/torus/strict_cusp_graph_gap.md#comparing-the-actual-and-canonical-orders-when-the-spectrum-is-cyclic) places the canonical spectral representative and the actual longitudinal graph in the same generic algebra when the spectral element generates it. Their integral indices can still vary over the same Chow point. The weighted characteristic polynomial cannot replace the actual order.
+The [strict-graph linkage calculation](../../arguments/torus/spectral_subcycle_linkage.md#what-the-actual-strict-graph-preserves) transports both colons while restricting the linked dualizing module by the conductor. This uses the full generic algebra and does not require cyclicity.
 
 The [comparison investigation](../../investigations/quotient-hilbert-comparison/index.md)
 connects this lens to [full supported Hilbert boundaries](../torus-supported-boundaries/index.md).

@@ -277,6 +277,16 @@ is \(A_0/(x,y)=k[[s]]\). The Ext torsion in (SL1) is exactly
 section/Rao defect at a cone vertex. This local control constructs no
 global pair for the rational quartic.
 
+The [spectral subcycle calculation](../torus/spectral_subcycle_linkage.md#the-embedded-cusp-point-changes-the-special-residual)
+gives a projective comparison with one punctual Ext class at the cusp,
+rather than a class along the marked curve. Its total special fiber has
+an embedded point. A [fixed-carrier family](../torus/spectral_subcycle_linkage.md#the-discrepancy-can-occur-over-a-family-of-actual-proper-pairs)
+separates the two effects: the actual CI and its pure linked pieces
+specialize compatibly, but the flat canonical images of those pieces
+do not. In contrast, [pure strict graph formation](../torus/spectral_subcycle_linkage.md#what-the-actual-strict-graph-preserves)
+preserves actual residual colons before specialization and places the
+dualizing-frame condition in the finite conductor.
+
 ## Normal cancellation is not actual residual attachment
 
 For a proper CI with ideal \(L\), full \(C\)-primary ideal \(J\),

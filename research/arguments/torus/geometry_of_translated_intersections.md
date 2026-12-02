@@ -321,8 +321,10 @@ agreement after removing vertex torsion, which can leave a missing
 section in the ambient ring. Likewise, an actual balanced CI
 subcycle is insufficient for an induction unless a geometric
 operation produces an actual source for the remainder. Factoring
-a generator does this by addition of Cartier divisors. Subtracting
-an arbitrary subcycle supplies only a cycle.
+a generator does this by addition of Cartier divisors. Inside a specified
+CI, a Chow split lifts to a [pure link after choosing generic ideals](spectral_subcycle_linkage.md#deletion-inside-a-specified-actual-complete-intersection),
+but the remainder need not be a CI. Passing to the strict graph
+[retains the colons, with a conductor test for the marked frame](spectral_subcycle_linkage.md#what-the-actual-strict-graph-preserves).
 [The conjugate-pair section hull](sign_symmetry_and_actual_sources.md#2-symmetrizing-an-actual-acm-source),
 [factor reduction](universal_first_moment_proof_boundary.md#minimal-degree-product-and-irreducible-generators)
 

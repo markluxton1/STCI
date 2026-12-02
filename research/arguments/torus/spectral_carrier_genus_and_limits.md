@@ -168,6 +168,9 @@ one-unit genus jump. None follows merely from ACMness of an image. The separate
 [actual graph calculation](marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint) retains the source
 equations; the unrestricted implication from those equations to the
 balanced stratum remains open.
+The [spectral subcycle calculation](spectral_subcycle_linkage.md#the-embedded-cusp-point-changes-the-special-residual)
+uses the same embedded point to exhibit a special-colon error.
+It compares flat special images, not recomputed pure images.
 
 ## The relative image and its exact base-change defect
 

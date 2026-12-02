@@ -87,6 +87,11 @@ independent pointwise gluing choice for a pure curve once these ideals
 are fixed, but specifying them is much stronger than specifying generic
 lengths or abstract Artin algebras.
 
+Inside a specified CI this description also [lifts any split into complementary linked subcurves](spectral_subcycle_linkage.md#deletion-inside-a-specified-actual-complete-intersection).
+The generic Artin Gorenstein algebras give complementary lengths by
+annihilation, and contraction determines both pure schemes. This does
+not give a deletion morphism on Chow space or a CI realization of either piece.
+
 There is a useful finite-order containment. If \(D=\bigcup_i C_i\) is
 reduced and \(N=\max n_i\), then
 \[

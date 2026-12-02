@@ -93,6 +93,8 @@ For the distinction between the cusp norm and the full quadric family,
 use the [pencil descent and moving-cut comparison](arguments/torus/spectral_cusp_pencil_descent.md).
 For the map from the full pencil graph and the gluing of its fixed
 endpoint sections, use the [two-endpoint contraction](arguments/torus/spectral_cusp_endpoint_contraction.md).
+For weighted deletion, actual residuals and cusp specialization,
+see [subcycle linkage](arguments/torus/spectral_subcycle_linkage.md).
 For the actual ramified determinant and its normalized divisors, see
 [ramified slice and endpoint divisors](arguments/torus/ramified_slice_norm_and_endpoint_divisors.md).
 For the disjoint blowup model, weighted longitudinal cuts and the
