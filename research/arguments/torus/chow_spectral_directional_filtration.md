@@ -16,8 +16,8 @@ The [symplectic owner](chow_hilbert_symplectic_form.md) already proves, for the 
  \Phi^*\omega=2M_1\,dz\wedge dw,\qquad
  2M_1=\operatorname{Res}_{f,g}(p s-r t),
 \]
-where \(F=f+zp+wr+\cdots,\ G=g+zt+ws+\cdots\). Use its universal-family residue proof, not an assumption of independently moving reduced eigenvalues for an everywhere nonreduced family. In the commuting-matrix description \(\theta=\operatorname{Tr}(X\,dY)\) is invariant under change of basis (commutativity cancels the gauge term), and \(d\theta=\omega\). Over a separable splitting field, simultaneous triangularization and the same gauge cancellation give
-\(\Phi^*\theta=M_1(w\,dz+3z\,dw)\).
+where \(F=f+zp+wr+\cdots,\ G=g+zt+ws+\cdots\). The universal-family residue proof identifies the form with the actual first jets. The [trace primitive](chow_hilbert_symplectic_form.md#4-weighted-chow-configurations-and-hamiltonian-nullity) gives the horizontal cycle description, including on an everywhere nonreduced family:
+\(\Phi^*\vartheta_H=M_1(w\,dz+3z\,dw)\).
 The first-order pairing lies in the one-dimensional socle \(B_{a+b-2}\) of \(B=k[x,y]/(f,g)\).
 
 At the homogeneous central CI, the scalar-weight-one tangent space is \(B_{a-1}\oplus B_{b-1}\), of dimension \(2\min(a,b)\). The symplectic weight is two, so its pairing on this space is perfect. Vanishing of the two translation traces leaves a symplectic space of dimension \(2\min(a,b)-2\) (translations split off in characteristic zero). All other forbidden polarized moments \(p_{r,s}=\operatorname{Tr}(X^rY^s)\), with \(r+3s\not\equiv0\bmod4\), have degree at least two and impose no linear condition there. Thus first-order cycle symmetry does not suffice. The [twisted cubic plus line control](chow_hilbert_symplectic_form.md#2-endpoint-collapse-and-a-gorenstein-center-do-not-force-isotropy) already disproves isotropy from axis punctuality. See Bejleri–Stapleton, [The tangent space of the punctual Hilbert scheme](https://arxiv.org/abs/1604.04915). Smooth isotropic-fiber reasoning cannot be extended to its full singular tangent space.
@@ -41,6 +41,46 @@ that cover has a smooth toric resolution with the original \(\mathbf A^2\)
 as its middle chart and exceptional chain \((-3,-3)\); the two-form can
 degenerate on the added boundary. This is a comparison model, not an
 actual nonzero-moment Hilbert lift.
+
+### The fixed-cycle directions are exactly the null directions
+
+**Scoped review (November 30, 2026):** a distinct reviewer reconstructed
+the following form, dimension and smooth-locus qualifications. Work with
+the reduced fixed-multiplicity stratum of \(r\) distinct free orbits of the
+actual symplectic action \(\zeta(x,y)=(\zeta x,\zeta^{-1}y)\), with
+multiplicities \(n_i\) and \(m=\sum_i n_i\). Locally after ordering the
+support, its inverse image in \(\operatorname{Hilb}^{4m}(\mathbf A^2)\)
+is the orbit-configuration base times
+\(\prod_{i,\zeta}\operatorname{Hilb}^{n_i}_0(\mathbf A^2)\).
+The base has dimension \(2r\); each punctual factor has dimension \(n_i-1\).
+The classical product and dimension inputs are
+[Nakajima, §3.2, (3.6) and Theorem 3.7](https://member.ipmu.jp/hiraku.nakajima/TeX/hokkaido.pdf).
+
+The [trace primitive on the Hilbert scheme](chow_hilbert_symplectic_form.md#4-weighted-chow-configurations-and-hamiltonian-nullity)
+expresses the form on a smooth test family as the weighted sum of the
+support forms. On the smooth locus with submersive support projection,
+the form on the orbit-cycle stratum is consequently
+\[
+ \omega_H=\sum_i n_i\sum_{\zeta\in\mu_4}
+       dx_{i,\zeta}\wedge dy_{i,\zeta}
+       =4\sum_i n_i\,dx_i\wedge dy_i.
+\]
+The second equality uses the symplectic action of \(\mu_4\). The form
+has rank \(2r\) because the support projection is submersive and the
+weighted form on the orbit-configuration base is symplectic. The
+total stratum dimension is \(4m-2r\), so its radical is precisely the
+space of vertical fixed-cycle directions, of dimension \(4m-4r\).
+
+At fixed cycle, all the choices of punctual structures therefore
+give the same horizontal form. A particular fixed cycle can admit
+many such choices, yet the actual family over the projection plane
+always measures the same \(2M_1\). The geometry relevant to vanishing
+is how the horizontal motion and punctual structures extend
+together through the singular central collision as a homogeneous
+cyclic family. The [central-CI converse](chow_hilbert_symplectic_form.md#a-central-binary-ci-gives-the-global-two-equation-source)
+identifies the required extension with a global CI. The ray calculation
+below gives simultaneous constraints on its central ideal, beyond the
+form on the smooth orbit stratum.
 
 ## Simultaneous directions for sole support
 

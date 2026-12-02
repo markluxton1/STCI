@@ -9,6 +9,28 @@ colon control were independently reconstructed during the November 23,
 2026 synthesis; the linked comparison and attachment results retain
 their own stated review scopes.
 
+The later [relative Chow-source first-jet comparison](../torus/relative_chow_source_jets.md)
+separates flat generic-support specialization from special reduction,
+and uses sign symmetry to control the first projection-normal image.
+Its Tor terms are not the section or colon/Ext terms below. The
+[actual collision control](../torus/relative_chow_collision_control.md)
+has compatible once-linkage and an actual new reduced-support jet,
+while the marked source residue specializes without correction.
+
+There is a fixed-support Quot description for the full intrinsic limits
+of an actual simple/double source. Write \(J_t\) for the ideal in the
+flat Hilbert orbit closure and \(I_Y\) for the fixed reduced support.
+The generic containment \(I_Y^2\subseteq J_t\subseteq I_Y\) persists
+by the closed Hilbert incidence of the two fixed schemes. Then
+\(\mathcal I_Y/\mathcal J_t\) is flat over the orbit-closure base,
+as the kernel of \(\mathcal O_{Z_t}\to\mathcal O_Y\) between flat
+families. It is an actual quotient of the fixed conormal sheaf
+\(\mathcal I_Y/\mathcal I_Y^2\), including at both limits. This
+retains the embedded endpoint corrections. It does not give
+freeness over the projection base or cancellation of the marked
+residue. The [sign-linkage argument in the wide-mate range](../torus/marked_pairing_rao_socle.md#a-residual-cut-by-the-projection-line-forces-a-cyclic-pair)
+uses the original equations and a different auxiliary residual.
+
 ## Sections after the pure-hull correction
 
 Let \(V\) be a DVR with uniformizer \(t\) and residue field \(k\).

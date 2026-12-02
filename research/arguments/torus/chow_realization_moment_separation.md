@@ -136,9 +136,44 @@ general fixed-point theorem on these open fibers is available.
 
 ### Source parameter space and equal-degree Chow fibers
 
-The [focused source-parameter argument](chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) records a provisional deduction from the resultant linear system: the Chow morphism from the proper equal-degree pencil locus is affine. In particular a nonconstant fixed-cycle orbit cannot have both limiting pencils proper. This explains the need for non-CI boundary points without proving moment vanishing. The unequal-degree source geometry is different.
+The [independently reviewed resultant argument](chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) proves that the Chow morphism from the equal-degree proper-pencil locus is affine. A nonconstant complete fixed-Chow curve must leave that locus. In particular, a nonconstant intrinsic-torus orbit at fixed Chow cannot have both limiting pencils proper. The general fixed-point question in proper Chow fibers and the universal smoothing question within the translated-cycle locus remain open.
 
 ## 4. The cubic–quartic case
+
+### Multiple supports in every mate degree
+
+**Scoped independent reconstruction, November 30, 2026.** The following
+extension was independently reconstructed by a distinct extension reviewer,
+including its use of the regular-initial lemma above. In characteristic
+zero, every proper \((3,b)\) pair, \(b\ge3\), with entire translated
+cycle and at least two distinct supports has \(M_1=0\), with arbitrary
+positive multiplicities.
+
+Indeed the actual cubic is irreducible: a reducible cubic has a plane
+factor whose proper subpair would have to contain a translated quartic
+inside that plane. Two supports with the same spectral mark would force
+their common quadric to divide the cubic, since a \((3,3)\) section on
+the quadric cannot contain their sum of class \((2,6)\). Thus their
+spectral marks are distinct. The cubic table below leaves only weights
+3, 6 and 9. Weight 6 cannot coexist with 3 or 9 on distinct paired
+supports; alone it contains the projection line, which every positive-
+degree mate meets. The actual cubic therefore has an irreducible extreme
+binomial of weight 3 or 9. The regular-initial lemma applies for every
+mate degree and gives the conclusion.
+
+In particular every cubic source with multiplicities at most two is
+covered: \(4\mid3b\) forces \(b\ge4\), and total multiplicity
+\(3b/4\ge3\) forces at least two supports. Together with the
+[quartic three-support theorem](quartic_three_support_vanishing.md), this
+covers smaller degree at most four. The [quintic support cap](chow_source_parameter_geometry.md#a-quintic-generator-can-contain-at-most-four-supports)
+makes the simple/double locus empty for \(a=5\). The
+[residual-line criterion](marked_pairing_rao_socle.md#the-square-zero-range-bge2a-2)
+covers \(b\ge2a-2\), so the remaining range is
+\(6\le a\le b<2a-2\), subject to the other vanishing criteria.
+The exact \((3,4)\) image and diagonal argument below retain
+their narrower statements.
+
+### The exact cubic–quartic image
 
 For \(ab=12\), write \(B(h)\subset A_3\) for configurations all of whose
 support points have the same value of the indicated character \(h\).

@@ -6,6 +6,10 @@ unequal-degree complete curves were independently reconstructed. These
 statements concern the general map of fixed-type proper homogeneous CIs;
 they do not classify its repeated-cycle image or prove UM1.
 
+On December 1, independent correctness and geometry reviews reconstructed
+the complete-pencil division, the orbit applications and the extraction
+of a square in the stated complete all-double families.
+
 ## The general map and what its image description provides
 
 Let \(\mathcal U_{a,b}\) parametrize actual CI ideals of type
@@ -157,6 +161,186 @@ For an invariant quartic pencil whose two generators have distinct
 weights, the nonfixed intrinsic-torus orbit in \(\mathbf P(W)\)
 has both endpoints proper, represented by \((P,Q^2)\) and
 \((Q,P^2)\).
+
+### What a complete moving pencil forces on every mate
+
+Let \(B\) be a complete integral curve parametrizing proper ideals of type
+\((a,b)\), \(a<b\), with the same Chow point. Normalize \(B\) if necessary.
+Write \(L_a,L_b\) for the tautological lower line and the higher line
+modulo the lower generator. For a nonconstant family,
+\(\deg L_a^\vee>0\) and
+\(b\deg L_a^\vee+a\deg L_b^\vee=0\) by the resultant. Thus
+\(\deg L_b^\vee<0\).
+
+Let \(V\) be the scheme base of the span of the lower equations. On
+\(V\times B\) the mate is a section of
+\(\mathcal O_V(b)\boxtimes L_b^\vee\): a change by a multiple of the
+lower equation vanishes there. This section is zero, since
+\(H^0(B,L_b^\vee)=0\). Hence \(V\) is contained in every ideal's zero
+scheme. The reverse inclusion for their scheme intersection follows
+from the lower equations, whose span defines \(V\). In particular
+\(V_{\rm red}\) is exactly the support of the fixed cycle. This converts
+the numerical degree relation into a geometric constraint on any
+complete unequal-degree family. It uses no regularity of the base scheme.
+
+Suppose the lower image is a projective pencil \(\langle P,Q\rangle\).
+Let \(\nu:B\to\mathbf P^1\) be its map of degree \(d>0\).
+Then \(P,Q\) are coprime, since their base has dimension one.
+The universal carrier \(W\to B\) is the pullback of the pencil incidence
+in \(\mathbf P^3\times\mathbf P^1\), the blowup of \(V=V(P,Q)\) because
+the two equations are a regular sequence. Its exceptional Cartier
+divisor is \(E=V\times B\), with
+\[
+ \mathcal O_W(E)=\mathcal O_W(a)\otimes \pi^*\nu^*\mathcal O_{\mathbf P^1}(-1).
+\]
+One way to see the sign is to use the complementary generator of the
+pencil modulo the lower line. It belongs to the quotient line
+\(\nu^*\mathcal O(1)\), and defines \(E\) on the universal carrier.
+The mate is a section of \(\mathcal O_W(b)\otimes\pi^*L_b^\vee\), whose
+zero scheme is Cartier since the family is proper in each fiber.
+
+After dividing by \(j\) copies of \(E\), its restriction to \(E\) has
+line bundle
+\[
+ \mathcal O_V(b-ja)\boxtimes
+       \bigl(L_b^\vee\otimes\nu^*\mathcal O_{\mathbf P^1}(j)\bigr).
+\]
+The degree on \(B\) is \(d(j-b/a)\). While this is negative the
+restriction is zero, so the section divides by \(E\) again. If \(b/a\)
+were nonintegral, after \(\lceil b/a\rceil\) divisions the remaining
+ambient degree would be negative. Such a section vanishes, since
+a projective hypersurface in \(\mathbf P^3\) has no sections of a
+negative twist, also relatively by the hypersurface sequence.
+Consequently \(b=ka\). After \(k\) divisions the residual section is
+pulled back from a degree-zero line bundle on \(B\), since
+\(\pi_*\mathcal O_W=\mathcal O_B\) by the same sequence. A nonzero
+section of that line bundle is nowhere zero. The mate divisor is
+therefore \(kE\) as a scheme.
+
+Thus every actual ideal of the family is
+\((F,H^k)\), where \(F\) is its lower generator and \(H\) is any
+independent member of the pencil. Its cycle is \(k[V(P,Q)]\), with
+the full base multiplicities. The pencil hypothesis gives the
+exceptional divisor and the dividing line. The base-support conclusion
+above also holds when the lower span is larger, where this
+factorization argument does not apply.
+
+### Two intrinsic translates of the smaller carrier
+
+Suppose the fixed cycle consists entirely of translated quartics and
+the smaller generator \(F_a\) is irreducible. If its line moves under
+the intrinsic torus, choose two distinct members \(F,F'\) of the orbit.
+They are irreducible and coprime and contain all \(r\) distinct supports.
+Bézout gives \(4r\le a^2\), without counting the multiplicities of the
+original mate. Since \(F_a\) and \(G_b\) are coprime, every irreducible
+factor \(H\) of \(F_a\) gives a proper CI \(V(H,G_b)\subset V(F_a,G_b)\).
+Its entire cycle is a nonempty translated subcycle of the original
+one. A plane cannot contain a translate. A degree-two factor containing
+a translate must be its unique smooth quadric. The mate cuts a divisor
+of class \((b,b)\) on this quadric, while the supported translates all have
+class \((3,1)\) in the same ruling order. No positive sum of these
+classes equals \((b,b)\). Every reducible form of degree four or five
+has an irreducible factor of degree one or two, so in those degrees
+the actual generator is irreducible. If the bound fails, \(F\) is an
+intrinsic eigenform.
+The [proper-initial criterion](chow_realization_moment_separation.md#3-cycle-preserving-regular-initial-sequences)
+then gives moment vanishing.
+
+For a moving quartic with exactly four supports, the two quartic
+translates cut out the *reduced* support by degree exhaustion and
+purity. Its degree-four equation space is that pencil. Every pencil
+member is irreducible by the same factor argument, by pairing it
+with an independent member. Both extreme members therefore give
+proper limits of the original ideal with the same cycle. In unequal
+degrees the normalized complete source orbit sweeps the pencil, and
+the preceding argument gives \(b=4k\) and precisely the \(k\)-th
+pencil-power presentation for that source. In equal degree the
+original cycle is reduced and its ideal is already the unique ideal
+of the support. This classification comes from an actual orbit of
+carriers and uses no choice of common cubic.
+
+### Extracting a square from a complete all-double family
+
+Consider a nonconstant complete fixed-Chow family of type
+\((a,2a-2)\), \(a\ge5\), with all multiplicities two and an integral
+lower carrier \(F\) at the member in question. This discussion is in
+characteristic zero over an algebraically closed field. The lower
+span cannot be a pencil by the preceding result, since \(a\) does
+not divide \(2a-2\). Thus \(V=(I_Y)_a/kF\) has dimension at least two.
+
+The square-zero property gives \(I_Y^2\subseteq(F,G)\). Consequently
+for \(U,V'\in (I_Y)_a\) there is a unique quadric \(H_{UV'}\) such that
+\(UV'=G H_{UV'}\) on \(F\). Uniqueness follows by cancelling \(G\)
+on \(F\), since a polynomial of degree two cannot be a multiple
+of \(F\). These quadrics are bilinear on the quotient by \(F\).
+Multiplying on \(F\) gives
+\[
+ H_{UV'}^2=H_{UU}H_{V'V'}
+\]
+as a polynomial identity, since the degree \(4\) is less than \(a\).
+If a nonzero diagonal quadric were nonsquare, its squarefree part
+would have degree two. Unique factorization would force all nonzero
+diagonal quadrics proportional. The ratio of two corresponding
+sections on the integral carrier would then be constant, since its
+square is constant. This contradicts the dimension of \(V\).
+Choose \(U_0\) with \(H_{U_0U_0}=\ell_0^2\). The identity makes
+\(\ell_U=H_{U_0U}/\ell_0\) linear and gives a common rational
+section \(T=U_0/\ell_0\) of degree \(a-1\) on \(F\), with
+\[
+                     U=T\ell_U,\qquad T^2=G|_F .
+\]
+The map to the linear forms \(\ell_U\) is injective on \(V\).
+
+The section \(T\) is regular wherever some \(\ell_U\) is nonzero.
+With at least two independent linear forms, a common zero locus of
+codimension one on \(F\) must be a line. On such a line every \(U\)
+vanishes by \(U^2=G\ell_U^2\). Then every lower carrier in the complete
+family contains that line, contrary to the earlier base-support
+result because the support is made of quartics. Hence \(T\) extends
+by \(S_2\) and lifts to an ambient equation of degree \(a-1\)
+by the hypersurface sequence. The actual ideal is \((F,T^2)\),
+and \((F,T)\) cuts out the reduced \(Y\). This explains when the
+complete family forces a lower-degree mate. The
+[marked liaison proof](marked_pairing_rao_socle.md#a-residual-cut-by-the-projection-line-forces-a-cyclic-pair)
+needs no complete family to prove balance at this degree.
+
+### A quintic generator can contain at most four supports
+
+A quintic cannot be an irreducible eigen-generator of a proper
+invariant pair with a fully translated cycle. Both projection-center
+vertices must be missed. A homogeneous eigenform can have a pure
+power of \(x\) or a pure power of \(y\), but not both, since these
+have different weights. Thus the quintic would need one of \(x^5,y^5\).
+Every quintic of weight \(5\) is divisible by \(x\): the remaining
+variable weights \(0,3,4\) cannot give \(5\). Reversal gives divisibility
+by \(y\) at weight \(15\). Such a plane factor is impossible. This
+also extends the [invariant quartic–quintic argument](chow_quintic_mate_partitions.md#1-there-is-no-invariant-pair-in-any-characteristic)
+to every mate degree for an invariant quintic generator.
+
+Now suppose an actual quintic source contains at least five distinct
+supports and choose five of them. The factor argument above makes the
+actual quintic \(F\) irreducible. A quartic through those five, paired
+with \(F\), would cut their reduced union by degree exhaustion and
+purity. That would be an actual reduced \((4,5)\) pair with a translated
+cycle. Its reduced ideal would be invariant, which is impossible. There
+is therefore no quartic through the five. Every quintic through them is
+irreducible.
+A plane factor would leave a quartic through all five. A quadric
+factor contains at most one of them by the
+[ruling argument](minimal_spectral_annihilator_layers.md#a-single-full-block-on-each-used-quadric-in-smaller-degree-at-most-five),
+and a cubic factor containing the other four would meet \(F\)
+in degree at least sixteen, exceeding \(3\cdot5\). In particular
+an extreme weight component of the actual quintic is irreducible.
+The proper-initial argument would give an invariant quintic pair,
+contradicting the vertex test.
+
+This is an all-multiplicity restriction on actual source supports.
+In the simple/double range the degree relation would require at
+least five supports for any \(b\ge5\) with \(4\mid b\), so that range
+is empty for a quintic lower generator. In particular the proposed
+moving \((5,8)\) all-double example of square extraction does not
+exist. The complete-family proof still gives the separate
+higher-degree structural result under its stated hypotheses.
 
 ## The equivariant restriction is the relevant intermediate generality
 

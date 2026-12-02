@@ -82,6 +82,45 @@ For the remaining full-support and marked-jet implications, use the
 including exact remainder models and the residual-plane boundary comparison.
 For the all-cases cusp formulation on a surface, use the
 [intermediate carrier and actual finite correspondence](arguments/torus/quadric_residual_cartier_geometry.md).
+The [cuspidal-family coverage map](investigations/dec01-cuspidal-family/coverage-and-second-pass.md)
+connects the relative invariant mate chart and crossed-carrier
+investigation to the later actual-source proofs.
+For the distinction between the cusp norm and the full quadric family,
+use the [pencil descent and moving-cut comparison](arguments/torus/spectral_cusp_pencil_descent.md).
+For the map from the full pencil graph and the gluing of its fixed
+endpoint sections, use the [two-endpoint contraction](arguments/torus/spectral_cusp_endpoint_contraction.md).
+For the actual ramified determinant and its normalized divisors, see
+[ramified slice and endpoint divisors](arguments/torus/ramified_slice_norm_and_endpoint_divisors.md).
+For the disjoint blowup model, weighted longitudinal cuts and the
+original endpoint frames, see the
+[separated longitudinal cut](arguments/torus/separated_longitudinal_cusp_cut.md).
+For first-order transport of the distinguished factor through the
+actual image, see the [spectral shear test](arguments/torus/factorable_frame_shear.md).
+For the framed jet determined by the full cuts and the
+one-end symmetry criterion, see the [embedded endpoint frames](arguments/torus/two_endpoint_cut_frames.md).
+For vanishing through thickness \(\ell\) when the cuts are jointly
+exchanged, see [matched endpoint exchange](arguments/torus/matched_endpoint_exchange.md).
+For the sharper order determined by cuts of eigen-equations, see
+[intrinsic eigen-cut precision](arguments/torus/intrinsic_eigen_cut_precision.md).
+For the pole at spectral infinity, the framed norm and the passage
+from nodal multiplication to cusp addition, see
+[spectral pole and addition](arguments/torus/spectral_cusp_pole_and_addition.md).
+For torsion through coalescence, including the comparison with both
+marks moving, see [framed norm torsion](arguments/torus/framed_norm_torsion_coalescence.md).
+For framed cusp vanishing with both physical endpoints fixed, see
+the [middle-coordinate reflection](arguments/torus/framed_cusp_middle_reflection.md).
+For reflections confined to the full nilpotent endpoint schemes
+over the first-order pencil, see [nilpotent endpoint reflections](arguments/torus/nilpotent_endpoint_reflections.md).
+For a direct endpoint calculation on the pair without local
+involutions, see [mixed Jacobian transfer](arguments/torus/endpoint_jacobian_transfer.md).
+For an equation-forcing range with mixed multiplicities, see the
+[paired residual endpoint bound](arguments/torus/paired_residual_endpoint_bound.md).
+The [paired conormal estimate](arguments/torus/paired_conormal_endpoint_separation.md)
+strengthens its uniform bound and gives weighted separators for mixed residual marks.
+The [tilted endpoint jets](arguments/torus/tilted_endpoint_conormal_jets.md)
+give further forcing when the two sets of coefficient conditions couple.
+For source variation at fixed Chow cycle, see the
+[strict graph gap](arguments/torus/strict_cusp_graph_gap.md).
 For the varying quadric restrictions, start at the
 [normal-motion residue image](arguments/torus/normal_motion_endpoint_restriction.md)
 and [higher-order attachment](arguments/torus/quadric_higher_order_attachment.md).

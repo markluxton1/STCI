@@ -41,6 +41,12 @@ For the moduli \(0+\infty\), \(2\infty\), \(0+2\infty\), and \(2[0]+2[\infty]\),
 
 A positive tensor power of the marked degree-zero cusp class can be trivial in characteristic zero only when the class itself vanishes. Therefore an independently imposed torsion relation on this class would suffice for UM1. The [conditional \((2,12)\) root-surface analysis](../arguments/spectral/conditional_2_12_surface_and_symbol_geometry.md) uses the absence of additive 12-torsion in specific cuspidal strata for a different line bundle. This supplies a precedent for the mechanism. The missing step for the spectral cusp is a source-imposed relation on its own marked class that survives the conductor.
 
+The [coalescing spectral modulus](../arguments/torus/spectral_cusp_pole_and_addition.md)
+keeps the divided difference of the nodal ratio as its two marks
+merge. Its special residue reads the same first coefficient as the
+actual pencil-graph pole. It also identifies the fourth-power norm
+of the framed transition on the original scheme.
+
 ## Endpoint cusps versus spectral cusp
 
 Projection of the fixed quartic \([S^4:S^3T:ST^3:T^4]\) from \(p_\infty\), after removal of the common factor, yields \([S^3:S^2T:T^3]\) on \(Y^3=X^2Z\). The same holds after exchanging endpoints and for diagonal translates. In endpoint coordinates \(w=1,\ s=z/x\), a component has \((z,x,y)=(\alpha_i s^4,\alpha_i s^3,q_i s)\), \(\alpha_i,q_i\ne0\). Projection from \(p_\infty\) gives \([z:x:y]=[\alpha_i s^3:\alpha_i s^2:q_i]\), whose cusp has ring \(k[[s^2,s^3]]\). Here \(s\) is longitudinal, not the inverse spectral variable \(t=1/q\). Do not identify the two curves or parameters without a comparison map.
@@ -100,6 +106,63 @@ shows why transporting it further must retain actual root lengths.
 The remaining construction problem is to obtain a section or trivialization
 from both equations after the fixed carrier is lost. A choice that starts
 with the already centered spectral polynomial only recovers the same period.
+
+### Open question on recovering a spectral plane section
+
+Start with an actual proper homogeneous CI \(Z=V(F,G)\) in
+characteristic zero whose entire cycle is
+\([Z]=\sum_i n_i[C_i]\), with \(C_i\) translated quartics. This pair
+determines \(D_Z=\sum_i n_iP(q_i)\) on the marked cuspidal cubic \(E\).
+The weights are the actual generic intersection lengths, and the
+marks are the spectral projections of the actual supports. Let
+\(m=\deg D_Z\) and let \(O\) be the flex at \(q=0\).
+
+**What relation furnished by the actual pair forces \(D_Z\sim mO\)
+on \(E\), hence \(M_1(Z)=0\)?** An equivalent conclusion for this
+specific \(D_Z\) is that \(D_Z+jO\) is a plane section of degree
+\((m+j)/3\), where \(j\in\{0,1,2\}\) makes \(m+j\) divisible by three.
+Use the required vanishing orders to identify what a source-induced
+restriction would have to preserve.
+
+Use the fixed \((3,4)\) carrier above as the model. There the carrier
+equation turns the actual quartic mate, after dividing by its fixed
+factor on the torus, into a line section on \(E\). What part of that
+construction gives the section its regularity at the cusp, preserves
+the actual intersection lengths at repeated spectral marks, and makes
+it independent of adding a multiple of the carrier to the mate?
+Which part depends on the fixed cubic, and what could replace it for
+varying carriers?
+
+A source-induced section for a positive multiple of \(D_Z\), padded at
+\(O\) as needed, would also suffice by the absence of torsion in
+\(\operatorname{Pic}^0(E)\) in characteristic zero. The known product
+of carrier norms gives the fourfold relation on the normalization.
+A general source-induced section or descent to the cubic remains open.
+
+### A conic and a secant give the mixed profile a tangent test
+
+In the seven-support simple/double \((6,8)\) profile, let \(W\) be the five doubled
+spectral marks counted once and \(U\) the two simple marks. The actual
+once-link singles out the doubled block, and the full spectral divisor
+is \(2W+U\). Write \(H_E\) for the line class on the marked spectral
+cubic. There is a unique conic cutting \(W+A\) and a unique line
+cutting \(U+B\), for smooth points \(A,B\). Indeed multiplying the
+monic polynomials for the marks in \(W\) and \(U\) by one linear
+factor gives the required missing coefficient in degrees six and
+three. Its residual roots are respectively \(q(A)=-\sum_W q_i\)
+and \(q(B)=-\sum_U q_i\). This uses the prescribed contact orders
+if spectral marks coincide.
+
+The divisor condition \(2W+U\sim4H_E\) is equivalent to
+\(2A+B\sim H_E\). Thus the **third intersection of the tangent at
+\(A\) must be \(B\)**, including flex contact if \(A=B\).
+This is an explicit geometric target for a comparison between the
+actual doubled block and its simple complement. Interpolation from
+their marks always constructs \(A,B\). The [paired endpoint separators](../arguments/torus/paired_conormal_endpoint_separation.md#five-reduced-residual-branches-in-type-68)
+already force the tangent incidence when neither endpoint has four
+collinear doubled marks. On the remaining configurations, a source
+argument could force it by inducing the relevant section from an
+ambient equation or a divided cofactor.
 
 ## Transferable argument 2: relative Koszul classes
 

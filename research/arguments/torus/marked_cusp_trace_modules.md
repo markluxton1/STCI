@@ -131,6 +131,81 @@ This is the \(w=1\) chart of the [common projection graph](spectral_translation_
 
 In the local quartic control \(L=N[y]/(y^3(s-y))\), \(xL\simeq N\) with operator \(s\), disproving universal local marked self-syzygy. Moreover for the powered quartet above, the two full-pullback stable ranks are \(16r\ell-4r\) and \(16r\ell-4\ell\) by the coordinate-line intersections. They differ at \(r=1,\ell=2\), so no general stable isomorphism (including after one syzygy) across endpoints is possible.
 
+## Ordinary normalization pullback cancels the marked first jet
+
+Let \(M\) be a finite torsion-free \(R=k[[s^2,s^3]]\)-module and
+\(T\) an \(R\)-endomorphism. Write \(B=NM\) inside its generic module,
+\(U=N\otimes_R M\) and \(D=N/(s^2)\). The marked map \(U\to B\) is
+surjective. The module \(U/s^2U\) with its operator is canonically
+the scalar extension of \(M/\mathfrak m_RM\) from \(k\) to \(D\).
+Its characteristic polynomial has constant coefficients, regardless
+of the first jet on \(B\). This follows because \(R\to D\) factors
+through \(k\).
+
+The kernel of \(U\to B\) describes the cancellation explicitly.
+For \(M\simeq R^a\oplus N^b\), use
+\[
+ N\otimes_R N=N\oplus D\delta,\qquad
+ \delta=1\otimes s-s\otimes1,\qquad
+ \delta^2=-2s\delta,\quad s^2\delta=0 .
+\]
+Indeed in the left \(N\)-algebra the right coordinate \(u=1\otimes s\)
+satisfies \(u^2=s^2,\ u^3=s^3\). Substituting \(u=s+\delta\) gives
+these relations and shows that right multiplication by \(u\) on
+\(D\delta\) is multiplication by \(-s\).
+Thus the kernel is free over \(D\) of rank \(b\). A map from an
+\(N\)-summand to an \(R\)-summand is multiplication by an element of
+the conductor and kills the kernel. If the diagonal blocks of \(T\)
+are \(A(s)\) over \(R\) and \(H(s)\) over \(N\), the action on the kernel
+is \(H(-s)\bmod s^2\). Intrinsically set \(J=\{m\in M:sm\in M\}\).
+The map \(m\mapsto1\otimes sm-s\otimes m\) identifies the kernel with
+\(J/s^2B\) with \(s\)-action reversed, as the same splitting verifies.
+This construction respects \(T\).
+
+Since \(B\) is \(N\)-free, the kernel sequence stays exact modulo
+\(s^2\). On \(B/s^2B\) the block from \(N^b\) to \(R^a\) vanishes and
+\(A(s)=A(0)\) modulo \(s^2\). Therefore the ordinary pullback has
+characteristic polynomial
+\[
+ \det(\lambda-A(0))\det(\lambda-H(s))\det(\lambda-H(-s))
+ \quad\bmod s^2 .
+\]
+The last two factors have opposite first variations. On the actual
+rank-\(m\) endpoint graph with \(T\) multiplication by \(y\),
+the polynomial is \(\lambda^{m+b}\) on \(U/s^2U\), whereas it is
+\(\lambda^m-sM_1\lambda^{m-1}\) on \(B/s^2B\).
+Indeed the special fiber characteristic polynomial on \(B/sB\) is
+\(\lambda^m\), so the \(N\)-block has special fiber polynomial
+\(\lambda^b\).
+The torsion removed in passing to the normalization lattice thus
+contributes the precise opposite first jet. A determinant computed
+before removing that torsion can show apparent cancellation even for
+the local nonzero-moment quartic. The two constructions use the
+longitudinal parameter \(s\). For the distinct inverse spectral
+parameter, the [quadric-pencil comparison](spectral_cusp_pencil_descent.md)
+gives examples where the full family fails to come from an ordinary
+cusp pullback at all.
+
+For a graph algebra \(M\), the map can also be viewed as a moving
+quotient of a fixed algebra. Set \(C=M/\mathfrak m_RM\) and \(A=B/sB\).
+Since \(\mathfrak m_RM=s^2B\), \(C\) embeds in \(B/s^2B\).
+With \(I=\ker(C\to A)\), division by \(s\) gives the \(C\)-linear map
+\(\iota:I\to A\) that specifies this first-order quotient. To see
+its effect on the trace, choose a \(k\)-linear lift \(r:A\to C\).
+In the resulting \(D\)-basis the first coefficient of multiplication
+by \(y\) is the linear map
+\[
+ a\longmapsto \iota\bigl(y\,r(a)-r(\bar y a)\bigr).
+\]
+Its trace is \(M_1\). Changing \(r\) changes this linear map by a
+commutator with multiplication by \(\bar y\), so its trace is
+intrinsic to the marked quotient.
+
+The [strict graph gap](strict_cusp_graph_gap.md) computes the dimensions
+in this comparison from the first neighborhood of the exceptional
+section. A fixed-cycle \((8,8)\) example keeps those dimensions constant
+under shears that change the marked trace.
+
 ## The dualizing regularity criterion
 
 Finite duality gives
@@ -152,6 +227,8 @@ in the relative adjunction frame, up to orientation. This recovers the [endpoint
 
 The independently checked graph and binomial power-family calculations
 retain the original generic algebras and their weights.
+Independent reconstruction also checked the opposite action on the
+normalization torsion and the resulting marked quotient description.
 [Kleiman–Lipman–Ulrich's square presentation](https://www.math.purdue.edu/~jlipman/papers/m-point.pdf)
 requires relative perfectness of grade one. An argument applying it here
 would still need that hypothesis for the actual graph.

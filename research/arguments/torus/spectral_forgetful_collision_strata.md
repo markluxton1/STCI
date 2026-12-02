@@ -10,6 +10,18 @@ Let \(W\) be any irreducible component of the closure of the actual spectral ima
 
 Let \(r\) be the number of distinct spectral roots, \(\delta=m-r\). The actual curve multiplicity partition refines the spectral partition, since distinct components can share a spectral value. The [residual-speciality result R-0083](../../results/chow_moment_residual_speciality.md) proves UM1 for a single double or triple curve component with simple companions in every degree in characteristic zero. Its two-double conductor criterion (RS7) holds for \(b=\max(a,b)\ge6\), since \(b-4\ge\lceil7/4\rceil=2\). Consequently every actual spectrum with \(\delta\le2\) has \(M_1=0\) for \(b\ge6\): the only nontrivial actual possibilities are one double, one triple, or two doubles. The deeper collision locus \(\delta\ge3\) is closed and is a finite union of strata of codimension at least three in the ambient nonzero-root spectral space (ordered or unordered, with or without common scaling). Any irreducible component of the closure of the actual image not contained in \(V(M_1)\) lies in this deeper collision locus. This is a consequence of the existing theorem, not a new independent moment argument. For smaller \(b\) the one-double/one-triple statements still apply; do not claim the two-double conclusion without the separate low-degree results.
 
+The [paired endpoint bound](paired_residual_endpoint_bound.md#uniform-consequence-for-small-collision-excess)
+also covers \(\delta\le3\) for \(b\ge8\), by controlling the residual
+primary pieces when their lengths differ. In this degree range a
+component of the actual spectral-image closure with nonzero generic
+moment has \(\delta\ge4\), hence ambient collision codimension at least
+four. This uses the same refinement from the actual Chow partition to
+the spectral partition and closedness of the deeper collision locus.
+The [paired conormal refinement](paired_conormal_endpoint_separation.md)
+gives vanishing for \(\delta\le e\) whenever \(4b\ge7e+8\).
+For \(b\ge9\) this takes the lower bound on possible nonzero-moment
+components to ambient collision codimension five.
+
 ## 2. Even the reduced spectral image need not be a hypersurface
 
 The [complete spectral-image calculations](chow_realization_moment_separation.md#13-complete-quadric-spectrum-projections-in-degrees-34-and-44) already identify the full centered monic polynomial space with the image in types (3,4) and (4,4), including all allowed repeated root strata. In those cases deleting a labeled root has unique completion by the known moment theorem; this does not independently prove that theorem.
