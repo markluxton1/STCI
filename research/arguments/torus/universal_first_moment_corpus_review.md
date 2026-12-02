@@ -564,14 +564,17 @@ from the additional special-reduction layer; the latter has a nonzero
 quintic jet and exactly the spectral weight lost by reduction. The marked
 equation residue and actual Hilbert extension remain compatible.
 
+### Spectral-collision coverage and remaining source incidence
+
 The target remains \(R_{a,b}\subseteq V(M_1)\), without a converse or
 complete image classification. Spectral collision excess zero is covered. The
 [paired endpoint bound](paired_residual_endpoint_bound.md)
 covers spectral collision excess at most three for \(b\ge8\).
 The [paired conormal refinement](paired_conormal_endpoint_separation.md)
 gives the sufficient bound \(4b\ge7e+8\) for spectral collision excess
-at most \(e\), including excess at most four for \(b\ge9\). The known
-symmetric-power base and degree-specific spectral images do not determine
+at most \(e\), including excess at most four for \(b\ge9\). The
+[low-degree simple/double reduction](chow_realization_moment_separation.md#multiple-supports-in-every-mate-degree)
+retains its separate hypotheses. The known symmetric-power base and degree-specific spectral images do not determine
 the remaining source incidence. The provisional equal-degree affine fibers
 and unequal-degree complete source curves supply no proper fixed-point or
 universal smoothing argument. The [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)

@@ -314,22 +314,28 @@ Proof acceptance, synthesis completion and endorsement of next work are distinct
 judgments. To endorse a proposed or retained priority, review its comparison of
 actual tasks and current coverage. If that comparison was outside review scope,
 report the priority as unassessed rather than validated by the proof review.
-On the final integrated head, begin with the central question, canonical synthesis
-and relevant Framework account, then the strategic queue. For UM1 this includes
-the [corpus synthesis](arguments/torus/universal_first_moment_corpus_review.md).
-Verify what a reader would understand, which earlier questions are answered or
-misconceived, and why any proposed next inquiry is worth pursuing. Read relevant
-unchanged conclusions against the final claims; the diff and repaired-finding
-list locate evidence but do not set the review boundary. A materially false scope summary, superseded active task or missing
-propagation that misdirects subsequent research blocks completion even when the
-new proof and structural checks pass. Recheck affected conclusions after review
-revisions; a review of an earlier state does not cover changed implications.
+On the final integrated head, reconstruct the reader's account from the central
+question, canonical synthesis, relevant Framework and strategic queue. Read their
+current-statement and conclusion sections in full before narrowing retrieval by
+search, then follow consequential claims to the linked proof owners' statements
+and conclusions, including unchanged ones. For UM1 this includes the
+[corpus synthesis](arguments/torus/universal_first_moment_corpus_review.md) and its
+[spectral-collision coverage and remaining source incidence](arguments/torus/universal_first_moment_corpus_review.md#spectral-collision-coverage-and-remaining-source-incidence).
+Resolve which earlier questions are answered or misconceived and why any proposed
+next inquiry is worth pursuing. Search hits, tails, diff slices and a repair list
+locate evidence; they do not establish that those conclusions were reconciled.
+A materially false scope summary, superseded active task or missing propagation
+that misdirects subsequent research blocks completion even when proof and structural
+checks pass. Recheck affected conclusions after revisions; earlier-state review
+does not cover changed implications.
 
 In the existing PR description, state the resulting mathematical understanding
 and link the affected owners, or state that mathematical scope and priorities
-are unchanged. The review reports synthesis and integration coverage, the
-stopping judgment, file-retrieval limitations and any material unresolved
-condition. Use those existing surfaces and the assigned reviewers; no separate
+are unchanged. The review explains the resulting research picture and identifies the current-state
+sections and linked owner conclusions it reconciled, its stopping judgment and
+material retrieval limits. If a consequential conclusion was not read or its
+changed implications remain unresolved, qualify or withhold the broad consistency
+claim rather than converting a limited check into acceptance. Use those existing surfaces and the assigned reviewers; no separate
 reviewer for each synthesis pass, per-result checklist, approval registry or
 historical ledger is required.
 Structural checks validate records and links; they do not establish semantic
