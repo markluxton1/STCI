@@ -1,0 +1,394 @@
+# Endpoint-framed extension, reciprocity, and crossed equation pencils
+
+**Status (December 1, 2026):** mathematical reconstruction of the parallel
+conversation **Branch · Cuspidal Cubic Family**, now available through its
+final crossed-carrier step. Companion to
+[endpoint extension and reassessment](endpoint-extension-and-reassessment.md),
+[conductor and common quotient](conductor-and-common-quotient.md), and
+[relative conductor/realization audit](relative-conductor-realization-audit.md).
+This is not a verbatim transcript, independent review, or a new unconditional
+UM1 proof. Work in characteristic zero over algebraically closed k.
+
+## 1. Actual functions and endpoint extension
+
+The research lead's proposal was to understand which functions on the
+arrangement extend at the endpoints, using their simultaneous restrictions
+from the two actual surfaces; globally, this is a line-bundle question.
+Write [z:x:y:w]=[x0:x1:x2:x3], Z=V(F_a,G_b), with entire cycle
+sum n_i[C_{u_i,v_i}], m=sum n_i, ab=4m, q_i=u_i/v_i, and
+P=xy, D=zw, q=P/D. Set L=V(z,w). All calculations concern the actual
+embedded CI unless explicitly qualified.
+
+In an ambient local ring A the regular-sequence identity gives
+\[
+ A/(FG)= A/(F)\times_{A/(F,G)}A/(G).
+\]
+Agreement on Z is exactly the condition for two surface functions to lift
+to a common ambient function. This is the usual union/intersection
+sequence; compatibility is automatic once the restrictions agree. At an
+endpoint, q extends iff P belongs to (D,F,G)A. The full Cartier endpoint
+divisor B=V_Z(D) gives
+\[
+ 0\to O_Z(d)\xrightarrow{D^r}O_Z(d+2r)
+ \to O_{rB}(d+2r)\to0.
+\]
+Thus H/D^r extends globally iff H=D^r H_0+FU+GV with the indicated
+homogeneous degrees, by CI ACMness. This is a genuine local-to-global
+identity but not a new obstruction to UM1. In fact for a,b>2, q cannot
+extend at both endpoints, since H^0(O_Z)=k and xy-czw cannot belong to
+the degree-two CI ideal. For sole reduced support the constant q_i
+extends on the reduction, but not necessarily on the thickening.
+
+## 2. Ordinary versus framed Cech classes
+
+The two affine opens U_z and U_w cover Z. The ordinary class [q] in
+H^1(O_Z) comes from the connecting map for
+\[
+ 0\to O_Z\to O_Z(1)^2\xrightarrow{(z,w)}O_Z(2)\to0.
+\]
+With an appropriate Cech orientation it is the image of xy. For a,b>2
+it is nonzero by ambient section lifting and degree two. On the
+reduction this class is zero iff all q_i agree: any decomposition into
+functions regular on the respective affine opens pulls back to a
+decomposition of constants on each P^1 into polynomials on its two
+standard affine charts, hence into constants. Their values at the
+common endpoints must agree across the branches. In hypothetical sole
+support, [q] lies in the kernel of restriction to H^1(O_C)=0.
+
+The first-order unit 1-epsilon q (epsilon^2=0), with the specified
+endpoint trivializations, instead determines the framed tangent class
+\[
+ \gamma_q=[xy/(z^2w^2)]\in H^1(O_Z(-B))=H^1(O_Z(-2)).
+\]
+The frame sign can be chosen consistently with this representative.
+It is the connecting image of xy in the exact sequence
+\[
+ 0\to O_Z(-2)\xrightarrow{(-w^2,z^2)}
+ O_Z^2\xrightarrow{(z^2,w^2)}O_Z(2)\to0.
+\]
+Forgetting frames is multiplication by D on cohomology.
+The shift q -> q+c leaves the ordinary class unchanged but adds
+c[1/(zw)] to the framed class. Its trace changes by 4mc times the
+generator. Thus the distinguished spectral zero matters.
+
+On X=P^3 minus L, every coherent sheaf has cohomological dimension at
+most one, by the two affine charts. The restriction map
+H^1(X,O_X(-2)) -> H^1(Z,O_Z(-2)) is surjective by the ideal sequence.
+Consequently every such first-order framed class lifts to X and to
+both surfaces compatibly, without any additional moment constraint.
+The framing here is along the full Cartier B, not merely its reduced
+points; on the base the two marked endpoints are reduced. Do not
+identify the ordinary cuspidal Picard group with the longitudinal
+two-point rigidified Picard group: the comparison is at their
+first-order additive coordinates.
+
+## 3. Endomorphism, lattices, and the commuting trace square
+
+The finite flat projection pi:Z -> P^1_[z:w] has degree 4m.
+E=pi_*O_Z is an algebra bundle, and multiplication X_i by each
+coordinate maps E to E(1). On the punctured base,
+\[
+ \Phi=(X_0X_3)^{-1}X_1X_2,\qquad
+ \operatorname{Tr}\Phi=4M_1,\quad M_1=\sum n_iq_i.
+\]
+See [fixed surface and endpoint algebras](../../arguments/torus/fixed_surface_and_endpoint_algebras.md)
+for the actual graded free module and the degree-four projection.
+
+In the z=1 chart at w=0, Lambda is the full local algebra over k[[w]].
+The colengths of x Lambda,y Lambda,w Lambda,xy Lambda are
+m,3m,4m,4m respectively by Cartier lengths on the fundamental cycle.
+At the other endpoint x,y interchange. The two bottom lattices have
+equal colength and Phi(w Lambda)=xy Lambda. Regular extension is
+equivalent to their equality, and its obstruction is the image of
+multiplication xy on Lambda/w Lambda. This operator is nilpotent
+on the endpoint fiber, whereas the relative trace on the doubled
+fiber is 4M_1 w mod w^2. The defect is unchanged under Phi -> Phi+cI;
+it does not detect the framed scalar. No equality of the whole
+endpoint ideals follows from M_1=0.
+
+Naturality of the square-section connecting sequence in section 2
+under the finite-flat trace and projection formula yields
+\[
+ \operatorname{Tr}_\pi(\gamma_q)=
+ \delta_{\mathbf P^1}(\operatorname{Tr}_\pi(xy))
+ =4M_1[1/(zw)].
+\]
+Equivalently the first-order norm of the transition 1-epsilon q is
+1-4M_1 epsilon. Ordinary Picard triviality on the base is automatic;
+the norm frames differ by this scalar. The trace map has the canonical
+unit splitting in characteristic zero, so UM1 is exactly that gamma_q
+belongs to the trace-free cohomology summand, not that gamma_q vanishes.
+The spectral modulus 2 infinity on P^1_q and the ordinary cusp detect
+M_1 via the first coefficient of the normalized spectral polynomial.
+See [spectral boundary modulus](../../arguments/torus/spectral_boundary_modulus.md)
+and [equation bundles](../../arguments/torus/plane_pencil_equation_bundles.md).
+These are different bases connected by a specified scalar comparison.
+
+## 4. Simultaneous equation compatibility and pole reduction
+
+The CI Koszul resolution injects H^1(O_Z(-2)) into
+H^3(P^3,O(-a-b-2)). In ordered generalized-fraction conventions the
+representative is [xy/(z^2w^2FG)]. This means the local-cohomology
+fraction on the affine cone (equivalently the iterated connecting
+class), not a rational section of the indicated line bundle on all
+of projective space. The radical of (z,w,F,G) is the vertex ideal.
+Pairing gamma_q with the relative Jacobian J_xy under adjunction
+gives the top-degree Serre class
+\[
+ [xy J_{xy}/(z^2w^2 FG)]
+ =2[J_{zw}/(zwFG)]\in H^3(P^3,O(-4)).
+\]
+The equality is the established full-support identity
+xy J_xy=2zw J_zw mod (F,G); adding multiples of F,G kills the
+corresponding generalized fractions. Here J_ij=F_iG_j-F_jG_i.
+This is a pole-order reduction at both endpoint planes. Under
+compatible residue orientations the Serre trace is 4M_1, not an
+identification of H^1 on different bases prior to applying trace.
+
+Expand at the disjoint line:
+\[
+ F=f+zp+wp'+F_2+\cdots,\qquad G=g+zr+ws+G_2+\cdots .
+\]
+The established [spectral-Jacobian first-jet bridge](../../arguments/torus/spectral_jacobian_first_jet_bridge.md)
+gives Theta=Res_{f,g}(ps-p'r)=2M_1. The centered
+[differential and endpoint-socle theorem](../../arguments/torus/normal_motion_endpoint_restriction.md)
+already shows that J_zw on the full endpoint scheme is the socle
+class (2M_1/ab)J_xy in the appropriate local frames; the logarithmic
+differential on the normalized components is 2n_iq_i dlog(r_i)
+with opposite residues. Hence further pole cancellation is exactly
+the missing UM1 condition, not a consequence of the usual residue
+theorem. The Cech/Koszul construction is an additional synthesis
+of the established formulas. Standard references: finite locally
+free norm (Stacks 0BD2); Cattani--Dickenstein--Sturmfels,
+[Computing Multidimensional Residues](https://arxiv.org/abs/alg-geom/9404011).
+
+## 5. Carrier reciprocity and mixed boundary residue
+
+For a general longitudinal plane Pi_lambda=V(w-lambda z), lambda
+nonzero, use the plane carrier Gamma=V(F)|Pi_lambda. The spectral
+function there is q=xy/(lambda z^2). If D_G,D_G' are proper mate
+cuts avoiding the boundary line, classical one-dimensional residue
+reciprocity gives
+\[
+ \operatorname{Tr}_{D_G}(q)-\operatorname{Tr}_{D_{G'}}(q)
+ =-\sum_{p\mid L}\operatorname{Res}_p(q\,d\log(G/G')).
+\]
+Work on the normalizations of the reduced carrier components and weight
+by their multiplicities. For a double pole q=A/r^2+B/r+..., with
+log of the normalized ratio equal to l_1 r+l_2 r^2+..., the local
+term is B l_1+2A l_2. A pole of order e needs jets modulo r^{e+1};
+use modulus sum (e+1)[p] over poles (or a larger modulus). The
+carrier generalized Jacobian maps by the additive evaluation
+functional to G_a; for nonconstant q this is also spectral pushforward.
+A constant q gives zero on degree-zero divisors. This is classical
+Rosenlicht--Serre reciprocity, not a vanishing reference cut.
+
+For any proper pair (H,K) with the same central restrictions, denote
+by T_lambda(H,K) the weighted plane-cut sum of q. The reference pair
+(f,g) has all support at x=y=0 and trace zero. There are two exact
+reciprocity routes from (f,g) to (F,G), via (F,g) or (f,G).
+Their mixed difference is
+\[
+ I_\lambda=T_\lambda(F,G)-T_\lambda(F,g)-T_\lambda(f,G)+T_\lambda(f,g).
+\]
+In the plane use the rational two-form
+\[
+ \eta=q\,d\log(F/f)\wedge d\log(G/g).
+\]
+Classical iterated residue reciprocity (Parshin/Lomadze; see e.g.
+[Osipov, n-dimensional local fields and adeles on n-dimensional schemes](https://arxiv.org/abs/math/0509189))
+moves this difference to L. With normal differential first,
+\[
+ I_\lambda=\sum_{p\in V_L(f)}
+ \operatorname{Res}_p\operatorname{Res}_L\eta .
+\]
+To check the sign, along F and f the first logarithmic factor gives
+the opposite signed carrier residues; at their points over L the
+second ratio is a unit at a general flag. Apply curve reciprocity
+to the sum along those components and point reciprocity at the
+boundary. The f- and g-zero sets on L are disjoint, so no flag
+through both sets is needed. Shared factors within a ratio cancel;
+singular flags are summed on their branches. Use the normalizations
+and divisor multiplicities for the possibly repeated curves. In
+the chart x=1 put xi=y/x,h=z/x and
+\[
+ A_\lambda=(p+\lambda p')/f,\qquad
+ B_\lambda=(r+\lambda s)/g.
+\]
+Then F/f=1+h A_lambda+O(h^2), G/g=1+h B_lambda+O(h^2), and
+\[
+ \operatorname{Res}_L\eta =
+ (\xi/\lambda)(A_\lambda dB_\lambda-B_\lambda dA_\lambda).
+\]
+Second layers drop out of this mixed term: the wedge starts in
+normal degree one, and q has a double pole. The chart expression
+transforms as a rational differential on L. The individual mate
+variations still contain second layers. The mixed-boundary
+interpretation is provisional, pending independent sign/flag review;
+it is not needed for the exact algebraic comparison below.
+
+## 6. What the second-layer theorem already settles
+
+Let Tr mean the relative multiplication trace of xy in the graded
+finite free algebra over k[z,w]. Its degree is two. The inherited
+[six-layer trace formula](../../arguments/torus/fixed_surface_and_endpoint_algebras.md)
+and [second-layer compatibility theorem](../../arguments/torus/second_layer_source_compatibility.md)
+give exactly
+\[
+ \operatorname{Tr}_{F,G}(xy)=U_F+U_G+\mathcal B(zp+wp',zr+ws),
+\]
+where U_F,U_G are the traces of (F,g),(f,G), and the mixed pairing
+is bilinear in the first layers. On the plane the mixed difference
+above is the specialization of this pairing divided by zw.
+The second-layer response to corrections U,V is
+Res_{f,g}(U Dg-V Df) for D=x partial_x-y partial_y. It vanishes
+identically iff the binary central ideal is generated by powers
+of the distinguished x,y axes, as proved in the linked theorem.
+The simultaneous quadratic response has a different exceptional
+locus (powers of arbitrary independent linear forms). For a,b>=5
+the same theorem realizes arbitrary Theta at every regular binary
+center, through actual containing pairs satisfying the five linear
+and quadratic trace requirements and the leading spectral-Jacobian
+class. Those controls have not been shown to have entire translated
+support. Thus further study of those boundary jets alone cannot
+force UM1.
+
+Let tau(z,x,y,w)=(z,-x,-y,w), and normalize its action on each
+homogeneous equation by (-1)^degree, so the central restriction
+is fixed. It reverses first layers and preserves second layers.
+For the crossed pair (F,tau G) (normalization by a scalar does
+not alter the ideal),
+\[
+ 2\mathcal B=\operatorname{Tr}_{F,G}(xy)-
+                    \operatorname{Tr}_{F,\tau G}(xy),\qquad
+ \Theta(F,\tau G)=-\Theta(F,G).
+\]
+Both pairs are proper and center-avoiding; no assumption about
+the crossed support is implicit. If its entire cycle is translated,
+then M_1'=-M_1. Same cycle would imply M_1=0. For sole support,
+crossing introduces residual curves, since a translated curve
+contained in one equation is contained in its tau-transform and
+the set of common translated curves is unchanged. The crossed
+trace need not be a moment of a translated-only cycle otherwise.
+If both cycles are translated, the individual contributions
+satisfy U_F+U_G=0, but this does not force the mixed term zero.
+
+## 7. Independent parity pencils and the fixed carrier
+
+This is the final new direction in the branch. The established
+[diagonal parity homotopy](../../arguments/torus/sign_source_controls.md#3-a-parity-homotopy-preserving-the-central-binary-ci)
+uses a single parameter. Instead write F=F_++F_-, G=G_++G_- for
+the normalized parity decomposition and put
+\[
+ F_s=F_++sF_-,\quad G_t=G_++tG_-,\quad Z_{s,t}=V(F_s,G_t).
+\]
+All finite s,t yield proper CIs, flat over the parameter plane
+by the fixed binary center and homogeneous basis lifting.
+The four sign corners are the original, its conjugate, and
+the crossed pair and its conjugate. The actual symplectic residue
+satisfies Theta(s,t)=st Theta(1,1). The mixed trace likewise scales
+by st, while the individual terms have constant and quadratic
+dependence on their own parameter. There is no moment interpretation
+of arbitrary residual fibers without the entire-cycle hypothesis.
+
+For s,t nonzero, the possible translated quartics are exactly those
+contained in the original pair: invariance of every such curve under
+tau separates the parity restrictions. Thus if Theta(1,1) is nonzero,
+the full-support locus in G_m^2 is contained in a finite union of
+hyperbolas st=c, since there are finitely many multiplicity vectors
+of total m on the fixed list of components. In sole support only
+st=1 is possible, not necessarily sufficient. In particular the
+crossed sign corners necessarily have residual support. The
+coordinate axes have zero Theta but may acquire new translated
+components; the fixed-list argument does not apply to them.
+
+For fixed c nonzero define the degree-(a+b) carrier
+\[
+ K_c=F_+G_+-cF_-G_-.
+\]
+It is nonzero because its central restriction is fg. The entire
+hyperbola family lies on K_c, where the rational map to the
+parameter line is rho=-F_+/F_-=-cG_-/G_+ on the open where these
+ratios make sense. This is a map componentwise, possibly constant
+or undefined on some components; do not silently assume a morphism
+or a reduced integral carrier. The equation identity
+K_c=F_sG_+-sF_-G_{c/s} holds everywhere. When F_+,F_- are coprime
+(which follows for integral F with both parts nonzero), the
+intersection with F_s is proper: F_s shares no factor with F_-
+or G_{c/s}. Cartier-divisor additivity on V(F_s) gives
+\[
+ [V(K_c,F_s)]=[V(F_+,F_-)]+[Z_{s,c/s}].
+\]
+This holds with cycle multiplicities, even if K_c or F_s is not
+reduced. The common cycle is the complete intersection of the
+two parity parts, not a claim about scheme-theoretic disjointness.
+The same construction can be made with G if its parity parts
+are coprime. No coprimality is assumed for the earlier hyperbola
+necessary condition.
+
+## 8. Divisorial branches and a precise remaining problem
+
+Normalize each reduced irreducible component of K_c and retain
+its surface multiplicity. Along a prime divisor E mapping onto
+a marked quartic, use the DVR valuations of the two sections
+in a common local frame. If their orders differ, the order of
+F_++sF_- is the minimum for all nonzero s. If their orders agree,
+the order can jump at one value s only, namely the residue of
+-F_+/F_- if this residue is a nonzero constant in k. This is
+just the valuation cancellation rule; it also works with a
+vanishing section identically on a carrier component by treating
+its order as infinite. Properness excludes both identically zero
+on a carrier component when the coprimality hypothesis holds.
+Push forward these Cartier divisors under the finite
+normalizations with residue-field degrees and carrier weights;
+subtract the fixed cycle in section 7 to recover the actual
+generic intersection multiplicities.
+
+For a hypothetical sole-support pair, if the generic multiplicity
+on C along st=1 is k<m, then both s=1 and s=-1 have excess m-k.
+These excesses require distinct divisorial branches over C on
+the normalization of K_1, assigned to the two different parameter
+values. By tau the fibers at the sign corners are conjugate.
+There is no established generic-drop theorem. A sufficient
+condition is that rho be nonconstant on a carrier component on
+which the ratios define it: the generic parameter fiber then has
+a curve outside the finite fixed base curves, and a nonconstant
+rho cannot be generically constant with a prescribed scalar
+on any of the finitely many marked curves. The resulting moving
+curve is residual. But one must prove such a component exists;
+K_c may factor, and fixed components or maps constant on
+components must not be ignored.
+
+Next bounded question: describe the normalization/conductor and
+fiber distribution for this *specific* determinantal carrier
+K_1 from the same actual equations, or prove generic movement
+under a meaningful hypothesis. Determine whether the two
+conjugate fibers can recover their full multiplicities through
+distinct branches compatibly with the original two equations.
+Use existing [fixed carrier descent and Cartier models](../../arguments/carriers/fixed_carrier_descent_and_cartier_models.md)
+and [fixed-surface multiplicity comparisons](../../arguments/torus/fixed_surface_restriction_lifts.md)
+before any new carrier classification. Do not infer impossibility
+from a conductor or branch-count observation alone. The
+relative Picard-zero chart in the companion audit remains
+an independent positive invariant-family result.
+
+## 9. Preservation, corrections, and scope
+
+This note covers the branch progression: two-surface local
+extension; ordinary and framed Cech classes and their shift;
+multiplication lattices and doubled fibers; Koszul pole reduction;
+carrier reciprocity and mixed Parshin residues; exact source-layer
+limitations; crossed intersection; independent parity parameters
+and fixed-carrier normalization. It supplements the earlier
+partial recovery in the companion note. No new unrestricted
+moment vanishing or STCI exclusion was obtained. In particular
+ordinary Picard triviality, compatible framed lifts, opposite
+logarithmic residues, or a low-order jet calculation are not
+the missing global constraint. The spectral cusp and longitudinal
+frame are not the same group scheme. The fixed-carrier conclusion
+uses explicit coprimality and the branch-excess conclusion is
+conditional on a generic multiplicity drop. The mixed residue
+and generalized-fraction conventions still need independent
+review. No repo-local checks or independent six-perspective
+review were performed in this chat. Keep draft status and do
+not promote these notes to established result owners yet.
