@@ -22,6 +22,14 @@ The common spectral scaling preserves balance, and its interior quotient is the 
 
 The spectral Losev–Manin space \(\mathrm{LM}_m=(\mathbf P^1)^m//_{\rm Ch}\mathbf G_m\) treats \(0,\infty\) as heavy and the \(m\) moving points as light; light points may coincide. The forgetful \(\mathrm{LM}_{m+1}\to\mathrm{LM}_m\) is the universal chain (Di Rocco–Schaffler, [Families of pointed toric varieties and degenerations](https://arxiv.org/abs/2110.04842), §4). Its toric fan is the braid fan in \(\mathbb R^m/\mathbb R\mathbf1\). Distinguish this spectral LM from the longitudinal LM already constructed in the marked boundary account; the actual endpoints of the orbit domains come from the longitudinal family, not from \(q=0,\infty\). The spectral pencil has its own distinguished limiting divisors.
 
+On the stable rational-curve compactification with all labels distinct
+as sections, the [moving-probe log calculation](marked_arrangement_forgetful_geometry.md#a-moving-cross-ratio-gives-the-balance-section-on-stable-curves)
+identifies the closure of spectral balance with a smooth divisor of
+the cotangent line at infinity. Its boundary value is the weighted
+balance of the positions retracted to the infinity component. This
+uses the stable tree geometry, in addition to the cyclic-product and
+Losev–Manin comparisons above.
+
 ## 3. Exact reconstruction and a higher-dimensional universal family
 
 Let \(T_3\) be the projective dense torus of \(\mathbf P^3\) and \(\pi:T_3\to T\) the quotient. Over an algebraically closed nonarchimedean valued field \(K\) (or after valued extension), an arrangement of interior orbits associated to a marked zero-cycle \(\sum n_i[s_i]\) has tropical cycle on the dense torus

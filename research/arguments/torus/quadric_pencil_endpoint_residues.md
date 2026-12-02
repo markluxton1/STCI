@@ -292,6 +292,57 @@ and the zero section already suffices. This reconstructs the earlier
 centered-differential statement and computes the collective restriction
 kernel, without a symmetry or residual-cohomology assumption.
 
+### The cuts with one-sided extension are the zeros of a log differential
+
+On the spectral line with probe variable \(t\), use the pullbacks of
+\(d\log(1-\lambda)\) under the four-point maps \(\lambda_i=q_i t\). Their
+weighted sum is
+\[
+ \omega_{\rm sp}=d\log h(t)
+  =\sum_i n_i\,d\log(1-q_i t)=-\Phi(t)\,dt.
+\]
+Thus the full one-endpoint response times \(dt\) is
+\(-2\omega_{\rm sp}\). The [cotangent evaluation on stable spectral curves](marked_arrangement_forgetful_geometry.md#a-moving-cross-ratio-gives-the-balance-section-on-stable-curves)
+identifies balance with the zero of this differential at the marked
+spectral infinity \(t=0\). There is also a corresponding statement on
+the full embedded cut at each finite unused value of \(t\).
+
+In the [normalization calculation for \(M_{03}\)](normal_motion_endpoint_restriction.md#the-actual-jacobian-class-is-already-an-endpoint-socle-class),
+replace \(B\) by \(B-tA\), with \(1-tq_i\ne0\) for all \(i\). The same
+normalized adjunction sections \(n_i(x\,dy-y\,dx)\) divided by \(B-tA\)
+have simple poles with opposite residues
+\(\pm 2n_iq_i/(1-tq_i)\) at the physical endpoints. A function
+vanishing at a physical endpoint cancels every pole there, giving
+regularity on the normalization and hence on the actual curve by the
+inclusion in its dualizing sheaf. Therefore \(M_{03}\) restricted to
+either full Artin cut lies in its socle for every unused value. With
+the local plane order for its intrinsic Jacobian \(J_{\epsilon,t}\),
+the residue normalization gives
+\[
+ M_{03}|_{Z_{t,\epsilon}}
+   =\frac{2\Phi(t)}{ab} J_{\epsilon,t},\qquad
+ M_{03}\in(F,G,B-tA)\ \Longleftrightarrow\ \Phi(t)=0 .
+\]
+The opposite orientation changes the signs of both residues in the
+normalization ratio. For the ideal equality use saturation of the
+proper three-equation CI. Thus at a zero of the log differential the
+prescribed one-sided class already vanishes on its full cut. Away from
+these zeros, (9) prevents the one-sided lift.
+
+Combine weights at equal marks and let \(r\) be the number of distinct
+nonzero finite marks. The numerator of \(\Phi(t)\) after putting the
+distinct factors \(1-q_i t\) in the common denominator has degree
+\(r-1\), with leading coefficient \((-1)^{r-1}m\prod_i q_i\), and is
+nonzero at every marked pole. Equivalently, \(h(t)\) defines a rational
+map with a fully ramified pole and its marked zero fiber, leaving
+\(r-1\) critical points, counted with multiplicity, off those fibers.
+These points are exactly the unused pencil parameters admitting the
+one-sided extension. The count locates a finite set of possible cuts.
+It gives no reason that the distinguished member \(B=0\) belongs to it.
+Independent review checked the normalization inclusion, both endpoint
+socle coefficients, the saturated ideal comparison and the root count,
+including the reducible member at \(t=0\).
+
 ### Outcome and next mathematical issue
 
 The calculation tests an actual-source mechanism, including the

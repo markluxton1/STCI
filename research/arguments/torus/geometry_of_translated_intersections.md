@@ -223,6 +223,19 @@ forcing its disappearance.
 [The separator on the endpoint cuts](critical_degree_quadric_gluing.md),
 [the logarithmic comparison](plane_pencil_equation_bundles.md#7-why-the-longitudinal-logarithmic-form-is-the-same-scalar)
 
+The same pencil also describes which moving cuts admit the separator.
+Add a probe on the spectral line and keep the four marks consisting
+of the probe, zero, infinity and one spectral mark at a time. Their
+log forms sum with the Chow weights. This differential has a zero
+precisely at the unused pencil parameters where the actual Jacobian
+class on the full endpoint cut vanishes. On stable marked spectral
+trees, evaluation at infinity gives a section of its cotangent line
+and a stratum-transverse balance divisor. The universal log geometry
+describes the zero condition. Selection of the distinguished cut
+requires a relation from the actual source.
+[Moving four-point maps and the cotangent line](marked_arrangement_forgetful_geometry.md#a-moving-cross-ratio-gives-the-balance-section-on-stable-curves),
+[zero locus on the moving embedded cuts](quadric_pencil_endpoint_residues.md#the-cuts-with-one-sided-extension-are-the-zeros-of-a-log-differential)
+
 Here are the two geometric reasons this can work even when no
 fixed carrier equation is given.
 

@@ -30,6 +30,95 @@ On the ordered distinct-spectrum locus with positive weights \(n_i\) in characte
 
 Its compactified graph can have positive-dimensional fibers: with four equal weights, take the labels \(at,bt,1+ct,-1+dt\), where \(a\ne b\). The limit after forgetting the origin has a two-label bubble with coordinate \(q/t\), marks \(a,b,\infty\) and fixed main component. The centroid in that bubble has coordinate \((a+b+c+d)/4\); varying \(c+d\) gives a dense open of the bubble as the limiting origin, and properness gives the remaining points with stable bubbling. Translating by the centroid gives the centered family. This proves a fiber of dimension at least one in the closure of the centered spectral graph over that stabilized curve. The [review](https://github.com/markluxton1/STCI/pull/181#pullrequestreview-6106474509) connects this to the forgetful precedent above; the comparison with the full paired Chow locus and actual CI moduli remains to be made.
 
+### A moving cross-ratio gives the balance section on stable curves
+
+Fix positive weights \(n_i\) on \(r\) labels and two more labels \(O,\infty\).
+Over \(\overline M_{0,r+2}\), use the universal curve with a moving probe
+\(P\). Forget all labels but \(O,\infty,i,P\) to obtain a map to
+\(\overline M_{0,4}=\mathbf P^1\). Choose its cross-ratio coordinate so
+that on a smooth spectral line with \(O=0\) the coordinate is
+\(\lambda_i(P)=q_i/q(P)\). This is a map of the moving probe and differs
+from the fixed-label cross-ratio \(q_j/q_i\) of the two projectivities,
+which is constant when the longitudinal point moves. The standard
+[stabilization morphisms and their universal curve](https://arxiv.org/abs/1103.4661)
+make the probe construction regular on stable curves.
+
+Pull back the logarithmic differential \(d\log(1-\lambda_i)\) in the
+fiber direction. At the infinity section its argument has value one,
+so the differential is regular there even over nodal fibers. Define
+\[
+ \mu_i=-\left.d_{\rm rel}\log(1-\lambda_i)\right|_{P=\infty},
+ \qquad \mu=\sum_i n_i\mu_i\in H^0(\overline M_{0,r+2},L_\infty),
+\]
+where the fiber of \(L_\infty\) is the cotangent line at the smooth
+marked point \(\infty\). On a smooth curve, for \(t=1/q(P)\), these are
+\(\mu_i=q_i\,dt|_\infty\) and \(\mu=M_1\,dt|_\infty\). The factor \(dt\)
+records the change of scale of the moment. The weighted logarithmic
+differential on the smooth line is the logarithmic derivative of
+\(\prod_i(1-q_i t)^{n_i}\). Its residues at \(q_i,O,\infty\) are
+\(n_i,-\sum_i n_i,0\), with \(-\sum_i n_i\) at \(O\) counted once.
+Balance is its zero at the ordinary point \(\infty\).
+
+On a stable tree, retract every label to the component carrying \(\infty\),
+meaning its own point there or the attaching node in its direction.
+Use any affine coordinate \(Q\) there with the retract of \(O\) at zero
+and the marked infinity at infinity. If label \(i\) retracts to the
+same point as \(O\), stabilization to the three labels \(O,\infty,i\)
+contracts the infinity component and the derivative \(\mu_i\) is zero.
+Otherwise the three labels stabilize on that component. The restriction
+of the probe map to it is then \(Q(i)/Q(P)\). In both cases
+\[
+ \mu_i=Q(i)\,d(1/Q)|_\infty,
+\]
+where \(Q(i)\) means the retracted coordinate. Thus the boundary value
+adds the weights in each group attached at a common point and ignores
+groups attached at zero. These are cotangent values at the section.
+Taking ordinary differentials of the probe map on a contracted tail
+away from the section is a separate operation.
+
+There is also a global differential interpretation. On a genus-zero
+tree, a logarithmic dualizing differential is determined by its
+residues at the marked points, subject to their sum being zero. On a
+component a node has residue equal to the sum of the charges on the
+attached subtree, so the two sides of the node have opposite residues.
+Existence and uniqueness follow component by component on \(\mathbf P^1\).
+Relatively, the residue sequence for the marked sections identifies
+the pushforward of the twisted dualizing sheaf with the kernel of the
+sum map on the marked residue lines: \(\pi_*\omega_\pi=0\) and the
+connecting map to \(R^1\pi_*\omega_\pi\simeq O\) is the sum by duality.
+Prescribing the same charges \((n_i,-m,0)\) therefore extends the
+weighted logarithmic differential over stable trees. Its negative
+value at infinity is \(\mu\), by the formula on the smooth open or the
+grouped residues on the infinity component.
+
+Stability ensures at least one nonzero group on the infinity component,
+so the \(\mu_i\) have no common zero. They give the projective map
+\([\mu_1:\cdots:\mu_r]\), whose coordinates on the smooth open are
+\([q_1:\cdots:q_r]\). It is proper and birational onto
+\(\mathbf P^{r-1}\). The line bundle is the pullback of \(O(1)\) and
+the target is normal, so the pushforward of the structure sheaf is
+the structure sheaf. The \(\mu_i\) therefore span the full linear
+system. In these coordinates this is the
+[cotangent-line map of Kapranov](https://arxiv.org/abs/alg-geom/9210002)
+at \(\infty\). Balance is the pullback of the weighted hyperplane
+\(\sum_i n_iX_i=0\).
+
+In characteristic zero, every zero on a stable stratum requires at
+least two different nonzero groups on the infinity component, since
+each group has positive total weight. Fix the scale using one group
+and vary the location of another within the same stratum. The derivative
+of the balance equation in that direction is the latter group's total
+weight, which is nonzero. Thus the zero divisor is smooth and transverse
+to every boundary stratum it meets, and it is the closure of the smooth
+balanced locus. This describes the stable **spectral** configuration.
+For instance, motion of labels along branches retracted to one point is
+invisible to this value even though it can change the source. Repeated
+marks on a smooth spectral line can be grouped by adding their weights;
+the compactification here uses a fixed number of labeled sections. No
+identification with the compactified actual CI incidence is used.
+Independent reconstruction checked stabilization at \(\infty\), the
+retraction formula and transversality on the stable strata.
+
 ## 1. General configuration incidence
 
 Let T=(G_m)^2 denote the transverse quotient torus with coordinates (u,v), and C_(u,v)=[s^4:s^3t:u st^3:v t^4]. For ordered distinct points Z in Conf_m(T), let A_Z be their reduced union, m=ab/4. Set S_d=H^0(P^3,O(d)), with weight spaces S_(d,w) for intrinsic coordinate weights (0,1,3,4). Each weight space restricts to a Laurent monomial system on T after removal of the common orbit-coordinate power. Evaluation on Z gives a matrix E_(d,w) and
