@@ -238,7 +238,7 @@ requires a relation from the actual source.
 
 There is a way to bring the weighted spectral points to a physical
 endpoint before applying these maps. The actual finite longitudinal
-slice has (xy=qzw) on its reduced sheets. Adjoining the ratio to the
+slice has \(xy=qzw\) on its reduced sheets. Adjoining the ratio to the
 finite endpoint algebra before specializing the longitudinal parameter
 keeps its multiplication operator and the weighted spectral cycle. For
 the full intrinsic torus family, saturation at the longitudinal
@@ -254,6 +254,20 @@ of the marked slopes. A transfer that uses the actual pair must account
 for the torsion at the physical ends.
 [Spectral division and the full endpoint limit](relative_tropical_spectral_limits.md#moving-a-finite-slice-to-a-physical-endpoint-with-its-slopes-marked),
 [the two heavy marks and the difference arrangement](fixed_endpoint_tropical_forgetful_fibers.md#balance-on-the-chain-with-two-heavy-endpoints)
+
+The separated blowups supply one diagram for functions, differentials
+and the tangent comparison. The first-order marked longitudinal family
+gives the trace variation, and its finite slope specialization retains
+the full weighted characteristic polynomial. In the contraction back
+to \(\mathbf P^3\), the finite conductor subalgebra specifies which
+boundary values glue. An action on the separated model has to preserve
+that subalgebra in order to descend. The slope operator acts on the
+ambient conductor quotient even when it fails to preserve the marked
+subalgebra. In characteristic seven the known quartic example keeps
+a size-seven transverse block while its trace vanishes in the field.
+[The marked tangent and characteristic polynomial](relative_tropical_spectral_limits.md#the-tangent-vector-and-the-characteristic-equation),
+[the conductor subalgebra](tropical_thickenings_and_endpoint_duality.md#functions-marked-actions-and-tangent-data-in-the-gluing-diagram),
+[the characteristic-seven quartic](../arithmetic/positive_characteristic_constructions.md#characteristic-seven-in-the-normalized-carrier-and-slope-algebra)
 
 Here are the two geometric reasons this can work even when no
 fixed carrier equation is given.

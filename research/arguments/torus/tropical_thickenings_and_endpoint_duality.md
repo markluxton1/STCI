@@ -298,6 +298,43 @@ Taking degrees in (8) gives only twice (4):
 The duality supplies the whole boundary algebra and compatible subalgebra,
 but not an independent numerical contradiction.
 
+### Functions, marked actions and tangent data in the gluing diagram
+
+The [ordinary blowup dictionary](separated_longitudinal_cusp_cut.md#an-ordinary-blowup-model-of-the-separated-scheme)
+constructs \(B\) from the actual equations and retains the generic
+Artinian blocks. Ordinary normalization keeps the disjoint reduced
+branches. The quotient diagram in (9) recovers exactly the functions
+downstairs as the inverse image of \(E\) in \(B\). For global sections the
+same test is applied in both endpoint frames, with the polarization
+transition on their overlap. The
+[two-end graded matching map](transverse_chow_quadric_graph_gluing.md#global-section-gluing-from-the-hilbert-polynomial-to-the-actual-graded-maps)
+retains those two tests. The lengths of the discrepancy quotients give
+their dimensions, while the maps determine the permitted sections.
+
+An automorphism of \(B\) preserving \(\mathfrak c\) restricts to an
+automorphism of \(A\) precisely when its action on \(D\) preserves the
+marked subalgebra \(E\). Conversely, an automorphism of \(B\) preserving
+\(A\) also preserves the conductor by its definition. For an upstairs
+derivation \(\partial\), preserving \(A\) likewise forces preservation
+of the conductor. For \(c\in\mathfrak c\) and \(b\in B\), both
+\(\partial(cb)\) and \(c\partial(b)\) lie in \(A\), so \(\partial(c)b\)
+lies in \(A\) for every \(b\). For a derivation preserving \(\mathfrak c\),
+the finite-quotient condition is again preservation of \(E\). This is a
+criterion for restriction of a given upstairs action or vector field.
+It assumes no lifting theorem for downstairs actions.
+
+Multiplication by the regular slope \(q\in B\) always acts on \(D\),
+since \(\mathfrak c\) is an ideal of \(B\). It acts on \(B/A\) only if it
+preserves \(A\), equivalently if it preserves \(E\). Distinct slopes
+already fail the equal-value test on the reduced branches at a glued
+endpoint. Thus the operator and the subalgebra are natural data to keep
+together. Dualizing forms test that same subalgebra using the pairing of
+(9), with the simple-pole test below. The
+[marked first-order family](relative_tropical_spectral_limits.md#the-tangent-vector-and-the-characteristic-equation)
+and the [attachment of a used quadric](quadric_higher_order_attachment.md#the-all-order-attachment-relation)
+give additional maps from the same source. Generic spectral lengths alone
+identify neither of them with a conductor quotient.
+
 ### The simple-pole part of the conductor gluing
 
 For the actual finite separated modification of generic length \(m>1\), including several distinct weighted supports, isolate the first layer of (9). In rank one the normalization is already an isomorphism on these charts and the fractional simple-pole module need not lie in \(B\). At either endpoint write \(R=k[[r]]\), \(A=R[r^3u,r^4v]\subset B\), with the corresponding opposite parameter and units at infinity. The maximal ideal of \(A\) satisfies \(\mathfrak m_A B=rB\), and \(A\to B/rB\) has image \(k\cdot1\). Thus when \(m>1\) the conductor \(\mathfrak c\subset rB\): a conductor element with nonzero image in \(B/rB\) has a nonzero scalar image there and is a unit of \(B\), forcing \(A=B\), inconsistent with the image dimension.

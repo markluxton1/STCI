@@ -155,6 +155,25 @@ This improves the second degree of the general Frobenius construction for
 this explicit curve from \(4p\) to \(p\).  It is a positive-characteristic
 result and supplies no specialization argument in characteristic zero.
 
+### Characteristic seven in the normalized carrier and slope algebra
+
+In characteristic seven the pair in this orientation is
+\(y^4-zw^3,\ x^7-z^5yw\), written in \([z:x:y:w]\). On \(z=1\) the carrier
+ring is \(k[x,t^3,t^4]\), with \(y=t^3,w=t^4\) on the normalization.
+The mate there is \(x^7-t^7=(x-t)^7\). The parameter \(t\) is missing
+from the carrier ring while \(t^7=t^3t^4\) is present. Frobenius removes
+all the mixed terms that could use its missing powers.
+
+Off the endpoint, \(q=xy/(zw)=x/t\). The transverse algebra over the
+normalized branch has basis \(1,q-1,\ldots,(q-1)^6\), since its relation
+is \((q-1)^7=0\). Multiplication by \(q-1\) has one Jordan block of size
+seven. The degree-one longitudinal characteristic polynomial of
+multiplication by \(q\) is \((T-1)^7\), while its first trace is zero in
+the field. This records the length that the trace loses. In characteristic
+zero the same normalized binomial instead gives seven distinct spectral
+marks. Compare the [separated-algebra characteristic comparison](../torus/relative_tropical_spectral_limits.md#the-tangent-vector-and-the-characteristic-equation)
+and the [constant transverse family](../torus/tropical_thickenings_and_endpoint_duality.md#positive-movement-and-the-global-presentation-barrier).
+
 
 ## All mate degrees on a fixed cuspidal quartic
 

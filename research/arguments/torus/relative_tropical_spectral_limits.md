@@ -209,6 +209,44 @@ the required ratio extension on the generic fiber and on the pure
 limit. This is a length comparison. A comparison of the marked action
 still requires the actual modules and operators.
 
+### The tangent vector and the characteristic equation
+
+At \(p_0\) in the chart \(z=1\), the marked first-order family consists of
+the two rows \(F(1,x,y,s),G(1,x,y,s)\) modulo \(s^2\) and the marked
+function \(U=xy\). The rows of order zero form the ideal \(I_0\) of the
+finite endpoint cut. The classes of \(F_w,G_w\) at \(s=0\) define the
+embedded tangent map \(I_0/I_0^2\to E/(s)\), in the convention of varying
+equations. Both the embedded tangent vector and the marked element are
+part of the family.
+The variation of the matrix trace of multiplication by \(U\) on that
+vector is \(4M_1\). In particular its first-order value uses no choice of
+splitting of the special algebra. The other endpoint uses \(w=1\) and
+the first variations in \(z\). Compare the [moving-quotient tangent map](transverse_neighborhood_motion_and_conormal.md#2-the-derivative-of-the-moving-quotient-is-the-same-motion).
+
+Write \(H(T)=\prod_i(T-q_i)^{n_i}\) for the monic spectral polynomial.
+Multiplication by \(U\) on \(E\) has characteristic polynomial
+\[
+ \prod_i(T-sq_i)^{4n_i}
+   \equiv T^{ab}-4sM_1T^{ab-1}\pmod{s^2}.
+\]
+This equality follows over the fraction field from \(U=sQ\) and over
+the DVR by freeness. Rescaling the eigenvalue by \(s\), or adjoining
+\(Q\) before specialization as above, preserves the full polynomial
+\(H(T)^4\). On the [separated degree-one longitudinal model](separated_longitudinal_cusp_cut.md#the-normalization-and-the-two-weighted-cuts),
+the generic ranks are \(n_i\), and the characteristic polynomial of
+\(Q\) on either finite endpoint cut is \(H(T)\). This follows from the
+same free-algebra specialization on that longitudinal chart.
+
+The characteristic equation belongs to the distinguished multiplication
+operator. An action scaling \(s\) by \(a\) is semilinear over the
+longitudinal base. If it scales \(U\) by \(b\) on the marked truncation
+of sufficient depth, it conjugates the specialized slope operator to
+\(cQ\), where \(c=b/a\). Thus \(H(T)=c^mH(T/c)\), since the weighted
+multisets of roots agree. The characteristic polynomial of the action
+itself on the closed fiber is separate data.
+Already the first-order trace forces \((a-b)M_1=0\) under such a marked
+action modulo \(s^2\).
+
 ## Literature and scope
 
 - Losev–Manin, *New moduli spaces of pointed curves and pencils of flat connections*; [Nabijou, Toric configuration spaces: the bipermutahedron and beyond](https://doi.org/10.1007/s00209-024-03608-3), universal curve via the permutohedral forgetful map. [Ulirsch, Tropical geometry of moduli spaces of weighted stable curves](https://doi.org/10.1112/jlms/jdv032), weighted tropical skeleton and tautological maps. These supply the spectral compactification with special endpoints, not a CI realization theorem.

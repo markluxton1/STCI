@@ -585,6 +585,16 @@ pair. The fixed-carrier Cartier/Hodge criteria handle a specified
 carrier's mate problem and provide exact input where their
 hypotheses hold.
 
+The [moving-cut comparison](../../arguments/torus/quadric_pencil_endpoint_residues.md#the-cuts-with-one-sided-extension-are-the-zeros-of-a-log-differential)
+formulates the same source question on the pencil. The spectral log
+differential locates the cuts admitting the separator, and the actual
+equations must explain why the distinguished cut is among them. The
+[marked conductor diagram](../../arguments/torus/tropical_thickenings_and_endpoint_duality.md#functions-marked-actions-and-tangent-data-in-the-gluing-diagram)
+specifies what an upstairs action would have to preserve at the physical
+ends. The spectral compactifications describe the marked target and its
+boundary. The source comparison still needs the endpoint gluing and its
+operators.
+
 The [actual source differential](../../arguments/torus/actual_ci_chow_deformation_geometry.md)
 shows that two embedded sources over the same paired Chow point
 have different Chow differentials in the ambient CI space. Its

@@ -105,10 +105,12 @@ and to compatibility imposed by one pair across different slices.
   intersection correction \(1-1/m\), with \(m\) the length of the CI.
   The resulting gradient estimate has slack even for a singleton. The
   existing identities already recover the exact Cartier equality for a
-  curvilinear singleton on a normal carrier. A productive use of the common quadric
-  would need a global relation from both equations, such as a comparison
-  of their restricted residual divisors that controls the full normal
-  contact. Isolated marked germs are compatible with the quadric. In the
+  curvilinear singleton on a normal carrier. The local models on the
+  fixed quadric have the same residual equations, and any fixed normal
+  truncation can agree while the numerical correction varies. Use the
+  one-quadric locus as a test of an independently obtained global
+  source relation. The residual-divisor comparison on its own supplies
+  no reason to pursue a separate search for such a relation. In the
   entirely-thick case the normal calculation gives no comparison.
   [Feasibility of the correction estimate](../carriers/quadric_rulings_and_nodal_carriers.md#where-the-gradient-estimate-loses-its-force),
   [quartic exhaustion](../carriers/quartic_carrier_proof.md#7-exhaustion-useful-alternatives-and-what-remains-unproved),

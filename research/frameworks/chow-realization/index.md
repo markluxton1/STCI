@@ -33,6 +33,17 @@ extension of the marked section on the cusp or the endpoint planes.
 The known vanishing proofs explain why that section extends under their
 respective carrier, symmetry or linkage hypotheses.
 
+The [ordinary blowup dictionary](../../arguments/torus/separated_longitudinal_cusp_cut.md#an-ordinary-blowup-model-of-the-separated-scheme)
+and the [marked conductor gluing](../../arguments/torus/tropical_thickenings_and_endpoint_duality.md#functions-marked-actions-and-tangent-data-in-the-gluing-diagram)
+retain the actual separated algebra and its contraction at both ends.
+The [first-order characteristic comparison](../../arguments/torus/relative_tropical_spectral_limits.md#the-tangent-vector-and-the-characteristic-equation)
+identifies the weighted spectral data on this modification. For the
+boundary of the spectral configurations themselves, the
+[two-heavy-mark and difference models](../../arguments/torus/fixed_endpoint_tropical_forgetful_fibers.md#balance-on-the-chain-with-two-heavy-endpoints)
+compactify different amounts of marked data and give a paired forgetful
+map on the distinct-character open. Extending actual source data and
+their gluing to such a boundary remains a separate realization question.
+
 ### Actual invariant limits and Hilbert boundaries
 
 The [research queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)

@@ -139,6 +139,13 @@ divisor can meet the curve transversely at the same point. This uses the
 model locally. The choice of \(z\) as the quadric coordinate is possible
 where the smooth mate and quadric have independent normals.
 
+The restrictions of the two equations to the fixed quadric in this
+model are \(x\) and \(tx\), irrespective of \(m\). After removing the
+common factor they are \(1,t\). For any fixed \(N\), the equations agree
+modulo \(z^N\) for all \(m\ge N\), while their numerical correction varies
+with \(m\). This local comparison exhibits the normal information lost
+by the residual equations and by any fixed depth of normal restriction.
+
 The normal derivative costs one zero there. The curve meets the end of
 the \(A_{m-1}\) exceptional chain once. The coefficients making its
 numerical pullback orthogonal to the chain are \((m-i)/m\) on the
