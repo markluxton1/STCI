@@ -542,27 +542,14 @@ The sole current research objective is the universal first-moment conjecture, \(
 
 **Logical target.** In the [proof-boundary notation](../../arguments/torus/universal_first_moment_proof_boundary.md#target-and-proved-coverage), prove \(R_{a,b}\subseteq V(M_1)\) for every degree pair; no converse or equality is sought. For the fixed \(C\), a hypothetical sole-supported CI has cycle \(m[C]\) and \(M_1=m\ne0\), giving the intended contradiction. A balanced cycle without a CI realization, further necessary equations on the image, or failure of a proposed smoothing does not refute UM1. Complete image descriptions, sufficient realization criteria and universal smoothing are auxiliary questions, not missing parts of this proof obligation. Bound any such exploration by the understanding it could supply.
 
-The [reassessment of proof routes](../../arguments/torus/problem_framing_and_proof_routes.md)
-distinguishes the original question from the balance law. Excluding one
-spectral mark would already suffice for STCI. The new ruling proof makes
-this an all-degree comparison for smooth or nodal actual carriers. The
-[feasibility check](../../arguments/carriers/quadric_rulings_and_nodal_carriers.md#where-the-gradient-estimate-loses-its-force)
-shows why widening those classes is not the next investigation. Moving
-zeros of an actual generator can already make the gradient bound too
-weak at unrestricted degree. Use the one-mark stratum to test global
-relations supplied by both equations. For the full translated locus, the
-target remains an actual section comparison across slices.
-
-The [crossed-branch calculation](../../arguments/torus/crossed_endpoint_residue_geometry.md#locate-the-crossed-residual-contribution)
-separates the marked endpoint from the rest of its plane. It also
-separates simple moving roots, which can be residue-silent, from
-the simultaneous singularities of the actual pair. A bounded
-one-mark probe may test whether a comparison of the common
-singular locus retains the marked residue. Counting moving
-roots, imposing symmetry on the special endpoint algebra alone,
-or averaging the presentation-dependent
-[inversion trace](../../arguments/torus/inversion_twisted_crosses.md#higher-degrees-and-an-exact-generator-change-test)
-would not provide that comparison.
+**Parked: the one-quadric locus.** Its moment is already determined
+(\(M_1=mq\ne0\) for a nonzero common mark). The unknown is whether an
+actual CI lands there. The [smooth/nodal ruling exclusion](../../arguments/carriers/quadric_rulings_and_nodal_carriers.md)
+and [crossed-branch controls](../../arguments/torus/crossed_endpoint_residue_geometry.md)
+remain available at their proved scope, but neither a wider carrier
+case list nor a separate common-singularity probe is an active task.
+Computing the same moment or testing transfer of an unspecified
+section would not constrain the actual image.
 
 ### The current Chow question
 
@@ -596,7 +583,7 @@ pair. The fixed-carrier Cartier/Hodge criteria handle a specified
 carrier's mate problem and provide exact input where their
 hypotheses hold.
 
-The [integrated transfer comparison](../../arguments/torus/actual_pair_to_chow_transfers.md) now has an exact first-link step. [Every split can be linked inside a given CI](../../arguments/torus/spectral_subcycle_linkage.md#deletion-inside-a-specified-actual-complete-intersection), and the strict graph preserves both colons. A linked dualizing section survives exactly in the conductor submodule, so matching colons or their lengths is insufficient. A [family of actual fixed-carrier sources](../../arguments/torus/spectral_subcycle_linkage.md#the-discrepancy-can-occur-over-a-family-of-actual-proper-pairs) has compatible original linkage but a punctual error on its flat canonical factor images, even with Cartier total image. The next bounded test is whether the marked section lies in the actual conductor at the relevant cuts, or can be identified via a second proper link as in the common-divisor control. Use the one-mark locus, where no nonempty subcycle has zero moment. Do not assume the spectral target is Cartier or try to induct by deleting a balanced part.
+The [integrated transfer comparison](../../arguments/torus/actual_pair_to_chow_transfers.md) now has an exact first-link step. [Every split can be linked inside a given CI](../../arguments/torus/spectral_subcycle_linkage.md#deletion-inside-a-specified-actual-complete-intersection), and the strict graph preserves both colons. A linked dualizing section survives exactly in the conductor submodule, so matching colons or their lengths is insufficient. A [family of actual fixed-carrier sources](../../arguments/torus/spectral_subcycle_linkage.md#the-discrepancy-can-occur-over-a-family-of-actual-proper-pairs) has compatible original linkage but a punctual error on its flat canonical factor images, even with Cartier total image. These are transfer criteria for a section supplied by an independent argument, not a new source constraint; no conductor calculation or second-link construction is queued on that basis alone.
 
 The [moving-cut comparison](../../arguments/torus/quadric_pencil_endpoint_residues.md#the-cuts-with-one-sided-extension-are-the-zeros-of-a-log-differential)
 formulates the same source question on the pencil. The spectral log

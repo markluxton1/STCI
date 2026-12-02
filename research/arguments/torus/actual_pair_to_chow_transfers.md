@@ -71,10 +71,9 @@ of proper actual CIs whose original linked pieces specialize purely](spectral_su
 the error is the embedded cusp point of the relative *image* of each
 factor. Recomputing pure representatives hides that discrepancy.
 
-The next test is marked conductor membership or a second proper link
-comparing the two plane cuts. An abstract colon comparison is already
-available and cannot by itself force the moment. The one-mark stratum
-is sharp: a hypothetical source there would have nonzero residue and
-no nonempty balanced subcycle. There
-is no need to classify all embedded lifts, prove that balanced cycles
-are realizable, or enlarge the carrier case list to run that test.
+The conductor criterion tells whether a specified section transfers;
+it does not produce a new section from the equations. Keep it as a
+resource if a relation on actual sources calls for that transfer. The
+[active direction](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+remains the actual CI-to-Chow image on the full translated locus.
+The one-quadric locus is parked.

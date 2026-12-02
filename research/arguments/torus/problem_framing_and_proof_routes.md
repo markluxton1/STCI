@@ -103,7 +103,7 @@ should carry the marked section or pairing, not just a numerical index.
   nonzero-moment example must extend with the original coordinates
   generating the algebra and a binary CI at the origin.
   [The central extension requirement](geometry_of_translated_intersections.md#1-projection-separates-the-curves-before-it-asks-them-to-meet)
-- **Use the one-quadric exclusion to test a source argument.** The nodal
+- **Retain the one-quadric exclusion as a reference.** The nodal
   theorem has uniform degree coverage within its carrier class. The
   proposed extension by enlarging the class has the same feasibility
   problem as the old carrier program. In degree four, normal quartics and
@@ -119,10 +119,9 @@ should carry the marked section or pairing, not just a numerical index.
   truncation can agree while the numerical correction varies. The
   [sign cross](crossed_endpoint_residue_geometry.md#moving-a-type-roots-can-be-residue-silent)
   can acquire a branch with zero endpoint residue at such a root, so
-  it does not give a pointwise replacement for the ruling correction. Use the
-  one-quadric locus as a test of an independently obtained global
-  source relation. The residual-divisor comparison on its own supplies
-  no reason to pursue a separate search for such a relation. In the
+  it does not give a pointwise replacement for the ruling correction. This locus is parked: its moment is already known,
+  and the residual-divisor comparison on its own gives no new
+  condition on an actual source. In the
   entirely-thick case the normal calculation gives no comparison.
   [Feasibility of the correction estimate](../carriers/quadric_rulings_and_nodal_carriers.md#where-the-gradient-estimate-loses-its-force),
   [quartic exhaustion](../carriers/quartic_carrier_proof.md#7-exhaustion-useful-alternatives-and-what-remains-unproved),
@@ -146,8 +145,7 @@ should carry the marked section or pairing, not just a numerical index.
   [projective boundary criterion](../equations/global_equations_and_constructions.md#p-007-an-exact-affine-to-projective-boundary-criterion),
   [complement pencil](../equations/global_equations_and_constructions.md#2-the-exact-complement-equivalence-and-its-topological-scope)
 
-Keep the one-mark stratum as a test for global constraints on actual
-pairs. It gives an intermediate exclusion target and a way to check
-what a proposed argument uses. A systematic widening of carrier classes
-has no present degree-uniform mechanism. A source-to-section construction
-on the full translated locus would address the balance claim directly.
+Keep the existing one-quadric statements at their proved scope.
+The active question concerns the actual CI-to-Chow image on the full
+translated locus. A transfer criterion becomes useful if an independent
+relation from the two equations gives a section to transfer.
