@@ -216,4 +216,6 @@ the same test with \(dx,dz\). These tests distinguish endpoint contact
 from genuine off-endpoint intersections. They do not rule out the
 latter or address all singular carriers.
 
-Continue with the [inversion square and its nonzero crossed control](inversion-twisted-cross.md).
+Continue with the [inversion square and its nonzero crossed control](inversion-twisted-cross.md)
+or the [moving A-type root comparison](moving-a-type-roots.md), where a
+large ruling correction and zero crossed branch residue coexist.
