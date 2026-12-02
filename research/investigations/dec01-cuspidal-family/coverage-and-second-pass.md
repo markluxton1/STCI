@@ -248,6 +248,11 @@ reflection, and the branch-level residual budget. The companion
 [inversion-twisted comparison](../dec02-involution-crosses/inversion-twisted-cross.md)
 exhibits a translated \((8,12)\) source whose crossed residual cycles
 vary with the inversion parameter while the translated part stays fixed.
+It extends the example to all types \((4r,4s)\), \(2\le r<s\), and
+characterizes the effects of generator shears. The
+[moving A-type root comparison](../dec02-involution-crosses/moving-a-type-roots.md)
+shows why one cannot identify the ruling correction with a contribution
+at the corresponding crossed endpoint.
 
 ## 7. Review and preservation boundary
 
