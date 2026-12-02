@@ -239,6 +239,16 @@ have to account for the special fiber multiplicities.
   possible routes; no reason has been established to discard
   either or rank them definitively.
 
+## December 2 continuation
+
+The [fixed Chow and sign-cross comparison](../dec02-involution-crosses/fixed-chow-and-sign-cross.md)
+records the distinction between fixing the support and fixing the cycle,
+actual translated splittings, the product-norm square, framed endpoint
+reflection, and the branch-level residual budget. The companion
+[inversion-twisted comparison](../dec02-involution-crosses/inversion-twisted-cross.md)
+exhibits a translated \((8,12)\) source whose crossed residual cycles
+vary with the inversion parameter while the translated part stays fixed.
+
 ## 7. Review and preservation boundary
 
 The [relative mate chart](relative-conductor-realization-audit.md#4-actual-quartic-carrier-why-the-relative-zero-is-the-mate-fiber)
