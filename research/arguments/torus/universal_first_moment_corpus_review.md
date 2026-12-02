@@ -793,6 +793,15 @@ case it must instead acquire residual curves. These comparisons
 use distinct source constructions and leave the general
 same-pair implication open.
 
+In the [Weierstrass line comparison](elliptic_line_and_translated_quartics.md),
+the fixed \((3,4)\) mate is recovered at the cusp of a family whose
+line divisors are all equivalent to \(3O\). The compactified intersection
+also contains \(8L\). Following the three quartics alone gives
+[embedded lengths five and three](elliptic_line_endpoint_limits.md#the-flat-limit-on-the-nodal-arc)
+on two approaches with distinct spectral roots throughout. This distinguishes
+specialization of a marked Picard relation from specialization inside the
+entire translated CI locus.
+
 The [marked residual complex](marked_residual_complex_comparison.md#central-specialization-is-not-recomputation-of-the-cycle-module)
 and the [Rao-socle pairing](marked_pairing_rao_socle.md) concern the same
 \(\operatorname{Tor}_1^{k[z,w]}(S/I_Y,k)\). The former locates that module

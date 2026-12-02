@@ -105,6 +105,8 @@ For the sharper order determined by cuts of eigen-equations, see
 For the pole at spectral infinity, the framed norm and the passage
 from nodal multiplication to cusp addition, see
 [spectral pole and addition](arguments/torus/spectral_cusp_pole_and_addition.md).
+For the same line section on smooth elliptic, nodal and cuspidal cubics and
+its lift to a family of space curves, see [the Weierstrass comparison](arguments/torus/elliptic_line_and_translated_quartics.md).
 For torsion through coalescence, including the comparison with both
 marks moving, see [framed norm torsion](arguments/torus/framed_norm_torsion_coalescence.md).
 For framed cusp vanishing with both physical endpoints fixed, see

@@ -778,7 +778,10 @@ it in \(|mO|\) on the [marked spectral cubic](../../literature/cuspidal_periods_
 The [plane-section formulation](../../literature/cuspidal_periods_relative_classes.md#open-question-on-recovering-a-spectral-plane-section)
 requires contact orders at repeated marks. The actual mate-to-line
 construction in type \((3,4)\) is a model for a source relation
-that gives this conclusion. In the [two-block tangent test](../../literature/cuspidal_periods_relative_classes.md#a-conic-and-a-secant-give-the-mixed-profile-a-tangent-test),
+that gives this conclusion. Its [elliptic and nodal line sections](../../arguments/torus/elliptic_line_and_translated_quartics.md)
+keep the Picard relation, but following the homogeneous pair retains a
+residual line. A comparison for a varying carrier must account for that
+possibility as well as the actual intersection lengths. In the [two-block tangent test](../../literature/cuspidal_periods_relative_classes.md#a-conic-and-a-secant-give-the-mixed-profile-a-tangent-test),
 the actual once-link singles out the doubled block. The source
 identity that would force the tangent incidence there is open.
 

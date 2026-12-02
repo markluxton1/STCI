@@ -99,6 +99,9 @@ For \(\lambda=0\) this is the missing-first-jet condition; more
 general paired polynomial systems use the reciprocal-scaling invariant
 resultant. This is a model of invariant endpoint incidence, not an
 elliptic deformation of arbitrary actual CIs.
+The [fixed Weierstrass line construction](../../arguments/torus/elliptic_line_and_translated_quartics.md)
+realizes the comparison on a fixed quartic surface and identifies the
+boundary cycle in its homogeneous lift.
 
 The pencil \(t=\eta/\xi\) on the smooth elliptic curve has poles at
 the origin and \(\tau=(0,0)\), a nonzero 2-torsion point.

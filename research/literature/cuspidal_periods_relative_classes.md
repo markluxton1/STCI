@@ -107,6 +107,12 @@ The remaining construction problem is to obtain a section or trivialization
 from both equations after the fixed carrier is lost. A choice that starts
 with the already centered spectral polynomial only recovers the same period.
 
+The [Weierstrass line section](../arguments/torus/elliptic_line_and_translated_quartics.md#one-line-and-one-quartic-surface)
+extends this actual example across smooth elliptic and nodal fibers. The
+line divisor stays equivalent to \(3O\), while the homogeneous lift includes
+a boundary line with coefficient eight. Only the cuspidal member of this
+marked family has its prescribed triple as an entire CI cycle.
+
 ### Open question on recovering a spectral plane section
 
 Start with an actual proper homogeneous CI \(Z=V(F,G)\) in

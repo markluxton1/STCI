@@ -439,6 +439,12 @@ The [spectral pole and addition](../../arguments/torus/spectral_cusp_pole_and_ad
 explain how the same residue is read by the cusp differential and by
 the divided difference of a nodal gluing ratio. The ordinary cusp is
 the smallest complete target the known norms permit.
+One [Weierstrass line section](../../arguments/torus/elliptic_line_and_translated_quartics.md)
+exhibits all three group laws on the same marked divisor family. Its
+plane Picard relation holds everywhere, its spectra are centered on a
+line of parameters, and its prescribed weighted triple is an entire CI
+only at the origin. Two paths there have [different embedded endpoint lengths](../../arguments/torus/elliptic_line_endpoint_limits.md#the-flat-limit-on-the-nodal-arc)
+with the same central Chow cycle.
 The [framed torsion comparison](../../arguments/torus/framed_norm_torsion_coalescence.md)
 identifies an exact two-moving-mark nodal identity arc with
 ramification of the norm at spectral infinity on the same source.
