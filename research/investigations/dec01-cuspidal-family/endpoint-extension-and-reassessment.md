@@ -191,7 +191,7 @@ Thus stationary period does not characterize entire translated
 support, and even entire support gives only constancy, not zero.
 The value of the period and its variation are distinct.
 
-## 5. Final decision: park this route
+## 5. Decision at the end of the first pass: park the speculative reference-cut route
 
 The lead asked whether looking for a distinguished reference cut
 was a good path or guesswork. The assistant explicitly acknowledged
@@ -219,12 +219,16 @@ literature supplies a genuinely new link between global embedded
 realization and conductor descent, with a specific use of the
 actual two-equation hypothesis and a plausible stronger consequence.
 This is a selection criterion, not a claim that such a theorem
-exists. Do not pursue more degree examples, Gorenstein identities,
+exists. The [second-pass audit](relative-conductor-realization-audit.md)
+found a concrete new relationship within the actual invariant carrier
+family: a relative Picard-zero description of the mate realization
+chart. It keeps the broader direction open without reviving the
+unsupported reference-cut suggestion. Do not pursue more degree examples, Gorenstein identities,
 or reference cuts merely to keep this investigation running.
 
 ## Preservation and review scope
 
-These three files preserve the mathematical substance and chronology,
+These three original files preserve the mathematical substance and chronology,
 including superseded or unproductive suggestions and explicit
 limitations. They are not a verbatim transcript. They use known
 repository proofs as owners, and do not change established theorem
