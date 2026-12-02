@@ -217,6 +217,27 @@ prescribed branches have the same \(P=0\) and distinct \(Q\). This
 distinguishes actual liftable splittings, not values of \(M_1\) on the
 fixed fiber. The exhibited moving cycle is balanced.
 
+### Embedded smoothing from reduced translated arrangements is closed
+
+Every reduced translated arrangement is fixed as an embedded scheme by
+the intrinsic sign involution \(\iota(z,x,y,w)=(z,-x,-y,w)\). The
+fixed locus is closed on each Hilbert scheme: it is the equalizer of the
+identity and the induced involution on that separated scheme. Hence a
+non-invariant CI cannot be reached by *any* flat embedded family of
+reduced translated arrangements in the fixed ambient space.
+
+This applies to (D3) for every nonzero shear parameter \(\tau\).
+Both \(P,Q\) are even and \(H\) is odd. If \(I_\tau\) were invariant,
+subtracting conjugate generators would put \(HQ\) in \(I_\tau\).
+In degree eight this would be a scalar combination of its two
+generators. Reduction modulo \(Q\) forces the coefficient of
+\(P^2+\tau HQ\) to vanish, since \(P^2\notin(Q)\); the other term
+cannot give \(HQ\) since \(H\) is not a multiple of \(Q\).
+This rules out all fully reduced translated splittings through this
+embedded source, not just the prescribed partially splitting arc above.
+The argument does not rule out that the same Chow point lies in the
+closure of reduced translated cycles, with a different embedded limit.
+
 ## The first spectral coefficient is quadratically critical at zero-jet sources
 
 For an arbitrary proper homogeneous source avoiding \(V(z,w)\), write
@@ -329,6 +350,5 @@ it asks neither for all realizations nor for sufficiency of balance.
 
 The synthesis stops here because the available exact comparisons
 identify a genuine embedded dependence of the map, but supply no
-further restriction on that incidence. A universal smoothing or
-classification assumption would add precisely the missing evidence
-rather than follow from these differential calculations.
+further restriction on that incidence. Universal embedded smoothing from reduced translates is ruled out above.
+A separate Chow-image closure claim would require its own argument.

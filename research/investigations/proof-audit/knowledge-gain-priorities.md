@@ -551,6 +551,14 @@ case list nor a separate common-singularity probe is an active task.
 Computing the same moment or testing transfer of an unspecified
 section would not constrain the actual image.
 
+**Closed: smoothing the given embedded source from reduced translates.**
+The [closed sign fixed locus](../../arguments/torus/actual_ci_chow_deformation_geometry.md#embedded-smoothing-from-reduced-translated-arrangements-is-closed)
+contains every embedded limit of reduced translated arrangements.
+In particular it misses the balanced non-invariant sheared \((8,8)\)
+sources. Do not test universal embedded smoothing as a route to UM1.
+This leaves open the distinct question of closure of reduced images
+in Chow space, which need not lift back to the given embedded scheme.
+
 ### The current Chow question
 
 **Test the first coefficient on exact source incidence.** Start
