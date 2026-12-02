@@ -415,7 +415,7 @@ direction this happens exactly when the odd linear normal term of
 is independent of the general plane. Since \(\sum_p m_p=6\) and a general
 plane cuts a Cartier divisor on \(R\) of length eight, there are two cases.
 
-- **Off-line length two.** Each plane cut agrees locally with \(D_L\)
+- **Off-line length two.** Each general plane cut agrees locally with \(D_L\)
   at every point of \(D_L\). In particular, \(D_L\) is effective Cartier
   on \(R\), and the ratio \(w'/z'\) of two general independent planes
   is a unit along \(D_L\). Removing this fixed divisor from the pencil
