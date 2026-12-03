@@ -389,6 +389,49 @@ weighted spectral coefficient is \(-5=1\) in characteristic two.
 The first coefficient of the fourth-power projection norm is
 \(-20=0\). The latter cancellation uses the projection degree four.
 
+### First moments of the characteristic-zero lifts
+
+For a flat proper pair over a mixed-characteristic DVR with special
+cycle \(m[C_0]\), suppose the geometric generic cycle consists entirely
+of translates with weights \(n_i\) and marks \(q_i\). Each \(q_i\)
+specializes to \(1\). Indeed, after a finite extension, take the flat
+closure of a generic component and extend its marked quadric in the
+projective pencil \(x_1x_2=q\,x_0x_3\). The special component closure
+has degree four and lies on \(C_0\), so its support is all of \(C_0\).
+The specialized quadric contains this curve, which selects exactly
+\(q=1\) in the pencil. The weighted sum \(M_1=\sum_i n_iq_i\) is
+Galois invariant, belongs to the original DVR, and reduces to
+\(\sum_i n_i=m\) in its residue field.
+
+For the displayed binomial pairs the characteristic-zero marks form a
+full group of roots of unity of order greater than one, giving \(M_1=0\).
+The fixed cubic example with the displayed integer coefficients of
+\(G_e\) also gives zero. On \(x_0=1,\ x_2=x_1^3\), the polynomial in
+\(v=x_3/x_1^4\) is
+\(P_e(v)=(v-1)^e-(-1)^{e-1}ev\). Its roots give all components with
+their multiplicities. At \(x_0=0\) only the infinity endpoint remains,
+and at \(x_0=1,x_1=0\) only the other endpoint remains.
+Here \(q=1/v\), so \(M_1=-P'_e(0)/P_e(0)=0\).
+The [sparse characteristic-five equations](arithmetic_equations_and_jet_gaps.md#5-a-concrete-characteristic-five-comparison)
+give the fifth roots of unity with weight three and the same moment.
+The binomial and fixed cubic carriers also satisfy the
+[first-moment theorem for an eigenform generator](../torus/chow_arrangement_moments.md).
+
+At two the doubled pair has \(M_1=2-2=0\), while the quartic–quintic
+pair has \(M_1=3-2=1\). Replacing \(w\) by \(-w\) in the latter gives
+identical equations modulo two and \(M_1=2-3=-1\) in characteristic
+zero. In fact every lift of that special pair whose entire generic
+cycle is translated has \(M_1\equiv 1\) in the residue field.
+[The two sign lifts](../torus/quintic_mate_family.md#two-opposite-realizations-in-one-pencil)
+
+The [degree-\((16,p)\) equations](arithmetic_equations_and_jet_gaps.md#4-explicit-degree-p-mates-and-exact-minimum-for-p-at-least-43)
+illustrate the full-cycle hypothesis. On \(x_0=1\) their literal lift
+gives \(y=t^3+(w-t^4)^4\) and \(y^p=t^{3p}\), with \(t=x_1,y=x_2,w=x_3\).
+The factor \(y=t^3\) contributes \(4[C_0]\). For \(y=\zeta t^3\) with
+\(\zeta^p=1,\ \zeta\ne1\), the equation \((w-t^4)^4=(\zeta-1)t^3\)
+excludes \(w=Vt^4\) for every constant \(V\) on a whole component.
+This lift has residual curves outside the translated family.
+
 ## Exact two-binomial reduced support and endpoint contacts
 
 ## 1.2C Exact Frobenius-binomial criterion for a quartic first carrier
