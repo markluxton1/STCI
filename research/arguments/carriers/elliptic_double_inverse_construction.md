@@ -12,6 +12,9 @@ excludes every eligible fiber on one characteristic-zero line. The
 [generic node calculation](#the-generic-double-branch-has-conductor-coefficient-one)
 excludes mates of degree at most five for every birational octic in the
 family. Full inverse support and higher-degree descent elsewhere remain open.
+The [specialization of this marking](../torus/elliptic_line_and_translated_quartics.md#what-happens-to-the-older-elliptic-marking)
+identifies the same smooth curve on an isotrivial arc of the spectral
+Weierstrass family and computes where its order-four point goes.
 
 The global sections, fixed normalization, inverse-scheme length, normal
 geometry and fixed-member rejection have independent source review. These

@@ -666,6 +666,16 @@ parameters. The bound concerns scalar rescalings of the two
 nonstandard parity rows. The general source incidence and cusp
 descent remain open.
 
+In the [Weierstrass line comparison](elliptic_line_and_translated_quartics.md#what-the-residual-line-tells-us),
+the fixed \((3,4)\) mate is recovered at the cusp of a family whose
+line divisors are all equivalent to \(3O\). On its nodal branch the
+translated part has varying moment \(-\delta\) despite a constant
+residual cycle \(8L\). Following the three quartics alone gives
+[embedded lengths five and three](elliptic_line_endpoint_limits.md#the-flat-limit-on-the-nodal-arc)
+on two approaches with distinct spectral roots throughout. This distinguishes
+specialization of a marked Picard relation from specialization inside the
+entire translated CI locus.
+
 The [marked residual complex](marked_residual_complex_comparison.md#central-specialization-is-not-recomputation-of-the-cycle-module)
 and the [Rao-socle pairing](marked_pairing_rao_socle.md) concern the same
 \(\operatorname{Tor}_1^{k[z,w]}(S/I_Y,k)\). The former locates that module

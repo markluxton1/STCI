@@ -25,6 +25,17 @@ The purpose is to understand the birational geometry of the moduli of these Chow
 
 The homogeneous spectral coefficient \(h_1=[A^{m-1}B]\mathcal H_\sigma\) defines the ambient balanced locus; in the translated interior \(M_1=-h_1/h_0\). **In characteristic zero, UM1 asks only that actual proper homogeneous CI with entire translated cycle implies \(h_1=0\)**, equivalently \(R_{a,b}\subseteq V(M_1)\). It asks neither for the converse nor for equality with the balanced locus. Complete realization criteria and universal smoothing are separate questions; balanced cycles outside the CI image do not weaken UM1. Keep homogeneous factor coordinates and all six Plücker coordinates, with the [homogeneous invariant ring and classical quartic](../../arguments/torus/chow_section_spectral_geometry.md#homogeneous-intrinsic-invariants-and-the-classical-chow-factor) and simultaneous symmetry quotients as the primary formulation. Seek structural understanding, including geometry that does not immediately decide vanishing.
 
+The fixed quartic is rational. Genus one enters through the spectral
+positions of its translates. With their actual multiplicities they give a
+divisor \(D\) of degree \(m\) on the marked cuspidal cubic \(E\) with
+origin \(O=P(0)\). Its class \([D-mO]\in\operatorname{Pic}^0(E)\simeq
+\mathbf G_a\) has additive coordinate \(M_1\). The organizing question
+is whether the divisor cut by the second equation on each carrier
+gives a relation with the common consequence \([D-mO]=0\). It suffices
+to show \(N[D-mO]=0\) for some \(N>0\) in characteristic zero. For the
+sole-supported cycle \(m[C]\), the fixed mark \(q=1\) gives \(M_1=m\ne0\).
+[The marked divisor and the question for varying carriers](../../literature/cuspidal_periods_relative_classes.md#open-question-on-recovering-a-spectral-plane-section)
+
 In characteristic zero the [product Chow image is the symmetric power of the single-orbit Chow surface](../../arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power), including repeated and boundary factors. This supplies the cycle base for comparing forgetful maps with the actual CI source. The [general geometric program](../../investigations/proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) connects the moduli spaces, forgetful maps and realization locus; choose examples when they illuminate these questions, reveal new phenomena or test constructions, rather than treating a particular collision as the research agenda.
 
 The [geometric synthesis](../../arguments/torus/geometry_of_translated_intersections.md)
@@ -467,8 +478,18 @@ recovers the source residue, and a geometric cancellation criterion
 covering all pairs remains open.
 The [spectral pole and addition](../../arguments/torus/spectral_cusp_pole_and_addition.md)
 explain how the same residue is read by the cusp differential and by
-the divided difference of a nodal gluing ratio. The ordinary cusp is
-the smallest complete target the known norms permit.
+the divided difference of a nodal gluing ratio. At spectral infinity,
+with \(t=1/q\), the normalized norm begins \(1-4M_1t+O(t^2)\).
+Two known actual norm germs already generate
+\(k[[t^2,t^3]]\) as a closed \(k\)-algebra, so universal descent to
+this ring hinges exactly on the missing linear term.
+[Sharpness of the ordinary cusp](../../arguments/torus/spectral_cusp_pole_and_addition.md#the-ordinary-cusp-is-the-sharp-fixed-target)
+One [Weierstrass line section](../../arguments/torus/elliptic_line_and_translated_quartics.md)
+exhibits all three group laws on the same marked divisor family. Its
+plane Picard relation holds everywhere, its spectra are centered on a
+line of parameters, and its prescribed weighted triple is an entire CI
+only at the origin. Two paths there have [different embedded endpoint lengths](../../arguments/torus/elliptic_line_endpoint_limits.md#the-flat-limit-on-the-nodal-arc)
+with the same central Chow cycle.
 The [framed torsion comparison](../../arguments/torus/framed_norm_torsion_coalescence.md)
 identifies an exact two-moving-mark nodal identity arc with
 ramification of the norm at spectral infinity on the same source.
