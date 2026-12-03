@@ -202,10 +202,11 @@ reflexive saturation erases it. In the full-saturated case \(P=0\),
 this construction is just \(E\subset N\), and requiring its
 freeness returns to ACMness. Thus this proposed route to the free
 multiplication flag is unavailable whenever it is nontrivial.
-It does not exclude a different flag with rank-changing generic
-subspaces, and such a flag is only a sufficient method for UM1.
 The [first-order comparison](../torus/chow_section_parity_defect.md#5-only-the-first-order-pairing-needs-to-vanish)
-separates that stronger method from the scalar cancellation needed.
+gives a sufficient scalar criterion for balance on individual sources.
+A free flag forcing cancellation cannot exist for every actual pair:
+the [quartic–quintic witness](../../results/quartic_quintic_nonzero_first_moment.md)
+has nonzero marked residue.
 The source-preserving construction and duality in (SS7)--(SS8) were
 independently reconstructed on November 30.
 

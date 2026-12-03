@@ -3,7 +3,10 @@
 **Review.** The \((2,2,1)\) and invariant-pair exclusions were independently
 reconstructed by the correctness and algebraic-geometry reviewers during
 the November 23 first-moment synthesis. This is bounded degree coverage,
-not a proof of UM1 in arbitrary degree.
+not a proof of UM1 in arbitrary degree. In fact
+[R-0089](../../results/quartic_quintic_nonzero_first_moment.md) realizes
+partition \((3,2)\) in characteristic zero with \(M_1=1\),
+refuting UM1 while leaving the sole-support problem open.
 
 Over an algebraically closed field, let \(Z=V(F_4,G_5)\) be a proper
 homogeneous CI whose entire cycle consists of translated quartics with
@@ -106,26 +109,26 @@ characteristic.
 Sole partition \((5)\) is excluded by the
 [quartic-carrier theorem](../../results/quartic_carrier_exclusion.md).
 
-Only \((4,1)\) and \((3,2)\) remain unexcluded here. Neither is asserted
-nonempty. These are finite-degree probes; their exclusion alone would
-not resolve the all-degree first-moment conjecture.
+The preceding exclusions leave only \((4,1)\) and \((3,2)\).
+Partition \((3,2)\) is nonempty by R-0089, whose two supported
+curves have opposite marks and unequal weights. Partition \((4,1)\)
+is not settled by the arguments in this file. No sole-supported
+realization follows from the \((3,2)\) example.
 
 The later [quartic three-support theorem](quartic_three_support_vanishing.md)
 gives a proper invariant limit of the same degree type for every actual
 quartic source with at least three supports in characteristic zero.
 In type \((4,5)\), Section 1 then excludes those sources directly.
-The two-support possibilities remain. The multiplicity-at-most-two
-Rao-socle descent does not apply to either of them; their actual higher
-nilpotence and marked equation incidence must be retained.
-
-The [two-support source reduction](two_support_quartic_source_reduction.md)
-places every actual \((4,5)\) source on a common-cubic locus and supplies
-its actual quartic normal form. Both generic thickened components are
-curvilinear. On the exact one-character loci with nonzero quartic marking,
-an ambient row change into the nilradical annihilator requires one
-cofactor value on the triple component of \((3,2)\), or the value and
-first normal jet on the quadruple component of \((4,1)\). The same
-ambient linear form must supply these data. The common-\(U,h\) overlap
-retains the general row-transfer quotient instead of this uniformizer test.
-This identifies a general interpolation question; it does not settle
-either profile or prescribe a further case-elimination sequence.
+The [quartic carrier reduction](two_support_quartic_source_reduction.md)
+gives the possible two-support carrier forms. Restricting the quintic
+to the residual conics excludes the entire exact one-character case.
+The only remaining paired support has common \(U,h\) and opposite
+spectral marks. Both admissible multiplicity patterns have nonzero
+first moment. On a used quadric of the two-character carrier, the
+residual quartic must meet an endpoint or have singular carrier contact
+on the heavier component. The retained exceptional quartic pencils on
+this same support admit only mate degrees divisible by four. Existence
+on these carriers is established by R-0089 for partition \((3,2)\).
+The retained-pencil restriction applies to that particular family,
+not to every quartic carrier through this paired support.
+[Residual sections](two_support_residual_conics.md) · [Retained pencils](quartic_exceptional_carrier_geometry.md#all-mate-degrees-on-a-retained-exceptional-carrier)

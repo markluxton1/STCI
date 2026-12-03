@@ -121,7 +121,6 @@ vanishing framed class from the actual pair.
 
 The [relative Picard-zero mate chart](relative-conductor-realization-audit.md#4-actual-quartic-carrier-why-the-relative-zero-is-the-mate-fiber)
 gives a concrete link between invariant embedded realization and conductor
-descent. A continuation toward UM1 would need a corresponding use of the
-actual two equations to obtain a descended section or a stronger geometric
-consequence. The [coverage map](coverage-and-second-pass.md#6-connections-worth-keeping-available)
+descent. A reference cut giving this vanishing for all actual pairs is
+ruled out by [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md). Restricted source constructions can still supply such a cut. The [coverage map](coverage-and-second-pass.md#6-connections-worth-keeping-available)
 retains this direction alongside the crossed-carrier branch problem.

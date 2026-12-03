@@ -12,6 +12,8 @@ The project studies actual pairs of surfaces through \(C\), their intersection c
 \]
 The central question is whether \(R=0\) can occur in characteristic zero. This numerical reformulation does not itself give an obstruction. Known exclusions force both degrees to be at least five, but do not settle the unrestricted problem.
 
+A quartic and a quintic can cut out exactly two translates in characteristic zero. One occurs with multiplicity three and the other with multiplicity two, at spectral marks \(1\) and \(-1\). Their first moment is \(1\), which disproves universal first-moment vanishing for translated intersections. [Equations and proof](research/results/quartic_quintic_nonzero_first_moment.md)
+
 ## Read the research
 
 - [Mathematical introduction and proof routes](research/INDEX.md)

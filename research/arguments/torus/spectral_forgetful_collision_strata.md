@@ -54,9 +54,16 @@ Compare the [fixed-endpoint tropical forgetful geometry](fixed_endpoint_tropical
 
 ## 5. Reassessment and next question
 
-Do not pursue generic degree-one forgetfulness of the full occurrence space as a universal proof: the generic distinct-spectrum case is settled, the unknown is in deeper collisions, and the ambient hypersurface hypothesis already fails for (6,6) reduced spectra. The useful geometric question is what restrictions the actual two-equation source imposes on *weighted support-block* configurations, and what their forgetful maps and collision specializations reveal about first-moment vanishing. UM1 requires only containment of the actual image in \(V(M_1)\); neither a full image description nor sufficiency of balance is sought.
+The full occurrence space and its forgetful maps describe distinct
+marks, weighted support blocks and their collisions. The ambient
+hypersurface hypothesis already fails for \((6,6)\) reduced spectra.
+The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) gives a weighted two-block image with nonzero first moment.
 
-For a bounded probe in an unresolved stratum, compare its actual full-paired image, spectral projection and block-deletion image against the known centered controls. A source relation forcing the weighted first coefficient to vanish, or a centered collision-closure comparison on that stratum, would be useful; a complete system of realization equations or universal spectral smoothing is not required. Failure of the closure comparison would limit that route without refuting UM1. Keep the full Chow factors and the two endpoint evaluation systems; the spectral projection alone cannot supply their pairing. Apply the existing fixed-carrier and residual-speciality results before choosing a stratum, and do not turn the probe into a classification of multiplicity partitions. No claim is made that spectral smoothing holds or that deletion preserves realization. The nilpotent filtration is a retained resource for realization fibers, not the next active proof approach.
+For individual strata the full paired image, spectral projection and
+block-deletion image remain different comparisons. The full Chow factors
+and the two endpoint evaluation systems retain data absent from the
+spectral projection. Deletion need not preserve realization. The
+nilpotent filtration describes further data in individual fibers.
 
 The [discussion record](../../investigations/spectral-forgetful-chat/README.md) preserves the full sequence of research questions and conclusions, including provisional or superseded claims.
 

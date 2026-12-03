@@ -12,6 +12,14 @@ with their implications and remaining gaps, are integrated in the
 [current corpus synthesis](universal_first_moment_corpus_review.md).
 A direct result is not thereby an all-degree theorem.
 
+**Current scope correction.** The former universal target is false:
+[R-0089](../../results/quartic_quintic_nonzero_first_moment.md) gives an
+actual \((4,5)\) CI with cycle \(3[C_{1,1}]+2[C_{1,-1}]\)
+and \(M_1=1\) in characteristic zero. The historical role assignments
+below describe contributions to that former target; they do not
+assert that an all-source vanishing proof is still missing. Scoped
+vanishing results and the original sole-support question remain distinct.
+
 Role meanings: **D** = Direct moment/Chow and actual-CI interface; **I** = Possible bridge requiring an additional map or hypothesis; **C** = Counterexample or scope control; **X** = Background / presently no justified direct bridge. These record *relevance to this objective*, not a judgment of the result's mathematical importance. Counts: I 44, D 11, C 25, X 4.
 
 | Main Result (proof owner follows from its metadata) | Role | What it says for M1, and the missing implication |
@@ -109,6 +117,8 @@ degree exhaustion. The current account additionally uses residual source
 rigidity and sign-symmetric ACM vanishing, with the section-parity defect
 describing the non-ACM boundary. The strongest controls still reject replacing
 actual equations by invariant cycles, or multiplication by numerical data.
-No reduction covering every actual repeated CI has been established.
+No vanishing reduction can cover every actual repeated CI, since
+R-0089 refutes the universal conclusion. The scoped positive results
+remain applicable under their hypotheses.
 
 The companion [corpus and literature synthesis](universal_first_moment_corpus_review.md) gives nine framework-level judgments, cross-branch findings, the literature hypotheses, and the selected research questions. Its priority ranking does not imply the other Results are invalid or irrelevant to unrestricted STCI.

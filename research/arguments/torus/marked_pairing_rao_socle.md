@@ -229,8 +229,8 @@ excludes the simple/double locus in lower degree five. With the
 residual-line comparison below, the remaining module question has
 \(a\ge6\) and \(a\le b<2a-2\). The marked value
 \(\beta(t_F,t_G)\) lies in the one-dimensional binary socle, where
-residue is an isomorphism. Its vanishing, rather than nullity of the
-whole exterior-square map, is exactly what UM1 requires.
+residue is an isomorphism. Its vanishing on a given source is exactly
+the first-moment condition.
 
 ## The conormal incidence of actual simple and double sources
 

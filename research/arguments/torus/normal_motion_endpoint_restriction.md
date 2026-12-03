@@ -226,7 +226,13 @@ vanishing on the full finite scheme, not just its two underlying points.
 Thus in the affirmative case the zero normal-motion section already
 meets the prescribed endpoint condition.
 
-## The exact remaining obligation on the two global equations
+For the [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md),
+\(M_1=1\), so its prescribed one-endpoint class is outside the
+collective normal-motion image by (N12).
+
+<a id="the-exact-remaining-obligation-on-the-two-global-equations"></a>
+
+## The exact gluing condition on the two global equations
 
 The global version of (N11), with the same scalar at both endpoints, is
 \[
@@ -240,36 +246,29 @@ the ACM section lifting on \(Y\), to pass from endpoint-scheme
 vanishing to this polynomial identity. It holds under the entire-cycle
 hypothesis with no source-symmetry assumption.
 
-What remains for universal gluing is to force the scalar term in (N13)
-to disappear: prove, from the actual two equations and their entire
-translated cycle, that
+Gluing is equivalent to removing the scalar term in (N13), or
 \[
                  \boxed{M_{03}\in(F,G,zw).}          \tag{N14}
 \]
-This is equivalent to \(M_1=0\); (N11) ensures that a nonzero scalar
-cannot be hidden in the ideal. It requires a new source constraint that
-kills the distinguished endpoint socle coefficient. Computing more
-normal-motion sections or their image does not supply that constraint:
-the image calculation is complete, and the prescribed class vanishes
-whenever it can be lifted.
+This holds exactly when \(M_1=0\), by (N11). The quartic–quintic
+counterexample has endpoint socle coefficient \(2M_1/ab=1/10\)
+and fails (N14).
 
 The [joint Hamiltonian follow-up](spectral_hamiltonian_source_compatibility.md)
 tests the full spectral and Jacobian memberships against this obligation.
 It supplies a conditional route to actual ideal invariance, but shows why
 the canonical spectral derivative and all its iterates cannot simply be
 cancelled. The [Hilbert-image surface probe](hilbert_cycle_surface_cover.md)
-also retains the finite cover and possible boundary degeneracy that a
-minimal-resolution argument would have to control. Neither proves (N14)
-for arbitrary repeated sources.
+also retains the finite cover and possible boundary degeneracy that
+distinguish its image from the base spectral space.
 
 The [minimal-annihilator follow-up](minimal_spectral_annihilator_layers.md)
 proves that the derivative colon is an invariant top spectral layer, but
 an actual CI can give it nonzero moment and a nonzero Rao defect. Its
 weighted Hamiltonian inclusion already follows from pure support. The
 same two equations add a cofactor/ruling degree bound and an integral
-transfer retaining all generic lengths; the transferred endpoint class
-still has coefficient \(2M_1\). The remaining issue is cancellation
-across the actual layers, not invariance of the colon.
+transfer retaining all generic lengths. The transferred endpoint class
+retains the scalar \(2M_1\) and can therefore be nonzero.
 
 The [earlier centered-differential account](transverse_chow_quadric_graph_gluing.md#centered-differential-and-scalar-part-of-the-spectrum)
 already recorded regularity, the endpoint socle coefficient and the
@@ -277,6 +276,6 @@ centered identity. The argument here independently reconstructs those
 claims by normalization and actual trace, and computes the collective
 restriction kernel and image. No eigen-equation, normal-flatness,
 Gorenstein reduction, or residual-speciality vanishing was imposed.
-The new conclusion closes the proposed image-membership investigation;
-it does not establish or refute universal vanishing on the uncovered CI
-sources. Proved UM1 coverage is unchanged.
+The image calculation gives the exact balance criterion. The
+quartic–quintic source settles the universal existence proposed
+for this criterion while leaving the scoped vanishing proofs intact.

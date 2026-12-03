@@ -273,9 +273,9 @@ CI, without invariance,
  M_1=\frac12\,\operatorname{Res}_{f_0,g_0}(p s-q r).
  }
 \]
-It is equivalent to the universal first-moment conjecture to prove
-that the scalar on the right vanishes for every actual pair
-satisfying the complete support condition. This is not known.
+The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) has \(M_1=1\),
+so the scalar on the right is nonzero even on the complete
+translated-support incidence.
 
 The [cycle-and-scheme residue account](residue_cycle_and_scheme.md)
 extends this scalar identity to characteristic different from two via the
@@ -591,5 +591,5 @@ suitable actual homogeneous equations through \(C\) realize arbitrary
 \(\operatorname{Tr}(xy)=2x_0x_3\Theta\). The last equality is exactly
 the first possible normal class of (3), not full membership.
 In particular even the value \(\Theta=ab/2\) is compatible with these
-tests at every center. Isotropy on the full incidence (5) remains open;
-it cannot follow from this finite set of necessary conditions alone.
+tests at every center. The quartic–quintic counterexample above
+also gives a non-isotropic source on the full incidence (5).

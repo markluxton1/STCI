@@ -34,11 +34,12 @@ For a proper CI whose **entire cycle** consists of translates,
 nonreduced ring. The relative-residue trace converts the remaining
 first moment into an alternating perfect Macaulay pairing of the
 **first normal equation jets** along the canonically disjoint
-projection line. The family of such jets is not known to be
-isotropic; this is a global source/Chow constraint, not a local
-multiple-structure classification. The first-normal layers here
-refer to the line disjoint from \(C\), not to the conormal filtration
-along \(C\); the two filtrations must not be identified.
+projection line. The proper \((4,5)\) source of
+[STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
+has this entire support and pairing \(2\), so the incidence admits
+nonisotropic first jets. These first-normal layers are taken along a
+line disjoint from \(C\). The conormal filtration along \(C\) measures
+a different part of the embedded scheme.
 
 The provisional [moving-neighborhood comparison](../../arguments/torus/transverse_neighborhood_motion_and_conormal.md) connects the conormal graph of an actual translated-cycle CI on the coordinate torus with the derivative of its embedded quotient in the fixed fat-point envelope. The socle-valued exterior square can forget longitudinal motion. The ordinary endpoint cotangent lattices and the conormal module of the separated closure must be distinguished from the pulled-back projective equation bundle; this does not extend the sole-support movement theorem or construct a global realization.
 

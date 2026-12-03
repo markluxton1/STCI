@@ -1,6 +1,6 @@
 # Quartet spectra, directional limits, and the nilpotent filtration
 
-**Status:** research account (2026-11-30); independently checked geometric deductions are identified in the review scope below. Characteristic zero, algebraically closed ground field. The existing reviewed norm, parity and symplectic results are linked rather than claimed anew. UM1 remains open.
+**Status:** research account (2026-11-30); independently checked geometric deductions are identified in the review scope below. Characteristic zero, algebraically closed ground field. The existing reviewed norm, parity and symplectic results are linked rather than claimed anew. The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) has nonzero first moment on the entire translated cycle.
 
 ## Spectral and Hilbert-scheme interfaces
 

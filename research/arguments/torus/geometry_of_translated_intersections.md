@@ -23,8 +23,11 @@ question are
 \]
 On the translated interior, \(q_i=u_i/v_i\) and
 \(M_1=-h_1/h_0=\sum_i n_i q_i\). UM1 is the implication from the
-actual pair to \(h_1=0\). In particular, it would exclude sole support,
-which has \(M_1=mq_1\ne0\).
+actual pair to \(h_1=0\), now refuted by the actual
+[quartic–quintic pair R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
+with cycle \(3[C_{1,1}]+2[C_{1,-1}]\) and \(M_1=1\).
+Sole support still has \(M_1=mq_1\ne0\), but this two-support
+counterexample neither realizes it nor settles the original STCI problem.
 [Exact proved coverage and hypotheses](universal_first_moment_proof_boundary.md#target-and-proved-coverage)
 
 The [corpus review](universal_first_moment_corpus_review.md) follows
@@ -67,7 +70,7 @@ The free section hull of a chosen punctured lift extends its
 multiplication. The ambient coordinates can fail to generate that
 hull. If they do generate it and the central fiber is a binary CI,
 the two central generators lift to the two homogeneous equations
-globally. In UM1 the global pair is already given. The extension
+globally. For an actual source the global pair is already given. The extension
 picture explains what its existence adds to the Chow cycle.
 [Projection and the central converse](chow_hilbert_symplectic_form.md#6-punctured-cyclic-lifts-and-the-origin-extension)
 
@@ -106,16 +109,21 @@ the curves, the exact mate criterion has two parts. The
 normalization intersection form requires the weighted divisor to
 lie on the hyperplane ray. The local classes on the **actual**
 carrier require the divisor to be Cartier downstairs. Together
-they give a section of the required degree. For one supported
-curve on a normal carrier, this says that its numerical square
-has the hyperplane value and its Cartier index is finite. For a
-carrier singular generically along the support, one instead retains
-the full inverse divisor and the conductor gluing on its branches.
-Even for a minimal degree-product candidate, integral carriers
-do not remove this thick possibility. A normal replacement
-preserving the actual ideal is available under the generically
-curvilinear hypothesis.
-[Exact carrier criterion](../carriers/fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices),
+they give a section of the required degree. For one degree-\(e\)
+curve on a degree-\(a\) normal carrier \(X\), the numerical condition
+is \(C^2=e^2/a\). Its Cartier index \(R_X\) must divide the prescribed
+multiplicity \(n\). With numerical equality, a finite \(R_X\) gives
+a mate of minimum multiplicity \(R_X\).
+
+[Exact carrier criterion](../carriers/fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices)
+
+For a carrier singular generically along the support, conductor descent
+uses the full inverse divisor and the gluing of its branches. Integral
+carriers of minimal degree-product pairs can still be generically singular
+along the support. A normal replacement preserving the actual ideal is
+available when the generic transverse algebra has embedding dimension at
+most one on each component.
+[Conductor descent](../carriers/fixed_carrier_descent_and_cartier_models.md#4-an-exact-fixed-carrier-criterion-including-thick-support),
 [normal replacement](../carriers/normal_carrier_divisor_geometry.md#47-all-degree-actual-normal-carrier-replacement)
 
 The polarization matters when the carrier changes. A general high-degree
@@ -163,12 +171,14 @@ not prescribe the genus of its pure spectral representative.
 Every actual pair maps to that model by a finite graph retaining
 its generic algebras and weights. The Cartier section on its
 actual equation carrier lives on a different surface. The graph
-pushes forward the weighted cycle. So far it supplies no regular
-equation cutting out that cycle on \(X^\dagger\). One can see
-the missing step directly when restricting the global spectral
+pushes forward the weighted cycle. It cannot uniformly supply a regular
+equation cutting out that cycle on \(X^\dagger\): R-0089 has
+\(h_1\ne0\), hence a non-Cartier spectral representative. One can see
+the regularity condition directly when restricting the global spectral
 equation: its pullback has a fixed boundary factor. Before
 division it descends even for an unbalanced spectrum. Division
-as a regular section is exactly the extra assertion needed.
+as a regular section is an additional condition valid only for
+balanced spectra, rather than a consequence of the actual CI alone.
 
 The norm comparison places the same gap on the spectral line.
 On the normalized intermediate chart, blowing up the point where the
@@ -375,9 +385,11 @@ invariant of its Chow point.
 
 We have a cycle space, a description of what the Chow map forgets,
 and exact ways of reading the same missing section on a cusp or
-on two planes. The unsupplied implication is from the global
+on two planes. The proposed implication from the global
 restriction of the two equations, under the whole translated-cycle
-condition, to that section. A single plane already permits a CI within that plane with the
+condition, to that section is false by R-0089. Its value lies in
+specified carrier, symmetry and linkage classes where extension is
+proved. A single plane already permits a CI within that plane with the
 exact weighted section of a sole translated cycle and a nonzero
 boundary coefficient. Ordinary generator bundles of the whole
 pencil are already trivial for an actual pair. Their triviality
@@ -391,8 +403,9 @@ support. The two controls leave different freedoms. The relative
 pencil can have the prescribed attachment geometry with arbitrary
 positions when its sections vary independently of the ambient
 linear system. The projective source can have the prescribed low
-jets when residual curves are allowed. The missing restriction
-uses both the ambient linear system and exhaustion of the whole cycle.
+jets when residual curves are allowed. Exhaustion of the whole cycle
+and the ambient linear system together still do not force balance,
+as the actual quartic–quintic example shows.
 [Plane and modulus comparison](../../literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes),
 [framed plane transitions](plane_pencil_equation_bundles.md#9-closure-of-the-transition-comparison-and-its-precise-limit),
 [fixed-depth controls](../../results/fixed_depth_determinant_incidence.md),
@@ -408,8 +421,9 @@ normalization or a special fiber. These objects have different
 extension problems. For example, repairing the punctual
 normal-flat comparison, or killing a conductor phase on a
 specified root, does not compare the two marked plane cuts.
-Their value for UM1 is in an actual map preserving the
-equations and their multiplicities. On an integral generically
+Their use in a vanishing argument requires an actual map preserving
+the equations and their multiplicities, under hypotheses strong
+enough to exclude the nonzero-moment example. On an integral generically
 regular carrier, generic division of a conjugate mate already
 works, while a local failure of regular cofactor division can
 survive even at a balanced source. So even this stronger
@@ -418,12 +432,13 @@ marked functional it can affect.
 [Actual specialization and linkage](../normal-geometry/source_specialization_and_linkage.md),
 [cofactor extension and the critical functional](whole_cycle_cofactor_transfer.md)
 
-A comparison that advances the question could transport the
+A comparison for a specified balanced class could transport the
 actual mate, as a section, to the first cusp neighborhood, or
 produce the critical-degree section gluing the two endpoint
 cuts. A different geometric route could constrain the image
-of each actual realization component by a deformation retaining
-the marked scheme. The full Hilbert boundary can preserve the
+of a specified realization component by a deformation retaining
+the marked scheme. No such comparison can prove balance on every
+actual component after R-0089. The full Hilbert boundary can preserve the
 complete Chow point and lose the original generation, so such
 a deformation needs a reason that its limiting structure still
 controls the marked coefficient. The existing fixed-cycle examples

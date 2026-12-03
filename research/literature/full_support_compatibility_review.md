@@ -6,7 +6,9 @@ equivalently vanishing of its actual first-jet class \([ps-qr]\).
 This review examines two routes: complete cofactor compatibility and
 geometric control of the marked jets. Primary texts were checked at the
 locations below. New deductions were independently reconstructed in their
-linked proof owners. No literature result found settles unrestricted UM1.
+linked proof owners. The later [STCI-R-0089](../results/quartic_quintic_nonzero_first_moment.md) gives an actual \((4,5)\)
+cycle of profile \((3,2)\) with \(M_1=1\). The exact memberships and
+jet comparisons below retain their proved scopes.
 
 ## Full cofactor compatibility
 
@@ -32,9 +34,10 @@ arbitrary coefficient-base change. Therefore the radical-containment
 target for \(\Theta=\operatorname{Res}(ps-qr)\) can be studied directly
 on the actual equation-and-mark space, with all memberships retained.
 
-This is an immediate simplification of route one. It does not supply the
-remaining containment in \(V(\Theta)\), and it does not justify keeping
-only one generic chart or a few remainder coordinates.
+This simplifies the source incidence. The full incidence is not
+contained in \(V(\Theta)\) by [STCI-R-0089](../results/quartic_quintic_nonzero_first_moment.md), which has \(\Theta=2\).
+Complete remainders still retain the source conditions when restricting
+to subloci where cancellation could hold.
 
 ### Residual approximation: an exact complex with the actual equations
 
@@ -172,12 +175,10 @@ including infinitesimal parameter structure. The residual-approximation
 comparison has now been carried out in the
 [marked complex owner](../arguments/torus/marked_residual_complex_comparison.md):
 the natural support homotopy kills \(K_0P\), and the canonical Koszul
-map multiplies by \(J_{f,g}\). Both products vanish automatically in
-the central socle, without proving \([P]=0\). The remaining algebraic
-question is whether the full coupled support equations force zero residue
-of the explicit mixed cofactor correction (MC9). Repeating exactness or
-discarding the central Tor defect cannot answer it. This does not exclude
-a different marked construction using the same identities.
+map multiplies by \(J_{f,g}\). Both products vanish automatically in the central socle. The
+explicit mixed cofactor correction (MC9) is \(2P\), so its residue
+is \(4\) on [STCI-R-0089](../results/quartic_quintic_nonzero_first_moment.md). The central Tor comparison still preserves
+the actual cofactor data for studying restricted vanishing.
 
 For the geometric alternative, compare the whole degree-labelled plane
 pencil with the boundary deformation complex, retaining its actual global
@@ -187,9 +188,7 @@ distinguish an actual projective source from the new constant-boundary
 plane control. Existing generator triviality or a symplectic-leaf label
 cannot do this.
 
-The remaining \((4,5)\) two-support profiles \((4,1)\) and \((3,2)\)
-are bounded tests of the exact remainder construction if a concrete
-degree-specific calculation is chosen. Such a test is not a prerequisite
-for UM1 and is not promoted into a separate classification agenda.
-The general radical containment and the required vanishing of the
-marked cofactor correction remain unproved.
+For \((4,5)\) the whole-support profile \((3,2)\) can have nonzero
+moment, while the existing one-character cuts cover a restricted
+configuration. The exact remainder and marked cofactor constructions
+can compare those source loci.

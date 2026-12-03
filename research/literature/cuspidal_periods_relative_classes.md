@@ -1,11 +1,13 @@
 # Literature transfer: cuspidal periods, boundary classes, and global residues
 
-The marked cuspidal cubic provides an all-cases formulation of UM1.
-Every weighted spectral divisor in the translated interior gives a
-degree-zero class on the same marked cubic. Its triviality is equivalent to
-first-moment vanishing. The original equations give an ordinary norm for
-every actual CI, so the source question is whether they force its
-trivialization to descend across the cusp.
+The marked cuspidal cubic records the first moment of every weighted
+spectral divisor in the translated interior. This degree-zero class is
+nontrivial on the actual quartic–quintic intersection of [STCI-R-0089](../results/quartic_quintic_nonzero_first_moment.md),
+which has cycle \(3[C_+]+2[C_-]\) at \(q=\pm1\) and \(M_1=1\).
+The original equations give an ordinary norm for every actual pair
+with entire translated cycle. Descent across the cusp therefore
+requires additional source-specific information. A sole-supported
+complete intersection remains an open STCI question.
 
 An effective divisor disjoint from the boundary gives one way to prove
 that descent. The fixed cubic example below tests this construction. The
@@ -33,13 +35,27 @@ where \(E\) is the rational curve obtained by pinching the doubled point at infi
 \]
 Its descent, the triviality of the degree-zero divisor class on \(E\), and the vanishing of the first moment are equivalent. This includes collisions. The underlying degree-zero line bundle on \(\mathbf P^1\) is always trivial; its framing at \(2\infty\) is not. In characteristic zero the additive group has no nonzero torsion; in characteristic \(p\) it is killed by \(p\); this is a compatibility observation, not a characteristic-transfer theorem.
 
-BM4–BM6 of the boundary-modulus account already produce an ordinary product of carrier norms for **every** actual pair, with normalized product \(H(T,1)^4/T^{4m}\) and first boundary coefficient \(-4M_1\) (using monic finite-chart normalization). The unresolved step is aggregate first-jet cancellation, not existence of a norm. Ordinary rational equivalence forgets exactly this information. The marked endpoint incidence account also already identifies a cuspidal spectral line on a carrier stratum, and a larger quartic linear system factoring through the pinch; the latter image need not itself be an ordinary cuspidal cubic.
+BM4–BM6 of the boundary-modulus account give every actual pair with
+entire translated cycle a normalized fourth-power carrier norm
+\(H(T,1)^4/T^{4m}\) with first coefficient \(-4M_1\). In [STCI-R-0089](../results/quartic_quintic_nonzero_first_moment.md),
+the normalized spectral function is \((1-t)^3(1+t)^2\) with first
+coefficient \(-1\), and the fourth-power norm has first coefficient
+\(-4\). The additive local symbols on normalized carrier cuts measure
+this same coefficient in aggregate. A pointwise modulus and a
+restricted source locus on which cancellation holds are distinct
+inputs. [Branchwise modulus and aggregate trace](../arguments/torus/spectral_boundary_modulus.md#3-sufficient-pointwise-trivializations-and-the-remaining-boundary)
 
 ## Both marked spectral points
 
 For the moduli \(0+\infty\), \(2\infty\), \(0+2\infty\), and \(2[0]+2[\infty]\), the generalized Jacobians of \(\mathbf P^1\) are respectively \(\mathbb G_m\), \(\mathbb G_a\), \(\mathbb G_m\times\mathbb G_a\), and \(\mathbb G_m\times\mathbb G_a^2\). These follow from the local unit groups modulo the indicated powers of the maximal ideals, divided by the diagonal constants. A modulus containing \(0\) requires a reference divisor disjoint from it. For nonzero finite marks and reference \(m[c]\) with \(c\ne0,\infty\), the function \(\prod_i(T-q_i)^{n_i}/(T-c)^m\) has value \(\prod_i q_i^{n_i}/c^m\) at zero, logarithmic derivative \(m/c-\sum_i n_i/q_i\) there, and first coefficient \(mc-M_1\) in \(1/T\) at infinity. The reference shift is part of these spectral invariants. The [physical endpoint reversal](../arguments/torus/marked_chow_endpoint_incidence.md) preserves the mark \(q\).
 
-A positive tensor power of the marked degree-zero cusp class can be trivial in characteristic zero only when the class itself vanishes. Therefore an independently imposed torsion relation on this class would suffice for UM1. The [conditional \((2,12)\) root-surface analysis](../arguments/spectral/conditional_2_12_surface_and_symbol_geometry.md) uses the absence of additive 12-torsion in specific cuspidal strata for a different line bundle. This supplies a precedent for the mechanism. The missing step for the spectral cusp is a source-imposed relation on its own marked class that survives the conductor.
+A positive tensor power of the marked degree-zero cusp class can be
+trivial in characteristic zero only when the class itself vanishes.
+Torsion therefore proves balance on a source class that independently
+imposes it. The [conditional \((2,12)\) root-surface analysis](../arguments/spectral/conditional_2_12_surface_and_symbol_geometry.md)
+uses the absence of additive 12-torsion for a different line bundle
+on specific cuspidal strata. Keeping these two classes distinct
+preserves the scope of that exclusion.
 
 The [coalescing spectral modulus](../arguments/torus/spectral_cusp_pole_and_addition.md)
 keeps the divided difference of the nodal ratio as its two marks
@@ -103,9 +119,10 @@ review checked the restriction of the mate and the two blowup models.
 The fixed-carrier [endpoint interpolation](../arguments/torus/spectral_resonance_endpoint_interpolation.md#3-actual-endpoint-interpolation-gives-the-resonance-arrangement-on-a-fixed-cubic-carrier)
 explains the linear system after collision. The [opposite-endpoint test](../arguments/torus/opposite_endpoint_moment_compatibility.md#4-a-conditional-transfer-that-also-permits-noncyclic-algebras)
 shows why transporting it further must retain actual root lengths.
-The remaining construction problem is to obtain a section or trivialization
-from both equations after the fixed carrier is lost. A choice that starts
-with the already centered spectral polynomial only recovers the same period.
+The source-specific construction problem is to determine which other
+carriers yield a section or trivialization from both equations. Starting
+with an already centered spectral polynomial recovers the period without
+identifying such a carrier condition.
 
 The [Weierstrass line section](../arguments/torus/elliptic_line_and_translated_quartics.md#one-line-and-one-quartic-surface)
 extends this actual example across smooth elliptic and nodal fibers. The
@@ -123,27 +140,21 @@ The weights are the actual generic intersection lengths, and the
 marks are the spectral projections of the actual supports. Let
 \(m=\deg D_Z\) and let \(O\) be the flex at \(q=0\).
 
-**What relation furnished by the actual pair forces \(D_Z\sim mO\)
-on \(E\), hence \(M_1(Z)=0\)?** An equivalent conclusion for this
-specific \(D_Z\) is that \(D_Z+jO\) is a plane section of degree
-\((m+j)/3\), where \(j\in\{0,1,2\}\) makes \(m+j\) divisible by three.
-Use the required vanishing orders to identify what a source-induced
-restriction would have to preserve.
+**Which additional conditions on the actual pair yield
+\(D_Z\sim mO\)?** For such a divisor, \(D_Z+jO\) is a plane section of
+degree \((m+j)/3\), where \(j\in\{0,1,2\}\) makes \(m+j\) divisible
+by three. Contact orders record the actual intersection lengths at
+repeated spectral marks. Padding or taking a positive multiple
+cannot trivialize the nonzero class in [STCI-R-0089](../results/quartic_quintic_nonzero_first_moment.md).
 
-Use the fixed \((3,4)\) carrier above as the model. There the carrier
-equation turns the actual quartic mate, after dividing by its fixed
-factor on the torus, into a line section on \(E\). What part of that
-construction gives the section its regularity at the cusp, preserves
-the actual intersection lengths at repeated spectral marks, and makes
-it independent of adding a multiple of the carrier to the mate?
-Which part depends on the fixed cubic, and what could replace it for
-varying carriers?
-
-A source-induced section for a positive multiple of \(D_Z\), padded at
-\(O\) as needed, would also suffice by the absence of torsion in
-\(\operatorname{Pic}^0(E)\) in characteristic zero. The known product
-of carrier norms gives the fourfold relation on the normalization.
-A general source-induced section or descent to the cubic remains open.
+On the fixed \((3,4)\) carrier the restriction of the mate gives a line
+section on \(E\) after dividing by its fixed factor. The
+[reversed-quartic carrier sections](../arguments/torus/elliptic_line_carrier_restriction.md#restricting-an-actual-mate-to-the-spectral-cusp)
+give a second source map in every mate degree and preserve the weighted
+torus cuts and pole at the origin. Both constructions obtain regularity
+at the cusp from specific carrier geometry. Beyond these sources the
+ordinary fourfold norm still exists on the normalization, and the
+first coefficient measures whether it descends for the pair in hand.
 
 ### A conic and a secant give the mixed profile a tangent test
 

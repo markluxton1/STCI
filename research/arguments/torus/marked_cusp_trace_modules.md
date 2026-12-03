@@ -25,9 +25,10 @@ as multiplicities. In particular,
 \[
 \operatorname{Tr}_{M^+/N}(M)\subset R\quad\Longleftrightarrow\quad M_1=0.
 \]
-This recognizes the cusp gap on the entire actual graph order.
-Integrality over the nonnormal ring \(R\) alone does not give this trace
-descent.
+For the [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md), \(T\) has
+characteristic polynomial \((\lambda-s)^3(\lambda+s)^2\). Its trace
+is \(s\), which lies outside \(R=k[[s^2,s^3]]\). Thus graph trace
+descent can fail for the actual entire translated cycle.
 
 To see where its first coefficient resides, let \(U\) be any finite torsion-free \(R\)-module and put \(\overline U=NU\). This is free over \(N\) and \(s^2\overline U\subset U\). Choose an \(N\)-basis from \(U\) lifting a basis modulo \(s\). The remaining subspace of \(U/s^2\overline U\) in \(s\overline U/s^2\overline U\) can be made coordinate by a constant basis change. This gives \(U\simeq R^a\oplus N^b\). In this decomposition the diagonal blocks of an endomorphism lie in \(\operatorname{Mat}_a(R)\) and \(\operatorname{Mat}_b(N)\). Thus \(\mu(U,T)=[s]\operatorname{Tr}_{k((s))}(T)\) is the first coefficient of the trace on the \(N\)-block. Maps \(N\to N\) factoring through a free \(R\)-module form the conductor \(s^2N\), since \(\operatorname{Hom}_R(N,R)=s^2N\). Equivalently, the stable endomorphism algebra in the chosen decomposition is \(\operatorname{Mat}_b(k[s]/s^2)\), and the first trace coefficient depends only on this marked stable class. In particular \(\mu(M,T)=M_1\).
 
@@ -232,4 +233,8 @@ normalization torsion and the resulting marked quotient description.
 [Kleiman–Lipman–Ulrich's square presentation](https://www.math.purdue.edu/~jlipman/papers/m-point.pdf)
 requires relative perfectness of grade one. An argument applying it here
 would still need that hypothesis for the actual graph.
-The cusp identifies \(M_1\) with a marked stable trace, and the powered constructions exhibit different cusp modules in a fixed Chow fiber. A vanishing argument still requires a relation from the original global equations, as in the [opposite endpoint compatibility comparison](opposite_endpoint_moment_compatibility.md). The [invariant-limit calculation](intrinsic_limits_linked_rao_defects.md) tests which structures the actual equations retain in such limits.
+The cusp identifies \(M_1\) with a marked stable trace. Powered
+constructions exhibit different cusp modules in a fixed Chow fiber,
+and the quartic–quintic counterexample makes this trace nonzero.
+The [invariant-limit calculation](intrinsic_limits_linked_rao_defects.md)
+compares the structures retained by the actual equations in those limits.

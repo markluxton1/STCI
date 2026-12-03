@@ -261,10 +261,11 @@ non-invariant nonreduced CI arrangements, including the exceptional
 quartic component outside the invariant-CI Chow closure. It does
 not assert that these two equations generate the CI ideal.
 The first moment is half a perfect skew residue of first projection-
-line jets. Proving isotropy for all pairs satisfying this entire
-support-recognition incidence remains open. Full toric limits can
-lose generators, so a fixed invariant limit is still not a substitute
-for this actual equation gate.
+line jets. [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
+satisfies this exact incidence with pairing \(2\). Its moment survives
+the intrinsic limits, so their invariant pure hulls must be non-ACM.
+Full toric limits can also lose generators. The memberships remain a
+support-recognition test on the original pair.
 
 ## Cycle incidence versus actual equations
 

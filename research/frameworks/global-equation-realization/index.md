@@ -134,21 +134,23 @@ algebra. Neither calculation replaces full translated-support conditions.
 
 The [Hilbert-form control](../../arguments/torus/chow_hilbert_symplectic_form.md)
 shows why axis collapse and a Gorenstein center do not force isotropy.
-Parity projection gives actual sign-invariant CIs with the **same central
-binary CI** as any candidate, but with residual support in characteristic
-zero. Conversely, actual sign-breaking repeated translated sources exist,
-including a degree-sixteen pencil with no sign-eigen member. The
-[source controls](../../arguments/torus/sign_source_controls.md) retain zero
-moment while escaping those symmetry conditions. Thus neither the central
-CI nor sign breaking by itself supplies the full-support restriction. The
+For a hypothetical sole-support source in characteristic zero, parity
+projection gives a sign-invariant CI with the same central binary CI
+and residual support. Actual sign-breaking repeated translated sources
+can have zero or nonzero moment. The
+[zero-moment controls](../../arguments/torus/sign_source_controls.md)
+include a degree-sixteen pencil with no sign-eigen member.
+[STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
+has both rows mixed and \(M_1=1\) on its entire translated cycle. The
 [focused source account](../../arguments/torus/sign_symmetry_and_actual_sources.md)
 compares these controls with the concrete marked-boundary norm route.
 The [elliptic conjugate-carrier intersection](../../arguments/carriers/elliptic_conjugate_sources.md)
 gives a named entirely thick sector, with actual residual degree 48. Its
 source-denominator problem and the rank-twelve inverse-support problem
-remain distinct concrete tasks. The ordinary norm relation is universal
-for actual pairs, but its aggregate jet is the source residue again; a
-new geometric cancellation condition is required.
+remain distinct concrete tasks. Every actual translated-cycle pair gives
+an ordinary norm relation. Its aggregate jet equals \(-4M_1\), which is
+\(-4\) for R-0089. The normalized norm in that case fails descent
+through the marked cusp.
 
 [Formal normal geometry](../formal-normal-geometry/index.md) concerns local
 compatibility; [carrier normalization](../carrier-normalization/index.md)
@@ -247,11 +249,9 @@ for translated reduced support, provided the pair misses the
 canonically disjoint line \(V(x_0,x_3)\).
 Its first moment is \(M_1=\tfrac12\operatorname{Res}_{f_0,g_0}(ps-qr)\),
 an alternating perfect Gorenstein pairing of the actual first normal
-jets of the equations along that line. The universal obstruction is
-now the assertion that the image of the **joint complete spectral-
-Jacobian equation incidence** has isotropic first jets. No such
-isotropy theorem is established; a proper pair merely containing
-\(C\) can have nonzero pairing and residual degree twelve.
+jets of the equations along that line. The **joint complete spectral–
+Jacobian equation incidence** admits nonisotropic jets. R-0089 is a
+proper \((4,5)\) entire translated CI with pairing \(2\).
 
 ### Sole-support jet requirement and why it does not suffice
 
@@ -386,12 +386,11 @@ proved invariant reduced case
 (\(\delta=0\)), and isolates the
 nonreduced moving-quotient and
 two-endpoint gluing gap.
-It does **not** prove universal
-moment vanishing, a uniform
-degree cutoff, or that the
-necessary source inclusions
-admit a two-generator
-proper quotient.
+R-0089 realizes a nonreduced quotient
+with nonzero trace. The general
+recognition problem still asks when
+the source inclusions admit a proper
+two-generator quotient.
 
 ### Sharper full-paired Chow constraints from quadratic and cubic surfaces
 

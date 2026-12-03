@@ -16,8 +16,11 @@ account studies the map from actual homogeneous CI ideals to their Chow forms. I
 that two realizations of the same repeated translated cycle can have
 different first-order Chow images, and separates that phenomenon from the
 quadratic behavior of the first spectral coefficient at the displayed
-sources. The target remains the necessary implication actual whole
-translated CI cycle \(\Longrightarrow h_1=0\).
+sources. The formerly proposed universal implication actual whole
+translated CI cycle \(\Longrightarrow h_1=0\) is false by the
+[quartic–quintic counterexample R-0089](../../results/quartic_quintic_nonzero_first_moment.md).
+The displayed balanced families remain controls for the geometry of
+the source-to-Chow map; they do not realize a sole-supported CI.
 
 The **reduced translated incidence** means the reduced inverse image of
 the entire-translated-cycle locus under this source-to-Chow map. Regular
@@ -217,7 +220,9 @@ prescribed branches have the same \(P=0\) and distinct \(Q\). This
 distinguishes actual liftable splittings, not values of \(M_1\) on the
 fixed fiber. The exhibited moving cycle is balanced.
 
-### Embedded smoothing from reduced translated arrangements is closed
+<a id="embedded-smoothing-from-reduced-translated-arrangements-is-closed"></a>
+
+### A reduced Chow approach need not lift through the embedded source
 
 Every reduced translated arrangement is fixed as an embedded scheme by
 the intrinsic sign involution \(\iota(z,x,y,w)=(z,-x,-y,w)\). The
@@ -234,9 +239,41 @@ generators. Reduction modulo \(Q\) forces the coefficient of
 \(P^2+\tau HQ\) to vanish, since \(P^2\notin(Q)\); the other term
 cannot give \(HQ\) since \(H\) is not a multiple of \(Q\).
 This rules out all fully reduced translated splittings through this
-embedded source, not just the prescribed partially splitting arc above.
-The argument does not rule out that the same Chow point lies in the
-closure of reduced translated cycles, with a different embedded limit.
+embedded source in the fixed ambient space, not just the prescribed
+partially splitting arc above.
+
+The shared Chow point nevertheless is a limit of reduced translated
+CI cycles of the same type. Set
+\[
+ J_t=\bigl(P^2-t^2(z^3w)^2,\ Q^2-t^2(zw^3)^2\bigr).
+\]
+Both equations are monic binomials in \(P,Q\), respectively, and
+factor into the quartics
+\[
+ x^4-(1+\epsilon t)z^3w,\qquad
+ y^4-(1+\eta t)zw^3,\qquad \epsilon,\eta\in\{1,-1\}.
+\]
+For units \(a,b\), the pair \((x^4-az^3w,y^4-bzw^3)\)
+has the four translated components
+\(C_{[a:q:1]}\), where \(q^4=ab\). Their degrees exhaust its
+degree sixteen, and the torus intersection is generically reduced.
+The complete intersection has no embedded components, so it is the
+reduced union. Apply this with \(a=1+\epsilon t\) and
+\(b=1+\eta t\) over \(k((t))\), allowing an algebraic field
+extension for the roots. The sixteen full factors are distinct:
+different \(\epsilon\) give different first coordinates, and for
+fixed \(\epsilon\) the two choices of \(\eta\) give disjoint
+root sets. Their degrees exhaust the degree sixty-four intersection
+\(J_t\), which is therefore a reduced translated arrangement.
+
+The two degree-eight equations of \(J_t\) are monic in \(x\)
+and \(y\), respectively; their quotient is free on
+\(x^iy^j\), \(0\le i,j<8\), over \(k[[t]][z,w]\).
+Thus this is a flat embedded CI family with special fiber
+\(J_0=I_0=(P^2,Q^2)\). Its special cycle is exactly
+\(4\sum_{\zeta^4=1}[C_{[1:\zeta:1]}]\), the cycle of every
+\(I_\tau\). The cycle admits this reduced Chow approach, but for
+\(\tau\ne0\) the approach cannot have embedded limit \(I_\tau\).
 
 ## The first spectral coefficient is quadratically critical at zero-jet sources
 
@@ -340,15 +377,27 @@ already implicit in the first-jet formula. The known
 nonzero quadratic response while retaining a marked translated
 component and selected trace conditions; their residual cycles leave
 the translated family. Formula (D7) shows the same failure explicitly
-for the new differential witness. Thus neither unrestricted source
-tangents nor another free-jet response calculation answer the missing
-question. What must be understood is the image of the *actual
-whole-translated-cycle incidence* in these source deformation spaces,
+for the new differential witness. Thus unrestricted source tangents
+alone do not determine the image of the *actual whole-translated-cycle
+incidence* in these source deformation spaces,
 including whether it constrains the weighted support-block motion
-and the quadratic expression (D8). This is a necessary-image question;
-it asks neither for all realizations nor for sufficiency of balance.
+and the quadratic expression (D8) at these balanced sources. R-0089
+shows that the whole actual image need not be balanced. The local
+formulas here identify restrictions to test on a specified incidence
+component, rather than a missing universal vanishing mechanism.
 
 The synthesis stops here because the available exact comparisons
 identify a genuine embedded dependence of the map, but supply no
-further restriction on that incidence. Universal embedded smoothing from reduced translates is ruled out above.
-A separate Chow-image closure claim would require its own argument.
+further restriction on that incidence. Universal embedded smoothing
+from reduced translates in the fixed ambient space is false, even
+though the displayed shared cycle has a reduced CI Chow approach.
+Universal inclusion in the full fixed-degree reduced-CI Chow closure
+is also false by the [exceptional quartic cycle](quartic_hilbert_chow_limits.md#chow-closure-and-full-opposite-limits).
+Universal inclusion after spectral projection is false as well:
+[R-0089](../../results/quartic_quintic_nonzero_first_moment.md) gives a
+nonzero-moment \((4,5)\) source, whereas the same-degree reduced
+spectral image is empty. This refutes UM1, without providing sole
+support or settling the original STCI question.
+The [powered exceptional comparison](spectral_closure_degree_tests.md#powered-exceptional-cycles-full-nonclosure-and-spectral-closure)
+gives full Chow nonclosure in every type \((4,4n)\), while those
+same spectral polynomials admit reduced CI approaches of that type.

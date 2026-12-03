@@ -293,3 +293,10 @@ This gives a failure of flat image and linked residual to commute
 even over proper actual CI sources with pure linked subfamilies.
 It occurs in passing to the canonical images, not in their
 actual linkage in \(\mathbf P^3\).
+
+In the [elliptic line section's actual link](elliptic_line_residual_specialization.md),
+the full \((4,5)\) family remains a CI while the two linked pieces
+acquire matching embedded lengths five or three at \(p_z\), depending
+on the arc. The flat complement again has a punctual term absent
+from the special colon. Here it arises before taking a canonical
+image, and matching lengths need not give dual punctual modules.

@@ -10,6 +10,12 @@ The family discussion and its branch are represented by those
 reconstructions. Full transcript coverage of the two could not be verified.
 The linked proof owners give the scope of the independent checks.
 
+**Subsequent status.** [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md) gives \(M_1=1\) on an actual whole
+translated cycle. The relative Picard-zero chart survives on its
+stated carriers. A reference-cut argument forcing descent for every
+pair is ruled out. The older inverse-support and mate questions in the
+elliptic construction remain open, as does sole-support STCI.
+
 Throughout, retain the entire weighted cycle of an actual proper
 homogeneous CI unless otherwise indicated. Use [z:x:y:w]=[x0:x1:x2:x3],
 A=xy, B=zw, q=A/B, H(A,B)=prod(A-q_i B)^{n_i},
@@ -58,8 +64,8 @@ uses the original marked norm and has a different role.
 | Ramification from relative conductor, persistent canonical differential | [Relative conductor realization audit, §§5–6](relative-conductor-realization-audit.md#5-ramification-derived-from-the-conductor-rather-than-guessed) | The cubic and quadratic fibers have a common descent explanation; common differential is -dq |
 | Reference-cut speculation and its stopping decision | [Simultaneous endpoint restrictions, §5](endpoint-extension-and-reassessment.md#5-decision-at-the-end-of-the-first-pass-park-the-speculative-reference-cut-route) | A vanishing reference cut would require a construction from the actual pair. |
 
-The last two rows of positive relative geometry and the crossed-source
-construction are complementary, not competing claims to have solved UM1.
+The relative carrier geometry and the crossed-source construction
+study different restrictions on actual pairs.
 The research lead's redirection away from degree-by-degree examples,
 and later encouragement of the connections between actual functions,
 line bundles and endomorphisms, are part of the context. A suggestion
@@ -258,8 +264,9 @@ second copy of the investigation:
   give varying residual cycles in every type \((4r,4s)\) for \(2\le r<s\),
   with otherwise fixed translated part on the generic parameter open.
 
-The [current proof boundary](../../arguments/torus/universal_first_moment_proof_boundary.md#a-weaker-target-sufficient-for-stci-and-its-two-regimes)
-explains why these comparisons do not enlarge unconditional UM1 coverage.
+The [current proof boundary](../../arguments/torus/universal_first_moment_proof_boundary.md)
+separates the refuted universal claim from source-specific vanishing
+and the open question for sole support.
 
 ## 7. Review and preservation boundary
 
@@ -270,4 +277,4 @@ sign and local differential were independently reconstructed in the
 scope of §4. The [ordered Čech-to-Koszul sign](endpoint-framing-and-crossed-carrier.md#4-simultaneous-equation-compatibility-and-pole-reduction)
 was also independently checked. The moving-cut application of
 Rosenlicht retains its qualification in the companion note. The
-broader descent and branch questions in §6 remain open.
+branch questions in §6 retain their source-specific scope.

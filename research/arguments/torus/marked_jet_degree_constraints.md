@@ -159,4 +159,4 @@ with the stated conductor bounds. Their support conditions differ from
 the present central-root filter. The new criterion asserts no existence
 of an otherwise uncovered source satisfying it. It does not cover general
 central forms, the complementary degree range, or arbitrary higher
-nilpotence; UM1 for unrestricted repeated sources remains open.
+nilpotence. The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) has nonzero moment on a repeated translated cycle.

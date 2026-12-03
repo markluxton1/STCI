@@ -31,13 +31,14 @@ cusp. A normalized unit has the form \(1+bt\) modulo \(t^2\), and
 multiplication adds \(b\). Choose the sign for which the point \(P(q)\)
 has coordinate \(q\). For \(D=\sum_i n_iP(q_i)\) of positive degree \(m\),
 its class relative to \(mO\) is then \(M_1\). In characteristic zero,
-\(D\sim mP(M_1/m)\), with a unique smooth point in this role. UM1 says
-that this center of the full weighted divisor is the geometrically
-marked zero. Sending the center back along the pencil gives the
+\(D\sim mP(M_1/m)\), with a unique smooth point in this role.
+Balance means that this center is the geometrically marked zero.
+The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md)
+has a nonzero center. Sending the center back along the pencil gives the
 [mean quadric](canonical_quadric_pencil_geometry.md#a-mean-quadric-and-an-infinitesimal-intersection-criterion),
 the unique repeated member matching the weighted arrangement on the
-doubled infinity quadric. Equivalently the divisor belongs to \(|mO|\),
-which records the full Cartier multiplicities on the smooth locus. The familiar
+doubled infinity quadric. For a balanced cycle, the divisor belongs to
+\(|mO|\), preserving the full Cartier multiplicities on the smooth locus. The familiar
 collinearity criterion is its degree-three plane form. The
 [actual fixed cubic carrier](../../literature/cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
 supplies such a line from its mate, also when roots coincide.
@@ -218,7 +219,9 @@ For the spectral class the surviving datum is the first-order
 framed ratio \(b_D\), or the divided difference of
 \(h_D(\delta)^4\) for the actual norm.
 
-## The ordinary cusp is the sharp fixed target
+<a id="the-ordinary-cusp-is-the-sharp-fixed-target"></a>
+
+## Sharp targets for balanced and unrestricted norm germs
 
 The actual pair \(z^2y-x^3,\ y^4-xyw^2-zw^3\) gives
 \(h_D(t)=1-t^2-t^3\). On the torus the first equation sets \(u=1\)
@@ -227,19 +230,31 @@ exhaust Bézout. In characteristic zero
 \(-\log(1-t^2-t^3)=\sum_{r\ge1}(t^2+t^3)^r/r\) has a nonzero
 coefficient in every degree \(j\ge2\), since such \(j\) is a sum
 of twos and threes and the rational coefficients are positive.
-Thus no further universal power-sum vanishing beyond \(p_1\)
-can hold.
+This balanced source shows that no higher power sum vanishes
+universally even within the balanced class.
 
 With the sign scaling of the actual source, the two norm germs
 \((1-t^2\pm t^3)^4\) supply elements of orders two and three by
 taking their sum and difference after subtracting constants.
 Their products and \(t\)-adic closure generate \(k[[t^2,t^3]]\).
-Any closed \(k\)-subalgebra of \(k[[t]]\) containing all actual
-normalized norms must therefore contain the ordinary cusp ring.
-If it also contains an element with nonzero linear coefficient,
-it equals the normalization. Universal descent into the cusp
-ring remains equivalent to UM1.
+Every balanced source has norm germ in this cusp ring, so it is the
+smallest closed \(k\)-subalgebra containing the balanced norms.
+
+The [actual type-\((4,5)\) source](../../results/quartic_quintic_nonzero_first_moment.md)
+has spectral marks \(1,-1\) of lengths \(3,2\), and its normalized
+finite-cut norm is
+\[
+ N(t)=\bigl((1-t)^3(1+t)^2\bigr)^4=1-4t+O(t^2).
+\]
+An ambient diagonal scaling of the marks by \(\lambda\in k^\times\)
+realizes \(N(\lambda t)\). All nonzero linear coefficients therefore
+occur on actual sources of this type. Since \(N(t)-1\) is a uniformizer,
+formal inversion gives \(k[[N(t)-1]]=k[[t]]\). The full normalization
+is the smallest closed \(k\)-subalgebra containing all actual normalized
+norms. Moreover \(N(t)^s\) has linear coefficient \(-4s\) for each
+positive integer \(s\), so taking a positive power cannot give descent
+to the ordinary cusp in characteristic zero.
 
 Independent review reconstructed the pinch, invariant differential
 and both residue comparisons, the weighted determinant through
-blowdown, and the two actual norm germs generating the cusp ring.
+blowdown, and the two balanced norm germs generating the cusp ring.

@@ -10,8 +10,9 @@ Work over an algebraically closed field of characteristic zero. Let
 \(Y=V(F_a,G_b)\), \(a\le b\), be an actual proper homogeneous CI
 whose entire cycle is \(\sum_i n_i[C_{[w_i:u_i:v_i]}]\), with
 \(w_i u_i v_i\ne0\). Write \([z:x:y:w]=[x_0:x_1:x_2:x_3]\).
-The question is the necessary implication \(Y\Rightarrow M_1=0\).
-No converse or recovery of the defining surfaces is required here.
+The separator below detects \(M_1=0\) on such a source. The
+[quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md)
+has \(M_1=1\), so the separator is a restriction on actual sources.
 
 The [endpoint calculation](quadric_pencil_endpoint_residues.md#consequence-for-the-necessary-implication)
 identifies the precise task. Set \(c=a+b-2\), \(L=V(z,w)\), and write
@@ -234,8 +235,8 @@ avoiding \(L\). But
 Its binary residue is \(\lambda\mu\), so the critical separator
 fails for \(\lambda\mu\ne0\).
 
-This pair then has residual curves, as can be seen without assuming
-UM1. Substitution on any translated quartic shows that the only ones
+This pair then has residual curves. Substitution on any translated
+quartic shows that the only ones
 contained are \([s^4:s^3t:u st^3:t^4]\), \(u^4=1\): the two
 terms of \(F\) have different intrinsic weights, forcing \(v=1\)
 and \(u^4=1\). At each such component \(f,g\) are transverse
@@ -248,12 +249,10 @@ the cubic coefficient after eliminating the linear term is
 The four quartics account for degree \(4\cdot4\cdot3=48\),
 leaving residual degree \(144-48=96\).
 
-Thus this is a control of the proposed restriction argument, not a
-counterexample to the necessary implication. It pinpoints why an
-extension to all actual whole cycles must use the normal compatibility
-and full intersection multiplicities, even while retaining the same
-two global equations. The positive mechanism (G3) does use that actual
-scheme structure, through its residual and smallest source space.
+Thus (G7) tests the used-quadric restrictions with additional residual
+curves. The quartic–quintic counterexample fails the separator with
+the entire translated cycle. The positive mechanism (G3) retains its
+residual and smallest source-space hypotheses.
 
 ## Resulting research position
 
@@ -261,13 +260,12 @@ The forcing mechanism established here is control of the actual source
 space by residual cohomology, followed by the explicit separator (G1). The
 \((1,3)\) normal geometry gives useful hypotheses making that happen,
 and also supplies the concrete critical numerator space (G5).
-The tangent identities and exact restrictions on the used quadrics do
-not by themselves complete the argument. Universal gluing remains open.
+The tangent identities and exact restrictions on the used quadrics
+hold in their stated scope. Universal gluing fails in characteristic zero.
 
 The [completed restriction comparison](normal_motion_endpoint_restriction.md#the-exact-remaining-obligation-on-the-two-global-equations)
 requires no eigen-equation or residual-speciality vanishing. It shows
-that the desired class is already an endpoint socle class with coefficient
-\(2M_1/ab\). To prove universal gluing, a further actual-source argument
-must kill that coefficient, equivalently prove
-\(M_{03}\in(F,G,zw)\). There is no remaining independent problem of
-constructing a nonzero normal-motion lift of this particular class.
+that the desired class is an endpoint socle class with coefficient
+\(2M_1/ab\). Its vanishing is equivalent to \(M_{03}\in(F,G,zw)\).
+On the quartic–quintic counterexample this coefficient is \(1/10\).
+The binary residue is \(2\) and the critical-degree separator fails.

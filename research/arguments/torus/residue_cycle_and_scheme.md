@@ -51,12 +51,10 @@ the reduced translated-curve ideals, and is preserved by
 gives \(M_1=0\), and (CS1) gives \(\Theta=0\).
 
 For arbitrary \(n_i\), the cycle alone does not supply that scheme symmetry.
-In characteristic zero, whether every such actual CI has \(\Theta=0\)
-is precisely the unresolved universal first-moment question. There is no
-counterexample with nonzero \(\Theta\) and the stated whole-cycle condition
-in the established results. Proper pairs merely containing one translated
-curve do have nonzero-residue controls, but their residual cycles do not
-satisfy this condition. Sign-invariant ideals and one actual sign-eigen
+In characteristic zero, the [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md)
+satisfies the whole-cycle condition and has \(\Theta=2\). Proper pairs
+with nontranslated residual cycles furnish other controls on the weaker
+containment hypothesis. Sign-invariant ideals and one actual sign-eigen
 generator give additional repeated-cycle coverage; see the
 [actual-source norm argument](sign_symmetry_and_actual_sources.md#1-one-sign-eigen-equation-is-sufficient).
 

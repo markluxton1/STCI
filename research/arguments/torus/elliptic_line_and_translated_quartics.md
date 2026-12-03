@@ -114,19 +114,25 @@ translated \((3,4)\) curve.
 
 Along the nodal branch \(\lambda=0,\ \delta\ne0\), the residual cycle is
 always \(8L\), while the first moment of the **translated part** is
-\(-\delta\). Consequently a boundary term that accounts for this variation
-cannot depend only on the line and its cycle multiplicity. Such a term
-would have to distinguish how the two equations meet \(L\). Following
-the three quartics alone reveals another distinction at their common
+\(-\delta\). The [framed third-order transverse jet](elliptic_line_carrier_restriction.md#the-full-quintic-weight-space-and-the-residual-jet)
+of the generic embedded thickening on \(L\) recovers this variation.
+On the carrier section, the [residual Cartier correction](elliptic_line_carrier_restriction.md#the-cartier-correction-at-the-cusp)
+contributes the opposite of the moment at the spectral cusp.
+Following the three quartics alone reveals a separate distinction at their common
 endpoint: two paths with the same limiting Chow cycle leave embedded
 lengths five and three. [Endpoint calculation](elliptic_line_endpoint_limits.md#the-flat-limit-on-the-nodal-arc)
 
 At the cusp the quartic mate itself gives the line section after the
-cubic carrier equation is used. For a general proper CI whose entire
-cycle consists of translated quartics, the equations still give the
-fourth power of the normalized spectral polynomial as an ordinary norm.
-What geometric relation on the carrier would make that norm descend
-through the marked cusp when the carrier varies?
+cubic carrier equation is used. On the fixed quartic \(G\) and its
+reversed quartic family, a [finite map from the marked cusp to a plane section](elliptic_line_carrier_restriction.md#restricting-an-actual-mate-to-the-spectral-cusp)
+gives the principal spectral divisor for every actual mate with entire
+translated support. For a general proper CI whose entire cycle consists
+of translated quartics, the equations still give the fourth power of the
+normalized spectral polynomial as an ordinary norm.
+Descent through the marked cusp holds for the reversed carrier family
+above. The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md)
+has a nonzero linear norm coefficient on an entire translated cycle,
+so the ordinary norm persists beyond the descent class.
 [All-pair norm](spectral_boundary_modulus.md#every-actual-pair-has-such-a-product-of-norms)
 
 ## What happens to the older elliptic marking

@@ -25,8 +25,7 @@ previously described missing maps now have explicit constructions:
 - [The actual-source norm](../../arguments/torus/spectral_boundary_modulus.md)
   supplies an ordinary marked divisor relation for every actual pair after
   row replacement and normalization of hyperplane curves on integral factors.
-  Its aggregate jet is the source residue again; geometric cancellation
-  remains unproved.
+  Its aggregate jet recovers the source residue. For the [explicit quartic–quintic intersection](../../results/quartic_quintic_nonzero_first_moment.md) the normalized fourth-power norm has linear coefficient \(-4\) and fails cusp descent.
 - [Integral source jets](../../results/integral_first_jet_lifting.md) strengthen
   prescribed arithmetic tests, while fixed-carrier unit quotients retain
   deeper gluing and other polarized carriers retain frame conditions.
@@ -37,10 +36,11 @@ This is a common issue of retained generators, extensions and multiplication,
 not a theorem identifying all defect modules. The
 [elliptic contact/source comparison](../../arguments/carriers/elliptic_contact_and_spectral_comparison.md)
 and the carrier/graph and attachment mechanisms below remain independent
-sources of all-degree understanding. UM1 would exclude characteristic-zero sole support and is not
-an admission condition for progress on those routes. The
-[strategic queue](knowledge-gain-priorities.md#current-choice-and-reassessment)
-compares the resulting concrete tasks.
+source comparisons. Universal first-moment vanishing fails for two support
+components. Whether a pair can have the fixed quartic as its sole support
+remains open. The
+[strategic reassessment](knowledge-gain-priorities.md#current-choice-and-reassessment)
+records the implications for these routes.
 
 ## The entirely-thick branch on a specified actual carrier
 

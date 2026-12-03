@@ -8,7 +8,7 @@ In characteristic zero use \([z:x:y:w]\), \(C_{u,v}=[s^4:s^3t:ust^3:vt^4]\), \(u
 \[
 \mathcal H(A,B)=\prod_i(v_i A-u_i B)^{n_i}.
 \]
-For calculations on the finite spectral chart use \(q_i=u_i/v_i\), \(H=\mathcal H/\prod v_i^{n_i}\), \(M_1=\sum n_iq_i\). UM1 asks only for the necessary implication actual full-support CI \(\Rightarrow M_1=0\), not its converse.
+For calculations on the finite spectral chart use \(q_i=u_i/v_i\), \(H=\mathcal H/\prod v_i^{n_i}\), \(M_1=\sum n_iq_i\). The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) has nonzero moment on an actual entire translated cycle.
 
 The projection from \(L=V(z,w)\), disjoint from \(Y\), gives a finite flat rank-\(4m\) algebra over the longitudinal \(\mathbf P^1\). On \(zw\ne0\) multiplication by \(T=xy/(zw)\) has characteristic form \(H^4\), trace \(4M_1\); the ranks reflect projection degrees, not extra component multiplicities. Equivalently the graded finite free CI algebra over \(k[z,w]\) has \(\operatorname{Tr}(xy)=4M_1zw\). The graph of the pencil is the blowup of \((xy,zw)\); adjoining \(T\) gives a finite modification of \(Y\) by the established monic spectral membership and purity. The rational pencil is constant on each reduced component; use the weighted spectral zero-cycle rather than a dimension-preserving pushforward of a curve contracted to a point. In general \(T\) is not a global regular function on the original projective CI. A global constant would put the entire scheme on a smooth quadric (incompatible with its CI divisor classes). The finite modification alone does not select the distinguished zero of the affine spectral coordinate.
 

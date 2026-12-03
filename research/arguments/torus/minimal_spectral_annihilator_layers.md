@@ -4,8 +4,8 @@
 derivative-colon theorem, its whole-cycle CI control, the cofactor/ruling
 bounds, and the integral Frobenius transfer. A written-state review also
 checked the stronger pure-support scope and the complementary-torsion
-identity. These give structure and necessary degree constraints; the
-universal first-moment implication remains open.
+identity. These give structure and necessary degree constraints.
+The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) has nonzero first moment on the entire translated cycle.
 
 Work over an algebraically closed field of characteristic zero. Put
 \(S=k[z,x,y,w]\), \(A=xy\), \(B=zw\). Let \(J=(F_a,G_b)\),

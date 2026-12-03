@@ -201,9 +201,9 @@ the ideal. This is the existing local control in the
 [mixed-minor owner](contact_jacobians_and_hamiltonian_actions.md#the-actual-socle-and-a-projection-change-lemma),
 not a global translated-cycle counterexample.
 
-The universal necessary implication remains open. The joint Hamiltonian
-identities and their minimal-colon refinement identify invariant spectral
-layers, but their moments need not vanish separately. A successful
-extension must control how those layers fit in the actual CI algebra,
-or give a different direct argument for (H0); neither a divided
-Hamiltonian nor assumed ACMness of the colon supplies that step.
+The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) satisfies the joint Hamiltonian
+identities and has \(\Theta=2\), so (H0) fails as a universal implication.
+The minimal-colon refinement still identifies invariant spectral layers.
+The forcing argument applies when the indicated derivative is a
+nonzerodivisor and promotes the identities to an action on the actual
+ideal.

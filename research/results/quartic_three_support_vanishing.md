@@ -19,6 +19,13 @@ proofs:
       state: accepted
       basis: reconstructed
       at: "#review"
+  - name: residual conics and quartics on two-support carriers
+    at: "research/arguments/torus/two_support_residual_conics.md#the-mate-on-each-conic"
+    using: [STCI-R-0084]
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
 ---
 # Quartic support equations in every mate degree
 
@@ -56,9 +63,9 @@ covered without a separate higher-degree Rao calculation.
 
 For arbitrary multiplicities, the remaining quartic-generator candidates
 have exactly two distinct supports and distinct spectral marks: the
-one-support case is excluded by R-0001. This does not assert existence of
-an uncovered actual source. The \((4,5)\) partitions \((4,1)\) and
-\((3,2)\) remain the recorded small-degree possibilities.
+one-support case is excluded by R-0001. The \((4,5)\) profile \((3,2)\)
+is realized by [R-0089](quartic_quintic_nonzero_first_moment.md).
+The other possible profile \((4,1)\) remains open on varying carriers.
 
 ### Two-support reduction
 
@@ -83,14 +90,35 @@ so its generic CI algebras are curvilinear. This uses the inherited
 first-symbol calculation, not smoothness at the endpoints. The proof
 retains the exact global mate-order system and cofactor-jet conditions
 for the [annihilator transfer](chow_moment_residual_speciality.md).
-Neither two-support \((4,5)\) profile is excluded or constructed.
+
+### Entire quartic–quintic intersections
+
+In bidegree \((4,5)\) the three exact one-character loci are empty.
+The same quintic cuts the two residual conics on \(F=HL+\lambda Q_1Q_2\).
+Their degrees, their common tangent directions and the proper plane cuts
+of the CI exhaust the possible positions of \(L\).
+Every remaining source has common \(U,h\) and opposite spectral marks.
+After one diagonal change of coordinates its support is \(C_{1,1}\cup C_{1,-1}\).
+Its multiplicities are \((4,1)\) or \((3,2)\), up to interchange.
+Either choice gives \(M_1=(n_1-n_2)q_1\ne0\).
+[R-0089](quartic_quintic_nonzero_first_moment.md) realizes \((3,2)\).
+
+On the two-character carrier each used quadric cuts the known translate
+and a residual curve of class \((3,1)\). At the heavier translate,
+the residual must meet a shared endpoint or a singular point of the
+carrier on the translate. If all ten contacts are simple and away from
+the endpoints, the \((3,2)\) carrier is determined up to the stated
+coordinate changes. It has five singular contacts on the heavier
+translate. The \((4,1)\) profile is excluded on this open locus.
+[Residual conic comparison](../arguments/torus/two_support_residual_conics.md)
+and [two-character contact proof](../arguments/torus/two_support_overlap_quadric_residual.md)
 
 ## Limitations
 
-The theorem does not cover arbitrary two-support quartic sources or
-generators of degree at least five. It proves the marked moment relation,
-not cyclicity of the entire Rao-socle module or nullity of every available
-jet pairing. UM1 and unrestricted characteristic-zero STCI remain open.
+The all-mate vanishing theorem here applies to quartic carriers with at
+least three supports. The two-support result is a reduction, with the
+quartic–quintic conclusions above. The unrestricted characteristic-zero
+single-quartic STCI question remains open.
 
 ## Review
 
@@ -111,3 +139,7 @@ overlap and all-mate scope, then checked the written account. The extension
 reviewer independently checked the cofactor-jet transfer, row reparametrization
 and zero-Tor-class deduction. The generic-symbol and fixed-carrier
 Hodge/APic results retain their inherited review scopes.
+The joint review of PRs #198 and #199 independently reconstructed the
+residual conic degree and endpoint arguments, the coordinate-line
+exclusion, and the residual bidegree and smooth-contact bound on the
+two-character locus. These give necessary conditions on an actual mate.

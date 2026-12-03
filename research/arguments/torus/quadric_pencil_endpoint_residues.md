@@ -280,8 +280,10 @@ The [constructive gluing follow-up](critical_degree_quadric_gluing.md)
 shows how the accepted residual-speciality hypotheses force an actual
 eigen-equation, annihilate one first-normal row, and supply the explicit
 separator \(N=M_{03}|_{w=0}\). It also identifies critical numerators
-with quadric-normal motions by linkage and tests the extension to
-arbitrary repeated cycles. Universal existence is still open.
+with quadric-normal motions by linkage. The
+[quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md)
+has residue \(2M_1=2\), so (10) fails and the auxiliary separator
+does not exist on that actual entire translated CI.
 
 The [completed normal-motion restriction calculation](normal_motion_endpoint_restriction.md)
 sharpens the target: for an actual entire translated CI,
@@ -354,7 +356,9 @@ of the actual CI persists, the analogous division takes place in the
 [colon filtration of the full ideal](quadric_higher_order_attachment.md#the-all-order-attachment-relation).
 The two orders measure different things.
 
-### Outcome and next mathematical issue
+<a id="outcome-and-next-mathematical-issue"></a>
+
+### Whole-pencil reciprocity and one-endpoint stationarity
 
 The calculation tests an actual-source mechanism, including the
 entire quartic cycle, rather than discarding the equations in favor
@@ -362,36 +366,29 @@ of arbitrary divisor data. It proves that global reciprocity for
 these minors, all its parameter derivatives, and the local Jacobian
 normalization do not add an equation forcing \(h_1=0\): their
 displayed identities are algebraically satisfied for every weighted
-spectral divisor. This does not exclude an argument using other
-source-dependent numerators or a further consequence of the same pair.
-For instance, a construction of the single critical-degree section in
-(9)--(10) from the precise quartic support would suffice. A general
-global numerator supplies two endpoint classes whose residues cancel;
-one-sided vanishing requires an additional argument about those classes.
+spectral divisor. A global numerator supplies two endpoint classes
+whose residues cancel. The additional condition on an individual
+source is the critical-degree separation in (9)--(10).
 
-What remains to prove through this formulation is a **one-endpoint
-stationarity** consequence of the global source:
+In this formulation, balance is one-endpoint stationarity:
 \[
  \left.\frac{d}{dt}R_0(M_{12};t)\right|_{t=0}=0,
  \quad\text{equivalently}\quad R_0(M_{03};0)=0.
 \]
-Either would prove the required implication, with no converse,
-surface-recovery or classification requirement. It is not established
-by the present calculation. The already-reviewed disjoint-line
-first-jet identity identifies the latter scalar with
+For the quartic–quintic counterexample these quantities are \(4\)
+and \(2\), respectively. The disjoint-line first-jet identity
+identifies the latter scalar with
 \(\operatorname{Res}_{f_0,g_0}(ps-qr)\); the global-norm and
 generalized-Jacobian accounts identify the same first-order datum.
 The new contribution is the exact whole-pencil response and the
-compensation (6), which distinguish this missing stationarity from
+compensation (6), which distinguish one-endpoint stationarity from
 ordinary endpoint reciprocity and constancy of intersection length,
 together with the critical-degree gluing interpretation (9)--(10).
 
 The synthesis compared this response with the existing logarithmic
 graph account, ordinary norm, marked modulus, disjoint-line residue,
 and symplectic pullback. It yields the exact endpoint-separation
-interpretation but no additional universal vanishing. After the normal-motion
-comparison, the remaining step is to force the distinguished socle
-coefficient to vanish, equivalently \(M_{03}\in(F,G,zw)\), from the
-actual entire-cycle equations. Repeating global residue sums or
-intersection-length calculations would not resolve that step. The
-scope of the established UM1 classes is unchanged.
+interpretation. After the normal-motion comparison, the same
+condition is \(M_{03}\in(F,G,zw)\). The counterexample violates
+this membership while satisfying whole-pencil reciprocity. The
+established balanced classes retain their scope.

@@ -276,8 +276,8 @@ Then
 This is the established first-jet identity expressed through the
 canonical quadrics. The residue is known to vanish on the
 [proved CI classes](universal_first_moment_proof_boundary.md#target-and-proved-coverage),
-including every reduced translated CI. Its vanishing for arbitrary
-repeated actual CIs is precisely the remaining UM1 implication.
+including every reduced translated CI. For the [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md), this
+comparison gives nonzero total bending proportional to \(M_1=1\).
 
 The [existing symplectic picture](chow_section_spectral_geometry.md#geometric-meaning-of-the-existing-symplectic-identity)
 uses the same quadric equation in each finite-projection fiber:
@@ -348,8 +348,9 @@ quadric positions in a relative family. The
 all-cases comparison with the cusp, using a finite graph of the actual
 source. Its weighted residual representative is effective Cartier at
 zero moment, and its [genus and flat limits](spectral_carrier_genus_and_limits.md)
-give a geometric test for this distinction. The equations'
-implication to Cartier descent remains open.
+give a geometric test for this distinction. The quartic–quintic
+counterexample shows that the equations can give a cycle without
+effective Cartier descent.
 
 The synthesis with the modulus, Hamiltonian, residue, normal-structure,
 carrier and interpolation accounts yields the recovery and restriction-rank

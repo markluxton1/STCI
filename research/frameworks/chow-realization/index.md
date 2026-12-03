@@ -7,7 +7,7 @@ scope: "#scope"
 bridges: "#bridges"
 relations:
   - kind: uses
-    from: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088]
+    from: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089]
     to: [STCI-F-0010]
     at: "#scope"
 ---
@@ -15,28 +15,38 @@ relations:
 
 ## Current research direction
 
-UM1 is the current focus. Use the homogeneous Chow polynomial itself as the primary coordinate object:
+The adopted UM1 objective is closed. The research lead chooses the
+successor direction. The [current research priorities](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+record the disposition.
+
+Use the homogeneous Chow polynomial as the primary coordinate object:
 \[
  [R_Z]=[\prod_i R_{C_i}^{n_i}]\in\mathbf P H^0(\operatorname{Gr}(2,4),\mathcal O(4m)).
 \]
 The full paired Chow coefficient polynomial is a convenient presentation of the cycle coordinates; the binary spectral polynomial is a projection, not a substitute for the full paired data. The torus action remains relevant through its induced action on Chow forms, including weights and equivariant degenerations. Do not use transverse torus coordinates as a parallel coordinate model; the existing parametrization below identifies the family and the historical formulas.
 
-The purpose is to understand the birational geometry of the moduli of these Chow configurations, the forgetful maps on marked configurations (subcycle correspondences after forgetting labels), their images, fibers, and compatibility on collisions, and their relationship to the actual CI realization locus. Begin with the [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md), [marked boundary](../../arguments/torus/marked_chow_configuration_boundary.md), [relative projectivities](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces) and [proof boundary](../../arguments/torus/universal_first_moment_proof_boundary.md).
+This framework studies the birational geometry of the moduli of these Chow configurations, the forgetful maps on marked configurations (subcycle correspondences after forgetting labels), their images, fibers, and compatibility on collisions, and their relationship to the actual CI realization locus. Begin with the [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md), [marked boundary](../../arguments/torus/marked_chow_configuration_boundary.md), [relative projectivities](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces) and [proof boundary](../../arguments/torus/universal_first_moment_proof_boundary.md).
 
-The homogeneous spectral coefficient \(h_1=[A^{m-1}B]\mathcal H_\sigma\) defines the ambient balanced locus; in the translated interior \(M_1=-h_1/h_0\). **In characteristic zero, UM1 asks only that actual proper homogeneous CI with entire translated cycle implies \(h_1=0\)**, equivalently \(R_{a,b}\subseteq V(M_1)\). It asks neither for the converse nor for equality with the balanced locus. Complete realization criteria and universal smoothing are separate questions; balanced cycles outside the CI image do not weaken UM1. Keep homogeneous factor coordinates and all six Plücker coordinates, with the [homogeneous invariant ring and classical quartic](../../arguments/torus/chow_section_spectral_geometry.md#homogeneous-intrinsic-invariants-and-the-classical-chow-factor) and simultaneous symmetry quotients as the primary formulation. Seek structural understanding, including geometry that does not immediately decide vanishing.
+The homogeneous spectral coefficient \(h_1=[A^{m-1}B]\mathcal H_\sigma\)
+defines the balanced locus, with \(M_1=-h_1/h_0\) on the translated
+interior. [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
+refutes UM1 in characteristic zero. Its proper \((4,5)\) pair has entire
+cycle \(3[C_+]+2[C_-]\) at spectral marks \(+1,-1\), so \(M_1=1\) and
+\(h_1\ne0\). The fixed-quartic single-support assertion remains open.
+Keep the homogeneous factors and all six Plücker coordinates in the
+[homogeneous invariant ring and classical quartic](../../arguments/torus/chow_section_spectral_geometry.md#homogeneous-intrinsic-invariants-and-the-classical-chow-factor).
 
-The fixed quartic is rational. Genus one enters through the spectral
-positions of its translates. With their actual multiplicities they give a
-divisor \(D\) of degree \(m\) on the marked cuspidal cubic \(E\) with
-origin \(O=P(0)\). Its class \([D-mO]\in\operatorname{Pic}^0(E)\simeq
-\mathbf G_a\) has additive coordinate \(M_1\). The organizing question
-is whether the divisor cut by the second equation on each carrier
-gives a relation with the common consequence \([D-mO]=0\). It suffices
-to show \(N[D-mO]=0\) for some \(N>0\) in characteristic zero. For the
-sole-supported cycle \(m[C]\), the fixed mark \(q=1\) gives \(M_1=m\ne0\).
-[The marked divisor and the question for varying carriers](../../literature/cuspidal_periods_relative_classes.md#open-question-on-recovering-a-spectral-plane-section)
+The fixed quartic is rational. Genus one enters through the divisor \(D\)
+of weighted spectral marks on the marked cusp \(E\). Its class
+\([D-mO]\in\operatorname{Pic}^0(E)\simeq\mathbf G_a\) has coordinate
+\(M_1\). For the reversed quartic family a finite map from \(E\) to a
+plane section of the carrier pulls the actual mate back to a function
+with divisor \(D-mO\), in every mate degree. In R-0089 the class is
+nonzero, and every positive multiple remains nonzero. The pullback
+description gives a balance mechanism on its specified carrier family.
+[Actual-mate restriction](../../arguments/torus/elliptic_line_carrier_restriction.md#restricting-an-actual-mate-to-the-spectral-cusp)
 
-In characteristic zero the [product Chow image is the symmetric power of the single-orbit Chow surface](../../arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power), including repeated and boundary factors. This supplies the cycle base for comparing forgetful maps with the actual CI source. The [general geometric program](../../investigations/proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) connects the moduli spaces, forgetful maps and realization locus; choose examples when they illuminate these questions, reveal new phenomena or test constructions, rather than treating a particular collision as the research agenda.
+In characteristic zero the [product Chow image is the symmetric power of the single-orbit Chow surface](../../arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power), including repeated and boundary factors. This supplies the cycle base for comparing forgetful maps with the actual CI source. The [general geometric program](../../investigations/proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) connected the moduli spaces, forgetful maps and realization locus in the UM1 investigation. Its examples tested constructions and isolated behavior at particular collisions.
 
 The [geometric synthesis](../../arguments/torus/geometry_of_translated_intersections.md)
 distinguishes the extension of the ambient coordinate algebra from the
@@ -50,7 +60,8 @@ it from an exceptional carrier correction. The
 [inversion-twist comparison](../../arguments/torus/inversion_twisted_crosses.md)
 and [translated splitting test](../../arguments/torus/actual_ci_chow_deformation_geometry.md#the-fixed-chow-point-does-not-determine-liftable-translated-splittings)
 give two ways the actual equations retain information invisible at a
-fixed Chow point. Neither enlarges the proved vanishing locus.
+fixed Chow point. The scoped balance results and their hypotheses are
+recorded in the [proof boundary](../../arguments/torus/universal_first_moment_proof_boundary.md).
 
 The [ordinary blowup dictionary](../../arguments/torus/separated_longitudinal_cusp_cut.md#an-ordinary-blowup-model-of-the-separated-scheme)
 and the [marked conductor gluing](../../arguments/torus/tropical_thickenings_and_endpoint_duality.md#functions-marked-actions-and-tangent-data-in-the-gluing-diagram)
@@ -73,8 +84,10 @@ inside a fixed Chow fiber, without requiring an invariant original CI.
 The longitudinal limits preserve the entire Chow point and hence
 \(h_1\). An invariant ACM **pure hull** is already enough to compute
 its vanishing, even when the full limit is non-CI and has embedded
-points. The remaining source-dependent question concerns the contribution
-of the section-parity defect when the pure hull is non-ACM.
+points. The nonzero moment of R-0089 is preserved by these limits. Each
+invariant pure hull of that source must therefore be non-ACM. The
+section-parity defect records part of the marked multiplication of
+such hulls.
 The [specialization head comparison](../../arguments/normal-geometry/source_specialization_and_linkage.md#the-section-defect-head-survives-endpoint-removal)
 identifies its actual-family source under the full-fiber saturation
 hypothesis. A [free multiplication filtration](../../arguments/torus/chow_section_parity_defect.md#4-a-multiplication-filtration-is-sufficient)
@@ -84,20 +97,21 @@ strictness control is not a possible CI boundary. The
 cannot give such a free flag: every proper lifted stage is nonfree
 and its reflexive hull is all of \(N\). A different free flag only
 [to first order](../../arguments/torus/chow_section_parity_defect.md#5-only-the-first-order-pairing-needs-to-vanish)
-would suffice, but UM1 needs only the weaker cross-pairing cancellation.
-Neither is known for arbitrary actual CI limits. The
+forces balance under its cross-pairing hypothesis. R-0089 supplies an
+actual source whose moment-preserving limits cannot satisfy a general
+criterion of that kind. The
 [selected-block family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
 has two non-ACM pure hulls even at zero moment.
 The [actual flat transform](../../arguments/torus/chow_hilbert_source_geometry.md#5-a-flat-transform-retaining-the-actual-degeneration)
 supplies a finite-flat cyclic model on a modified base without requiring
-an ACM pure hull. It retains the full Rees source and unchanged moment,
-but no automatic vanishing of its pulled-back two-form is proved.
+an ACM pure hull. It retains the full Rees source and unchanged moment.
+The trace two-form of R-0089 is nonzero on the original projection base.
 The [marked inverse-duality map](../../arguments/torus/chow_flat_transform_marked_duality.md)
 is additional structure supplied by the actual equations. Its explicit
 quartic comparison separates degeneration of the equation marking from
 loss of Gorensteinness: the residue pole and Jacobian zero cancel even
-on a CI flat transform. No extra numerator order can be required for
-UM1; an actual balanced source fails that stronger condition.
+on a CI flat transform. The extra numerator order already fails on a
+balanced actual source.
 
 ## Scope
 
@@ -132,14 +146,16 @@ geometry](../spectral-roots/index.md).
 
 The [homogeneous-coordinate conversation coverage map](../../arguments/torus/chow_homogeneous_endpoint_conversation_coverage.md) records the full development through the [crossed endpoint filtrations and simultaneous liaison](../../arguments/torus/chow_endpoint_plane_filtrations.md) and [spectral Sylvester module and cores](../../arguments/torus/chow_endpoint_spectral_module_and_cores.md). The actual Sylvester module retains embedded data. The two endpoint families jointly recover the degree-\(a\) generator space precisely when the stated liaison cohomology vanishes, equivalently when the two core conditions leave no additional sections. Independent correctness review reconstructed these source-recovery and core applications at the scope recorded by their proof owners.
 
-The [November 30 stopping decision](../../arguments/torus/chow_endpoint_spectral_module_and_cores.md#8-research-assessment-and-stopping-point-november-30) parks further endpoint and corner-conductor calculations that recover the known separate-residue criterion \(h_1=0\). The [bounded comparison from the actual equations to cusp descent](../../investigations/dec01-cuspidal-family/relative-conductor-realization-audit.md#8-strategic-consequence) remains active in the [research queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment). It asks for a relation imposed by the same two equations that forces the marked degree-zero class on the cusp to vanish.
+The [November 30 stopping decision](../../arguments/torus/chow_endpoint_spectral_module_and_cores.md#8-research-assessment-and-stopping-point-november-30)
+parks repeated calculations recovering the separate-residue criterion.
+The cusp and endpoint tests detect the same scalar; R-0089 shows that
+the equations need not make it vanish.
 
 ## Fiber geometry and recognition tools
 
 The results below describe which data the source and cycle maps retain.
-They can be used to test a proposed source argument. For UM1 the target is
-the first coefficient of an actual CI, and that coefficient is fixed on
-every spectral fiber.
+The first coefficient is fixed on every spectral fiber. The other
+coordinates and the embedded scheme can vary within that fiber.
 
 The [full-Chow fiber classification](../../arguments/torus/full_chow_scheme_fibers.md)
 describes every embedded scheme over a fixed cycle by its generic primary
@@ -158,11 +174,10 @@ For a specified pure lift, the
 [central-length and socle test](../../arguments/torus/chow_fiber_ci_recognition.md)
 decides that condition and constructs its equations: the graded Artin
 reduction at the fixed disjoint line must have length \(4m\) and socle
-dimension one. For arbitrary multiplicity, asking whether these two tests
-force \(h_1=0\) is [exactly UM1](../../arguments/torus/chow_fiber_ci_recognition.md#arbitrary-multiplicity-and-the-first-moment-question),
-still unresolved. The [conditional Hilbert-image geometry](../../arguments/torus/chow_hilbert_source_geometry.md#4-why-a-hypothetical-lift-need-not-be-a-symplectic-resolution)
-explains why a hypothetical nonzero-moment lift does not supply a
-birational symplectic resolution. The [explicit CI fibers for \(m\le4\)](../../arguments/torus/low_degree_ci_chow_fibers.md)
+dimension one. R-0089 satisfies both tests with \(h_1\ne0\).
+The [Hilbert-image comparison](../../arguments/torus/chow_hilbert_source_geometry.md#4-why-a-hypothetical-lift-need-not-be-a-symplectic-resolution)
+separates a nonzero-moment lift from a birational symplectic resolution.
+The [explicit CI fibers for \(m\le4\)](../../arguments/torus/low_degree_ci_chow_fibers.md)
 classify actual schemes, including uniqueness over the cubic-cycle families
 and the invariant/exceptional quartic fibers. After removing its common
 scaling parameter, the invariant quartic source is a double cover of the
@@ -245,8 +260,8 @@ zero scheme of a relative Picard class, including over nonreduced
 coefficient bases. The common cusp quotient records the first descent
 equation.
 The [cuspidal-family coverage map](../../investigations/dec01-cuspidal-family/coverage-and-second-pass.md)
-also traces the open question of extending conductor descent to
-arbitrary actual pairs. The
+records the original comparison. R-0089 separates descent on that
+carrier chart from arbitrary actual pairs. The
 [exact crossed-parity incidence](../../arguments/torus/sign_source_controls.md#exact-translated-cycle-incidence-in-the-parity-family)
 keeps the reduced support fixed throughout its translated locus.
 For a cycle without a nonempty balanced subcycle, that reduced
@@ -301,14 +316,16 @@ keeps just the first cusp gap and admits a finite graph from every actual
 source. Effective Cartierness of the weighted representative is equivalent
 to zero moment. The [genus and flat-limit comparison](../../arguments/torus/spectral_carrier_genus_and_limits.md)
 exhibits a jump of one and a compensating embedded point for those
-representatives. The [relative formula](../../arguments/torus/spectral_carrier_genus_and_limits.md#the-relative-image-and-its-exact-base-change-defect) describes that correction as Tor on the balancing divisor, including at repeated roots, and compares it with the actual cusp order. The source-to-Cartier implication remains the open step.
+representatives. The [relative formula](../../arguments/torus/spectral_carrier_genus_and_limits.md#the-relative-image-and-its-exact-base-change-defect) describes that correction as Tor on the balancing divisor, including at repeated roots, and compares it with the actual cusp order.
+For R-0089 the pure weighted representative on the intermediate surface
+fails effective Cartierness at the cusp.
 The [subcycle linkage comparison](../../arguments/torus/spectral_subcycle_linkage.md) relates splitting the cycle, actual residual colons, and the conductor test for the linked dualizing frame.
 The [normal-motion restriction](../../arguments/torus/normal_motion_endpoint_restriction.md)
 and [higher-order attachment](../../arguments/torus/quadric_higher_order_attachment.md)
 retain different parts of the two original equation restrictions.
-The image condition recovers zero moment as an equivalence. A source
-argument would have to force that image condition or another vanishing
-relation.
+The image condition recovers zero moment as an equivalence. R-0089
+has nonzero opposite endpoint residues and fails the one-sided lift
+at the distinguished cut.
 
 The [full-support compatibility test](../../arguments/torus/full_translated_support_compatibility.md)
 uses a Jacobian-weighted squarefree spectral equation and the full
@@ -327,8 +344,8 @@ the CM hypothesis that fails for the natural enlarged ideal. Its
 [explicit marked comparison](../../arguments/torus/marked_residual_complex_comparison.md)
 retains the actual equation derivatives and central Tor defect. The
 natural support homotopy detects only \(K_0P\), already zero by socle
-degree; the actual mixed cofactor correction still needs a vanishing
-argument on the full source incidence.
+degree. The mixed cofactor retains the marked residue, which can be
+nonzero on the full source incidence.
 
 The reviewed [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
 and [second-layer response theorem](../../arguments/torus/second_layer_source_compatibility.md)
@@ -377,21 +394,27 @@ reduced whole-translated incidence. At these sources the first-normal
 equation layers vanish, so the first moment is stationary to first order;
 its leading possible variation on translated arcs is the quadratic residue
 of their first-layer variations. The [endpoint determinant factorization](../../arguments/torus/opposite_endpoint_moment_compatibility.md)
-separates the moment from a cyclicity factor: missing-coefficient evaluation
+separates the moment from a cyclicity factor. Missing-coefficient evaluation
 has ranks twelve and fifteen in that family, despite the fixed cycle.
-An independently constructed depressed spectral divisor with proportional
-actual root lengths would transfer balance, but no universal source theorem
-supplies it. These comparisons sharpen the realization gap without enlarging
-the proved UM1 classes.
+The degree-\((8,8)\) [reduced Chow specialization](../../arguments/torus/actual_ci_chow_deformation_geometry.md#a-reduced-chow-approach-need-not-lift-through-the-embedded-source)
+reaches that Chow point through the unsheared source. The non-invariant
+embedded source cannot be a Hilbert limit of reduced translated
+arrangements. For R-0089 the stronger cycle-level obstruction applies
+also: the nonzero \(h_1\) excludes its Chow point from the closure of
+balanced realized cycles on the translated interior. This includes the
+cycles of reduced translated CIs and of sign-invariant translated CIs.
+In the same bidegree the invariant and reduced entire-translated spectral
+images are empty, so R-0089 also disproves universal same-degree inclusion
+in their spectral closure.
+[Spectral inclusion test](../../arguments/torus/spectral_closure_degree_tests.md#the-quarticquintic-counterexample-also-defeats-spectral-inclusion)
 
 The [connected source/Chow synthesis](../../arguments/torus/chow_source_compatibility_synthesis.md)
-reconciles these descriptions: UM1 is a distinguished Hamiltonian nullity
-condition on the actual paired-Chow image; filtered linkage maps its marked
-source jets, while spectral Fitting modules and boundary norms retain the
-same weighted determinant. Every translated cycle has a punctured cyclic
-Hilbert lift, but extension through the projection origin must preserve
-coordinate generation and the central binary CI. These comparisons locate
-one source-compatibility question, with no new unconditional vanishing class.
+relates the trace two-form to the marked jets, spectral Fitting modules,
+and boundary norms. The \((4,5)\) counterexample has nonzero trace
+two-form \(2\,dz\wedge dw\) despite exact translated support. Every
+translated cycle has a punctured cyclic Hilbert lift. Extension through
+the projection origin must still preserve coordinate generation and a
+central binary CI.
 The subsequent [relative first-jet theorem](../../arguments/torus/relative_chow_source_jets.md)
 proves arbitrary base-change compatibility for the sign-invariant quotient's
 first projection-normal layer. On actual proper-CI traits it separates
@@ -409,10 +432,10 @@ The [jet-degree criterion](../../arguments/torus/marked_jet_degree_constraints.m
 uses actual nilpotence and central binary roots as a complementary test.
 Combining the equation-space comparison with existing extreme-component
 geometry gives a [proper invariant limit with the same entire cycle](../../results/quartic_three_support_vanishing.md)
-in every mate degree for three or more quartic supports, with arbitrary multiplicities. Every quartic source
-with multiplicities at most two is therefore covered; the proposed
-three-double probe is retired as an open vanishing task. The remaining
-quartic candidates have two supports. The
+in every mate degree for three or more quartic supports, with arbitrary
+multiplicities. The theorem and the low-degree classification cover all
+quartic sources with multiplicities at most two. The nonzero-moment
+quartic witness has two supports and a triple component. The
 [sign-linked projection-line argument](../../arguments/torus/marked_pairing_rao_socle.md#a-residual-cut-by-the-projection-line-forces-a-cyclic-pair)
 also covers the whole simple/double range \(b\ge2a-2\), including
 every such quintic source. At equality the two marked classes reduce
@@ -438,11 +461,14 @@ identifies the annihilator cross-pairing with the Rao socle-to-head map,
 strengthening square-zero tests and isolating the ambient row-transfer
 condition for larger multiplicities. The
 [two-support carrier reduction](../../arguments/torus/two_support_quartic_source_reduction.md)
-places possible nonzero-moment quartic sources, for every mate degree, on
-three common-cubic loci. Its actual mate-order system and cofactor jets
-connect the equation-space and higher-layer formulations. The two
-\((4,5)\) profiles remain open; the completed probe stops at this
-global interpolation question rather than expanding into special cases.
+places nonzero-moment two-support quartic sources on three common-cubic
+loci. In \((4,5)\) [residual conics](../../arguments/torus/two_support_residual_conics.md)
+exclude all three exact one-character loci. R-0089 realizes the \((3,2)\)
+weights on an overlap of two common-cubic loci. Its extreme intrinsic
+quartic components each have a linear factor. On that fixed quartic,
+the [full mate classification](../../results/quartic_quintic_nonzero_first_moment.md#all-mate-degrees-on-this-quartic)
+gives exactly degrees \(5j\), with cycles \(3j[C_+]+2j[C_-]\) and
+mate sections proportional to \(G^j\).
 
 The [general whole-cycle comparison](../../results/whole_cycle_cofactor_and_spectral_comparison.md)
 now proves generic cofactor existence and fixed-mate uniqueness on integral
@@ -450,8 +476,9 @@ carriers regular at the support's generic points. Its exact extension
 classes and the critical functional retain the marked products. The
 first class is confined to the singular locus of the conjugate carrier
 and can be nonzero on a balanced actual source. The second has a
-fixed-twist Rao description by liaison. The same
-scalar is the central residue of \(J_{zw}\), with
+fixed-twist Rao description by liaison. In R-0089 the marked row
+functional evaluates to \(2\). The same scalar is the central residue of
+\(J_{zw}\), with
 \(qJ_{xy}=2J_{zw}\) regular even when \(q\) does not preserve the
 annihilator lattice.
 Characteristic polynomials retain the weighted cycle; the residual lift
@@ -459,31 +486,25 @@ and nilpotent multiplication still carry additional source information.
 
 The reviewed [relative tropical spectral limit](../../arguments/torus/relative_tropical_spectral_limits.md) uses a Losev–Manin spectral forgetful fiber, a full dual probe on the paired Chow quotient, and a one-ray toric refinement preserving the binary polynomial under a common diagonal projective action. The unaugmented tropical arrangement and ordinary fixed Chow limit lose the trace condition; the augmented contracted matroid detects its vanishing exactly. The actual first-jet residue is unchanged by the action, and the resolved source-line cocycle is isotrivial. The [two-sided boundary jet control](../../arguments/torus/spectral_toric_boundary_jet_control.md) shows that the full initial ideals and arbitrarily deep finite boundary jets in the opposite block-action directions do not determine the source pairing uniformly in degree among proper containing pairs. These controls have residual support. The remaining question is whether exact support incidence supplies a new compatibility across the two-dimensional spectral-character kernel, beyond the existing intrinsic-torus framework, or whether a non-isotrivial source degeneration preserves the normalized coefficient. The stated toric and two-slot control calculations have independent correctness review.
 
-The first moment \(M_1=\sum_i n_i u_i/v_i\) is a linear Chow-coefficient
-test and is nonzero on every single-support cycle in characteristic zero.
-Vanishing on the entire actual CI image in every bidegree would therefore
-exclude sole support. The identity with an actual [first-jet
-residue](../../arguments/torus/spectral_jacobian_first_jet_bridge.md)
-makes the vanishing conjecture a question about homogeneous sources.
-The proved cases include [specified one-generator coordinate cone
+The first moment \(M_1=\sum_i n_i u_i/v_i\) is nonzero on every
+single-support cycle in characteristic zero. Its equality with half the
+actual [first-jet residue](../../arguments/torus/spectral_jacobian_first_jet_bridge.md)
+gives a necessary nonzero pairing for a hypothetical sole-support pair.
+The proved balance cases include [specified one-generator coordinate cone
 jets](../../arguments/torus/chow_trace_cone_jets.md), [sign-invariant ACM
 ideals or a sign-eigen CI generator](../../results/chow_acm_parity_vanishing.md),
 and [linkage criteria covering one double or one triple component with
 simple companions in characteristic zero](../../results/chow_moment_residual_speciality.md).
-Actual repeated sign-breaking examples can have zero moment.
-The [ordinary carrier
-norm](../../arguments/torus/spectral_boundary_modulus.md#every-actual-pair-has-such-a-product-of-norms)
-exists for every actual translated-cycle pair. Its aggregate first jet
-recovers the source residue, and a geometric cancellation criterion
-covering all pairs remains open.
-The [spectral pole and addition](../../arguments/torus/spectral_cusp_pole_and_addition.md)
-explain how the same residue is read by the cusp differential and by
-the divided difference of a nodal gluing ratio. At spectral infinity,
-with \(t=1/q\), the normalized norm begins \(1-4M_1t+O(t^2)\).
-Two known actual norm germs already generate
-\(k[[t^2,t^3]]\) as a closed \(k\)-algebra, so universal descent to
-this ring hinges exactly on the missing linear term.
-[Sharpness of the ordinary cusp](../../arguments/torus/spectral_cusp_pole_and_addition.md#the-ordinary-cusp-is-the-sharp-fixed-target)
+
+The [ordinary carrier norm](../../arguments/torus/spectral_boundary_modulus.md#every-actual-pair-has-such-a-product-of-norms)
+exists for every actual translated-cycle pair. The
+[spectral pole and addition](../../arguments/torus/spectral_cusp_pole_and_addition.md)
+read its first jet through the cusp differential and the divided difference
+of a nodal gluing ratio. At spectral infinity its normalized expansion is
+\(1-4M_1t+O(t^2)\), with \(t=1/q\). The norm of R-0089 has linear
+coefficient \(-4\) and fails descent to \(k[[t^2,t^3]]\). The ordinary
+principal-divisor relation still holds.
+
 One [Weierstrass line section](../../arguments/torus/elliptic_line_and_translated_quartics.md)
 exhibits all three group laws on the same marked divisor family. Its
 plane Picard relation holds everywhere, its spectra are centered on a
@@ -546,23 +567,18 @@ models](../../arguments/torus/relative_arrangement_blowup_family.md#8-a-higher-m
 do not cover those arrangements. General Rees specialization, flat
 collision lifts and joint intersection lengths require additional arguments.
 
-**Universal first-moment conjecture.** Relate the actual two-generator source to
-the moment or endpoint different without imposing a sign or cone-jet
-hypothesis. A vanishing theorem would separate the realization locus
-from all single-support cycles. The [strategic
-queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-sets UM1 as the sole active objective. Seek geometric relations from the
-same two equations that constrain the paired Chow image at generic points
-of actual realization components. Special families are controls for what
-the maps retain and for the hypotheses of proposed relations.
+**Actual image and single support.** The \((4,5)\) witness lies outside
+the balanced locus. The single-support points still require a separate
+realization test using the same two equations. The
+[proof boundary](../../arguments/torus/universal_first_moment_proof_boundary.md)
+records the remaining scopes of the vanishing arguments.
 
 The [trace and simultaneous-projection
 investigation](../../investigations/trace-residue-projection-geometry/index.md)
 compares the Jacobian data of the same two equations in complementary
-projections. Its explicit quartic control has nonzero central residue
-despite satisfying the tested first-order congruences. The pair lies
-outside the full translated-cycle locus, so a vanishing argument still
-needs a condition that uses global support beyond those congruences.
+projections. Its quartic control has nonzero central residue despite the
+tested first-order congruences but also has residual support. R-0089 is
+a full translated-cycle witness with nonzero central residue.
 
 The provisional [cycle-first coefficient synthesis](../../arguments/torus/transverse_coefficient_realization_synthesis.md)
 compares the same homogeneous source across the product models, quadric
@@ -574,8 +590,9 @@ across collisions and comparison with actual nonreduced CI structures.
 
 The reviewed [residual-plane boundary model](../../arguments/torus/residual_plane_poisson_boundary.md)
 shows that even the correct plane-CI length split and constant derived
-boundary data do not imply the needed paired-scaling nullity. A comparison
-must retain the same global equations throughout the pencil. The focused
+boundary data do not imply paired-scaling nullity. A comparison of
+restricted classes can retain the same global equations throughout the
+pencil. The focused
 [full-support literature review](../../literature/full_support_compatibility_review.md)
 compares this geometric route with the exact residual-equation complex
 and identifies applicable work in the parallel source checkout.

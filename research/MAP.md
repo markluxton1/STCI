@@ -4,7 +4,7 @@
 
 For the fixed rational quartic \(C_0\subset\mathbf P^3\) in characteristic zero, the unrestricted question concerns **actual homogeneous pairs** \(F\in I_{C_0}(a)\), \(G\in I_{C_0}(b)\) forming a proper intersection. Its effective cycle is \([V(F,G)]=m_{C_0}[C_0]+R\), where \(ab=4m_{C_0}+\deg R\). Thus maximal generic multiplicity \(m_{C_0}=ab/4\) is equivalent to sole support. This is classical degree exhaustion and a reformulation of STCI, **not** a new obstruction or a reason to assume a degree-independent bound exists.
 
-The active research focus is **UM1 through the birational geometry of Chow-coordinate moduli and forgetful maps**. The [Chow realization framework](frameworks/chow-realization/index.md#current-research-direction) describes the coordinate convention and mathematical starting points. The [geometric synthesis](arguments/torus/geometry_of_translated_intersections.md) explains how actual mate sections, projection and endpoint gluing bear on this question. The other frameworks below supply complementary geometric constructions and proof tools.
+The [quartic–quintic counterexample](results/quartic_quintic_nonzero_first_moment.md) resolves the universal first-moment question. Its two opposite marks carry unequal multiplicities, giving \(M_1=1\). The [Chow realization framework](frameworks/chow-realization/index.md#current-research-direction) compares the embedded source with the cycle and its projection. The [geometric synthesis](arguments/torus/geometry_of_translated_intersections.md) records which restrictions on an actual mate still force balance.
 
 Use the [research index](INDEX.md) for exact proof routes and the
 [active front door](investigations/proof-audit/open-items.md) for current work.
@@ -18,7 +18,7 @@ Start with the [source-to-cycle synthesis](arguments/torus/actual_pair_to_chow_t
 | [Global equation realization](frameworks/global-equation-realization/index.md) | Actual source spaces, lifting quotients, Sylvester bundles and the complement. Projection and liaison supply constructive sources; missing ambient sections can destroy ACMness after projection. |
 | [Residual construction](frameworks/residual-construction/index.md) | Generic length, projective residual cycles, attachment and marked absorption. Local transfer must persist in an actual proper pair before degree exhaustion can be applied. |
 | [Spectral roots](frameworks/spectral-roots/index.md) | Genus-one Picard torsion produces graded equations. Actual embedded sextic and octic lifts have different source conditions; a positive octic lift can still leave a residual curve. |
-| [Chow realization](frameworks/chow-realization/index.md) | Full coefficient chains and a norm characterize the exact translated cycle of a proper pair under the boundary condition. General repeated-cycle construction and unrestricted first-moment vanishing are open. |
+| [Chow realization](frameworks/chow-realization/index.md) | Full coefficient chains and a norm characterize the exact translated cycle of a proper pair under the boundary condition. A quartic–quintic CI has nonzero first moment. General repeated-cycle realization and sole support remain open. |
 | [Full torus boundaries](frameworks/torus-supported-boundaries/index.md) | Opposite limits of the full ideal preserve Hilbert data and can gain generators. A supported deformation needs a test of the actual moving ideal. |
 | [Embedded torus quotients](frameworks/embedded-torus-quotients/index.md) | Embedded finite algebras and endpoint images recover more than the abstract quotient. Pure limit components and embedded lengths are known separately; comparing the full opposite endpoints in one family is further work. |
 | [Arithmetic supported lifts](frameworks/arithmetic-supported-lifts/index.md) | Positive-characteristic equations, normal specialization and obstruction to prescribed lifts. Endpoint root defects have no proved identification with spectral Picard torsion or carrier Weil classes. |
@@ -91,18 +91,15 @@ The characteristic-zero [product Chow isomorphism](arguments/torus/marked_chow_c
 identifies the product image with the symmetric power of the single-orbit
 Chow surface, including repeated and toric boundary factors. The
 [spectral degree tests](arguments/torus/spectral_closure_degree_tests.md)
-separate the reduced/invariant \((4,b)\) spectral image closure from
-the balanced locus for \(b>4\); they do not construct a balanced
-non-invariant counterexample. The actual realization image and its
-embedded source fibers remain distinct from this now identified cycle base.
-The [subcycle linkage comparison](arguments/torus/spectral_subcycle_linkage.md) connects those fibers with residual duality. A split lifts within a specified actual CI; strict graphs preserve the colons and the conductor controls transfer of the frame. Flat specialization of the canonical spectral colons can instead lose a punctual class.
+place every reduced or invariant translated CI in the first-coefficient hyperplane. The [actual \((4,5)\) spectrum](results/quartic_quintic_nonzero_first_moment.md) lies outside it. In balanced degrees the embedded, full Chow and spectral closure questions can still have different answers: the sheared \((8,8)\) example and the powered exceptional \((4,4n)\) examples give explicit comparisons.
+The [subcycle linkage comparison](arguments/torus/spectral_subcycle_linkage.md) connects those fibers with residual duality. A split lifts within a specified actual CI; strict graphs preserve the colons and the conductor controls transfer of the frame. Flat specialization of the canonical spectral colons can lose a punctual class. For the [Weierstrass line section](arguments/torus/elliptic_line_residual_specialization.md), the actual linked pieces acquire identical defect lengths on each trait, while the two punctual modules can have different coordinate actions.
 
 The [intermediate quadric carrier](arguments/torus/quadric_residual_cartier_geometry.md)
 gives a finite correspondence from every actual source to a model that
 retains the first cusp gap. Its pure weighted representative is effective
 Cartier exactly at zero moment. The [actual graph trace](arguments/torus/marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
 uses the full source multiplication, including nonfree graph orders.
-The [relative spectral image](arguments/torus/spectral_carrier_genus_and_limits.md#the-relative-image-and-its-exact-base-change-defect) computes the exact cusp correction under base change. Even when the generic spectrum is cyclic, [comparison of orders](arguments/torus/strict_cusp_graph_gap.md#comparing-the-actual-and-canonical-orders-when-the-spectrum-is-cyclic) shows that the actual indices can differ at fixed cycle and fixed strict cusp gap length. Whether the equations force trace descent on the actual graph remains open.
+The [relative spectral image](arguments/torus/spectral_carrier_genus_and_limits.md#the-relative-image-and-its-exact-base-change-defect) computes the exact cusp correction under base change. Even when the generic spectrum is cyclic, [comparison of orders](arguments/torus/strict_cusp_graph_gap.md#comparing-the-actual-and-canonical-orders-when-the-spectrum-is-cyclic) shows that the actual indices can differ at fixed cycle and fixed strict cusp gap length. On the quartic–quintic graph the trace of multiplication by \(y\) is \(sM_1=s\), outside \(k[[s^2,s^3]]\).
 
 The [full-Chow scheme fibers](arguments/torus/full_chow_scheme_fibers.md)
 are classified pointwise by embedded generic ideals and finite point defects;
@@ -130,7 +127,7 @@ distinguishes the full Hilbert boundary from the cycle. The
 and [relative blowup models](arguments/torus/relative_arrangement_blowup_family.md)
 describe where marked incidence and individual section orders persist.
 
-The provisional [cycle-first geometric account](arguments/torus/transverse_coefficient_realization_synthesis.md) compares the paired cycle with moving transverse neighborhoods, conormal maps and the same global equations in complementary product models. The [plane-family criterion](arguments/torus/plane_pencil_equation_bundles.md) distinguishes completion to a full fixed-type plane CI from triviality of the minimal generator bundles. The [marked configuration boundary](arguments/torus/marked_chow_configuration_boundary.md) and [opposite endpoint incidence](arguments/torus/marked_chow_endpoint_incidence.md) distinguish stable extension across collisions from actual embedded CI limits. Neither the boundary gluing nor the scalar trace identities prove universal first-moment vanishing.
+The provisional [cycle-first geometric account](arguments/torus/transverse_coefficient_realization_synthesis.md) compares the paired cycle with moving transverse neighborhoods, conormal maps and the same global equations in complementary product models. The [plane-family criterion](arguments/torus/plane_pencil_equation_bundles.md) distinguishes completion to a full fixed-type plane CI from triviality of the minimal generator bundles. The [marked configuration boundary](arguments/torus/marked_chow_configuration_boundary.md) and [opposite endpoint incidence](arguments/torus/marked_chow_endpoint_incidence.md) distinguish stable extension across collisions from actual embedded CI limits. The explicit nonzero source satisfies the necessary boundary and scalar identities.
 
 The [conjugate-pair section hull](results/sign_symmetrized_source_defect.md),
 [actual-family specialization maps](arguments/normal-geometry/source_specialization_and_linkage.md)
@@ -170,19 +167,20 @@ led to the [all-degree quartic three-support theorem](results/quartic_three_supp
 An actual quartic source with at least three supports has a proper
 invariant full limit with the same cycle. This covers every quartic
 source with multiplicities at most two for \(b\ge5\). For \(b=4\)
-the \((4,4)\) theorem supplies coverage. Potential quartic failures
-in higher mate degrees remain among sources with two supports.
+the \((4,4)\) theorem supplies coverage. Every quartic source with nonzero first moment has exactly two supports. The explicit quartic realizes multiplicities \((3j,2j)\) for every \(j\ge1\).
 The [two-support continuation](arguments/torus/two_support_quartic_source_reduction.md)
 reduces possible nonzero-moment sources in every mate degree to common-cubic
 carrier forms. The [annihilator comparison](arguments/torus/higher_nilpotent_marked_pairing.md)
 joins higher nilpotent layers to the Rao socle-to-head map and an actual
-ambient cofactor-jet interpolation question. The \((4,5)\) probes remain
-open; their transferable output is this comparison, not a new case queue.
+ambient cofactor-jet interpolation question. In \((4,5)\), comparing the
+mate on the two residual conics excludes the exact one-character case.
+Every actual quartic–quintic source has two opposite marks and unequal weights. The \((3,2)\) example has five singular contacts on its heavier component. The \((4,1)\) profile is excluded on the locus with ten simple torus contacts and remains open on its boundary.
+[Residual sections](arguments/torus/two_support_residual_conics.md) and [two-character contact calculation](arguments/torus/two_support_overlap_quadric_residual.md)
 The [general cofactor/spectral theorem](results/whole_cycle_cofactor_and_spectral_comparison.md)
 supplies generic cofactor divisibility, fixed-mate uniqueness and the
 critical functional on the extension defect under its stated hypotheses.
 The local defect lies in the singular locus of the conjugate carrier
-and can occur at zero moment. Liaison identifies the ambient lifting
+and can occur at zero moment. On the nonzero quartic–quintic source, local cofactor division fails at five points of the heavier translate. Liaison identifies the ambient lifting
 group at a fixed twist on the actual second truncation in the order-one case.
 Its spectral pencil acts on the residue sequence; the regular different
 section links the same functional to the weighted characteristic polynomial.
@@ -245,8 +243,7 @@ The [cycle/scheme distinction](arguments/torus/residue_cycle_and_scheme.md)
 also has flat actual-source controls: the full spectrum and central binary
 CI can stay fixed as generic nilpotent multiplication changes. The perfect
 unweighted pairing, its Jacobian-weighted traces and the actual multiplication
-are different levels of information. These observations refine the current
-M₁ investigation without proving universal vanishing. The same fixed-cycle
+are different levels of information. The same fixed-cycle
 family also changes the endpoint slope from noncyclic (minimal-polynomial
 degree twelve) to cyclic (degree sixteen), so cycle recovery does not remove
 that endpoint hypothesis.
@@ -259,8 +256,7 @@ at quadratic order. The [opposite-endpoint factorization](arguments/torus/opposi
 identifies missing-coefficient evaluation as moment times cyclicity and
 distinguishes the minimal spectral scheme from the weighted characteristic
 divisor. Proportional root lengths transfer balance from an independently
-derived depressed divisor; actual sources do not yet supply that input
-in the uncovered cases. No additional UM1 class follows.
+derived depressed divisor. That input can fail for actual sources, as the quartic–quintic example shows.
 
 The [selected-block limits](arguments/torus/intrinsic_limits_linked_rao_defects.md)
 have explicit full initial ideals. Opposite limits can share a non-ACM
@@ -276,14 +272,10 @@ track which source data survive those constructions. The
 [semigroup comparison](arguments/torus/semigroup_descent_projection_resultants.md),
 [Newton defect](arguments/torus/toric_residue_newton_defect.md), and
 [relative plane section](literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
-locate the remaining need for a relation supplied by the same global pair.
+identify the first jet in three source constructions. The two global equations of R-0089 let this jet survive.
 
 The [connected source/Chow synthesis](arguments/torus/chow_source_compatibility_synthesis.md)
-joins these viewpoints through the same homogeneous source: Hamiltonian
-nullity on its actual Chow image, marked linkage-to-jet maps, punctured
-Hilbert extension, and the weighted spectral determinant with boundary
-rigidification. The maps clarify which embedded and multiplicity data must
-survive; none yet forces the common first coefficient to vanish in general.
+compares the trace form on the actual Chow image, marked linkage-to-jet maps, punctured Hilbert extension and the weighted spectral determinant. At the quartic–quintic point its trace pairing detects the nonzero first coefficient.
 The [relative first-jet theorem](arguments/torus/relative_chow_source_jets.md)
 now controls the flat-support comparison across proper-CI traits. The
 [actual collision control](arguments/torus/relative_chow_collision_control.md)
@@ -348,10 +340,7 @@ contractions retain their separate missing steps.
 ## Questions and active work
 
 The [strategic queue](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-records UM1 as the sole active objective. The question is what the actual
-CI-to-Chow map forces at generic points of realization components. Use the
-following results and examples to test geometric relations and their
-hypotheses.
+records the negative resolution of UM1 and the open single-quartic question. The results and examples below remain available for comparing the hypotheses under which an actual CI restricts its Chow cycle.
 
 The [common-quadric boundary theorem](arguments/equations/common_quadric_chow_boundary.md)
 and [resultant blowup calculation](arguments/equations/common_quadric_resultant_blowup.md)

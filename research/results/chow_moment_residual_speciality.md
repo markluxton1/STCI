@@ -220,16 +220,17 @@ exactly when
 \]
 Once this holds, vanishing follows if the signed socle-to-head map kills
 the marked \(F\) class; in particular \(F_{\rm op}\in\mathfrak mD\)
-suffices. This row-transfer condition is sufficient together with the
-module condition, not necessary for UM1. Without an annihilating-ideal
+suffices. Together the row-transfer and module conditions are sufficient
+for balance. Without an annihilating-ideal
 transfer, the exact failure of scalar descent is a contraction of the
 restricted products \(D_{a-1}(D\cap\mathfrak mA)_b\) and its counterpart
 in degree \(a+b-1\); higher nilpotence alone does not kill them.
 The [whole-cycle cofactor comparison](whole_cycle_cofactor_and_spectral_comparison.md)
 factors the scalar through the actual marked row defect under the zero-head-image
 hypothesis, and relates its extension to an explicit residual colon ideal.
-It supplies general source information without making full interpolation
-a necessary condition for UM1.
+A balanced actual source can fail full interpolation. The value of
+the same functional is \(2\) in the nonzero-moment source of
+[R-0089](quartic_quintic_nonzero_first_moment.md).
 
 The separate [degree filter](../arguments/torus/marked_jet_degree_constraints.md)
 uses actual nilpotence \(D^\nu=0\). If \(\nu(a-1)<b\) and the smaller
@@ -251,7 +252,7 @@ the marked Rao socles to degrees \(0,a-2\) on this residual and the
 ratio either kills the smaller socle or makes the two marks cyclic.
 Factoring the smaller generator extends the conclusion to reducible
 carriers. In particular every actual simple/double source of smaller
-degree at most five satisfies UM1. The stronger
+degree at most five has zero first moment. The stronger
 [quintic support theorem](../arguments/torus/chow_source_parameter_geometry.md#a-quintic-generator-can-contain-at-most-four-supports)
 makes the simple/double locus empty in smaller degree five.
 
@@ -260,8 +261,11 @@ makes the simple/double locus empty in smaller degree five.
 Nonzero residual cohomology does not imply a nonzero moment or a realizable
 counterexample. Higher residual structures cannot be replaced by their
 reduction. The sufficient single-component bound gives no new sole-support
-exclusion in smaller-generator degree at least three. UM1 and unrestricted
-characteristic-zero STCI remain open.
+exclusion in smaller-generator degree at least three. [R-0089](quartic_quintic_nonzero_first_moment.md)
+refutes unrestricted first-moment vanishing with multiplicities \(3,2\).
+It lies outside the simple/double and the one-triple-with-simple-companions
+hypotheses above. Unrestricted characteristic-zero sole support remains
+open.
 The new pairing criteria do not assert generic vanishing of the signed
 socle-to-head images on every actual incidence component. The original
 square-zero descent does not extend to higher nilpotence without the

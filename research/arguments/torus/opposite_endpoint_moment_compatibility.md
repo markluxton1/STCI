@@ -223,7 +223,7 @@ is injective because its determinant is monic. Hence
 The Fitting divisor retains the total actual length at every spectral
 value, including collisions; the annihilator retains the largest
 nilpotence index of \(Q-q_jI\) on that spectral block. The former therefore supplies the natural
-weighted divisor automatically. Its depression remains exactly UM1.
+weighted divisor automatically. The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) gives an actual characteristic divisor that is not depressed.
 [Fitting ideals](https://stacks.math.columbia.edu/tag/07Z6), Lemmas
 15.8.2 and 15.8.4, give presentation independence and arbitrary base
 change. That base-change assertion concerns Fitting ideals; the minimal

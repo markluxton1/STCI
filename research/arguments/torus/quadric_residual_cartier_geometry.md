@@ -202,11 +202,9 @@ Consequently \(f_*\mathcal O_W\) retains the cycle
 original curves have the same quadric. This is constructed from the
 actual two-equation scheme, not a replacement realization.
 
-The remaining implication is precisely whether those actual source
-data force the pure residual scheme \(D^\dagger\) to be effective
-Cartier at the cusp point. A locally free presentation of the pushed
-module is not assumed or required as the target; it would be a stronger
-method whose hypotheses would need their own proof.
+For the [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md), the finite graph retains
+the weights with \(M_1=1\). By (C4), its pure spectral representative
+fails to be effective Cartier at the cusp point.
 
 The [actual cusp-order calculation](marked_cusp_trace_modules.md#the-marked-trace-at-one-endpoint)
 identifies the graph ring as \(A[s^2,s^3]\), distinct from its
@@ -214,8 +212,8 @@ finite free enlargement \(A[s]\) over \(k[[s]]\). The target is
 descent of its multiplication traces to \(k[[s^2,s^3]]\).
 An actual power family with neither quartic as a generator proves
 this descent despite a nonflat graph module: its nonflat directions
-are nilpotent and do not contribute to the trace. An analogous
-mechanism for arbitrary global equations has not been established.
+are nilpotent and do not contribute to the trace. Descent in the powered family is a property of its particular
+source multiplication.
 
 Two direct attempts do not yet force this scalar condition:
 
@@ -272,11 +270,7 @@ It cannot be a regular local Cartier equation there: after the linear
 term forces the unit's first coefficient to vanish, removing that
 quadratic term would require a coefficient proportional to \(Y^{-2}\).
 Thus actual CIs do not force full effective Cartier descent to \(X\).
-The intermediate surface isolates exactly the first condition needed
-for UM1, without importing the higher fixed-carrier conditions.
-
-This characterizes balance geometrically through the quadrics' residual
-intersections with a fixed carrier model. The arbitrary-CI implication
-to effective Cartierness on \(X^\dagger\) remains unproved; no converse,
-classification of realizations, or flatness over a singular carrier
-has been substituted for that scalar target.
+The intermediate surface isolates balance from the higher
+fixed-carrier conditions. Its pure spectral representatives
+characterize balance by effective Cartierness, and the quartic–quintic
+counterexample shows that this is a proper condition on actual sources.

@@ -27,20 +27,17 @@ translated components but no other curve components. Use the homogeneous Chow fo
 
 ## Question
 
-The active question is UM1 and the birational geometry of Chow-coordinate moduli and their forgetful maps. For degrees \((a,b)\) and \(m=ab/4\), understand marked factor products, subcycle correspondences, their images and fibers, collision strata and the relationship between the cycle, Hilbert and actual equation-incidence spaces. Use existing geometry of the configuration spaces before choosing additional constructions. The [general geometric program](../proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) identifies the moduli, forgetful-map and realization questions that guide the choice of examples. Examples can reveal new geometry as well as test a general idea; the centered quartic partial collision is a useful comparison with actual CI limits, not a prescribed starting task.
+The question is the birational geometry of Chow-coordinate moduli and their forgetful maps. For degrees \((a,b)\) and \(m=ab/4\), understand marked factor products, subcycle correspondences, their images and fibers, collision strata and the relationship between the cycle, Hilbert and actual equation-incidence spaces. Use existing geometry of the configuration spaces before choosing additional constructions. The [general geometric program](../proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) identifies the moduli, forgetful-map and realization questions that guide the choice of examples. Examples can reveal new geometry as well as test a general idea; the centered quartic partial collision is a useful comparison with actual CI limits, not a prescribed starting task.
 
-### First moment as the active conjecture
+### First moment on the realization locus
 
-The current conjecture asks whether the distinguished homogeneous coefficient
-\(h_1=[A^{m-1}B]\prod_i(v_iA-u_iB)^{n_i}\) vanishes for every actual
-complete intersection with full translated support in characteristic zero.
-On the translated interior this is \(M_1=-h_1/h_0=0\). The target includes arbitrary
-non-invariant repeated structures. This is the necessary implication from
-actual CI to vanishing, not a sufficient criterion for CI realization or a
-classification of all realizable cycles. Describing the entire image or
-smoothing every repeated CI is not required. An arbitrary translation of the spectral
-coordinate, containment of a translate, or a bounded determinant truncation
-does not establish this assertion.
+The distinguished homogeneous coefficient
+\(h_1=[A^{m-1}B]\prod_i(v_iA-u_iB)^{n_i}\) measures \(M_1=-h_1/h_0\)
+on the translated interior. It can be nonzero on the actual locus.
+In [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md) the \((4,5)\) intersection has three copies of
+the mark \(+1\) and two of \(-1\). The sign-invariant and other
+restricted vanishing results remain useful for comparing realization
+strata. A sole-supported complete intersection remains open.
 
 The November 23 source reassessment identifies a concrete source question. Actual
 sign symmetry yields stronger carrier and source-plane exclusions, but
@@ -48,7 +45,7 @@ sign-breaking repeated CI controls already exist. The direct conjugate-pair
 fiber product now presents the section defect from the original equations;
 family cohomology and linked-colon base change give other exact comparisons.
 The question concerns their marked multiplication and source maps, not
-existence of an unspecified map or a nonzero abstract defect. These source comparisons are available when they inform the active moduli question. Full spectral classification is not a prerequisite to UM1. See the [current direction](../proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment).
+existence of an unspecified map or a nonzero abstract defect. These source comparisons are available when they inform the active moduli question. These source comparisons can distinguish parts of the realization image. See the [current direction](../proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment).
 
 ## Motivation
 
@@ -66,7 +63,7 @@ provides the equation and cycle interfaces used below.
 
 - The independently reconstructed [two-slot toric-boundary control](../../arguments/torus/spectral_toric_boundary_jet_control.md#matching-all-five-low-trace-values-at-arbitrary-boundary-depth) combines arbitrary finite opposite block-action boundary depth with all five low trace targets and the leading Jacobian class, while the source residue remains arbitrary. The degree grows with the prescribed boundary depth and the pairs retain nontranslated residual components. The [fixed-cycle endpoint-slope example](../../arguments/torus/residue_cycle_and_scheme.md#endpoint-slope-cyclicity-can-change-in-the-same-fixed-cycle-family) supplies a different distinction: cyclicity can vary while the full paired Chow cycle, center and first residue remain fixed. These are comparisons between cycle, source and embedded-limit data for the active geometric investigation.
 
-- **Reviewed November 30 relative tropical model:** the [forgetful-fiber and resolved spectral-limit calculation](../../arguments/torus/relative_tropical_spectral_limits.md) gives a moment-preserving toric degeneration and detects the moment's vanishing in an augmented contracted matroid. The ordinary fixed Chow cycle limit loses the moment. The actual first-jet residue is unchanged under this isotrivial scaling, including on the resolved source-line cocycle. The [two-sided boundary jet control](../../arguments/torus/spectral_toric_boundary_jet_control.md) shows that both full block-action initial ideals and arbitrarily prescribed finite orders of their families can match a reduced translated CI while the first-jet pairing and mixed trace vary. The varying pairs have residual support; the result is a uniform-in-degree limitation, not a counterexample to UM1. The existing residue, norm, embedded-quotient and intrinsic-torus frameworks already cover much of the proposed interpretation. Stop studying individual block-action limits as a new vanishing mechanism. A bounded possible next question is the restriction of the actual ideal's Gröbner fan to the plane \(\ker(\chi_q)_\mathbb R\), where \(\chi_q(h)=h_1+h_2-h_0-h_3\) and the integral kernel in the projective cocharacter lattice is generated by \((1,1,0,0)\) and \((0,1,3,4)\). Seek a concrete compatibility between lifts of the spectral ray under exact translated-support incidence, beyond the existing one-direction source constraints; discontinue if it only reproduces them. A non-isotrivial degeneration in actual source moduli preserving the normalized spectral coefficient is the alternative. The toric calculations and two-slot source control have independent correctness review.
+- **Reviewed November 30 relative tropical model:** the [forgetful-fiber and resolved spectral-limit calculation](../../arguments/torus/relative_tropical_spectral_limits.md) gives a moment-preserving toric degeneration and detects the moment's vanishing in an augmented contracted matroid. The ordinary fixed Chow cycle limit loses the moment. The actual first-jet residue is unchanged under this isotrivial scaling, including on the resolved source-line cocycle. The [two-sided boundary jet control](../../arguments/torus/spectral_toric_boundary_jet_control.md) shows that both full block-action initial ideals and arbitrarily prescribed finite orders of their families can match a reduced translated CI while the first-jet pairing and mixed trace vary. The varying pairs have residual support; the result is a uniform-in-degree limitation on what those boundary ideals retain. The existing residue, norm, embedded-quotient and intrinsic-torus frameworks already cover much of the proposed interpretation. Stop studying individual block-action limits as a new vanishing mechanism. A bounded possible next question is the restriction of the actual ideal's Gröbner fan to the plane \(\ker(\chi_q)_\mathbb R\), where \(\chi_q(h)=h_1+h_2-h_0-h_3\) and the integral kernel in the projective cocharacter lattice is generated by \((1,1,0,0)\) and \((0,1,3,4)\). Seek a concrete compatibility between lifts of the spectral ray under exact translated-support incidence, beyond the existing one-direction source constraints; discontinue if it only reproduces them. A non-isotrivial degeneration in actual source moduli preserving the normalized spectral coefficient is the alternative. The toric calculations and two-slot source control have independent correctness review.
 
 - The [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
   gives explicit necessary quadratic relations on the actual first equation
@@ -93,8 +90,7 @@ provides the equation and cycle interfaces used below.
 - The [cycle/scheme residue comparison](../../arguments/torus/residue_cycle_and_scheme.md)
   answers the reduced-cycle question: an actual CI with every component
   multiplicity one has zero skew residue. For arbitrary multiplicities,
-  \(\Theta=2M_1\) holds in every characteristic different from two, but
-  universal characteristic-zero vanishing remains open. Jacobian weighting
+  \(\Theta=2M_1\) holds in every characteristic different from two, and the actual quartic–quintic pair has \(\Theta=2\). Jacobian weighting
   turns perfect residue duality into a form with radical the generic
   nilradical. An actual flat \((8,8)\) family keeps its cycle and central
   binary algebra fixed while changing its generic nilpotent shape; a local
@@ -118,7 +114,8 @@ provides the equation and cycle interfaces used below.
   cohomology dimension is \(\dim(I_Y)_a-\dim J_a\), so it measures
   reduced-support postulation, not independent hidden nilpotent freedom.
   The [quartic–quintic analysis](../../arguments/torus/chow_quintic_mate_partitions.md)
-  leaves only \((4,1)\) and \((3,2)\) unexcluded in characteristic zero.
+  reduces the possible profiles to \((4,1)\) and \((3,2)\).
+  The latter occurs by [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md).
 - [Actual sign symmetry and ACMness](../../results/chow_acm_parity_vanishing.md)
   force \(M_1=0\), without a CI presentation or fixed Hilbert numerator,
   in characteristic different from two. Thus both invariant pure hulls
@@ -127,7 +124,7 @@ provides the equation and cycle interfaces used below.
   the finite section defect](../../arguments/torus/chow_section_parity_defect.md).
   The single reduced quartic exhibits this defect. Direct symmetrization
   now supplies an actual-source presentation; compatibility of its marked
-  multiplication with nonzero moment remains unresolved.
+  multiplication on hypothetical sole-support sources remains unresolved.
 - The [Hilbert-scheme form](../../arguments/torus/chow_hilbert_symplectic_form.md)
   gives \(f^*\omega=2M_1\,dx_0\wedge dx_3\), including repeated
   components. An exact twisted-cubic-plus-line control shows that endpoint
@@ -135,26 +132,22 @@ provides the equation and cycle interfaces used below.
   The [boundary-modulus interpretation](../../arguments/torus/spectral_boundary_modulus.md)
   makes depression equivalent to triviality in
   \(J(\mathbf P^1,2\infty)\simeq\mathbf G_a\). The additive target
-  is constructed. Ordinary carrier norm relations exist for every actual pair; the additional doubled-modulus contribution is the known first jet, and its vanishing remains open. Ordinary divisor relations alone do not give that vanishing.
+  is constructed. Ordinary carrier norm relations exist for every pair
+  with entire translated cycle. The doubled-modulus contribution is the
+  first jet, which is nonzero in [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md).
 
-- **UM1 remains a conjecture.** If a proper actual CI \(Z=V(F_a,G_b)\) has
-  \[
-  [Z]=\sum_i n_i[C_{[w_i:u_i:v_i]}],\qquad n_i>0,\qquad \sum_i n_i=ab/4,
-  \]
-  then the proposed conclusion is \(h_1=0\), equivalently
-  \(\sum_i n_i u_i/v_i=0\) on the translated interior. This includes
-  repeated translated components with their cycle multiplicities. The
+- **Universal first-moment vanishing fails.** [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md) gives
+  \(M_1=1\) on the full translated-cycle incidence. The
   [proof boundary and recognized special cases](../../arguments/torus/universal_first_moment_proof_boundary.md)
-  do not establish the general non-invariant nonreduced case.
+  retain loci of vanishing and the separate singleton question.
 - The first moment has equivalent Chow-coordinate, actual-resultant, and
   first-normal-jet expressions **on the full translated-cycle incidence**;
   these identities do not force it to vanish. The [moment and resultant
   arguments](../../arguments/torus/transverse_chow_moment_realization.md),
   [Jacobian and first-jet bridge](../../arguments/torus/spectral_jacobian_first_jet_bridge.md),
   and [full-Chow envelope](../../arguments/torus/full_transverse_chow_pullback_envelope.md)
-  own the formulas and their exact scope. The latter's UM1 implication
-  remains open; its proof owner records the precise scoped reconstruction
-  and inherited inputs.
+  own the formulas and their exact scope. The envelope proof records
+  its scoped reconstruction and inherited inputs.
 - The [saturation and interpolation theorem](../../arguments/torus/spectral_interpolation_and_polar_saturation.md)
   identifies opposite-chain membership for coordinate-saturated ideals. A full
   translated-support CI is automatically saturated this way; the second chain
@@ -198,11 +191,11 @@ provides the equation and cycle interfaces used below.
   complementary contraction for multiple curves across boundary strata is
   not constructed.
 
-The provisional [cycle-first synthesis](../../arguments/torus/transverse_coefficient_realization_synthesis.md) adds complementary product-model equations, moving conormal maps, and the full plane-family criterion; the [marked configuration boundary](../../arguments/torus/marked_chow_configuration_boundary.md) and [two endpoint incidence systems](../../arguments/torus/marked_chow_endpoint_incidence.md) add distinct-marking geometry. The fixed-type plane-CI completion and its degree-labeled generator bundles are separate from the stable extension of marked pairs over collisions. The conductor and corner comparisons recover the same trace scalar and do not force its vanishing. The connection to UM1 is the compatibility of these geometric models with actual CI presentations.
+The provisional [cycle-first synthesis](../../arguments/torus/transverse_coefficient_realization_synthesis.md) adds complementary product-model equations, moving conormal maps, and the full plane-family criterion; the [marked configuration boundary](../../arguments/torus/marked_chow_configuration_boundary.md) and [two endpoint incidence systems](../../arguments/torus/marked_chow_endpoint_incidence.md) add distinct-marking geometry. The fixed-type plane-CI completion and its degree-labeled generator bundles are separate from the stable extension of marked pairs over collisions. The conductor and corner comparisons recover the same trace scalar and do not force its vanishing. Their compatibility with actual CI presentations remains a question about the image and fibers.
 
 ## Remaining questions and retained bounded tests
 
-The [literature discovery review](../../literature/chow_realization_connections.md) gives an existing wonderful compactification of the character-incidence open over \(\mathbf C\). Compare the base and total layer arrangements to obtain a compatible relative model; endpoint rank strata and stable extension remain separate. The multigraded reconstruction criterion limits what one projection retains. Source-parameter geometry and limiting sectional discriminants give two further bounded tests, with no priority or UM1 conclusion asserted.
+The [literature discovery review](../../literature/chow_realization_connections.md) gives an existing wonderful compactification of the character-incidence open over \(\mathbf C\). Compare the base and total layer arrangements to obtain a compatible relative model; endpoint rank strata and stable extension remain separate. The multigraded reconstruction criterion limits what one projection retains. Source-parameter geometry and limiting sectional discriminants give two further bounded tests, for the realization geometry.
 
 The following are retained complementary tests, to pursue only when they inform the active geometric investigation:
 
@@ -215,8 +208,7 @@ The following are retained complementary tests, to pursue only when they inform 
   cubic trace vanishings. Stop after deciding whether it adds an
   unrepairable source condition or remains flexible. The power \(Q^9\)
   first becomes nonautomatic at normal order eight; its order-two truncation
-  supplies no new test. This remains a possible source comparison within UM1;
-  it is not the selected continuation. Compare its expected understanding
+  supplies no new test. This remains a bounded source comparison on the specified strata. Compare its expected understanding
   with collision geometry of the actual realization locus before pursuing it.
 
 - Retain the actual pair and its sign transform, both Koszul presentations,
@@ -254,11 +246,11 @@ The following are retained complementary tests, to pursue only when they inform 
   extend while retaining the same two generators. Use the
   [\((4,4)\) classification](../../results/quartic_chow_pencil_classification.md)
   as a control for both invariant and non-invariant pencils.
-- For UM1, the exact remaining gate is to derive vanishing of the
-  distinguished first-moment coefficient from the full support of the same
-  actual equation pair. The [corpus review](../../arguments/torus/universal_first_moment_corpus_review.md)
-  compares the existing approaches and records why moment identities,
-  invariant cases, and endpoint budgets alone do not settle it.
+- Compare the realization strata containing the nonzero-moment source
+  with the sign-invariant vanishing locus. The
+  [first-moment corpus review](../../arguments/torus/universal_first_moment_corpus_review.md)
+  gives the source comparisons and their limits. The open singleton
+  problem remains separate.
 
 ## Arrangement-first compactification
 

@@ -264,7 +264,7 @@ the cost of first-layer detection when the stripped extreme forms both
 contain that line. The Smith exponents counted source classes. The explicit witnesses
 exhibit classes that become locally divisible by the parameter.
 
-The broader realization question remains mathematically open; this investigation is parked under the current UM1 direction. For a proposed supported
+The broader supported realization question remains open. This investigation remains parked. For a proposed supported
 family whose stripped extreme forms meet with multiplicity \(e_L>0\) on
 the line, its global first equation layer must supply precisely that
 generic length in the joint kernel. An independent upper bound below

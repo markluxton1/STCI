@@ -51,8 +51,13 @@ to the full row quotient depends on the chosen decomposition. The weaker
 hypothesis that the marked \(\alpha\) class dies under the natural Rao
 socle-to-head map also gives this factorization.
 
-Full ambient cofactor interpolation kills the obstruction class, but UM1
-only requires that this functional kill it. For arbitrary \(\alpha\),
+Full ambient cofactor interpolation kills the obstruction class and
+hence its value under the critical functional. In
+[R-0089](quartic_quintic_nonzero_first_moment.md) the cubics \(H_U,H_h\)
+vanish on both supports, so \(\alpha=zH_U-wH_h\in\mathfrak mD\).
+The functional applies to \(\gamma=ywH_U+zxH_h\) and has value \(2\).
+Thus both the class and its critical value can survive for an actual
+entire translated-cycle pair. For arbitrary \(\alpha\),
 the functional descends through the mate's Tor quotient exactly when
 \(\lambda(\alpha D_{b-1})=0\), equivalently
 \(\alpha D\subseteq\mathfrak m^2A\). This is one-sided scalar descent;
@@ -80,6 +85,23 @@ order-one hypothesis \(T\) is the actual pure truncation with generic
 lengths \(\min(n_i,2)\).
 An [actual balanced \((12,16)\) source](../arguments/torus/whole_cycle_cofactor_transfer.md#a-balanced-actual-source-with-a-local-cofactor-defect)
 has a nonzero first-stage defect even though the marked functional applies.
+
+R-0089 has a first-stage defect too. Work on \(C_+\) in the chart
+\(z=1\) at a point \(P\) with \(x^5=-1\), \(y=x^3\), \(w=x^4\).
+On this chart the coefficients of \(H_U,H_h\) in the witness identity
+\(xF=a_0H_U+b_0H_h\) restrict to \(x(1-x^5),1-x^5\) on \(C_+\).
+They are units at \(P\), so \(F\) is smooth there and \(h=H_h|_{V(F)}\)
+cuts \(C_+\) locally. Since its multiplicity is three, the once-residual
+curve is cut by \(h^2\) on this smooth carrier. Both coefficients vanish
+at \(\tau P\), so \(\tau F\) is singular at \(P\). Its class in
+\(\mathcal O_R\) is a multiple of \(h\) with coefficient vanishing at \(P\).
+Meanwhile \(\tau G=2\gamma\) on \(R\), and the coefficient of \(h\) in
+\(\gamma=ywH_U+zxH_h\) has value
+\[
+ \bigl(zx-yw\,b_0/a_0\bigr)(P)=x(1-x^5)(P)=2x(P)\ne0 .
+\]
+Thus \(\tau G\) is not divisible by \(\tau F\) on \(R\) at \(P\).
+The obstruction occurs at the singular point of the conjugate carrier.
 
 For a fixed carrier and fixed entire multiplicity cycle, the exact
 mate-order kernel inside \(S_b/FS_{b-a}\) has dimension zero or one.
@@ -122,11 +144,13 @@ force its central residue to vanish.
 ## Limitations
 
 These maps connect whole-cycle realization, cofactor extension, higher
-residual layers and spectral trace. They do not prove either automatic
-ambient interpolation or annihilation of the actual cofactor class by
-its critical functional. The generic divisibility and mate uniqueness
-statements require the additional carrier hypotheses; the operator and
-different-section comparison does not. UM1 remains open.
+residual layers and spectral trace. R-0089 disproves automatic
+annihilation and ambient cofactor interpolation, even though its
+integral quartic carrier is regular at the generic points of both
+supported curves. Generic divisibility and mate uniqueness retain
+these carrier hypotheses. The operator and different-section identities
+hold under the entire-cycle hypothesis alone. The fixed-quartic
+single-support assertion remains open.
 
 ## Review
 

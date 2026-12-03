@@ -96,6 +96,10 @@ The central \((3,4)\) curve is the
 Chow limit of both paths, while their Hilbert limits retain different
 endpoint structure. The flat \((4,5)\) family that keeps \(8L\) is a
 third object.
+[Specializing the actual once-link](elliptic_line_residual_specialization.md#the-two-specializations-of-the-once-link)
+shows how the complementary line acquires embedded lengths five and
+three at the same endpoint, although its special colon is pure on
+both arcs.
 [Other genus corrections under passage to the pure curve](spectral_carrier_genus_and_limits.md)
 
 The endpoint bases, parameter strata and flat-limit lengths have independent

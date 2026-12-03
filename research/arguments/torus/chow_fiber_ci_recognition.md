@@ -166,7 +166,8 @@ equivalent contrapositive is
        M_1\ne0\quad\Longrightarrow\quad
        \delta>4m\ \text{ or }\ \sigma>1.                       \tag{CI6}
 \]
-Neither assertion is proved in unrestricted multiplicity.
+The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) refutes both assertions with
+\(m=5,\delta=20,\sigma=1,M_1=1\).
 
 The [first-jet residue bridge](spectral_jacobian_first_jet_bridge.md#4-the-first-moment-is-a-perfect-residue-pairing-of-first-jets)
 identifies the exact missing class. If the central tests pass, take the
@@ -185,7 +186,7 @@ Here \(\deg f=a,\deg g=b\), \(ab=4m\), and
  2M_1=\operatorname{Res}_{f,g}(ps-qr)=4mc,
  \qquad h_1=-2mc\,h_0.                                      \tag{CI7}
 \]
-Thus the missing conclusion is precisely
+Thus the vanishing condition is precisely
 \(ps-qr\in(f,g)\). One-dimensionality of the socle supplies the
 scalar \(c\); it does not make that scalar zero. The class uses the
 actual first normal variations, which the central algebra alone does
@@ -208,8 +209,8 @@ The [full-support compatibility account](full_translated_support_compatibility.m
 replaces spectral multiplicity powers by an exact Jacobian-weighted
 squarefree test, gives a finite coefficient cutoff in each bidegree, and
 shows why reduced-support Tor classes lose the marked determinant at
-higher multiplicity. The remaining requirement is cancellation on the
-common actual-source incidence, with all cofactor equations retained.
+higher multiplicity. The counterexample belongs to the actual-source
+incidence with these equations and has a nonzero pairing.
 
 This connects the fiber recognition theorem to the
 [existing UM1 proof boundary](universal_first_moment_proof_boundary.md#target-and-proved-coverage).

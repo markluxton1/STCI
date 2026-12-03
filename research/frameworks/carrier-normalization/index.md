@@ -63,19 +63,25 @@ comparisons have their own hypotheses and controls in
 These statements do not transfer automatically between normal, smooth
 normalization, and singular normalization regimes.
 
-There are now two concrete comparisons with the first-moment question.
 In characteristic different from two, on a sign-preserved carrier the
 [one-sign-eigen-generator norm argument](../../arguments/torus/sign_symmetry_and_actual_sources.md)
-puts every actual mate vector in the first-moment kernel, including
-entirely-thick generic support. In characteristic zero, every actual
-translated-support pair also supplies an [ordinary product of norms](../../arguments/torus/spectral_boundary_modulus.md#2-an-actual-carrier-relation-supplies-an-ordinary-norm)
-with divisor \(4(D_\sigma-m[0])\): normalization of hyperplane
-curves handles nonnormal carriers, and homogeneous row replacement
-avoids the pencil base lines. The unresolved condition is geometric
-cancellation of its aggregate first jet, already equal to
-\(-4M_1=-2\Theta(F,G)\), rather than existence or evaluation of
-the ordinary norm relation.
-These statements do not assert vanishing on arbitrary carrier monoids.
+puts every entire translated mate vector in the first-moment kernel,
+including entirely-thick generic support. In characteristic zero, every
+actual translated-cycle pair also supplies an
+[ordinary product of norms](../../arguments/torus/spectral_boundary_modulus.md#2-an-actual-carrier-relation-supplies-an-ordinary-norm)
+with divisor \(4(D_\sigma-m[0])\). Normalization of hyperplane curves
+handles nonnormal carriers, and row replacement avoids the pencil
+base lines. The aggregate first jet is \(-4M_1=-2\Theta(F,G)\).
+[STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
+has an integral quartic carrier regular at the generic support points
+and first norm jet \(-4\). Ordinary principality therefore holds even
+when the actual source has a nonzero marked cusp class. On this specific
+carrier the entire translated mate monoid is the ray of multiples of
+\((3,2)\). The residual quartic in the negative spectral quadric intersects the
+lighter support at ten simple smooth carrier points. Restricting a
+degree-\(b\) mate to that residual gives \(4b=10s\), with \(s\) the
+lighter multiplicity.
+[All mate degrees on the witness carrier](../../results/quartic_quintic_nonzero_first_moment.md#all-mate-degrees-on-this-quartic)
 
 ## Projection, polarization, and low-degree scopes
 

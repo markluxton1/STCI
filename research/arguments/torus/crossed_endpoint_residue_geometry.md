@@ -1,12 +1,12 @@
 # Crossed signs: the endpoint residue and its residual branches
 
 Work over an algebraically closed field of characteristic zero. Use
-([z:x:y:w]), intrinsic action
-(T_lambda=operatorname{diag}(1,lambda,lambda^3,lambda^4)),
-and (	au=T_{-1}). Write (p_0=[1:0:0:0]) and
-(p_infty=[0:0:0:1]). The spectral mark is the restriction of
-(xy/(zw)) to a translated component, and (M_1) is the sum
-of the marks with their generic lengths.
+\([z:x:y:w]\), the intrinsic action
+\(T_\lambda=\operatorname{diag}(1,\lambda,\lambda^3,\lambda^4)\),
+and \(\tau=T_{-1}\). Write \(p_0=[1:0:0:0]\) and
+\(p_\infty=[0:0:0:1]\). The spectral mark is the restriction of
+\(xy/(zw)\) to a translated component, and \(M_1\) is the sum
+of the marks weighted by their generic lengths.
 
 The [entire-cycle residue formula](quadric_pencil_endpoint_residues.md)
 reads the original moment at either endpoint. The same ordered residue
@@ -93,8 +93,10 @@ sum vanishes, not the marked endpoint term.
 ## Locate the crossed residual contribution
 
 The mixed residue has a branch account that also works for the crossed
-cut. For any proper pair disjoint from the projection center, use the
-meromorphic differential on the normalizations of its reduced curves
+cut. Let the pair be proper and disjoint from the projection center.
+Work formally near \(t=0\), or take a finite value of \(t\) for which
+the quadric \(zw=txy\) contains no reduced component of the pair.
+On the normalizations of the reduced curves, use the meromorphic differential
 \[
  \omega_t=\frac{x\,dy-y\,dx}{zw-txy}.
 \]

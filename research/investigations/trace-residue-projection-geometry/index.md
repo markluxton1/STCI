@@ -31,15 +31,17 @@ What does the common origin of all coordinate projections in the same
 two global equations imply for the first spectral moment? The bounded
 probe calculates the complementary Chow restrictions, their infinitesimal
 endpoint responses, and the simultaneous Jacobian data. It tests whether
-the first normal neighborhood alone imposes the required residue vanishing.
+the first normal neighborhood alone accounts for residue vanishing on
+restricted source loci.
 
 ## Purpose
 
 The [Chow realization framework](../../frameworks/chow-realization/index.md)
-asks whether \(M_1=0\) on the full CI realization locus (UM1). This would
-exclude sole support since \(M_1(m[C_{u,v}])=mu/v\). The
-[proof boundary](../../arguments/torus/universal_first_moment_proof_boundary.md)
-records the established restricted cases and owns the general question.
+records the actual CI realization locus. [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md) gives \(M_1=1\)
+on a whole translated cycle, so the opposite projections cannot force
+universal vanishing. The [proof boundary](../../arguments/torus/universal_first_moment_proof_boundary.md)
+records the established restricted cases and the open sole-support
+question.
 This probe compares two projections of one source pair with the established
 [first-jet residue formula](../../arguments/torus/spectral_jacobian_first_jet_bridge.md).
 
@@ -76,9 +78,9 @@ proof review.
   closedness and decomposability of the wedge. The control is outside the
   full translated-cycle scope.
 
-The probe leaves the simultaneous global compatibility question open.
-Endpoint residue reciprocity follows from cycle geometry. The Koszul
-restriction supplies actual polynomial cofactor data, but the calculation
-does not connect it to vanishing of the central classes. A continuation
-would need such a comparison or another condition using global support
-beyond the tested first normal neighborhood.
+The probe identifies simultaneous source data that can help study
+restricted vanishing. Endpoint residue reciprocity follows from cycle
+geometry. The Koszul restriction supplies actual polynomial cofactor
+data, while the nonzero-moment example shows that these data can coexist
+with nonzero central classes. Any stronger implication needs hypotheses
+beyond entire translated support and the tested first normal neighborhood.

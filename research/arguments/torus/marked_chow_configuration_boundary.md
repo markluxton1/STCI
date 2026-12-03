@@ -149,7 +149,7 @@ Over distinct interior markings let \(Z_{\rm red}\) be their glued reduced image
 
 One possible stable-map analogue of horizontal gluing inserts contracted rational components at the two endpoint vertices with the \(m\) branches attached; the resulting banana graph has genus \(m-1\), not the actual arithmetic genus of a thick CI. Marking or stabilizing the bubbles is needed for small \(m\); no canonical positions or cross ratios are supplied by the graph alone. This is an analogy, not an additional assertion of a family or a proof of moment balance.
 
-Logarithmic forms on the marked surface such as \(d_{\rm rel}\log(\ell_{ij}/\ell_{ik})\) for joining lines in an endpoint plane have residue divisors determined by incidence, and can be followed through the family. The open question is whether the correct boundary supplies a functorial mechanism tying the actual defining equations or their adjunction data to the distinguished longitudinal form. Do not assume that a well-chosen boundary makes this automatic. The small diagonal and the arbitrary nonreduced CI realization remain open; reduced moment coverage is already established by invariant lifting. The present objective is broader: understand the marked-pair geometry and its change-of-incidence strata before choosing further modifications.
+Logarithmic forms on the marked surface such as \(d_{\rm rel}\log(\ell_{ij}/\ell_{ik})\) for joining lines in an endpoint plane have residue divisors determined by incidence, and can be followed through the family. The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) gives an actual pair whose distinguished uncentered longitudinal form has nonzero endpoint residues. The marked-pair compactification and its change-of-incidence strata still concern separate geometric questions. The small-diagonal realization question remains open, and reduced moment coverage follows from invariant lifting.
 
 ## External inputs and scope
 
@@ -160,4 +160,4 @@ Logarithmic forms on the marked surface such as \(d_{\rm rel}\log(\ell_{ij}/\ell
 - Fulton–MacPherson, [*A Compactification of Configuration Spaces*](https://annals.math.princeton.edu/1994/139-1/p06); Li, [*Wonderful compactification of an arrangement of subvarieties*](https://arxiv.org/abs/math/0611412); De Concini–Procesi toric arrangements. Fogarty, *Algebraic families on an algebraic surface*, Amer. J. Math. 90 (1968), 511–521.
 - Rosenlicht regular differentials and finite duality: the existing [spectral boundary modulus](spectral_boundary_modulus.md) and centered-form comparison give the relevant scope.
 
-No literature theorem has been identified that selects our entire discriminant, gives its stable extension or implies arbitrary-CI first-moment vanishing. The proposed construction is not yet a new exclusion theorem.
+The full discriminant and its stable extension remain undetermined by these comparisons.

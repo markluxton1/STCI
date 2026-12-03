@@ -12,15 +12,15 @@ actual homogeneous, center-avoiding proper CI and notation of the
  \quad D=F_xG_y-F_yG_x,\quad M=F_zG_w-F_wG_z.
 \]
 Put \(A=k[x,y]/(f,g)\), \(J=J_{f,g}\), and \(P=ps-qr\).
-The target is \([P]=0\) in \(A_d\), equivalently
+Balance is \([P]=0\) in \(A_d\), equivalently
 \(\Theta=\operatorname{Res}_{f,g}(P)=0\). Under entire translated
 support, \(\Theta=2M_1\). All derivatives below are of the actual
 equations and actual polynomial identities, not chosen representatives
 of reduced-support Tor classes.
 
-The comparison constructs a global support homotopy, but does not prove
-this target. It identifies the central specialization error and the
-remaining marked cofactor correction explicitly.
+The comparison constructs a global support homotopy and identifies the
+central specialization error and the marked cofactor correction. The
+[quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) realizes its nonzero residue on an actual pair.
 
 ## The residual complex contracts to a colon presentation
 
@@ -264,8 +264,8 @@ nontrivial remainder occurs at order \(2s\), coupled to the higher
 equation and cofactor layers. This describes the direct images in \(A\),
 not an assertion that lower-order cofactor choices have no indirect
 compatibility consequences. For \(s=1\), the full identities instead
-give \(2vM=uD\), and centrally \(2vP=uJ\ne0\). UM1 then
-requires emptiness of that source stratum, as already explained in the
+give \(2vM=uD\), and centrally \(2vP=uJ\ne0\). Vanishing on that
+stratum would therefore require its emptiness, as explained in the
 [one-mark comparison](full_translated_support_compatibility.md#one-spectral-mark-exposes-the-missing-existence-argument).
 
 ## Consequence and remaining gap
@@ -277,24 +277,17 @@ whose central multiplier kills the target socle
 automatically. Recomputing the residual complex centrally would discard
 (MC4) and would test the wrong boundary ideal.
 
-What remains is an actual-source compatibility theorem showing that
-the degree-\(d\) correction in (MC9) has zero residue for every full
-cofactor solution of (MC6). For this comparison route, the missing
-ingredient is a marked construction that detects \(P\) before multiplication
-by \(J\) or \(K_0\), for example in \(K(f,g)\) or directly under
-the residue functional. Higher coupled support equations or the geometry
-of the actual source are possible inputs. The displayed colon comparison
-and natural homotopy do not supply the vanishing; these calculations do
-not prove that every other use of lower-order compatibility must fail.
-This is a specific remaining implication, not a counterexample to it.
-No actual full-support pair with nonzero \([P]\) has been constructed.
-
-The whole degree-labelled plane-pencil comparison remains a distinct
-alternative, with its
+For the quartic–quintic pair, the
+[binary residue check](../../results/quartic_quintic_nonzero_first_moment.md#independent-binary-residue-check)
+gives \([P]=[J]/10\) and \(\Theta=2\) in the socle of degree \(d=7\).
+Both full support memberships hold by the exact support criterion.
+Consequently the right-hand side of (MC9) has residue
+\(2\Theta=4\) for every homogeneous cofactor representation of
+this actual pair. The homotopy after multiplication by \(J\) or \(K_0\)
+loses that nonzero class. The degree-labelled plane-pencil comparison
+retains different data, with the
 [single-plane boundary limitation](residual_plane_poisson_boundary.md)
-already demonstrated. Returning to it is meaningful if it supplies this
-missing source coupling; repeating residual exactness or abstract Tor
-descent is not a further step toward that comparison.
+already established.
 
 ## Review scope
 
@@ -307,4 +300,4 @@ boundary, the length-weighted trace, and the spectral elimination.
 The final conclusions retain the review's distinction between failure of
 these displayed comparisons and impossibility of every other comparison.
 The [full-support proof boundary](full_translated_support_compatibility.md#the-precise-stopping-point-and-the-needed-advance)
-remains the all-degree radical-containment question.
+records the precise radical-containment claim disproved by the pair.

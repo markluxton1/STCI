@@ -156,8 +156,8 @@ Its first-order value on \(1-\epsilon q\) is
 \(h_\sigma(\epsilon)=\prod_i(1-q_i\epsilon)^{n_i}\) and \(\epsilon^2=0\).
 The underlying degree-zero line is trivial on the base, and this scalar
 compares its two norm frames. The trace has a canonical unit splitting
-in characteristic zero. UM1 asks whether \(\gamma_q\) belongs to the
-trace-free cohomology summand for every such \(Z\). The two bases are
+in characteristic zero. Membership of \(\gamma_q\) in the trace-free
+summand is equivalent to \(M_1=0\) for the source. In [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md) its trace is \(4[1/(zw)]\). The two bases are
 related through this scalar comparison with the first coefficient of
 the normalized spectral polynomial. See the [coalescing boundary
 marks](../../arguments/torus/spectral_cusp_pole_and_addition.md),
@@ -211,9 +211,9 @@ gives Theta=Res_{f,g}(ps-p'r)=2M_1, hence the ambient Serre trace is
 already shows that J_zw on the full endpoint scheme is the socle
 class (2M_1/ab)J_xy in the appropriate local frames; the logarithmic
 differential on the normalized components is 2n_iq_i dlog(r_i)
-with opposite residues. Hence further pole cancellation is exactly
-the missing UM1 condition, not a consequence of the usual residue
-theorem. The ordered Čech-to-Koszul sign was independently checked.
+with opposite residues. Further pole cancellation is equivalent to \(M_1=0\) for the source.
+The ordinary residue theorem gives cancellation of the opposite poles
+even on the nonzero-moment source. The ordered Čech-to-Koszul sign was independently checked.
 The [centered Serre pairing](../../arguments/torus/spectral_jacobian_first_jet_bridge.md#serre-duality-makes-the-pairing-intrinsic-to-the-disjoint-line)
 gives the established scalar. For generalized fractions see
 Cattani–Dickenstein–Sturmfels,
@@ -309,8 +309,8 @@ the same theorem realizes arbitrary Theta at every regular binary
 center, through actual containing pairs satisfying the five linear
 and quadratic trace requirements and the leading spectral-Jacobian
 class. Those controls have not been shown to have entire translated
-support. Thus further study of those boundary jets alone cannot
-force UM1.
+support. The later actual whole-cycle example establishes the stronger
+failure of universal vanishing. [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
 
 Let tau(z,x,y,w)=(z,-x,-y,w), and normalize its action on each
 homogeneous equation by (-1)^degree, so the central restriction

@@ -444,7 +444,8 @@ intrinsic endpoints, prove that their correction modules are the same,
 or make a family in a symplectic leaf isotropic. Using it requires a
 specified plane-family boundary and its actual restricted equations.
 The primary statements and the triple-line scope were checked directly;
-this application is a proposed comparison, not a new UM1 theorem.
+this application is a proposed source comparison. Universal first-moment
+vanishing fails by [STCI-R-0089](../results/quartic_quintic_nonzero_first_moment.md).
 
 The [connected synthesis](../arguments/torus/chow_source_compatibility_synthesis.md)
 combines this input with the reviewed first-jet and extension statements.
@@ -457,15 +458,15 @@ these transfers forces the distinguished coefficient to vanish by itself.
 
 The focused [full-support literature and repository review](full_support_compatibility_review.md)
 connects complete remainder equations, residual approximation and Poisson
-boundary geometry to the two remaining compatibility routes. It proves
+boundary geometry to two source-compatibility calculations. It proves
 that auxiliary support cofactors can be removed by an affine-bundle
 comparison and identifies an exact Hassanzadeh--Naéliton complex for
 the actual sequence \((D,F,G)\), even though the natural enlarged ideal
 fails the CM hypothesis of the stronger residual-duality application.
 The [explicit marked-complex continuation](../arguments/torus/marked_residual_complex_comparison.md)
 constructs the natural support homotopy and the central Tor comparison.
-Its central multiplier kills the target socle automatically; the actual
-mixed cofactor correction still needs a vanishing argument.
+Its central multiplier kills the target socle automatically. The
+actual mixed cofactor correction has nonzero residue on [STCI-R-0089](../results/quartic_quintic_nonzero_first_moment.md).
 
 The [residual-plane comparison](../arguments/torus/residual_plane_poisson_boundary.md)
 specifies the anticanonical divisor and actual endpoint length split.
@@ -636,15 +637,16 @@ specified by the layer line bundles or their degrees.
 The [higher-nilpotent marked pairing](../arguments/torus/higher_nilpotent_marked_pairing.md)
 uses actual annihilating ideals and a homogeneous generator adjustment
 to reach its head–socle map. The [two-support quartic reduction](../arguments/torus/two_support_quartic_source_reduction.md#the-remaining-row-change-is-global-interpolation-of-a-cofactor-jet)
-makes that adjustment a global cofactor-jet interpolation problem. On
-the one-character loci with a nonzero quartic marking, profile \((3,2)\)
-prescribes a value and profile \((4,1)\) a value and first normal jet;
-they must come from one ambient linear form. Keeping the compatible
+makes that adjustment a global cofactor-jet interpolation problem. At a generic
+component of multiplicity \(n_i\ge3\) with an order-one marking,
+the same ambient multiplier must supply the first \(n_i-2\) cofactor
+orders. The [residual plane cuts](../arguments/torus/two_support_residual_conics.md)
+exclude the exact one-character locus in bidegree \((4,5)\). Keeping the compatible
 conormal epimorphisms is a way to retain the data needed for this
 comparison. The cited extension
-theorem does not supply that ambient interpolant, the common two
-homogeneous equations, or UM1; the pairing and interpolation
-statements have their separate project proof owners.
+theorem gives conormal extension under its stated hypotheses. The
+ambient interpolant and common two-equation presentation remain separate
+source conditions, with the scopes recorded by their proof owners.
 
 ### Resulting research use
 

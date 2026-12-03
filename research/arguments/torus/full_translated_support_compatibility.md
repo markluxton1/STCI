@@ -294,46 +294,37 @@ zero residue of the mixed correction has not been established. The
 [existing Koszul--Fitting application](../linkage/supported_linkage_operations.md#classical-residual-operations-on-the-skew-line-link)
 concerns a different link and cannot stand in for that comparison.
 
-## The precise stopping point and the needed advance
+<a id="the-precise-stopping-point-and-the-needed-advance"></a>
+
+## The exact source incidence and the nonzero residue
 
 The full-support condition is available as the two complete memberships
-(FS1), with finite coefficient tests (FS2)--(FS3). The first-jet target is
-also exact. What is missing is a compatibility theorem forcing
-\(\Theta=0\) on their common actual homogeneous source locus.
+(FS1), with finite coefficient tests (FS2)--(FS3). The first-jet
+residue is exact on their common actual homogeneous source locus.
+The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) gives a point of that locus with \(\Theta=2\).
 
 On a coefficient chart, invert the central resultant and the factors
 expressing nonzero distinct spectral marks. Introduce homogeneous
 cofactors of degrees \((b+2s-2,a+2s-2)\) for the first identity and
 \((b,a)\) for the second. Let \(\mathcal J_{a,b,s}\) be the ideal
 of coefficients of these two polynomial identities in that localized
-parameter ring. The residue \(\Theta\) is regular there. The exact
-set-theoretic target is
+parameter ring. The residue \(\Theta\) is regular there. The proposed universal implication was the radical membership
 \[
                    \Theta\in\sqrt{\mathcal J_{a,b,s}}
                    \quad\text{for all relevant }a,b,s.       \tag{FS7}
 \]
-Radical membership is enough: UM1 concerns actual geometric sources,
-and need not require vanishing on every infinitesimal parameter thickening.
-For \(s=1\), (FS4) makes \(\Theta\) a unit on the incidence, so this
-target is equivalent to emptiness there.
+The example refutes (FS7) for \((a,b,s)=(4,5,2)\). For \(s=1\),
+(FS4) makes \(\Theta\) a unit on the incidence, so (FS7) on that
+stratum is equivalent to its emptiness. The two-mark example
+leaves the one-mark existence problem open.
 
-By (RM1)--(RM2), the same radical question can be asked on the zero locus
-of the complete remainder section \(\sigma\), with no cofactor variables.
-This simplification is already justified; proving that this zero locus
-lies in \(V(\Theta)\) is not. The
+By (RM1)--(RM2), the zero locus of the complete remainder section
+\(\sigma\) gives the same incidence without cofactor variables.
+The counterexample satisfies both full memberships with an actual
+center-avoiding proper pair. Reduced-support Tor classes can still
+erase the marked socle information by (FS6). The
 [explicit residual-complex comparison](marked_residual_complex_comparison.md#consequence-and-remaining-gap)
-supplies a natural homotopy but no vanishing of the actual determinant.
-The remaining marked construction must detect its socle class before
-the multipliers in that homotopy erase it; the higher coupled cofactor
-equations remain a possible source of the missing compatibility.
-
-A proof must constrain the common cofactor solutions of (FS3), or retain
-enough actual marked source data to establish the same vanishing
-geometrically. Reduced-support Tor classes, even with the correct degrees
-and signs, omit that data by (FS6). Conversely a proposed counterexample
-must satisfy both full memberships with an actual center-avoiding proper
-pair and nonzero \(\Theta\); low-order or residual-support controls do not
-meet this requirement. No such proof or counterexample is established here.
+keeps this distinction visible.
 
 ## Review scope
 

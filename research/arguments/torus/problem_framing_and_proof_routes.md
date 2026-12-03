@@ -13,19 +13,17 @@ translated family gives two larger loci of cycles to test:
 
 These loci are nested. In the second one the common mark \(q=u/v\) is
 nonzero and \(M_1=mq\), which is nonzero in characteristic zero. Excluding
-the second locus from the actual image would suffice for STCI. UM1 excludes
-the third. The extra content of UM1 is a balance law for the positions of
-all translates cut out by the same two equations. A counterexample to the
-balance law with several supports would refute UM1 and leave the original
-sole-support question open. [Exact scope of the image and first coefficient](universal_first_moment_proof_boundary.md#target-and-proved-coverage)
+the second locus from the actual image would suffice for STCI. The
+[quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) places the actual image in the third locus with two distinct
+spectral marks. It refutes UM1 and leaves the one-mark and sole-support
+questions open. [Exact scope of the image and first coefficient](universal_first_moment_proof_boundary.md#target-and-proved-coverage)
 
-There is evidence for a balance law on genuine families of sources. A
+Balance holds on genuine families of sources. A
 reduced entire cycle inherits sign symmetry on its embedded scheme by
 purity. That symmetry also gives vanishing when only one actual generator
 is a sign eigenform. Repeated cycles need not inherit the symmetry of
 their reduced support, and there are balanced actual pairs without a sign
-eigen-equation. This is where a geometric comparison stronger than
-symmetry of the support has to enter. [Proved source classes](universal_first_moment_proof_boundary.md#target-and-proved-coverage),
+eigen-equation. The embedded symmetry of the source governs this positive result. [Proved source classes](universal_first_moment_proof_boundary.md#target-and-proved-coverage),
 [sign-breaking controls](sign_source_controls.md)
 
 ## What the geometric comparisons change
@@ -71,10 +69,9 @@ vanishing one needs a source condition across the first cusp neighborhood,
 or a geometric comparison of the opposite embedded plane cuts in the
 critical degree. In the successful two-link comparison the same actual
 residual supplies both cuts as the same divisor. This gives a section or
-ratio before taking the trace. A single plane allows the nonzero class,
-and a deformation within one fixed Chow fiber keeps the coefficient
-constant. The evidence therefore points to the geometry of the image
-and to compatibility imposed by one pair across different slices.
+ratio before taking the trace. A single plane allows the nonzero class, and the quartic–quintic
+counterexample realizes it with a global pair. A deformation within one
+fixed Chow fiber keeps the coefficient constant.
 [One-mark identities](full_translated_support_compatibility.md#one-spectral-mark-exposes-the-missing-existence-argument),
 [geometric synthesis](geometry_of_translated_intersections.md#3-why-opposite-cuts-sometimes-glue)
 
@@ -89,19 +86,11 @@ should carry the marked section or pairing, not just a numerical index.
 
 ## How to compare the remaining routes
 
-- **For general balance, seek a section from the actual pair.** The most
-  informative target is a geometric source of the missing comparison of
-  opposite cuts, or a transfer of an actual mate to the marked cusp. A
-  proof by deformation would also have to control the coefficient on
-  each actual image component, with a reason that any limiting source
-  still determines it. Flat extension of the cycle, a component merely
-  meeting the zero locus, or constancy on fixed-Chow fibers supplies no
-  such reason. The already-established norm and trace computations are
-  tools to read the resulting section condition. The same source issue
-  governs a constructive test of the balance law: every weighted cycle
-  already has a lift over the punctured projection base. An actual
-  nonzero-moment example must extend with the original coordinates
-  generating the algebra and a binary CI at the origin.
+- **Track the marked section when it exists.** Opposite-cut
+  comparisons and an actual mate restriction can account for balance
+  on particular source classes. The normalized norm and trace also
+  apply to the quartic–quintic counterexample, which extends through
+  the center with its original homogeneous equations.
   [The central extension requirement](geometry_of_translated_intersections.md#1-projection-separates-the-curves-before-it-asks-them-to-meet)
 - **Retain the one-quadric exclusion as a reference.** The nodal
   theorem has uniform degree coverage within its carrier class. The
@@ -146,6 +135,6 @@ should carry the marked section or pairing, not just a numerical index.
   [complement pencil](../equations/global_equations_and_constructions.md#2-the-exact-complement-equivalence-and-its-topological-scope)
 
 Keep the existing one-quadric statements at their proved scope.
-The active question concerns the actual CI-to-Chow image on the full
-translated locus. A transfer criterion becomes useful if an independent
-relation from the two equations gives a section to transfer.
+The actual CI-to-Chow image on the full translated locus includes
+balanced and unbalanced cycles. Transfer criteria retain their scope
+on the source classes that supply the required section.

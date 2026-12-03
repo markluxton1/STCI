@@ -262,8 +262,9 @@ fields are tangent to \(R\). Then
 \]
 Indeed contraction restricts to \(d(M_1|_R)\); conversely evaluate it on
 \(W\) and use (HF6). Dense vanishing extends to the reduced closure.
-UM1 asks for this nullity on actual images, not for \(R\) to be isotropic
-or Lagrangian. The construction retains the simultaneous ambient symmetry.
+The nullity criterion tests \(M_1\) on each image and retains
+the simultaneous ambient symmetry. The diagonal scaling family of the
+[quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) gives varying nonzero \(M_1\).
 
 ## 5. Spectral collision strata and their characteristic directions
 

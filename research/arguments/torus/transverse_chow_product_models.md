@@ -137,7 +137,7 @@ Thus a single \(\mathbf P^2\) cannot be the flat limit. This construction works 
 \[
  uB^3v^2-Au^4-\tau(\kappa-A)B^4v^3.
 \]
-On this chart saturate the divisor by \(\tau\); the special equation is proportional to \((A-\kappa)^3(B^3v^2-Au^3)\). The special chart \(x=Aw,y=Bw\) and the special axes are independent of \(\kappa\), but the flat limiting divisor depends on it. This is a local calculation on the through-\(e_0\) component, not a claim about the entire special divisor. The family of incidence surfaces alone therefore does not encode the limiting restriction. Compare this moving-axis question with the marked collision probe in the [current UM1 choice](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment).
+On this chart saturate the divisor by \(\tau\); the special equation is proportional to \((A-\kappa)^3(B^3v^2-Au^3)\). The special chart \(x=Aw,y=Bw\) and the special axes are independent of \(\kappa\), but the flat limiting divisor depends on it. This is a local calculation on the through-\(e_0\) component, not a claim about the entire special divisor. The family of incidence surfaces alone therefore does not encode the limiting restriction. The same distinction between the limiting surface and divisor matters for [marked collisions](marked_chow_configuration_boundary.md).
 
 ## 4a. The six-line configuration: two rulings and a secant projection
 

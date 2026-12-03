@@ -1,66 +1,22 @@
 # Universal first moment: exact proof boundary
 
-**Status:** current mathematical synthesis, including the independently
-reviewed November 23 research-group and November 30 source-compatibility
-extensions. Proofs live in their linked
-owners; this summary is not an independent proof audit.
-Characteristic zero throughout. The objective is the **necessary** relation,
-not a classification of all realizable arrangements.
+**Status.** Universal first-moment vanishing (UM1) is false in
+characteristic zero. An [actual quartic–quintic CI](../../results/quartic_quintic_nonzero_first_moment.md)
+has entire cycle \(3[C_+]+2[C_-]\) at spectral marks \(1,-1\) and \(M_1=1\).
+The positive results below keep their stated source hypotheses.
+The unrestricted sole-support STCI problem remains open.
 
-**November 23 review of the full-Chow polar mechanism.**
-The [paired spectral interpolation/saturation result](spectral_interpolation_and_polar_saturation.md)
-identifies a tempting but **nonoperative**
-proposed UM1 gate: the
-opposite-ruling first-polar
-syzygy is Euler's identity
-for the spectral polynomial
-and the opposite polar
-is automatically in the
-actual CI ideal if the
-plus polar and spectrum
-are, because \(x_0\)
-is a nonzerodivisor
-under entire translated
-support. The full opposite
-polar chain follows after
-dense-torus localization
-and CM saturation.
-Hence two cofactor
-representations of
-opposite polars do **not**
-supply independent
-conditions capable of
-forcing \(M_1=0\).
-
-The real parameter reduction
-on spectrally separated
-support is
-\(H=\prod_i(A-\xi_iB)^{n_i}\)
-and \(K=\sum_i(n_i/u_i)
-H/(A-\xi_iB)\).
-The rational function
-\(K/H\) has simple poles
-with residues \(n_i/u_i\),
-so it recovers the full
-paired configuration,
-including repeated components.
-The exceptional non-invariant
-\((4,4)\) doubled pair
-lies in this stratum and
-has \(K=H_A/u\).
-When different translates
-share the same quadric
-parameter, only the
-weighted sum of reciprocal
-cubic parameters appears;
-higher polar data is
-necessary. The polar identities alone leave UM1 open on the
-as-yet uncovered parts of both nonreduced strata. The
-remaining global step is
-genuine **one-sided
-source/quotient and endpoint
-realization**, not a
-formal cross-polar syzygy.
+The independently reviewed November 23 polar comparison remains a
+source-recovery result. On spectrally separated support the paired
+data \(H=\prod_i(A-\xi_iB)^{n_i}\) and
+\(K=\sum_i(n_i/u_i)H/(A-\xi_iB)\) recover the full marks and weights
+from the simple-pole residues of \(K/H\). With a shared spectral mark
+they retain only the summed reciprocal coefficient and need higher
+polar data. The first opposite-polar syzygy is Euler's identity.
+Under full source support, localization and CM saturation give the
+opposite polar chain from the plus chain and spectral membership.
+The counterexample therefore satisfies the polar compatibility.
+[Paired polar comparison](spectral_interpolation_and_polar_saturation.md)
 
 ## Target and proved coverage
 
@@ -71,24 +27,26 @@ For a proper homogeneous pair \(F_a,G_b\) with entire fundamental cycle
  4\sum_i n_i=ab,
 \]
 write \(\sigma=\sum_i n_i[(u_i,v_i)]\in\operatorname{Sym}^{ab/4}T\)
-and \(M_1(\sigma)=\sum_i n_i u_i/v_i\). The desired assertion is
+and \(M_1(\sigma)=\sum_i n_i u_i/v_i\). The disproved assertion was
 \[
        R_{a,b}\subseteq V(M_1)\quad\text{for every }a,b.
        \tag{UM1}
 \]
-If true, it excludes sole support: \(M_1(m[C_{u,v}])=m u/v\ne0\).
+The inclusion fails for \((a,b)=(4,5)\). A hypothetical sole-supported
+CI would still have \(M_1(m[C_{u,v}])=m u/v\ne0\). Exclusion on the
+one-mark locus or the full Chow diagonal would have separate force.
 
 The [reviewed first-moment theorem](chow_arrangement_moments.md)
-proves UM1 when the ideal is torus-invariant, when an actual generator
+proves balance when the ideal is torus-invariant, when an actual generator
 is an eigenform, or when the specified pair of coordinate congruences
 holds. The whole reduced CI arrangement is invariant, hence covered.
 The [PR #173 cycle-first argument](chow_realization_moment_separation.md)
 gives further \((3,4)\) and \((4,4)\) coverage at the scope of its
 recorded independent reconstruction, retaining the declared inherited inputs. The \((4,4)\) diagonal is separately excluded by R-0022.
 The [residual criterion](chow_moment_residual_speciality.md) adds the
-one-double class in all degrees and the one-triple class with simple
-companions in all degrees in characteristic zero, plus explicit conductor
-bounds for several doubles. The [paired endpoint extension](paired_residual_endpoint_bound.md)
+classes of exactly one doubled or exactly one tripled component with all
+other components simple, in every degree in characteristic zero, plus
+explicit conductor bounds for several doubles. The [paired endpoint extension](paired_residual_endpoint_bound.md)
 handles mixed residual multiplicities, including spectral collision
 excess at most three when \(b\ge8\), by forcing an original eigen-equation.
 The [paired conormal refinement](paired_conormal_endpoint_separation.md)
@@ -135,26 +93,44 @@ regardless of Hilbert numerator. Both invariant pure hulls of a hypothetical
 sole-supported CI must be non-ACM and have the
 [section-parity defect](chow_section_parity_defect.md). The [selected-block actual CI family](intrinsic_limits_linked_rao_defects.md) exhibits both features at zero moment. The
 [quartic–quintic partition analysis](chow_quintic_mate_partitions.md)
-leaves only \((4,1)\) and \((3,2)\) unexcluded in that bidegree in
-characteristic zero. No unrestricted all-degree theorem is known.
-The subsequent [quartic three-support theorem](quartic_three_support_vanishing.md)
+leaves only \((4,1)\) and \((3,2)\) as possible partitions of a
+nonzero moment in that bidegree. The
+[quartic three-support theorem](quartic_three_support_vanishing.md)
 gives a proper invariant full limit of the same degree type and cycle
-for every \((4,b)\), \(b\ge4\), actual source with at least three distinct
-supports, with arbitrary multiplicities. Consequently all
-quartic-generator sources with multiplicities at most two are covered.
-The quartic frontier is now exactly two distinct supports with distinct
-spectral marks, after the inherited sole-support exclusion; no such
-uncovered realization is asserted to exist.
-The [two-support reduction](two_support_quartic_source_reduction.md)
-further places any possible nonzero moment, in every mate degree, on
-the common-\(U\), common-\(h\) or common-\(\eta\) cubic loci of the
-homogeneous paired Chow factors. It supplies the actual quartic forms
-and generic curvilinearity; it does not exclude all such sources.
+for every \((4,b)\), \(b\ge4\), with at least three distinct supports
+and arbitrary multiplicities. In particular all quartic-generator
+sources of multiplicities at most two are balanced. After the
+sole-support exclusion, nonzero moments for quartic generators require
+exactly two supports with distinct spectral marks. The
+[two-support reduction](two_support_quartic_source_reduction.md)
+restricts them to the common-\(U\), common-\(h\) or common-\(\eta\) loci.
+The [residual conics](two_support_residual_conics.md) exclude the exact
+one-character locus in \((4,5)\). The [actual \((3,2)\) realization](../../results/quartic_quintic_nonzero_first_moment.md)
+lies on the common-\(U,h\) overlap and has opposite spectral marks.
+On this displayed quartic the entire translated mates in every
+degree are the powers of the exhibited quintic, up to nonzero
+scalar and multiples of the carrier. The direct proof restricts a
+mate of degree \(b\) to the residual quartic \(K_-\), whose ten simple
+contacts with \(C_-\) give \(4b=10s\) for the multiplicity \(s\) at
+\(C_-\). Alternatively, for multiplicities \(r,s\) at \(C_+,C_-\),
+the section \(T_b^2/G^s\) or its inverse would, if \(2r-3s\ne0\),
+extend by \(S_2\) and lift to an ambient form cutting only \(C_+\).
+The [quartic-carrier exclusion](../../results/quartic_carrier_exclusion.md)
+rules out that alternative.
+[Fixed-carrier mate classification](../../results/quartic_quintic_nonzero_first_moment.md#all-mate-degrees-on-this-quartic)
+
+The residual quartic boundary supplies restrictions on the second
+partition, \((4,1)\). The witness also has positive residual speciality.
+If \(Y\) is its reduced support and \(R\) its once-link, the two cubic
+spaces \(H_US_1,H_hS_1\) in \((I_Y)_4\) already span an
+eight-dimensional subspace, since the cubics are coprime. The
+actual quartic equation space has dimension one. Thus the residual
+criterion gives \(h^1(\mathcal O_R(1))\ge7\).
 The [degree-independent cubic continuation](chow_realization_moment_separation.md#multiple-supports-in-every-mate-degree)
-also proves UM1 for every \((3,b)\) source with at least two supports.
+also proves balance for every \((3,b)\) source with at least two supports.
 For sources with every multiplicity at most two, the
 [residual cut by the projection line](marked_pairing_rao_socle.md#a-residual-cut-by-the-projection-line-forces-a-cyclic-pair)
-proves UM1 whenever \(a\le b\) and \(b\ge2a-2\). Combined with the
+proves balance whenever \(a\le b\) and \(b\ge2a-2\). Combined with the
 [smaller-degree cases](marked_pairing_rao_socle.md#consequence-in-smaller-degree-five),
 this covers every such source with \(a\le4\). The [quintic support cap](chow_source_parameter_geometry.md#a-quintic-generator-can-contain-at-most-four-supports)
 excludes the simple/double locus at \(a=5\). Thus only
@@ -167,7 +143,7 @@ The determinant descends to an alternating module map on
 \(T=\operatorname{Tor}_1^{k[z,w]}(S/I_Y,k)\), identified with the shifted
 socle of the entire reduced support's Rao module. Vanishing of either
 specified signed piece, a one-dimensional piece in equal degrees, or
-membership of the marked classes in one cyclic submodule forces UM1.
+membership of the marked classes in one cyclic submodule forces balance.
 The [annihilator comparison](higher_nilpotent_marked_pairing.md)
 strengthens this to vanishing of the corresponding signed socle-to-head
 map, or rank at most one in equal degrees. For higher nilpotence it
@@ -203,9 +179,9 @@ points outside those closures.
 
 The [central length and socle criterion](chow_fiber_ci_recognition.md#arbitrary-multiplicity-and-the-first-moment-question)
 recognizes actual CIs among all pure lifts in a Chow fiber. Therefore
-requiring central length \(4m\) and socle dimension one and then asking
-for \(M_1=0\) is exactly UM1, not a smaller source class. The missing
-condition is vanishing of the actual first-jet class in that socle.
+the length and socle conditions also hold for the counterexample.
+Within that locus, balance imposes the additional vanishing of the
+actual first-jet class in the central socle.
 The [conditional Hilbert-image analysis](chow_hilbert_source_geometry.md#4-why-a-hypothetical-lift-need-not-be-a-symplectic-resolution)
 likewise supplies no new vanishing class: a hypothetical sole-support
 source would give a locally closed affine-plane Hilbert image mapping
@@ -218,11 +194,13 @@ and \(xyM_{12}-2zwM_{03}\in(F,G)\), where \(K_s\) lists allowed
 distinct spectral marks. These are exact full memberships, testable
 through base order \(a+b+2s-2\); they do not prescribe multiplicities.
 On a one-mark stratum they force a hypothetical source's first-jet class
-to be nonzero, so UM1 requires emptiness of that source incidence.
+to be nonzero. Emptiness of that incidence would still rule out sole
+support independently of the two-mark counterexample.
 The same account gives a full-support \((8,8)\) example where even
 zero Tor classes in the required degrees and signs admit representatives
-with nonzero determinant residue. Actual equation markings remain
-essential; the example does not violate UM1.
+with nonzero determinant residue. This older balanced control and the
+actual nonzero-moment source both require the equation markings to
+interpret the pairing.
 
 The [subsequent literature comparison](../../literature/full_support_compatibility_review.md)
 removes the auxiliary cofactors by complete remainder sections and finds
@@ -234,9 +212,8 @@ and mixed derivative identity locate the remaining actual-source gap;
 no unrestricted vanishing follows. On the
 geometric route, a [constant-boundary plane-CI control](residual_plane_poisson_boundary.md)
 shows that one plane's derived boundary data is insufficient; the coupling
-through the whole global equation pencil is still needed. These advances
-refine the source model and the missing implication, not the unrestricted
-vanishing coverage.
+through the whole global equation pencil is still needed. These advances retain source markings in tests for balance on specified
+classes and in the separate sole-support question.
 
 ### Stronger first-jet refinement from the intrinsic geometry (November 22)
 
@@ -250,9 +227,8 @@ The [endpoint determinant refinement](opposite_endpoint_moment_compatibility.md)
 factors the missing-coefficient test as \(D_1=M_1D_0\), with \(D_0\)
 the cyclicity determinant. Noncyclic algebras therefore give automatic rank
 loss. Balance transfers from an independently derived depressed divisor
-with proportional actual root lengths, but the two-equation hypothesis has
-not been shown to supply it universally. These refine the proof boundary;
-the unconditional coverage above is unchanged.
+with proportional actual root lengths. The quartic–quintic spectrum
+precludes such a transfer to a depressed divisor on all sources.
 
 The [spectral–Jacobian/Serre-duality argument](spectral_jacobian_first_jet_bridge.md)
 makes the earlier six-layer trace formula **strictly sharper under full
@@ -287,10 +263,13 @@ and the displayed Jacobian relation. The second quotient
 character \(\eta=x_0x_2^2/(x_1^2x_3)\) is encoded by the cubic
 pencil \(R_\eta\), with
 \(Q_\xi\cap R_\eta=C_{\eta/\xi,\eta/\xi^2}+L_{01}+L_{23}\).
-Thus the actual remaining obstacle is to prove **first-jet
-isotropy** on this full source-incidence locus, not merely to
-calculate the residue. The bridge and pairing are covered by the scoped
-independent reconstruction in their proof owner; universal isotropy remains open.
+The scoped independent reconstruction covers the exact bridge
+and pairing. First-jet isotropy cuts out the balanced sublocus.
+For the quartic–quintic counterexample the center is
+\((x^2y^2,y^5-x^5)\). The two first normal rows are
+\((-x^3,-y^3)\) and \((xy^3,-x^3y)\). Their determinant is
+\(x^6y+xy^6\), one tenth of the ordered binary Jacobian. Its
+residue is \(20/10=2\), hence \(M_1=1\).
 
 The [joint spectral Hamiltonian calculation](spectral_hamiltonian_source_compatibility.md)
 now gives \(P_A D_0(J)\subset J\) for every actual homogeneous pencil
@@ -321,7 +300,8 @@ of the reduced support. [Single full block](minimal_spectral_annihilator_layers.
 Here the needed vanishing is the particular **marked pair**. In the
 square-zero formulation it is exactly \(\beta(t_F,t_G)=0\), since the
 residue is an isomorphism on the binary socle. Nullity of \(\beta\) on
-all of \(\bigwedge^2T\) is stronger than UM1. For all-double sources,
+all of \(\bigwedge^2T\) requires more than vanishing on the actual marked
+pair. For all-double sources,
 the [symmetric self-linkage presentation](self_linkage_spectral_pairing.md)
 retains the relevant nonsplit bundle and equation border; duality alone
 preserves spectral values. At \(b=2a-2\) the auxiliary \((F,\tau F)\)
@@ -353,8 +333,8 @@ of the general translated-cycle Jacobian identity. Even fixing
 \(\Theta=ab/2\) leaves those tests compatible; in degrees at least six
 the same data can occur on reduced residual intersections of normal integral
 carriers. This does not impose full Jacobian or spectral membership, or
-the high generic multiplicity of sole support. Isotropy on that full locus
-is still the unknown, rather than a consequence of these finite conditions.
+the high generic multiplicity of sole support. The full translated-cycle
+incidence itself contains a nonisotropic quartic–quintic point.
 
 ### Full spectral-power compatibility: the same Serre line at a later order
 
@@ -413,11 +393,8 @@ Serre-line and first spectral leading-class
 comparison cannot be a complete exclusion.
 The earlier restricted \((4,4)\) mismatch
 is a special first-jet pattern, not
-an all-quartic argument. The genuine
-unknown remains compatibility of the
-**entire** ideal identities across the
-global equation-source filtration
-and all degrees.
+an all-quartic argument. The quartic–quintic witness satisfies the entire ideal identities with
+nonzero marked residue. Extra hypotheses are needed for vanishing.
 
 The [simultaneous Jacobian control](../../investigations/trace-residue-projection-geometry/first_order_wedge_control.md)
 tests a different proposed shortcut. Its six minors come from one proper
@@ -440,8 +417,9 @@ By trace additivity over the reduced generic components,
   \tag{T}
 \]
 This identity requires no torus-invariance assumption on \(E\).
-Consequently UM1 is **exactly** the assertion that this trace vanishes
-on the Chow-matched proper-pair incidence.
+This trace vanishes exactly on the balanced part of the
+Chow-matched proper-pair incidence. At the quartic–quintic witness
+it equals \(4zw\).
 
 **Only three source layers enter the trace.** Write
 \(F=\sum f_j,\ G=\sum g_j\), where \(f_j,g_j\) have degree \(j\)
@@ -504,8 +482,9 @@ finite-free trace or proper invariant degeneration.
    give sufficient tests beyond ACMness. Their required torsion parity
    or filtration is not known for every actual CI limit. In fact the
    [direct Rao-filtration lift](../normal-geometry/source_specialization_and_linkage.md#why-lifting-the-rao-filtration-cannot-give-a-free-flag)
-   cannot give a nontrivial free flag. The first-order pairing needs
-   only scalar cancellation, still unproved for arbitrary sources.
+   cannot give a nontrivial free flag. Balance requires scalar
+   cancellation of the first-order pairing, and that cancellation
+   fails for the [quartic–quintic source](../../results/quartic_quintic_nonzero_first_moment.md#independent-binary-residue-check).
    The [actual flat transform](chow_hilbert_source_geometry.md#5-a-flat-transform-retaining-the-actual-degeneration)
    preserves the full source and cyclicity on a modified base without
    ACMness, but its unchanged two-form is not automatically zero.
@@ -513,7 +492,7 @@ finite-free trace or proper invariant degeneration.
    shows an exact residue pole/Jacobian-zero cancellation on an actual
    balanced quartic family, even where the flat algebra remains CI.
    Demanding an extra numerator order or a zero weighted functional
-   would be stronger than UM1 and fails on that family.
+   fails already on that balanced family.
    The pure non-ACM strictness control is not an actual CI boundary.
 2. **The trace is not constrained by endpoint concentration alone.**
    The [explicit quartic control](https://github.com/markluxton1/STCI/blob/f6fc360da20168c91071ed3044adf4f289f0fd8a/research/arguments/torus/fixed_surface_and_endpoint_algebras.md#8-all-three-boundary-supports-are-compatible-with-zero-first-trace)
@@ -559,7 +538,8 @@ the same actual source equations; numerical coincidences are insufficient.
 
 Excluding every actual cycle on **one smooth spectral quadric** would
 already suffice for the fixed quartic. It would exclude more than the full
-Chow diagonal \(m[C]\) while leaving the multi-mark part of UM1 open.
+Chow diagonal \(m[C]\). The nonzero-moment quartic–quintic example has
+two distinct spectral marks and lies outside the one-mark stratum.
 The [ruling proof](../carriers/quadric_rulings_and_nodal_carriers.md)
 excludes the single-mark stratum whenever one integral actual carrier
 is smooth or nodal along the entire support. The two rulings constrain
@@ -576,14 +556,18 @@ vary the residual cycle with fixed translated part and detect a
 presentation-dependent scalar. They do not force balance or
 replace the simultaneous source condition.
 
-The [all-degree normal-replacement theorem in PR #172](https://github.com/markluxton1/STCI/blob/e5f97d3b23c7023e6940b752d7fa4112e5706f78/research/arguments/carriers/normal_carrier_divisor_geometry.md#47-unequal-degree-pairs-can-acquire-an-actual-normal-carrier)
-uses classical Bertini and \(R_1+S_2\): if each component has
-generic transverse embedding dimension at most one, an actual
-generator replacement produces a normal integral larger carrier
-without changing the CI ideal. The converse fails for the
-**entirely-thick** generic transverse algebras. This partitions the
-possible source approach but proves neither regime's moment
-vanishing. The normal-replacement mechanism and its stated generic-embedding-dimension boundary were independently reconstructed on November 23, 2026 at the linked carrier proof owner; neither regime's unrestricted moment vanishing is proved.
+The [all-degree normal-replacement theorem NR1](../carriers/normal_carrier_divisor_geometry.md#47-unequal-degree-pairs-can-acquire-an-actual-normal-carrier)
+uses classical Bertini and \(R_1+S_2\) for sole support. The same
+argument applies componentwise to a translated arrangement. A general
+member of \(kG_b+F_aH^0(\mathcal O_{\mathbf P^3}(b-a))\) is normal
+integral exactly when the generic transverse embedding dimension is
+at most one at every component. At a component of embedding dimension
+two, both first normal symbols vanish and every member is singular
+there. A general replacement in the admissible regime preserves the
+original CI ideal. The quartic–quintic witness is generically
+curvilinear along both supports, so normal replacement permits its
+nonzero moment. The proof owner records independent reconstruction
+of NR1.
 
 ### Minimal degree product and irreducible generators
 
@@ -598,8 +582,8 @@ therefore already occurs in the original translated cycle. In the finite
 spectral chart \(M_1\) adds under this splitting, with each component
 weighted by its own subcycle length.
 
-A counterexample to UM1 of minimal degree product would consequently
-have irreducible generators in every homogeneous regular sequence
+A counterexample to UM1 of minimal degree product consequently has
+irreducible generators in every homogeneous regular sequence
 generating its ideal. Every such sequence has the same degree product,
 the degree of the curve. Thus a reducible member that can serve as a
 generator would give a smaller counterexample. In particular, the
@@ -612,92 +596,56 @@ gives a generator \(H^k\) with \(k=b/a>1\). Completeness is used to
 force divisibility of the mate on the total family. This leaves open
 the behavior of incomplete curves and larger lower spans.
 
+The quartic–quintic witness has the smallest possible degree product
+for nonzero moment. A degree-one carrier cannot contain the quartic.
+A quadratic carrier containing any translate must be its unique smooth
+spectral quadric. All its translates have the same ruling class
+\((1,3)\) in the fixed ruling convention, so their weighted sum cannot
+be the restriction of an ambient hypersurface of class \((b,b)\).
+With both degrees at least three, a positive product divisible by
+four and smaller than twenty can only give \((3,4)\) or \((4,4)\), up
+to reordering. The proved coverage above excludes a nonzero moment in
+both types.
+
 The same splitting preserves sole support and recovers the
 [previous minimal sole-support reduction](https://github.com/markluxton1/STCI/blob/e5f97d3b23c7023e6940b752d7fa4112e5706f78/research/arguments/carriers/normal_carrier_divisor_geometry.md#equal-degree-pencils-below-degree-ten-the-sextic-proof-extends-to-octics).
-Moment vanishing for minimal degree-product sole-support pairs already
-suffices for STCI. The normal-carrier replacement above still requires
+Excluding minimal degree-product sole-support pairs would settle the STCI
+question. The normal-carrier replacement above still requires
 its generic embedding-dimension hypothesis.
 
 ## Grassmannian reformulation (provisional)
 
-The [direct sum-pencil and conormal comparison](grassmannian_sum_and_conormal_compatibility.md) expresses the first coefficient as a resolved homogeneous Plücker pencil on a product of relative Grassmannians. Its finite ambient fibers are integral by the graph-chart quadric calculation. The compatible weighted q-form follows from actual spectral membership by the conormal map and Euler identity, so it adds no independent first-moment vanishing condition. For nilpotent Jacobian data, the cycle supplies the scalar lift; the graph equation alone does not determine it at the exceptional boundary. For the specific UM1 question the binary first-normal-jet pairing remains an equivalent equation-level test. The companion construction has a broader purpose: interpreting realization through the orbit quotient, moving transverse neighborhoods, conormal incidence and global extension. This earlier source model remains available to inform the current UM1 moduli investigation. This provisional account changes no proved coverage.
+The [direct sum-pencil and conormal comparison](grassmannian_sum_and_conormal_compatibility.md) expresses the first coefficient as a resolved homogeneous Plücker pencil on a product of relative Grassmannians. Its finite ambient fibers are integral by the graph-chart quadric calculation. The compatible weighted q-form follows from actual spectral membership by the conormal map and Euler identity, so it adds no independent first-moment vanishing condition. For nilpotent Jacobian data, the cycle supplies the scalar lift; the graph equation alone does not determine it at the exceptional boundary. The binary first-normal-jet pairing tests balance on each actual source. The companion construction interprets realization through the orbit quotient, moving transverse neighborhoods, conormal incidence and global extension.
 
 ## Research decision and stopping condition
 
-The active objective is UM1 through the birational geometry of Chow-coordinate moduli and their forgetful maps, as set out in the [strategic direction](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment). The following equivalent source-sensitive implication records the mathematical target, not a prescribed equation-level research method:
-\[
- \begin{gathered}
- (F_a,G_b)\text{ proper},\quad
- [V(F,G)]\text{ Chow-matched to translates}
- \\ \Longrightarrow\
- \operatorname{Tr}_{E/k[x_0,x_3]}(x_1x_2)=0.
- \end{gathered}
-\]
-The [renewed synthesis](universal_first_moment_corpus_review.md) replaces
-the earlier unspecified Rees-to-defect task with exact actual-source
-presentations. A sign-eigen carrier already forces vanishing, while explicit
-sign-breaking repeated CIs retain zero moment. The
-[conjugate-pair fiber product](../../results/sign_symmetrized_source_defect.md)
-identifies the section hull and defect from the original equations. Its
-nonzero saturation torsion is necessary under sole support, but can be
-supplied by a missing low-degree equation; the marked multiplication and
-both source presentations are essential.
+The [quartic–quintic example](../../results/quartic_quintic_nonzero_first_moment.md)
+ends the universal vanishing program. Its normalized spectral polynomial
+\((1-t)^3(1+t)^2=1-t+O(t^2)\) and its fourth power both fail descent to the
+ordinary spectral cusp. The ordinary norm from the actual pair still
+exists. The [coalescing modulus](spectral_cusp_pole_and_addition.md)
+identifies its boundary term with the cusp class, and the
+[framed torsion comparison](framed_norm_torsion_coalescence.md) keeps its
+ramification hypotheses. On the covered balanced loci the binary
+residue, cusp class and first coefficient of the weighted Chow spectrum
+vanish with the corresponding normalizations.
 
-The [integral first-jet formula](../../results/integral_first_jet_lifting.md)
-changes prescribed lifting tests, and the
-[endpoint cohomology profile](boundary_section_cohomology.md) excludes two
-previously surviving diagonal models. Neither supplies a universal source
-obstruction. The [ordinary norm relation exists for every actual pair](spectral_boundary_modulus.md),
-after row replacement and normalized hyperplane sections of integral factors.
-On the [marked spectral cusp](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class)
-every weighted spectral cycle defines a degree-zero class. For every
-actual pair the ordinary norm trivializes its fourth power on the
-normalization. Its first boundary jet is the source residue. The
-all-cases question is what the actual equations force on descent across
-the cusp. In characteristic zero, a source-imposed torsion relation on
-the cusp class would suffice. The fixed-carrier divisor construction
-tests one way to obtain such a relation.
-The [coalescing spectral modulus](spectral_cusp_pole_and_addition.md)
-identifies the divided difference of the nodal ratio with the
-cusp class and the residue at spectral infinity, up to the stated
-sign and norm degree. Known actual norms already generate the
-ordinary cusp ring in the completion, the smallest possible fixed
-target for universal norm descent.
-For a fixed actual source the [torsion comparison](framed_norm_torsion_coalescence.md)
-rules out generic torsion when one spectral mark remains fixed.
-With two moving marks, torsion surviving coalescence is equivalent
-to ramification of the same norm at infinity. This gives another
-form of the open source implication.
-Actual-family cohomology and linked-colon specialization have their own
-explicit correction modules. Their defects are not a single invariant.
+The power pair \((F,G^2)\) has type \((4,10)\) and \(M_1=2\), so its
+spectrum lies outside the closed hyperplane \(h_1=0\) containing the
+reduced spectral image. That degree has reduced translated CIs,
+for example \((y^4-zw^3,x^{10}+z^7y^2w)\). On the fixed quartic
+normalization, \(h^3=z^2y\) and \(h^4=z^3w\), so this mate gives the
+squarefree polynomial \(T^{10}+1\).
+[Fixed-carrier realization and the squarefree locus](fixed_carrier_chow_arrangements.md#parameter-space-and-characteristic-dependence)
 
 The [connected source/Chow synthesis](chow_source_compatibility_synthesis.md)
-now gives precise comparisons without identifying those defects. The
-weighted paired-configuration form makes UM1 equivalent to nullity of its
-simultaneous paired-scaling field on the reduced actual image. A filtered
-linkage map retains the marked first jets, and the endpoint Fitting module
-retains the multiplicities in the same boundary determinant. Every translated
-cycle has a punctured cyclic Hilbert lift; extension through the origin still
-requires generation by the retained coordinates and a central binary CI.
-The explicit invariant lift does not exhaust possible lifts. These
-reconciliations do not enlarge the proved vanishing classes.
-
-The [relative first-jet theorem](relative_chow_source_jets.md) resolves a
-specific specialization gap: parity makes the first layer of the
-sign-invariant support quotient commute with coefficient base change.
-The induced flat-support jet image has a Tor kernel but no new-image
-cokernel. Special reduction can add jets, as the
-[explicit collision](relative_chow_collision_control.md) shows, yet those
-new classes add no term to the pairing of the marked family equations.
-This gives no smoothing or component-coverage theorem for actual sources.
-
-The whole elliptic inverse-support/source-denominator question, normal
-carrier/APic equality, and entirely thick graph questions retain independent
-mathematical force. The [queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-prioritizes relations from the same actual CI at generic points of its
-realization components. Use the other questions and special examples to
-test those relations and their scope. Independent proof review governs new
-deductions. UM1 and the unrestricted STCI problem remain open.
+and [relative first-jet theorem](relative_chow_source_jets.md) retain the
+marked classes in the actual equation and Hilbert comparisons. They
+distinguish specialization of the marked family from the extra layer
+introduced by [special reduction](relative_chow_collision_control.md).
+The [cohomology profile](boundary_section_cohomology.md) still excludes
+the stated diagonal models. The remaining sole-support question and all
+degree-specific directions are governed by the [current research account](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment).
 
 ## Marked Chow boundary interpretation (provisional)
 

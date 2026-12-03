@@ -12,8 +12,9 @@ A proper degree-\((a,b)\) pair through \(C_0\) gives the cycle
 exceptional contact, and the residual projective cycle play different
 roles. Sole support is the case \(R=0\).
 
-For current research decisions and proof opportunities, start at the [active front door](investigations/proof-audit/open-items.md). The sole active direction is [UM1 through Chow-coordinate moduli and forgetful maps](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment); the other KG entries and frameworks are retained mathematical resources.
-For the geometric synthesis of UM1, see [what passes between the actual pair, its limits and its Chow images](arguments/torus/actual_pair_to_chow_transfers.md). For the current proof choices, see [what the proofs explain about actual translated-curve intersections](arguments/torus/geometry_of_translated_intersections.md) and [how that changes the choice of proof routes](arguments/torus/problem_framing_and_proof_routes.md). Use the [framework map](MAP.md) to follow the individual approaches.
+The selected universal first-moment question has a negative answer. An actual quartic–quintic CI has cycle \(3[C_+]+2[C_-]\) at marks \(1,-1\), so \(M_1=1\). On its fixed quartic every entire translated mate is a power of the same quintic up to scalar and a multiple of the carrier equation. [Statement and proof](results/quartic_quintic_nonzero_first_moment.md)
+
+For current decisions and the remaining single-support question, see the [open mathematics](investigations/proof-audit/open-items.md) and [strategic reassessment](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment). For the geometric comparison, see [what passes between the actual pair, its limits and its Chow images](arguments/torus/actual_pair_to_chow_transfers.md) and [how this affects the proof routes](arguments/torus/problem_framing_and_proof_routes.md). The [framework map](MAP.md) locates the individual approaches.
 For the embedding itself, see the [fixed curve geometry](arguments/curve/fixed_quartic_geometry.md)
 and [special plane and line sections](arguments/curve/special_plane_and_line_sections.md).
 Find exact claims in the [catalog](CATALOG.md) and external sources in the
@@ -65,7 +66,7 @@ pairs at every regular binary center in degrees at least five realize
 arbitrary source residue with the specified low trace values. Full
 translated-cycle support remains additional information. The
 [cross-framework synthesis](arguments/torus/universal_first_moment_corpus_review.md)
-places these source comparisons within the active Chow-geometric investigation.
+compares those source tests with the explicit entire translated example.
 For the cycle base itself see the [symmetric-power product isomorphism](arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power);
 for degree-specific spectral images see the [cubic and quartic degree tests](arguments/torus/spectral_closure_degree_tests.md).
 
@@ -113,6 +114,11 @@ from nodal multiplication to cusp addition, see
 [spectral pole and addition](arguments/torus/spectral_cusp_pole_and_addition.md).
 For the same line section on smooth elliptic, nodal and cuspidal cubics and
 its lift to a family of space curves, see [the Weierstrass comparison](arguments/torus/elliptic_line_and_translated_quartics.md).
+Its [carrier restriction](arguments/torus/elliptic_line_carrier_restriction.md)
+and [linked endpoint limits](arguments/torus/elliptic_line_residual_specialization.md)
+explain the divisor relation and the embedded defects. The separate
+[residual conic argument](arguments/torus/two_support_residual_conics.md)
+locates the remaining entire quartic–quintic question.
 For torsion through coalescence, including the comparison with both
 marks moving, see [framed norm torsion](arguments/torus/framed_norm_torsion_coalescence.md).
 For framed cusp vanishing with both physical endpoints fixed, see

@@ -105,12 +105,28 @@ Here \(\lambda\) may be zero: the two cubic summands need not share a
 factor. A simultaneous equality involving \(\eta\) would instead make
 the two paired supports identical. The
 [retained exceptional carriers](quartic_exceptional_carrier_geometry.md#all-mate-degrees-on-a-retained-exceptional-carrier)
-give actual covered sources on the overlap, but their mate theorem does
-not apply to every quartic in (TS4).
+give actual covered sources on the overlap, with balanced weights
+and mate degrees divisible by four. For general (TS4), the
+[quadric residual comparison](two_support_overlap_quadric_residual.md)
+forces an endpoint or singular contact on the heavier support.
+An actual balanced mate on the same carrier also excludes an
+unequal mate by homogeneous section division.
 
 For \((4,5)\), every outer irreducible extreme would give the impossible
 invariant pair. Thus every actual source satisfies (TS3) or (TS4),
 regardless of its moment.
+
+The [residual conics of (TS3)](two_support_residual_conics.md) compare
+the same mate on \(V(L,Q_1)\) and \(V(L,Q_2)\). In every mate degree
+they force equal weights if \(L=0\) misses the endpoints, and a line
+cut excludes all four coordinate planes. In type \((4,5)\) the
+remaining conic cases are impossible as well. Thus any actual
+\((4,5)\) source must have form (TS4), with opposite marks and
+unequal weights, so its first moment is nonzero. The
+[\((3,2)\) realization](../../results/quartic_quintic_nonzero_first_moment.md)
+has \(M_1=1\). On its [fixed quartic](two_support_overlap_quadric_residual.md#all-mate-degrees-on-the-explicit-fixed-quartic),
+all whole-translated mates are powers of the quintic restriction,
+with exactly the degrees \(5j\) and weights \((3j,2j)\).
 
 ## Generic normal structure and the exact mate condition
 
@@ -244,16 +260,14 @@ so these required jets are well-defined. Components of multiplicity one
 or two add no condition. On the common-\(U,h\) overlap, use the exact
 quotient below; no common-cubic uniformizer or order-one marking is assumed.
 
-For \((3,2)\) this prescribes one value on the triple component. For
-\((4,1)\) it prescribes the value and first normal jet on the quadruple.
-If the value is regular, it lies in \(H^0(C,\mathcal O_C(1))\), of
-dimension five, whereas ambient linear forms restrict injectively to a
-four-dimensional subspace. Thus the value determines at most one ambient
-\(K\); the next jet in \((4,1)\) is an additional compatibility condition.
-The rational cofactor may instead have poles where the first symbol of
-\(F\) vanishes. The first normal jet in (TS12) must be computed in the
-actual local algebra, including \(\tau F=F-2F_{\rm op}\); differentiating
-only the reduced value of \(A_i\) would omit possible normal contributions.
+This prescribes one value on a triple component, and both a value and
+first normal jet on a quadruple component. The rational cofactor may have
+poles where the first symbol of \(F\) vanishes. The first normal jet in
+(TS12) must be computed in the actual local algebra, including
+\(\tau F=F-2F_{\rm op}\). The reduced value of \(A_i\) alone loses
+possible normal contributions. In degree \((4,5)\) the
+[conic and line exclusions](two_support_residual_conics.md#remaining-scope)
+leave only the overlap, where this uniformizer test is unavailable.
 
 Once one actual \(K\) meets all these generic congruences, CI purity gives
 global annihilator membership. The unresolved step is obtaining that same
@@ -261,24 +275,27 @@ ambient section, not a further endpoint test after it has been obtained.
 
 ### What is learned and where the probe stops
 
-For \((4,5)\), the remaining profiles \((4,1)\), \((3,2)\) require the
-orders in (TS5); neither is excluded here. Their higher nilpotence prevents
-automatic use of the [square-zero Rao-socle descent](marked_pairing_rao_socle.md).
-The new content is the all-degree carrier reduction and the restricted
-marked quartic image, including a concrete reason for failure of an
-annihilator shortcut. The [higher-nilpotent pairing owner](higher_nilpotent_marked_pairing.md)
+The \((4,5)\) locus contains the explicit \((3,2)\) counterexample
+to UM1 on the two-character carrier. The
+[simple-contact comparison](two_support_overlap_quadric_residual.md#quintic-mates-with-simple-contact)
+characterizes the carrier of every \((3,2)\) source whose heavy
+contact divisor has ten simple points away from the endpoints. It
+excludes the \((4,1)\) profile under those hypotheses, leaving it open
+with endpoint or nonsimple contact. These profiles require the
+orders in (TS5). Their higher nilpotence prevents automatic use of the
+[square-zero Rao-socle descent](marked_pairing_rao_socle.md).
+The [higher-nilpotent pairing owner](higher_nilpotent_marked_pairing.md)
 retains the actual row-change target: replacing \(G\) by \(G-H_{\rm row}F\) can
 transfer its marked class into \(\operatorname{Ann}_A D\) precisely when
 its class vanishes in
 \[
  D_b/\bigl((D\cap\operatorname{Ann}_A D)_b+S_{b-4}F_{\rm op}\bigr).
 \]
-The same ambient multiplier must work on both components. This exact target,
-or the mate-order system (TS5), supplies a transferable question about
-the marked value in (TS8) or (TS9). The support equation spaces alone
-do not settle it; no coefficient-elimination program is prescribed here.
-Failure of this interpolation would limit a sufficient transfer route;
-it would not imply a nonzero moment or refute UM1.
+The same ambient multiplier must work on both components. On the
+explicit counterexample the quartic marking is in \(\mathfrak mD\)
+by (TS9), so an annihilator row change would force moment
+vanishing. The nonzero moment thus certifies failure of that
+row change for this actual source.
 The [general whole-cycle continuation](whole_cycle_cofactor_transfer.md)
 proves generic cofactor divisibility without a common eigen cubic on any
 integral carrier regular at its supported generic points. It also shows

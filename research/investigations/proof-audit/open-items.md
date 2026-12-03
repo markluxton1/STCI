@@ -2,21 +2,22 @@
 
 This is the single front door for current research decisions and useful proof
 explanations for the fixed quartic \(C_0=[s^4:s^3t:st^3:t^4]\). Its unrestricted
-characteristic-zero STCI status remains open. The current research focus is UM1 through the birational geometry of Chow-coordinate moduli and forgetful maps; the other recorded questions are parked resources. This index makes no independent mathematical claims.
+characteristic-zero STCI status remains open. [R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
+settles the universal translated-cycle first-moment question negatively.
 
-- **Start active research:** [KG02 and the current choice](knowledge-gain-priorities.md#current-choice-and-reassessment) direct the sole UM1 investigation toward what actual CI sources force on the paired Chow image at generic points of realization components. Special families test candidate geometric relations. Other KG entries remain available as mathematical resources.
+- [KG02 and the strategic reassessment](knowledge-gain-priorities.md#current-choice-and-reassessment) record how the explicit two-translate counterexample changes the argument for sole support. Selection of a successor objective belongs to the research lead.
 - **Compare mechanisms:** the [source-to-cycle synthesis](../../arguments/torus/actual_pair_to_chow_transfers.md) follows a pair through carrier restrictions, limits, liaison and Chow projection. The [fixed-carrier audit](cross-repo-audit.md) retains the precise quartic/quintic boundary.
 - **Read or change mathematics:** the [framework map](../../MAP.md), [proof routes](../../INDEX.md#find-a-statement-proof-or-open-question) and canonical Argument/Result/Framework owners control all claims.
 - **Improve a proof explanation:** use the [proof-dependency workbench](README.md) only for a current owner and a specific explanatory payoff, not as 44 outstanding tasks.
 
 ## Strategic decisions
 
-The active direction lives in KG, not in a second ranking here. The table retains navigation to the parked questions as well as active KG02.
+The strategic record documents the completed KG02 objective and the parked questions.
 
 | Decision | Strategic owner |
 | --- | --- |
 | What do full toric limits and embedded corrections say about the quadratic conductor? | [KG01](knowledge-gain-priorities.md#kg01-projective-limits-on-deep-generic-normal-contact) |
-| Must every actual proper homogeneous CI with entire translated cycle have zero first moment, and what do Chow moduli and forgetful maps reveal about this necessary condition? | [KG02](knowledge-gain-priorities.md#kg02-actual-chow-arrangements-collisions-and-full-torus-limits) |
+| Universal first-moment vanishing is false. Which scoped source conditions still force balance? | [KG02](knowledge-gain-priorities.md#kg02-actual-chow-arrangements-collisions-and-full-torus-limits) |
 | Can marked absorption lift to proper ambient equations and terminate at zero residual? | [KG03](knowledge-gain-priorities.md#kg03-globalizing-a-marked-absorption-step) |
 | What controls exceptional carriers outside the proved fixed-residual lifting opens? | [KG04](knowledge-gain-priorities.md#kg04-residual-capacity-outside-the-ordinary-open) |
 | Can the full elliptic inverse scheme have marked support and admit actual power descent? | [KG05](knowledge-gain-priorities.md#kg05-full-inverse-support-and-descent-for-the-elliptic-family) |
@@ -38,7 +39,7 @@ Their current hypotheses and controls remain at the linked source.
 - **Projection and liaison:** [actual homogeneous realization](../../frameworks/global-equation-realization/projection_and_liaison.md) asks for sources overcoming the missing-section or conductor-postulation gates; ACMness, AG and two-generation are different conditions.
 - **Octic multiplier kernels:** [actual kernels, fixed divisors and joint generation](../../frameworks/residual-construction/octic_multiplier_kernels.md) remain to be determined on the stated first-compatible roots.
 - **Finite common ancestors:** the [quartic tensor incidence remainder](../../frameworks/local-cohomology/open_quartic_ancestors.md) is a bounded question separate from KG09's all-degree persistence.
-- **Chow realization and collisions:** the [Chow realization framework (STCI-F-0010)](../../frameworks/chow-realization/index.md) tracks actual equation pairs with entire translated cycles. Universal first-moment vanishing remains open; the [minimal-degree-product reduction](../../arguments/torus/universal_first_moment_proof_boundary.md#minimal-degree-product-and-irreducible-generators) focuses a hypothetical failure on irreducible generators. The [quartic classification](../../results/quartic_chow_pencil_classification.md), [two-translate sextic criterion](../../arguments/torus/fixed_surface_restriction_lifts.md#a-two-translate-sextic-construction-criterion), and [sign-breaking thickenings](../../arguments/torus/sign_source_controls.md) provide controls. The [selected-block family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md) now supplies non-ACM pure hulls with nonstandard parity at both intrinsic limits, together with full initial ideals and differing endpoint corrections. Its sign-eigen generator already forces balance, so the family serves as a control for marked attachment data. Compare full intrinsic and graph attachments when they bear on a candidate relation from the actual equations. An independently effective spectral-cusp divisor remains a separate possible input. The [relative Koszul and single-plane comparisons](../../literature/cuspidal_periods_relative_classes.md) identify the limits of the supported class. General realization classification and stable marked extension over collisions remain broader questions.
+- The [Chow realization framework](../../frameworks/chow-realization/index.md) records actual equation pairs and their translated cycles. The [quartic–quintic example](../../results/quartic_quintic_nonzero_first_moment.md) realizes the \((3,2)\) profile and classifies all entire translated mates on that carrier. The \((4,1)\) profile remains open on the [endpoint or nonsimple-contact boundary](../../arguments/torus/two_support_overlap_quadric_residual.md). The [closure comparisons](../../arguments/torus/spectral_closure_degree_tests.md) separate embedded, full Chow and spectral limits.
 
 ## Proof explanations with a distinct purpose
 

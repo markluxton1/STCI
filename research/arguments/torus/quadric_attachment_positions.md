@@ -189,13 +189,9 @@ The comparison explains the roles of the two conditions. The interior
 attachment schemes (P4) allow arbitrary positions; extension from the
 fixed ambient pair gives (P5) and hence the first-moment cancellation
 in this covered family. Local attachment, its genus budget and ordinary
-gluing are therefore insufficient on their own. This does not show that
-the full source-dependent attachment diagram of an arbitrary actual CI
-cannot prove UM1. What remains unproved is that an arbitrary such pair
-forces the analogous first-coefficient cancellation without the fixed
-quartic as an actual generator. The comparison adds a concrete geometric
-explanation, not a new residue criterion or a requirement to classify
-or reconstruct all realizations.
+gluing by themselves retain fewer conditions than the fixed
+carrier extension. The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) gives a nonzero first coefficient
+on an entire translated CI outside this vanishing class.
 
 The [residual-quadric Cartier comparison](quadric_residual_cartier_geometry.md)
 now isolates the first coefficient on a finite partial normalization of
@@ -203,5 +199,6 @@ the fixed quartic. For any arrangement its weighted spectral
 representatives form an effective Cartier subscheme there exactly when
 \(M_1=0\). An explicit actual CI shows why full descent to the original
 quartic would impose too much. The comparison retains both actual
-equations through a finite graph correspondence, but the implication
-from that source to first-order effective Cartier descent remains open.
+equations through a finite graph correspondence. On the counterexample
+this correspondence retains the weights of a non-Cartier pure
+spectral representative.

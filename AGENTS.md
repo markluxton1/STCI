@@ -45,20 +45,19 @@ Explicit user changes of direction remain binding.
 
 ## Current research direction
 
-The active objective is UM1: every proper homogeneous complete intersection whose
-entire cycle is a sum of translates of the fixed quartic has first spectral Chow
-coefficient \(M_1=0\) in characteristic zero. Concentrate on the birational geometry
-of the relevant moduli spaces and their forgetful maps: their images, fibers,
-boundaries, and the relation between actual equation presentations, embedded
-structures and Chow configurations. Other lanes are mathematical resources unless
-the research lead changes direction. See the [current strategic choice](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment).
+The research lead selected UM1, the proposed vanishing of the first spectral
+Chow moment for every proper homogeneous CI whose entire cycle consists of
+translates of the fixed quartic in characteristic zero. The
+[quartic–quintic counterexample](research/results/quartic_quintic_nonzero_first_moment.md)
+settles that objective negatively. The unrestricted single-quartic STCI
+question remains open. The [strategic reassessment](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+records the completed objective. Selection of a successor rests with the research lead.
 
-Preserve the necessary implication from actual CI to vanishing; full realization,
-classification and smoothing are separate questions. Use homogeneous Chow coordinates
-as the primary formulation. When using invariant limits, retain the actual source,
-the full-ideal limit and the reason the moment survives; the limit need not remain
-a CI. The precise [scope and mathematical conventions](research/MODEL.md#um1-scope-and-mathematical-conventions)
-govern these methods without making them the research agenda.
+In comparing actual equation presentations, embedded structures and Chow
+configurations, retain the hypotheses of each surviving vanishing theorem.
+Use homogeneous Chow coordinates as the primary formulation. For invariant
+limits, retain the actual source, the full-ideal limit and the reason the
+moment survives. See the [mathematical conventions](research/MODEL.md#um1-scope-and-mathematical-conventions).
 
 ## Research context
 

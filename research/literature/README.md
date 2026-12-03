@@ -15,7 +15,7 @@ not an exhaustive new literature survey or a claim of originality.
 
 The [affine/projective scope account](../arguments/equations/global_equations_and_constructions.md#affineprojective-scope-and-explicit-literature-counterchecks) retains the exact lci-cone criterion, tensor-quotient proof failure, real-sphere CI counterexample, fixed-quadric Picard control, SCIP distinction, and failed unique-prime inference. They have distinct field and quantifier scopes; none settles the projective algebraically closed STCI problem.
 
-For the later Chow geometry, source-specific references and scope are retained in the [marked quotient/log-pair account](../arguments/torus/marked_chow_configuration_boundary.md#external-inputs-and-scope), [plane-family comparison](../arguments/torus/plane_pencil_equation_bundles.md), and [corner residue account](../arguments/torus/transverse_chow_quadric_graph_gluing.md). These link toric Chow quotients, stable log maps, configuration compactifications, relative plane liaison and duality to the provisional geometric comparisons; they do not establish a stable extension for the marked family or universal CI moment vanishing. This is a navigation update, not a fresh literature search or extension of the dated checks.
+For the later Chow geometry, source-specific references and scope are retained in the [marked quotient/log-pair account](../arguments/torus/marked_chow_configuration_boundary.md#external-inputs-and-scope), [plane-family comparison](../arguments/torus/plane_pencil_equation_bundles.md), and [corner residue account](../arguments/torus/transverse_chow_quadric_graph_gluing.md). These link toric Chow quotients, stable log maps, configuration compactifications, relative plane liaison and duality to the provisional geometric comparisons; stable extension for the marked family remains separate from those comparisons. Universal CI moment vanishing is false by [STCI-R-0089](../results/quartic_quintic_nonzero_first_moment.md). This is a navigation update, not a fresh literature search or extension of the dated checks.
 
 ## Discovery review: Chow realization and marked geometry (November 26, 2026)
 
@@ -373,8 +373,8 @@ classification, not a new result of the STCI project. In the
 [marked Segre graph comparison](../arguments/torus/quadric_pencil_spectral_intrinsic_geometry.md),
 the special contact forms
 \(\omega_q=dx_0\wedge dx_3-(2/q)dx_1\wedge dx_2\) select precisely the
-graphs \([s^3:u t^3]\) inside \(Q_q\), while their spectral trace
-still lacks a universal complete-intersection vanishing theorem.
+graphs \([s^3:u t^3]\) inside \(Q_q\), and the spectral trace encodes the weighted first moment. The actual
+quartic–quintic result has nonzero trace. [STCI-R-0089](../results/quartic_quintic_nonzero_first_moment.md)
 The [existing Hamiltonian/Jacobian theorem](../arguments/torus/contact_jacobians_and_hamiltonian_actions.md#the-six-ambient-minors-different-and-contact-identity)
 proves an actual Poisson-involutivity statement under **sole support**;
 neither the published Legendrian classification nor that theorem

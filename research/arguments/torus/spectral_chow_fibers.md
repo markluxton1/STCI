@@ -222,12 +222,11 @@ The latter has the explicit rational cycle fibers (SF1) and the
 coinvariant infinitesimal structure (SF2). Repeated spectral roots alone
 do not identify repeated full factors or nonreduced curve schemes.
 
-For UM1 the relevant remaining question concerns the image of actual
-CI sources in these fibers: every realized spectrum should satisfy
-\(h_1=[A^{m-1}B]\mathcal H=0\). Fixing \(\mathcal H\) already fixes
-that coefficient, so changing a scheme within its full-Chow fiber cannot
-change it. The classification supplies the ambient fibers, not a proof
-that the actual CI image lies over this hyperplane.
+Fixing \(\mathcal H\) fixes \(h_1=[A^{m-1}B]\mathcal H\), so
+changing a scheme within its full-Chow fiber preserves that coefficient.
+The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) gives an actual point over a
+spectrum with \(h_1\ne0\). This classification concerns the ambient
+fibers, which include both balanced and unbalanced spectra.
 
 ## Review scope
 

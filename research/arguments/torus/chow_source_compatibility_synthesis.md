@@ -1,10 +1,13 @@
 # Connecting Chow geometry to the same homogeneous CI source
 
-Characteristic zero over an algebraically closed field. The target is the
-necessary implication actual proper homogeneous CI with entire translated
-cycle \(\Longrightarrow h_1=0\). The comparisons below join the configuration,
+Characteristic zero over an algebraically closed field. The proposed
+universal implication actual proper homogeneous CI with entire translated
+cycle \(\Longrightarrow h_1=0\) is false by the
+[quartic–quintic counterexample R-0089](../../results/quartic_quintic_nonzero_first_moment.md),
+whose two-support cycle has \(M_1=1\). It does not settle the
+original sole-support STCI question. The comparisons below join the configuration,
 Hilbert, residue, linkage, endpoint-module and boundary-modulus formulations.
-They supply more precise maps and a smaller common question. The subsequent
+They supply precise maps and scoped vanishing criteria. The subsequent
 marked-pairing investigation also proves new sufficient vanishing criteria
 and the quartic three-support theorem below. The [geometric synthesis](geometry_of_translated_intersections.md)
 explains what the projections, carrier sections and endpoint cuts
@@ -85,10 +88,11 @@ and spectral scaling \(W=\sum q_i\partial_{q_i}\),
  \theta_{\mathbf n}(V,W)=M_1.
 \]
 Both come from simultaneous ambient actions. On a reduced actual-image
-component, UM1 is therefore equivalent to \(V\) being null for the
+component, balance is therefore equivalent to \(V\) being null for the
 restricted form generically. Full isotropy or a Lagrangian description of
-that component is stronger and unnecessary. This identifies the specific
-covector the source/configuration compatibility must annihilate.
+that component is stronger. This identifies the specific covector
+annihilated on balanced components; R-0089 shows that actual
+source/configuration compatibility does not force that nullity in general.
 
 On a spectral collision block \(B\), set \(q_i=q_B\),
 \(N_B=\sum_{i\in B}n_i\), \(A_B=\prod_{i\in B}\alpha_i^{n_i}\). Then
@@ -202,20 +206,21 @@ task; its support equations already force a covered actual generator.
 The cubic and quartic conclusions together with the wide-mate
 theorem cover every simple/double source of smaller degree at most
 five. Remaining simple/double questions have \(a\ge6\) and
-\(b<2a-2\). Remaining quartic candidates have exactly two supports
-and higher multiplicity on at least one component.
+\(b<2a-2\). Quartic sources outside these vanishing classes have
+exactly two supports and higher multiplicity on at least one component;
+R-0089 now realizes such a source with nonzero moment.
 
 The [two-support continuation](two_support_quartic_source_reduction.md)
 reduces potential nonzero-moment quartic sources in every mate degree to
 common-cubic loci with explicit carrier forms. Generic curvilinearity
 then turns the row-transfer test, on exact one-character loci, into one
-ambient polynomial interpolating cofactor jets. The \((3,2)\) and
-\((4,1)\) probes ask for one and two orders, respectively, but provide
-no automatic interpolant. On the common-\(U\), common-\(h\), and overlap
-branches the quartic Tor class is already zero, so a successful row
-transfer suffices without an additional Rao-head test. This is a general
-comparison of equation spaces, layers and the same marked determinant;
-neither profile is settled, and no further case ladder is selected.
+ambient polynomial interpolating cofactor jets. For \(b=5\) the
+[residual plane cuts](two_support_residual_conics.md) exclude every such
+one-character carrier. The overlap with common \(U,h\) is nonempty:
+R-0089 realizes the unequal weights \((3,2)\) on the opposite pair
+and refutes UM1. There the quartic Tor class is zero and the general
+cofactor quotient tests the actual mate. Thus vanishing of that Tor
+class is not a universal first-moment criterion.
 
 The [general mate comparison](whole_cycle_cofactor_transfer.md) now makes
 the link explicit. On an integral carrier regular at each supported
@@ -268,14 +273,17 @@ algebra/ideal correspondence with its full coordinate-algebra quotient and
 retained cyclic generator; this does not require cyclicity as a \(K[q]\)-module. Deletion of
 cycle factors alone does not preserve homogeneous CI realization.
 
-## The combined gap and research use
+<a id="the-combined-gap-and-research-use"></a>
 
-The useful question is whether the same global cyclic homogeneous
-extension forces the distinguished Hamiltonian covector to annihilate the
-actual paired-Chow image. Linkage exposes the marked first jets carrying
-that covector; spectral Fitting modules carry its weights; boundary norms
-express its required rigidification. These are constraints on the same
-source, rather than separate proposed vanishing principles.
+## The combined comparison and its limits
+
+The same global cyclic homogeneous extension does not force the
+distinguished Hamiltonian covector to annihilate the actual paired-Chow
+image: R-0089 is an explicit counterexample. Linkage exposes the marked
+first jets carrying that covector; spectral Fitting modules carry its
+weights; boundary norms express its rigidification. These are comparisons
+of the same source and remain useful for distinguishing balanced
+components from actual nonzero-moment ones.
 
 The [completed relative collision comparison](relative_chow_collision_control.md)
 retains these objects in one actual family. The homogeneous source and
@@ -284,14 +292,15 @@ identified by linkage and the branch-map Tor kernel. That layer restores
 exactly the spectral weight discarded by reduction. It also supplies a
 nonzero quintic first jet, while the actual quartic equation jets remain
 zero. Thus new special support jets do not supply a new term in the marked
-residue. The remaining question is generic nullity on actual source
-components, including generically repeated strata not already covered;
-these results do not place them in the closure of known balanced sources.
+residue. Generic nullity holds only under additional hypotheses; the
+nonzero-moment source rules out a universal statement on all actual
+components and inclusion in the closure of balanced sources.
 
 The known \((8,8)\) square/shear sources remain controls with the same
 cycle but different embedded differentials. Their displayed family already
-has an eigen-generator; only directions beyond that covered family can
-inform the remaining question. At zero first jets, the residue quadratic
+has an eigen-generator and keeps its balanced cycle fixed. Studying
+transverse directions requires the exact translated incidence.
+At zero first jets, the residue quadratic
 is only the first possible test, and its vanishing is not a higher-order or
 all-component theorem. Generic component analysis can use weighted strata;
 local analysis must include their possible splitting branches.

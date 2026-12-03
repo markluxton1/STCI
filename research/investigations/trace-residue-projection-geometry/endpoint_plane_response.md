@@ -111,5 +111,6 @@ restrictions of the homogeneous Jacobian minors \(U=-D_{zy},\
 V=D_{zx}\) at infinity and \(U=-D_{wy},\ V=D_{wx}\) at zero.
 Multiplying \(J\) by the appropriate coordinate \(w\) or \(z\)
 homogenizes the displayed degree-one socle identities. The two
-responses identify the specific classes whose vanishing would prove
-UM1, leaving their simultaneous global compatibility open.
+responses identify the specific classes vanishing on the centered
+locus. The whole-cycle counterexample realizes nonzero values from the
+same global pair. [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)

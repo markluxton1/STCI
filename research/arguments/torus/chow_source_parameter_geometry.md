@@ -380,8 +380,9 @@ lift. The actual image must also remain distinct from its closure.
 This organizes the central geometric question: which cycle relations
 are forced by the presence of a homogeneous CI in a fixed-cycle fiber,
 including a CI that is not itself invariant? On the translated interior,
-UM1 asks for the particular relation \(h_1=0\), with the distinguished
-spectral pencil retained. The broader fixed-cycle locus supplies a natural
+The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) excludes \(h_1=0\) as a
+universal relation, with the distinguished spectral pencil retained.
+The broader fixed-cycle locus supplies a natural
 boundary setting, not an automatic extension of that spectral formula
 to every curve cycle. The general map geometry above does not prove
 the relation, and studying this restriction does not require classifying

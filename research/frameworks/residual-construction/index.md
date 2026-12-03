@@ -188,8 +188,13 @@ also prevents complete coalescence in the Chow closure of invariant CI
 arrangements in characteristic zero, even with moving carriers. The
 [non-invariant quartic orbit](../../results/quartic_chow_pencil_classification.md)
 shows that other repeated cycles occur beyond the invariant quartic
-Chow closure while still satisfying the first moment. Its fixed cycle
-supplies a flat-limit control without any increase of marked multiplicity.
+Chow closure while still satisfying the first-moment relation. Its fixed
+cycle supplies a flat-limit control without any increase of marked
+multiplicity. The \((4,5)\) source of
+[STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
+has entire cycle \(3[C_+]+2[C_-]\) and nonzero moment, so its Chow point
+also lies outside the balanced cycle closure on the translated interior.
+This two-support construction leaves sole support open.
 The [comparison of mates on the same carrier](../../arguments/torus/fixed_surface_restriction_lifts.md#comparing-multiplicities-on-one-fixed-carrier)
 gives a different transfer that keeps the ambient carrier fixed.
 Two differing multiplicity ratios on two translates give a sole-support
@@ -259,7 +264,7 @@ and [global equation realization](../global-equation-realization/index.md).
 
 ## Bridges
 
-The [source-to-cycle comparison](../../arguments/torus/actual_pair_to_chow_transfers.md) separates forgetting a weighted subcycle from taking an actual residual. The marked two-link argument uses an auxiliary proper CI and a common divisor of two plane sections; deleting Chow factors does not supply those data. This is the useful model for comparing a residual step to moment vanishing. [Every split lifts within a specified actual CI](../../arguments/torus/spectral_subcycle_linkage.md#deletion-inside-a-specified-actual-complete-intersection) after choosing pure generic ideals. A strict graph preserves the first link's colons; its conductor controls the linked frame. The [flat special-colon control](../../arguments/torus/spectral_subcycle_linkage.md#the-embedded-cusp-point-changes-the-special-residual) shows why specialization requires its own check.
+The [source-to-cycle comparison](../../arguments/torus/actual_pair_to_chow_transfers.md) separates forgetting a weighted subcycle from taking an actual residual. The marked two-link argument uses an auxiliary proper CI and a common divisor of two plane sections; deleting Chow factors does not supply those data. This is the useful model for comparing a residual step to moment vanishing. [Every split lifts within a specified actual CI](../../arguments/torus/spectral_subcycle_linkage.md#deletion-inside-a-specified-actual-complete-intersection) after choosing pure generic ideals. A strict graph preserves the first link's colons; its conductor controls the linked frame. The [flat special-colon control](../../arguments/torus/spectral_subcycle_linkage.md#the-embedded-cusp-point-changes-the-special-residual) shows why specialization requires its own check. The [linked line in the Weierstrass family](../../arguments/torus/elliptic_line_residual_specialization.md) gives an actual CI comparison with equal punctual lengths on both pieces of a trait and different module actions after duality on the collinearity arc.
 
 - For a proper characteristic-zero pair through the fixed quartic, compute the generic transverse quotient of its component on the quartic in the fixed torus frame. If the linear map from its kernel to its quotient along the base tangent has rank below \(\lceil(4b-7)/7\rceil\), where \(b\) is the larger degree, the projective intersection has a residual curve. This detects residual support without classifying its components. [Generic movement test](../../results/torus_quotient_movement_bounds.md#statement).
 - To iterate absorption, preserve the mark, lift the complete embedded

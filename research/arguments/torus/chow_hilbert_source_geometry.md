@@ -7,8 +7,9 @@ that lift to a Hilbert image and to an equivariant flat transform.
 ## 4. Why a hypothetical lift need not be a symplectic resolution
 
 The [central length and socle criterion](chow_fiber_ci_recognition.md#arbitrary-multiplicity-and-the-first-moment-question)
-shows that imposing those two tests on an entire translated-cycle lift
-leaves precisely UM1. Projectivizing the source does not prove isotropy.
+recognizes actual CI lifts of a translated cycle. The
+[quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md)
+passes it with nonzero first-moment pairing.
 For the Euler field \(E=z\partial_z+w\partial_w\), (HF2) gives
 \[
  \tfrac12\iota_Ef^*\omega_H=M_1(z\,dw-w\,dz).

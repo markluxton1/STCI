@@ -9,6 +9,11 @@ the assistant recommended parking the reference-cut route. The subsequent
 relative carrier/realization geometry.
 Characteristic zero, algebraically closed ground field.
 
+**Subsequent status.** [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md) gives a whole translated cycle with \(M_1=1\).
+The ordinary norm exists on that source and fails cusp descent. The
+earlier calculations apply in their stated charts. The older elliptic
+full-inverse-support and mate questions and sole-support STCI remain open.
+
 ## Objective and outcome
 
 For the fixed quartic \(C=[s^4:s^3t:st^3:t^4]\), write
@@ -25,8 +30,7 @@ The primary condition is the vanishing homogeneous coefficient
 
 The investigation connects the cuspidal period to the opposite endpoint
 linear systems, ramification of actual realization maps, degenerations of
-embedded quartics, and framed specialization. It does not enlarge the
-proved scope of UM1. The first pass set aside the reference-cut
+embedded quartics, and framed specialization. The first pass set aside the reference-cut
 proposal because the actual source had supplied no such cut.
 
 ## Existing inputs and navigation
@@ -42,10 +46,11 @@ proposal because the actual source had supplied no such cut.
   del Pezzo period maps and the independent disjoint-divisor requirement.
 - [Boundary modulus](../../arguments/torus/spectral_boundary_modulus.md):
   ordinary carrier norms for every actual translated-support pair, and
-  the unproved first-jet trivialization.
+  its first-jet obstruction, which is nonzero in [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md).
 - [Residual quadric Cartier geometry](../../arguments/torus/quadric_residual_cartier_geometry.md):
   spectral representatives on the fixed partial normalization are effective
-  Cartier exactly for \(M_1=0\); actual CI transfer is open.
+  Cartier exactly for \(M_1=0\). Transfer from the actual source
+  requires further hypotheses.
 - [Marked cusp trace modules](../../arguments/torus/marked_cusp_trace_modules.md),
   [opposite endpoint compatibility](../../arguments/torus/opposite_endpoint_moment_compatibility.md),
   [resolved spectral endomorphism](../../arguments/torus/resolved_spectral_endomorphism.md):

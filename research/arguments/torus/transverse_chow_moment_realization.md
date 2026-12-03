@@ -13,7 +13,7 @@ theory (Vaccarino, *The ring of multisymmetric functions*, Ann. Inst. Fourier
 The moment-matrix equivalence below is an elementary deduction, **independently reconstructed in the scoped review above**. No unrestricted characteristic-zero STCI exclusion
 or universal \(M_1=0\) statement is claimed.
 
-**Constructive interpretation.** The [coefficient-realization synthesis](transverse_coefficient_realization_synthesis.md) records the cycle-first organizing principle: construct the intrinsic spectral, Chow, product and canonical-section data before choosing equations, and use their simultaneous realization as requirements on the unknown proper pair. It includes the three opposite-projection Grassmannian restrictions and the centered differential comparison. The full paired Chow coefficients, not just the quadric spectrum, are needed for full realization; the central STCI objective only needs a necessary relation separating the small diagonal. This does not change the established reduced-cycle criterion or the open universal first-moment proof boundary.
+**Constructive interpretation.** The [coefficient-realization synthesis](transverse_coefficient_realization_synthesis.md) records the cycle-first organizing principle: construct the intrinsic spectral, Chow, product and canonical-section data before choosing equations, and use their simultaneous realization as requirements on the unknown proper pair. It includes the three opposite-projection Grassmannian restrictions and the centered differential comparison. The full paired Chow coefficients, not just the quadric spectrum, are needed for full realization; the central STCI objective only needs a necessary relation separating the small diagonal. The reduced-cycle criterion retains its scope.
 
 ## 1. The entire arrangement, without selecting a carrier
 
@@ -58,10 +58,10 @@ Thus
  M_1(\sigma)=\sum_i n_iq_i
  =-[A^{m-1}B]H_\sigma .
 \]
-In characteristic zero, the universal assertion
-\(R_{a,b}\subset V(M_1)\) for **all** bidegrees remains open.
-The proof is known in particular low-degree and other restricted
-cases; see
+The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) violates
+\(R_{4,5}\subset V(M_1)\) in characteristic zero.
+Vanishing holds for particular low-degree and other restricted
+source classes. See
 [chow realization and first-moment separation](chow_realization_moment_separation.md#2-the-universal-separator-and-its-exact-target).
 In positive characteristic the diagonal \(m[(u,v)]\) may itself
 satisfy \(M_1=0\) when \(\operatorname{char}k\mid m\).
@@ -233,12 +233,8 @@ the mixed second-order polar of the *actual
 Sylvester resultant*, and the first-jet
 Macaulay/Serre pairing agree on the **whole**
 translated-cycle CI incidence, without invariance.
-For the unresolved universal moment theorem,
-the required identity is **not** any of these
-equalities—they are already proved
-conditionally on being a translated-cycle CI.
-It is the new statement that the three
-equal quantities always **vanish**.
+The quartic–quintic source makes all three quantities nonzero
+under this entire-cycle hypothesis.
 
 The full projective transverse Chow form is
 not the Grassmannian Chow form of the degree-\(4m\)
@@ -260,11 +256,9 @@ particularly transparent. The proof of the underlying
 coefficient/resultant dictionary is classical (Chow forms
 and elementary multisymmetric functions; cf.
 [Vaccarino, 2005](https://www.numdam.org/articles/10.5802/aif.2111/)).
-No new universal vanishing is deduced: the assertion
-that **every** such actual resultant has \([yz]=0\)
-remains open for arbitrary non-invariant nonreduced CIs.
-The general Chow factorization and the existence of two
-defining equations do not individually prove it.
+The actual quartic–quintic resultant has \([yz]\ne0\).
+This distinguishes the exact coefficient dictionary from a
+vanishing condition on its source.
 
 ## 1.2 The complete CI resultant as a product of two-step toric norms
 
@@ -403,15 +397,8 @@ Thus actual translated-CI resultants lie
 in the **multiplicative Chow image of this
 explicit two-dimensional toric surface**
 inside the space of line-family resultants.
-The universality conjecture is that the
-**additional condition of being a resultant
-of two actual homogeneous surface equations**
-forces the linear coefficient
-\([yz]\widehat{\mathscr R}=-4M_1\) to vanish.
-The toric factor relations themselves
-do not imply it (a single factor with
-\(\xi\ne0\) is already a counterexample
-to such a bare implication).
+The quartic–quintic source realizes \([yz]\widehat{\mathscr R}=-4\)
+with actual homogeneous surface equations and entire translated cycle.
 
 ### Full two-chart Chow pullback: the cycle determines actual ideal-membership equations
 
@@ -467,11 +454,8 @@ The **norm** of the generic linear
 form in the moving quotient is
 \(\mathcal C_\sigma\), so \(M_1\)
 is literally its trace of \(u/v\).
-The unproved UM1 step is that
-*projective two-endpoint extension*
-as a two-surface CI forces this trace
-to vanish. The quotient and
-coefficient ideal alone do not.
+The quartic–quintic example gives a projective
+two-surface CI extension with nonzero trace.
 
 ### Lower-degree opposite-ruling polarizations and the first-moment syzygy
 
@@ -676,9 +660,9 @@ and searching for a mate. The moment matrices provide
 an explicit, exact bridge for reduced cycles; eliminating
 the unknown equation coefficients inside the kernel
 and understanding repeated cycles are the genuine
-unsolved extensions. In particular, the unresolved
-characteristic-zero all-bidegree moment-vanishing claim
-must not be assumed as a premise.
+extensions of the reduced criterion. The quartic–quintic
+example shows that an all-bidegree extension cannot use
+vanishing of the first moment as a necessary condition.
 
 **First bounded next check:** simplify the two (4,4)
 moment-matrix determinantal systems symbolically in

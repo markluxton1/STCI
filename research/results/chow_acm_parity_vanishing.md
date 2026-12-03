@@ -53,16 +53,21 @@ The [section-defect refinement](../arguments/torus/chow_section_parity_defect.md
 shows more: nonzero moment on an invariant pure curve requires opposite
 signs among equal-degree free section generators and a nonstandard-parity
 class in the head of its finite section/Rao defect. This necessary condition
-occurs for the single reduced quartic; no exclusion of it in CI limits is known.
+occurs for the single reduced quartic. The nonzero moment of
+[R-0089](quartic_quintic_nonzero_first_moment.md) forces both opposite
+intrinsic pure hulls of that actual CI to be non-ACM and to have the
+indicated section defect.
 
 ## Limitations
 
 Invariant cycles do not establish invariant ideals. Non-ACM finite projections
 need not be flat, and replacing their algebras by free models does not preserve
-the required actual embedding. No arbitrary CI can presently be reduced to
-the invariant ACM case. In odd positive characteristic, multiplicities may
-vanish in the field, so the characteristic-zero nonclosure consequence does
-not follow when the total multiplicity is zero in the field.
+the required actual embedding. R-0089 cannot have a moment-preserving
+invariant ACM pure hull. Its nonzero moment also excludes its Chow point
+from the closure of balanced realized cycles in the translated interior,
+which includes reduced translated CIs. In odd positive characteristic,
+multiplicities may vanish in the field, so the characteristic-zero
+nonclosure consequence requires the corresponding nonzero coefficient.
 
 ## Review
 

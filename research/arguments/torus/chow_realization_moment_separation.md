@@ -97,9 +97,10 @@ the power locus consists of \(f_{p,q}^m\).
 The coefficient of \(yz\) is \(-4M_1\).
 The classical multisymmetric coordinates on \(A_m\) (Vaccarino,
 *The ring of multisymmetric functions*, Ann. Inst. Fourier 55 (2005))
-are another description of the same invariant functions. The
-unrestricted missing theorem is \(R_{a,b}\subset V(M_1)\) for every
-\(ab=4m\), not a further proof of disjointness of \(V(M_1)\) and \(D_m\).
+are another description of the same invariant functions.
+The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) has \(M_1=1\), so the first-moment hyperplane
+separates the small diagonal from the balanced source classes
+while the full CI image can meet its complement.
 
 ## 3. Cycle-preserving regular initial sequences
 
@@ -136,7 +137,17 @@ general fixed-point theorem on these open fibers is available.
 
 ### Source parameter space and equal-degree Chow fibers
 
-The [independently reviewed resultant argument](chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) proves that the Chow morphism from the equal-degree proper-pencil locus is affine. A nonconstant complete fixed-Chow curve must leave that locus. In particular, a nonconstant intrinsic-torus orbit at fixed Chow cannot have both limiting pencils proper. The general fixed-point question in proper Chow fibers and the universal smoothing question within the translated-cycle locus remain open.
+The [independently reviewed resultant argument](chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) proves that the Chow morphism from the equal-degree proper-pencil locus is affine. A nonconstant complete fixed-Chow curve must leave that locus. In particular, a nonconstant intrinsic-torus orbit at fixed Chow cannot have both limiting pencils proper. The general fixed-point question in proper Chow fibers remains open.
+Universal embedded smoothing from reduced translated arrangements in
+the fixed ambient space is [false](actual_ci_chow_deformation_geometry.md#embedded-smoothing-from-reduced-translated-arrangements-is-closed):
+their closed sign fixed locus misses non-invariant sources, even when
+the same cycle has a reduced CI Chow approach through another source.
+Universal inclusion in the full fixed-degree reduced-CI Chow closure
+also fails for the [exceptional \((4,4)\) cycle](quartic_hilbert_chow_limits.md#chow-closure-and-full-opposite-limits).
+Universal containment after spectral projection also fails. In
+\((4,5)\), the invariant and reduced loci are empty because the
+[invariant eliminant](spectral_closure_degree_tests.md#a-uniform-spectral-resultant-for-4b)
+has zero constant term, while the [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) gives a nonempty actual image.
 
 ## 4. The cubic–quartic case
 
@@ -609,7 +620,7 @@ families as a summed moment. This identifies the unique candidate
 among degree-independent **regular additive** functions on the
 arrangement monoid. It makes no assertion about nonlinear functions,
 arbitrary nonregular additive maps, or higher-degree Chow equations.
-The unrestricted vanishing on actual CI pairs remains open.
+The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) has nonzero value of this additive invariant.
 
 
 ## 10. Density of reduced arrangements fails already for (4,4)
@@ -733,7 +744,8 @@ rather than assume all repeated CI cycles are smoothable through
 reduced Chow-matched CIs. No density theorem for that enlarged
 monoid is proved. Nor does the example refute density in the
 closure of all currently moment-covered realizations (it is itself
-covered). The unrestricted moment question remains open.
+covered). The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) lies outside the closure of balanced
+realizations in the translated interior.
 
 
 ## 11. The two extreme mixed coefficients of the quadric-spectrum equation

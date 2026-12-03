@@ -141,7 +141,11 @@ has nonzero section defect \(kh\), but
 Conversely a projective CI has zero Rao module while a genuine residual
 attachment gives nonzero relative local cohomology. The
 [support controls](../../arguments/normal-geometry/source_specialization_and_linkage.md#section-parity-and-relative-coregularity-have-different-supports)
-exclude substituting one detector for the other.
+separate these detectors. For the proper \((4,5)\) CI of
+[STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md),
+the nonzero moment forces a non-ACM invariant pure hull in any
+moment-preserving invariant limit. The original CI has zero Rao
+module.
 
 There is nevertheless an exact actual-family comparison. For a flat
 graded family \(A\) over a parameter DVR and its special pure quotient

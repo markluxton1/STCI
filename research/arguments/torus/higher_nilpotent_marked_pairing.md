@@ -6,7 +6,8 @@ comparison including its factor and orientation, and the restricted
 product correction below, then checked the written account and the
 equal-degree rank refinement.
 The linked residue, duality and quartic-symbol inputs retain their reviews.
-The two-support \((4,5)\) profiles remain unresolved.
+The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md)
+realizes the \((3,2)\) profile and has nonzero marked scalar.
 
 ## 1. Annihilating ideals replace square-zero descent
 
@@ -256,7 +257,7 @@ not an unexplained smaller scalar test or an established new covered class.
 ## 6. What the two-support quartic--quintic profiles can test
 
 The [partition account](chow_quintic_mate_partitions.md) proves irreducibility
-of the actual quartic carrier in the remaining \((4,1)\) and \((3,2)\)
+of the actual quartic carrier in the \((4,1)\) and \((3,2)\)
 profiles. The [quartic-symbol calculation](../quartic_specialization_and_symbols.md#4-which-symmetric-algebra-sections-come-from-quartics)
 gives \(H^0(\mathcal I_C^2(4))=kQ_C^2\). Smoothness of the reduced quartic
 identifies generic double vanishing with this sheaf square. An irreducible
@@ -270,10 +271,21 @@ and generically \(D^2\) is the socle layer on the triple component, with
 vanishings extend by CI purity. Duality retains the same spectral value
 on each layer; it introduces no opposite eigenvalue for cancellation.
 
-The critical degree in (HP9)--(HP11) is eight. A useful two-support probe
-must establish an actual marked transfer into \(L\), or control these
-restricted degree-eight products. The nilpotence profile alone does
-neither. Higher power quotients have not been assumed flat, saturated or
-compatible with specialization. Both \((4,5)\) profiles remain open; the
-point of this comparison is a general marked-source transfer, not a new
-classification of their local algebra types.
+The critical degree in (HP9)--(HP11) is eight. In the actual \((3,2)\)
+counterexample, the quartic marking is
+\(\alpha=zH_U-wH_h\in\mathfrak mD\), since both cubics vanish on the
+reduced support. The
+[cofactor functional](../../results/whole_cycle_cofactor_and_spectral_comparison.md#the-cofactor-defect-has-a-critical-functional)
+evaluates on the marked mate class to \(\Theta=2\). A degree-one
+ambient row change transferring the mate marking into \(L\) would
+kill this pairing, so no such row change exists on this source.
+The [local calculation](../../results/whole_cycle_cofactor_and_spectral_comparison.md#what-the-whole-cycle-mate-condition-supplies)
+also finds the first-stage cofactor defect on the once-residual
+scheme at a point where the conjugate carrier is singular.
+
+The [simple-contact comparison](two_support_overlap_quadric_residual.md#quintic-mates-with-simple-contact)
+excludes the \((4,1)\) profile on the stated open with ten simple
+contact points away from the endpoints. Endpoint or nonsimple contact
+remains open for that profile. The generic nilpotence orders describe
+the local layers; flatness, saturation, and specialization of higher
+power quotients require separate conditions.

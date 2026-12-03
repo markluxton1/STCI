@@ -145,7 +145,7 @@ syzygy containing \(M_1\) is not an independent obstruction.
 
 The [Grassmannian sum and conormal compatibility account](grassmannian_sum_and_conormal_compatibility.md) records the enlarged relative Grassmannian, the direct sum-pencil blowup (without resolving individual spectral pencils), the integral ambient finite fibers, collision relations, the intrinsic conormal graph and the compatible weighted q-form. It distinguishes graph incidence from a canonical lift of nilpotent Plücker data and records the scalar supplied by the actual cycle.
 
-Work backwards geometrically, not by eliminating all structure to reach a single equation. Section 0 of the companion account interprets the orbit quotient, fixed fat-point envelope, moving transverse neighborhoods, the two normal geometries, compatible forms as functorial conormal maps, and the sum graph as the resolution of an observable. The weighted q-form follows from spectral ideal membership and Euler, but its geometric content is the factorization through the projected cycle divisor. The first-normal-jet pairing is an independent presentation of one observable, not the immediate objective of the realization program. No new UM1 coverage is asserted.
+Work backwards geometrically, not by eliminating all structure to reach a single equation. Section 0 of the companion account interprets the orbit quotient, fixed fat-point envelope, moving transverse neighborhoods, the two normal geometries, compatible forms as functorial conormal maps, and the sum graph as the resolution of an observable. The weighted q-form follows from spectral ideal membership and Euler, but its geometric content is the factorization through the projected cycle divisor. The first-normal-jet pairing measures the same scalar on the actual equation side. The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) gives it a nonzero value with the entire translated cycle.
 
 ## 7. What to carry forward
 
@@ -162,15 +162,13 @@ Work backwards geometrically, not by eliminating all structure to reach a single
   Hartshorne--Serre gives the established subcanonical lci-to-rank-two
   bundle construction; a CI corresponds to a split bundle, and
   prescribing the cycle is weaker than prescribing an lci scheme.
-* Use the first moment as one observable for comparing the constructions, not as the definition of progress. Neither centered regularity nor the spectral polynomial recurrences remove the scalar term. No universal first-moment vanishing is proved here.
+* The first moment remains an observable shared by the constructions.
+  Actual realization occurs on and off the centered locus.
 
-The current proof boundary is maintained in
-[universal first moment proof boundary](universal_first_moment_proof_boundary.md)
-and the [corpus synthesis](universal_first_moment_corpus_review.md).
-This synthesis records the geometric motivation and interfaces, not a
-parallel proof of the established results or a replacement for the
-existing open-problem priorities.
+The [vanishing scope and its counterexample](universal_first_moment_proof_boundary.md)
+and [corpus synthesis](universal_first_moment_corpus_review.md) record the
+implications for the original sole-support problem.
 
 ### Marked moduli continuation (provisional)
 
-The [marked Chow configuration boundary](marked_chow_configuration_boundary.md) and [endpoint incidence systems](marked_chow_endpoint_incidence.md) record the continuation of the geometric program: distinguish the independent and diagonal Chow quotients, separate the marked longitudinal curves in an ambient family, and determine the boundary from the quotient pencils and the two endpoint linear systems before choosing blowups. The generic four-pencil blown-up surface has an ample log canonical divisor by the direct calculation there. The three- and four-marking tests explain why the cusp and moment hyperplane arise from opposite-endpoint incidence and why toric-vertex incidence is essential beyond delta ranks. The stable extension and source-sensitive compatibility for arbitrary nonreduced CIs remain open; no new UM1 coverage or change in global priorities is asserted.
+The [marked Chow configuration boundary](marked_chow_configuration_boundary.md) and [endpoint incidence systems](marked_chow_endpoint_incidence.md) record the continuation of the geometric program: distinguish the independent and diagonal Chow quotients, separate the marked longitudinal curves in an ambient family, and determine the boundary from the quotient pencils and the two endpoint linear systems before choosing blowups. The generic four-pencil blown-up surface has an ample log canonical divisor by the direct calculation there. The three- and four-marking tests explain why the cusp and moment hyperplane arise from opposite-endpoint incidence and why toric-vertex incidence is essential beyond delta ranks. Stable extension of the marked geometry and recovery of embedded data across collisions remain open.

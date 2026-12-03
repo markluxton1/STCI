@@ -302,20 +302,17 @@ the existence of a vanishing reference cut for arbitrary CIs.
 
 ## 8. Strategic consequence
 
-This second pass suggests a concrete question that is materially
-different from another expression for \(M_1\): which parts of
-this relative Picard-zero realization description survive
-under the forgetful map from arbitrary actual two-equation
-sources, where no weight-four carrier is given? The present
-proof relies precisely on a genuine eigenform carrier, exact
-linear-system descent, and Bézout exhaustion. Any extension
-must supply a replacement for those three steps using the
-same actual pair, including nonreduced structures.
-A generalization that only constructs the norm or its first
-coefficient repeats existing work. A construction that maps an
-actual source into a relative Picard-zero incidence before
-forgetting the carrier would be substantive. No such general
-map is known. The proved invariant coverage is unchanged.
+The second pass gives a relative Picard-zero description on the
+fixed-scale invariant carrier chart. The later [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md) has
+\(M_1=1\), so a transfer from every actual pair that preserves the
+spectral divisor cannot land in a Picard-zero incidence with the
+same cusp quotient. The fixed cubic and the
+[reversed-quartic sections](../../arguments/torus/elliptic_line_carrier_restriction.md#restricting-an-actual-mate-to-the-spectral-cusp)
+give geometric comparisons on other specific carriers. This leaves a
+restricted question of which actual sources supply a descent datum,
+and how the conductor contributes when that datum fails. The proof
+here uses an eigenform carrier, the exact linear-system descent and
+Bézout exhaustion. The singleton STCI question remains open.
 
 This investigation supplements the existing fixed-carrier and LC9
 proofs. The relative presentation concerns the chart of §4. The
