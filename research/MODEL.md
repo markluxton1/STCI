@@ -34,9 +34,12 @@ Delegation can recur at any depth when authorized by the parent:
   Reviewers independently check consequential claims; integrators place reviewed
   mathematics with its owners and examine affected parallel Frameworks.
 
-Give subagents narrow assignments without unnecessary inherited conversation
-or whole-Framework context. Their reports flow to the delegating parent, who
-may investigate further, escalate a consequential finding, do both, or stop.
+Give each worker a coherent assignment with the mathematical context its judgment
+requires, avoiding unnecessary inherited conversation or whole-Framework loading.
+Creative exploration and research-picture review need access to the relevant corpus
+and open phenomena, beyond a producer's selected calculation or repair list.
+Reports flow to the delegating parent, who may investigate further, escalate a
+consequential finding, do both, or stop.
 Retire agents once their contributions have been incorporated. Avoid delegation
 that adds more coordination than mathematical value.
 
@@ -115,7 +118,12 @@ current mathematical account and strongest applicable literature. Explain the
 phenomenon, actual objects and hypotheses, what is unknown, and the understanding
 that could make the inquiry worthwhile. Compare actual questions by that expected
 understanding; being concrete, computable or a neighboring special case is not
-enough to establish priority.
+enough to establish priority. Reconsider the inherited agenda: recover unexplained
+phenomena and neglected constructions, and revisit earlier stopping reasons when
+new mathematics could change them. Develop promising connections far enough to
+identify an actual construction, map, comparison or informative failure before
+judging their value; listing analogies or restating the missing implication is
+insufficient.
 
 Exploration needs no known route to a theorem or unrestricted consequence. A
 construction, example, moduli-space description or account of what a map forgets
@@ -271,15 +279,18 @@ materially changes, including negative controls and the precise limits
 of a bridge. Keep the current ranked list as the only queue; postpone
 reranking until the sweep has compared mechanisms across the repository.
 
-At that decision point, compare the actual next tasks by expected understanding,
-transfer to other approaches, or a credible way across a realization or coverage
-barrier. A narrow test does not inherit its framework's priority or coverage.
-Explain the choice against the strongest relevant alternative, including a
-neglected exploratory question when one is apparent. Momentum and the existing
-rank are not comparative evidence; preserve uncertainty if the order is not
-supported. Nearness to an STCI solution matters only with a specific reason it
-is close. Pursue the chosen question with focused, reviewed commits, and
-reassess when findings change its promise or scope.
+At that decision point, use the creative, constructive and critical contributions
+to compare actual next questions by expected understanding, transfer to other
+approaches, or a credible way across a realization or coverage barrier. Explain
+the choice against the strongest relevant alternative. A recommendation of a
+promising proof route needs a mathematical mechanism and an early stress test of
+its vulnerable assumption against available results, examples and failure models.
+A correct special-case theorem does not by itself justify widening its hypotheses.
+Exploratory value can justify an inquiry without a known proof bridge; distinguish
+that rationale from evidence for a proof strategy. Momentum, an existing rank and
+reviewer agreement are not comparative evidence. Preserve uncertainty when the
+order is unsupported, and reassess the chosen inquiry when findings change its
+promise or scope.
 
 ### Claim propagation at integration
 
@@ -356,18 +367,39 @@ independent arguments stay separately addressable.
 
 ### Six independent review perspectives
 
-For a substantive research PR, assign a distinct independent reviewer to each
-perspective below. Reviewers challenge the actual mathematics and its meaning;
-prior acceptance prose and the producer's preferred strategy are not premises.
+For a substantive research PR or **“do a deep dive”**, assign a distinct independent
+reviewer to each perspective below. The creative explorer, constructive advocate
+and mathematical critic are explicit assignments within these six perspectives.
+Reviewers challenge the actual mathematics and its meaning; prior acceptance prose
+and the producer's preferred strategy are not premises.
 
-| Perspective | Required contribution |
+| Perspective / role | Required contribution |
 | --- | --- |
 | Correctness | Reconstruct consequential statements and proofs, including quantifiers, jointly required hypotheses, computations and scope. |
 | Journal editorial review | Judge contribution, explanation, notation, proof organization and mathematical economy; identify changes that improve understanding rather than cosmetic preferences. |
-| Seasoned algebraic geometer | Examine the intrinsic geometry, conceptual mechanisms, hidden assumptions and stronger geometric interpretations. |
-| Generalizations, implications and connections | Seek weakest justified conditions, widest applicability, alternative interpretations and deductions using the full body of prior work; distinguish proofs from missing bridges. |
-| Relevant literature | Discover and evaluate transferable mathematics: stronger results, new maps, constructions, invariants, interpretations, counterexamples and consequential questions. Verify primary-source hypotheses and limits, compare existing proofs, and pursue open preprints or related work if access fails. Feed concrete connections into the synthesis; citation checking alone is insufficient. |
-| General research picture | Starting from the central question and canonical account, independently reconstruct the research picture on the final integrated head. Identify superseded questions and compare the mathematical value of next inquiries, including reframing or stopping a route. Use the contributions as evidence, not as the review boundary. |
+| Creative explorer / seasoned algebraic geometer | Independently identify worthwhile questions from unexplained phenomena, neglected constructions and geometric connections across the corpus. Develop promising possibilities into actual maps, constructions, comparisons or informative failures. Examine intrinsic geometry, conceptual mechanisms, hidden assumptions and stronger interpretations. |
+| Constructive advocate (optimist) / generalizations, implications and connections | Develop the strongest plausible version of promising proposals using actual mathematics. Seek weaker hypotheses, wider applicability, ways around difficulties and deductions across approaches. Explain the mechanism and what could still be learned if the hoped-for result fails; distinguish proofs, conditional arguments and speculation. |
+| Relevant literature | Independently discover transferable mathematics and consequential questions, including alternatives to current proposals. Verify primary-source hypotheses and limits, compare existing proofs, and pursue open preprints or related work if access fails. Develop useful connections and feed them into creative exploration and synthesis; citation checking alone is insufficient. |
+| Mathematical critic / general research picture | Independently reconstruct the research picture from the central question and canonical account, including on the final integrated head. Challenge proposal selection, vulnerable assumptions and prematurely dismissed alternatives against the strongest existing evidence. Identify superseded questions and compare next inquiries, including reframing or stopping. Use contributions as evidence, not as the review boundary. |
+
+Begin creative exploration before the lead settles preferred proposals. Give the
+creative explorer the central question, accepted constraints, canonical mathematics
+and access to the corpus; obtain its initial assessment before supplying the lead's
+new proposal list or ranking. Treat the existing queue as provisional research
+judgment. The advocate and critic then examine the same substantive proposals and actual
+source state, with coherent follow-up as ideas develop. Their exchange should
+improve a construction, question or assessment; opposing verdicts alone add little.
+These responsibilities operate through ordinary research and synthesis, without
+requiring a fixed number of proposals, novelty in every pass or separate reports.
+A focused request keeps its subject; a broad reassessment reconsiders the agenda.
+
+The advocate supplies mathematical development rather than endorsement. The critic
+distinguishes a false step, a limitation of the proposed method and a genuinely
+open question, assessing each proposal against its learning purpose. Lack of an
+immediate STCI proof bridge does not disqualify exploration. An endorsement based
+on supplied descriptions cannot cover unavailable proofs or justify a research
+ranking beyond the evidence examined; obtain the actual source state or preserve
+the affected limitation.
 
 Choose each reviewer's model and reasoning depth for the depth of judgment
 required, using the strongest supported route when warranted. Mathematical
@@ -375,21 +407,25 @@ understanding is the objective. Cost awareness should reduce irrelevant context,
 duplicated work and unnecessary artifacts; it must not justify shallow review,
 an insufficient route or premature stopping. Explicit user routes remain binding.
 
-The lead adjudicates findings against the proofs and sources, obtains independent
-review of consequential new deductions, and feeds the resulting understanding
-through the [full-suite synthesis](#extract-implications-and-track-approach-gaps).
-Reuse reviewers for coherent follow-up and final integration; do not rerun six
-unchanged reviews merely to count another pass. Cover changed conclusions and
-their dependencies, and preserve material unknowns. Agreement is not the stopping
-criterion, and proof acceptance does not endorse the research ranking.
+The lead adjudicates the creative, constructive and critical contributions against
+the mathematics, obtains independent review of consequential new deductions, and
+feeds the resulting understanding through the
+[full-suite synthesis](#extract-implications-and-track-approach-gaps).
+Account separately for proof correctness, explanatory value and support for a
+research priority. Reuse reviewers for coherent follow-up and final integration;
+do not rerun six unchanged reviews merely to count another pass. Cover changed
+conclusions and dependencies, and preserve material unknowns. Agreement is not
+the stopping criterion, and proof acceptance does not endorse the research ranking.
 
 Report the six perspectives' substantive dispositions and limits in the existing
-PR/review surfaces, without six new reports or a review ledger. The final review
-must verify compact proof ownership and [current-state consistency](#claim-propagation-at-integration),
-including relevant unchanged consumers. Reaching the synthesis stopping condition
-still requires all resulting propagation, consolidation, navigation, catalog and
-verification work. Maintenance-only PRs need the affected checks, not an artificial
-six-perspective mathematical review.
+PR/review surfaces, including what the creative, advocate and critic contributions
+changed or left unresolved. No six new reports or review ledger is required.
+The final review must verify compact proof ownership and
+[current-state consistency](#claim-propagation-at-integration), including relevant
+unchanged consumers. Reaching the synthesis stopping condition still requires all
+resulting propagation, consolidation, navigation, catalog and verification work.
+Maintenance-only PRs need the affected checks, not an artificial six-perspective
+mathematical review.
 
 ### Literature as mathematical discovery
 
