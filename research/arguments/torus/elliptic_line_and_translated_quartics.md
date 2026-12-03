@@ -110,13 +110,23 @@ Bézout leaves \(20-3\cdot4=8\) as the coefficient of \(L\). At the origin
 translated \((3,4)\) curve.
 [The original mate-to-line construction](../../literature/cuspidal_periods_relative_classes.md#an-actual-mate-gives-a-line-including-at-a-collision)
 
-Thus the elliptic line relation has an explicit homogeneous lift with its
-residual cycle accounted for. The [endpoint calculation](elliptic_line_endpoint_limits.md)
-shows precisely what changes if one follows just the three quartics. For an
-arbitrary translated-support CI the equations give the fourth power of its
-normalized spectral polynomial as an ordinary norm. Its descent through the
-marked cusp still requires the first coefficient to vanish. The line in
-this construction supplies that descent for the central pair.
+## What the residual line tells us
+
+Along the nodal branch \(\lambda=0,\ \delta\ne0\), the residual cycle is
+always \(8L\), while the first moment of the **translated part** is
+\(-\delta\). Consequently a boundary term that accounts for this variation
+cannot depend only on the line and its cycle multiplicity. Such a term
+would have to distinguish how the two equations meet \(L\). Following
+the three quartics alone reveals another distinction at their common
+endpoint: two paths with the same limiting Chow cycle leave embedded
+lengths five and three. [Endpoint calculation](elliptic_line_endpoint_limits.md#the-flat-limit-on-the-nodal-arc)
+
+At the cusp the quartic mate itself gives the line section after the
+cubic carrier equation is used. For a general proper CI whose entire
+cycle consists of translated quartics, the equations still give the
+fourth power of the normalized spectral polynomial as an ordinary norm.
+What geometric relation on the carrier would make that norm descend
+through the marked cusp when the carrier varies?
 [All-pair norm](spectral_boundary_modulus.md#every-actual-pair-has-such-a-product-of-norms)
 
 ## What happens to the older elliptic marking

@@ -793,10 +793,11 @@ case it must instead acquire residual curves. These comparisons
 use distinct source constructions and leave the general
 same-pair implication open.
 
-In the [Weierstrass line comparison](elliptic_line_and_translated_quartics.md),
+In the [Weierstrass line comparison](elliptic_line_and_translated_quartics.md#what-the-residual-line-tells-us),
 the fixed \((3,4)\) mate is recovered at the cusp of a family whose
-line divisors are all equivalent to \(3O\). The compactified intersection
-also contains \(8L\). Following the three quartics alone gives
+line divisors are all equivalent to \(3O\). On its nodal branch the
+translated part has varying moment \(-\delta\) despite a constant
+residual cycle \(8L\). Following the three quartics alone gives
 [embedded lengths five and three](elliptic_line_endpoint_limits.md#the-flat-limit-on-the-nodal-arc)
 on two approaches with distinct spectral roots throughout. This distinguishes
 specialization of a marked Picard relation from specialization inside the

@@ -560,6 +560,9 @@ that the mate be one global Cartier section on its actual carrier.
 The whole-cycle condition excludes all residual curve components.
 These constraints act together in \(\mathcal T_{a,b}\), whereas
 fiberwise duality or a fixed-cycle degeneration can forget that coupling.
+As the carrier varies, what part of the divisor relation cut out by
+the mate survives on the marked spectral cusp, with all the actual
+intersection multiplicities? [The spectral plane-section question](../../literature/cuspidal_periods_relative_classes.md#open-question-on-recovering-a-spectral-plane-section)
 
 Use the existing [actual \((8,8)\) family](../../arguments/torus/actual_ci_chow_deformation_geometry.md#identical-chow-cycles-with-different-actual-source-differentials)
 \(I_\tau=(P^2+\tau H Q,Q^2)\) as an initial probe, not as an assumed
@@ -776,12 +779,20 @@ actual proper pair and its weighted spectral divisor \(D\). The
 question is what the same two equations force on \(D\) that puts
 it in \(|mO|\) on the [marked spectral cubic](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class).
 The [plane-section formulation](../../literature/cuspidal_periods_relative_classes.md#open-question-on-recovering-a-spectral-plane-section)
-requires contact orders at repeated marks. The actual mate-to-line
-construction in type \((3,4)\) is a model for a source relation
-that gives this conclusion. Its [elliptic and nodal line sections](../../arguments/torus/elliptic_line_and_translated_quartics.md)
-keep the Picard relation, but following the homogeneous pair retains a
-residual line. A comparison for a varying carrier must account for that
-possibility as well as the actual intersection lengths. In the [two-block tangent test](../../literature/cuspidal_periods_relative_classes.md#a-conic-and-a-secant-give-the-mixed-profile-a-tangent-test),
+requires contact orders at repeated marks. Compare how the actual
+second equation enters in two settings. On the fixed cubic in type
+\((3,4)\) it restricts to a line section. On the normalized invariant
+quartic chart, the allowed weight-\(3d\), degree-\(d\) mates are
+exactly the zero locus of a carrier-dependent generalized Jacobian class.
+The first condition of that class is descent to the ordinary cusp.
+This suggests looking for the common consequence of such relations as
+the carrier varies. The map from a general pair remains open.
+[The quartic mate calculation](../dec01-cuspidal-family/relative-conductor-realization-audit.md#4-actual-quartic-carrier-why-the-relative-zero-is-the-mate-fiber)
+
+In the [nodal line comparison](../../arguments/torus/elliptic_line_and_translated_quartics.md#what-the-residual-line-tells-us),
+the residual cycle stays \(8L\) while the translated part has moment
+\(-\delta\). Any explanation through that boundary must retain how the
+equations meet it. In the [two-block tangent test](../../literature/cuspidal_periods_relative_classes.md#a-conic-and-a-secant-give-the-mixed-profile-a-tangent-test),
 the actual once-link singles out the doubled block. The source
 identity that would force the tangent incidence there is open.
 
@@ -791,10 +802,7 @@ rank-two conductor quotient. With one spectral mark fixed, a
 nonempty fixed spectrum cannot give a torsion section through
 coalescence. With two moving marks, a [non-diagonal equal-norm branch](../../arguments/torus/framed_norm_torsion_coalescence.md)
 exists exactly when the actual norm ramifies at infinity. These
-characterize the requisite class. The [relative carrier audit](../dec01-cuspidal-family/relative-conductor-realization-audit.md)
-gives a Picard-zero description on one normalized invariant
-quartic-carrier chart in all mate degrees. Its interpretation for
-an arbitrary carrier still requires a map from the actual pair.
+characterize the requisite class.
 
 The [moving-cut comparison](../../arguments/torus/spectral_cusp_pencil_descent.md)
 and [ramified determinant](../../arguments/torus/ramified_slice_norm_and_endpoint_divisors.md)
