@@ -9,7 +9,7 @@ The [quartic–quintic counterexample](results/quartic_quintic_nonzero_first_mom
 Use the [research index](INDEX.md) for exact proof routes and the
 [active front door](investigations/proof-audit/open-items.md) for current work.
 The map routes to mathematical owners; the strategic queue alone ranks tasks.
-Start with the [source-to-cycle synthesis](arguments/torus/actual_pair_to_chow_transfers.md) to see which constructions combine, which forget different data, and which section comparison remains open.
+The [quartic inverse theorem](arguments/torus/invariant_quartic_spectral_image.md) describes the actual cycle image with at least three marks in type \((4,b)\), \(b\ge6\). On the [explicit quintic](arguments/torus/quintic_mate_plane_cubic.md), restriction to a smooth cubic determines the mate weights in every degree. Start with the [source-to-cycle synthesis](arguments/torus/actual_pair_to_chow_transfers.md) to see which constructions combine, which forget different data, and which section comparison remains open.
 
 | Framework | Mechanism and connection to other approaches |
 | --- | --- |

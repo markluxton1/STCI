@@ -132,3 +132,103 @@ on these carriers is established by R-0089 for partition \((3,2)\).
 The retained-pencil restriction applies to that particular family,
 not to every quartic carrier through this paired support.
 [Residual sections](two_support_residual_conics.md) · [Retained pencils](quartic_exceptional_carrier_geometry.md#all-mate-degrees-on-a-retained-exceptional-carrier)
+
+## 4. Recovering the paired arrangement from the spectrum
+
+The characteristic-zero reduction above leaves two possible profiles
+\((r,s)=(3,2),(4,1)\), with the heavier component listed first. The common
+\(U,h\) conditions give homogeneous paired factors \([w:u:v]\) and
+\([w:u:-v]\), with \(wuv\ne0\). Thus the arrangement Chow form and the
+binary spectrum are
+\[
+ \mathcal C(X,Y,Z)=(wX+uY+vZ)^r(wX+uY-vZ)^s,\qquad
+ H(A,B)=(vA-uB)^r(vA+uB)^s
+\]
+up to their respective nonzero scalars. The distinct multiplicities
+identify the heavier spectral mark \([u:v]\) from \(H\). For that mark,
+the paired arrangements are parametrized by the single free nonzero
+coordinate \(w/v\). Equivalently, on the chart \(w=1\), prescribing the
+heavier slope \(c=u/v\) leaves the common \(U=u/w\in k^\times\) free
+and fixes \(V=v/w=U/c\). The free scale is the common ambient diagonal
+action that preserves the quadric pencil parameters. These formulas
+recover cycle multiplicities and the paired support. The [scheme fiber](full_chow_scheme_fibers.md#exact-classification-by-generic-ideals-and-finite-quotients)
+depends on the generic transverse ideals as well.
+
+All paired arrangements of profile \((3,2)\) occur. The simultaneous
+ambient diagonal action on the example of R-0089 takes its pair of
+factors \([1:1:1],[1:1:-1]\) to any prescribed interior pair of the
+displayed form, carrying both equations and their multiplicities along.
+The same transitivity shows that the \((4,1)\) arrangement image is
+either the entire orbit or empty, according to whether one such pair
+exists. This reduces the unknown image to one existence question; the
+argument specifies no uniqueness for its realizing equations. [Explicit
+pair and cycle calculation](../../results/quartic_quintic_nonzero_first_moment.md#proof)
+
+Within the realized \((3,2)\) arrangement, the intrinsic torus action
+\((z,x,y,w)\mapsto(z,\rho x,\rho^3y,\rho^4w)\) preserves both supported
+curves and carries the pair of R-0089 to other embedded ideals with the
+same weighted cycle. The three terms in the quartic have weights
+\(3,8,13\), and the quintic has weights \(5,10,15\). Equality of two
+such ideals forces the one-dimensional quartic-generator spaces to
+agree, so the ratio of their parameters has fifth power one. For such
+a ratio both generators agree up to scalar. Thus the fixed arrangement
+contains a one-parameter orbit of distinct embedded ideals in the
+marked ambient space.
+
+For the fixed quintic in R-0089, the Picard group of a residual plane
+cubic gives the weight ratio \(3:2\) and determines the mate system in
+every degree. [The plane cubic on the explicit quintic](quintic_mate_plane_cubic.md)
+
+### Projective closures and the spectral diagonal
+
+In the ternary Chow coefficient space, the closure of each candidate
+orbit is a degree-five Veronese surface up to a diagonal projective
+change of coordinates. To see this, put \(J=wX+uY\) and expand
+\((J+vZ)^r(J-vZ)^s\). The coefficients of \(J^{5-j}(vZ)^j\), in
+order \(j=0,\ldots,5\), are
+\[
+ \begin{array}{c|rrrrrr}
+ (r,s)&0&1&2&3&4&5\\\hline
+ (3,2)&1&1&-2&-2&1&1\\
+ (4,1)&1&3&2&-2&-3&-1.
+ \end{array}
+\]
+After expanding \(J^{5-j}\), each coefficient is a nonzero scalar
+multiple of the corresponding degree-five monomial in \(w,u,v\).
+Hence the map extends from the open parameter torus to the full
+projective plane as the stated embedding. Setting \(X=0\) gives the
+analogous rational normal quintic parametrized by \([u:v]\) in the
+binary coefficient space. Its only boundary points outside the spectral
+orbit are \([A^5]\) and \([B^5]\). In particular the characteristic-zero
+spectral closure of the actual \((4,5)\) locus misses the entire
+interior one-mark diagonal \([(A-qB)^5]\), \(q\ne0\).
+
+The exclusion can also be read from two homogeneous coefficients. Write
+\(H=h_0A^5+h_1A^4B+h_2A^3B^2+\cdots\). The first two power sums on
+the finite chart satisfy \(M_1=(r-s)c\) and \(M_2=5c^2\), where
+\(c=u/v\). Since \(M_1=-h_1/h_0\) and
+\(M_2=M_1^2-2h_2/h_0\), the two profiles lie respectively on
+\[
+ 2h_1^2+h_0h_2=0,\qquad -2h_1^2+9h_0h_2=0.
+\]
+The product of these equations vanishes on the closure of the actual
+spectral image. At \((A-qB)^5\) the factors are \(60q^2\) and
+\(40q^2\), respectively, in the monic frame.
+
+### The two spectral divisors on the marked cusp
+
+Let \(P(c)\) denote the smooth point of the spectral cusp with additive
+coordinate \(c\), and let \(O=P(0)\). The reduced spectral pair has
+\([P(c)+P(-c)-2O]=0\) in the additive Picard group. Equivalently the
+line through the opposite pair also passes through \(O\) in the plane
+cubic model. The actual weighted class is
+\[
+ [rP(c)+sP(-c)-5O]=(r-s)c,
+\]
+with the additive coordinate chosen so that \([P(c)-O]\) maps to
+\(c\). For profile \((3,2)\) this class is \(c\), and for \((4,1)\)
+it is \(3c\). On each profile the class recovers the spectrum because
+the mark of larger multiplicity is recovered and the other is its
+opposite. The first coefficient alone across both profiles loses the
+profile, and the paired arrangement over a fixed spectrum still has the
+free scale above. [The spectral Abel class](spectral_cusp_pole_and_addition.md#the-marked-slope-line-and-its-divisor-class)

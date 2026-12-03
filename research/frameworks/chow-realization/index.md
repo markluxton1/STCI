@@ -7,7 +7,7 @@ scope: "#scope"
 bridges: "#bridges"
 relations:
   - kind: uses
-    from: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089]
+    from: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090]
     to: [STCI-F-0010]
     at: "#scope"
 ---
@@ -15,9 +15,14 @@ relations:
 
 ## Current research direction
 
-The adopted UM1 objective is closed. The research lead chooses the
-successor direction. The [current research priorities](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-record the disposition.
+The current inquiry asks which weighted arrangements two homogeneous
+equations realize. The [post-UM1 reassessment](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+compares recovery of a cycle with restrictions on its realization.
+Start with the [opposite marks of a quartic–quintic pair](../../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum),
+the [inverse spectral theorem on quartic carriers](../../results/quartic_spectral_inverse.md),
+and the [plane cubic that forces the mate weights on the explicit quintic](../../arguments/torus/quintic_mate_plane_cubic.md).
+The [transverse Chow coefficient bound](../../arguments/torus/residue_moments_and_joint_spectrum.md#a-degree-bound-for-recovering-paired-marks-from-chow-polars)
+also applies to repeated marks in higher degrees.
 
 Use the homogeneous Chow polynomial as the primary coordinate object:
 \[

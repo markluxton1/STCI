@@ -26,6 +26,13 @@ their reduced support, and there are balanced actual pairs without a sign
 eigen-equation. The embedded symmetry of the source governs this positive result. [Proved source classes](universal_first_moment_proof_boundary.md#target-and-proved-coverage),
 [sign-breaking controls](sign_source_controls.md)
 
+On the explicit quintic the only actual weight vectors are the multiples
+of \( (3,2) \). Every quintic generator \(G+LF\) of the same ideal carries
+that vector. On any such generator a second independent vector would give
+a sole-support mate on each of the two quartics, by division of sections.
+It is open whether any special generator has this property.
+[Quintic generator family](quintic_mate_family.md#varying-the-quintic-generator-of-the-same-complete-intersection)
+
 ## What the geometric comparisons change
 
 **A shared quadric provides an independent constraint.** Its two rulings

@@ -13,6 +13,56 @@ below retain exact identities and sufficient vanishing hypotheses;
 they cannot supply a uniform vanishing transfer for every actual
 translated-cycle source. The original sole-support problem remains open.
 
+## The generic plane through the two endpoints
+
+A plane in the pencil \(y=\tau x\) reads both coordinates of a
+translate. Write its homogeneous Chow mark as \([w_i:u_i:v_i]\) and,
+on the interior, put \(U_i=u_i/w_i,\ V_i=v_i/w_i\). In the generic
+plane over \(k(\tau)\), the two points of the translate away from the
+fixed line \(L=V(x,y)\) form the divisor
+\[
+ \Delta_i:\qquad x^2=(\tau/U_i)z^2,\qquad
+ w=(V_i/U_i^2)\tau^2z .
+\]
+Indeed \(y/x=U_i(t/s)^2\) on its parametrization. The spectral mark
+alone would give only the ratio \(U_i/V_i\).
+
+Let an integral degree-\(a\) carrier contain the distinct marked
+curves and be regular at their generic points. Remove the fixed line
+with its full multiplicity \(e\) from its generic plane section.
+Assume the residual curve is geometrically integral and reduced. On
+its normalization \(B\) over \(\overline{k(\tau)}\), write \(H\) for
+the pullback of the plane hyperplane class. A degree-\(b\) mate with
+entire cycle \(\sum n_i[C_i]\) restricts to an effective divisor
+\[
+             bH\ \sim\ \sum_i n_i\Delta_i+\sum_P\alpha_P P,
+             \qquad \alpha_P\ge0 ,
+\]
+where the last sum runs over points of \(B\) mapping to the physical
+endpoints. Away from \(L\), the plane is the generic fiber of \(y/x\).
+The carrier is smooth along the generic part of each marked curve,
+and \(y/x\) is separable of degree two there. Thus the section cuts
+each of the two points transversely to the reduced curve, with the
+mate order \(n_i\). All further zeros must lie over the endpoints
+because the mate has the stated entire support. Since
+\(\deg H=a-e\) and \(ab=4\sum n_i\), the endpoint orders total
+\(b(a/2-e)\). In particular, modulo the classes of points over the
+endpoints one obtains the necessary relation
+\[
+                  \sum_i n_i\bigl(a[\Delta_i]-4[H]\bigr)=0 .
+\]
+
+The coefficient of \(H\) is fixed by the ambient degree. On the
+[explicit quintic](quintic_mate_plane_cubic.md), the residual section
+is a smooth cubic. Its marked divisor classes, including the endpoints,
+force the unique weight ratio in every mate degree. The
+[moving-carrier comparison](quintic_mate_family.md) puts the same two
+curves on carriers that admit different weight assignments. In general
+a relation on the generic plane leaves open effectivity with the actual
+endpoint orders, vertical divisors on the surface, and extension to a
+global mate section. Reducible generic sections and carriers singular
+along the generic marked curves need their own branch data.
+
 ## Follow the same pair through the forgetful maps
 
 Start with the actual \((a,b)\) ideal, not a choice of abstract generic

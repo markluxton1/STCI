@@ -68,7 +68,7 @@ translated-cycle support remains additional information. The
 [cross-framework synthesis](arguments/torus/universal_first_moment_corpus_review.md)
 compares those source tests with the explicit entire translated example.
 For the cycle base itself see the [symmetric-power product isomorphism](arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power);
-for degree-specific spectral images see the [cubic and quartic degree tests](arguments/torus/spectral_closure_degree_tests.md).
+for the [invariant quartic spectral image and its three-mark extension](arguments/torus/invariant_quartic_spectral_image.md) and [quartic–quintic orbits](arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum), see the corresponding proofs.
 
 For schemes sharing a polynomial, use the
 [full-Chow classification by generic ideals and point defects](arguments/torus/full_chow_scheme_fibers.md)

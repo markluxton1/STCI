@@ -27,8 +27,9 @@ projective second fundamental forms, ruling bound and its recovery and
 restriction-rank corollaries, residue comparison and unchanged-quadrics
 example. The smooth-member scope was clarified.
 The synthesis below compares these with the existing modulus, symplectic,
-source-restriction and cycle-recovery accounts; universal vanishing
-remains at the existing proof boundary.
+source-restriction and cycle-recovery accounts. The [quartic–quintic
+example](../../results/quartic_quintic_nonzero_first_moment.md) refutes
+universal vanishing.
 
 ## What every pair of quadrics already shares
 
@@ -317,7 +318,7 @@ desired pure CI. This is the elementary vertex version of the
 The example isolates the information lost by the quadric projection:
 the homogeneous coordinate \(w_i\) still specifies the quartic
 within its quadric, and repetitions additionally require embedded
-normal data. It does not affect the necessary direction of UM1.
+normal data. Both cycles have the same effective divisor on the marked spectral cusp.
 
 ## Scope and resulting question
 

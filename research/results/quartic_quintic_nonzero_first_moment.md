@@ -26,6 +26,13 @@ proofs:
       state: accepted
       basis: reconstructed
       at: "#review"
+  - name: the entire translated mate system on the fixed quintic in characteristic zero
+    at: "research/arguments/torus/quintic_mate_plane_cubic.md#the-carrier-and-its-generic-plane-cubic"
+    using: []
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
 ---
 # A quartic–quintic complete intersection with nonzero first spectral moment
 
@@ -34,7 +41,7 @@ proofs:
 An explicit homogeneous pair over \(\mathbb Z\) and its fibers over
 algebraically closed fields in every characteristic. The supports are
 translates of the fixed rational quartic in one ambient coordinate system.
-The mate classification fixes the displayed quartic generator.
+The mate classifications fix the displayed quartic in any characteristic or the displayed quintic in characteristic zero.
 
 ## Statement
 
@@ -197,6 +204,18 @@ everywhere, and global regular functions are constant by projectivity
 and integrality. This gives the formula for \(T_b\) modulo \(F\).
 Powers of the displayed mate give the converse.
 
+## All mate degrees on the quintic in characteristic zero
+
+Fix the other generator \(G\) of the same pair. Every proper mate
+whose entire cycle consists of translates has degree \(4j\) and
+restriction \(cF^j|_G\), with \(j\ge1\) and \(c\ne0\). Thus the
+entire cycle is \(3j[C_+]+2j[C_-]\) on either fixed carrier.
+The quintic proof restricts the mate to a smooth cubic in the
+pencil of planes through the endpoint line. An infinite-order
+class in its Picard group detects the multiplicity ratio.
+[Fixed-quintic proof](../arguments/torus/quintic_mate_plane_cubic.md) ·
+[Variation of the carrier](../arguments/torus/quintic_mate_family.md)
+
 ## Consequences
 
 The degree product \(20\) is the smallest possible for a
@@ -222,7 +241,7 @@ such a change.
 
 ## Limitations
 
-The all-degree mate classification is for the displayed integral quartic.
+Each all-degree mate classification fixes its indicated generator. The fixed-quintic proof uses characteristic zero.
 In characteristic zero the exhibited cycle has two support components.
 Both the \((4,1)\) quartic–quintic realization problem and unrestricted
 sole-support STCI for the fixed quartic in characteristic zero remain open.
@@ -248,3 +267,10 @@ the ratio or its inverse extends and lifts to a sole-support mate by the
 The inherited [quartic-carrier exclusion](quartic_carrier_exclusion.md)
 then gives a contradiction. The explicit counterexample and the residual
 proof above are independent of that exclusion.
+
+Independent reconstruction of the fixed-quintic route checked the quadric
+factorization, the generic cubic, each divisor in the plane pencil and the
+extension of the ratio by the surface’s \(S_2\) property. Two independent
+arithmetic calculations verified smooth reduction at 11 and 13, the flex
+test and the order-ten group at 13. The resulting non-torsion statement
+concerns the section on this generic cubic.

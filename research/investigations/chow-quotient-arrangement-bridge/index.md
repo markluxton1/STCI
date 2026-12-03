@@ -25,6 +25,11 @@ whose **entire fundamental cycle** is a positive integral sum of these
 translates, with degree exhausted. It allows multiple and nonreduced
 translated components but no other curve components. Use the homogeneous Chow form as the cycle coordinates. The parametrization above identifies the component family; retain the induced torus action on Chow forms, not a parallel transverse-coordinate model.
 
+For the [exact spectral inverse with a quartic generator](../../results/quartic_spectral_inverse.md)
+and the [two possible quartic–quintic orbits](../../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum),
+see their proofs. The [moving quintic comparison](../../arguments/torus/quintic_mate_family.md)
+studies how many multiplicity vectors on one support lift to actual equations.
+
 ## Question
 
 The question is the birational geometry of Chow-coordinate moduli and their forgetful maps. For degrees \((a,b)\) and \(m=ab/4\), understand marked factor products, subcycle correspondences, their images and fibers, collision strata and the relationship between the cycle, Hilbert and actual equation-incidence spaces. Use existing geometry of the configuration spaces before choosing additional constructions. The [general geometric program](../proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) identifies the moduli, forgetful-map and realization questions that guide the choice of examples. Examples can reveal new geometry as well as test a general idea; the centered quartic partial collision is a useful comparison with actual CI limits, not a prescribed starting task.

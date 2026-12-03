@@ -33,10 +33,69 @@ source could still exclude a presentation of \(C\) alone. Existing
 methods distinguish actual equations, their embedded schemes and their
 full limits. [Original question and proof coverage](../../arguments/torus/problem_framing_and_proof_routes.md) · [Quartic-carrier exclusion](../../results/quartic_carrier_exclusion.md)
 
-**Research direction.** The counterexample closes the active UM1 mandate.
-No successor direction has been adopted. The research lead chooses the
-next direction. The earlier ranking has no current force. The retained
-comparisons record mathematical resources and unresolved questions.
+**Current inquiry.** Which weighted arrangements occur as the entire
+intersection of two surfaces, and how much of one can we recover from
+its spectral divisor? Start with a carrier that actually contains the
+curves. Its mate cuts a divisor of the prescribed degree. The geometry
+of that restriction can constrain the positions of the marks, their
+multiplicities, or both.
+
+- The full paired Chow form recovers all components and cycle weights by
+  factorization. Projection gives the divisor of marked quadrics. Moving
+  the divisor to the smooth locus of the spectral cusp keeps every mark.
+  Passing to its additive class gives the weighted sum. Transverse
+  coefficients of the Chow form recover the positions over each mark,
+  with a degree bound supplied by the two equations. [Recovery and a
+  repeated-mark example](../../arguments/torus/residue_moments_and_joint_spectrum.md#a-degree-bound-for-recovering-paired-marks-from-chow-polars)
+- In type \((4,5)\) the reduced marks are inverses for cusp addition.
+  The equations force the paired support to be \([w:u:v],[w:u:-v]\).
+  The entire \((3,2)\) orbit occurs. Its cusp sum recovers the heavier
+  mark and hence the spectrum, leaving one common scale in the full cycle.
+  The only other candidate orbit has weights \((4,1)\). [Actual orbits
+  and their closures](../../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum)
+- For \((4,b)\), \(b\ge6\), with at least three distinct marks, the
+  carrier supplies a plane curve with the spectral cusp as a partial
+  normalization. The full descent condition decides the actual spectral
+  and paired images. A generic realized spectrum determines the oriented
+  carrier parameter, leaving the common scale and coordinate reversal.
+  This uses a proper invariant limit preserving the entire cycle. Its
+  application to a noninvariant ideal concerns that ideal's cycle.
+  [Inverse theorem and scope](../../arguments/torus/invariant_quartic_spectral_image.md)
+- On the explicit noninvariant quintic a smooth plane cubic plays a
+  different role. Restricting a mate to it forces the two weights to
+  occur in the ratio \(3:2\) in every degree. Reversing the sign of
+  one coordinate gives the opposite ratio on a second quintic containing
+  the very same two curves. In the pencil joining the two quintics the
+  geometric generic carrier admits no entire translated mate of any
+  degree. [Fixed-quintic proof](../../arguments/torus/quintic_mate_plane_cubic.md) · [Moving-carrier comparison](../../arguments/torus/quintic_mate_family.md)
+
+**Where to take the comparison.** In the family of quintic generators
+\(G+LF\) of the original ideal, every member carries the actual
+\((3,2)\) mate. The geometric generic member has only its powers, and
+any second weight ratio on a special member would produce homogeneous
+mates supported solely on each quartic. Can the lattice of multiplicities of actual mates gain a second
+independent vector on this family? Changing \(L\) preserves the
+original complete intersection. A second weight ratio requires a different ideal. [Generator family and exact singleton equivalence](../../arguments/torus/quintic_mate_family.md#varying-the-quintic-generator-of-the-same-complete-intersection)
+
+The first comparison on a special carrier should retain both endpoints
+and the prescribed hyperplane degree on the generic plane curve. A
+second relation there would give an opportunity to test whether its
+section extends over the vertical divisors and the singularities of the
+surface. A surviving relation on the plane curve alone does not give an
+ambient mate. The generic cubic calculation on \(G\) is a positive model
+for detecting a rank restriction. Its smoothness and its Picard group
+must be checked anew when the generator changes.
+[General plane restriction](../../arguments/torus/actual_pair_to_chow_transfers.md#the-generic-plane-through-the-two-endpoints)
+
+For the single quartic, the same construction asks about a single
+marked divisor with its prescribed polarization. It is informative only
+where the residual plane curve and its marked classes detect that
+relation. Normalization, conductor descent and entirely thick sources
+retain their own hypotheses. Resolving the remaining quartic–quintic
+orbit would finish one image calculation. The original STCI question
+requires carriers of degree at least five. [Fixed-surface weight
+relations](../../arguments/torus/fixed_surface_restriction_lifts.md#comparing-multiplicities-on-one-fixed-carrier)
+· [Single-support proof routes](../../arguments/torus/problem_framing_and_proof_routes.md)
 
 **Quartic–quintic scope.** The counterexample realizes partition \((3,2)\)
 on the common-\(U,h\) overlap. The conic and line comparisons exclude
@@ -46,14 +105,15 @@ divisible by four. On the overlap the residual quartics on the spectral
 quadrics give a contact bound, including the exclusion of endpoint-free
 residuals with smooth contacts on the heavier support. Partition
 \((4,1)\) remains open outside the excluded strata, and the explicit
-\((3,2)\) example leaves its realization locus unclassified.
+\((3,2)\) example realizes its whole arrangement orbit. The carriers and embedded ideals over that orbit remain unclassified.
 [Partition coverage](../../arguments/torus/chow_quintic_mate_partitions.md#3-the-characteristic-zero-frontier) · [Residual conics](../../arguments/torus/two_support_residual_conics.md) · [Overlap residual quartics](../../arguments/torus/two_support_overlap_quadric_residual.md)
 
 ## Retained research problems
 
-The stable KG identifiers preserve the earlier research vocabulary.
-KG02 records the former focus, with its universal conclusion decided
-negatively. KG01 and KG03–KG10 remain parked.
+The stable KG identifiers preserve the earlier research vocabulary. The
+current inquiry draws on the Chow and carrier work from KG02, whose
+original universal conclusion is false. KG01 and KG03–KG10 retain their
+earlier scopes.
 
 ### KG01. Projective limits on deep generic normal contact
 

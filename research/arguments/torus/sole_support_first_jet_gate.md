@@ -825,7 +825,7 @@ hypothetical-STCI values on actual global pairs with residual curves. The full
 ideal-power/perfect-residue system, rather than either leading test, is the
 exact criterion. What remains unresolved is compatibility or elimination of
 that full system on actual homogeneous sources in every possible bidegree.
-Universal first-moment vanishing on the translated-cycle locus would imply
-nonexistence, but it is an open stronger statement, not a consequence of the
-Poisson identity or the leading residue calculation. Further work must add
+The [quartic–quintic intersection](../../results/quartic_quintic_nonzero_first_moment.md)
+refutes universal first-moment vanishing on the translated-cycle locus.
+The single-support criterion above still requires the full source ideal. Further work must add
 source information beyond these tested necessary conditions.
