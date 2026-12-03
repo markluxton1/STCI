@@ -149,6 +149,13 @@ On \(C_-\) they are \(K=1+s^{10}\) and \(P=1+s^5\), which have
 no common root. Its entire cycle is \(3C_++2C_-\), and
 \(M_1=1\) refutes UM1.
 
+For any actual pair on this simple-contact stratum, the characterization
+of \(F\) and its degree-five mate classification below identify the entire
+ideal with the displayed one in the transported coordinates. Every
+quintic generator of such a pair therefore has only weights \((3j,2j)\)
+in degree \(4j\), listing the heavy component first.
+[All quintic generators](quintic_mate_family.md#varying-the-quintic-generator-of-the-same-complete-intersection)
+
 ## All mate degrees on the explicit fixed quartic
 
 Fix \(F=zH_U-wH_h+D\) and the quintic \(G\) above. The quartic

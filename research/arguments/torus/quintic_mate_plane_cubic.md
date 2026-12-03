@@ -198,9 +198,10 @@ ambient translates. The plane-cubic calculation uses the actual source
 carrier and the original mate divisor; its genus-one curve is the smooth
 generic fiber of the plane pencil through \(L\).
 
-The fixed-carrier classification also gives a finite realization locus
-in each mate degree as the quintic varies through a pencil containing
-both support curves. [The moving-carrier comparison](quintic_mate_family.md)
+In the pencil \(G_\kappa\) through both support curves, the spectral
+quadrics give an independent classification in all degrees. Only
+\(\kappa=\pm1\) admit entire translated mates.
+[The moving-carrier comparison](quintic_mate_family.md#two-opposite-realizations-in-one-pencil)
 
 Independent reconstruction checked the plane-pencil divisors, the two
 good reductions and nontorsion, the codimension-one orders, and the

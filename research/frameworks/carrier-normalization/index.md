@@ -85,12 +85,15 @@ lighter multiplicity.
 
 On the quintic of the same pair, a smooth cubic in the endpoint plane
 pencil also forces the ratio \(3:2\) in every degree. Its Picard group
-detects the difference between the two support divisors. In the pencil
-joining this quintic to its sign reversal, only finitely many carriers
-admit an entire translated mate in each fixed degree. In the distinct
-family of generators of the same ideal, a second weight ratio would
-produce a singleton mate. [Plane cubic proof](../../arguments/torus/quintic_mate_plane_cubic.md)
+detects the difference between the two support divisors. In characteristic
+different from two, the pencil \(G_\kappa\) joining the quintic to its sign reversal
+admits an entire translated mate exactly at \(\kappa=\pm1\). On every
+quintic generator \(G+LF\) of the original ideal in characteristic
+different from two, contact at the shared endpoints excludes a
+singleton mate and hence a second weight direction.
+[Plane cubic proof](../../arguments/torus/quintic_mate_plane_cubic.md)
 · [Both quintic families](../../arguments/torus/quintic_mate_family.md)
+· [Endpoint contact proof](../../arguments/torus/quintic_endpoint_contact.md)
 
 ## Projection, polarization, and low-degree scopes
 

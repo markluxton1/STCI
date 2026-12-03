@@ -16,10 +16,11 @@ A quartic and a quintic can cut out exactly two translates in characteristic zer
 
 The [current research direction](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
 asks which arrangements two equations realize and what their spectral marks
-recover. On the explicit quintic a smooth plane cubic forces every entire
-translated mate to have the same multiplicity ratio. Varying the quintic
-while retaining the two curves can change that ratio or eliminate such
-mates altogether. [Fixed and moving quintic carriers](research/arguments/torus/quintic_mate_family.md)
+recover. Every quintic generator of the displayed complete intersection
+forces the same \(3:2\) ratio in every mate degree. In a different pencil
+through the same two curves, exactly two quintics admit an entire
+translated mate, and they give opposite ratios.
+[Fixed and moving quintic carriers](research/arguments/torus/quintic_mate_family.md)
 
 ## Read the research
 

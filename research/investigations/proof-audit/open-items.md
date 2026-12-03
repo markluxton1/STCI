@@ -12,11 +12,11 @@ settles the universal translated-cycle first-moment question negatively.
 
 ## Strategic decisions
 
-The current arrangement inquiry asks whether a special quintic generator
-of the known pair admits an independent mate weight vector. The
-[geometric generic member](../../arguments/torus/quintic_mate_family.md#varying-the-quintic-generator-of-the-same-complete-intersection)
-has exactly the known ray. The strategic record retains the completed UM1
-objective and the other questions in their established scopes.
+Every quintic generator \(G+LF\) of the known pair has only the
+\((3,2)\) weight ray in characteristic different from two.
+[Endpoint contact proof](../../arguments/torus/quintic_endpoint_contact.md)
+The remaining quartic–quintic arrangement question asks whether the
+\((4,1)\) orbit occurs on a different carrier.
 
 | Decision | Strategic owner |
 | --- | --- |

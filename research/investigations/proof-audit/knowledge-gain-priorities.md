@@ -61,40 +61,36 @@ multiplicities, or both.
   This uses a proper invariant limit preserving the entire cycle. Its
   application to a noninvariant ideal concerns that ideal's cycle.
   [Inverse theorem and scope](../../arguments/torus/invariant_quartic_spectral_image.md)
-- On the explicit noninvariant quintic a smooth plane cubic plays a
-  different role. Restricting a mate to it forces the two weights to
-  occur in the ratio \(3:2\) in every degree. Reversing the sign of
-  one coordinate gives the opposite ratio on a second quintic containing
-  the very same two curves. In the pencil joining the two quintics the
-  geometric generic carrier admits no entire translated mate of any
-  degree. [Fixed-quintic proof](../../arguments/torus/quintic_mate_plane_cubic.md) · [Moving-carrier comparison](../../arguments/torus/quintic_mate_family.md)
+- In characteristic different from two, the pencil \(G_\kappa\) has
+  entire translated mates only at \(\kappa=\pm1\). These two quintics contain the same
+  marked curves and realize opposite weight ratios, \(3:2\) and \(2:3\).
+  The residual twisted cubics on the two spectral quadrics give the
+  exclusion at every other parameter. [Fixed-quintic cubic proof](../../arguments/torus/quintic_mate_plane_cubic.md)
+  · [Pencil classification](../../arguments/torus/quintic_mate_family.md)
 
-**Where to take the comparison.** In the family of quintic generators
-\(G+LF\) of the original ideal, every member carries the actual
-\((3,2)\) mate. The geometric generic member has only its powers, and
-any second weight ratio on a special member would produce homogeneous
-mates supported solely on each quartic. Can the lattice of multiplicities of actual mates gain a second
-independent vector on this family? Changing \(L\) preserves the
-original complete intersection. A second weight ratio requires a different ideal. [Generator family and exact singleton equivalence](../../arguments/torus/quintic_mate_family.md#varying-the-quintic-generator-of-the-same-complete-intersection)
+**The quintic generator family.** In characteristic different from two,
+every quintic generator \(G+LF\) of the original ideal has only the
+\((3,2)\) weight ray. Its entire translated mates are precisely the
+powers of \(F\), up to scalar and a multiple of the carrier equation.
+A second weight direction would give a mate supported on one quartic.
+Its restriction to the other quartic would require more vanishing at
+the two shared endpoints than its degree allows. Two blowups give this
+bound on the larger family \(G_\kappa+LF\), so each carrier admitting
+an entire translated mate has a unique weight ray. Existence on special
+mixed parameters remains open.
+[Endpoint contact proof](../../arguments/torus/quintic_endpoint_contact.md)
+· [Mixed family](../../arguments/torus/quintic_mate_family.md#varying-both-parameters)
 
-The first comparison on a special carrier should retain both endpoints
-and the prescribed hyperplane degree on the generic plane curve. A
-second relation there would give an opportunity to test whether its
-section extends over the vertical divisors and the singularities of the
-surface. A surviving relation on the plane curve alone does not give an
-ambient mate. The generic cubic calculation on \(G\) is a positive model
-for detecting a rank restriction. Its smoothness and its Picard group
-must be checked anew when the generator changes.
-[General plane restriction](../../arguments/torus/actual_pair_to_chow_transfers.md#the-generic-plane-through-the-two-endpoints)
-
-For the single quartic, the same construction asks about a single
-marked divisor with its prescribed polarization. It is informative only
-where the residual plane curve and its marked classes detect that
-relation. Normalization, conductor descent and entirely thick sources
-retain their own hypotheses. Resolving the remaining quartic–quintic
-orbit would finish one image calculation. The original STCI question
-requires carriers of degree at least five. [Fixed-surface weight
-relations](../../arguments/torus/fixed_surface_restriction_lifts.md#comparing-multiplicities-on-one-fixed-carrier)
+**Where to take the comparison.** A different weight ratio requires
+carriers outside this generator family. The \((4,1)\) orbit remains an
+open test of which weighted arrangements occur. In characteristic
+different from two, endpoint contact confines quintics through the two marked
+curves admitting a singleton mate to four codimension-five linear
+subspaces. This condition concerns singleton mates, whereas the
+\((4,1)\) orbit requires a two-support mate. The generic plane restriction
+supplies a different test through divisor classes and the hyperplane
+polarization. [Endpoint contact and linear subspaces](../../arguments/torus/quintic_endpoint_contact.md)
+· [General plane restriction](../../arguments/torus/actual_pair_to_chow_transfers.md#the-generic-plane-through-the-two-endpoints)
 · [Single-support proof routes](../../arguments/torus/problem_framing_and_proof_routes.md)
 
 **Quartic–quintic scope.** The counterexample realizes partition \((3,2)\)

@@ -20,7 +20,7 @@ equations realize. The [post-UM1 reassessment](../../investigations/proof-audit/
 compares recovery of a cycle with restrictions on its realization.
 Start with the [opposite marks of a quartic–quintic pair](../../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum),
 the [inverse spectral theorem on quartic carriers](../../results/quartic_spectral_inverse.md),
-and the [plane cubic that forces the mate weights on the explicit quintic](../../arguments/torus/quintic_mate_plane_cubic.md).
+and the [endpoint contact that forces the mate weights on every quintic generator of the explicit ideal](../../arguments/torus/quintic_endpoint_contact.md).
 The [transverse Chow coefficient bound](../../arguments/torus/residue_moments_and_joint_spectrum.md#a-degree-bound-for-recovering-paired-marks-from-chow-polars)
 also applies to repeated marks in higher degrees.
 

@@ -177,7 +177,10 @@ marked ambient space.
 
 For the fixed quintic in R-0089, the Picard group of a residual plane
 cubic gives the weight ratio \(3:2\) and determines the mate system in
-every degree. [The plane cubic on the explicit quintic](quintic_mate_plane_cubic.md)
+every degree. The same ratio holds on every quintic generator \(G+LF\)
+of that ideal in characteristic different from two by contact at the
+shared endpoints. [Plane cubic proof](quintic_mate_plane_cubic.md)
+· [Endpoint contact proof](quintic_endpoint_contact.md)
 
 ### Projective closures and the spectral diagonal
 

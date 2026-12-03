@@ -27,8 +27,10 @@ translated components but no other curve components. Use the homogeneous Chow fo
 
 For the [exact spectral inverse with a quartic generator](../../results/quartic_spectral_inverse.md)
 and the [two possible quartic–quintic orbits](../../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum),
-see their proofs. The [moving quintic comparison](../../arguments/torus/quintic_mate_family.md)
-studies how many multiplicity vectors on one support lift to actual equations.
+see their proofs. The same two marked curves support exactly the \(3:2\)
+ray on every quintic generator of the displayed ideal. In the separate
+\(G_\kappa\) pencil, two members have opposite rays and all others have
+no entire translated mate. [Moving quintic comparison](../../arguments/torus/quintic_mate_family.md)
 
 ## Question
 

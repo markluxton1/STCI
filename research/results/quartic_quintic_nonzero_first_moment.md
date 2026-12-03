@@ -33,6 +33,20 @@ proofs:
       state: accepted
       basis: reconstructed
       at: "#review"
+  - name: endpoint contact and the entire mate system on every quintic generator
+    at: "research/arguments/torus/quintic_mate_family.md#varying-the-quintic-generator-of-the-same-complete-intersection"
+    using: []
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
+  - name: the two realized parameters of the opposite-weight quintic pencil
+    at: "research/arguments/torus/quintic_mate_family.md#two-opposite-realizations-in-one-pencil"
+    using: []
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
 ---
 # A quartic–quintic complete intersection with nonzero first spectral moment
 
@@ -41,7 +55,9 @@ proofs:
 An explicit homogeneous pair over \(\mathbb Z\) and its fibers over
 algebraically closed fields in every characteristic. The supports are
 translates of the fixed rational quartic in one ambient coordinate system.
-The mate classifications fix the displayed quartic in any characteristic or the displayed quintic in characteristic zero.
+The mate classifications cover the displayed quartic and every quintic
+generator of its displayed complete intersection. A separate pencil
+through the two marked curves is classified outside characteristic two.
 
 ## Statement
 
@@ -72,6 +88,14 @@ This disproves the characteristic-zero universal first-moment
 implication for actual entire translated CI cycles (UM1) and realizes
 the \((3,2)\) quartic–quintic profile. The characteristic-two fiber
 gives a sole-support \((4,5)\) presentation with generic length five.
+
+On every quintic \(S_L=V(G+LF)\), the proper mates with entire translated
+cycle are precisely \(cF^j+(G+LF)K\) of degree \(4j\), with \(j\ge1\)
+and \(c\ne0\). Their cycles are \(3j[C_+]+2j[C_-]\) when the curves are
+distinct and \(5j[C_0]\) in characteristic two. In the pencil
+\(G_\kappa=(x^2+\kappa yw)H_U+(y^2+zx)H_h\) outside characteristic
+two, exactly \(\kappa=1,-1\) admit such mates, with the two weights
+exchanged at \(-1\).
 
 ## Proof
 
@@ -210,11 +234,39 @@ Fix the other generator \(G\) of the same pair. Every proper mate
 whose entire cycle consists of translates has degree \(4j\) and
 restriction \(cF^j|_G\), with \(j\ge1\) and \(c\ne0\). Thus the
 entire cycle is \(3j[C_+]+2j[C_-]\) on either fixed carrier.
-The quintic proof restricts the mate to a smooth cubic in the
+One proof restricts the mate to a smooth cubic in the
 pencil of planes through the endpoint line. An infinite-order
 class in its Picard group detects the multiplicity ratio.
 [Fixed-quintic proof](../arguments/torus/quintic_mate_plane_cubic.md) ·
 [Variation of the carrier](../arguments/torus/quintic_mate_family.md)
+
+## Every quintic generator of the embedded pair
+
+The integral members of the degree-five part of \((F,G)\), up to
+equation scaling, are precisely \(G+LF\) with \(L\) linear. Each carries
+the mate \(F\). When the marks are distinct, changing the ratio would
+give a hypersurface cutting just one of the two quartics on the same
+quintic. After two point blowups at each endpoint, the strict quartics
+still have contact two at both ends on a smooth chart. A mate cutting
+\(mC_+\) would therefore vanish to order at least \(4m\) on \(C_-\),
+whose full restriction has degree \(16m/5\). This proves the uniform
+classification. The same contact argument confines arbitrary quintics
+through the pair admitting a singleton mate to four codimension-five
+linear subspaces. [Endpoint proof and the full linear system](../arguments/torus/quintic_endpoint_contact.md) ·
+[Equation classes and characteristic two](../arguments/torus/quintic_mate_family.md#varying-the-quintic-generator-of-the-same-complete-intersection)
+
+In characteristic zero the degree \(4j\) mate gives the spectral form
+\((A-B)^{3j}(A+B)^{2j}\) up to scalar, and its additive class on the
+marked cusp is \(j\). Thus the carrier and the mate degree determine
+the whole weighted arrangement here.
+
+The degree-five part of \((F,G)\) also accounts, up to simultaneous
+coordinate change, for every quintic generator on the characteristic-zero
+simple-contact \((3,2)\) overlap where the heavy residual misses the
+endpoints and has ten simple contacts. There the quartic is forced to
+be the displayed \(F\), and the fixed-quartic classification determines
+its degree-five mate modulo \(F\).
+[Simple-contact carrier characterization](../arguments/torus/two_support_overlap_quadric_residual.md#quintic-mates-with-simple-contact)
 
 ## Consequences
 
@@ -241,7 +293,10 @@ such a change.
 
 ## Limitations
 
-Each all-degree mate classification fixes its indicated generator. The fixed-quintic proof uses characteristic zero.
+The uniform quintic-generator classification fixes the embedded ideal
+\((F,G)\). The separate plane-cubic proof for \(G\) uses characteristic
+zero. Quintics through the same reduced pair can have different mate
+systems, as the two opposite realizations in the pencil show.
 In characteristic zero the exhibited cycle has two support components.
 Both the \((4,1)\) quartic–quintic realization problem and unrestricted
 sole-support STCI for the fixed quartic in characteristic zero remain open.
@@ -274,3 +329,11 @@ extension of the ratio by the surface’s \(S_2\) property. Two independent
 arithmetic calculations verified smooth reduction at 11 and 13, the flex
 test and the order-ten group at 13. The resulting non-torsion statement
 concerns the section on this generic cubic.
+
+Independent reconstruction checked the strict equations and their two
+contact lengths at both endpoints for all linear forms, the endpoint
+coefficient conditions in the full quintic system, and section division
+at the marked generic points, including the first normal coefficient
+on the merged curve in characteristic two. In the separate pencil it checked the
+residual twisted cubics on both quadrics, including repeated factors,
+and the torus contact length in characteristic five.

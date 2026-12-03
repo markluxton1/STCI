@@ -26,12 +26,13 @@ their reduced support, and there are balanced actual pairs without a sign
 eigen-equation. The embedded symmetry of the source governs this positive result. [Proved source classes](universal_first_moment_proof_boundary.md#target-and-proved-coverage),
 [sign-breaking controls](sign_source_controls.md)
 
-On the explicit quintic the only actual weight vectors are the multiples
-of \( (3,2) \). Every quintic generator \(G+LF\) of the same ideal carries
-that vector. On any such generator a second independent vector would give
-a sole-support mate on each of the two quartics, by division of sections.
-It is open whether any special generator has this property.
-[Quintic generator family](quintic_mate_family.md#varying-the-quintic-generator-of-the-same-complete-intersection)
+In characteristic different from two, every quintic generator \(G+LF\)
+of the explicit ideal has only the weight vectors \(j(3,2)\). A second
+weight direction would give a singleton mate by division of sections.
+Its restriction to the other quartic has forced endpoint orders which
+exceed its degree. This rules out a singleton on any of these generators
+and gives a contact test for other carriers through two translates.
+[Endpoint contact proof](quintic_endpoint_contact.md)
 
 ## What the geometric comparisons change
 

@@ -56,8 +56,12 @@ The coefficient of \(H\) is fixed by the ambient degree. On the
 [explicit quintic](quintic_mate_plane_cubic.md), the residual section
 is a smooth cubic. Its marked divisor classes, including the endpoints,
 force the unique weight ratio in every mate degree. The
-[moving-carrier comparison](quintic_mate_family.md) puts the same two
-curves on carriers that admit different weight assignments. In general
+[moving-carrier comparison](quintic_mate_family.md) gives opposite
+weights at \(\kappa=\pm1\) and excludes entire translated mates at all
+other parameters of that pencil in characteristic different from two. Within the
+family \(G+LF\) of the original ideal, a [direct contact bound at the
+shared endpoints](quintic_endpoint_contact.md) forces the original ratio
+on every generator in characteristic different from two. In general
 a relation on the generic plane leaves open effectivity with the actual
 endpoint orders, vertical divisors on the surface, and extension to a
 global mate section. Reducible generic sections and carriers singular
