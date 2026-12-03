@@ -81,12 +81,17 @@ Prefer explanations that reveal why a result holds and how broadly it applies.
 ## Research shorthand
 
 In STCI, **“do a deep dive”** invokes the full
-[six independent review perspectives](research/MODEL.md#six-independent-review-perspectives)
-and [iterative synthesis](research/MODEL.md#extract-implications-and-track-approach-gaps).
+[six independent review perspectives](research/MODEL.md#six-independent-review-perspectives),
+including distinct **creative explorer**, **constructive advocate (optimist)** and
+**mathematical critic** assignments, and
+[iterative synthesis](research/MODEL.md#extract-implications-and-track-approach-gaps).
 Apply them to the question or work being discussed; if no narrower subject is
-named, reassess the current STCI research picture across the corpus. The lead
-owns coordination, consequential follow-through and canonical integration.
-Explicit user scope and authority limits still govern.
+named, reassess the current STCI research picture across the corpus, including
+which questions deserve attention. Begin independent creative exploration before
+settling on preferred proposals; develop and critically test promising ideas,
+then use what is learned to revise the synthesis and priorities. The lead owns
+coordination, consequential follow-through and canonical integration. Explicit
+user scope and authority limits still govern.
 
 ## Delegation and execution
 
