@@ -82,6 +82,72 @@ divisor realizability, homogeneous equation lifts and sole support still
 have to be established or excluded. In particular the unrestricted
 \((6,6)\) question remains open.
 
+### The normal profile from cuts by powers of the occupied quadric
+
+Stay in characteristic zero. The equation \(q\) of the containing quadric
+has order one in the length-nine generic algebra of a hypothetical
+sole-support pair, by the [sextic quadric theorem](../../results/sextic_single_spectral_quadric.md#limitations).
+Write \(\Theta\) for the zero divisor of its first normal class,
+the nonzero map \(\mathcal O_C(-2)\to L\). Its degree is \(8-l\).
+For \(1\le k\le8\) let \(\Delta_k\) be the divisor of lengths of the
+maximal zero-dimensional subsheaf of \(\mathcal O_Z/(q^k)\). These are
+invariants of the embedded scheme with its marked quadric. They use the
+actual cut by the nonreduced surface \(q^k=0\).
+
+The first saturated symbol of \(q^k\) is multiplication of the \(k\)-th
+power of the first symbol of \(q\) into \(L^k(D_k)\). Its zero divisor
+is \(k\Theta+D_k\). Substitution into
+[CF1](../normal-geometry/curvilinear_genus_and_defects.md#determinant-of-a-cartier-cut)
+and \(D_i+D_{8-i}=2T\) gives the pointwise identity
+\[
+ \Delta_k=k(9-k)\Theta+2kT-2\sum_{i<k}D_i.
+\]
+In particular \(\Delta_k=\Delta_{9-k}\), and every point length in every
+cut is even. The first four cuts give
+\[
+\begin{aligned}
+\Delta_1&=8\Theta+2T, &\Delta_2&=14\Theta+4T,\\
+\Delta_3&=18\Theta+6T-2A, &\Delta_4&=20\Theta+8T-2A-2B.
+\end{aligned}
+\]
+Thus \(\Theta=\Delta_1-\Delta_2/2\); then \(\Delta_1\) recovers \(T\)
+and \(\Delta_3,\Delta_4\) recover \(A,B\). The four cuts recover the
+full saturated divisor profile, with \(l=8-\deg\Theta\). Already
+\(\deg\Delta_2=44+2l\) distinguishes the three rows by lengths
+\(54,56,58\).
+
+The first cut has a separate interpretation using only the restrictions
+of the equations to the reduced quadric. Dividing each by the equation
+of \(C\) leaves a proper finite intersection of two \((5,3)\) divisors.
+Its length divisor is \(\Delta_1\) by the residual interpretation of
+CF2. At a primitive point the residual length is a multiple of eight.
+In particular the residual scheme with lengths fifteen at both
+endpoints in the [scalar feasibility example](../torus/marked_first_moment_feasibility.md#what-the-equations-can-test-before-factoring-the-cycle)
+cannot lift to a sole-support sextic CI, even though those restrictions
+and both scalar values are attainable by a proper pair with residual
+support. This is a restriction on lifts of the inherited same-quadric
+data. It leaves open which other residual schemes and higher cuts
+can be realized by one sextic pencil.
+
+The doubled quadric also retains the actual first normal rows. If
+\(E\) is the divisor \(R\cap C\) of the ordinary residual scheme on
+the curve, these rows give \(E=\Theta+B_1\) with \(B_1\) the common
+first-normal zero divisor. The [even residual example](../torus/marked_first_moment_feasibility.md#an-even-residual-scheme-excluded-by-the-first-normal-symbols)
+passes the pointwise numerical profiles of both cuts for suitable
+proper lifts, but this relation excludes every sole-support lift.
+For a fixed residual scheme the [general two-cut screen](sextic_residual_two_cuts.md)
+leaves at most seven allocations of \(\Theta\) to test. It records the
+local shape at smooth points, the defect at simple common zeros, and
+the two punctual pieces of the doubled cut. A family passes the length
+and first-normal tests with a single multiple common zero. For the
+variant realizing all six simple germs, the [length-eighteen calculation](sextic_residual_two_cuts.md#the-length-eighteen-point-forbids-a-local-length-nine-completion)
+excludes even a formal local CI completion at the multiple point. The
+transverse length-nine condition forces a nonzero cubic coefficient on
+the generic branch. The [general cubic and slice criterion](sextic_cubic_compatibility.md)
+gives the corresponding divisibility test for arbitrary aligned doubled
+cuts. One pencil with residual lengths \(14,14,2\) passes it at both
+multiple points and matches the exact simple germ at the third point.
+
 ## The constant-direction triple and its actual defects
 
 The \(L=\mathcal O(-7)\) row has the additional necessary restriction

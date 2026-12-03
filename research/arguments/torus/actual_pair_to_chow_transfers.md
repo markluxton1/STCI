@@ -13,6 +13,212 @@ below retain exact identities and sufficient vanishing hypotheses;
 they cannot supply a uniform vanishing transfer for every actual
 translated-cycle source. The original sole-support problem remains open.
 
+## Natural projections of the same arrangement
+
+The projection from the disjoint line \(V(z,w)\) gives the actual finite
+flat map \([z:w]\) of degree twenty. On each normalized quartic it is
+\([s^4:\pm t^4]\), totally ramified over the two endpoints. Its finite
+algebra carries multiplication by \(q=xy/(zw)\) away from the endpoint
+fibers. The characteristic polynomial there is the fourth power of the
+weighted spectral polynomial, with the exponent four supplied by the
+degree of the longitudinal map on each quartic.
+[Spectral multiplication on the finite projection](resolved_spectral_endomorphism.md)
+
+Projection from either endpoint gives a plane cusp. From \([1:0:0:0]\)
+the images of both \(C_+,C_-\) are the same reduced cusp \(xw^2=y^3\),
+and from \([0:0:0:1]\) they are the same reduced cusp \(z^2y=x^3\).
+The two maps together record the relative normalization parameters.
+On the torus their respective parameters are \(w/y\) and \(x/z\), and
+their ratio \((x/z)/(w/y)\) is \(q\). For a general translate the two
+projected cusps have coefficients \(U^3/V^2\) and \(U\) respectively,
+using the coordinates of the next section. Keeping the two parameters
+paired on the source distinguishes even the sign ambiguity of this example.
+
+The quadric pencil sends each reduced quartic to its constant spectral
+mark. The [ordinary scheme fibers of the actual graph](two_support_overlap_quadric_residual.md#the-graph-fibers-distinguish-the-two-marks)
+retain the contact of the residual quadric sections after the common
+quartic is factored out. In this example the heavier mark has punctual
+nilradical with nonzero square. This feature is defined on the graph of
+the embedded CI and persists across changes of quintic generator.
+
+Projection from the line \(V(x,y)\) **through** the two endpoints gives
+the planes \(y=\tau x\). Restricting the chosen quintic to this pencil
+produces a moving curve mapping to the spectral cusp. Its ramification
+point sweeps out the doubled residual component on \(Q_+\). The graph
+detects where this component meets the other equation, while the cubic
+also supplies a Picard relation on the chosen carrier.
+
+## The product of the two point projections
+
+Keep the two plane images of the same point together. With coordinates
+\([X:Y:W]\) and \([Z:X':Y']\) on the target planes, the product is
+\[
+ [z:x:y:w]\longmapsto ([x:y:w],[z:x:y]),\qquad XY'=YX'.
+\]
+Away from the line \(V(x,y)\) this is an isomorphism onto the open of
+the incidence hypersurface where \((X,Y)\) and \((X',Y')\) are both
+nonzero. For example, on \(X,X'\ne0\) one rescales both to one and
+reassembles the point as \([Z:1:Y:W]\). Thus the product retains the
+actual embedded intersection, including its transverse structure,
+away from the endpoints. Keeping the two separate plane images as
+subschemes would lose the correspondence between them.
+
+Purity then recovers the entire original embedded intersection by
+closure in \(\mathbf P^3\). For an arbitrary scheme on this support the
+[inverse and endpoint algebra calculation](endpoint_projection_product_recovery.md)
+identifies the invisible quotients at the two endpoints, gives an exact
+CI test for the recovered curve, and explains how the endpoint rings
+change under the finite modification.
+
+On the two reduced curves \(C_\varepsilon\), the normalization
+parameters of the projected cusps are \((w/y,x/z)=(\varepsilon r,r)\)
+with \(r=x/z\). The resulting two graphs in the product of the
+normalized cusp targets meet transversely at \((0,0)\) and
+\((\infty,\infty)\). This description uses the reduced curves and
+the normalization of the separate targets.
+
+The literal plane product has a different contact at the ends. Take
+the scheme-theoretic closure in the product of the image of
+\(Z\setminus V(x,y)\). At the image of \([1:0:0:0]\) the two reduced
+branches are in the chart \(X=Z=1\) of the incidence hypersurface.
+Its coordinates are \(r=x/z\), \(Y=y/x\), and \(W=w/x\), and the
+branches are \(Y=r^2, W=\varepsilon r^3\). Their intersection has
+length three, one less than the original contact of the branches
+\(y=r^3,w=\varepsilon r^4\) in \(z=1\). At \([0:0:0:1]\), use
+\(r'=y/w\), \(X'=x/y\), and \(Z'=z/y\). The equations there are
+\(X'=r'^2, Z'=\varepsilon r'^3\), with the same contact length.
+
+For the actual \((4,5)\) pair the product closure has completed local
+ring at the first endpoint image
+\[
+ k[[r,W]]/\big((W-r^3)^3(W+r^3)^2\big).
+\]
+Indeed in \(z=1\) substitute \(x=r,y=rY,w=rW\) into \(F\). After
+division by \(r\), its reduction at \(r=0\) is \(Y\), so the strict
+carrier is smooth there with parameters \(r,W\). The two strict
+branches are \(W=\pm r^3\). On this smooth surface the pullback of
+the mate has these two divisors with their generic orders, and can
+also have a divisor along \(r=0\). Saturating by \(r\) removes that
+divisor and gives the closure from \(r\ne0\). The opposite chart in
+\(w=1\) gives the same presentation with \((r',Z')\).
+[Blowup charts and schematic closure](https://stacks.math.columbia.edu/tag/01OF)
+
+The product therefore keeps both multiplicities at each end while
+reducing the contact length by one. The ratio \(q\) still takes the
+two different limits on the two branches at each common point.
+The moving-quadric residue compares contributions of those same
+branches with opposite endpoint orientation. Its identity uses cuts
+by unused quadrics.
+[Endpoint reciprocity](quadric_pencil_endpoint_residues.md#what-global-reciprocity-establishes)
+
+On a reduced branch with a different mark \(q_i\ne\varepsilon\), the
+equation of \(Q_\varepsilon\) restricts to \((q_i-\varepsilon)zw\). Its
+divisor is four times each shared endpoint. The punctual nilpotents in
+the torus fiber instead lie on the branch contained in \(Q_\varepsilon\).
+On that smooth quadric one removes the common reduced quartic as a
+Cartier factor of each restricted equation. In the example the residual
+divisors have classes \((3,1)\) and \((4,2)\), so their intersection
+has length ten. The actual residual ideal and its inclusion in the
+full scheme fiber determine the support and multiplication of that
+length. This subtraction takes place on the quadric sections.
+[Residual intersections on the used quadrics](two_support_overlap_quadric_residual.md#the-graph-fibers-distinguish-the-two-marks)
+
+### Matching sections before taking residues
+
+The two charts of the product specify how to compare the equations
+before extracting a scalar. In the notation above, the transition on
+the coordinate torus is
+\[
+ r'=Y/W,\qquad X'=1/Y,\qquad Z'=1/(rY),\qquad w/z=rW.
+\]
+For a homogeneous form of degree \(d\), let \(f_0\) and \(f_\infty\)
+be its raw representatives with \(z=1\) and \(w=1\). They satisfy
+\(f_0=(rW)^d f_\infty\) after substitution on the overlap. For strict
+equations one first restores the powers removed along the exceptional
+divisors. Thus both ends must come from the same degree-\(d\) section
+with the same coefficients. A pair of local ideals, each with the
+desired curve multiplicities, supplies only part of this requirement.
+
+For a prescribed reduced arrangement the two endpoint interpolation
+spaces compute the global section space by their intersection after
+this transition. A complete intersection must have the required
+degree-by-degree spaces from ambient forms. For a specified thickening
+the corresponding map imposes both endpoint conditions on one space
+of sections. Its kernel is the space of sections downstairs.
+[Global section gluing](transverse_chow_quadric_graph_gluing.md#global-section-gluing-from-the-hilbert-polynomial-to-the-actual-graded-maps)
+
+For example, keep the four distinct marks \(q_i^4=1\) in type \((4,4)\).
+The points \((U_i,V_i)=(q_i,1)\) give the binomial complete intersection.
+The points \((q_i/(1-2q_i),1/(1-2q_i))\) have the same spectrum but lie
+on \(V=1+2U\). On a line \(V=A+BU\), the homogeneous quartic sections
+require \(e_2-B e_3+B^2e_4=0\), with \(e_j\) the elementary symmetric
+functions of the \(q_i\). Here this value is \(-4\). Thus the second
+arrangement fails realization in that bidegree despite having the
+same entire spectral polynomial and the same spectral residues.
+This uses the reduced quartic classification. For general repeated
+supports the paired endpoint charts specify the matching problem, and
+the realizable embedded structures still have to be determined.
+[Reduced quartic section equations](marked_arrangement_forgetful_geometry.md#2-the-full-ordered-reduced-44-model-including-constant-v-carriers)
+
+### Tracing the extra length in the paired endpoint chart
+
+Take the intrinsic torus degeneration of the explicit pair toward
+\(P=[0:0:0:1]\), and use \(t=\lambda^5\) as the parameter for the
+equations. In \(w=1\) put \(b=x-y^3\). Let \(C_\varepsilon\) be the
+algebra of the cut of the full flat family by \(z=\varepsilon xy\).
+The quotient by its \(t\)-torsion is the flat closure of the cuts
+from \(t\ne0\). Tensoring that exact sequence with \(k[t]/(t)\) shows
+that the kernel in the special fiber is the special fiber of the
+torsion module. This is the length-four difference in the
+[ordinary ambient cuts](two_support_overlap_quadric_residual.md#cutting-after-taking-the-limit).
+
+For \(\varepsilon=1\) the torsion in \(C_+\) is generated by
+\(g_+=b(y^5+\tfrac32 b y^2+t)\); for \(\varepsilon=-1\) use
+\(g_-=b^2\). On either quadric its annihilator is \((t,b,y^4)\).
+Thus the four classes in the special fiber are \(g,yg,y^2g,y^3g\).
+The action on the parameter is already zero over \(k[t]\), and after
+base change to the orbit parameter it is killed by \(\lambda^5\).
+
+Form the paired image of the moving scheme first, then take its flat
+closure in the endpoint chart. At \(P\) put \(X=x/y\), \(Z=z/y\) and
+\(B=X-y^2\), so \(b=yB\). This closure is given by pulling back the
+moving equations and saturating by \(ty\). The strict quadric is
+\(Z=\varepsilon yX\). After that cut the torsion is generated by
+\[
+ \widetilde g_+=B(y^5+\tfrac32 B y^3+t),\qquad
+ \widetilde g_-=B^2,
+\]
+with annihilator \((t,B,y^3)\) in either case. Equivalently, the
+flat closures of these cuts again have residual length ten, and
+the ordinary cuts of the central paired image have residual length
+thirteen. The ambient-to-paired map on the torsion is substitution:
+\[
+       g_+\longmapsto y\widetilde g_+,
+       \qquad g_-\longmapsto y^2\widetilde g_-.
+\]
+It has image of length two on the plus quadric and length one on the
+minus quadric. The two different powers of \(y\) come from the order in
+the transverse coordinate \(b\) in the displayed generators.
+
+These assertions about the moving families can be checked by
+saturating the two cut ideals by \(t\). In each case saturation adds
+the indicated generator, and the colon by that generator gives the
+annihilator. The highest-weight parts of a Gröbner basis of the
+original paired image also give the two central cut ideals
+\((B^3,B^2y^5,By^8)\) and \((B^3,B^2y^3,By^{10})\).
+Run `Singular -q` on the [exact saturation and colon calculation](actual_pair_to_chow_transfers.support/endpoint_cut_comparison.sing).
+
+At the other end, \(z=1\), the limiting carrier equation is
+\(y-x^3\); together with either used quadric it already gives the
+reduced quartic there. In the paired chart the corresponding
+equation is \(Y-r^2\), with \(r=x/z\) and \(Y=y/x\). The above
+comparison disappears on the overlap because \(y\) is invertible
+there. If one instead takes the strict paired images of the *already
+specialized cuts*, both torsion modules disappear too: that closure
+starts with the common reduced cut off the endpoint. Thus the
+nonzero comparison belongs to how each family fills in the
+destination endpoint. [Strict transform and exceptional support](https://stacks.math.columbia.edu/tag/080C)
+
 ## The generic plane through the two endpoints
 
 A plane in the pencil \(y=\tau x\) reads both coordinates of a

@@ -207,3 +207,67 @@ Independent reconstruction checked the plane-pencil divisors, the two
 good reductions and nontorsion, the codimension-one orders, and the
 resulting all-degree section argument. A second arithmetic check used
 the discriminant in the chart \(x=1\) and counted the points in that chart.
+
+## The spectral map on the residual cubic
+
+Work over \(k(\tau)\) in characteristic zero. On the residual plane cubic
+of \(G_\kappa\), the spectral function is \(q=\tau x^2/(zw)\). It
+defines a morphism to the spectral line on the normalization. The
+parametrization \(q\mapsto[q:1:q^3]\) of the spectral cusp therefore
+gives a map from the source cubic to that cusp. The
+tangents at \(O,W\) are \(x+\kappa\tau w=0,\ z+\tau^2x=0\).
+Substitution into the cubic gives, respectively,
+\((\kappa^2\tau^5-1)w^2(z-\kappa\tau^3w)\) and
+\((\tau^5-1)x^2(x+\kappa\tau w)\). Both tangents therefore have
+the same third point \(R_\kappa=[\kappa\tau^3:-\kappa\tau:1]\).
+
+For \(\kappa\ne0\), \(q(R_\kappa)=\kappa\). Write \(v=\tau^2x/z\)
+and \(a=\tau^5\). Substituting for \(w/z\) on the torus gives
+\[
+ P(v,q)=v^4+(\kappa q+1)v^3+(1-a)q^2v^2-a(q^2+\kappa q)v-aq^2=0 .
+\]
+At \(R_\kappa\) the coordinates are \((-1,\kappa)\), where
+\(P_q=(1-a)\kappa\) and \(P_v=\kappa^2-1\). Thus the curve is
+smooth there and \(q\) ramifies there precisely at \(\kappa=\pm1\).
+The fiber over either supported mark \(\varepsilon=\pm1\) factors as
+\[
+       P(v,\varepsilon)=(v^2-a)(v^2+(1+\varepsilon\kappa)v+1).
+\]
+For \(\kappa=\varepsilon\) the residual factor is \((v+1)^2\),
+so ramification at \(R_\kappa\) is simple. For \(\kappa=0\),
+\(R_0=W\) and \(q=-x/\tau+O(x^2)\) on \(w=1\), giving no
+ramification at the marked point.
+
+The [mate classification](quintic_mate_family.md#two-opposite-realizations-in-one-pencil)
+therefore has a geometric description on this pencil. Precisely the
+mate-bearing members ramify at the common third point, and its image
+selects the weight-three mark of the primitive pair. Ramification
+elsewhere can also occur on a supported fiber. For \(\kappa=-3\varepsilon\)
+the residual factor is \((v-1)^2\), the curve is smooth there
+(\(P_q=-\varepsilon(3a+1)\)), and the carrier admits no entire translated
+mate. The classification of existence uses the actual surface and mate.
+
+For \(G=G_1\), \(q^*[0]=O+W+2D\), by the line \(x=0\) and the
+tangents above. This gives a degree-four map. Over \(q=1\), the factor
+\(v^2-a\) cuts \(D_+\), so \(q^*[1]=D_++2R_1\).
+Comparing these two fibers and using
+\(2O+R_1\sim H\sim O+W+D\) gives \([D_+-2O]=B\), the endpoint
+two-torsion class. The other quartic gives \([D_--2O]=2A-J\)
+by the secant through \(N\). Thus only that quartic supplies the
+infinite-order contribution in the mate divisor relation above.
+
+The infinite-order
+class \([D-O]\) that fixes the weights already pushes to the zero
+divisor at the level of its representative. For example the divisor
+of the norm of \(F/x^4\) is \(6[1]+4[-1]-10[0]\). The norm
+normalized to one at infinity is \((1-1/q)^6(1+1/q)^4\), with
+first coefficient \(-2M_1=-2\). Each quartic contributes two moving
+points in this plane. The norm reads their weighted image, while
+the relation constraining their weights lives on the source cubic.
+[Norm and principal-divisor pushforward](https://stacks.math.columbia.edu/tag/02RS)
+
+The choice of carrier matters here. On \(L=V(x,y)\), \(G\) vanishes
+and \(F\) restricts to \(-z^2w^2\). Replacing \(G\) by
+\(G+\ell F\) with a linear form \(\ell\) nonzero on the generic
+point of \(L\) preserves the intersection ideal and removes the line
+from the carrier. The same plane pencil then loses its fixed double line.

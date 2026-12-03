@@ -31,6 +31,12 @@ coordinate. The quartics still map to their individual marks.
 See [the full graph and its actual cycle](transverse_chow_quadric_graph_gluing.md#complete-corner-sections-and-the-explicit-logarithmic-lift)
 and [the marked spectral cusp](../../literature/cuspidal_periods_relative_classes.md#the-spectral-cusp-and-its-boundary-class).
 
+The [ordinary fibers on the coordinate torus](two_support_overlap_quadric_residual.md#the-graph-fibers-distinguish-the-two-marks)
+give a separate readout of the actual graph. In the quartic–quintic pair
+they distinguish the heavier mark through punctual nilradical at smooth
+crossings of the carrier's quadric sections. These are interior contact
+points, away from the endpoint sections used in the contraction below.
+
 On the reduced graph the Stein algebra is the subsheaf of
 \(\mathcal O\oplus\mathcal O\) of pairs that agree at every distinct
 used mark. A regular function on a vertical projective reduced

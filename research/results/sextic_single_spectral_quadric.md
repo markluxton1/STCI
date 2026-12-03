@@ -165,6 +165,12 @@ residue and normalized spectral trace.
 With other spectral marks present,
 the local residual can have branches off \(Q\), changing its norm.
 
+For actual sole support the
+[cuts by powers of \(q\)](../arguments/carriers/sextic_pair_reduction.md#the-normal-profile-from-cuts-by-powers-of-the-occupied-quadric)
+give a stronger pointwise test: the residual length at every point of
+\(Q\) is even. In particular the restrictions with two length-fifteen
+pieces cannot lift to a sole-support sextic pair.
+
 ## Review
 
 Independent reconstructions checked the two chart transitions, the

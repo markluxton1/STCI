@@ -106,6 +106,11 @@ quadric restriction and both scalars simultaneously in the first
 open degree type. The residual line places it outside the entire
 translated locus.
 
+The fixed quadric restrictions also fail a pointwise test for
+sole-support lifts. The [ordinary occupied-quadric cut formula](../carriers/sextic_pair_reduction.md#the-normal-profile-from-cuts-by-powers-of-the-occupied-quadric)
+requires every residual local length to be even. It excludes these
+length-fifteen endpoint schemes regardless of the choices of lifts.
+
 There are also residual pairs that pass even the full spectral
 characteristic-polynomial test. Consider the proper pair through
 \(C\) with degrees \((8,6)\) given by
@@ -132,3 +137,121 @@ This pair attains both singleton scalar values and the whole
 singleton characteristic polynomial while the ruling lines remain in
 its support. It explains why the [entire translated support test](full_translated_support_compatibility.md#exact-support-recognition-without-multiplicity-powers)
 matters when inferring geometry from these traces.
+
+## An even residual scheme excluded by the first normal symbols
+
+Work in characteristic zero. On the containing quadric \(Q\), write the
+sextic restrictions as \(sA,sB\), with \(s\) the equation of the quartic
+on \(Q\), and \(A,B\) of class \((5,3)\). Assume their residual scheme
+\(R=V_Q(A,B)\) is finite and supported on \(C\). Let \(E\) be the divisor
+on \(C\) cut out there by \(A,B\). Its coefficient is the length of
+\(R\cap C\), and the residual local length on \(Q\) may be larger.
+
+For a hypothetical sole-support sextic pair, in a completed chart use
+normal coordinates \(s,q\) and write the equations modulo \(q^2\) as
+\(sA+qU,sB+qV\). Their first normal rows on \(C\) have rank one
+generically. At a point choose a primitive generator \((u,v)\) of their
+saturated common line over the local DVR, so the rows are
+\(f(u,v),g(u,v)\). The two residual restrictions on \(C\) are \(fu,gu\).
+In the free normal quotient of rank one the class of \(q\) has order
+\(\operatorname{ord}(u)\), since the quotient by the row can be given
+by \((s,q)\mapsto(-v,u)\). If \(B_1\) is the common first-normal zero
+divisor of the two sextics, this proves
+\[
+                            E=\Theta+B_1.
+\]
+Here \(\Theta\) is the divisor in the [first two cut formulas](../carriers/sextic_pair_reduction.md#the-normal-profile-from-cuts-by-powers-of-the-occupied-quadric).
+At a point where \(E=\Theta\) one row is nonzero, so that equation
+defines a smooth carrier. The multiple curve then has the ordinary
+smooth-carrier structure, and the residual length there is
+\(8\Theta\) by the first cut formula. In particular a simple point of
+\(E\) with residual length greater than eight cannot lie in \(\Theta\).
+
+### A residual with lengths twelve, six, six, six
+
+Use Segre coordinates \((z,x,y,w)=(ac,ad,bc,bd)\), and put
+\(u=b/a,\ v=d/c\), so \(C\) has equation \(u=v^3\). Take
+\[
+\begin{aligned}
+ A&=(u-8)^4(u-1)(v^3-1),\\
+ B&=7^5(v^3-1)+(u-1)^5\big((v-2)^3-(v^3-1)\big).
+\end{aligned}
+\]
+Homogenize them in bidegree \((5,3)\). On the ruling \(u=8\), \(B\)
+restricts to \(7^5(v-2)^3\), giving length twelve at \(P=(8,2)\).
+On \(u=1\), \(B\) restricts to \(7^5(v^3-1)\). On each ruling
+\(v=\zeta\), \(\zeta^3=1\), it restricts to
+\((\zeta-2)^3(u-1)^5\). These contributions add to length six at each
+\(P_\zeta=(1,\zeta)\). The homogeneous restrictions have no further
+zeros on these rulings. This proves properness and accounts for the
+entire length thirty. The restrictions of \(B\) to \(C\) have simple
+zeros at all four residual points: the derivative with respect to
+\(v\) after \(u=v^3\) is \(-60\cdot7^5\) at \(P\) and
+\(3\cdot7^5\zeta^2\) at \(P_\zeta\). Thus \(E=P+\sum P_\zeta\).
+
+The parity and pointwise length conditions of the first cut allow
+\(\Theta=P,\ T=2P+3\sum P_\zeta\). Indeed \(\Delta_1=8\Theta+2T\),
+\(\deg\Theta=1\), and \(\deg T=11\). They also force \(\Theta=P\),
+since \(\deg\Theta>0\) and \(P\) is the only point with length at
+least eight, with length below sixteen. But \(E_P=\Theta_P=1\) makes
+the carrier smooth at \(P\), which requires length eight there. This
+rules out a sole-support lift of these restrictions.
+
+### What the lengths of the doubled cut can already attain
+
+For any lift with generic aligned first normal rows, the local
+second-cut length actually satisfies \(\Delta_{2,p}=2\Delta_{1,p}-2\theta_p\),
+even without the sole-support hypothesis. To see this, in the quotient
+by \(q^2,F,G\), multiplication by \(q\) gives the layer
+\[
+ R_0/(sA,sB,AV-BU),\qquad R_0=k[[r,s]],
+\]
+where \(r\) is a uniformizer on \(C\). The relation comes from the
+syzygy of \(A,B\) in \(R_0\), a regular sequence. Change rows locally
+so \(A=sA_1\), \(B|_C=h\) generates the ideal of \(E\), and \(U=sU_1\)
+by alignment. The divided relation \((AV-BU)/s\) acts modulo
+\((A,B)\) as \(A_1V\). Multiplication by \(A_1\) injects
+\(R_0/(s,B)\) into \(R_0/(A,B)\) because \((A_1,B)\) has no common
+factor. The image of the divided relation has length
+\(\max(0,\operatorname{ord}(h)-\operatorname{ord}(V|_C))=\theta_p\).
+Thus the \(q\)-layer's punctual part has length \(\Delta_{1,p}-\theta_p\).
+In the pure quotient of the doubled cut, \(q,s=-(V|_C/h)q\) generate
+the normal lattice. The index of the sublattice generated by \(q\) is
+also \(\theta_p\). The torsion sequence for the extension by the
+\(q\)-layer therefore gives \(\Delta_{2,p}=2\Delta_{1,p}-2\theta_p\).
+
+For the example, even the required length list \((22,12,12,12)\) on
+the doubled quadric can be attained by a proper pair with residual
+support. The projection of the first normal symbols to the conormal
+of \(C\) inside \(Q\) is \(\mathcal O_{\mathbf P^1}(17)^2\to\mathcal O(18)\)
+with two independent linear entries, by the balanced conormal of
+\(C\). Write \(h_E=h_Pg\) for the section of degree four cutting
+\(E\), where \(h_P\) cuts \(P\). Choose a constant vector whose image
+under the two linear entries is \(h_P\). Multiply it by
+\(g(A|_C/h_E)\) and \(g(B|_C/h_E)\) for the two desired first normal
+rows. They project to the prescribed restrictions, align generically,
+and give \(\Theta=P\). The quadric restriction sequence gives initial
+sextic lifts. Differences from an arbitrary lift are
+realized by adding \(q\) times quartics, since quartics restrict onto
+\(H^0(C,\mathcal O_{\mathbf P^1}(16))\). The restriction surjectivity
+also follows from the quartic parametrization: products of two of
+its four coordinates give every degree-eight binary monomial, and
+products of two degree-eight monomials give degree sixteen.
+Adding \(q^2\) times a general quadric to the second lift keeps both
+cuts and ensures properness. Indeed the first equation has no factor
+\(q\), and each of its finitely many factors imposes a proper affine
+condition on the added quadric.
+
+Thus the two numerical cut lists can agree with the formal sextic
+row. The exclusion uses the first normal symbols visible on the
+doubled quadric and the consequent smooth-carrier condition at \(P\).
+An exact affine check in Singular used \(U=A|_C/(v-2)\) and
+\(V=B|_C/(v-2)\). Reduction modulo high powers of \(v-2\), \(v-1\),
+and \(v^2+v+1\), after subtracting the rank-two contribution, gave
+punctual lengths \(22,12,24\), with the last length distributed over
+the two conjugate cube roots.
+
+The [general sextic residual screen](../carriers/sextic_residual_two_cuts.md)
+uses the divisor relation and the local syzygy for arbitrary residual
+schemes. It gives a finite choice of tangency divisor over each scheme,
+and a family realizing the length and first-normal tests.

@@ -43,6 +43,36 @@ to how the equations restrict a fiber of the spectral projection;
 use the marked sum to test which such restrictions survive cusp addition.
 [Feasibility and an explicit residual control](../../arguments/torus/marked_first_moment_feasibility.md) · [Sextic one-mark theorem](../../results/sextic_single_spectral_quadric.md)
 
+For the sextic singleton, the
+[first four powers of the fixed quadric](../../arguments/carriers/sextic_pair_reduction.md#the-normal-profile-from-cuts-by-powers-of-the-occupied-quadric)
+recover the full saturated normal divisor profile from the pointwise
+punctual lengths of the cuts. The first cut rules out the scalar control
+with length fifteen at each endpoint. The next comparison is whether
+the quadric sections and their higher normal coefficients from one
+sextic pencil can give an admissible profile simultaneously. The first
+two cuts distinguish the three conormal-degree rows.
+The [first-normal comparison on the doubled quadric](../../arguments/torus/marked_first_moment_feasibility.md#an-even-residual-scheme-excluded-by-the-first-normal-symbols)
+uses the common zero divisor on the quartic as well as the two length
+lists. It excludes an explicit restriction datum of lengths twelve,
+six, six, six even when proper lifts match both numerical cut profiles.
+The [general two-cut screen](../../arguments/carriers/sextic_residual_two_cuts.md)
+gives at most seven tangency allocations over a fixed residual scheme
+and determines the two punctual pieces, with the action of the quadric
+equation between them. A family passes the screen with one point of
+multiple common first-normal vanishing. One variant matches the full
+doubled-cut germ at all six simple points with the same pencil. At its
+multiple point the [transverse slice and generic-branch comparison](../../arguments/carriers/sextic_residual_two_cuts.md#the-length-eighteen-point-forbids-a-local-length-nine-completion)
+excludes a formal length-nine CI completion for every choice of
+doubled-quadric coefficients. Length nine on the slice forces a nonzero
+cubic coefficient along the generic branch. This gives a local test on
+the higher-order extensions of the two-cut data. The
+[general cubic and slice criterion](../../arguments/carriers/sextic_cubic_compatibility.md)
+expresses generic quadratic and cubic cancellation as divisibility
+conditions on the doubled cut, including compatibility with a fixed
+transverse slice. A residual scheme of lengths \(14,14,2\) passes these
+local tests on the same doubled-quadric pencil. Generic orders four
+through eight and a common homogeneous completion are further conditions.
+
 **Current inquiry.** Which weighted arrangements occur as the entire
 intersection of two surfaces, and how much of one can we recover from
 its spectral divisor? Start with a carrier that actually contains the
@@ -63,6 +93,16 @@ multiplicities, or both.
   mark and hence the spectrum, leaving one common scale in the full cycle.
   The only other candidate orbit has weights \((4,1)\). [Actual orbits
   and their closures](../../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum)
+  The [ordinary quadric-pencil fibers](../../arguments/torus/two_support_overlap_quadric_residual.md#the-graph-fibers-distinguish-the-two-marks)
+  distinguish the heavier mark of the explicit pair by punctual
+  nilpotent multiplication. The chosen quintic presents the same residual
+  contact through ramification on a moving cubic. This gives a way to
+  compare what the projections retain at the level of the actual equations.
+  The [paired endpoint section test](../../arguments/torus/actual_pair_to_chow_transfers.md#matching-sections-before-taking-residues)
+  distinguishes reduced arrangements at the same spectrum. The
+  [intrinsic torus limit of the explicit pair](../../arguments/torus/two_support_overlap_quadric_residual.md#moving-the-contacts-to-an-endpoint)
+  moves the contacts to an endpoint and simplifies the marked torus
+  fibers, while the full projective limit loses its two-equation presentation.
 - For \((4,b)\), \(b\ge6\), with at least three distinct marks, the
   carrier supplies a plane curve with the spectral cusp as a partial
   normalization. The full descent condition decides the actual spectral
