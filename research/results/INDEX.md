@@ -95,3 +95,5 @@ mathematical rank.
 - [STCI-R-0089 — An actual quartic–quintic intersection with first spectral moment one](quartic_quintic_nonzero_first_moment.md).
 
 - [STCI-R-0090 — Inverting the spectral map for translated quartic intersections](quartic_spectral_inverse.md).
+
+- [STCI-R-0091 — A single spectral quadric detects a single quartic in sextic intersections](sextic_single_spectral_quadric.md).

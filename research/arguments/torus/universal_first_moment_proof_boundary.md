@@ -48,8 +48,12 @@ With two distinct spectral marks the difference is the total weight
 on the other mark times its difference from \(q_*\), hence nonzero
 in characteristic zero. With three or more marks cancellation is
 possible for a formal divisor, so an exclusion would need input from
-the actual equations. The marked inequality remains unproved in
-general. Without the containment requirement, scaling the marks of
+the actual equations. The [marked feasibility analysis](marked_first_moment_feasibility.md)
+gives complete coverage with a generator of degree at most four. In
+type \((6,6)\) the [one-mark result](../../results/sextic_single_spectral_quadric.md)
+excludes two distinct supports sharing the sole mark. Singleton
+existence and multiquadric cancellation remain open in this degree.
+Without the containment requirement, scaling the marks of
 the \((3,2)\) example to \(5,-5\) gives an actual cycle with \(M_1=m=5\).
 
 The [reviewed first-moment theorem](chow_arrangement_moments.md)

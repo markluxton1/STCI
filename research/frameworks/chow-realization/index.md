@@ -7,7 +7,7 @@ scope: "#scope"
 bridges: "#bridges"
 relations:
   - kind: uses
-    from: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090]
+    from: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091]
     to: [STCI-F-0010]
     at: "#scope"
 ---
@@ -22,7 +22,10 @@ Start with the [opposite marks of a quartic–quintic pair](../../arguments/toru
 the [inverse spectral theorem on quartic carriers](../../results/quartic_spectral_inverse.md),
 and the [endpoint contact that forces the mate weights on every quintic generator of the explicit ideal](../../arguments/torus/quintic_endpoint_contact.md).
 The [transverse Chow coefficient bound](../../arguments/torus/residue_moments_and_joint_spectrum.md#a-degree-bound-for-recovering-paired-marks-from-chow-polars)
-also applies to repeated marks in higher degrees.
+also applies to repeated marks in higher degrees. For two sextics
+whose entire translated cycle has one spectral mark, the
+[ruling pencil and residual norm](../../results/sextic_single_spectral_quadric.md)
+force the reduced support to be a single quartic.
 
 Use the homogeneous Chow polynomial as the primary coordinate object:
 \[

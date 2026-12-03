@@ -51,6 +51,13 @@ weighted sum even though its different curves can have different local
 classes. [The ruling proof](../carriers/quadric_rulings_and_nodal_carriers.md),
 [existing singleton index proof](../carriers/normal_carrier_symbolic_torsion.md#ordinary-nodes-along-c0)
 
+For two sextics, the [one-mark result](../../results/sextic_single_spectral_quadric.md)
+identifies the one-mark and single-support loci among entire translated
+pairs, including singular carriers. On the marked locus the full
+[Jacobian class](marked_first_moment_feasibility.md#what-the-equations-can-test-before-factoring-the-cycle)
+detects precisely that fiber. Its scalar residue can lose the distinction
+between different marked divisors under cusp addition.
+
 **An auxiliary Cartier divisor can have the wrong class.** A general
 high-degree carrier through an actual lci curve makes the curve Cartier.
 The local reason is that there are two directions in the conormal fiber

@@ -32,11 +32,16 @@ sole-support fiber and the positive-degree residual in characteristic zero.
 For entire translated intersections containing the fixed \(C\), it
 would suffice to prove \(M_1\ne m\), where \(m=ab/4\). Sole support
 would force \(m\) copies of its spectral mark \(1\). The \((4,5)\)
-example satisfies this weaker inequality with \(M_1=1,\ m=5\).
-[Scope of the marked condition](../../arguments/torus/universal_first_moment_proof_boundary.md#target-and-proved-coverage)
-Existing
-methods distinguish actual equations, their embedded schemes and their
-full limits. [Original question and proof coverage](../../arguments/torus/problem_framing_and_proof_routes.md) · [Quartic-carrier exclusion](../../results/quartic_carrier_exclusion.md)
+example satisfies this weaker inequality with \(M_1=1,\ m=5\), and it
+holds for every actual pair with a generator of degree at most four.
+In the first open degree type \((6,6)\), the equations already force a
+cycle over a single spectral mark to have just one supporting quartic.
+The proof uses ramification on its quadric and a local norm. A formal
+three-mark divisor can have the same cusp class as \(9[1]\).
+Whether two sextics realize such cancellation is open. Give priority
+to how the equations restrict a fiber of the spectral projection;
+use the marked sum to test which such restrictions survive cusp addition.
+[Feasibility and an explicit residual control](../../arguments/torus/marked_first_moment_feasibility.md) · [Sextic one-mark theorem](../../results/sextic_single_spectral_quadric.md)
 
 **Current inquiry.** Which weighted arrangements occur as the entire
 intersection of two surfaces, and how much of one can we recover from
