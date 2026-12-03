@@ -124,6 +124,15 @@ The entire translated mates on \(S_L\) are exactly
 \]
 The powers of \(F\) give the converse.
 
+If additional curve components are permitted, \(H_U\) cuts both marked
+quartics with multiplicity one for every \(L\) outside characteristic two.
+Indeed, modulo \(H_U\) at their generic points the quintic is
+\((y^2+zx+L(z^2-xw)/x)H_h\) by the identity for \(xF\). The coefficient
+on \(C_\varepsilon\) is \(\xi(1+\xi^5)+\ell(1-\varepsilon\xi^5)/\xi\),
+where \(\ell=L(1,\xi,\xi^3,\varepsilon\xi^4)\). Its degree-one term
+survives, and \(H_U,H_h\) are independent normal parameters. The
+remaining cycle has degree \(3\cdot5-2\cdot4=7\).
+
 In characteristic two the two translates coincide as \(C_0\). The
 same comparison of powers on a translate gives \(C_0\) as the only
 possible support. A degree-\(d\) mate of multiplicity \(m\) then has
