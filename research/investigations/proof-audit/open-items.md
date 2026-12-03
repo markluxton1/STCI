@@ -18,6 +18,11 @@ Every quintic generator \(G+LF\) of the known pair has only the
 The remaining quartic–quintic arrangement question asks whether the
 \((4,1)\) orbit occurs on a different carrier.
 
+For a proper characteristic-zero \((6,6)\) CI with an entire translated
+cycle, [one spectral mark forces a single supporting quartic](../../results/sextic_single_spectral_quadric.md).
+Existence of a singleton and cancellation of the centered sum across
+three or more marks remain open in this degree. [Marked feasibility](../../arguments/torus/marked_first_moment_feasibility.md)
+
 | Decision | Strategic owner |
 | --- | --- |
 | What do full toric limits and embedded corrections say about the quadratic conductor? | [KG01](knowledge-gain-priorities.md#kg01-projective-limits-on-deep-generic-normal-contact) |

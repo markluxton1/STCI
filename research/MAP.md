@@ -342,6 +342,13 @@ contractions retain their separate missing steps.
 The [strategic queue](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
 records the negative resolution of UM1 and the open single-quartic question. The results and examples below remain available for comparing the hypotheses under which an actual CI restricts its Chow cycle.
 
+For entire translated cycles in characteristic zero, the
+[sextic one-mark theorem](results/sextic_single_spectral_quadric.md)
+recovers single-quartic support from the spectral divisor in type \((6,6)\).
+The [marked feasibility analysis](arguments/torus/marked_first_moment_feasibility.md)
+tracks what survives passage to the cusp class. Sextic singleton existence
+and cancellation across three or more marks remain open in this degree.
+
 The [common-quadric boundary theorem](arguments/equations/common_quadric_chow_boundary.md)
 and [resultant blowup calculation](arguments/equations/common_quadric_resultant_blowup.md)
 exclude the stated clean strata and the \(h_2=0\) center, including higher

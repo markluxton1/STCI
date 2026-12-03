@@ -636,6 +636,9 @@ surjective map and full singleton inverse support prove
 V(F,G_p)_{\rm red}=C_0,\qquad [V(F,G_p)]=4p[C_0].\tag{10}
 \]
 Thus the actual pair is proper and has degrees \((16,p)\).
+Over \(\mathbf C\), the same integral equations cut \(4[C_0]\) and \(p-1\)
+degree-sixteen residual curves, each of spectral degree thirteen.
+[Residual curves and their spectral map](positive_characteristic_constructions.md#the-degree-sixteen-residual-curves-and-their-spectral-map)
 
 Both equations are non-binomial. Every term of \(P_p\) is divisible
 by \(x_1^r\), with \(r>0\), so \(G_p\) has the pure monomial
