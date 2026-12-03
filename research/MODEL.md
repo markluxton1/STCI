@@ -98,17 +98,55 @@ limitation requires additional infrastructure.
 6. **Finish.** Review the integrated mathematical state, including relevant
    unchanged consumers, under the [current-state acceptance requirement](#claim-propagation-at-integration).
    Resolve material inconsistencies before declaring the PR ready. Run relevant
-   structural and mathematical checks and [review file size and retrieval](#compact-files-and-agent-retrieval),
-   then merge the durable work. Retire temporary branch-local notes with no
-   independent mathematical value.
-   Git history preserves the research process. An Investigation may end with
-   its main question unresolved.
+   structural and mathematical checks and [review file size and retrieval](#compact-files-and-agent-retrieval).
+   After an authorized merge or retirement, complete
+   [branch and worktree closeout](#branch-and-worktree-closeout). Retire temporary
+   branch-local notes with no independent mathematical value. Git history preserves
+   the research process. An Investigation may end with its main question unresolved.
 
 One investigation PR may contain investigation, integration and final review.
 Do not require scoring, promotion queues, review certificates, or administrative
 records. Preserve existing review scope and mathematical evidence when moving
 material. Frameworks may be created, combined, split or retired as the
 mathematics warrants, independently of the agent hierarchy.
+
+### Branch and worktree closeout
+
+The task lead owns repository hygiene through integration and retirement. Before
+creating another branch or worktree, inspect the relevant existing work and reuse
+a suitable checkout when this preserves isolation. Each retained branch or worktree
+needs a current purpose; a merged or superseded task is not a reason to keep it.
+
+Refresh remote references and establish the actual target head before judging
+preservation. Check the worktree's staged, unstaged and untracked changes and any
+needed ignored files, along with branch history and the owning PR. Verify that
+needed mathematics, qualifications, proofs and supporting evidence have reached
+the accepted target or have an explicit recoverable disposition. Account for squash
+merges or incorporation through another branch; ancestry alone is not the whole
+preservation question. An unreviewed integration branch preserves work but does
+not make it accepted. Never merge unaccepted work just to simplify cleanup.
+
+After an authorized merge or supported retirement, remove idle worktrees that are
+no longer needed, delete obsolete local and remote branches, close superseded PRs
+when their needed content and review disposition are accounted for, and prune stale
+references. Use the managed worktree cleanup mechanism when available for the
+checkout. Preserve recoverability before removal; do not force-delete unique work
+or disturb a running task or a checkout it still needs. An idle checkout can be
+removed while a needed branch remains available for review.
+
+Resolve local edits as part of that closeout. Already-published guidance copies
+should be reconciled with the integrated version, not left looking like unpublished
+research. A stash or archive is a preservation step, not completed integration:
+identify its contents, reason and next action in the existing PR or handoff when
+retention is necessary. Avoid precautionary backup branches, permanent archives
+or a separate tracking register when existing Git history and PR records suffice.
+
+Refresh local main after separate publication when it can safely fast-forward;
+return the primary checkout to current main when its active work permits. Verify
+the final worktree list, local and remote branches, main alignment and remaining
+edits. Report briefly what was removed and which work remains active, with its
+reason and next action. Complete routine cleanup within the existing authority;
+escalate only genuinely unresolved content, ownership or authority decisions.
 
 ## Choosing bounded work
 
