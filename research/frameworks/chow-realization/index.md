@@ -240,6 +240,12 @@ images](../../arguments/torus/chow_realization_moment_separation.md#13-complete-
 
 ## First moment and endpoint tests
 
+The [longitudinal plane pencil](../../arguments/torus/longitudinal_plane_pencil_endpoints.md)
+views a pair disjoint from the axis as a moving length-\(ab\) configuration.
+It gives a joint endpoint test from the Koszul multiplication matrices and
+explains why collapse at both ends forces a zero sum in every fiber while
+allowing the mixed trace that records \(M_1\) for entire translated cycles.
+
 The [selected-block CI family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
 has explicit full intrinsic limits. The two directions can share a
 non-ACM pure hull with nonstandard Rao parity and have different finite
