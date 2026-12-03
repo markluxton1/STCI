@@ -41,8 +41,9 @@ of weighted spectral marks on the marked cusp \(E\). Its class
 \([D-mO]\in\operatorname{Pic}^0(E)\simeq\mathbf G_a\) has coordinate
 \(M_1\). For the reversed quartic family a finite map from \(E\) to a
 plane section of the carrier pulls the actual mate back to a function
-with divisor \(D-mO\), in every mate degree. In R-0089 the class is
-nonzero, and every positive multiple remains nonzero. The pullback
+with divisor \(D-mO\), in every mate degree. In characteristic zero the R-0089 class and every positive multiple are
+nonzero. Over a field of characteristic \(p>0\), multiplication by \(p\)
+kills the additive class. The pullback
 description gives a balance mechanism on its specified carrier family.
 [Actual-mate restriction](../../arguments/torus/elliptic_line_carrier_restriction.md#restricting-an-actual-mate-to-the-spectral-cusp)
 

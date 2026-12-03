@@ -17,10 +17,11 @@ some are bounded exploratory models rather than certificate checkers.
 
 For the [quartic–quintic counterexample](../results/quartic_quintic_nonzero_first_moment.md),
 run `sh research/results/quartic_quintic_nonzero_first_moment.support/check.sh` with Singular.
-Over \(\mathbb Q\) it computes the homogeneous primary decomposition, identifies
-its two radicals with the closures of the parametrized torus curves, and checks
-their degrees and generic multiplicities. The proof derives the same cycle over
-every algebraically closed field of characteristic zero.
+It computes the homogeneous primary decomposition over \(\mathbb Q\) and
+\(\mathbb F_2\). The rational fiber has the two parametrized supports with
+multiplicities three and two. In characteristic two the replay identifies
+one degree-twenty primary component with radical \(I_{C_0}\). The proof
+also treats arbitrary odd characteristic and flatness over \(\mathbb Z\).
 
 For the residue and paired-spectrum examples, run
 `python3 research/arguments/torus/residue_cycle_and_scheme.support/compute.py`.

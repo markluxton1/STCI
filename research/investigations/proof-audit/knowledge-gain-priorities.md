@@ -25,8 +25,10 @@ The original question remains open. Is the fixed quartic
 \(C=[s^4:s^3t:st^3:t^4]\) a set-theoretic complete intersection in
 characteristic zero? A proper pair of degrees \(a,b\) containing \(C\)
 has \(ab=4m_C+\deg R\), where \(R\) is the sum of the remaining cycle
-components. The counterexample uses two distinct translates on different
-spectral quadrics. A criterion specific to an actual sole-supported
+components. The integer equations of R-0089 give a flat family in which the two distinct
+generic translates on different spectral quadrics coalesce to \(5[C]\)
+in characteristic two. The same family explains both the special
+sole-support fiber and the positive-degree residual in characteristic zero. A criterion specific to an actual sole-supported
 source could still exclude a presentation of \(C\) alone. Existing
 methods distinguish actual equations, their embedded schemes and their
 full limits. [Original question and proof coverage](../../arguments/torus/problem_framing_and_proof_routes.md) · [Quartic-carrier exclusion](../../results/quartic_carrier_exclusion.md)

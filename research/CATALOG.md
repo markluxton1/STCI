@@ -97,7 +97,7 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0086](results/sign_symmetrized_source_defect.md) | Sign symmetrization identifies the actual source section defect | union sequence and the finite free section hull: accepted | [scope](results/sign_symmetrized_source_defect.md#scope) |
 | [STCI-R-0087](results/quartic_three_support_vanishing.md) | Quartic support equations give all-mate vanishing and a two-support carrier reduction | quartic weight spaces and irreducible extreme components: accepted; two-support common-cubic reduction and marked carrier forms: accepted; residual conics and quartics on two-support carriers: accepted | [scope](results/quartic_three_support_vanishing.md#scope) |
 | [STCI-R-0088](results/whole_cycle_cofactor_and_spectral_comparison.md) | Whole-cycle cofactors, critical products and spectral annihilator maps | marked row functional and global cofactor extension: accepted; spectral multiplication and the distinguished different section: accepted | [scope](results/whole_cycle_cofactor_and_spectral_comparison.md#scope) |
-| [STCI-R-0089](results/quartic_quintic_nonzero_first_moment.md) | A quartic–quintic complete intersection with nonzero first spectral moment | the proper pair and its two generic lengths: accepted; the smooth residual quartic determines the entire translated mate system: accepted | [scope](results/quartic_quintic_nonzero_first_moment.md#scope) |
+| [STCI-R-0089](results/quartic_quintic_nonzero_first_moment.md) | A quartic–quintic complete intersection with nonzero first spectral moment | the proper pair and its generic lengths outside characteristic two: accepted; flatness over the integers and the characteristic-two collision: accepted; the entire translated mate system on the fixed quartic: accepted | [scope](results/quartic_quintic_nonzero_first_moment.md#scope) |
 
 ## Arguments
 
@@ -233,8 +233,9 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0087: residual conics and quartics on two-support carriers; joint premises [STCI-R-0084]; proof `research/arguments/torus/two_support_residual_conics.md#the-mate-on-each-conic`; review accepted, reconstructed at `#review`.
 - STCI-R-0088: marked row functional and global cofactor extension; joint premises [STCI-R-0083]; proof `research/arguments/torus/whole_cycle_cofactor_transfer.md#2-a-canonical-functional-on-the-marked-row-obstruction`; review accepted, reconstructed at `#review`.
 - STCI-R-0088: spectral multiplication and the distinguished different section; joint premises []; proof `research/arguments/torus/annihilator_spectral_endomorphisms.md#3-the-different-supplies-one-distinguished-regular-spectral-product`; review accepted, reconstructed at `#review`.
-- STCI-R-0089: the proper pair and its two generic lengths; joint premises []; proof `research/results/quartic_quintic_nonzero_first_moment.md#proof`; review accepted, reconstructed at `#review`.
-- STCI-R-0089: the smooth residual quartic determines the entire translated mate system; joint premises []; proof `research/results/quartic_quintic_nonzero_first_moment.md#all-mate-degrees-on-this-quartic`; review accepted, reconstructed at `#review`.
+- STCI-R-0089: the proper pair and its generic lengths outside characteristic two; joint premises []; proof `research/results/quartic_quintic_nonzero_first_moment.md#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0089: flatness over the integers and the characteristic-two collision; joint premises []; proof `research/results/quartic_quintic_nonzero_first_moment.md#arithmetic-specialization`; review accepted, reconstructed at `#review`.
+- STCI-R-0089: the entire translated mate system on the fixed quartic; joint premises []; proof `research/results/quartic_quintic_nonzero_first_moment.md#all-mate-degrees-on-this-quartic`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 

@@ -17,7 +17,7 @@ cut out the fixed \(C_0\) set-theoretically in characteristic \(p\). On \(x_0=1\
 
 The full arbitrary-mate degree classification on this fixed cuspidal quartic, after reversing coordinates, is proved [below](#all-mate-degrees-on-a-fixed-cuspidal-quartic): exact least mate degrees are \(4,3,25,p\) for \(p=2,3,5,p\ge7\), respectively. The degree-25 assertion is stronger than minimality within one binomial ansatz. It is still a fixed-carrier minimum; a cubic carrier gives degree 20 in characteristic five.
 
-Thus [the characteristic-zero quartic-carrier exclusion](../../results/quartic_carrier_exclusion.md) cannot extend to any positive characteristic for this fixed embedding. The positive mechanism is Frobenius descent through a nonnormal carrier. The linked universal construction for every smooth rational quartic uses a cubic carrier and has different curve and degree quantifiers.
+Thus [the characteristic-zero quartic-carrier exclusion](../../results/quartic_carrier_exclusion.md) cannot extend to any positive characteristic for this fixed embedding. The displayed binomial family uses Frobenius descent through its nonnormal carrier. The linked universal construction for every smooth rational quartic uses a cubic carrier and has different curve and degree quantifiers.
 
 ## Fixed-model cubic constructions (P-008): exact positive-characteristic presentations of the monomial quartic
 
@@ -355,6 +355,39 @@ shared origin, and homogeneous Nullstellensatz applies.
 ## The prescribed mu4 intersection and actual quartic symbols
 
 The [prescribed family](../../results/quartic_mu4_degeneration.md) is flat over \(\mathbf Z\), with four geometric components and pairwise contact three at each endpoint in characteristic zero, and sole support in characteristic two. The [full normal initial ideals](../../results/quartic_normal_initial_base_change.md) record the failure of associated-graded base change. The [actual quartic symbols](../../results/quartic_actual_symbols.md) identify the sections realized by global quartics.
+
+## The quartic–quintic collision in characteristic two
+
+The integral equations of
+[STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
+give a flat \((4,5)\) complete intersection over \(\mathbf Z\). Their binary
+restrictions \(x^2y^2,y^5-x^5\) are coprime in every characteristic,
+so each projective fiber is proper and the fiberwise regular sequence
+gives flatness. The characteristic-zero cycle is \(3[C_+]+2[C_-]\),
+with \(q_+=1,q_-=-1\) and \(M_1=1\). In characteristic two the reduced
+support is \(C_0\), with cycle \(5[C_0]\) by Bézout. The exact
+entire-translated mate degrees on this displayed quartic are \(5j\)
+for \(j\ge1\) in every characteristic. The cycles are
+\(3j[C_+]+2j[C_-]\) in characteristic different from two and
+\(5j[C_0]\) in characteristic two.
+
+This gives a flat embedded lift of the characteristic-two \((4,5)\)
+scheme, with two generic support curves. The
+[prescribed nonlifting theorem](../../results/prescribed_z4_arithmetic_nonlifting.md#statement-and-hypotheses)
+concerns the specific binomial \((4,4)\) special scheme and requires
+sole support in the generic fiber. The
+[binomial \(\mu_4\) family](../../results/quartic_mu4_degeneration.md)
+and the [balanced doubled pair](../torus/quartic_hilbert_chow_limits.md#a-second-flat-arithmetic-collision-with-a-different-normal-direction)
+give the characteristic-zero splittings \((1,1,1,1)\) and \((2,2)\),
+respectively, to \(4[C_0]\) at two.
+
+On the [fixed cuspidal quartic](#all-mate-degrees-on-a-fixed-cuspidal-quartic)
+the characteristic-two minimum is four and every mate degree is a
+multiple of four. On the displayed \((4,5)\) source the special fiber
+has length five at the generic point of \(C_0\). Its normalized
+weighted spectral coefficient is \(-5=1\) in characteristic two.
+The first coefficient of the fourth-power projection norm is
+\(-20=0\). The latter cancellation uses the projection degree four.
 
 ## Exact two-binomial reduced support and endpoint contacts
 

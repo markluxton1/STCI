@@ -1,6 +1,6 @@
 # Universal first moment across the research frameworks and literature
 
-**Universal first-moment vanishing (UM1) is false.** The
+**Universal first-moment vanishing (UM1) is false in characteristic zero.** Over such a field the
 [actual quartic–quintic CI](../../results/quartic_quintic_nonzero_first_moment.md)
 has entire cycle \(3[C_+]+2[C_-]\) with marks \(q=\pm1\). Thus
 \(M_1=\sum_i n_i q_i=1\) and the homogeneous first coefficient satisfies
@@ -501,7 +501,7 @@ balanced cycle in every quartic mate degree, by a full invariant limit
 of the same degree type. In \((4,5)\) the one-character strata are
 excluded by restriction to the residual conics. The two-character
 overlap realizes the \((3,2)\) profile, and the \((4,1)\) profile
-remains open. On the displayed integral quartic the residual
+remains open. In characteristic zero, on the displayed integral quartic the residual
 \(K_-\) meets \(C_-\) at ten simple smooth torus contacts and misses
 \(C_+\). Restriction of any entire translated mate to \(K_-\) gives
 \(4b=10s\), with \(s\) the multiplicity at \(C_-\). The only mates on
@@ -608,6 +608,14 @@ ancestor questions remain governed by their own hypotheses.
 [Sole-support framing](problem_framing_and_proof_routes.md)
 · [Moving-root limit of the ruling comparison](../carriers/quadric_rulings_and_nodal_carriers.md#where-the-gradient-estimate-loses-its-force)
 · [Current research questions](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+
+The same integral pair connects the Chow comparison to the arithmetic
+question. Its two generic support curves coincide in characteristic
+two, producing a flat special fiber with cycle \(5[C_0]\). The
+characteristic-zero fiber keeps both supports. The odd special
+multiplicity also distinguishes this example from the balanced
+quartic–quartic collisions.
+[Integral equations and special fiber](../../results/quartic_quintic_nonzero_first_moment.md#arithmetic-specialization)
 
 ### Disposition of the six perspectives
 

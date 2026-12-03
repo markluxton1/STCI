@@ -57,8 +57,9 @@ The [one-gap spectral family](../../arguments/torus/spectral_carrier_genus_and_l
 The first-jet product and root extraction now place source and specialization
 conditions on the same hypothetical trait. For the prescribed powered
 source, the maximum unramified strong precision is already exactly
-\(1+v_p(n)\); any remaining actual trait has \(p\mid n\), ramification
-index at least \(p-1\), and a nonzero endpoint root defect. The open issue
+\(1+v_p(n)\). The remaining actual traits with that special source
+and sole generic support require \(p\mid n\), ramification index at
+least \(p-1\), and a nonzero endpoint root defect. The open issue
 is compatibility of the actual equations with that defect at the remaining
 ramification, not another finite-precision test of the same presentation.
 
@@ -121,8 +122,24 @@ branch coalescence by itself.
 The [general arrangement moment](../../arguments/torus/chow_arrangement_moments.md)
 separates the Chow closure of invariant CI arrangements from complete collision
 in characteristic zero. At \(m[C_{u,v}]\), its normalized Chow coefficient
-is \(-4m u/v\); the obstruction vanishes when the characteristic divides
-\(4m\), consistently with Frobenius collapse, without proving realizability.
+is \(-4m u/v\). This coefficient vanishes if the characteristic divides
+\(4m\). The normalized first coefficient of the weighted spectral divisor
+itself is \(-m u/v\); it uses the weight \(m\) without the projection factor.
+
+The integral \((4,5)\) pair of
+[STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
+has characteristic-zero cycle \(3[C_+]+2[C_-]\) and specializes at two
+to \(5[C_0]\). Its mod-two spectral coefficient is nonzero.
+The [arithmetic comparison](../../arguments/arithmetic/positive_characteristic_constructions.md#the-quarticquintic-collision-in-characteristic-two)
+distinguishes this odd-weight collision from the \((1,1,1,1)\)
+binomial and balanced \((2,2)\) quartic–quartic collisions. The
+displayed quartic has entire-translated mate degrees \(5j\) in
+every characteristic. The characteristic-two minimum of four on
+the fixed cuspidal quartic is a separate carrier result. The integral
+pair lifts the special embedded scheme with two generic support curves.
+The prescribed binomial nonlift and the powered-source restrictions above
+require sole support on the generic fiber.
+
 For odd characteristic, the additive generalized-Jacobian target is killed
 by \(p\), whereas the fixed cusp's unit quotient can retain higher
 \(p\)-power information: characteristic five requires 25 even after its

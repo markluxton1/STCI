@@ -91,7 +91,7 @@ The characteristic-zero [product Chow isomorphism](arguments/torus/marked_chow_c
 identifies the product image with the symmetric power of the single-orbit
 Chow surface, including repeated and toric boundary factors. The
 [spectral degree tests](arguments/torus/spectral_closure_degree_tests.md)
-place every reduced or invariant translated CI in the first-coefficient hyperplane. The [actual \((4,5)\) spectrum](results/quartic_quintic_nonzero_first_moment.md) lies outside it. In balanced degrees the embedded, full Chow and spectral closure questions can still have different answers: the sheared \((8,8)\) example and the powered exceptional \((4,4n)\) examples give explicit comparisons.
+place every reduced or invariant translated CI in the first-coefficient hyperplane. The [actual \((4,5)\) spectrum](results/quartic_quintic_nonzero_first_moment.md) lies outside it. For balanced actual cycles the embedded, full Chow and spectral closure questions can still have different answers. In particular, the sheared \((8,8)\) example and the powered exceptional \((4,4n)\) examples give explicit comparisons.
 The [subcycle linkage comparison](arguments/torus/spectral_subcycle_linkage.md) connects those fibers with residual duality. A split lifts within a specified actual CI; strict graphs preserve the colons and the conductor controls transfer of the frame. Flat specialization of the canonical spectral colons can lose a punctual class. For the [Weierstrass line section](arguments/torus/elliptic_line_residual_specialization.md), the actual linked pieces acquire identical defect lengths on each trait, while the two punctual modules can have different coordinate actions.
 
 The [intermediate quadric carrier](arguments/torus/quadric_residual_cartier_geometry.md)
