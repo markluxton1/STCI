@@ -28,8 +28,13 @@ has \(ab=4m_C+\deg R\), where \(R\) is the sum of the remaining cycle
 components. The integer equations of R-0089 give a flat family in which the two distinct
 generic translates on different spectral quadrics coalesce to \(5[C]\)
 in characteristic two. The same family explains both the special
-sole-support fiber and the positive-degree residual in characteristic zero. A criterion specific to an actual sole-supported
-source could still exclude a presentation of \(C\) alone. Existing
+sole-support fiber and the positive-degree residual in characteristic zero.
+For entire translated intersections containing the fixed \(C\), it
+would suffice to prove \(M_1\ne m\), where \(m=ab/4\). Sole support
+would force \(m\) copies of its spectral mark \(1\). The \((4,5)\)
+example satisfies this weaker inequality with \(M_1=1,\ m=5\).
+[Scope of the marked condition](../../arguments/torus/universal_first_moment_proof_boundary.md#target-and-proved-coverage)
+Existing
 methods distinguish actual equations, their embedded schemes and their
 full limits. [Original question and proof coverage](../../arguments/torus/problem_framing_and_proof_routes.md) · [Quartic-carrier exclusion](../../results/quartic_carrier_exclusion.md)
 

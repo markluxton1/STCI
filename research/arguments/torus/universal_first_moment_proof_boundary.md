@@ -36,6 +36,22 @@ The inclusion fails for \((a,b)=(4,5)\). A hypothetical sole-supported
 CI would still have \(M_1(m[C_{u,v}])=m u/v\ne0\). Exclusion on the
 one-mark locus or the full Chow diagonal would have separate force.
 
+For the fixed \(C_0=C_{1,1}\), a weaker sufficient target is
+\(M_1\ne m\) for every actual entire translated CI **containing
+\(C_0\)**, where \(m=ab/4\) is the total weight. Indeed sole support
+would give the divisor \(m[1]\). The equality \(M_1=m\) says that the
+[mean quadric](canonical_quadric_pencil_geometry.md#a-mean-quadric-and-an-infinitesimal-intersection-criterion)
+is the marked curve's quadric. For a distinguished component
+with mark \(q_*=u_*/v_*\), the equality to exclude is \(M_1=mq_*\),
+or \(v_*h_1+m u_*h_0=0\) in homogeneous Chow coordinates.
+With two distinct spectral marks the difference is the total weight
+on the other mark times its difference from \(q_*\), hence nonzero
+in characteristic zero. With three or more marks cancellation is
+possible for a formal divisor, so an exclusion would need input from
+the actual equations. The marked inequality remains unproved in
+general. Without the containment requirement, scaling the marks of
+the \((3,2)\) example to \(5,-5\) gives an actual cycle with \(M_1=m=5\).
+
 The [reviewed first-moment theorem](chow_arrangement_moments.md)
 proves balance when the ideal is torus-invariant, when an actual generator
 is an eigenform, or when the specified pair of coordinate congruences
