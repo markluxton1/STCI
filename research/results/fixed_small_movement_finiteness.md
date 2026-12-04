@@ -14,6 +14,16 @@ dependencies:
 evidence:
   - "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md"
 independent_audits: []
+
+proofs:
+  - name: fixed-movement discriminant and divisor factorization
+    at: "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#7-finiteness-for-each-fixed-movement-at-most-eight"
+    using: 
+      - STCI-R-0013
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#exact-arithmetic-support-and-boundary-checks"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -33,7 +43,7 @@ For each fixed epsilon in 1,...,8 only finitely many numerical tuples (r,s;a,b) 
 
 ## Proof, verification, and acceptance
 
-The independent arithmetic proof treats small-order exceptional denominators using signed divisor pairs and obtains a strict large-order cutoff and integral factorization. The verifier `research/computations/global_ci_small_movement_divisor_audit.py` reproduces the counts.
+The [fixed-movement proof](../arguments/normal-geometry/normal_flatness_and_filtered_ci.md#7-finiteness-for-each-fixed-movement-at-most-eight) uses signed divisor pairs and a strict large-order cutoff. The [exact arithmetic certificate](../arguments/normal-geometry/normal_flatness_and_filtered_ci.md#exact-arithmetic-support-and-boundary-checks) gives counts and a cutoff boundary example. R-0014 retains the explicit six movement-two tuples, which this count does not replace.
 
 
 ## Limitations
