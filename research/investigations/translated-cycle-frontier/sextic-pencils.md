@@ -271,3 +271,129 @@ nonisolated special point. Riemann--Hurwitz gives total
 ramification fourteen, but does not say how much falls in
 these clean normal fibers, so it cannot by itself exclude
 either profile.
+
+
+### Ramification at a fixed index-three point also costs extra
+
+The fixed marked \(A_2\) and \(A_5\) types have a common
+local presentation. Write the general carrier and mark as
+\[
+       UV+t^{3d}=0,\qquad (U,V)=(-t^{2d},t^d),
+       \qquad d=1,2 .
+\]
+The actual local function cutting \(3C\) is
+\((V-t^d)^3/V\). On the carrier expand it as
+\(u=U+V^2-3t^dV+3t^{2d}\), and put \(v=V-t^d\).
+It follows that a pair presenting \(9C\) has local
+generators \(F=(t^d+v)u-v^3\) and \(K F+\eta u^3\),
+where \(\eta\) is a unit. The common first-symbol factor
+is \(t^d\); the reduced pencil map is locally the ratio
+\(K|_C\). The special member through that value, up to
+a unit, therefore has equation
+\[
+       H=u^3+A(t,u,v)\big((t^d+v)u-v^3\big),
+       \qquad \operatorname{ord}_t A(t,0,0)=e .
+\]
+Here \(e\) is the local degree of the reduced pencil map,
+including \(e=1\) if unramified. The unit quotient used
+to obtain \(A\) does not change \(e\).
+
+Assume the special germ is isolated. Perturb \(A\) by
+small linear combinations of \(u,v\); this leaves \(e\)
+unchanged. We can bound the old negative index below by
+that of such a perturbed isolated germ, by the same
+local smoothing argument as for clean collisions.
+In the following calculations write \(A_1=\alpha t+\beta u+\gamma v\)
+with \(\gamma\ne0\); \(\alpha\ne0\) exactly when \(e=1\).
+Use the
+[reduced cubic Milnor formula](milnor-budgets-and-marked-cuts.md#the-negative-index-after-one-blowup-of-a-reduced-cubic-cone).
+
+**Fixed \(A_2\) (\(d=1\)).** The tangent cone is the
+line \(u=0\) and the smooth conic \(u^2+tA_1=0\)
+in two transverse crossings. At \(t=0,u=0\), the
+blown-up surface is smooth because the degree-four
+term \(-A_1v^3\) is nonzero there.
+At the other crossing use \(t=s,u=sU,v=sV\)
+and put \(B=A(s,sU,sV)/s\); \(V\) can be solved
+as a function of \(s,U,B\) because \(\gamma\ne0\).
+The residual equation is
+\[
+                      U^3+B((1+V)U-sV^3).
+\]
+Under the small perturbation, \(1+V(0,0,0)\ne0\).
+The coordinate \(W=(1+V)U-sV^3\) may replace \(U\).
+Along \(B=W=0\), one has
+\(\operatorname{ord}_s V=e-1\) and
+\(\operatorname{ord}_s U=3e-2\). Indeed \(B=0\)
+determines \(V(s,0,0)\) with order \(e-1\)
+in the original \(U,B\) chart, and the correction
+\(U=sV^3/(1+V)\) cannot change this leading term.
+For an equation \(BW+U(s,B,W)^3\) with nondegenerate
+quadratic part \(BW\), if \(U(s,0,0)\) has order \(r>0\),
+the one-variable critical value has order \(3r\):
+the critical \(B,W\) have orders at least \(2r\), so
+their product and the change in the cube have orders
+at least \(4r\). This also proves isolation.
+Thus the residual is \(A_{9e-7}\).
+The baseline is eight, giving
+\(\mu_-(H)\ge9e+1\) compared with the general
+contribution \(2+8e\). This is an extra \(e-1\), and
+an unramified collision can realize equality locally.
+
+**Fixed \(A_5\) (\(d=2\)).** For \(e=1\), the tangent
+cone is again a line and transverse conic, now
+\(u(u^2+vA_1)=0\). At the crossing \(v=u=0\)
+the residual equation in the \(t=s\) chart is
+\(U^3+B[(s+V)U-sV^3]\) with \(B\) a unit. Its quadratic
+part splits \(U,V+s\), and the critical value has order
+four (the leading term is \(-sB(-s)^3\)).
+The other crossing has \(B=0,V\ne0\), and replacing \(U\)
+by \((s+V)U-sV^3\) gives residual \(A_2\) by the critical
+value computation above, with \(r=1\).
+Thus the perturbed index is \(8+3+2=13\), equal
+to the general contribution \(5+8\).
+
+For \(e\ge2\) choose the linear perturbation so that
+\(u(u^2+\beta uv+\gamma v^2)\) is three distinct
+concurrent lines. The first blowup has baseline ten.
+At their one crossing its equation in the same chart
+is \(U^3+B[(s+V)U-sV^3]\), now with \(V(0,0,0)=0\).
+Make a second point blowup; in the \(s\)-chart write
+\(U=sU_2,\ B=sB_2,\ V=sV_2\), where \(V_2\) is
+holomorphic since \(V\) was solved in terms of \(s,U,B\).
+The equation becomes
+\[
+              U_2^3+B_2[(1+V_2)U_2-s^2V_2^3].
+\]
+At \(s=0\), \(V_2=c+\beta' U_2+\gamma' B_2\)
+with \(\gamma'\ne0,\ c\ne-1\) after perturbation.
+The second tangent cone is therefore a line and
+transverse conic, with both crossings in this chart.
+At \(U_2=0,\ V_2=-1\), \(B_2\ne0\), the Hessian has
+rank three: a split pair from \(U_2(1+V_2)\) and a
+nonzero \(s^2\) term. At \(U_2=B_2=0\), replace
+\(U_2\) by \((1+V_2)U_2-s^2V_2^3\). On the locus
+where that coordinate and \(B_2\) vanish,
+\(V_2\) has order \(e-2\) and \(U_2\) has order
+\(3e-4\), using \(c\ne-1\) (and \(c\ne0\) when
+\(e=2\)). The same critical value calculation gives
+\(A_{9e-13}\). The second blowup therefore contributes
+\(8+1+(9e-13)\) directions, and the first adds ten.
+In all, \(\mu_-(H)\ge9e+6\), an extra \(e+1\) over
+the general contribution \(5+8e\).
+
+These bounds compare isolated germs; they do not
+exclude a nonnormal special sextic member. But they
+yield one projective consequence for the degree-ten
+**rank-85 Du Val profile**. Ramification at a clean
+point, a fixed \(A_2\), or the fixed \(A_5\) cannot lie
+over a normal pencil member, since there is no spare
+negative direction. Only the single marked fixed
+\(A_8\) of type \(k=2\) is untested. It can absorb
+at most seven ramification units of a degree-eight
+map, whereas the total is fourteen. Therefore
+**the rank-85 profile requires at least one nonnormal
+pencil member**. This is a necessary condition, not
+an exclusion of rank 85. Proving or disproving this
+nonnormal escape is separate from refining the
+negative-direction count on normal fibers.
