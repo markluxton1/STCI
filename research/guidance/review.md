@@ -7,7 +7,7 @@
 Check literal statements, quantifiers, hypotheses, characteristic, joint
 premises, proofs and scope. A formal thickening, projected model, generic
 length or Chow cycle alone does not realize a proper pair with sole support.
-A report, computation or review label is not a proof.
+An agent report, bare computation or review label is not proof by itself.
 
 **Before accepting a consequential new or changed proof route**, require a
 fresh-context independent verifier to reconstruct the controlling question,
