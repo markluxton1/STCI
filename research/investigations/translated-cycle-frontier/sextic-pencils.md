@@ -309,10 +309,10 @@ Use the
 [reduced cubic Milnor formula](milnor-budgets-and-marked-cuts.md#the-negative-index-after-one-blowup-of-a-reduced-cubic-cone).
 
 **Fixed \(A_2\) (\(d=1\)).** The tangent cone is the
-line \(u=0\) and the smooth conic \(u^2+tA_1=0\)
-in two transverse crossings. At \(t=0,u=0\), the
-blown-up surface is smooth because the degree-four
-term \(-A_1v^3\) is nonzero there.
+line \(u=0\) and the smooth conic \(u^2+(t+v)A_1=0\)
+in two transverse crossings (choose \(\gamma\ne\alpha\)).
+At \(t+v=0,u=0\), the blown-up surface is smooth
+because the degree-four term \(-A_1v^3\) is nonzero there.
 At the other crossing use \(t=s,u=sU,v=sV\)
 and put \(B=A(s,sU,sV)/s\); \(V\) can be solved
 as a function of \(s,U,B\) because \(\gamma\ne0\).
