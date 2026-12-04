@@ -86,7 +86,7 @@ that adds more coordination than mathematical value.
 
 When selecting an approach, start at the [central problem and research selection](MAP.md#central-problem-and-research-selection) or
 `python3 scripts/research.py frameworks`. Read the relevant Framework's
-orientation section (for Chow realization, [current research direction](frameworks/chow-realization/index.md#current-research-direction)), then retrieve only
+orientation section (for Chow realization, [current question and coordinate hierarchy](frameworks/chow-realization/index.md#current-question-and-coordinate-hierarchy)), then retrieve only
 coherent topic sections or companion documents pertinent to the question.
 Use compact routes and exact topic headings in preference to loading a whole
 map or index. Existing broad section addresses remain available for synthesis.
