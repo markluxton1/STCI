@@ -12,8 +12,17 @@ scope:
 statement: "For q with nonzero generic first class, length tors(B/qB)=(m-1)ord(q_1)+ord(D_(m-1)); globally the proper residual zero-cycle satisfies [rho cap sigma]=(m-1)T+D_(m-1), and the first-normal divisor satisfies A<=D_(m-1) coefficientwise."
 dependencies: []
 evidence:
-  - "research/arguments/residuals/quasiprimitive_residual_cycles.md"
+  - "research/arguments/residuals/quasiprimitive_residual_cycles.md#saturated-flag-determinant-and-residual-cycle-proof"
 independent_audits: []
+
+proofs:
+  - name: saturated flag multiplication determinant and residual cycle
+    at: "research/arguments/residuals/quasiprimitive_residual_cycles.md#saturated-flag-determinant-and-residual-cycle-proof"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/residuals/quasiprimitive_residual_cycles.md#a-uniform-first-normal-bound"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -36,7 +45,7 @@ For q with nonzero generic first class, length tors(B/qB)=(m-1)ord(q_1)+ord(D_(m
 
 ## Proof, verification, and acceptance
 
-The independent determinant audit chooses a saturated DVR-adapted basis, computes a triangular nonzero minor for multiplication by q and telescopes valuations. Cancellation on Q and finite flatness identify the torsion quotient with the proper residual intersection, yielding the pointwise cycle formula. A conormal quotient argument bounds A. The local determinant and bound generalize beyond quartic carriers; the explicit classes, bidegrees, and historical numerical consequences on the unique quadric do not.
+The [determinant and residual-cycle proof](../arguments/residuals/quasiprimitive_residual_cycles.md#saturated-flag-determinant-and-residual-cycle-proof) chooses a saturated DVR-adapted basis, computes a triangular nonzero minor for multiplication by q and telescopes valuations. Cancellation on Q and finite flatness identify the torsion quotient with the proper residual intersection. The conormal quotient bounds A, with an explicit example showing why equality need not hold. The local determinant and bound generalize beyond quartic carriers; the explicit classes, bidegrees, and historical numerical consequences on the unique quadric do not.
 
 
 ## Limitations
