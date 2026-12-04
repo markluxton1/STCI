@@ -1083,3 +1083,86 @@ an original \(A_2\) or \(A_5\) fixed point these
 normalizations both require \(3\mid e\).
 A higher-sectional-genus special member is not
 restricted by this argument.
+
+
+## Sectional genus three: rationality and the possible adjoint maps
+
+A nonnormal sextic member of normalized sectional genus
+three still has a rational minimal resolution. Indeed
+\(K_Y\cdot L=-2\), so the Kodaira dimension is negative,
+and the normalization adjunction identity gives
+\[
+       \Delta-K_{\rm rel}\cdot C'=\tfrac{10}{3},
+       \qquad (C')^2\in\{0,1,2\}.
+\]
+If \(q(Y)>0\), the negative Kodaira dimension would make
+\(Y\) ruled over a positive-genus curve. Its ruling contracts
+the rational \(C'\), forcing \((C')^2=0\).
+A contracted irreducible curve of square zero on this
+fibration is the entire support of its fiber: it meets
+the fiber with number zero, so cannot meet any other
+component, and fibers are connected. Therefore every
+exceptional component meeting \(C'\) is horizontal for
+this ruling. Such an exceptional curve has arithmetic
+genus at least one. Writing its square as \(-n_i\),
+one has \(K_Y\cdot E_i\ge n_i\).
+The diagonal entry of the inverse positive exceptional
+matrix at that component is at least \(1/n_i\),
+so any such intersection contributes at least one to
+\(-K_{\rm rel}\cdot C'\). There must be an intersection
+with the exceptional set since \(C^2=8/3\) is fractional.
+But \((C')^2=0\) gives \(\Delta=8/3\) and requires
+\(-K_{\rm rel}\cdot C'=2/3\). This contradiction
+rules out irregularity, hence \(Y\) is rational.
+
+The complete adjoint system \(|K_Y+L|\) now has three
+sections and restricts to the canonical system on a
+smooth genus-three hyperplane section. Write its moving
+and fixed parts as \(P+Z\); then \(L\cdot P=4\),
+\(L\cdot Z=0\), and \(Z\) is exceptional.
+Hodge index gives \(0\le P^2\le 16/6\).
+The following are the remaining geometric possibilities.
+
+- If the adjoint map is composed with a pencil, its
+  connected base is rational and the moving class is
+  twice the fiber class. This pencil cannot have a
+  base point on \(Y\): that would give multiplicity
+  at least two for \(P\) and \(P^2\ge4\).
+  The fiber has \(L\)-degree two, so embeds as a
+  rational conic as before. Intersecting with the
+  fiber gives \(Z\cdot\text{fiber}=0\), and then
+  negativity gives \(Z=0\). Consequently
+  \(K_Y^2=-2\) and \(C'\) is a section of the conic
+  pencil with square zero (its fiber intersection
+  is \((2-(C')^2)/2\)).
+- If the map is generically finite, it is basepoint
+  free. The only possibility with a base point would
+  be \(P^2=2\) with one simple blowup leaving square
+  one and a birational map to the adjoint plane.
+  On that blowup the canonical intersection with
+  the moving line class would have to be \(-3\).
+  Instead it is \(K_Y\cdot P+1=-1+P\cdot Z\),
+  a contradiction. Thus \(P^2\) is the degree of
+  the adjoint map.
+- For degree one, its general adjoint line is
+  rational and \(K_Y\cdot P=-3\). This gives
+  \(P\cdot Z=0\) and then \(Z=0\) as above.
+  Hence \(K_Y^2=-1\). In the plane marking supplied
+  by this map, \(L=4P-\sum_{i=1}^{10}e_i\):
+  the hyperplane sections are quartics through ten
+  blowup points counted successively. The mark
+  maps to a line with square one on \(Y\), or to
+  a conic with square zero, since it has
+  \(P\)-degree \(2-(C')^2=1\) or \(2\).
+- For degree two, the Stein factor is a normal double
+  plane (finite flat by normality of the surface and
+  smoothness of the base). The general adjoint
+  curve has genus \(1+P\cdot Z/2\).
+  This is an adjoint double plane, not the local
+  double-plane model used for the degree-nine
+  Milnor calculation.
+
+These reductions do not give the normalized Cartier
+index in genus three. They separate a conic lane, an
+adjoint plane lane, and a double-plane lane in which
+the actual conductor and ramification must be tested.
