@@ -4,55 +4,37 @@
 
 ## Progressive mathematical retrieval
 
-When selecting an approach, start at the [central problem and research selection](../MAP.md#central-problem-and-research-selection) or
-`python3 scripts/research.py frameworks`. Read the relevant Framework's
-orientation section (for Chow realization, [current question and coordinate hierarchy](../frameworks/chow-realization/index.md#current-question-and-coordinate-hierarchy)), then retrieve only
-coherent topic sections or companion documents pertinent to the question.
-Use compact routes and exact topic headings in preference to loading a whole
-map or index. Existing broad section addresses remain available for synthesis.
-Follow exact Results, Arguments, literature, computations, and proof
-dependencies as needed, including connections to other Frameworks. Use
-`show ID`, `route LANE --compact`, and `section ADDRESS` (with line ranges
-when helpful) instead of loading an entire Framework by default.
+Start at the [central problem](../MAP.md#central-problem-and-research-selection)
+or `python3 scripts/research.py frameworks`. Read the relevant Framework
+orientation (e.g. [Chow coordinate hierarchy](../frameworks/chow-realization/index.md#current-question-and-coordinate-hierarchy)).
+Use `show ID`, `route LANE --compact` and `section ADDRESS` with line ranges
+as needed; follow exact proofs, literature and cross-framework dependencies.
+Retrieve coherent sections, not whole maps or indexes by default. Never
+omit essential hypotheses or support to save context.
 
-Minimize irrelevant context, never essential hypotheses or proof support.
-Framework indexes should explain the approach and its mathematical interfaces;
-topic documents should be independently retrievable where practical.
-The research index provides stable entry routes, not a running list of new
-results. The framework map owns cross-framework relationships, not duplicate
-within-framework inventories. Keep detailed statements, scope and topical links
-in the appropriate mathematical owner; use generated catalog records for exact
-locators. Update the index or map when a route or substantive relationship
-changes, not merely because a result was added. Existing current-state and
-claim-propagation requirements still apply. Create
-relationship documents only when substantive synthesis needs them. Existing
-links, catalog records, and retrieval commands suffice unless a concrete
-limitation requires additional infrastructure.
+Framework indexes own orientation and interfaces; the research index owns
+stable routes; the map owns cross-framework relations. Detailed mathematics
+belongs with its owners; generated records locate it. Update navigation when
+routes or relationships change, not simply when adding results. Existing links
+and retrieval suffice unless a concrete limitation warrants new infrastructure.
+Create relationship documents only for substantive synthesis.
 
 ## Exact proof support and retention
 
-Keep the smallest adequate exact support for a proof, including a reusable
-script, necessary data, or a commit-pinned archived source. Explain the
-mathematical domain, invariant assertion, coverage, and replay command at
-the point of use. Record whether the supporting output was inspected or
-replayed. A successful rank check does not identify its source space or
-prove that it covers the relevant cases.
+Keep the smallest adequate reproducible support (script, necessary data or
+commit-pinned source). At point of use state mathematical domain, assertion,
+coverage, replay command and whether output was inspected or replayed.
+A rank check alone establishes neither source space nor coverage.
 
-Retire duplicate accounts, output dumps, and execution records only after
-checking for unique hypotheses, proof steps, correction or evidence and
-their consumers. Replace essential certificates only with reviewed support
-covering the same claim. Cite removed evidence by full Git commit and path.
-Preserve useful counterexamples and genuinely different arguments.
+Retire duplicate accounts, dumps and logs only after checking unique
+hypotheses, steps, corrections, evidence and consumers. Replace certificates
+only with reviewed support of the same claim; cite removed evidence by full
+commit and path. Preserve distinct arguments and counterexamples.
 
-Retain review-derived mathematics for its content: a distinct proof, corrected
-hypothesis, counterexample, coverage argument, or necessary computational
-evidence. Place it with the mathematical owner and describe the mathematics,
-not the reviewing agent. Do not duplicate evidence locations as independent
-verification references or add procedural attestations, review chronology, or
-PASS notices to the mathematical exposition when they add no mathematical
-information. Git history and PR review retain those administrative details.
-Keep required structured proof-review metadata and material qualifications of
-scope and evidence; a review label alone does not establish a proof.
+Integrate review-derived mathematics with its owner, not the reviewing
+agent's chronology. Remove verification-only references, attestations and
+PASS notices without mathematical content; Git/PR history retains procedure.
+Keep required structured proof-review metadata, material limits and evidence.
 
 ## Files and fields
 
