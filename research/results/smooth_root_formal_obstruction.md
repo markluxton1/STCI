@@ -14,6 +14,14 @@ dependencies: []
 evidence:
   - "research/arguments/spectral/finite_root_families_and_smooth_obstructions.md"
 independent_audits: []
+proofs:
+  - name: positive-normal algebraization and incompatible degree bounds
+    at: "research/arguments/spectral/finite_root_families_and_smooth_obstructions.md#positive-normal-algebraization-excludes-every-smooth-movement-two-formal-root"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/spectral/finite_root_families_and_smooth_obstructions.md#characteristic-only-addendum-for-the-smooth-root-theorem"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -31,7 +39,7 @@ Let C be a smooth rational degree-e curve in projective three-space over an alge
 
 For every r>=2 and every smooth divisor Z in the linear system O_E(2,r), **Z cannot extend to compatible embedded effective Cartier divisors on all infinitesimal neighborhoods of E in B**. Smoothness refers to the actual divisor, not just its reduced support. The smooth (2,r) divisor is connected and integral and maps finitely to C.
 
-The original characteristic-zero proof was independently audited. The subsequent characteristic-scope addendum extends this **formal geometric theorem** to arbitrary algebraically closed characteristic under the same explicit normal-bundle hypothesis. It does not assume that the fixed monomial C0 has that splitting in every characteristic.
+The characteristic-scope addendum extends this **formal geometric theorem** to arbitrary algebraically closed characteristic under the same explicit normal-bundle hypothesis. It does not assume that the fixed monomial C0 has that splitting in every characteristic.
 
 ## Proof outline
 
@@ -48,12 +56,12 @@ The contradiction in the (2,r) case proves the theorem.
 
 For the fixed characteristic-zero C0, this excludes an **infinite compatible formal lift** of every smooth movement-two root, uniformly over first normal orders r>=2. The finite-tower argument implies that, for each fixed r, some finite stage already has no such smooth lifts; it does **not** provide an explicit stage.
 
-This does **not** by itself exclude an actual STCI with that initial root. To transfer it to actual intersections requires the independently audited actual-CI blowup bridge, including its saturated first relation, joint generation of leading sections, full generic initial regular sequence, a gap of at least two, and a smooth full root. See [bridge proof](../arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#2026-10-15-generalization-inseparable-root-blowup-bridge) and [independent bridge audit](../arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#2026-10-15-generalization-inseparable-root-blowup-bridge-independent-audit).
+This does **not** by itself exclude an actual STCI with that initial root. To transfer it to actual intersections requires the actual-CI blowup bridge, including its saturated first relation, joint generation of leading sections, full generic initial regular sequence, a gap of at least two, and a smooth full root. See [bridge proof](../arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#2026-10-15-generalization-inseparable-root-blowup-bridge) and [independent bridge audit](../arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#2026-10-15-generalization-inseparable-root-blowup-bridge-independent-audit).
 
 ## Evidence
 
 - [Formal-root theorem and general numerical criterion](../arguments/spectral/finite_root_families_and_smooth_obstructions.md#2026-10-15-generalization-smooth-root-formal-nonexistence)
-- [Independent formal-root audit](../arguments/spectral/finite_root_families_and_smooth_obstructions.md#2026-10-15-generalization-smooth-root-formal-nonexistence-independent-audit)
+- [Characteristic-zero branch and algebraization reconstruction](../arguments/spectral/finite_root_families_and_smooth_obstructions.md#2026-10-15-generalization-smooth-root-formal-nonexistence-independent-audit)
 - [Characteristic-scope addendum](../arguments/spectral/finite_root_families_and_smooth_obstructions.md#2026-10-15-generalization-smooth-root-characteristic-scope-addendum)
 
 
