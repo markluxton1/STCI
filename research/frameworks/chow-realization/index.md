@@ -15,6 +15,8 @@ relations:
 
 ## Current research direction
 
+### Current question and coordinate hierarchy
+
 The current inquiry asks which weighted arrangements two homogeneous
 equations realize. The [post-UM1 reassessment](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
 compares recovery of a cycle with restrictions on its realization.
@@ -43,6 +45,8 @@ cycle \(3[C_+]+2[C_-]\) at spectral marks \(+1,-1\), so \(M_1=1\) and
 \(h_1\ne0\). The fixed-quartic single-support assertion remains open.
 Keep the homogeneous factors and all six Plücker coordinates in the
 [homogeneous invariant ring and classical quartic](../../arguments/torus/chow_section_spectral_geometry.md#homogeneous-intrinsic-invariants-and-the-classical-chow-factor).
+
+### Carrier and boundary comparisons
 
 The fixed quartic is rational. Genus one enters through the divisor \(D\)
 of weighted spectral marks on the marked cusp \(E\). Its class
