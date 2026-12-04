@@ -13,8 +13,7 @@ dependencies:
 evidence:
   - "research/arguments/curve/quartic_dual_schemes.md"
   - "research/results/quartic_dual_singular_scheme.support/verify.m2"
-independent_audits:
-  - "research/arguments/curve/quartic_dual_schemes.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
