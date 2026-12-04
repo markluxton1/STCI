@@ -1039,3 +1039,41 @@ respectively. Neither is integral. Thus the nonreduced
 cubic escape, if present, needs a **nonnormal point blowup**.
 This argument does not apply to a nonnormal blowup or
 to a nonreduced quadric cone.
+
+
+### Weighted gradient cost rules out the nonnormal blowup as well
+
+If the degree-three tangent cone is nonreduced and the blowup
+is nonnormal, \(F_4\) vanishes identically on the repeated line.
+Indeed the original isolated singularity has an isomorphic
+blowup off its exceptional divisor, and on that divisor the
+only possible generic singular direction is along the repeated
+line; the blowup is a hypersurface, hence \(S_2\).
+
+Use coordinates \(u,v,w\) with repeated line \(u=0\) in the
+exceptional plane, so \(u\) divides \(F_4\). For any choice of
+positive integer weights \(w_i\), if \(\operatorname{wt}(F)\ge d\),
+the isolated gradient algebra satisfies
+\[
+                 \mu\ \ge\ \frac{\prod_i(d-w_i)}{\prod_i w_i}
+\]
+when \(d>w_i\). To see this directly, make the finite flat
+substitution \(x_i=X_i^{w_i}\) **in the three already-formed
+partial derivatives**, so each acquires ordinary order at
+least \(d-w_i\). The length of their quotient is multiplied
+by \(\prod_i w_i\). The ordinary local intersection multiplicity
+inequality gives the claimed bound.
+
+For a triple line \(F_3=u^3\), use weights \((3,2,2)\) and
+\(d=9\). For a double line and another line \(F_3=u^2v\),
+use weights \((2,1,1)\) and \(d=5\). In the first case
+\(\mu\ge 49/2\), in the second \(\mu\ge24\).
+The strict signature estimate already gives \(\mu\le24\)
+at a fixed point in the degree-nine row with \(\mu_-\le13\).
+Even \(\mu=24\) is impossible: \(\mu-\mu_-=2p_g\)
+would make \(\mu_-\) even and hence at most twelve,
+contradicting \(\mu<2\mu_- -e\).
+Together with the normal-blowup argument this **eliminates
+all nonreduced cubic tangent cones at the fixed points in
+the degree-nine row**. Reduced non-nodal reducible cubics
+and the remaining double planes are outside this argument.
