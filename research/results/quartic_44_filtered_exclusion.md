@@ -32,10 +32,18 @@ proofs:
     at: "research/arguments/normal-geometry/quartic_pair_obstruction.md#common-reduction-and-direct-surface-proof"
     using: 
       - STCI-R-0020
+      - STCI-R-0097
     review:
       state: accepted
       basis: inherited
       at: "research/arguments/normal-geometry/quartic_pair_obstruction.md#4-direct-blowups-and-the-global-contradiction"
+  - name: intrinsic contact-extension classification and quadric restriction
+    at: "research/arguments/normal-geometry/intrinsic_fourth_extension.md#intrinsic-proof-assembly"
+    using: [STCI-R-0020, STCI-R-0097, STCI-R-0098, STCI-R-0099]
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/normal-geometry/intrinsic_fourth_extension.md#5-the-embedded-neighborhood-proof-and-its-scope"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -94,4 +102,4 @@ does not change the exclusion's scope.
 
 ## Consequences and limitations
 
-The exclusion itself is subsumed by R-0001; the alternate bounded proofs remain useful because their **mechanisms** (actual-source lifting, intrinsic extensions, and global exceptional-rank budgets) extend beyond this corollary in ways the complete quartic-carrier theorem alone does not describe. They do not resolve unrestricted characteristic-zero STCI. The [fourth-extension proof](../arguments/normal-geometry/intrinsic_fourth_extension.md) now supplies an embedded-neighborhood argument. It classifies the two allowed saturated quadruple types through their contact-extension classes, leaving only 4C on Q; elementary quadric restriction then rules out a proper quartic pair. This alternative uses exact transition calculations but no source-pencil orbit list or global surface bound. The stronger intermediate classification has no separate result ID.
+The exclusion itself is subsumed by R-0001. Its independent mathematical inputs now have reusable homes: [rank-four local algebra R-0097](curvilinear_quadruple_local_form.md), [triple contact module R-0098](quasiprimitive_triple_contact_module.md), and [equal-defect fourth-extension criterion R-0099](embedded_fourth_extension_criterion.md).  the alternate bounded proofs remain useful because their **mechanisms** (actual-source lifting, intrinsic extensions, and global exceptional-rank budgets) extend beyond this corollary in ways the complete quartic-carrier theorem alone does not describe. They do not resolve unrestricted characteristic-zero STCI. The [fourth-extension proof](../arguments/normal-geometry/intrinsic_fourth_extension.md) now supplies an embedded-neighborhood argument. It classifies the two allowed saturated quadruple types through their contact-extension classes, leaving only 4C on Q; elementary quadric restriction then rules out a proper quartic pair. This alternative uses exact transition calculations but no source-pencil orbit list or global surface bound. The stronger intermediate classification has no separate result ID.
