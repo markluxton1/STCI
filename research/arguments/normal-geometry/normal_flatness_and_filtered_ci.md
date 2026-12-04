@@ -47,33 +47,12 @@ locate the corresponding proof steps.
 
 ### 8. Optional comparison with ordinary torsion before applying the theorem
 
-Without assuming the exact-order condition, let `P_i` be the saturation
-of `J^i` and write
-
-    L_i=J^i/J^(i+1),       T_i=torsion(L_i),
-    D_i=P_i/J^i,           C_i=P_i/(J^i+P_(i+1)),
-    B_i=P_i/P_(i+1).
-
-The kernel of the canonical map `L_i->B_i` is exactly `T_i`; its image is
-`F_i=L_i/T_i`. There are canonical exact sequences
-
-    0 -> F_i -> B_i -> C_i -> 0,
-    0 -> T_i -> D_(i+1) -> D_i -> C_i -> 0.                (12)
-
-The second sequence follows by mapping `P_(i+1)/J^(i+1)` to `P_i/J^i`;
-its kernel is `(P_(i+1) intersect J^i)/J^(i+1)`, exactly the torsion of
-`L_i`. Pointwise lengths therefore satisfy
-
-    length(T_i)=length(D_(i+1))-length(D_i)+length(C_i).
-
-Since `D_0=D_(d+1)=0`, this telescopes to
-
-    sum_i length(T_i)=sum_i length(C_i).                  (13)
-
-These identities compare the two filtrations without equating them in
-advance. The theorem above proves that ALL of these finite-support
-defects vanish under its exact hypotheses.
-
+The [ordinary/saturated filtration lemma R-0095](../../results/ordinary_saturated_filtration_comparison.md)
+gives the exact comparison of ordinary torsion T_i, saturation defects
+D_i and saturated-layer generation cokernels C_i. In its notation,
+the pointwise formula is length(T_i)=length(D_(i+1))-length(D_i)+length(C_i);
+summing telescopes. This comparison does not require the exact-order
+hypothesis of R-0093.
 
 ## Actual homogeneous generators and arithmetic
 
@@ -159,13 +138,10 @@ nor intersections with residual curve components are covered.
 
   The second relation is a **quotient relation**. No global second
   polynomial line is assumed.
-- The general generator-filtration lemma is proved independently in
-  [the generator-filtration audit](https://github.com/markluxton1/STCI/blob/ffe78df0f9d4378255d1a2cdcf64b2e8a80a4655/research/supplements/RELATION_LIFTING_AND_GAP_COSTS.md#source-2026-10-13-generalization-thick-generator-filtration-auditmd),
-  sections 1--4. It is a reviewed supporting source, not a separate
-  result record. Its general statement applies to a full
-  locally CI initial ideal; the application below is enabled by R0010.
-  The minimal argument needed here is recorded in section 3, so that
-  this additional interface can be independently assessed.
+- [R-0096](../../results/strict_initial_ci_generator_filtration.md) supplies
+  the strict actual-generator filtration for the full locally regular initial
+  pair. Its two relation pieces identify the kernel and quotient of (2).
+  The application here uses R-0010 for the required normal flatness.
 - The no-quadric-factor assertion is characteristic free and does not require the quartic-carrier exclusion. If q divides F, then V(q,G) must have support C. If q also divides G the pair is improper. Otherwise G|Q is a nonzero divisor of class (b,b) supported only on C of class (1,3), so (b,b)=n(1,3) for some n>0, impossible. This applies even to reducible/nonreduced F or G. It yields a,b>=3r after the actual-order conclusion. The characteristic-zero R-0001 is compatible with this elementary argument but is not its necessary premise.
 
 Independent
@@ -183,13 +159,11 @@ regular sequence of degrees r,s, put
 M=Q/IQ,\qquad
 \mathcal F^jM=\operatorname{image}(Q\cap I^j\longrightarrow Q/IQ).
 \]
-The generator-filtration lemma gives
-
-\[
-\operatorname{gr}_{\mathcal F}M=K/(S_+K),
-\quad S=\operatorname{Sym}(N_C^*).
-\]
-Its two graded pieces are R in degree r and T in degree s. Consequently
+Apply [R-0096](../../results/strict_initial_ci_generator_filtration.md).
+The full regular initial ideal K gives the canonical identification
+\(\operatorname{gr}_{\mathcal F}M=K/(S_+K)\), where
+\(S=\operatorname{Sym}(N_C^*)\). Its two graded pieces are R in degree r
+and T in degree s. Consequently
 
 \[
 0\longrightarrow T\longrightarrow
@@ -199,18 +173,9 @@ Its two graded pieces are R in degree r and T in degree s. Consequently
 \]
 
 Here \(M=\mathcal O_C(-a)\oplus\mathcal O_C(-b)\) comes from the
-**actual** homogeneous CI ideal. To recall why cancellation does not
-invalidate this identification, local lifts f,g of the regular initial
-sequence generate Q by finite initial-term elimination followed by Krull
-intersection. Any cancellation of leading terms is a Koszul syzygy of
-the two regular initial forms. Removing it gives
-
-\[
-Q\cap I^j=I^{\max(j-r,0)}f+I^{\max(j-s,0)}g,
-\qquad \operatorname{in}_I(IQ)=S_+K.
-\]
-This proves the stated filtered quotient without assuming a global
-change of homogeneous generators or a formal retraction.
+actual homogeneous CI ideal. The strictness lemma justifies this
+identification without assuming a global change of homogeneous
+generators or formal retraction.
 
 The generic length of Y along C is rs. Degree of the complete
 intersection gives
