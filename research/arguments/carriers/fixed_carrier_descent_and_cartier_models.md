@@ -486,7 +486,7 @@ fields, and it does not prove the universal STCI statement.
 
 ## Cartier singleton models: the complete proof
 
-## 1. Exact theorem
+### 1. Exact theorem
 
 Work over an algebraically closed field of characteristic zero. Let
 `C subset P3` be a smooth rational curve of degree `d`, and let
@@ -509,7 +509,7 @@ The conclusion is about the normalization and its polarization. It
 does not assert that every four-coordinate projection of these models
 has a mate. Full support and entire conductor descent remain required.
 
-## 2. Why Cartierness gives enough smoothness
+### 2. Why Cartierness gives enough smoothness
 
 At a point `P in c`, take a local defining nonzerodivisor `f` in the
 normal surface ring `R=O_S,P`. The quotient `R/(f)=O_c,P` is regular
@@ -542,7 +542,7 @@ Normality gives `sigma*O_M=O_S`. The Leray edge map injects
 singularity hypothesis was assumed here; the eventual minimal-degree
 classification will impose the actual singularity type.
 
-## 3. The complete linear system and cone polarization
+### 3. The complete linear system and cone polarization
 
 The sequence
 
@@ -578,7 +578,7 @@ For `n=1` the cone is simply `P2` and belongs to the plane entry.
 No additional singular minimal-degree surface is missing in dimension
 two. The theorem is now proved with every displayed hypothesis retained.
 
-## 4. Fixed C0 and a new non-Cartier boundary
+### 4. Fixed C0 and a new non-Cartier boundary
 
 For the literal degree-four `C0`, the accepted all-quartic theorem
 removes the `a=4` entries. Every remaining carrier under the theorem's
