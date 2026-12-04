@@ -97,7 +97,14 @@ when helpful) instead of loading an entire Framework by default.
 
 Minimize irrelevant context, never essential hypotheses or proof support.
 Framework indexes should explain the approach and its mathematical interfaces;
-topic documents should be independently retrievable where practical. Create
+topic documents should be independently retrievable where practical.
+The research index provides stable entry routes, not a running list of new
+results. The framework map owns cross-framework relationships, not duplicate
+within-framework inventories. Keep detailed statements, scope and topical links
+in the appropriate mathematical owner; use generated catalog records for exact
+locators. Update the index or map when a route or substantive relationship
+changes, not merely because a result was added. Existing current-state and
+claim-propagation requirements still apply. Create
 relationship documents only when substantive synthesis needs them. Existing
 links, catalog records, and retrieval commands suffice unless a concrete
 limitation requires additional infrastructure.
