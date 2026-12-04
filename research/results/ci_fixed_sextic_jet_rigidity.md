@@ -12,8 +12,7 @@ dependencies: []
 evidence:
   - "research/results/ci_fixed_sextic_jet_rigidity.md"
   - "research/results/ci_fixed_sextic_jet_rigidity.support/verify.py"
-independent_audits:
-  - "research/results/ci_fixed_sextic_jet_rigidity.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
