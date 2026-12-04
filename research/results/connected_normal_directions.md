@@ -7,7 +7,7 @@ statement: "#statement"
 proofs:
   - name: quadric restriction, connectedness and the normal bundle of the surviving section
     at: "#proof"
-    using: [STCI-R-0020]
+    using: [STCI-R-0020, STCI-R-0094]
     review:
       state: accepted
       basis: reconstructed
