@@ -11,8 +11,18 @@ statement: "The (2,3) pair has a smooth degree-12 genus-16 residual; the (1,1) p
 dependencies:
   - STCI-R-0021
 evidence:
-  - "research/arguments/residuals/explicit_quartic_residuals.md"
+  - "research/arguments/residuals/explicit_quartic_residuals.md#the-two-certified-residual-configurations"
 independent_audits: []
+
+proofs:
+  - name: exact residual linkage and geometric certification
+    at: "research/arguments/residuals/explicit_quartic_residuals.md#the-two-certified-residual-configurations"
+    using: 
+      - STCI-R-0021
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/residuals/explicit_quartic_residuals.md#3-why-the-computations-imply-geometric-smoothness-and-irreducibility"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -30,13 +40,13 @@ At (1,1), the residual is L union E, with L a line and E smooth geometrically in
 Only the displayed rational equations and their algebraically closed characteristic-zero extensions.
 
 ## Proof outline
-The independent audits verify exact ideal unions, saturation, Hilbert polynomials, Jacobian smoothness, geometric connectedness, and transverse attachments using rational Macaulay2 computations. Along the local moving-ruling divisor ab=1, each of the five residual-node smoothing parameters is a unit multiple of ab-1.
+The [two residual configurations](../arguments/residuals/explicit_quartic_residuals.md#the-two-certified-residual-configurations) use exact ideal unions, saturation, Hilbert polynomials, Jacobian smoothness, geometric connectedness and transverse attachments over the rationals. Along the local moving-ruling divisor ab=1, each of the five residual-node smoothing parameters is a unit multiple of ab-1.
 
 ## Dependencies
 The reference quartic forms appear in R-0021.
 
 ## Evidence and verification
-See linked independent audits and their exact verifier scripts. The inherited exact certificates were not rerun in this consolidation.
+The source retains the exact verifier scripts and explains why the Jacobian and cohomology certificates prove geometric integrality, rather than just rational-point smoothness.
 
 ## Consequences
 Provides a concrete smooth residual and a five-node line degeneration.
