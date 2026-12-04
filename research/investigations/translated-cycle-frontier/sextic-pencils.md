@@ -717,3 +717,90 @@ limit outside \(C\). In particular a generic pinch there
 would rule out that curve as the source of the cube-root
 gluing. This is a condition on projection centers and the
 actual conductor, not on abstract normalizations.
+
+
+### Plane model and a bounded identity for the del Pezzo projection
+
+There is an explicit plane model for the genus-one sextic
+normalization and its marked curve. Use the standard
+[weak del Pezzo blowup marking](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/163120858B5311F1781BC26A3A4EF524/S001309150900039Xa.pdf/log_canonical_thresholds_on_gorenstein_canonical_del_pezzo_surfaces.pdf#page=4)
+in degree six, with plane class \(l\), total exceptional
+classes \(e_1,e_2,e_3\), and \(H=3l-e_1-e_2-e_3\).
+The square-minus-two roots orthogonal to \(H\) are
+\(e_i-e_j\) and \(\pm(l-e_1-e_2-e_3)\); the latter root
+is orthogonal to all the differences. Thus an \(A_2\)
+block is the chain \(E_1=e_1-e_2,\ E_2=e_2-e_3\) after
+labeling the length-three infinitely near cluster.
+The marked curve meets the second vertex: the alternative
+would require \(2H-2E_1-E_2\) to be divisible by three
+in the plane lattice, which it is not. This gives
+\[
+           3C'=2H-E_1-2E_2,\qquad C'=2l-e_1-e_2 .
+\]
+The extra orthogonal \(A_1\) root, if effective, is
+disjoint from this strict mark.
+
+Choose plane coordinates \([z:x:y]\) so its conic is
+\(D=yz-x^2=0\), with parameterization
+\([s^2:st:t^2]\). The cluster is at \((x,y)=(0,0)\)
+in \(z=1\), with tangent \(y=0\), and third parameter
+\(y/x^2=c\ne1\). This parameter is finite: the point
+infinitely near in the intersection of the two prior
+exceptional curves would make the older exceptional
+curve have square \(-3\), prohibited by nefness of
+the anticanonical class. The condition \(c\ne1\)
+is exactly that the marked conic has no third assigned
+multiplicity. A basis of the anticanonical sections
+as plane cubics is
+\[
+     yz^2-cx^2z,\quad xyz,\quad y^2z,\quad
+     x^3,\quad x^2y,\quad xy^2,\quad y^3 .
+\]
+Indeed their first three cluster conditions are vanishing
+of the constant and the \(x\)-linear term, and the relation
+between the \(x^2\) and \(y\) coefficients exposed by
+substituting \(y=x^2(c+\cdots)\). On the conic, divide
+by \(t^2\) for the first two base multiplicities.
+The images span all binary quartics, and the kernel
+is the two-dimensional space \(\langle xD,yD\rangle\).
+The section \(e\) of \(2H\) cutting \(3C\) is represented
+on the plane by \(D^3\); its strict divisor differs
+by \(E_1+2E_2\) on the resolution as above.
+
+An actual projection to the fixed quartic is therefore
+four cubics \(F_0,F_1,F_2,F_3\): choose an identification
+\(\phi\) of the source conic parameter with the specified
+quartic parameter, lift each of its four degree-four
+sections using the displayed basis, then add arbitrary
+multiples of \(xD,yD\) to each lift. The identification
+\(\phi\) must not silently be set to the identity:
+the marked \(A_2\) point need not land at a torus
+endpoint of the fixed quartic. The four sections
+must still give a basepoint-free birational projection
+on \(X\), generically regular along the mark. For such
+a projection the actual descent of \(e^3\) is exactly
+the bounded identity
+\[
+     G(F_0,F_1,F_2,F_3)=\lambda D^9,
+        \qquad G\text{ homogeneous of degree six},\
+               \lambda\ne0 .
+\]
+This is an identity of plane forms, not a congruence
+on the conic and not an unbounded search over mate
+degrees. It retains every possible off-conic inverse
+point through the identity. Failure of the identity
+would exclude the genus-one special member, not
+special members of higher normalized sectional genus.
+
+An equivalent chart useful for the cube-root obstruction
+is the affine smooth quadric \(D=1\) in the three plane
+coordinates before projectivizing. A successful identity
+would give \(G(F)=\lambda\) there. If two lifted points
+project to the same point in the image, their four
+cubics differ by a scalar \(\xi\) with \(\xi^6=1\).
+In the common downstairs frame the ratio of \(e\)
+is then \(\xi^{\pm2}\); a nontrivial ratio is one of
+the two primitive cube-root values. This gives a
+finite polynomial interpretation of the ordered-pair
+condition, without assuming that the conductor is
+connected or has a single transposition monodromy.
