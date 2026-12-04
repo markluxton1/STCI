@@ -12,8 +12,7 @@ dependencies:
   - STCI-R-0021
 evidence:
   - "research/arguments/arithmetic/arithmetic_four_section_family.md"
-independent_audits:
-  - "research/arguments/arithmetic/arithmetic_four_section_family.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
