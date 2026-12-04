@@ -16,9 +16,7 @@ dependencies:
   - STCI-R-0005
 evidence:
   - "research/arguments/spectral/uniform_root_towers_and_inseparable_bridges.md"
-independent_audits:
-  - "research/arguments/spectral/uniform_root_towers_and_inseparable_bridges.md"
-  - "research/arguments/spectral/uniform_root_towers_and_inseparable_bridges.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -61,4 +59,4 @@ The characteristic-zero predecessor and characteristic-free formal-tower addendu
 
 ## Current proof navigation
 
-The evidence paths above point directly to the retained mathematical proofs. The consolidation incorporates reviewed corrections; the statement and limitations remain unchanged. The [filtration chapter](../frameworks/formal-normal-geometry/from_symbols_to_equations.md) explains how these hypotheses differ from arbitrary STCI equations.
+The [filtration chapter](../frameworks/formal-normal-geometry/from_symbols_to_equations.md) explains how these hypotheses differ from arbitrary STCI equations.
