@@ -560,3 +560,126 @@ equal balanced pair, \(m=10\) and the only such non-Du-Val row
 has \(r=4\); the marked component is a line or a conic.
 Nonreduced cones, singular marked directions and singular
 point blowups require a separate analysis.
+
+
+## Fourth pass: a discriminant norm and the simple elliptic cases
+
+### A local double-plane Cartier test
+
+Over \(\mathbf C\), write a completed normal rank-one-Hessian germ as
+\(x^2=g(t,y)\), with squarefree \(g\), via the splitting lemma.
+The projection of a smooth marked curve is immersive: its tangent
+lies in \(x=0\). Straighten its projected equation to \(y=0\);
+on the curve write \(x=a(t)\). If \(a=0\), the projected branch
+is in the discriminant and \(y\) cuts \(2C\). At a singular point
+\(C\) is not Cartier by embedding dimension, so its index is
+exactly two. Otherwise \(y=0\) has two distinguished, different
+lifts generically. If \(h=P+xQ\) cuts \(mC\), its norm is, after
+rescaling \(h\) by the square root of a base unit,
+\[
+                      P^2-gQ^2=y^m .
+\]
+Consequently, for odd \(m\), **every normalized discriminant
+branch meets the projected marked curve with even order**.
+Reduce along that branch and compare orders in \(P^2=y^m\).
+This is stronger than parity of the total order, which already
+holds because \(g(t,0)=a(t)^2\).
+
+For \(m=2k\), eligible signs on each discriminant branch are
+\(P/y^k=\pm1\). If the signs agree, then the mark already admits
+\(kC\) as Cartier. In fact \(P\pm y^k\) are coprime in the base:
+a common prime would divide \(y\), but \(y\nmid P\) because the
+divisor includes only one lift of \(y=0\). Thus the factorization
+\((P-y^k)(P+y^k)=gQ^2\), with all of squarefree \(g\) in one
+factor, gives \(P\pm y^k=2R^2,2gS^2\), in a suitable order
+(absorbing units and possible signs). Then \(P=R^2+gS^2\) and
+\(Q=\pm2RS\), so \(h\) is a square. The argument applies
+automatically if \(g\) is irreducible. In particular a
+nonramified mark at a rank-one point with irreducible
+discriminant cannot be the source of an even local Cartier index
+on the normal quintic. These statements about indices pass
+from completion to the original local ring by faithful flatness
+on the corresponding rank-one reflexive module.
+
+The branchwise odd-index obstruction extends to a weighted
+arrangement: each discriminant branch must see an even
+\(\sum_i n_i I_i\), where \(I_i\) is the order of the projected
+branch's equation on its normalization and projected coincident
+branches are counted with their pushed-forward weights. This
+formula assumes no projected support component lies in the
+discriminant; the norm has precisely those projected weights.
+For the two equal odd balanced weights, only discriminant
+branches seeing *different* parities can obstruct. A smooth
+discriminant branch transverse to the shared tangent sees both
+orders one and provides no obstruction. Thus this test does not
+recover centered trace or rule out the balanced pair in general.
+
+### A degree-nine sextic residual gcd needs more than simple elliptic points
+
+Use the three simple elliptic hypersurface
+[normal forms](https://intlpress.com/site/pub/files/_fulltext/journals/ajm/2012/0016/0003/ajm-2012-0016-0003-a003.pdf#page=5).
+The \(\widetilde E_6\) model is the ordinary triple point,
+already contributing \((s,T,\mu_-)=(2,2,6)\).
+For \(\widetilde E_7\) the double-plane discriminant is an ordinary
+quartic with four distinct tangent lines. A smooth projected
+curve is transverse to at least three and cannot have an odd
+Cartier multiple by the norm test.
+
+For \(\widetilde E_8\) use the weighted form
+\(x^2=\prod_{i=1}^3(y-\lambda_i t^2)\) with distinct \(\lambda_i\).
+An odd Cartier mark must project tangent to the common line
+\(y=0\), by the norm test, and cannot be a ramification component.
+On the degree-one simple elliptic resolution the chart
+\(x=t^3X,\ y=t^2Y\) has exceptional elliptic curve
+\(X^2=\prod(Y-\lambda_i)\), completed by \(P_\infty\).
+This is the weighted blowup of weights \((3,2,1)\); the chart
+\(t=0\) on the exceptional weighted sextic has a single point
+at infinity, smooth and not an ambient quotient point.
+The strict transform of \(t=0\) meets the exceptional curve
+once there, so \(\mathcal O_D(-D)=\mathcal O_D(P_\infty)\).
+The smooth mark is a graph over \(t\) and meets the exceptional
+in its finite chart. Pullback of a Cartier \(mC\) requires
+\(m(P-P_\infty)=0\) in the elliptic group. At a ramification
+point \(P=(0,\lambda_i)\) the difference is a nonzero two-torsion
+point, impossible for odd \(m\). Thus all three plane branch
+intersection orders are exactly two, \(x|_C\) has order three,
+and the first-symbol order is \(s=3\) (the normal \(x\) derivative
+has order three and the \(y\) derivative at least four).
+Choose \(z=y-y|_C(t)\). In the blowup chart \(z/t^2\) cuts
+the marked strict transform transversely in the exceptional
+direction, since the double cover is unramified there. A mate
+cutting \(9C\) has exceptional order nine. Hence
+\((z^9/h)|_C\) has order \(18-9=9\), giving \(T=3\).
+The negative index is eight by the simple elliptic resolution
+formula, with exceptional square \(-1,\ p_g=1,\ b_1=2\).
+
+The two permitted elliptic rows obey \(T=s\),
+\(\mu_-\ge2T\), and \(\mu_-\ge8(s-T)\).
+Adding both rows to the previous three-\(\ell\) argument
+does not alter any contradiction. Therefore **some fixed
+non-Du-Val point in the degree-nine row is not simple
+elliptic**. This leaves other minimally elliptic points
+and higher geometric genus; the statement is not a
+classification of all singularities of gluing type.
+
+### Coincidence forces a length-one elliptic inverse meeting off ramification
+
+Assume the residual curve \(D\) in a birational octic fiber
+is smooth, the image residual curve is reduced, and that
+full inverse support holds with \(\operatorname{length}(Z\cap E)=1\).
+Thus \(Z=12P\) and the graph contact is at least thirteen.
+The two ruling maps \(u,v\) have degrees six and two,
+and their pair is birational onto the residual image.
+The point \(P\) cannot lie over a graph endpoint by the
+previous calculation. If it were ramified for \(v\),
+the deck involution \(i\) would fix it. Subtracting the graph
+equation \(v-u^3\) from its transform by \(i\) shows
+\(u^3-(u\circ i)^3\) has order at least thirteen at \(P\).
+As \(u(P)\) is finite nonzero, \(u-u\circ i\) has the same
+order. But the coincidence divisor of two distinct degree-six
+maps to \(\mathbf P^1\) has degree twelve, by pullback of the
+diagonal. So \(u=u\circ i\), contradicting birationality of
+\((u,v)\). This filters the ramified part of the length-one
+locus, excluding it geometrically rather than through a
+descent-power enumeration. It does not address an unramified
+meeting or split residual curves.
