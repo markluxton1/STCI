@@ -34,7 +34,7 @@ supplies the [degree-three projection and its pinch](../../arguments/torus/spect
 The [asymmetric actual control](../../arguments/torus/framed_norm_torsion_coalescence.md)
 uses the original marked norm and has a different role.
 
-The [complete historical conversation-coverage table](https://github.com/markluxton1/STCI/blob/10800788325e90fb0d40589d401190f439a9bfaf/research/investigations/dec01-cuspidal-family/coverage-and-second-pass.md#1-navigation-and-conversation-coverage)
+The [complete historical conversation-coverage table](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/dec01-cuspidal-family/coverage-and-second-pass.md#1-navigation-and-conversation-coverage)
 is retained at an immutable Git snapshot. Its row-by-row topic mapping is
 provenance, not a second current mathematical index. For the mathematical
 content, use the five companion owners:
