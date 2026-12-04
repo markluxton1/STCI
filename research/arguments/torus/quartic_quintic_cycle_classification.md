@@ -45,8 +45,7 @@ on \(C_+\). The linkage genus formula is
 \[
  p_a(R)-p_a(Y)=\tfrac12(4+5-4)(12-8)=10,
 \]
-so \(p_a(R)=17\). Equivalently, the ideal quotient is
-\(\omega_R(-5)\) and the Euler characteristic sequence gives this equality.
+so \(p_a(R)=17\). Equivalently, the residual-link ideal sheaf \(\mathcal I_Y/\mathcal I_Z\) on \(Z\) identifies with \(\omega_R(-5)\); the Euler characteristic sequence gives this equality.
 
 At the generic point of \(C_+\), the two ambient local parameters are
 \(F,Q_+\): the restriction of \(F\) to \(Q_+\) has multiplicity exactly
