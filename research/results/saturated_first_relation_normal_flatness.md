@@ -18,14 +18,14 @@ independent_audits: []
 proofs:
   - name: local Hilbert envelope and DVR flatness
     at: "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#local-normal-flatness-theorem"
-    using: []
+    using: [STCI-R-0093]
     review:
       state: accepted
       basis: inherited
       at: "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#exact-arithmetic-support-and-boundary-checks"
   - name: saturated duality and degree-zero resultant
     at: "research/arguments/spectral/saturated_duality_and_moving_powers.md#projective-normal-flatness-by-duality-and-resultants"
-    using: []
+    using: [STCI-R-0092]
     review:
       state: accepted
       basis: inherited
@@ -47,7 +47,7 @@ Then every J^i/J^(i+1) is locally free and every ordinary graded fiber is a bina
 
 The proof saturates the J-filtration, uses perfect Gorenstein pairings to compute the second quotient relation T, and obtains a generically nonzero resultant in (det E)^(rs) tensor R^(-s) tensor T^(-r) of degree zero. Projectivity makes it nowhere zero. A top-socle pairing identifies the saturated graded algebra with the ordinary one. The second generator is a quotient relation; a global polynomial splitting is **not** assumed.
 
-This strengthens the actual-CI bridge beyond smooth roots and balanced conormal bundles but does not supersede the separately scoped STCI-R-0006. The [global proof](../arguments/spectral/saturated_duality_and_moving_powers.md#projective-normal-flatness-by-duality-and-resultants) uses saturated duality and a degree-zero resultant. The [local Hilbert-envelope proof](../arguments/normal-geometry/normal_flatness_and_filtered_ci.md#local-normal-flatness-theorem) instead uses the codimension-two Gorenstein Hilbert function and exact special order. The equal-degree local variant has separate hypotheses.
+This strengthens the actual-CI bridge beyond smooth roots and balanced conormal bundles but does not supersede the separately scoped STCI-R-0006. The [global proof](../arguments/spectral/saturated_duality_and_moving_powers.md#projective-normal-flatness-by-duality-and-resultants) uses saturated duality and a degree-zero resultant. The [local exact-order theorem R-0093](local_exact_order_normal_flatness.md) instead uses the codimension-two Gorenstein Hilbert function and exact special order. Its actual-first-kernel criterion proves this corollary and also treats equal degrees under its separate hypotheses. The projective proof uses [R-0092](saturated_complementary_pairings.md) to obtain perfect complementary pairings before deriving its determinant identity.
 
 ## Combined consequence for C0
 
