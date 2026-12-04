@@ -451,6 +451,14 @@ follows the latter layer through linkage, its explicit quintic jet and
 its spectral determinant. It restores the weight discarded by reduction
 while the actual marked residue specializes unchanged.
 
+Actual reduced quartic CIs can have equal marginal spectra but different
+mixed residues; see the mixed-residue extraction route above and the
+[paired source determinant](../../arguments/torus/chow_arrangement_moments.md#a-two-operator-determinant-recovers-the-full-transverse-chow-polynomial).
+In the endpoint factorization, proportional root lengths transfer balance
+from an independently derived depressed divisor; that input can fail for
+actual sources, as R-0089 shows. See the
+[opposite-endpoint moment comparison](../../arguments/torus/opposite_endpoint_moment_compatibility.md).
+
 ### Repeated-source pairings and linkage
 
 The [marked repeated-source investigation](../../arguments/torus/marked_pairing_rao_socle.md)
