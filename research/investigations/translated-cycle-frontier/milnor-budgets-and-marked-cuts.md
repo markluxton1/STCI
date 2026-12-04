@@ -1077,3 +1077,142 @@ Together with the normal-blowup argument this **eliminates
 all nonreduced cubic tangent cones at the fixed points in
 the degree-nine row**. Reduced non-nodal reducible cubics
 and the remaining double planes are outside this argument.
+
+
+## Seventh pass: finish the multiplicity-three boundary
+
+The two remaining reduced cubic cones are a line tangent to a
+conic and three concurrent lines. The Milnor blowup identity
+gives baselines nine and ten, respectively, so the residual
+singularity at the unique crossing must be Du Val of rank at most
+four or three. If the blowup is smooth at the crossing, a smooth
+strict mark cannot pass through the singular exceptional divisor
+there; for a mark elsewhere the smooth-blowup divisibility
+\(4\mid9\) already fails. We therefore keep the actual residual
+intersection matrices and do not replace the mixed Cartier class
+by a separately Cartier marked branch.
+
+### Three concurrent lines
+
+The residual quadratic form vanishes on the plane \(t=0\), so its
+rank is at most two. Rank one or zero gives Milnor number at least
+four by the splitting lemma and the gradient bound, beyond the
+residual budget. Thus the point has type \(A_{n-1}\), \(n=3,4\).
+Choose \(XY=z^n\) with linear term of \(X\) proportional to \(t\).
+The other linear factor is \(Y\), and the kernel is their common
+line in the exceptional plane. For \(n=3\) the kernel is not one
+of the three reduced lines: the cubic restricted to it is nonzero.
+For \(n=4\) exactly one line is the kernel. Choose the linear
+part of \(z\) generically off the finitely many tangents; this
+can be done by shifts by \(X,Y\) and compensation in the other
+factor of \(XY=z^n\), without changing their linear factors.
+
+The lines not in the kernel have \(Y\)-order one and
+\(X\)-order \(n-1\). Write them as \(z=f_i(Y)\).
+The divisor of \(z-f_i(Y)\) is \(D_i+(Y,z)\);
+the axis \((Y,z)\) has numerical intersection
+\(\operatorname{ord}_C(Y)/n\) with any nonaxial \(C\).
+For two of these lines the order of the difference of
+graphs is one, giving mutual intersection \(1-1/n\).
+For \(n=4\) the kernel line has orders \(2,2\), giving
+mutual intersection \(1/2\) with each other line. A mark at
+the crossing has \(X\)-order one, \(Y\)-order \(n-1\)
+with the generic choice of \(z\). Its intersection with
+each nonkernel line is \(1/n\); in the \(n=4\) case it
+intersects the kernel line with number \(1/2\), since
+the sum against all three lines is \(\operatorname{ord}_C(t)=1\).
+
+Write \(M\) for the numerical intersection matrix of
+the exceptional lines. The row sums of \(-M\) are one
+because \(D\cdot D_i=-1\); its off-diagonal entries are
+minus the mutual intersections just computed.
+For \(n=3\) it is \(3I-\tfrac23J\), with \(J\) the all-ones
+matrix. At a smooth marked direction the coefficient vector
+is \((5,2,2)\) up to permutation and gives \((s,T)=(2,1)\).
+At the crossing the input to the system is \((3,3,3)\),
+so all coefficients are three. Dividing the actual mate
+by \(t^3\) gives a Cartier \(9C'\) on \(A_2\), with
+\(s'=T'=1\); thus \(s=T=3\) at the original point.
+Both rows cost twelve and meet the three existing inequalities.
+
+For \(n=4\), let \(c\) be the kernel-line coefficient and
+\(a,b\) the other two. If the mark is at the crossing,
+symmetry gives \(a=b\); the equations are
+\(3a/2-c/2=9/4,\ 2c-a=9/2\), so \(c=18/5\).
+At a smooth direction on the kernel line the equations give
+\(c=27/5\). At a smooth direction on another line the
+kernel equation gives \(a+b=4c\), and the sum of all
+coefficients is nine, so \(c=9/5\).
+None of these is integral. This exhausts the concurrent cone
+in the fixed budget.
+
+### A tangent line and conic
+
+On the exceptional plane the crossing is an ordinary tacnode,
+locally \(u^2-v^4=0\) after analytic coordinates in that plane.
+The residual Du Val possibilities and the mutual numerical
+intersection \(w\) of the line and conic are as follows.
+
+- For \(A_1\), its ordinary point blowup resolves it. The two
+  tangent branches meet the same exceptional conic direction,
+  with strict-transform contact one, down from two. The
+  fractional correction is \(1/2\), so \(w=3/2\). A mark at
+  the crossing has tangent direction distinct from theirs
+  (its \(t\)-derivative is nonzero), so each of its two axial
+  intersections is \(1/2\).
+- For rank two, the Hessian kernel is the common tangent
+  (the \(v\)-direction). Split in the other two directions
+  with parameter \(z=v\), to obtain \(XY=z^n\). The two axial
+  branches are graphs over \(z\). Their \(X,Y\) orders are at
+  least two, so \(n=4\) or \(5\). Their difference of graphs
+  has order two in either coordinate: the linear factors of
+  the nondegenerate rank-two quadratic are both nonzero in
+  the \(u\)-direction, as the quadratic restricts to \(u^2\)
+  on \(t=0\). If their \(X\)-orders are \(p_1,p_2\), restricting
+  \(X-X_i(z)\) to the other branch gives
+  \(w=2-p_1p_2/n\); the same expression with \(n-p_i\)
+  implies \(p_1+p_2=n\). Hence \(w=1\) for \(n=4\) and
+  \(w=4/5\) for \(n=5\). At a crossing mark, one of \(X,Y\)
+  has order one because \(t\) does. Restricting its difference
+  of graphs with each exceptional branch shows that the
+  source fraction at either component is \(1/2\) for \(n=4\),
+  or \(2/5,3/5\) for \(n=5\).
+- The only rank-one row in budget is \(D_4\).
+  Write it as a double plane by splitting the \(u\)-square,
+  keeping \(t,v\) as parameters. Its discriminant has an
+  ordinary triple point, and the line \(t=0\) has contact
+  orders \(2,1,1\), because the discriminant restricted to it
+  has order four. On the first blowup of \(D_4\), the
+  exceptional double line has one residual \(A_1\) over
+  each of the three discriminant tangents: in a chart the
+  equation is \(U^2=\tau(g_3+\tau g_4+\cdots)\) with
+  \(g_3\) having a simple root at each such direction.
+  Resolving the three nodes gives the central curve and three
+  arms of the \(D_4\) diagram. The two strict lifts of \(t=0\)
+  meet the same arm at two distinct points (their \(U\)-slopes
+  are opposite nonzero slopes at that node). Thus their
+  mutual intersection is the diagonal entry \(1\) of the
+  inverse \(D_4\) Cartan matrix, with no strict intersection.
+  A mark with \(t\)-derivative nonzero cannot use this arm.
+  It must use one of the two other arms, as at other
+  directions the exceptional parameter cuts the reduced
+  central curve twice. The off-diagonal arm correction is
+  \(1/2\), giving source fraction \(1/2\) to either component.
+
+Let \(a,b\) be the exceptional coefficients of the line and
+conic. The numerical system is always
+\(a+2b=9,\ a+w(a-b)=9u\), where \(u\) is the source fraction
+at the line, including \(u=0,1\) for smooth directions.
+For \(w=3/2\) it gives \(45-13b=18u\), with
+\(u=0,1,1/2\). For \(w=1\) it gives \(18-5b=9u\) with
+the same fractions. For \(w=4/5\) it gives
+\(81-22b=45u\) with \(u=0,1,2/5,3/5\).
+None gives integer \(b\), so the tacnodal cone is impossible.
+
+The preceding sections now cover every multiplicity-three
+fixed point in the degree-nine sextic row. Cubic points may
+occur individually among the admissible rows, but they
+cannot supply the missing local contribution. Therefore
+**some fixed point must be a multiplicity-two non-Du-Val
+double plane beyond the simple elliptic cases**. This does not
+claim that there are no cubic points on the pencil member.
