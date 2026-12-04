@@ -14,7 +14,6 @@ dependencies: []
 evidence:
   - "research/arguments/carriers/actual_pair_top_socle_and_colength.md"
 independent_audits:
-  - "research/arguments/carriers/actual_pair_top_socle_and_colength.md"
   - "research/arguments/carriers/normal_index_socle_and_torsion.md"
 legacy_ids: []
 supersedes: []
