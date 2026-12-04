@@ -7,7 +7,7 @@ scope: "#scope"
 bridges: "#bridges"
 relations:
   - kind: uses
-    from: [STCI-R-0075, STCI-R-0076]
+    from: [STCI-R-0075, STCI-R-0076, STCI-R-0114]
     to: [STCI-F-0005]
     at: "#projection-polarization-and-low-degree-scopes"
 aliases:
@@ -53,9 +53,8 @@ double locus. A class-group relation alone is not a mate. See the
 [fixed-carrier conductor criterion](../../results/fixed_carrier_conductor_criterion.md)
 and [descent algebra](../../arguments/carriers/conductor_descent_algebra.md).
 
-The [normalized Hodge matrix and local almost-Cartier test](../../arguments/carriers/fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices) now unify fixed-carrier existence whenever the marked generic points are regular. Conductor geometry remains essential to computing the downstairs relations from the normalization; the entirely-thick generic case is outside the almost-Cartier test. The [actual local power–socle theorem](../../arguments/carriers/normal_carrier_symbolic_torsion.md#normality-is-unnecessary-the-actual-almost-cartier-power-theorem) removes normality from the characteristic-zero local defect bounds and all-index-at-most-four exclusion, independently reconstructed on November 23, 2026 at the scope recorded in the linked proof owners. For specified
-normal hypersurfaces in characteristic zero, the Hodge criterion is a
-Q-Cartier and self-intersection test; realizing its numerical equality on an
+The [normalized Hodge matrix and local almost-Cartier test R-0114](../../results/normalized_hodge_almost_cartier_monoid.md) now unify fixed-carrier existence whenever the marked generic points are regular. Conductor geometry remains essential to computing the downstairs relations from the normalization; the entirely-thick generic case is outside the almost-Cartier test. The [actual local power–socle theorem](../../arguments/carriers/normal_carrier_symbolic_torsion.md#normality-is-unnecessary-the-actual-almost-cartier-power-theorem) removes normality from the characteristic-zero local defect bounds and all-index-at-most-four exclusion, independently reconstructed on November 23, 2026 at the scope recorded in the linked proof owners. For specified
+normal hypersurfaces in arbitrary characteristic, the [normal singleton corollary R-0113](../../results/normal_carrier_hodge_and_exact_index.md) is a Q-Cartier and self-intersection test; realizing its numerical equality on an
 actual carrier is separate. For nonnormal surfaces, the full conductor and
 normalization map govern descent. Smooth-normalization/full-conductor
 comparisons have their own hypotheses and controls in

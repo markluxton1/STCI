@@ -7,7 +7,7 @@ statement: "#statement"
 proofs:
   - name: finite correction, semicontinuity and projection splitting
     at: "#proof"
-    using: []
+    using: [STCI-R-0051, STCI-R-0052]
     review:
       state: accepted
       basis: inherited
@@ -18,8 +18,8 @@ proofs:
 
 ## Scope
 
-Let \(\mathcal X\to\operatorname{Spec}R\) be a flat projective family over a
-DVR whose generic fiber \(X_\eta\) is a degree-\((a,b)\) complete
+Let \(\mathcal X\subset\mathbf P^3_R\) be a flat projective family over a
+DVR \(R\) whose generic fiber \(X_\eta\) is a degree-\((a,b)\) complete
 intersection.  Let \(L=\mathcal X_0\) be the special fiber.  Suppose \(Y\)
 is a pure quotient of \(L\) with finite kernel
 \[
@@ -49,7 +49,7 @@ For a constant orbit image and \(d\ge0\), the first cohomology is the cokernel o
 
 ### Finite correction and semicontinuity
 
-Then for every \(d\),
+The long exact cohomology sequence gives, for every \(d\),
 \[
  H^1(L,\mathcal O_L(d))
  \simeq H^1(Y,\mathcal O_Y(d)),                        \tag{HB-C2}

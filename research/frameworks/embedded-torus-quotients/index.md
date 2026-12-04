@@ -7,7 +7,7 @@ scope: "#scope"
 bridges: "#bridges"
 relations:
   - kind: uses
-    from: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072]
+    from: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116]
     to: [STCI-F-0002]
     at: "#available-results"
   - kind: limits
@@ -165,7 +165,7 @@ resolve the full source-realization question in the
 [Investigation](../../investigations/quotient-hilbert-comparison/index.md).
 For CI origin, retain the pure image's free section hull and finite vertex
 defect separately from the full limit's finite endpoint correction. The
-[section-cohomology comparison](../../arguments/torus/boundary_section_cohomology.md)
+[section-cohomology comparison R-0115](../../results/pure_boundary_section_cohomology.md)
 constrains the whole splitting profile and computes its cohomology by one
 two-endpoint interpolation map on the actual embedded algebra. The
 [actual-family specialization account](../../arguments/normal-geometry/source_specialization_and_linkage.md)
@@ -182,6 +182,8 @@ approach excludes studying the other's degenerations. Contact, polarization,
 and conductor constraints meet in [contact and global descent](contact_and_global_descent.md#the-approaches-and-their-exact-reach).
 
 ## Available results
+
+The [involutivity and finite endpoint contact theorem R-0116](../../results/involutive_weight_limits_and_endpoint_contact.md) distinguishes the automatic pure-image condition from the remaining full-boundary condition.
 
 [R-0072](../../results/torus_quotient_movement_bounds.md) bounds the
 splitting degrees and the generic secant and tangent ranks of the entire

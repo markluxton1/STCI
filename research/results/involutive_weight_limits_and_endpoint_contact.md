@@ -7,7 +7,7 @@ statement: "#statement"
 proofs:
   - name: homogeneous bracket, saturation and constant-orbit localization
     at: "#proof"
-    using: []
+    using: [STCI-R-0037, STCI-R-0051]
     review:
       state: accepted
       basis: inherited
@@ -37,8 +37,8 @@ The bracket degree determines the twist. The two finite lengths of R-0070 alone 
 
 **Independent geometry review accepted the weight-initial and saturation
 argument, the constant-orbit comparison, and the endpoint-map formulation
-with its projective twist.** Combine the supported
-Hilbert-limit theorem above with the
+with its projective twist.** Combine the [supported
+Hilbert-limit theorem R-0037](supported_hilbert_full_limits.md) with the
 [actual contact identity](../arguments/torus/contact_jacobians_and_hamiltonian_actions.md).
 In characteristic zero, if a sole-supported complete intersection
 \(J=(F,G)\) existed, then **both full intrinsic torus limits** would be
@@ -150,8 +150,8 @@ have to retain for contact to produce a new boundary exclusion.
 **Scoped independent reconstruction (2026-11-23):** the explicit chart
 brackets, localization/contraction argument and endpoint reversal below
 were checked, using the stated characteristic-zero Scheja--Storch theorem.
-This does not re-certify the earlier historical proof routes.  Retain the constant
-embedded quotient construction above and assume
+This does not re-certify the earlier historical proof routes.  Retain the [constant
+embedded quotient construction R-0051](constant_embedded_orbit_image.md) and assume
 \[
  B=k[u^{\pm1},v^{\pm1}]/J
 \]

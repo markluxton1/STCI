@@ -24,7 +24,7 @@ hypersurface over an algebraically closed field. Let \(C_i\) be distinct
 integral curves of degree \(e_i\), with \(X\) regular at each generic point.
 They define almost-Cartier divisors (Cartier off a finite set), with strict
 transforms \(\Gamma_i\) on the finite normalization \(\nu:S\to X\).
-Take \(H_S=\nu^*H\), so \(H_S^2=a,\ H_S\cdot\Gamma_i=e_i\).
+Let \(H=\mathcal O_X(1)\). Take \(H_S=\nu^*H\), so \(H_S^2=a,\ H_S\cdot\Gamma_i=e_i\).
 Using Mumford numerical pullback on a resolution of the normal surface \(S\),
 put
 \[
@@ -61,7 +61,7 @@ When these conditions hold,
  m_{\min}=R_X,\qquad b_{\min}=eR_X/a,\qquad a\mid eR_X . \tag{AC3}
 \]
 All mate degrees are positive multiples of \(b_{\min}\). In particular
-the minimum actual-carrier compression below is just AC3 followed by
+the [minimum actual-carrier compression](../arguments/carriers/fixed_carrier_descent_and_cartier_models.md#canonical-compression-on-a-minimum-actual-carrier) is AC3 followed by
 minimality: \(b_{\min}\ge a\) forces \(R_X\ge a^2/e\).
 This does not require rationality or smoothness of the support; all that
 is needed for AC1--AC3 is regularity of \(X\) at its generic point.

@@ -19,6 +19,8 @@ free; this does not extend the separate involutivity theorem's scope.
 
 ## 1. The constant image gives a two-lattice interpolation map
 
+Let \(k\) be algebraically closed of arbitrary characteristic, \(B=k[u^{\pm1},v^{\pm1}]/K\) a finite embedded quotient of length \(n\), \(Y_B\) its pure projective orbit image, and \(\nu:\mathbf P^1_B\to Y_B\) the finite modification of R-0051. Let \(D_i(B)\) be its endpoint image-cokernel lengths.
+
 The [two-lattice proof in R-0115](../../results/pure_boundary_section_cohomology.md#the-constant-image-interpolation-map) uses the exact sequence
 \[
  0\to\mathcal O_{Y_B}(d)\to\nu_*\mathcal O_{\mathbf P^1_B}(4d)
@@ -46,7 +48,7 @@ For the finite projection of a pure curve in the scope of [R-0115](../../results
 \]
 The rank is \(ab\) on each side. The entire profile is stronger than its sum.
 
-For a saturated coordinate algebra \(E=S/I_Y\), the finite quotient
+Write \(A=k[x_0,x_3]\) and \(N=\bigoplus_d H^0(Y,\mathcal O_Y(d))=\bigoplus_i A(-d_i)\) for the free section hull. For a saturated coordinate algebra \(E=S/I_Y\), the finite quotient
 \(D=N/E\) is the section/Rao defect. For an entire translated cycle,
 in characteristic different from two, actual sign invariance and nonzero
 first moment additionally require opposite signs among equal-degree
