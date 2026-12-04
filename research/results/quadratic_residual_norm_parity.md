@@ -10,8 +10,8 @@ proofs:
     using: []
     review:
       state: accepted
-      basis: inherited
-      at: "research/results/sextic_single_spectral_quadric.md#review"
+      basis: reconstructed
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0104"
 ---
 
 # Parity of contact from a rank-two residual norm

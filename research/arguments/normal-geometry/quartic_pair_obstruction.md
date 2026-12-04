@@ -144,6 +144,8 @@ For arbitrary \(d_p\), the direct-blowup induction works for every even exponent
 
 ## 5. The distinct proof through filtered contact
 
+Use the [common numerical reduction](#1-a-common-numerical-reduction) and [rank-four algebra](#2-rank-four-gorenstein-algebra-and-the-fixed-divisor), with R-0020 and R-0097. These give exactly the two permitted saturated types; no all-degree quartic-carrier exclusion or surface-rank bound is an input.
+
 This route avoids the global surface bound. It instead uses the nonlinear chart transitions of the embedding and exact spaces of homogeneous equations. The matrices and polynomial identities specified below are retained as exact computational support; their ranks alone do not prove orbit exhaustion.
 
 At the generic point, write a triple in normal parameters as \(m=f_2 l^2\) modulo \(l^3\), and expand

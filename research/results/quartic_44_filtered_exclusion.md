@@ -22,7 +22,7 @@ independent_audits:
 proofs:
   - name: carrier and low-degree factor corollary
     at: "#factor-degree-corollary"
-    using: 
+    using:
       - STCI-R-0001
     review:
       state: accepted
@@ -30,13 +30,20 @@ proofs:
       at: "#consequences-and-limitations"
   - name: rank-four local algebra and global exceptional-curve bound
     at: "research/arguments/normal-geometry/quartic_pair_obstruction.md#common-reduction-and-direct-surface-proof"
-    using: 
+    using:
       - STCI-R-0020
       - STCI-R-0097
     review:
       state: accepted
       basis: inherited
       at: "research/arguments/normal-geometry/quartic_pair_obstruction.md#4-direct-blowups-and-the-global-contradiction"
+  - name: finite-source filtered contact and cubic determinant
+    at: "research/arguments/normal-geometry/quartic_pair_obstruction.md#5-the-distinct-proof-through-filtered-contact"
+    using: [STCI-R-0020, STCI-R-0097]
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0022-filtered-contact"
   - name: intrinsic contact-extension classification and quadric restriction
     at: "research/arguments/normal-geometry/intrinsic_fourth_extension.md#intrinsic-proof-assembly"
     using: [STCI-R-0020, STCI-R-0097, STCI-R-0098, STCI-R-0099]
