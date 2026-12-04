@@ -987,3 +987,99 @@ exactly three. The previous divisibility test
 then rules out a clean simple ramification over
 such a member as well. The one-vertex conic
 lane does not follow from this argument.
+
+
+### The one-vertex genus-two case has no marked index nine either
+
+Contract vertical \((-1)\)-curves of the conic bundle on
+\(Y\) to a relatively minimal ruled surface. There are
+six blowups in reverse, since \(K_Y^2=2\).
+All components in a reducible fiber are smooth rational
+and have square \(-1\) or \(-2\): their \(L\)-degree is
+\(2+E^2\), nonnegative. Once a component reaches square
+\(-2\) it cannot be blown up again. Therefore a reducible
+fiber has one of two forms, directly from the blowup
+sequence. Starting with two multiplicity-one \((-1)\)
+ends, one may extend the chain between them by blowing
+up a smooth point of an end. Its vertical exceptional
+block is \(A_j\), using \(j+1\) blowups. Alternatively
+one blows up the initial crossing of the two ends,
+giving two multiplicity-one \((-2)\) leaves and one
+multiplicity-two \((-1)\) curve. Further blowups extend
+its multiplicity-two trunk. Its vertical exceptional
+blocks begin with two separate \(A_1\)'s, then \(A_3\),
+then \(D_j\) for \(j\ge4\), using \(j\) blowups in the
+connected \(j\)-vertex cases. A section can meet only
+a multiplicity-one component and does so transversely.
+
+There is one horizontal \((-3)\) exceptional section
+\(J\), and its coefficient in \(Z_C\) is \(1/3\).
+If the mark meets \(J\), the earlier Schur-complement
+argument gives an isolated \((-3)\) block and index
+three. Otherwise let \(A\) be the positive intersection
+matrix of a vertical block attached to \(J\), attached
+at vertex \(i\). Its coefficient vector \(z\) solves
+\[
+                 A z=v+\tfrac13\epsilon_i,
+\]
+where \(v\) is the mark's contact vector on the block.
+The central equation is \(\sum z_i=1\) over the attached
+blocks. All coefficients have denominators dividing
+nine because \(9C\) is Cartier. If a vertical block's
+determinant is prime to three, \(z\) then has denominator
+dividing three. The only blocks whose determinant
+could raise this to nine in the six-blowup budget are
+\(A_2,A_5\) from chains with two ends.
+
+An attached \(A_5\) uses all six blowups, so \(z_i=1\).
+The inverse \(A_5\) matrix has diagonal \(i(6-i)/6\)
+and entries with denominator six.
+Multiplying the attachment equation for \(z_i=1\)
+by eighteen gives \(i(6-i)\equiv0\bmod3\).
+Thus \(i=3\). The column of \(A^{-1}\) at \(i=3\)
+has denominators dividing two, and \(A^{-1}v\)
+has denominators dividing six. Thus \(z\) has
+denominators dividing six and nine, hence three.
+
+An attached \(A_2\) uses three blowups. Its
+\(9z_i\) is \(2\bmod3\) by the inverse matrix with
+diagonal \(2/3\) and off-diagonal \(1/3\).
+There is room for at most one more attached block
+(at least two blowups); its contribution to the
+central equation after multiplying by nine is
+either \(0\bmod3\) (determinant prime to three) or
+\(2\bmod3\) (a second \(A_2\)). Neither gives zero
+modulo three in the sum, so no \(A_2\) attaches.
+Unattached vertical blocks cannot have a marked
+index nine: they are Du Val, of rank at most six,
+and the only possible odd local indices beyond
+three dividing nine would require at least \(A_8\).
+
+This proves that \(3(C'+Z_C)\) is integral on
+the resolution. To pass from numerical to actual
+Cartierness, work over the completed local
+normalization at a marked point. The line bundle
+of \(3(C'+Z_C)\) has cube trivial there because
+\(9C\) is Cartier, and is trivial on the reduced
+exceptional tree (all components are rational and
+its degrees are zero). After a choice of cube
+trivialization, the resulting finite étale
+cube-root torsor is trivial on the reduced fiber:
+its units are constants and have cube roots.
+Finite étale covers are unchanged by nilpotent
+thickening, so this trivialization extends
+formally. Formal functions and properness give
+actual triviality near the exceptional fiber,
+and pushforward gives Cartier \(3C\) by normality.
+Faithful flatness transfers the local Cartier
+property from completion. Since \(C^2=8/3\)
+excludes index one globally, **every genus-two
+normalization has marked Cartier index three**.
+
+In particular neither sectional genus one nor
+two can absorb a clean simply ramified point
+(\(e=2\)) of the reduced first-symbol map. At
+an original \(A_2\) or \(A_5\) fixed point these
+normalizations both require \(3\mid e\).
+A higher-sectional-genus special member is not
+restricted by this argument.
