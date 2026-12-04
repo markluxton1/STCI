@@ -362,3 +362,155 @@ already give \(T=12\). Neither is possible. Therefore a singleton
 sextic with \(\deg E=9\) needs a **nonordinary non-Du-Val fixed point**.
 The proof does not bound such a point's top-socle cost in terms of its
 Milnor form. This is now the same local gap as on the normal quintic.
+
+
+## Third pass: one marked blowup separates the surviving tangent cones
+
+### Reduced irreducible tangent cone
+
+Let \(S\) be a normal hypersurface surface germ of multiplicity \(r\)
+and let \(D\) be its projectivized tangent cone. Suppose \(D\) is
+a reduced integral plane curve. The point blowup \(X\to S\) is
+normal near \(D\): it is a hypersurface and is regular at each
+smooth point of \(D\), so its singularities over the point are
+isolated. The exceptional Cartier divisor is exactly \(D\), with
+\(\mathcal O_D(D)=\mathcal O_D(-1)\). In particular \(D^2=-r\).
+For smooth marked branches \(C_i\), the intersection number
+\(C_i'\cdot D=1\) on the blowup even if their tangent direction
+is singular on \(D\): the pullback of the transverse parameter
+defining \(D\) on the strict branch has order one. If the total
+weighted cycle \(\sum n_i C_i\) is Cartier, write its pullback
+as \(\sum n_i C_i'+\beta D\). Intersecting with \(D\) gives
+\[
+                   \beta=\frac{\sum n_i}{r}\in\mathbf Z.
+\]
+The integer condition needs no smoothness of the marked direction.
+Intersection of the proper pushforward of the strict curve cycles
+with a Cartier divisor suffices, even if an individual \(C_i'\)
+is not Cartier.
+
+For a sextic singleton with \(\deg E=9\), a non-Du-Val point
+with such a tangent cone must have \(r=3\): \(r\mid9,\ r\le6\);
+a reduced integral conic gives a node. If the marked tangent
+\(P\) is smooth on the integral plane cubic, the
+[ordinary triple socle calculation](#ordinary-triple-points-cannot-account-for-the-degree-nine-sextic-row)
+uses only this local smoothness on the blowup and \(\beta=3\).
+It gives \(s=2,T=2\) exactly. The negative index is at least six
+by the general non-Du-Val bound, whether or not the cubic is
+smooth elsewhere. The same three \(\ell\)-row contradictions
+therefore apply. **At least one fixed non-Du-Val point must have
+reducible or nonreduced tangent cone, or have its marked tangent
+at a singular point of an integral cubic cone.**
+
+For a sole-supported normal \((5,8)\) quintic, a marked
+non-Du-Val point with reduced integral tangent cone would have
+\(r\mid10,\ 3\le r\le5\), hence \(r=5\). Then the whole quintic
+is a cone over that plane curve, and normality forces the plane
+quintic to be smooth (a singular plane point would give a
+singular generator line). Projection from the vertex precludes
+the nonplanar rational quartic. Thus the already-forced marked
+non-Du-Val point on a normal quintic must have **reducible or
+nonreduced tangent cone**. This does not assume that the local
+Cartier index of the marked curve is itself ten.
+
+### Mixed correction at a common tangent
+
+Suppose the shared marked tangent \(P\) is smooth on a reduced
+integral tangent cone of degree \(r\). For branches with contact
+\(k_{ij}\) in the ambient germ, blowing up their common direction
+lowers their contact to \(k_{ij}-1\): after straightening a common
+parameter, both transverse coordinate differences are divided
+by this parameter. Since the blown-up surface is smooth near
+the strict branches over the point, their contact there equals
+that ambient length. In numerical pullback each branch picks up
+\(D/r\). Indeed the strict transform meets \(D\) once, and on
+resolving any points of the blowup away from \(P\) the pullback
+of the Cartier divisor \(D\) is already orthogonal to the new
+exceptionals. Thus the marked intersection at the old point
+is \(k_{ij}-1+1/r\). The local correction in the adjunction
+self-square is \(r-2+1/r\): the exceptional discrepancy of a point
+blowup of a multiplicity-\(r\) hypersurface is \(2-r\) by ambient
+adjunction, while the rational square correction is \(1/r\).
+These formulas are numerical; they do not assert Cartierness
+of individual branches. A smooth point is covered by \(r=1\).
+
+For a simple component in an entire translated \((a,b)\) cycle,
+\(a,b\ge5\), suppose a normal degree-\(a\) carrier has reduced
+integral tangent cone and smooth marked direction at both ends,
+including the possibility of a smooth end. Write \(m=ab/4\).
+It is smooth along the simple component away from the endpoints.
+Since each \(k_{ij}\ge3\), an endpoint with multiplicity \(r\)
+contributes at least
+\[
+      (m-1)(2+1/r)+(r-2+1/r)=2(m-1)+r-2+m/r
+\]
+to its weighted adjunction equality. Hence
+\[
+ 4b\ \ge\ 14-4a+4(m-1)+4\sqrt m-4.
+\]
+The right side minus \(4b\) is
+\(6+ab-4a-4b+2\sqrt{ab}>0\) for \(a,b\ge5\):
+\(ab-4a-4b=(a-4)(b-4)-16\ge-15\) and \(2\sqrt{ab}\ge10\).
+Thus even this broader smooth-marked sector is impossible.
+In particular a simple translate in a normal sextic carrier
+needs a bad tangent cone or a singular marked direction at one
+of the common endpoints. No centered-trace consequence follows.
+
+For the balanced pair \(C_{1,1},C_{-1,1}\) on the quintic,
+the equal weights are five and the contact is three at each end.
+The same formulas show that a common node does not alter the
+weighted equality relative to a smooth end: the \(1/2\) self
+correction cancels the loss \(1/2\) in mutual contact. Thus the
+private rank obstruction of 48 still applies if both shared
+ends are smooth or ordinary nodes. A reduced integral tangent
+cone at a more singular end is impossible by \(r\mid10\) and
+normality of the quintic as above. So if all private points are
+Du Val, at least one shared endpoint must have reducible or
+nonreduced tangent cone.
+
+### The elliptic inverse needs nonendpoint contact
+
+In the octic construction suppose the residual curve \(D\) is
+integral. Pass to its normalization, where the second ruling
+\(v\) has degree two. Over either marked parameter \(0\) or
+\(\infty\) on the target graph, use the corresponding local
+ruling coordinates \(u,v\). The graph equation is \(v-u^3\).
+At every inverse branch of that endpoint, \(v\) has order at
+most two and \(u^3\) has order at least three. The pulled-back
+graph equation thus has order exactly that of \(v\), and the
+total order over the endpoint is at most two. Where the branch
+also lies above \(E\cap D\), dividing by the equation of \(E\)
+subtracts at least one. In a full inverse-support fiber the
+entire contribution of \(Z\) over either endpoint therefore
+has length at most one. The zero-divisor degree of the divided
+section is read on the normalization, also when \(D\) is
+singular: intersection multiplicities with a Cartier section
+sum its orders on normalized branches. So at least ten of the
+twelve residual lengths must be away from the endpoints, and
+a length-one marked meeting cannot be above either endpoint.
+This does not exclude full inverse support or cover reducible
+or doubled residual curves.
+
+### Singular integral tangent cubics retain the Picard test
+
+For an integral tangent cubic \(D\), the same local Cartier test
+as in the smooth cubic case is exact if the marked tangent
+\(P\) is smooth on \(D\). The blowup is normal rather than
+necessarily smooth along all of \(D\), but the strict branch
+is a Cartier divisor near the exceptional fiber, since it only
+meets it at the smooth point \(P\). Apply the same formal
+trivialization argument to the Cartier divisor
+\(m C'+(m/3)D\). The groups \(H^1(D,\mathcal O_D(n))\), \(n>0\),
+still vanish by adjunction and Serre duality on the integral
+plane cubic. Thus the criterion is again \(3\mid m\) and
+\(\mathcal O_D(mP)=\mathcal O_D(m/3)\). In particular for \(m=9\)
+it is the vanishing of \(3[R-P]\) for tangent cut \(2P+R\).
+The normalization sequence for units gives
+\(\operatorname{Pic}^0(D)=\mathbf G_m\) for a split nodal cubic
+and \(\mathbf G_a\) for a cuspidal one (the two branch constants
+or the first-order unit, respectively). In characteristic zero
+the cuspidal case therefore requires \(R=P\), i.e. a flex.
+This is an exact local Cartier test, not a global pair test;
+it does not treat a singular marked direction or a reducible
+tangent cone. Those are precisely the two mechanisms still
+available in the sextic row.
