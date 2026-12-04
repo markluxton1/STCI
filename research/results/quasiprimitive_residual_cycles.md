@@ -13,8 +13,7 @@ statement: "For q with nonzero generic first class, length tors(B/qB)=(m-1)ord(q
 dependencies: []
 evidence:
   - "research/arguments/residuals/quasiprimitive_residual_cycles.md"
-independent_audits:
-  - "research/arguments/residuals/quasiprimitive_residual_cycles.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -39,7 +38,6 @@ For q with nonzero generic first class, length tors(B/qB)=(m-1)ord(q_1)+ord(D_(m
 
 The independent determinant audit chooses a saturated DVR-adapted basis, computes a triangular nonzero minor for multiplication by q and telescopes valuations. Cancellation on Q and finite flatness identify the torsion quotient with the proper residual intersection, yielding the pointwise cycle formula. A conormal quotient argument bounds A. The local determinant and bound generalize beyond quartic carriers; the explicit classes, bidegrees, and historical numerical consequences on the unique quadric do not.
 
-Full proofs and their recorded independent reconstruction reside in the linked evidence and audits above.
 
 ## Limitations
 
