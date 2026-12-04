@@ -683,3 +683,122 @@ diagonal. So \(u=u\circ i\), contradicting birationality of
 locus, excluding it geometrically rather than through a
 descent-power enumeration. It does not address an unramified
 meeting or split residual curves.
+
+
+## Fifth pass: a cubic-cone blowup accounts for both budgets
+
+### A fixed point in the degree-nine sextic row has multiplicity at most three
+
+For an isolated hypersurface surface singularity of multiplicity \(r\),
+the three partial derivatives give \(\mu\ge(r-1)^3\) by the local
+intersection multiplicity inequality. Steenbrink gives
+\(\mu=\mu_-+2p_g\). For a non-Du-Val point,
+[Enokizono's strict bound](https://arxiv.org/abs/1805.04999)
+gives \(\mu_--\mu_+>2p_g+e\), with \(e\ge1\) the number of
+exceptional components on the minimal resolution. Thus
+\(\mu<2\mu_--e\). A fixed point at \(\deg E=9\) has
+\(\mu_-\le13\), so \(r\ge4\) is impossible. A Du Val point
+already has multiplicity two.
+
+### The negative index after one blowup of a reduced cubic cone
+
+Let a normal hypersurface germ of multiplicity three have reduced
+projectivized tangent cone \(D\), a plane cubic, with \(c\) irreducible
+components. Its point blowup \(X\) is normal near the exceptional
+Cartier divisor \(D\), since it is regular away from the finite
+singular directions of \(D\). Let \(R_i\) be the residual singularities
+of \(X\) on \(D\). Then
+\[
+           \mu_-(S)=7+c-b_1(D)+\sum_i\mu_-(R_i),
+\]
+where \(b_1(D)\) is the topological first Betti number of the reduced
+projective cubic. This compares Milnor forms of actual isolated
+hypersurface germs; it is not a supported smoothing.
+
+Indeed \(\mathcal O_D(-D)=\mathcal O_D(1)\) and positive twists
+of \(\mathcal O_D\) have \(H^1=0\) by duality, even if \(D\) is reducible
+(the dualizing sheaf is trivial and a negative twist has no
+sections on any component). Formal functions gives
+\(h^1(X,\mathcal O_X)=h^1(D,\mathcal O_D)=1\) over the local base.
+Resolve \(X\) and use the Leray sequence for this resolution:
+\(p_g(S)=1+\sum p_g(R_i)\), since \(H^2(X,\mathcal O_X)=0\)
+(the fibers of the map to the affine local surface are at most
+one-dimensional). Ambient adjunction gives \(K_{X/S}=-D\).
+On the resolution its pullback has square \(-3\) and is orthogonal
+to all exceptional classes of the resolution of \(X\).
+The remaining squared canonical terms are exactly the local
+terms for \(R_i\). The exceptional component count gains \(c\),
+one for each component of \(D\). If further point blowups are
+used to get normal crossings of the total exceptional curve,
+each raises the component count by one and lowers the squared
+canonical term by one.
+
+Finally the first Betti number of the resolved exceptional divisor
+over \(S\) is \(b_1(D)+\sum b_1(\mathrm{link}(R_i))\).
+One way to see the equality is to collapse each connected
+exceptional fiber over a residual point: the quotient recovers
+\(D\), and each fiber contributes its own \(H_1\).
+On a normal-crossings model \(H_2\) is spanned by components,
+so the collapse is surjective on \(H_2\) of the quotient and
+does not kill a fiber \(H_1\) in the long exact sequence.
+Resolving points where \(X\) is smooth adds only trees.
+The \(H_1\) of the resolved exceptional curve computes \(b_1\)
+of the link, by the negative-definite intersection matrix.
+Substitute these identities into the
+[Steenbrink formula](https://www.numdam.org/item/10.5802/wbln.14.pdf),
+\(\mu_-=10p_g+Z_K^2+\#\mathrm{exc}-b_1(\mathrm{link})\).
+
+For a reduced **reducible** cubic, \(c\ge2\), all normalized components
+are rational, and \(b_1(D)\le1\) (compute from the normalization
+and \(\sum\delta= c\)). Its fixed point costs at least eight
+before the residual singularities; hence all of them must
+be Du Val in the degree-nine row. This does not yet compute
+the marked exceptional coefficients when the cone is reducible
+and those residual points are present.
+
+### The degree-nine sextic obstruction eliminates all integral cubic cones
+
+For an integral nodal cubic tangent cone the sole possible
+residual point is smooth or Du Val: the node gives a rank-two
+quadratic form in the two directions of the exceptional plane,
+and the splitting lemma, together with isolation, gives an
+\(A\)-type germ if it is singular. For an integral cuspidal cubic,
+the formula above adds eight to any residual negative index.
+If the residual point is not Du Val, the total is at least fourteen,
+beyond thirteen. Thus in the surviving budget either type of
+singular integral cubic has at worst Du Val residual singularities.
+
+At a smooth marked direction the previous cubic calculation
+applies. At a singular marked direction the residual point
+*makes the blowup singular*: if the blowup were smooth there,
+its singular exceptional curve would have equation in the square
+of the maximal ideal and could not cut the smooth strict mark
+with order one. Work in the blowup chart \(x=tX,\ y=tY\), with
+\(t\) the smooth parameter of the original mark and both marks
+straightened to their two normal coordinates zero. The genuine
+mate pulls back as \(h=t^3h'\) since the cone is integral and
+reduced and the total exceptional coefficient is three.
+In particular \(h'\) cuts \(9C'\) in the residual germ. The
+transformation of the first derivative is multiplication
+by \(t^2\). A saturated first-quotient generator \(z\) can be
+chosen to pull back to \(t z'\), with \(z'\) such a generator
+in the residual germ; the saturated linear relation is unchanged
+after removing the common derivative factor. Thus, using
+the power–socle identity on both surfaces,
+\[
+ s=s'+2,\qquad
+ \operatorname{ord}((z^9/h)|_C)=6+
+             \operatorname{ord}((z'^9/h')|_{C'}),\qquad T=T'+2 .
+\]
+The negative index is at least \(6+\mu_-(R_i)\). In the
+marked residual ADE table the sole row with \(\mu_-<2T'\)
+is \(k=4\); this row costs at least eight before the blowup
+addition, so it cannot occur here. Every new integral-cubic
+row therefore obeys \(T\le s,\ \mu_-\ge2T,\ \mu_-\ge8(s-T)\).
+These inequalities are exactly what the three original
+\(\ell\)-row contradictions need. In particular if all fixed
+singularities were either previously handled or integral-cubic
+points, the degree-nine case would still be impossible.
+There must instead be an unhandled fixed point on the
+double-plane or the reducible/nonreduced-cubic boundary.
+No general exclusion is claimed for those cones.
