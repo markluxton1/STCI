@@ -9,7 +9,7 @@ The first part gives one complete proof of projective normal flatness through sa
 
 ## Projective normal flatness by duality and resultants
 
-## 1. Exact setting, claim, and authority
+### 1. Exact setting, claim, and authority
 
 Let `C` be a smooth connected projective curve over an algebraically
 closed field, in a smooth threefold `X`, and suppose
@@ -71,7 +71,7 @@ excludes every nonreduced moving full root under (1)--(2). The independent
 audit of that latter obstruction remains its own evidence; it is not
 replaced by this audit.
 
-## 2. Saturation and perfect complementary pairings
+### 2. Saturation and perfect complementary pairings
 
 Because `Y` is a pure one-dimensional lci scheme with unique reduced
 support `C`, a generically zero subsheaf of `A` is zero. The generic
@@ -127,7 +127,7 @@ This is a statement about the saturated filtration. It permits torsion
 in the original ordinary layers, and requires no global retraction
 `Y->C` or splitting of the formal neighborhood.
 
-## 3. The actual saturated first relation determines all early layers
+### 3. The actual saturated first relation determines all early layers
 
 For `j<r`, `K_j` has zero generic rank and is a subsheaf of a vector
 bundle, so `K_j=0`. For `r<=j<s`, products of the actual relation (2)
@@ -161,7 +161,7 @@ with the denominator zero at `j=r-1`. Its degree is
 
 and for `r-1<=j<s`, (7)--(8) give `B_j=H^-j tensor Q_j`.
 
-## 4. Determinants force a zero-degree second spectral section
+### 4. Determinants force a zero-degree second spectral section
 
 The complementary middle pair in (6) is `(r-1,s-1)`. Its two ranks are
 `r`, with degrees
@@ -212,7 +212,7 @@ initial generator `g_s` modulo `f_r`. The full generic coprimality in
 (1) says that this section is a unit on the entire generic root scheme,
 including its nilpotents.
 
-## 5. Why nilpotents and special fibers cannot hide zeros
+### 5. Why nilpotents and special fibers cannot hide zeros
 
 The full root `Z` is an effective Cartier divisor in a smooth surface
 and is finite flat over `C`. Thus it is one-dimensional CM, and every
@@ -245,7 +245,7 @@ existence of a uniform abstract second quotient relation; that relation
 need not be a globally lifted second polynomial line. This distinction
 is required by R-0008 and is preserved here.
 
-## 6. The uniform quotient forces normal flatness
+### 6. The uniform quotient forces normal flatness
 
 Let
 
@@ -307,7 +307,7 @@ algebra is itself a uniform fiberwise binary complete intersection.
 This conclusion was not assumed in Sections 2--5; it follows from
 their spectral section and the top-line comparison.
 
-## 7. Arbitrary conormal: the resultant upgrade
+### 7. Arbitrary conormal: the resultant upgrade
 
 The projective normal-flatness conclusion actually requires no balanced
 splitting of `E`. Let `C` again be a smooth connected projective curve,
@@ -394,7 +394,7 @@ argument is recorded in
 [the normal-flatness proposal](../normal-geometry/normal_flatness_and_filtered_ci.md#2026-10-19-filtered-generic-ci-normal-flatness);
 that broader variant is not needed as a premise here.
 
-## 8. Independent pure-power shortcut
+### 8. Independent pure-power shortcut
 
 For the moving-power specialization, write the moving direction as
 `M_1 subset V tensor O_C`, `deg M_1=-e<0`, so the coefficient line in
@@ -431,7 +431,7 @@ pure-power first relation and full generic coprime CI initial ideal on
 does not require proving that all late ordinary powers are saturated,
 and it does not assume everywhere coprimality in advance.
 
-## 9. Adversarial checks and retained boundaries
+### 9. Adversarial checks and retained boundaries
 
 * **Saturation of the actual first relation is indispensable.** If
   `K_r=R(-D0)` for an effective nonzero divisor, multiplying actual
