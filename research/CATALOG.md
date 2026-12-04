@@ -154,10 +154,10 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0004: recorded references (dependencies) [STCI-R-0002, STCI-R-0003]; no synthesized accepted route.
 - STCI-R-0006: recorded references (dependencies) [STCI-R-0005]; no synthesized accepted route.
 - STCI-R-0007: recorded references (dependencies) [STCI-R-0005, STCI-R-0006]; no synthesized accepted route.
-- STCI-R-0008: finite-flat root divisor and Picard descent; joint premises []; proof `research/arguments/spectral/moving_power_and_spectral_roots.md#2026-10-14-generalization-spectral-root-curve-relations`; review accepted, inherited at `research/arguments/spectral/moving_power_and_spectral_roots.md#2026-10-14-generalization-spectral-root-curve-independent-audit`.
+- STCI-R-0008: finite-flat root divisor and Picard descent; joint premises []; proof `research/arguments/spectral/moving_power_and_spectral_roots.md#root-curve-descent-and-the-geometry-of-moving-binary-relations`; review accepted, inherited at `research/arguments/spectral/moving_power_and_spectral_roots.md#moving-first-relations-spectral-descent-criterion-and-elliptic-gap-examples`.
 - STCI-R-0009: recorded references (dependencies) [STCI-R-0008]; no synthesized accepted route.
 - STCI-R-0011: recorded references (dependencies) [STCI-R-0008]; no synthesized accepted route.
-- STCI-R-0011: doubled-divisor Picard injectivity and component degrees; joint premises []; proof `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#a-doubled-divisor-obstruction-to-nonreduced-moving-spectral-roots`; review accepted, inherited at `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#2026-10-19-spectral-nonreduced-root-independent-audit`.
+- STCI-R-0011: doubled-divisor Picard injectivity and component degrees; joint premises []; proof `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#a-doubled-divisor-obstruction-to-nonreduced-moving-spectral-roots`; review accepted, inherited at `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#independent-audit-double-divisor-picard-detection-and-nonreduced-moving-roots`.
 - STCI-R-0013: recorded references (dependencies) [STCI-R-0001, STCI-R-0010]; no synthesized accepted route.
 - STCI-R-0014: recorded references (dependencies) [STCI-R-0001, STCI-R-0008, STCI-R-0010, STCI-R-0011, STCI-R-0013]; no synthesized accepted route.
 - STCI-R-0015: recorded references (dependencies) [STCI-R-0013]; no synthesized accepted route.
