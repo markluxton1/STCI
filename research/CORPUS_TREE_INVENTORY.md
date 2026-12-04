@@ -29,7 +29,7 @@ The **status** field distinguishes source-inspected files from files known only 
 
 ## All files
 
-The [complete 516-row historical table](https://github.com/markluxton1/STCI/blob/10800788325e90fb0d40589d401190f439a9bfaf/research/CORPUS_TREE_INVENTORY.md#all-files)
+The [complete 516-row historical table](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/CORPUS_TREE_INVENTORY.md#all-files)
 is preserved verbatim at an immutable Git snapshot, including every path,
 byte count, structural status and proposed action. Consult that table for
 historical reconciliation rather than loading it during current research.
