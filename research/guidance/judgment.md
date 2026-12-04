@@ -25,7 +25,10 @@ established mathematics, unexplained part and what the inquiry could teach.
 Search the literature first. Compare consequential directions with the
 strongest relevant alternative, including neglected constructions. Revisit
 parked routes when new mathematics changes the reason for stopping.
-Bound the initial commitment, not the method or outcome.
+Treat prior research priorities and interpretations as revisable, not as
+mathematical premises. Follow the
+[lead startup policy](delegation.md#starting-a-research-lead) when reassessing
+the agenda. Bound the initial commitment, not the method or outcome.
 
 Develop promising connections far enough to exhibit a construction, map,
 comparison or informative failure. Tractability, a neighboring case or
