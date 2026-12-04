@@ -683,3 +683,37 @@ eight for a ramification point, so there the meeting must
 be unramified. Thus two of the filters on the elliptic
 octic have a direct quintic analogue, while neither
 establishes full inverse support or any descent.
+
+
+### What the cube-root ratio requires of the actual double locus
+
+In the genus-one sextic lane the full conductor on the del
+Pezzo normalization is the invertible ideal
+\(\mathcal O_X(-3H)\), by finite duality, since
+\(\omega_X=\mathcal O_X(-H)\) and
+\(\omega_S=\mathcal O_S(2H)\).
+Thus the upstairs conductor is a Cartier divisor of degree
+eighteen. The downstairs conductor ideal is the same
+ideal pushed forward. Subtracting its Hilbert polynomial
+\(3n^2-15n+19=\chi(\mathcal O_X((n-3)H))\) from that of
+the sextic gives \(9n-8\): the actual downstairs conductor
+scheme has degree nine and arithmetic genus nine. These
+are scheme identities, not an assertion that a reduced
+degree-nine curve is covered by a flat double cover.
+
+For a curve in the closure of the ordered distinct pairs
+\((p,q)\) on \(X\) over the same generic conductor component,
+compare \(e(p)/e(q)\) in their common pulled-back frame
+of \(\mathcal O_S(2H)\). This ratio is a constant cube
+root because \(e^3\) descends. If that ordered-pair curve
+is invariant under swapping, its ratio equals its inverse,
+and hence is one. Also a nontrivial-ratio curve cannot meet
+the diagonal above a point outside \(C\): near such a point
+choose a common frame with both section values units, and
+at coincidence their ratio specializes to one. Therefore
+the required nontrivial ratio must occur on an ordered-pair
+curve exchanged with a different one, with no diagonal
+limit outside \(C\). In particular a generic pinch there
+would rule out that curve as the source of the cube-root
+gluing. This is a condition on projection centers and the
+actual conductor, not on abstract normalizations.
