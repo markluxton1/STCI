@@ -658,3 +658,28 @@ point the bound permits at most ten. This excludes
 total ramification there even when the degree-three map
 is not Galois. It does not exclude simple ramification,
 endpoints, or meetings at several points.
+
+
+The same residual calculation applies to an anticanonically
+polarized Gorenstein normalization of degree \(a\), under
+the same generically regular, order-one, finite birational
+projection and ruling conditions. The formulas are
+\[
+  p_a(R)=a-4,\qquad \deg_R(A,B)=(a-1,a-3),\qquad
+  \operatorname{length}(C\cap R)=6,\qquad
+  \operatorname{length}(\operatorname{coker}s')=4a-12 .
+\]
+In particular the
+[genus-one quintic del Pezzo lane](../../arguments/carriers/quintic_conormal_and_factor_geometry.md#6-sectional-genus-one-forces-a-single-a4-normalization)
+has residual length eight and ruling degrees \((4,2)\).
+Its quadric order is one: a quintic cut on the quadric
+could not contain \(2C\), by bidegrees. In the smooth
+residual lane with reduced image, a sole underlying
+meeting has graph contact at least nine. An endpoint is
+impossible, since the degree-two ruling has order at most
+two there whereas the cube of the other ruling has order
+at least three. At a nonendpoint the coincidence bound is
+eight for a ramification point, so there the meeting must
+be unramified. Thus two of the filters on the elliptic
+octic have a direct quintic analogue, while neither
+establishes full inverse support or any descent.
