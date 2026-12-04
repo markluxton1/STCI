@@ -15,8 +15,8 @@ dependencies: []
 evidence:
   - "research/arguments/carriers/actual_pair_top_socle_and_colength.md"
   - "research/arguments/carriers/carrier_conductor_differential_comparison.md#the-actual-differential-has-a-smaller-zero-divisor"
-independent_audits:
-  - "research/arguments/carriers/normal_index_socle_and_torsion.md"
+  - "research/arguments/carriers/normal_index_socle_and_torsion.md#2026-10-14-generalization-transverse-socle-independent-audit"
+independent_audits: []
 proofs:
   - name: conductor Jacobian and actual top-power lattices
     at: "research/arguments/carriers/actual_pair_top_socle_and_colength.md#exact-top-socle-divisor-and-normalized-thickening-colength-for-an-actual-pair"

@@ -340,7 +340,7 @@ The remaining necessary work includes admissible four-coordinate projections, fu
 
 [STCI-R-0004](../../results/projection_phase_reduction.md) reduces these admissible families to constructible phase images and torsion-coset questions, but does not compute those images or cosets.
 
-See the [independent review](https://github.com/markluxton1/STCI/blob/a69956b9a4d4c0c1a7a5c23ce6442885e6fcef2d/research/notes/2026-10-14-generalization-cartier-lift-independent-audit.md), which checks the necessary classification and leaves actual incidence open. The proposed decision procedures have not been executed on these families.
+The [singular-normalization and cone polarization argument](https://github.com/markluxton1/STCI/blob/a69956b9a4d4c0c1a7a5c23ce6442885e6fcef2d/research/notes/2026-10-14-generalization-cartier-lift-independent-audit.md) retains the minimal-degree classification proof, cone Picard calculation and downstairs Cartier consequence. The proposed projection and descent decision procedures have not been executed on these families.
 
 ## Literature
 

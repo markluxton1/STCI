@@ -17,8 +17,7 @@ evidence:
   - "research/arguments/carriers/genus_two_nonendpoint_proof.md"
   - "research/arguments/carriers/genus_two_endpoint_proof.md"
   - "research/arguments/carriers/genus_two_endpoint_local_corrections.md"
-independent_audits:
-  - "research/arguments/carriers/quartic_carrier_proof.md#9-verification-and-logical-boundaries"
+independent_audits: []
 proofs:
   - name: exhaustive normal and nonnormal carrier proof
     at: "research/arguments/carriers/quartic_carrier_proof.md#why-a-degree-four-carrier-cannot-have-a-mate"
@@ -72,7 +71,7 @@ reducible or repeated equations. The [factor argument and cubic literature
 input](../frameworks/carrier-normalization/degree_exclusions.md#52-factors-and-the-degree-bound) give the
 precise reduction.
 
-The unrestricted characteristic-zero existence question remains **open**.
+The [certificate hypotheses and logical boundaries](../arguments/carriers/quartic_carrier_proof.md#9-verification-and-logical-boundaries) delimit the normal-graph, weighted simple-elliptic and genus-one computations. The unrestricted characteristic-zero existence question remains **open**.
 This theorem does not cover every smooth rational quartic embedding,
 compute common-quartic ancestor incidence, or exclude arbitrary higher-
 degree carriers and entirely thick pairs.
