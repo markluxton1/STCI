@@ -62,8 +62,10 @@ B=R[x,y]/(x^2,y^2-a(t)x),\qquad \operatorname{ord}_t(a)=d_p.\tag{2}
 \]
 
 At a defect the ambient ideal is exactly
-\(I_Z=(x^2,y^2-a(t)x)\) in \(k[[t,x,y]]\), as in (3); at a primitive
-point it is \((m,l^4)\). The same lemma identifies the common divisor
+\[
+I_Z=(x^2,y^2-a(t)x)\subset k[[t,x,y]].\tag{3}
+\]
+At a primitive point it is \((m,l^4)\). The same lemma identifies the common divisor
 of the first symbols of the actual generators as precisely \(D\).
 Here \(M=\ker(E\twoheadrightarrow L)=\mathcal O(-7-e)\), so those
 symbols are sections of \(M(16)\).
