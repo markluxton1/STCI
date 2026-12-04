@@ -18,6 +18,16 @@ dependencies:
 evidence:
   - "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md"
 independent_audits: []
+
+proofs:
+  - name: movement-two divisor exhaustion
+    at: "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#6-exhaustive-movement-two-list"
+    using: 
+      - STCI-R-0013
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#exact-arithmetic-support-and-boundary-checks"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -69,7 +79,7 @@ arbitrary STCI presentation to this class is known here.
 
 ## Proof, verification, and acceptance
 
-The audit verifies global degree and first-blowup inequalities and a complete signed-divisor/discriminant argument; the exact Python arithmetic verifier cross-checks the finite candidate list but is not used in place of an exhaustion proof.
+The [movement-two exhaustion](../arguments/normal-geometry/normal_flatness_and_filtered_ci.md#6-exhaustive-movement-two-list) uses the generator bounds of R-0013 and an exact discriminant/divisor factorization. The [abstract bundle realizations](../arguments/normal-geometry/normal_flatness_and_filtered_ci.md#abstract-bundle-realizations-of-the-six-rows) explain why the generator sequence alone cannot eliminate these rows.
 
 
 ## Limitations
