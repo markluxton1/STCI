@@ -23,7 +23,7 @@ independent_audits: []
 proofs:
   - name: saturated layer generation defects and quotient resultant
     at: "research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#first-relation-defects-and-the-effective-resultant-budget"
-    using: []
+    using: [STCI-R-0092, STCI-R-0093]
     review:
       state: accepted
       basis: inherited
@@ -50,7 +50,7 @@ The quotient-relation resultant defines an effective divisor Delta supported on 
 
 ## Proof, verification, and acceptance
 
-The [defect and resultant proof](../arguments/spectral/spectral_torsion_and_syzygy_splitting.md#first-relation-defects-and-the-effective-resultant-budget) uses the [saturated Gorenstein pairings](../arguments/spectral/saturated_duality_and_moving_powers.md#2-saturation-and-perfect-complementary-pairings) and the [local exact-order normal-flatness theorem](../arguments/normal-geometry/normal_flatness_and_filtered_ci.md#local-normal-flatness-theorem), not R-0010 applied to a nonsaturated first relation. The [complementary defect calculation](../arguments/spectral/spectral_torsion_and_syzygy_splitting.md#independent-audit-first-relation-defects-and-the-effective-resultant-budget) retains the generation lengths, degree signs and gap-two local classification. R-0010 is the zero-defect comparison; R-0011 is used only for the optional repeated-root strengthening. The stronger pure-power payment has the additional restriction s-r>=2.
+The [defect and resultant proof](../arguments/spectral/spectral_torsion_and_syzygy_splitting.md#first-relation-defects-and-the-effective-resultant-budget) uses the [saturated Gorenstein pairings R-0092](saturated_complementary_pairings.md) and the [local exact-order theorem R-0093](local_exact_order_normal_flatness.md), not R-0010 applied to a nonsaturated first relation. The [complementary defect calculation](../arguments/spectral/spectral_torsion_and_syzygy_splitting.md#independent-audit-first-relation-defects-and-the-effective-resultant-budget) retains the generation lengths, degree signs and gap-two local classification. R-0010 is the zero-defect comparison; R-0011 is used only for the optional repeated-root strengthening. The stronger pure-power payment has the additional restriction s-r>=2.
 
 
 ## Limitations
