@@ -6,7 +6,7 @@ The plane result and its broader two-fixed-coordinate sublane are [R-0017](../..
 
 ## Plane normalization: actual support but no descending power
 
-## 1. An explicit finite normalization
+### 1. An explicit finite normalization
 
 On `P2_(s:t:z)` put `c=(z=0)`, and define
 
@@ -56,7 +56,7 @@ the degree and the signs directly. On the source,
 
     f*A=s^15 z,             f*B=s^8 z^4.
 
-## 2. Full reduced inverse support, including infinity
+### 2. Full reduced inverse support, including infinity
 
 Restriction to `z=0` gives exactly `C0`. Its parametrization is an
 isomorphism: the coordinates `X1/X0=t/s` and `X2/X3=s/t` provide the
@@ -75,7 +75,7 @@ on `C0` exactly when `z=0`. Consequently
 There are no isolated extra inverse points. This is an actual realization
 of the full-singleton plane normalization model before the mate condition.
 
-## 3. Every positive mate degree is excluded
+### 3. Every positive mate degree is excluded
 
 Suppose a homogeneous form `G` of positive degree `b` cut out exactly
 `C0` set-theoretically on `X`. Its pullback is a nonzero section of
@@ -104,7 +104,7 @@ and has no set-theoretic mate in any positive degree.
 
 This excludes this carrier, not all integral degree-sixteen carriers.
 
-## 4. An eleven-parameter family with the same obstruction
+### 4. An eleven-parameter family with the same obstruction
 
 Let `alpha!=0` and let `P(s,t,z)` be an arbitrary homogeneous cubic. Replace
 (1) by
@@ -141,7 +141,7 @@ again impossible. Every member of (8), including the nonbirational
 members, has no mate on its image. Only its birational members belong to
 the degree-sixteen normalization model in STCI-Q-0001.
 
-## 5. Exact birational locus of (8)
+### 5. Exact birational locus of (8)
 
 Write uniquely
 
@@ -167,7 +167,7 @@ they are not extra normalizations in STCI-R-0002. The first case is the
 nonempty explicitly determined open locus of actual normalizations within
 this family. The all-degree obstruction (11) holds throughout that locus.
 
-## 5a. Every full-singleton projection with the first two coordinates fixed
+### 5a. Every full-singleton projection with the first two coordinates fixed
 
 There is a stronger exclusion than the explicit family (8). Consider any
 four sections of `O_P2(4)` with
