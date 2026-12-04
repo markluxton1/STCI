@@ -186,7 +186,7 @@ Under generic order one of \(\alpha\) on components of weight at least three,
 \[
  K=J:I^2.                                                       \tag{WC14}
 \]
-The latter group is dual by liaison to \(H^1(\mathcal I_T(2a-4))\), with \(T=\operatorname{Proj}(S/(J:K))\); under (WC14), \(T\) is the pure truncation of generic lengths \(\min(n_i,2)\). The connecting class still depends on the actual mate. These tests do not kill either obstruction; the following example illustrates the first stage.
+The lifting group \(H^1(\widetilde K(c))\) is dual by liaison to \(H^1(\mathcal I_T(2a-4))\), with \(T=\operatorname{Proj}(S/(J:K))\); under (WC14), \(T\) is the pure truncation of generic lengths \(\min(n_i,2)\). The connecting class still depends on the actual mate. These tests do not kill either obstruction; the following example illustrates the first stage.
 
 ### A balanced actual source with a local cofactor defect
 

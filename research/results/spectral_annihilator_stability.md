@@ -18,7 +18,7 @@ proofs:
 
 ## Scope
 
-Over an algebraically closed field \(k\) of characteristic zero, take an actual proper homogeneous CI \(A=k[z,w,x,y]/(F_a,G_b)\) whose entire cycle consists of interior translated quartics. Write \(B=k[z,w]\), \(K=k(z,w)\), \(D=\operatorname{Nil}(A)\), \(C=A/D\), \(L=\operatorname{Ann}_A D\), \(e=a+b-2\). Use the actual finite free projection \(A/B\) and its residue identification \(L=C_B^*(-e)\). Let \(q=xy/(zw)\) in \(A_K\), and \(Q=\mu_q\). The values of \(q\) on reduced branches are \(q_i=u_i/v_i\), in the homogeneous mark frame of the [spectral account](../arguments/torus/annihilator_spectral_endomorphisms.md#1-the-actual-operators-and-the-three-determinant-conventions).
+Over an algebraically closed field \(k\) of characteristic zero, take an actual proper homogeneous CI \(A=k[z,w,x,y]/(F_a,G_b)\) whose entire cycle is \(\sum_i n_i[C_i]\) of interior translated quartics. Put \(Y=\operatorname{Proj}(A/D)\), \(m=\sum_i n_i\), and \(M_1=\sum_i n_iq_i\). Write \(B=k[z,w]\), \(K=k(z,w)\), \(D=\operatorname{Nil}(A)\), \(C=A/D\), \(L=\operatorname{Ann}_A D\), \(e=a+b-2\). Use the actual finite free projection \(A/B\) and its residue identification \(L=C_B^*(-e)\). Let \(q=xy/(zw)\) in \(A_K\), and \(Q=\mu_q\). The values of \(q\) on reduced branches are \(q_i=u_i/v_i\), in the homogeneous mark frame of the [spectral account](../arguments/torus/annihilator_spectral_endomorphisms.md#1-the-actual-operators-and-the-three-determinant-conventions).
 
 ## Statement
 
@@ -26,7 +26,7 @@ There is an exact stability criterion
 \[
  QL\subseteq L\quad\Longleftrightarrow\quad\text{all spectral values }q_i\text{ agree}.
 \]
-If they agree with \(q_0\), the action on \(L\) is scalar \(q_0\). In general, for \(s=\#\{q_i\}\), the finite graded sum \(L^{\mathrm{sp}}=\sum_{j=0}^{s-1}Q^jL\) is \(Q\)-stable in \(L_K\); it changes the integral lattice, and does not recover the full weighted characteristic polynomial of \(A_K\).
+If they agree with \(q_0\), the action on \(L\) is scalar \(q_0\). In general, for \(s=\#\{q_i\}\), the finite graded sum \(L^{\mathrm{sp}}=\sum_{j=0}^{s-1}Q^jL\) is \(Q\)-stable in \(L_K\); it changes the integral lattice, and does not in general recover the full weighted characteristic polynomial of \(A_K\).
 
 ## Proof
 

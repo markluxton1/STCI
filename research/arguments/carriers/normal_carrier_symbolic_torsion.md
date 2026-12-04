@@ -87,82 +87,11 @@ claim that a torsion class exists on arbitrary normal hypersurfaces.
 
 ### 2. A self-contained rational-ample local detection theorem
 
-**Theorem.** Let `X` be a normal integral projective surface over an
-algebraically closed field of characteristic zero. Let `C subset X`
-be a smooth rational prime curve for which some positive multiple
-`m C` is an ample Cartier divisor. Then localization gives an
-injection
-
-```
-Tor Cl(X) -> product_{P in C} Cl(O_X,P).
-```
-
-More precisely, the order of any torsion Weil class `T` is exactly
-the least common multiple of its local class orders at points of
-`C`. Only finitely many singular points can contribute.
-
-The hypothesis on `C` is satisfied by a mate: if `div(G)=m C` on a
-projective hypersurface, then `O_X(m C)=O_X(b)` is ample. No claim
-that reduced `C` itself is Cartier is used.
+The [rational-ample local detection theorem R-0112](../../results/rational_ample_curve_torsion_detection.md) applies to a normal integral projective surface in characteristic zero with a smooth rational prime curve C such that some positive multiple mC is ample Cartier. The order of any torsion Weil class equals the least common multiple of its local class orders on C. It uses a connected cyclic cover and connectedness of the pulled-back ample divisor, not a Picard theorem for the whole surface.
 
 #### Proof by a connected cyclic cover
 
-First suppose a torsion class `T` is Cartier at every point of `C`,
-and let its exact order be `t>1`. Choose a representing Weil divisor
-`D` and a rational function `f` with `div(f)=tD`. Form the cyclic
-cover associated with a `t`-th root of `f`, taking the normalization
-in that function-field extension.
-
-The extension has degree exactly `t`. Indeed, since the ground
-field contains all roots of unity, a reducible Kummer polynomial
-`Z^t-f` would make `f` a `p`-th power for some prime `p|t`. The
-equality of divisors would then make `(t/p)D` principal, contradicting
-the exact order of `T`. Thus the resulting finite normal projective
-surface `Y` is integral and connected. Finiteness of normalization
-holds for varieties over a field.
-
-Equivalently, this is the standard reflexive cyclic algebra built
-from the powers of `O_X(D)`. In codimension one it is an unramified
-Kummer cover: the valuations of `f` are divisible by `t` and `t` is
-invertible. Thus it is quasi-etale. Wherever `D` is Cartier, the
-reflexive sheaf is an actual line bundle and its torsion
-trivialization defines a finite etale `mu_t`-torsor. Since `D` is
-Cartier at all points of `C`, the cover is finite etale on a
-neighborhood of `C`.
-
-Its restriction over `C=P^1` is a finite etale cover of degree `t`.
-Such a cover is the disjoint union of `t` copies of `P^1`: for each
-connected component, Riemann--Hurwitz for an unramified separable
-cover gives `2g-2=-2d`, forcing `d=1`. Therefore the support of
-`pi^*(m C)` is disconnected.
-
-On the other hand, `pi^*(m C)` is an ample effective Cartier divisor
-on the normal integral projective surface `Y`. Its support must be
-connected. Here is a direct proof retaining the possibly singular
-surface. A normal surface is Cohen--Macaulay and has a dualizing
-sheaf. For an ample effective Cartier divisor `A`, Serre duality
-and Serre vanishing give, for all sufficiently large `n`,
-
-```
-H^1(Y,O_Y(-nA)) = H^1(Y,omega_Y(nA))^* = 0.
-```
-
-Since `H^0(Y,O_Y)=k` and `H^0(Y,O_Y(-nA))=0`, the exact sequence
-of `nA` gives `H^0(nA,O_{nA})=k`. Disconnected support would give a
-nontrivial idempotent and at least two independent global sections,
-a contradiction.
-
-Hence a torsion class Cartier along `C` must be zero. Now let `T`
-have order `t`, and let `h` be the least common multiple of its local
-orders along `C`. Each local order divides `t`, so `h|t`. The class
-`hT` is Cartier at every point of `C`; Cartierness is open, so it is
-Cartier on a neighborhood of `C`. It is torsion and therefore zero
-by the preceding argument. Thus `t|h`, and `t=h`.
-
-This proof does not use simple connectedness of the entire surface,
-the Picard group of a hypersurface, or smoothness of `Y`. In positive
-characteristic the same proof applies to torsion of order prime to
-the characteristic. No assertion about wild `p`-torsion follows.
+The [complete cyclic-cover proof](../../results/rational_ample_curve_torsion_detection.md#proof) also retains the prime-to-characteristic qualification. A torsion class Cartier along C must be trivial; applying this to the least common multiple of its local orders yields the order formula.
 
 ### 3. Exact index formula on every normal `C0` carrier
 
@@ -1450,8 +1379,7 @@ singular points or their D_n higher-jet complexity.
 
 For s <= 4, (14) forces integer a <= 6. Accepted low-degree exclusions
 leave only a=5,6. The actual indices divide12, hence the accepted
-Cartier integrality gives a | 192 and eliminates a=5. The accepted
-index/torsion theorem then gives the minimal degree pair (a,b)=(6,8),
+Cartier integrality gives a | 192 and eliminates a=5. The [exact index theorem R-0113](../../results/normal_carrier_hodge_and_exact_index.md#exact-mate-degree) then gives the minimal degree pair (a,b)=(6,8),
 with R=12 and n=12. Equivalently one can use the accepted index12
 reduction first and apply the sharper local formula below.
 

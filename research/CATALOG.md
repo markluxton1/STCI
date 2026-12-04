@@ -119,6 +119,9 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0108](results/spectral_annihilator_stability.md) | Spectral stability of the nilradical annihilator | residue duality and connected reduced support: accepted | [scope](results/spectral_annihilator_stability.md#scope) |
 | [STCI-R-0109](results/unit_power_nilpotent_descent.md) | Unit powers cannot repair nilpotent descent defects | finite logarithm and minimal reduced exponent: accepted | [scope](results/unit_power_nilpotent_descent.md#scope) |
 | [STCI-R-0110](results/pure_normalization_quotient_descent.md) | Purity of the normalization quotient gives generic-to-global descent | support of the section obstruction: accepted | [scope](results/pure_normalization_quotient_descent.md#scope) |
+| [STCI-R-0111](results/doubled_divisor_picard_injectivity.md) | Picard injectivity on a doubled divisor of positive bidegree | ambient logarithmic Chern class and ruling cohomology: accepted | [scope](results/doubled_divisor_picard_injectivity.md#scope) |
+| [STCI-R-0112](results/rational_ample_curve_torsion_detection.md) | Local detection of Weil-class torsion along an ample rational curve | connected cyclic cover and ample support connectedness: accepted | [scope](results/rational_ample_curve_torsion_detection.md#scope) |
+| [STCI-R-0113](results/normal_carrier_hodge_and_exact_index.md) | Hodge equality and exact mate degrees on normal hypersurface carriers | Hodge index and flat-cohomological Lefschetz saturation: accepted | [scope](results/normal_carrier_hodge_and_exact_index.md#scope) |
 
 ## Arguments
 
@@ -184,7 +187,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0010: local Hilbert envelope and DVR flatness; joint premises [STCI-R-0093]; proof `research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#local-normal-flatness-theorem`; review accepted, inherited at `research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#exact-arithmetic-support-and-boundary-checks`.
 - STCI-R-0010: saturated duality and degree-zero resultant; joint premises [STCI-R-0092]; proof `research/arguments/spectral/saturated_duality_and_moving_powers.md#projective-normal-flatness-by-duality-and-resultants`; review accepted, inherited at `research/arguments/spectral/saturated_duality_and_moving_powers.md#7-arbitrary-conormal-the-resultant-upgrade`.
 - STCI-R-0011: recorded references (dependencies) [STCI-R-0008]; no synthesized accepted route.
-- STCI-R-0011: doubled-divisor Picard injectivity and component degrees; joint premises []; proof `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#a-doubled-divisor-obstruction-to-nonreduced-moving-spectral-roots`; review accepted, inherited at `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#independent-audit-double-divisor-picard-detection-and-nonreduced-moving-roots`.
+- STCI-R-0011: doubled-divisor Picard injectivity and component degrees; joint premises [STCI-R-0111]; proof `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#a-doubled-divisor-obstruction-to-nonreduced-moving-spectral-roots`; review accepted, inherited at `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#independent-audit-double-divisor-picard-detection-and-nonreduced-moving-roots`.
 - STCI-R-0012: forced primitive triple and integral Laurent obstruction; joint premises []; proof `research/arguments/arithmetic/z4_lifting_and_deformation.md#flat-deformation-and-integral-triple-obstruction`; review accepted, inherited at `research/arguments/arithmetic/z4_lifting_and_deformation.md#exact-computational-support-and-scope`.
 - STCI-R-0013: recorded references (dependencies) [STCI-R-0001, STCI-R-0010]; no synthesized accepted route.
 - STCI-R-0013: actual generator filtration and movement-one arithmetic; joint premises [STCI-R-0010, STCI-R-0096]; proof `research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#generator-sequence-and-movement-one`; review accepted, inherited at `research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#exact-arithmetic-support-and-boundary-checks`.
@@ -224,7 +227,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0033: quadratic relation lifting and factor extraction; joint premises [STCI-R-0032]; proof `research/arguments/equations/global_lifting_interfaces.md#quadratic-formal-neighborhood-obstruction-to-zero-defect-thickenings`; review accepted, inherited at `research/arguments/equations/global_lifting_interfaces.md#constant-initial-relations-and-the-strict-c0-socle-budget`.
 - STCI-R-0034: local Cartier power and Frobenius lattice identities; joint premises []; proof `research/arguments/carriers/normal_carrier_symbolic_torsion.md#local-power-socle-identities`; review accepted, inherited at `research/arguments/carriers/normal_carrier_symbolic_torsion.md#3-the-local-normal-index-theorem`.
 - STCI-R-0035: recorded references (dependencies) [STCI-R-0034, STCI-R-0001]; no synthesized accepted route.
-- STCI-R-0035: index bound and primitive symbolic triple contradiction; joint premises [STCI-R-0001, STCI-R-0034]; proof `research/arguments/carriers/normal_carrier_symbolic_torsion.md#bounded-index-exclusion`; review accepted, inherited at `research/arguments/carriers/normal_carrier_symbolic_torsion.md#6-primitive-symbolic-triple-contradiction`.
+- STCI-R-0035: index bound and primitive symbolic triple contradiction; joint premises [STCI-R-0001, STCI-R-0034, STCI-R-0113]; proof `research/arguments/carriers/normal_carrier_symbolic_torsion.md#bounded-index-exclusion`; review accepted, inherited at `research/arguments/carriers/normal_carrier_symbolic_torsion.md#6-primitive-symbolic-triple-contradiction`.
 - STCI-R-0036: conductor Jacobian and actual top-power lattices; joint premises []; proof `research/arguments/carriers/actual_pair_top_socle_and_colength.md#exact-top-socle-divisor-and-normalized-thickening-colength-for-an-actual-pair`; review accepted, inherited at `research/arguments/carriers/actual_pair_top_socle_and_colength.md#scope-of-the-pointwise-statement`.
 - STCI-R-0037: projective-supported-incidence; joint premises []; proof `research/arguments/torus_hilbert_boundary.md#closed-incidence-and-both-full-limits`; review accepted, reconstructed at `#statement`.
 - STCI-R-0038: weight-decomposition-and-graded-nakayama; joint premises []; proof `research/arguments/torus_hilbert_boundary.md#equivariant-minimal-generator-lifting`; review accepted, reconstructed at `#statement`.
@@ -316,6 +319,9 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0108: residue duality and connected reduced support; joint premises []; proof `#proof`; review accepted, inherited at `research/results/whole_cycle_cofactor_and_spectral_comparison.md#review`.
 - STCI-R-0109: finite logarithm and minimal reduced exponent; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/conductor_descent_algebra.md#7-what-is-reusable-and-what-remains-to-compute`.
 - STCI-R-0110: support of the section obstruction; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/conductor_descent_algebra.md#7-what-is-reusable-and-what-remains-to-compute`.
+- STCI-R-0111: ambient logarithmic Chern class and ruling cohomology; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#independent-audit-double-divisor-picard-detection-and-nonreduced-moving-roots`.
+- STCI-R-0112: connected cyclic cover and ample support connectedness; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/normal_carrier_symbolic_torsion.md#normal-carriers-global-torsion-is-exactly-the-local-index-obstruction`.
+- STCI-R-0113: Hodge index and flat-cohomological Lefschetz saturation; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/normal_carrier_divisor_geometry.md#divisor-equality-and-local-socle-criteria-on-a-normal-carrier`.
 
 ## Research relationships (grouped)
 
@@ -473,3 +479,6 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0108: premise of STCI-R-0088 (spectral multiplication and the distinguished different section).
 - STCI-R-0109: no declared backlinks.
 - STCI-R-0110: premise of STCI-R-0003 (divisorial relation and full conductor descent).
+- STCI-R-0111: premise of STCI-R-0011 (doubled-divisor Picard injectivity and component degrees).
+- STCI-R-0112: no declared backlinks.
+- STCI-R-0113: premise of STCI-R-0035 (index bound and primitive symbolic triple contradiction).

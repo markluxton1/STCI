@@ -24,6 +24,7 @@ proofs:
     using: 
       - STCI-R-0001
       - STCI-R-0034
+      - STCI-R-0113
     review:
       state: accepted
       basis: inherited
@@ -54,6 +55,6 @@ Required hypotheses:
 
 ## Dependencies and limitations
 
-Dependencies: STCI-R-0034, STCI-R-0001. The proof also uses the inherited Cartier-ray reduction and quadratic direction classes.
+Dependencies: STCI-R-0034, STCI-R-0001. The proof also uses the inherited Cartier-ray reduction, [exact mate-degree formula R-0113](normal_carrier_hodge_and_exact_index.md), and quadratic direction classes.
 - Indices six, twelve and higher are not excluded
 - No conclusion for nonnormal or entirely-thick presentations

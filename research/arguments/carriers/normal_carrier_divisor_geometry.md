@@ -6,86 +6,11 @@
 
 ## 1. A mate is equivalent to Hodge-index equality on a normal hypersurface
 
-Let `k` be algebraically closed, of arbitrary characteristic. Let
-
-```
-X subset P3_k
-```
-
-be a normal integral hypersurface of degree `a`, let `H=O_X(1)`, and let
-`C subset X` be an integral curve of degree `e`. If `C` is `Q`-Cartier, its
-rational self-intersection `C^2` is defined.
-
-**Extremal-ray theorem.** The following conditions are equivalent.
-
-1. There is a hypersurface `G` not containing `X` such that
-   `Supp(X intersect G)=C`.
-2. Some positive Cartier multiple of `C` is linearly equivalent to a
-   positive multiple of `H`.
-3. `C` is `Q`-Cartier and
-
-   ```
-   C^2=e^2/a.
-   ```
-
-4. `C` is `Q`-Cartier and its numerical class is `(e/a)H` in
-   `N^1(X)_Q`.
-
-Thus, for normal hypersurface carriers in any characteristic, there is no
-additional global torsion or ambient-lifting condition after the
-`Q`-Cartier self-intersection reaches the Hodge-index boundary.
+The [Hodge equality and exact index theorem R-0113](../../results/normal_carrier_hodge_and_exact_index.md) states that for a normal integral hypersurface X of degree a and integral curve C of degree e, a mate exists if and only if C is Q-Cartier and C^2=e^2/a, equivalently its numerical class is (e/a)H. This holds over an algebraically closed field in arbitrary characteristic.
 
 ### Proof
 
-The implications (1) => (2) => (3) are immediate but are included to fix
-the exact multiplicities. If the mate has degree `b` and divisor `mC` on
-`X`, then
-
-```
-mC ~ bH,             me=ab,
-C^2=(b/m)(H.C)=e^2/a.
-```
-
-Condition (4) also follows.
-
-Assume (3). Put
-
-```
-g=gcd(a,e),     mu=a/g,     v=e/g,
-Delta=mu C-vH in Cl(X)_Q.
-```
-
-Then
-
-```
-Delta.H=mu e-v a=0,
-Delta^2=(a/g^2)(aC^2-e^2)=0.                       (1)
-```
-
-Choose a positive integer `q` such that `L=q Delta` is Cartier. The Hodge
-index theorem for the normal projective surface `X` says that the
-intersection form is negative definite on `H^perp subset N^1(X)_R`.
-Equation (1) therefore makes `L` numerically trivial.
-
-For this upgrade use the strongest available complete-intersection theorem (extending the characteristic-zero saturation result of Hartshorne--Polini, Lemma 7.6):
-Česnavičius–Scholze, [*Purity for flat cohomology*](https://annals.math.princeton.edu/2024/199-1/p02),
-Corollary 7.2.3, proves that `Pic(X)/Z[H]` is torsion-free for
-every projective complete intersection of dimension at least two over a
-field. Cotner–Zavyalov, [*Lefschetz theorems in flat cohomology and applications*](https://www.cambridge.org/core/journals/compositio-mathematica/article/lefschetz-theorems-in-flat-cohomology-and-applications/8556201EDB51D7F2F76F5950A800CD64),
-Theorem 1.1.8, also establish triviality of the numerically trivial Picard
-scheme. Both statements apply to singular hypersurfaces in arbitrary
-characteristic. Thus L is linearly trivial.
-
-In particular some positive multiple of Delta is principal. The
-canonical section of the resulting positive Cartier multiple of C,
-transported through its equivalence to dH, lifts to an ambient degree-d
-form using the hypersurface sequence and
-`H^1(P3,O(d-a))=0`. Its restriction is nonzero and has exactly the
-required divisor. This proves (1). Hodge index gives (3) iff (4).
-No local Jacobian formula, rationality, or characteristic-zero Bertini
-is needed here. Those hypotheses are retained wherever used later.
-
-**Broader fixed-carrier scope.** Hartshorne--Polini, Lemma 7.6 ([2015](https://arxiv.org/abs/1301.3222)), already gives hyperplane saturation for possibly nonnormal surfaces in characteristic zero. The 2024 theorem extends it, rather than supplying a new characteristic-zero principle. The [normalized Hodge/ almost-Cartier theorem AC1--AC3](fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices) gives this exact mate criterion with normality dropped, provided the support is generically regular on the carrier and its actual downstairs almost-Cartier class has finite order modulo Picard. It also describes the relation to the normalization and conductor descent indices.
+The [Hodge-index and Picard-saturation proof](../../results/normal_carrier_hodge_and_exact_index.md#hodge-equality) uses Česnavičius–Scholze, Corollary 7.2.3, and Cotner–Zavyalov, Theorem 1.1.8, followed by ambient lifting via the hypersurface sequence. No further global torsion condition remains once equality holds. The [normalized Hodge/almost-Cartier criterion](fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices) treats the separate nonnormal setting.
 
 ## 2. The intrinsic local divisor is a necessary-and-sufficient mate test
 
@@ -231,48 +156,14 @@ forced double-cover canonical-map bound.
 
 ## 3. Exact exponent and minimal mate once the boundary is reached
 
-Assume the equivalent conditions of Section 1. For every point of `C` on
-`Sing(X)`, let `r_P` be the actual local Cartier index, and put
+Assume the equivalent conditions of Section 1. For the actual local Cartier indices r_P along C, put R=lcm_P r_P, g=gcd(a,e), mu=a/g, v=e/g. By [the exact mate-degree part of R-0113](../../results/normal_carrier_hodge_and_exact_index.md#exact-mate-degree), Picard saturation gives
 
-```
-R=lcm_P r_P,       g=gcd(a,e),
-mu=a/g,            v=e/g.
-```
+    RC ~ (eR/a)H,       a | eR,       mu | R.           (8)
+    t = R/mu,    b_min = v t = eR/a,                   (9)
+    n_min = R,   b = k b_min (k positive integer).      (10)
+    a divides e R                                     (11)
 
-The flat-cohomological Lefschetz theorem in §1 gives the stronger
-integral statement: RC is Cartier, and its class has torsion image in
-Pic(X)/Z[H] by existence of a mate. That quotient is torsion-free, so
-
-```
-RC ~ (eR/a)H,       a | eR,       mu | R.           (8)
-```
-
-Conversely, any mate multiplicity is a positive multiple of R by
-Cartierness. The ambient restriction map is surjective, so RC itself is
-realized by a mate. In particular the actual invariants are
-
-```
-t = R/mu,    b_min = v t = eR/a,                   (9)
-n_min = R,   b = k b_min (k positive integer).      (10)
-```
-
-The prior formula t=R/gcd(R,mu) agrees, but the saturation theorem
-rules out mu not dividing R. Its divisibility condition
-
-```
-a divides e R                                     (11)
-```
-
-strictly strengthens the earlier self-intersection integrality
-a divides e^2 R. This uses no genus restriction and holds in every
-characteristic on a fixed normal hypersurface; no assertion about the
-characteristic of the local power-socle formulas follows. The older
-rational-ample torsion-detection theorem remains valuable for general
-normal surfaces not known to have a saturated hyperplane class.
-
-This is not an effective classification of all normal carriers: computing
-`C^2`, the local indices and the full defects can still be difficult, and
-unbounded indices occur even in elementary local hypersurface models.
+This holds in every characteristic, without a genus restriction, on a specified normal hypersurface satisfying equality. The weaker local-index formula is not sufficient for existence in the absence of equality. The [rational-ample torsion-detection theorem R-0112](../../results/rational_ample_curve_torsion_detection.md) retains its wider surface scope. No characteristic extension of local Jacobian formulas follows.
 
 ## 3.5 A single cyclic-cover Euler formula for all normal carrier degrees
 
