@@ -1253,3 +1253,127 @@ The power–socle identity therefore gives
 This is an exact reformulation of the marked invariant in a
 rank-two norm equation; it is not yet a bound on \(L\).
 The branchwise parity condition alone does not bound \(T\).
+
+
+## Eighth pass: the remaining double plane has a cubic discriminant
+
+Let \(x^2=g(t,y)\) be the fixed double plane, and let
+\(\nu=\operatorname{mult}_0(g)\). Blow up the **plane base**
+at its origin, with exceptional line \(E_b\) and strict
+discriminant \(g'\), then take the normalized double cover
+\(X\) over this blowup. In a chart with exceptional parameter
+\(t\), write \(x=t^k X_1\), \(k=\lfloor\nu/2\rfloor\).
+The new equation is \(X_1^2=t^\epsilon g'\),
+\(\epsilon=\nu-2k\), so the blowup cover is normal.
+Write \(D=\eta^*E_b\) for the full exceptional Cartier divisor
+and \(D_{\mathrm{red}}\) for its underlying curve.
+This is not the ordinary point blowup of the surface.
+
+Here the same Milnor-form calculation works with an explicit
+genus term. The trace decomposition of the new double cover
+over the plane blowup \(B\) is
+\(\eta_*\mathcal O_X=\mathcal O_B\oplus\mathcal O_B(kE_b)\).
+For \(k=2\) the second summand has \(H^1\) of dimension one
+(use the two exceptional quotients \(\mathcal O_{\mathbf P^1}(-1)\)
+and \(\mathcal O_{\mathbf P^1}(-2)\)); the first has no \(H^1\).
+Thus the old \(p_g\) is one plus the residual genera.
+The relative canonical divisor is \((1-k)D\), either by
+the double-cover branch formula or by pulling back the
+residue \(dt\wedge dy/(2x)\) in a blowup chart.
+Since \(D^2=-2\), its square for \(k=2\) is \(-2\).
+Resolving any residual singularities adds their local
+canonical terms orthogonally, and the link Betti-number
+difference is \(b_1(D_{\mathrm{red}})\) by the same collapse
+argument as for a cubic cone. Hence for \(\nu=4,5\),
+\[
+   \mu_-(S)=8+c-b_1(D_{\mathrm{red}})
+                   +\sum_R\mu_-(R),
+\]
+where \(c\) counts reduced exceptional components and \(R\)
+the residual points of the normalized plane blowup.
+
+The degree-nine fixed budget first gives \(\nu\le5\) from
+\(\mu(g)=\mu(S)\le23\) and \(\mu(g)\ge(\nu-1)^2\).
+The double plane is Du Val for \(\nu\le2\), so consider
+\(\nu=5,4\).
+
+### Multiplicity five is too expensive
+
+The exceptional curve of the cover is a double rational
+line, so the baseline is nine and the residual budget
+at most four. In particular every residual point is Du Val.
+At a root of multiplicity \(j\) of the initial quintic
+on \(E_b\), the local plane branch curve of the residual
+double plane is \(t g'=0\), with
+\(I(t,g')=j\). The plane Milnor addition formula gives
+\(\mu(tg')=\mu(g')+2j-1\ge2j-1\), allowing \(\mu(g')=0\)
+at a smooth point. Over all roots this consumes at least
+\(10-\#\mathrm{roots}\ge5\) residual directions, contrary
+to the budget.
+
+### Multiplicity four violates the mixed Cartier condition
+
+By the odd norm test, any discriminant branch transverse in
+direction to the projected smooth mark must have even
+multiplicity (its intersection with that mark is its
+multiplicity). Thus the total quartic tangent multiplicity
+is even in every direction other than the marked direction,
+and it is even there as well because the total is four.
+The initial quartic is a square. The new exceptional divisor
+is the sum of two rational sections \(D_++D_-\) meeting over
+its root directions. Each has \(D\cdot D_i=-1\).
+There are either two doubled directions (baseline nine,
+residual budget four), or one quadruple direction (baseline
+ten, residual budget three). All residual points are Du Val.
+
+Write \(w=D_+\cdot D_-\), and let \(u\) be the intersection
+of the strict mark with \(D_+\). If \(a,b\) are the
+exceptional coefficients in the genuine Cartier pullback,
+\[
+              a+b=9,\qquad a+w(a-b)=9u.
+\]
+Here the strict mark meets the full exceptional Cartier divisor
+once because its projection is smooth over the parameter of
+the plane blowup. In a smooth direction of \(D\), \(u=0\) or
+\(1\). In the two-direction case the residual parameters
+are \(n,k\) (model \(UV=t^n\) or \(t^k\) preserving \(t\)),
+with \(n+k\le6\) and \(w=1/n+1/k\). If the mark is smooth
+on \(D\), label it on the positive section. Then
+\(1\le b\le4\) and \(w=b/(9-2b)\); in the range
+\(2/3\le w\le2\) only \(b=3,w=1\) is possible.
+It would have \(n=k=2\), but the unmarked crossing
+congruence fails for \(a-b=3\).
+
+At a marked crossing of this two-direction case, the source
+is \(u=p/n\), \(0<p<n\), and at the other crossing
+\(k\mid d=a-b\). The odd integer \(d\), with \(|d|\le7\),
+satisfies
+\[
+             (nk+2k+2n)d=9k(2p-n).
+\]
+Consequently \(k\) is odd, hence one or three.
+For \(k=1\), \(n=2,3,4,5\) gives respectively
+\(3n+2=8,11,14,17\), none dividing a nonzero admissible
+\(9(2p-n)\). For \(k=3\), the choices \(n=2,3\) give
+zero or \(\pm9\) on the right after dividing by \(k\),
+while \(d\ne0\) and the left coefficient is at least sixteen.
+Thus no two-direction case survives.
+
+At the unique quadruple direction the exceptional section
+is tacnodal. The preceding tacnode calculation with
+residual budget three gives \(A_1\) or \(A_3\), with
+\(w=3/2\) or \(1\) respectively. A marked crossing has
+\(u=1/2\) in either case, forcing \(a=b=9/2\).
+At a smooth direction, only \(w=1,\ b=3\) is numerically
+possible as before. In \(A_3\) the two axial branches each
+have class of order two (their axial orders are \(2,2\)),
+so unmarked Cartierness requires \(a-b\) even, contrary
+to \(a-b=3\).
+
+We conclude that the required multiplicity-two fixed point
+in the degree-nine sextic row is a double plane with
+**multiplicity-three discriminant**. Branchwise parity
+further limits the tangent directions to a triple
+direction at the mark or a simple direction at the
+mark and a doubled direction elsewhere. It does not
+yet decide either cubic-discriminant case.
