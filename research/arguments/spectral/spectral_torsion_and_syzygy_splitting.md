@@ -317,8 +317,8 @@ an injection
                                                 r<=j<s. (4)
 
 All the displayed defects can also be treated as effective length
-divisors on `C`. Write `d_i=length(P_i/J^i)`. The exact comparison of
-ordinary and saturated filtrations gives
+divisors on `C`. Write `d_i=length(P_i/J^i)`. The [exact ordinary/saturated comparison R-0095](../../results/ordinary_saturated_filtration_comparison.md)
+gives
 
     tau_j=d_(j+1)-d_j+c_j, c_j<=d_j, d_r=0.          (5)
 
@@ -665,7 +665,8 @@ These map assertions pass. In particular, using `c_s` for the **cokernel** lengt
 
 ### 3. The sharper first-defect upper budget
 
-Write `d_i=length(P_i/J^i)` and let `c_i` denote the generation-cokernel length. The ordinary-to-saturated exact comparison yields
+Write `d_i=length(P_i/J^i)` and let `c_i` denote the generation-cokernel length. The [ordinary-to-saturated exact comparison R-0095](../../results/ordinary_saturated_filtration_comparison.md)
+yields
 
     tau_i=d_(i+1)-d_i+c_i.
 
