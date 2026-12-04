@@ -40,6 +40,6 @@ The historical structural assessments do not certify the present head.
 
 ## Interpretation
 
-- Every blob from the pinned tree appears **once** in this table. Directories are excluded.
+- Every blob from the pinned tree appears **once** in the linked historical table. Directories are excluded.
 - Role labels are routing hints based on path and extension; they do not certify proofs, dependencies, executable validity, or whether a file is redundant.
 - For current-head inventory, regenerate from the current branch tree and update the pinned commit, rather than silently mixing snapshots.
