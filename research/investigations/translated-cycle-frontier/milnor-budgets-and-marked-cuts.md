@@ -79,7 +79,10 @@ a common ruling root would be a line in the CI. Their degree-four
 Wronskian is nonzero. The normal determinant is nonzero on at least
 one branch, which is simple. Off the two endpoints an individual
 translate is disjoint from all others, so the determinant has no
-other zeros there. The same connecting map and ramification bound
+other zeros there. If both occupied branches are simple, the outside
+weight is seven and the assertion holds immediately. Otherwise the
+normal determinant vanishes on the nonsimple branch, so the same
+connecting map and ramification bound
 give orders \(14,14\) on the simple branch. These steps do not use
 that all supports lie on \(Q\).
 
