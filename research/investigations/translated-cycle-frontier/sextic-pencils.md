@@ -543,3 +543,80 @@ anticanonically polarized degree-six Du Val del Pezzo
 surface together with the actual conductor descent
 above. This makes the lane a concrete projection and
 gluing problem rather than arbitrary nonnormal sextics.
+
+
+### The genus-one del Pezzo projection has its own length-twelve inverse test
+
+Retain the anticanonical degree-six normalization \(X\) of
+a hypothetical nonnormal pencil member in the sectional-genus-one
+lane. More generally the following calculation applies to a
+finite birational projection of such an \(X\) to a sextic,
+generically regular along the marked quartic, for which its
+quadric has order one along that mark. Let \(Y=X\cap f^*Q\)
+denote the full inverse divisor of the marked target quadric
+(so \(Y\sim2H\)), and write \(Y=C+R\) for its actual
+Cohen--Macaulay residual curves. The mark \(C\) maps
+isomorphically onto the quartic. Denote the two pulled-back
+ruling bundles by \(A,B\), with conventions chosen so
+the mark has degrees \((1,3)\). Then \(\deg_R(A,B)=(5,3)\),
+since the total ruling degrees are \((6,6)\).
+No component of \(R\) can map onto \(C\): this also follows
+from generic regularity at \(C\) and the order-one cut.
+
+Adjunction gives \(\omega_Y=\mathcal O_Y(H)\) and \(p_a(Y)=7\).
+The two residual ideal sheaves on this Gorenstein curve are
+\[
+       \mathcal I_{C/Y}=\omega_R(-H),\qquad
+       \mathcal I_{R/Y}=\omega_C(-H).
+\]
+For example \(\operatorname{Hom}_Y(\mathcal O_R,\omega_Y)\)
+is the canonical module of \(R\), and the annihilator of
+\(\mathcal I_{R/Y}\) is precisely \(\mathcal I_{C/Y}\).
+This only uses that the two curves exhaust the generic
+components with their multiplicities and have no embedded
+points. From the first sequence
+\(\chi(\mathcal O_Y)=\chi(\mathcal O_C)+\chi(\omega_R(-H))\),
+using \(H\cdot R=8\), we get \(p_a(R)=2\).
+The second residual ideal restricts injectively to \(C\)
+and cuts the intersection \(C\cap R\), of length six
+(\(-\deg\omega_C(-H)=6\)).
+
+The target graph equation has bundle \(A^3B\).
+It vanishes on the marked component, so its divided
+section on \(R\) is intrinsically a section of
+\[
+                \mathcal I_{C/Y}\otimes A^3B
+                        =\omega_R\otimes A^2 ,
+\]
+using \(AB=H|_Y\). This expression is valid whether or not
+the mark is Cartier at the \(A_2\) point; no division by
+a fictitious Cartier equation of the mark is needed.
+It is nonzero at every associated point of \(R\):
+outside \(C\) a generic point of a residual component
+does not map into the target graph. It therefore embeds
+\(\mathcal O_R\) in \(\omega_R\otimes A^2\) with a
+finite cokernel of length
+\[
+ \chi(\omega_R\otimes A^2)-\chi(\mathcal O_R)
+      =2p_a(R)-2+2\deg_R A=12.
+\]
+Call the support of this cokernel the residual inverse support.
+Off \(C\) the residual ideal is the unit ideal in \(Y\),
+so this is exactly the inverse cut of the graph there.
+Thus full inverse support is equivalent to all twelve
+residual lengths being supported at the at-most-six
+points of \(C\cap R\). If \(R\) is smooth the cokernel
+is the zero divisor of an ordinary line-bundle section,
+so a length-one underlying meeting forces
+\(K_R+2A\sim12P\) at that point.
+
+This parallels the
+[elliptic inverse octic](../../arguments/carriers/elliptic_double_inverse_construction.md#fiberwise-support-and-actual-descending-equations):
+both reduce full inverse support to a length-twelve section
+on a quadric residual curve, but here the source residual has
+arithmetic genus two, and its second ruling has degree three,
+rather than two. In particular the earlier double-cover
+ramification argument does not simply transfer. The
+calculation gives a geometric support test *before* the
+cube-root conductor check. It neither produces a projection
+passing the support test nor excludes all such projections.
