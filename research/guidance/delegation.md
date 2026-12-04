@@ -43,3 +43,27 @@ Reports return findings, evidence, limits and consequences. The parent
 adjudicates them and decides whether to develop, challenge, redirect or stop.
 Reuse valid work and retire agents whose context no longer helps. No extra
 administrative hierarchy or reporting framework.
+
+## Starting a research lead
+
+Choose the handoff by purpose, not by the fact that an agent was replaced.
+
+- **Continuation:** Supply the controlling question, current working state,
+  established inputs and relevant earlier decisions; retrieve the current
+  owners and prior strategy. Reassess when new evidence warrants it.
+- **Independent reassessment:** Supply the central question, explicit user
+  constraints, established results, counterexamples and access to the
+  corpus. Initially withhold previous agents' rankings, recommendations,
+  preferred conjectures and interpretations as a starting agenda. Let the
+  lead choose questions and explain its initial mathematical assessment
+  using the relevant canonical statements and proofs. Use maps and
+  Frameworks to locate mathematics, not as a prescribed decomposition.
+
+Then compare the independent assessment with the strategic queue, prior
+interpretations and failed routes before substantial reinvestment. Revise
+the assessment in light of actual evidence, and explain consequential
+differences. Never withhold relevant facts, negative results or explicit
+user decisions for independence. Do not reproduce established proofs or
+computations merely to start fresh. If the assignment continues a specified
+question, do not silently replace it with an agenda review. No fixed cadence
+or new handoff artifact is required.
