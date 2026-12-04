@@ -23,7 +23,9 @@ algebraically closed field with two invertible. Let \(Z\) be an actual
 lci with sole reduced support \(C\), and generic transverse algebra
 \(k(C)[y]/(y^4)\). Use the saturated nilpotent-power filtration
 \(N_i=\mathcal O_Z\cap(y^i)\mathcal O_{Z,\eta_C}\); its quotients
-\(E_i=N_i/N_{i+1}\), \(0\le i\le3\), have rank one on \(C\).
+\(E_i=N_i/N_{i+1}\), \(0\le i\le3\), are line bundles on \(C\):
+saturation makes the quotients torsion-free and the generic length-four
+algebra gives their ranks.
 Put \(L=E_1\), \(E=I_C/I_C^2\), and \(M=\ker(E\twoheadrightarrow L)\).
 Let \(D\) be the zero divisor of the generically nonzero multiplication
 \(L^2\to E_2\).
