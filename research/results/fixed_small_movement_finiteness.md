@@ -13,8 +13,7 @@ dependencies:
   - STCI-R-0013
 evidence:
   - "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md"
-independent_audits:
-  - "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -36,7 +35,6 @@ For each fixed epsilon in 1,...,8 only finitely many numerical tuples (r,s;a,b) 
 
 The independent arithmetic proof treats small-order exceptional denominators using signed divisor pairs and obtains a strict large-order cutoff and integral factorization. The verifier `research/computations/global_ci_small_movement_divisor_audit.py` reproduces the counts.
 
-Full proofs and their recorded independent reconstruction reside in the linked evidence and audits above.
 
 ## Limitations
 
