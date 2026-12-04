@@ -1025,7 +1025,7 @@ load-only CAS tests are offered as a substitute for the geometric proof.
 
 The reduced singular-root exclusion requires the formal surface to be regular at **every point of the root**. An arbitrary all-orders Cartier lift or actual complete intersection need not satisfy this hypothesis.
 
-## 1. Exact scope and authority
+### 1. Exact scope and authority
 
 Work over an algebraically closed field `k` of characteristic zero with the
 fixed rational quartic `C0` and the accepted balanced normal bundle
@@ -1050,7 +1050,7 @@ not reopen the inherited proof or its accepted numerical inequalities.
 is not needed: ampleness and smoothing below hold for every finite-flat
 root of the indicated class, including components of differing slopes.
 
-## 2. Normal line, connectedness, and algebraization
+### 2. Normal line, connectedness, and algebraization
 
 Let `u` be an exceptional equation and `g` a local equation of `Vhat`.
 Since `g mod u` cuts out the Cartier divisor `Z` in `E`, `u` remains a
@@ -1087,7 +1087,7 @@ closure `W` of dimension two containing the formal branch. The dimension
 condition is `dim Z>=1`; the PDF text extraction renders its sign
 incorrectly. This is the appropriate variant for singular `Z`.
 
-## 3. Normalization still preserves the entire singular root
+### 3. Normalization still preserves the entire singular root
 
 At a closed point `z` of `Z`, the maximal-ideal completion of the chosen
 formal surface is regular of dimension two. It is a minimal completed
@@ -1125,7 +1125,7 @@ surface in `P3` and `H` is its hyperplane pullback to `T`, then
 `W` is not `E`, since `u` is nonzero on the formal surface. Thus `W` is
 the strict transform of `S` and the map to `S` is birational. `H` is nef.
 
-## 4. Independent cohomology calculation
+### 4. Independent cohomology calculation
 
 The divisor sequence tensored by `O_E(7,-1)` is
 
@@ -1153,7 +1153,7 @@ that `Z` is integral or nonsingular. Equivalently, the two proposed
 Kunneth computations have kernels `O_E(5,-r-1)` and
 `O_E(4,-r-1)` respectively and give the same vanishings.
 
-## 5. Smoothing on the fixed algebraic surface
+### 5. Smoothing on the fixed algebraic surface
 
 This is the new step. Embedded deformations of the Cartier curve `Z` in
 the smooth surface `T` have tangent space `H0(N)` and obstruction space
@@ -1207,7 +1207,7 @@ divisor, or that it yields a new embedded formal lift in `B`, is needed.
 Its only role is to permit the established ruled-surface numerical
 argument on `T` with the invariants (2).
 
-## 6. Numerical contradiction and boundary
+### 6. Numerical contradiction and boundary
 
 For `r>=2`,
 
