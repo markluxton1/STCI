@@ -14,8 +14,7 @@ evidence:
   - "research/arguments/curve/quartic_dual_flags_and_bitangents.md"
   - "research/arguments/curve/quartic_conormal_and_contact.md"
   - "https://github.com/markluxton1/STCI/blob/6880e35bb6c7ec13c2ba18cc1a0cce328e1d795f/research/computations/quartic_flag_incidence_2026_10_24.json"
-independent_audits:
-  - "research/arguments/curve/quartic_dual_flags_and_bitangents.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
