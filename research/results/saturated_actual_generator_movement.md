@@ -22,6 +22,7 @@ proofs:
     at: "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#generator-sequence-and-movement-one"
     using: 
       - STCI-R-0010
+      - STCI-R-0096
     review:
       state: accepted
       basis: inherited
@@ -47,7 +48,7 @@ The actual-generator sequence 0 -> T -> O(-4a)⊕O(-4b) -> R -> 0, where deg T=-
 
 ## Proof, verification, and acceptance
 
-The [generator-filtration proof](../arguments/normal-geometry/normal_flatness_and_filtered_ci.md#generator-sequence-and-movement-one) uses R-0010 and its second quotient-line degree calculation. Nonsplitting forces both original first symbols to be nonzero and jointly generate the relation line. Restriction to the unique quadric gives a,b>=3r; the integral determinant identity excludes movement one. The quadric argument does not need R-0001.
+The [generator-filtration proof](../arguments/normal-geometry/normal_flatness_and_filtered_ci.md#generator-sequence-and-movement-one) uses R-0010 and its second quotient-line degree calculation, together with the [strict generator filtration R-0096](strict_initial_ci_generator_filtration.md). Nonsplitting forces both original first symbols to be nonzero and jointly generate the relation line. Restriction to the unique quadric gives a,b>=3r; the integral determinant identity excludes movement one. The quadric argument does not need R-0001.
 
 
 ## Limitations
