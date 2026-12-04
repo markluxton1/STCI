@@ -176,11 +176,11 @@ that normalization or the largest conductor commutes with arbitrary
 specialization.
 
 Zero-dimensional support of a smaller common ideal may disappear when
-tensoring with `k(x)`. It supplies no missing global descent condition:
-the accepted Cohen--Macaulay conductor theorem says that the quotient
-`nu_*O_S/O_X` has no associated closed points. Actual generic membership
-on every conductor curve already implies global membership. A smaller
-common ideal introduces no new obligation because of (4).
+tensoring with `k(x)`. Apply [R-0110](../../results/pure_normalization_quotient_descent.md):
+the Cohen--Macaulay carrier gives purity of `nu_*O_S/O_X`, so actual
+generic membership on every conductor curve suffices for global
+section descent. Equation (4) ensures that the smaller common ideal
+introduces no new condition.
 
 For a uniform threshold over `C`, carry out the same finite-presentation
 and rank-stratification construction on charts meeting the generic point
