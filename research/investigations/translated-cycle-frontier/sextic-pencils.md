@@ -1353,3 +1353,69 @@ line and the free chains that attach to it. Thus this
 genus-three adjoint-plane **line** subcase also cannot
 absorb clean simple ramification. The conic-mark subcase
 and the adjoint double-plane subcase remain separate.
+
+
+### The conic mark on the adjoint plane: a restriction on exceptional conics
+
+In the birational adjoint-plane lane with conic mark \(C'\),
+\(P=K_Y+L\), \(P^2=1\), \(P\cdot L=4\). If an exceptional
+curve \(E\) has positive plane degree \(d=P\cdot E\),
+then \(K_Y\cdot E=d\) and \(-E^2\le d+2\) by adjunction.
+Hodge index on the orthogonal complement of \(L\), using
+\((P-2L/3)^2=-5/3\), gives \(d^2\le(5/3)(d+2)\).
+Thus \(d\le2\); the plane images are lines or irreducible
+conics, both smooth, traversing four or eight respectively
+of the ten successive base centers. The conic mark itself
+traverses four of the centers. As in the line-mark lane,
+the basepoint clusters are free chains.
+
+There can be at most one exceptional plane conic: two
+conics would have at least six common centers, exceeding
+their plane intersection number. If an exceptional conic
+exists, any exceptional line must share exactly two centers
+with it, and together the two traverse all ten. Hence there
+can be at most one exceptional line: each such line would
+pass through the same two centers omitted by the conic,
+and distinct lines cannot share two successive centers.
+
+The plane image of \(9Z_C\) has degree six, since
+\(9Z_C\sim6L-9C'\). If it includes the exceptional conic
+with coefficient \(b\), its possible exceptional line
+coefficient is \(c=6-2b\).
+We show \(3\mid b\). The only case to check is that
+there is an exceptional line and \(b=1\) or \(2\).
+For any cluster of length \(k\), traversed \(m\) times
+by the marked conic, summing total-transform coefficients
+gives weighted traversals \(6k-9m\) from the exceptional
+plane curves. As \(c\equiv b\not\equiv0\bmod3\), the
+sum of their two unweighted traversals is zero modulo
+three. A cluster containing only the exceptional
+conic would give \((6-b)k=9m\), so \(9\mid k\);
+a cluster of only the line similarly gives \(9\mid k\).
+Neither is possible under their degrees and shared
+centers. Every cluster is therefore above a common
+point of the line and exceptional conic.
+If the two intersections are transverse, each cluster
+has one shared center and can then follow only one
+of the curves. To distribute the two line-only
+and six conic-only centers requires cluster lengths
+three and seven, contrary to \(k+1\equiv0\bmod3\)
+at either cluster. If they are tangent, the sole
+free chain follows at most one of them after their two
+shared centers, again contradicting the two exclusive
+counts. This proves \(b=3\), with no exceptional line
+in the conic-bearing case.
+
+In that case \(9Z_C\) has plane coefficients divisible
+by three, and the same total-transform difference
+argument makes \(3Z_C\) integral. The exceptional
+blocks met by the mark are rational trees: the single
+exceptional plane conic is smooth and any chains attach
+at just one point (two attachments from a free chain
+to a smooth plane branch would require it to split).
+Formal cube-torsor descent again gives Cartier \(3C\).
+Thus the conic-mark adjoint plane case can support
+index nine **only if every positive plane-degree
+exceptional image is a line**. No claim is made here
+about that line-only subcase, or about the adjoint
+double plane.
