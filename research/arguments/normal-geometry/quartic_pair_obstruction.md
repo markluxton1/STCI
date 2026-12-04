@@ -14,7 +14,9 @@ E=I_C/I_C^2=\mathcal O(-7)^2.
 \]
 The unique containing quadric is the smooth surface \(Q=(q=0)\), \(q=x_0x_3-x_1x_2\), and \(C\) has class \((1,3)\), up to interchanging rulings. These geometric inputs, not the abstract rational curve alone, are essential.
 
-## 1. A common numerical reduction
+## Common reduction and direct surface proof
+
+### 1. A common numerical reduction
 
 Assume a hypothetical pair exists. It has no common surface factor, so \(Z=V(F,G)\) is a pure Gorenstein complete-intersection curve of degree sixteen with
 \[
@@ -49,7 +51,7 @@ Hence \(\deg D=3-3e\), and only two types survive:
 
 Generic order one does not imply global primitiveness; omitting the first row would invalidate an exclusion.
 
-## 2. Rank-four Gorenstein algebra and the fixed divisor
+### 2. Rank-four Gorenstein algebra and the fixed divisor
 
 This local argument applies to any smooth supported curve with generic curvilinear length four in a smooth threefold, under the complete-intersection hypothesis and with two invertible. It is not specific to the chosen monomial coordinates.
 
@@ -82,7 +84,7 @@ M(16)(-D)=\mathcal O(n),\qquad n=6+2e.
 \]
 Because \(n>0\), the two sections cannot be proportional. The induced morphism \(C\to\mathbf P^1\) is separable in characteristic zero. A general member therefore has \(n\) distinct zeros, avoiding the finite defect support. This uses the pencil supplied by the hypothetical equations, not surjectivity of an arbitrary jet map.
 
-## 3. From the marked neighborhood to surface equations
+### 3. From the marked neighborhood to surface equations
 
 Take a general quartic \(S=V(\alpha F+\beta G)\). Bertini gives smoothness off \(C\), the reduced base locus. At a primitive point use \(I_Z=(m,l^4)\). At a simple moving zero from (4), take another pencil member with unit \(m\)-coefficient as the parameter \(m\). The selected equation has form
 \[
@@ -105,7 +107,7 @@ The formal Morse lemma with parameter \(t\), followed by extracting a unit root,
 
 The singular locus is finite. A repeated surface component is singular along that component, and distinct projective surface components meet in a curve where their union is singular. Consequently \(S\) is integral. The hypersurface is Cohen--Macaulay and regular in codimension one, hence normal.
 
-## 4. Direct blowups and the global contradiction
+### 4. Direct blowups and the global contradiction
 
 The following calculation supplies the resolution and the exceptional intersection matrix directly. It removes reliance on a classification label.
 
@@ -132,13 +134,13 @@ The literature being applied is the general surface identities in [Hacking, *583
 
 For an arbitrary algebraically closed characteristic-zero field, descend the equations to the algebraic closure of a finitely generated coefficient field and embed that field into \(\mathbf C\). Sole reduced support descends by faithful flatness. Construct a general pencil member and its finite resolution over this subfield; the normal forms, smoothness and intersection matrices persist under algebraically closed base extension. The complex contradiction applies without an embedding of the whole original field into \(\mathbf C\).
 
-### The K3 presentation of the same surface mechanism
+#### The K3 presentation of the same surface mechanism
 
 The equations \(uv-t^r\) are the rational double points \(A_{r-1}\). A quartic with only these singularities has a K3 resolution, and in characteristic zero its Picard rank is at most twenty. The exceptional rank (5) already contradicts this weaker bound; including the hyperplane gives nineteen. [Morrison, *The Geometry of K3 Surfaces*](https://web.math.ucsb.edu/~drm/conferences/ITP99/morrison/cortona.pdf), printed pp. 5–6, supplies the local forms, exceptional chains, and K3 interpretation. Here integrality, normality and the complete list of singularities were verified in §3 before applying that interpretation.
 
 This is a useful alternate presentation of the surface proof, not a third independent obstruction. Direct blowups replace its singularity-classification input, while (6) replaces identification of the surface type. Both still use a global surface bound. Neither is a proof using only the abstract curve, or only a finite neighborhood of it.
 
-### A reusable rank-four pencil budget
+#### A reusable rank-four pencil budget
 
 The proof separates a general implication from the fixed embedding. If a complete-intersection pencil of quartics has smooth sole support, generic curvilinear length four, saturated data \(L,E_2=L^2(D),E_3=L^3(D)\), and a separable basepoint-free first-symbol pencil of positive degree \(n\) after removing its exact fixed divisor \(D\), the same local calculations force
 \[
