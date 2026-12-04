@@ -85,8 +85,6 @@ therefore apply. **At least one fixed non-Du-Val point must have
 reducible or nonreduced tangent cone, or have its marked tangent
 at a singular point of an integral cubic cone.**
 
-For a sole-supported normal \((5,8)\) quintic, a marked
-
 ### Reduced reducible tangent cone with smooth point blowup
 
 Suppose \(D=\sum_i D_i\) is reduced, with at least two components
@@ -293,7 +291,7 @@ everywhere smooth nor a classification of reducible cubics
 with non-nodal crossings. Marks at crossings, non-nodal
 reducible cones and nonreduced tangent cones are not treated.
 
-## Sixth pass: the combined Cartier class at a marked node
+## The combined Cartier class at a marked node
 
 At a node of a reduced cubic tangent cone, let the residual model
 be \(UV=t^n\) with \(n\ge2\). The strict smooth marked curve \(C'\)
@@ -478,7 +476,7 @@ the degree-nine row**. Reduced non-nodal reducible cubics
 and the remaining double planes are outside this argument.
 
 
-## Seventh pass: finish the multiplicity-three boundary
+## Finish the multiplicity-three boundary
 
 The two remaining reduced cubic cones are a line tangent to a
 conic and three concurrent lines. The Milnor blowup identity
