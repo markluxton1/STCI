@@ -73,6 +73,14 @@ claim for \(m_C\). The sharp large-prime minimum using separate positive
 characteristic constructions is outside this reconstructed proof closure.
 The unrestricted characteristic-zero STCI question remains open.
 
+The [invariant-ideal corollary R-0040](invariant_supported_ci_exclusion.md)
+uses equivariant lifting of actual minimal generators before applying this
+obstruction. The [sign-invariant ACM and sign-eigen theorem R-0084](chow_acm_parity_vanishing.md)
+extends the moment mechanism to entire translated cycles in characteristic
+different from two, with weaker symmetry hypotheses. It does not replace
+this record's characteristic-two obstruction, actual polynomial-congruence
+case, or eigenform-factor statement with their respective hypotheses.
+
 The [arrangement trace extension](../arguments/torus/chow_arrangement_moments.md)
 replaces sole support by an entire translated cycle for invariant ideals,
 pairs with one eigenform generator, or the displayed actual congruences.
