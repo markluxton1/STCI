@@ -2,7 +2,9 @@
 
 This is the complete proof home for [R-0019](../../results/quasiprimitive_residual_cycles.md), retaining its finite-flat, saturated-flag, nonzero generic first-class and proper auxiliary residual-intersection hypotheses. The local determinant and first-normal inequality are characteristic-free; the fixed-quartic illustrations use characteristic zero. They are length-cycle/divisor statements, not scheme decompositions.
 
-## Local determinant statement
+## Saturated flag determinant and residual cycle proof
+
+### Local determinant statement
 
 Let R be a complete DVR, K its fraction field, and B a finite flat
 R-algebra whose reduced quotient is R and whose generic fiber is
@@ -35,7 +37,7 @@ Higher coefficients of q affect off-diagonal entries but do not affect
 this determinant. No assumption that q itself generates the quotient
 direction at the closed point is needed.
 
-## Residual intersection statement
+### Residual intersection statement
 
 Let C be a smooth curve on a smooth surface Q in a smooth threefold, and
 let X=V(F,G) be a complete-intersection multiple curve with reduced support
@@ -72,7 +74,7 @@ L tensor O_C(Q). Twisting the finite kernel does not change its lengths.
 This proof allows special-point normal-order jumps of q and nonprimitive
 fibers of X. The identity is of length cycles, not of ideals or schemes.
 
-## Application to a quartic carrier on a smooth rational quartic
+### Application to a quartic carrier on a smooth rational quartic
 
 Work in characteristic zero. Let C=C_0, let Q be its unique smooth quadric,
 and suppose X=(F_4,G_b) has reduced support C and generic multiplicity b.
@@ -120,7 +122,7 @@ The right side must be effective and supported at actual intersections of
 the four residual rulings with rho. This is a new pointwise constraint;
 it does not by itself identify H with a BF defect or exclude all pairs.
 
-## A uniform first-normal bound
+### A uniform first-normal bound
 
 Let A be the divisor of the first-normal image I_X -> I_C/I_C^2, with
 primitive horizontal kernel line M. Choose local ambient normal coordinates
