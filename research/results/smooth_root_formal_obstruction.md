@@ -13,9 +13,7 @@ statement: "No such smooth movement-two root Z has an all-orders embedded Cartie
 dependencies: []
 evidence:
   - "research/arguments/spectral/finite_root_families_and_smooth_obstructions.md"
-  - "research/arguments/spectral/finite_root_families_and_smooth_obstructions.md"
-independent_audits:
-  - "research/arguments/spectral/finite_root_families_and_smooth_obstructions.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -58,8 +56,7 @@ This does **not** by itself exclude an actual STCI with that initial root. To tr
 - [Independent formal-root audit](../arguments/spectral/finite_root_families_and_smooth_obstructions.md#2026-10-15-generalization-smooth-root-formal-nonexistence-independent-audit)
 - [Characteristic-scope addendum](../arguments/spectral/finite_root_families_and_smooth_obstructions.md#2026-10-15-generalization-smooth-root-characteristic-scope-addendum)
 
-No component proof was rerun during consolidation; the theorem and audit remain available on the Ultra branch.
 
 ## Current proof navigation
 
-The evidence paths above point directly to the retained mathematical proofs. The consolidation incorporates reviewed corrections; the statement and limitations remain unchanged. The [filtration chapter](../frameworks/formal-normal-geometry/from_symbols_to_equations.md) explains how these hypotheses differ from arbitrary STCI equations.
+The [filtration chapter](../frameworks/formal-normal-geometry/from_symbols_to_equations.md) explains how these hypotheses differ from arbitrary STCI equations.
