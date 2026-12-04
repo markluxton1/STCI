@@ -11,9 +11,18 @@ statement: "The dual discriminant has the stated scheme-theoretic intersection i
 dependencies:
   - STCI-R-0026
 evidence:
-  - "research/arguments/curve/quartic_dual_schemes.md"
+  - "research/arguments/curve/quartic_dual_schemes.md#dual-intersections-and-the-complete-jacobian-scheme"
   - "research/results/quartic_dual_singular_scheme.support/verify.m2"
 independent_audits: []
+
+proofs:
+  - name: dual discriminant intersections and endpoint Hilbert-Burch structure
+    at: "research/arguments/curve/quartic_dual_schemes.md#dual-intersections-and-the-complete-jacobian-scheme"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/curve/quartic_dual_schemes.md#4-the-two-embedded-endpoint-points"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -34,7 +43,7 @@ Away from the two marked endpoints, transverse Jacobian structures are curviline
 Algebraically closed characteristic-zero field and the displayed marked dual equation.
 
 ## Proof outline
-The discriminant identities are polynomial identities. The colon, saturation, associated primes, Hilbert polynomials, and decomposition follow from the exact saved Macaulay2 certificate and independent mathematical audit. Local endpoint syzygies and Hilbert-Burch calculations identify the two socle corrections; transverse cusp and node models identify generic scheme structure.
+The discriminant intersections follow from polynomial identities. The colon, saturation, associated primes, Hilbert polynomials and decomposition are supported by the exact Macaulay2 certificate. Local endpoint syzygies and Hilbert-Burch calculations identify the two socle corrections; transverse cusp and node models identify generic scheme structure.
 
 ## Dependencies
 R-0026 supplies the marked flag and dual-geometric setup.
@@ -44,8 +53,7 @@ The [Macaulay2 verifier](quartic_dual_singular_scheme.support/verify.m2) was
 replayed over \(\mathbb Q\) with Macaulay2 1.26.06. It checks saturation,
 the socle colon and syzygies, the primary-component and associated-prime
 identities, the two Hilbert polynomials, and the local endpoint
-Hilbert–Burch calculation. The independent audit explains the geometry and
-the characteristic-zero scope.
+Hilbert–Burch calculation. The [endpoint Hilbert–Burch proof](../arguments/curve/quartic_dual_schemes.md#4-the-two-embedded-endpoint-points) identifies the two length-one corrections by explicit syzygies and weights.
 
 ## Consequences
 Distinguishes the unmixed singular cycle from its two embedded endpoint contributions.
@@ -55,4 +63,4 @@ No global STCI obstruction and no claim about other dual varieties.
 
 ## Current proof
 
-[Dual discriminant: intersections, singular cycle and endpoint socles](../arguments/curve/quartic_dual_schemes.md). The full proof and exact scope are retained in these mathematical homes; the independent review described there covers the inherited result.
+[Dual discriminant: intersections, singular cycle and endpoint socles](../arguments/curve/quartic_dual_schemes.md).
