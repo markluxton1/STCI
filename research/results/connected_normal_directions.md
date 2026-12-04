@@ -247,6 +247,8 @@ This proves the splitting directly from the quadratic transition and fixes the n
 
 ### Bounding the orders after blowing up the section
 
+#### Second blowup along a smooth sole-support curve
+
 **Lemma (second blowup along a smooth sole-support curve).** Let B be a smooth projective threefold and let two effective Cartier divisors \(D_1,D_2\) have no common surface and intersect with sole reduced support a smooth curve T, with cycle \(c[T]\). Put r,s for their exact orders along T and \(A_i=\deg(\mathcal O_B(D_i)|_T)\). If a line bundle M of degree \(\lambda\) makes \(N_{T/B}^{\vee}\otimes M\) nef, then
 \[
  A_1s+A_2r\le\lambda c+(\deg N_{T/B}-\lambda)rs.\tag{2}
@@ -270,6 +272,8 @@ In particular the degree over T is \(c-rs\), including all scheme multiplicities
 \]
 which is (2). A vertical fiber has \(\xi\)-degree one and pulled-back M-degree zero, so its positive contribution is retained even if \(c-rs=0\).
 [Exceptional bundle convention](https://stacks.math.columbia.edu/tag/0FUT).
+
+#### Application to the marked constant section
 
 For the constant section, take \(\lambda=7-d\). The restriction
 degrees are \(A_1=4a-7p\), \(A_2=4b-7q\), giving (1). For instance,
