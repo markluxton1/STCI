@@ -455,6 +455,20 @@ rank-85 sector and is independent of local Milnor
 bounds, including when the original nonnormal
 surface has singular curves.
 
+The same identity is not quartic-specific. For sole smooth support
+of degree \(d\) and genus \(g_C\), kept generically regular on the
+carrier, replace its right side by
+\[
+                 \frac{d(d-2+2g)}{a}-d-2g_C+2 .
+\]
+This follows from \(C^2=d^2/a\), \(C\equiv dH/a\),
+and adjunction on its strict transform. For the rational quartic,
+integrality of \((C')^2\) strengthens the lower bound on the
+sectional genus to \(8g\ge2a+8-a\lfloor16/a\rfloor\)
+when \(16/a\) is not integral, since then
+\(\Delta\ge 16/a-\lfloor16/a\rfloor\).
+
+
 ### Normalized sectional genus one for a sextic
 
 For a nonnormal member of a hypothetical sole-supported
