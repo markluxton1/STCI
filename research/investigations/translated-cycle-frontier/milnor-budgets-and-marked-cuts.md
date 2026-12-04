@@ -1377,3 +1377,37 @@ further limits the tangent directions to a triple
 direction at the mark or a simple direction at the
 mark and a doubled direction elsewhere. It does not
 yet decide either cubic-discriminant case.
+
+
+### A simple marked direction of the cubic discriminant is also impossible
+
+In the multiplicity-three case use \(x=tX_1\) over the plane
+blowup, so the equation is \(X_1^2=tg'\) and the full
+exceptional fiber is \(2L\). The reduced \(L\) is rational,
+\(L^2=-1/2\) numerically, and the strict mark meets \(L\)
+with number \(1/2\) since the exceptional parameter on the
+smooth mark has order one. Therefore the genuine mate pulls
+back with divisor \(9C'+9L\).
+
+If the marked direction is a simple root of the cubic, then
+\(g'_Y\) is a unit there (where \(Y=y/t\)); the residual
+point is \(A_1\) with coordinates \((t,g',X_1)\).
+Write \(a'(t)=a(t)/t\); it has order at least one by
+branchwise parity (the contact with a tangent smooth
+discriminant branch is even and at least four for the
+total cubic). In the residual local ring
+\(X_1-a'(t)\) cuts \(C'+L\): on \(t\ne0\) use
+\(g'_Y\) a unit, and at generic \(L\) the exceptional
+orders of \(X_1,t\) are one and two.
+The pulled-back mate is therefore a unit times
+\((X_1-a')^9\) at the mark. Downstairs \(g_y|_C\) has
+order two (this is the simple-root condition), and
+\(a\) has order at least two. Thus the first-symbol
+order is \(s=2\), and \(x-a(t)\) generates the
+saturated first quotient. Its pullback is
+\(t(X_1-a')\). The order of the power–socle ratio
+is nine, so \(2T=9-2=7\), impossible for the actual
+integral divisor \(T\). The argument uses the mixed
+Cartier divisor, not Cartierness of \(9C'\) separately.
+Consequently the remaining cubic discriminant has one
+**triple tangent direction, the marked tangent**.
