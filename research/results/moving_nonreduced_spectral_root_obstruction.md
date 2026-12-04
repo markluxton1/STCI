@@ -13,8 +13,15 @@ dependencies:
   - STCI-R-0008
 evidence:
   - "research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#a-doubled-divisor-obstruction-to-nonreduced-moving-spectral-roots"
-independent_audits:
-  - "research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#a-doubled-divisor-obstruction-to-nonreduced-moving-spectral-roots"
+independent_audits: []
+proofs:
+  - name: doubled-divisor Picard injectivity and component degrees
+    at: "research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#a-doubled-divisor-obstruction-to-nonreduced-moving-spectral-roots"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#2026-10-19-spectral-nonreduced-root-independent-audit"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -34,3 +41,7 @@ The geometric lemma is injectivity of Pic(P1 x P1) -> Pic(2D) for any effective 
 Writing g=gcd(epsilon,r), each irreducible component has class t_i(epsilon/g,r/g), with positive t_i summing to g. For epsilon=2, the only possibilities are an integral reduced (2,r) divisor, or (if r is even) two distinct smooth rational (1,r/2) components. This is a necessary restriction, not a sufficient criterion for descent.
 
 STCI-R-0008 provides the abstract graded Picard-descent interface. STCI-R-0010 supplies the bridge for **actual** lci thickenings under its separate saturated-first-relation and full generic-CI hypotheses. Neither theorem implies that every actual STCI has those hypotheses.
+
+## Proof
+
+[Full doubled-divisor argument](../arguments/spectral/spectral_torsion_and_syzygy_splitting.md#a-doubled-divisor-obstruction-to-nonreduced-moving-spectral-roots), including the component classification and characteristic boundary. The [complementary reconstruction](../arguments/spectral/spectral_torsion_and_syzygy_splitting.md#2026-10-19-spectral-nonreduced-root-independent-audit) supplies the Euler-characteristic degree calculation and counterexamples to dropping positivity, characteristic zero, or the full doubled scheme.
