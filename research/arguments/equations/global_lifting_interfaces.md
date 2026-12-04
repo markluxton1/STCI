@@ -863,7 +863,7 @@ The equality argument assumes the complete socle budget and constant graded alge
 
 The equality and socle theorems and P-010 quadratic direction obstruction are inputs. The argument excludes the stated zero-defect equality case for \(C_0\); positive-defect thickenings remain unresolved.
 
-## 1. Statement and antecedents
+### 1. Statement and antecedents
 
 Let C be a smooth rational curve with balanced conormal bundle
 
@@ -899,7 +899,7 @@ The P-010 coefficients are recorded, with the full balanced charts, in
 `2026-10-05-typea-audit.md`, Section 1. The socle/equality theorem is
 `2026-10-13-evening-entirely-thick-rees-progress.md`, Sections 2--7.
 
-## 2. The obstruction to lifting the smallest initial relation
+### 2. The obstruction to lifting the smallest initial relation
 
 Write X=P3 and K=I_Y. Work modulo I_C^(r+2). On each standard affine
 chart of C, choose normal parameters u,v lifting the fixed balanced
@@ -966,7 +966,7 @@ the scalar conormal transition, including moving-coordinate changes,
 likewise contribute only fV. No global retraction of Y to C or splitting
 of its filtered algebra is assumed.
 
-## 3. A constant factor extracts an accepted line obstruction
+### 3. A constant factor extracts an accepted line obstruction
 
 Over the algebraically closed field, take a linear factor m of f with
 multiplicity t>=1. Choose a complementary linear form ell and write
@@ -1005,7 +1005,7 @@ invertible multiplicity is preserved by the derivation. The coefficient
 extraction makes that argument valid directly in the cohomological
 quotient, including repeated factors.
 
-## 4. Applying accepted P-010 data to C0
+### 4. Applying accepted P-010 data to C0
 
 Use the accepted balanced frames
 
@@ -1030,7 +1030,7 @@ z^(-2) coefficient is -3/8. The missing-direction class is also
 nonzero. The direction-support theorem consequently excludes every
 constant graded CI(r,s) with s>=r+2, regardless of the size of r and s.
 
-## 5. Every C0 zero-defect equality has the required gap
+### 5. Every C0 zero-defect equality has the required gap
 
 The accepted socle/equality theorem gives, for any hypothetical
 zero-defect complete intersection Y=V(F_a,G_b) with support C0,
@@ -1071,7 +1071,7 @@ d>=6 and equality d=6 forced graded degrees (r,s)=(2,6). That equality
 model is now excluded; every such hypothetical thickening must have
 d>=7 and mu>=7.
 
-## 6. Limits and continuation
+### 6. Limits and continuation
 
 There is a useful extension that does not assume equality or a complete
 intersection. Define the actual normal relation bundles
@@ -1676,7 +1676,7 @@ than an exclusion of every positive-defect thickening.
 
 The relation-lifting and factor-extraction argument assumes the established P-010 nonzero quadratic direction classes. Its positive-defect theorem requires the constant conormal-algebra quotient and the next-order relation hypothesis stated below.
 
-## 1. Verdict
+### 1. Verdict
 
 The argument is valid. It excludes every zero-defect equality model for
 C0 in characteristic zero simultaneously, and proves a positive degree
@@ -1688,7 +1688,7 @@ conormal algebra, rather than an abstract isomorphism of graded fibers.
 The earlier equality theorem supplies that hypothesis. No assertion
 that the filtered embedded neighborhood splits is needed.
 
-## 2. General relation-obstruction theorem
+### 2. General relation-obstruction theorem
 
 Let C = P1 be smoothly embedded in a smooth threefold, with
 
@@ -1714,7 +1714,7 @@ In characteristic zero every factor satisfies this conclusion. Hence
 if every h_m is nonzero, the displayed initial-relation pattern is
 impossible for every r simultaneously.
 
-## 3. Relation lifting in the two-chart normal frames
+### 3. Relation lifting in the two-chart normal frames
 
 Choose the two usual affine charts of P1 and ambient formal normal
 parameters u,v lifting its fixed balanced conormal frame. On the overlap
@@ -1756,7 +1756,7 @@ Changing either local lift only changes its representative by a Cech
 coboundary. This proves (B) for the actual embedded ideal, with every
 moving-coordinate contribution accounted for at the relevant order.
 
-## 4. Repeated-factor extraction
+### 4. Repeated-factor extraction
 
 Factor f = m^t H, with H mod m = c ell^(r-t), c != 0, and ell a
 constant complement to m. Take the coefficient functional extracting
@@ -1780,7 +1780,7 @@ first tangent cone. In positive characteristic, a factor with
 multiplicity divisible by the characteristic is invisible to this
 first derivative; no exclusion is claimed there.
 
-## 5. Uniform consequence for C0 equality
+### 5. Uniform consequence for C0 equality
 
 The accepted P-010 premise says h_m != 0 for every constant direction
 m on C0 in characteristic zero. The accepted full socle equality gives
@@ -1813,7 +1813,7 @@ hypersurfaces or the degree of the first relation. For the retained
 entirely thick (a,b)=(6,8) pair, d=6 is excluded and hence d >= 7,
 mu >= 7. Positive-defect models remain unresolved.
 
-## 6. New extension beyond equality: the first relation pays a defect
+### 6. New extension beyond equality: the first relation pays a defect
 
 For any C0 presentation, put
 
@@ -1851,7 +1851,7 @@ cost in the global degree/torsion budget. For example, inserting (E)
 into (C)'s original nonnegative budget gives n mu >= 7 Asym + 2 whenever
 these relation-rank hypotheses hold.
 
-## 7. Fixed-direction effective-divisor extension
+### 7. Fixed-direction effective-divisor extension
 
 There is a further valid conditional extension. Suppose the generic
 first relation direction is a fixed f, but
@@ -1912,7 +1912,7 @@ doubled endpoint plus one additional point. This is a necessary
 classification of support directions and divisors, not a proof that
 any surviving model has all higher obstructions zero.
 
-## 8. Boundary of the result
+### 8. Boundary of the result
 
 The fixed-first-relation argument controls the next actual normal layer. A new independent relation in degree \(r+1\), a moving projective direction of the first relation, or positive defects clearing the cohomological class are separate surviving strata. They are not excluded, and the fixed-curve STCI question remains open.
 
