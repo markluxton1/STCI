@@ -31,7 +31,9 @@ four multiples of \(H\) have weights 6,7,9,10.
 The only common cubic is \(H\), which contains the disjoint line
 \(z=w=0\); a positive-degree mate must meet that line.
 There is no common quadric, and plane factors cannot carry a
-translated subcycle. The actual quartic is integral by the
+translated subcycle. These observations also exclude mate degrees
+one, two and three, so in the following use of the initial-sequence
+lemma we have \(b\ge4\). The actual quartic is integral by the
 [factor reduction](quartic_three_support_vanishing.md#actual-factors-and-spectral-separation).
 
 ### Excluding the two extreme binomials
