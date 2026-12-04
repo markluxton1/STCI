@@ -258,6 +258,8 @@ quotient of two sections with that divisor is a global unit on normal
 proper S. The unresolved question is whether any Q^k, k>=2, descends
 through the entire conductor to X. No finite bound on k is proved.
 
+The [candidate conditional compression](elliptic_and_quintic_power_compression.md#genus-one-quintic-conditional-degree-eight-compression) specializes the existing conductor algebra: if every off-marked generic reduced conductor algebra is a single field of residue degree at most two, any mate gives a degree-eight mate. The splitting hypothesis still needs geometric verification; there is no unconditional bound here.
+
 ## 7. The entire conductor in this genus-one quintic lane
 
 Here `omega_X=O_X(H)` and `omega_S=O_S(-H)`. Finite duality identifies
