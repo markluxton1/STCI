@@ -276,6 +276,70 @@ the actual norm condition. Nor is (R8) a uniform improvement of the direct
 depth bound for every paired coefficient: its indices and the additional
 interpolation steps must be retained.
 
+### A degree bound for recovering paired marks from Chow polars
+
+For an actual proper \((a,b)\) CI in the setting of §1, put
+\(R=\lfloor\min(a,b)/3\rfloor\). The
+[quadric ruling bound](canonical_quadric_pencil_geometry.md#what-the-same-two-ci-equations-add)
+allows at most \(R\) distinct support quartics over each spectral mark.
+Let \(N_q\) be the multiplicity of \(q\) in \(h(T)=H_Z(T,1)\). Then
+\(h\), together with the coefficients through order
+\[
+ J=\max_{q\colon h(q)=0}\min(N_q,2R-1)
+\]
+in \(s\) of the normalized paired Chow polynomial
+\[
+ P(T,-1,-s)=\prod_i(T-\xi_i-s\rho_i)^{n_i},
+\]
+determines the full weighted paired cycle. The order counts coefficient
+polynomials in \(T\), each retaining all its coefficients.
+
+For \(j\ge1\), the coefficient of \(s^j\) in the formal logarithm over
+\(k(T)\) of
+\(P(T,-1,-s)/h(T)\) is
+\[
+ -\frac1j\sum_i\frac{n_i\rho_i^j}{(T-\xi_i)^j}.
+\]
+At \(T=q\), the coefficient of \((T-q)^{-j}\), multiplied by \(-j\),
+gives the moment \(\sum_{\xi_i=q}n_i\rho_i^j\). Its order-zero moment is
+\(N_q\). Newton identities recover the multiset in this group from the
+first \(N_q\) positive-order moments. Alternatively, if two groups of at
+most \(R\) distinct values agree through order \(2R-1\), subtract their
+weights on the union of their values. There are at most \(2R\) distinct
+values, so the Vandermonde equations starting at order zero force every
+weight difference to vanish. Characteristic zero lets us read the integer
+weights from their values in \(k\). Either bound suffices at each \(q\).
+
+For \(\min(a,b)\le5\) one recovers the known first-polar result. In larger
+degrees the bound exploits the number of distinct supports allowed on each
+quadric even when its cycle multiplicity \(N_q\) is large. The recovery
+concerns the weighted cycle. The equation ideal still carries the local
+multiplication of the thickening.
+
+#### First polars can coincide on different actual cycles
+
+For \(c\in k^\times\), take the \((8,8)\) pair
+\[
+ F_c=x_1^8-c^2x_0^6x_3^2,\qquad
+ G_c=x_2^8-c^{-2}x_0^2x_3^6.
+\]
+Their restrictions to \(L\) are coprime, so the pair is proper. On a
+translate with \(W=1\), the two equations become \(\rho^2=c^2\) and
+\(\xi^8/\rho^2=c^{-2}\). Thus the pair contains sixteen distinct
+quartics, one for each \((\xi,\rho)\) with \(\xi^8=1\) and \(\rho=\pm c\).
+They exhaust the Bézout degree \(64\), each with multiplicity one.
+Every \(c\) gives \(H_Z=(A^8-B^8)^2\) and the first paired polar \(K=0\),
+since the two values of \(\rho\) over each mark sum to zero. The second
+moment over each mark is \(2c^2\), so choosing different \(c^2\) gives
+different actual paired cycles with the same \((H_Z,K)\) in fixed ambient
+coordinates. The family is obtained by diagonal scalings of \(x_1,x_2\)
+that preserve \(\xi\). Two positive polar orders suffice by the degree
+bound and one is insufficient in these coordinates.
+
+Independent reconstruction checked the logarithmic pole extraction,
+the ruling, Newton and Vandermonde bounds, and the degree exhaustion
+and second moments in the two-position example.
+
 ## 5. Equal marginal spectra, different actual CI cycles
 
 The loss of pairing by marginal spectra occurs even for actual reduced

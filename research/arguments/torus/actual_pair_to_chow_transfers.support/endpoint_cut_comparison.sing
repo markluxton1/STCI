@@ -1,0 +1,99 @@
+LIB "elim.lib";
+
+proc sameIdeal(ideal first, ideal second)
+{
+  ideal firstBasis=std(first);
+  ideal secondBasis=std(second);
+  return(size(reduce(firstBasis,secondBasis))+size(reduce(secondBasis,firstBasis))==0);
+}
+
+proc checkCut(ideal cut, poly generator, ideal flatCut, ideal annihilator)
+{
+  list closure=sat(cut,ideal(t));
+  ideal limitFamily=closure[1];
+  ideal added=cut,generator;
+  ideal actualAnnihilator=quotient(cut,ideal(generator));
+  return(sameIdeal(limitFamily,flatCut) && sameIdeal(added,flatCut)
+         && sameIdeal(actualAnnihilator,annihilator));
+}
+
+ring ambient=0,(p,b,y,t),dp;
+// Affine coordinates at the destination. The moving equations use t=lambda^5.
+poly x=b+y^3;
+poly z=p+x*y;
+poly H=z^2*y-x^3;
+poly F=z*H+t*((x*y)^2-z^2)+t^2*b;
+poly G=x^2*H+t*(y*H-z*x*b)-t^2*y^2*b;
+list closure=sat(ideal(F,G),ideal(t));
+ideal family=closure[1];
+poly plusGenerator=b*(y^5+(3/2)*b*y^2+t);
+poly minusGenerator=b^2;
+ideal plusCut=family,p;
+ideal minusCut=family,p+2*x*y;
+ideal flatPlus=p,b^3,plusGenerator;
+ideal flatMinus=p+2*x*y,b^2,b*(y^10+t^2);
+ideal annihilator=p,b,t,y^4;
+"Both ambient cut kernels have special-fiber length four";
+checkCut(plusCut,plusGenerator,flatPlus,annihilator);
+checkCut(minusCut,minusGenerator,flatMinus,annihilator);
+
+ideal ambientLimit=subst(family,t,0);
+poly punctualGenerator=z^2-3*b^2*y^2-3*b*y^5-y^8;
+list puncturedClosure=sat(ambientLimit,ideal(y));
+ideal closureIdeal=puncturedClosure[1];
+ideal withGenerator=ambientLimit,punctualGenerator;
+ideal punctualAnnihilator=quotient(ambientLimit,ideal(punctualGenerator));
+ideal expectedAnnihilator=b,z+y^4,y^5;
+"The ambient limit has a punctual module of length five at the destination";
+sameIdeal(closureIdeal,withGenerator);
+sameIdeal(punctualAnnihilator,expectedAnnihilator);
+
+// Separate the moving branches, then compare their specialized endpoint rings.
+list plusBranch=sat(family,ideal(z+x*y));
+list minusBranch=sat(family,ideal(z-x*y));
+ideal plusLimit=subst(plusBranch[1],t,0);
+ideal minusLimit=subst(minusBranch[1],t,0);
+poly d=(2/3)*(z-y^4)-y*b;
+poly h=z+y^4+(3/2)*y*b;
+ideal plusNilpotents=b,d;
+ideal expectedPlus=plusNilpotents^3,y^2*(b^2-4*y^2*d)-4*y*b*d-3*d^2;
+ideal expectedMinus=b^2,b*h,h^2,y^9*h;
+ideal purePlus=b^2-4*y^2*d,b*d,d^2;
+ideal pureMinus=b^2,h;
+list plusPureClosure=sat(plusLimit,ideal(y));
+list minusPureClosure=sat(minusLimit,ideal(y));
+ideal unionAtLimit=intersect(plusLimit,minusLimit);
+"The branch limit and closure ideals agree with the two presentations";
+sameIdeal(plusLimit,expectedPlus);
+sameIdeal(minusLimit,expectedMinus);
+sameIdeal(plusPureClosure[1],purePlus);
+sameIdeal(minusPureClosure[1],pureMinus);
+sameIdeal(ambientLimit,unionAtLimit);
+
+ideal actualIntersection=plusLimit,minusLimit,t;
+ideal pureIntersection=purePlus,pureMinus,t;
+"Intersection lengths of the flat branch limits and the punctured closures";
+vdim(std(actualIntersection));
+vdim(std(pureIntersection));
+
+ring paired=0,(p,B,y,t),dp;
+// Substitute x=yX and z=yZ and remove the exceptional powers of y.
+poly X=B+y^2;
+poly Z=p+y*X;
+poly H=Z^2-X^3;
+poly F=y^3*Z*H+t*y*(y^2*X^2-Z^2)+t^2*B;
+poly G=y^2*X^2*H+t*(y*H-Z*X*B)-t^2*B;
+list closure=sat(ideal(F,G),ideal(t*y));
+ideal family=closure[1];
+poly plusGenerator=B*(y^5+(3/2)*B*y^3+t);
+poly minusGenerator=B^2;
+ideal plusCut=family,p;
+ideal minusCut=family,p+2*y*X;
+ideal flatPlus=p,B^3,plusGenerator;
+ideal flatMinus=p+2*y*X,B^2,B*(y^10+t^2);
+ideal annihilator=p,B,t,y^3;
+"Both paired-chart cut kernels have special-fiber length three";
+checkCut(plusCut,plusGenerator,flatPlus,annihilator);
+checkCut(minusCut,minusGenerator,flatMinus,annihilator);
+
+quit;

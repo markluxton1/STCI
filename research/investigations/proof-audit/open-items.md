@@ -5,14 +5,23 @@ explanations for the fixed quartic \(C_0=[s^4:s^3t:st^3:t^4]\). Its unrestricted
 characteristic-zero STCI status remains open. [R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
 settles the universal translated-cycle first-moment question negatively.
 
-- [KG02 and the strategic reassessment](knowledge-gain-priorities.md#current-choice-and-reassessment) record how the explicit two-translate counterexample changes the argument for sole support. Selection of a successor objective belongs to the research lead.
+- [KG02 and the strategic reassessment](knowledge-gain-priorities.md#current-choice-and-reassessment) give the current inquiry into which arrangements two equations realize, what their spectral marks recover, and how a carrier constrains the weights.
 - **Compare mechanisms:** the [source-to-cycle synthesis](../../arguments/torus/actual_pair_to_chow_transfers.md) follows a pair through carrier restrictions, limits, liaison and Chow projection. The [fixed-carrier audit](cross-repo-audit.md) retains the precise quartic/quintic boundary.
 - **Read or change mathematics:** the [framework map](../../MAP.md), [proof routes](../../INDEX.md#find-a-statement-proof-or-open-question) and canonical Argument/Result/Framework owners control all claims.
 - **Improve a proof explanation:** use the [proof-dependency workbench](README.md) only for a current owner and a specific explanatory payoff, not as 44 outstanding tasks.
 
 ## Strategic decisions
 
-The strategic record documents the completed KG02 objective and the parked questions.
+Every quintic generator \(G+LF\) of the known pair has only the
+\((3,2)\) weight ray in characteristic different from two.
+[Endpoint contact proof](../../arguments/torus/quintic_endpoint_contact.md)
+The remaining quartic–quintic arrangement question asks whether the
+\((4,1)\) orbit occurs on a different carrier.
+
+For a proper characteristic-zero \((6,6)\) CI with an entire translated
+cycle, [one spectral mark forces a single supporting quartic](../../results/sextic_single_spectral_quadric.md).
+Existence of a singleton and cancellation of the centered sum across
+three or more marks remain open in this degree. [Marked feasibility](../../arguments/torus/marked_first_moment_feasibility.md)
 
 | Decision | Strategic owner |
 | --- | --- |

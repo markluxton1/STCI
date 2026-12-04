@@ -283,9 +283,11 @@ forcing \(a,b\ge3r\), and therefore
 \[
                          4m=ab\ge9r^2. \tag{LC10}
 \]
-This leaves sufficiently thick higher-degree lifts undecided. In particular
-one cannot use the common carrier as an actual equation without proving
-its ideal membership.
+At the first degree type where (LC10) permits two quartics over one mark,
+\((6,6)\), the [ruling pencil and local residual norm](../../results/sextic_single_spectral_quadric.md)
+exclude that pair of supports even though equality in (LC10) holds.
+A singleton in this degree remains open, as do sufficiently thick
+higher-degree lifts.
 
 The calculations distinguish three questions: recognizing a given lift
 by central length and socle; eliminating the lift parameters to describe

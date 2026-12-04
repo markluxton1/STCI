@@ -9,7 +9,7 @@ The [quartic–quintic counterexample](results/quartic_quintic_nonzero_first_mom
 Use the [research index](INDEX.md) for exact proof routes and the
 [active front door](investigations/proof-audit/open-items.md) for current work.
 The map routes to mathematical owners; the strategic queue alone ranks tasks.
-Start with the [source-to-cycle synthesis](arguments/torus/actual_pair_to_chow_transfers.md) to see which constructions combine, which forget different data, and which section comparison remains open.
+The [quartic inverse theorem](arguments/torus/invariant_quartic_spectral_image.md) describes the actual cycle image with at least three marks in type \((4,b)\), \(b\ge6\). On the [explicit quintic](arguments/torus/quintic_mate_plane_cubic.md), restriction to a smooth cubic determines the mate weights in every degree. The [shared-endpoint contact proof](arguments/torus/quintic_endpoint_contact.md) gives the same weights on every quintic generator \(G+LF\) in characteristic different from two. Start with the [source-to-cycle synthesis](arguments/torus/actual_pair_to_chow_transfers.md) to see which constructions combine, which forget different data, and which section comparison remains open.
 
 | Framework | Mechanism and connection to other approaches |
 | --- | --- |
@@ -341,6 +341,13 @@ contractions retain their separate missing steps.
 
 The [strategic queue](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
 records the negative resolution of UM1 and the open single-quartic question. The results and examples below remain available for comparing the hypotheses under which an actual CI restricts its Chow cycle.
+
+For entire translated cycles in characteristic zero, the
+[sextic one-mark theorem](results/sextic_single_spectral_quadric.md)
+recovers single-quartic support from the spectral divisor in type \((6,6)\).
+The [marked feasibility analysis](arguments/torus/marked_first_moment_feasibility.md)
+tracks what survives passage to the cusp class. Sextic singleton existence
+and cancellation across three or more marks remain open in this degree.
 
 The [common-quadric boundary theorem](arguments/equations/common_quadric_chow_boundary.md)
 and [resultant blowup calculation](arguments/equations/common_quadric_resultant_blowup.md)

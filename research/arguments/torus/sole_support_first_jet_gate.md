@@ -75,10 +75,11 @@ Equation (2) agrees with the new
 the canonical spectral divisor of a hypothetical STCI
 is \(m[1]\), and hence its moment is \(M_1=m\).
 The skew Serre/Macaulay pairing is \(\Omega(v_0,v_3)=2M_1=ab/2\).
-On the full translated-cycle CI locus, conjectural
-universal vanishing would instead require \(\Omega=0\);
-the distinction is exactly what would exclude a
-characteristic-zero STCI *if that conjecture is proved*.
+Universal vanishing fails on the quartic–quintic example. For entire
+translated pairs containing \(C\), it would suffice to exclude the
+single value \(\Omega=2m\), equivalently \(M_1=m\). This
+[marked first-moment condition](universal_first_moment_proof_boundary.md#target-and-proved-coverage)
+remains open.
 
 ## All-degree first-jet flexibility: a strict negative control
 
@@ -825,7 +826,7 @@ hypothetical-STCI values on actual global pairs with residual curves. The full
 ideal-power/perfect-residue system, rather than either leading test, is the
 exact criterion. What remains unresolved is compatibility or elimination of
 that full system on actual homogeneous sources in every possible bidegree.
-Universal first-moment vanishing on the translated-cycle locus would imply
-nonexistence, but it is an open stronger statement, not a consequence of the
-Poisson identity or the leading residue calculation. Further work must add
+The [quartic–quintic intersection](../../results/quartic_quintic_nonzero_first_moment.md)
+refutes universal first-moment vanishing on the translated-cycle locus.
+The single-support criterion above still requires the full source ideal. Further work must add
 source information beyond these tested necessary conditions.

@@ -13,6 +13,7 @@ exceptional contact, and the residual projective cycle play different
 roles. Sole support is the case \(R=0\).
 
 The selected universal first-moment question has a negative answer. An actual quartic–quintic CI has cycle \(3[C_+]+2[C_-]\) at marks \(1,-1\), so \(M_1=1\). The same integral equations specialize to \(5[C_0]\) in characteristic two. On the fixed quartic every entire translated mate is a power of the same quintic up to scalar and a multiple of the carrier equation. [Statement and proof](results/quartic_quintic_nonzero_first_moment.md)
+In characteristic different from two, the entire translated mates of every quintic generator \(G+LF\) are powers of \(F\) up to scalar and a carrier multiple. [Endpoint contact proof](arguments/torus/quintic_endpoint_contact.md)
 
 For current decisions and the remaining single-support question, see the [open mathematics](investigations/proof-audit/open-items.md) and [strategic reassessment](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment). For the geometric comparison, see [what passes between the actual pair, its limits and its Chow images](arguments/torus/actual_pair_to_chow_transfers.md) and [how this affects the proof routes](arguments/torus/problem_framing_and_proof_routes.md). The [framework map](MAP.md) locates the individual approaches.
 For the embedding itself, see the [fixed curve geometry](arguments/curve/fixed_quartic_geometry.md)
@@ -68,7 +69,7 @@ translated-cycle support remains additional information. The
 [cross-framework synthesis](arguments/torus/universal_first_moment_corpus_review.md)
 compares those source tests with the explicit entire translated example.
 For the cycle base itself see the [symmetric-power product isomorphism](arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power);
-for degree-specific spectral images see the [cubic and quartic degree tests](arguments/torus/spectral_closure_degree_tests.md).
+for the [invariant quartic spectral image and its three-mark extension](arguments/torus/invariant_quartic_spectral_image.md) and [quartic–quintic orbits](arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum), see the corresponding proofs.
 
 For schemes sharing a polynomial, use the
 [full-Chow classification by generic ideals and point defects](arguments/torus/full_chow_scheme_fibers.md)

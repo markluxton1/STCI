@@ -14,6 +14,15 @@ The central question is whether \(R=0\) can occur in characteristic zero. This n
 
 A quartic and a quintic can cut out exactly two translates in characteristic zero. One occurs with multiplicity three and the other with multiplicity two, at spectral marks \(1\) and \(-1\). Their first moment is \(1\), which disproves universal first-moment vanishing for translated intersections. The same integer equations specialize in characteristic two to a complete intersection supported solely on \(C\), with multiplicity five. [Equations and proof](research/results/quartic_quintic_nonzero_first_moment.md)
 
+The [current research direction](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+asks which arrangements two equations realize and what their spectral marks
+recover. Outside characteristic two, every entire translated mate on a
+quintic generator of the displayed ideal has weights in the ratio \(3:2\).
+In a different pencil
+through the same two curves, exactly two quintics admit an entire
+translated mate, and they give opposite ratios.
+[Fixed and moving quintic carriers](research/arguments/torus/quintic_mate_family.md)
+
 ## Read the research
 
 - [Mathematical introduction and proof routes](research/INDEX.md)

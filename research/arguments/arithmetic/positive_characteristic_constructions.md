@@ -389,6 +389,71 @@ weighted spectral coefficient is \(-5=1\) in characteristic two.
 The first coefficient of the fourth-power projection norm is
 \(-20=0\). The latter cancellation uses the projection degree four.
 
+### First moments of the characteristic-zero lifts
+
+For a flat proper pair over a mixed-characteristic DVR with special
+cycle \(m[C_0]\), suppose the geometric generic cycle consists entirely
+of translates with weights \(n_i\) and marks \(q_i\). Each \(q_i\)
+specializes to \(1\). Indeed, after a finite extension, take the flat
+closure of a generic component and extend its marked quadric in the
+projective pencil \(x_1x_2=q\,x_0x_3\). The special component closure
+has degree four and lies on \(C_0\), so its support is all of \(C_0\).
+The specialized quadric contains this curve, which selects exactly
+\(q=1\) in the pencil. The weighted sum \(M_1=\sum_i n_iq_i\) is
+Galois invariant, belongs to the original DVR, and reduces to
+\(\sum_i n_i=m\) in its residue field.
+
+For the displayed binomial pairs the characteristic-zero marks form a
+full group of roots of unity of order greater than one, giving \(M_1=0\).
+The fixed cubic example with the displayed integer coefficients of
+\(G_e\) also gives zero. On \(x_0=1,\ x_2=x_1^3\), the polynomial in
+\(v=x_3/x_1^4\) is
+\(P_e(v)=(v-1)^e-(-1)^{e-1}ev\). Its roots give all components with
+their multiplicities. At \(x_0=0\) only the infinity endpoint remains,
+and at \(x_0=1,x_1=0\) only the other endpoint remains.
+Here \(q=1/v\), so \(M_1=-P'_e(0)/P_e(0)=0\).
+The [sparse characteristic-five equations](arithmetic_equations_and_jet_gaps.md#5-a-concrete-characteristic-five-comparison)
+give the fifth roots of unity with weight three and the same moment.
+The binomial and fixed cubic carriers also satisfy the
+[first-moment theorem for an eigenform generator](../torus/chow_arrangement_moments.md).
+
+At two the doubled pair has \(M_1=2-2=0\), while the quartic–quintic
+pair has \(M_1=3-2=1\). Their equations exhibit the difference on the
+chart \(x_0=1\), writing \(x=x_1,y=x_2,w=x_3\) and \(h=y^3-xw^2\).
+On the old quartic \(F_1=0\), the mate equals \(h^2/y^2\) near
+both generic points. Indeed the [quartic pencil equations](../torus/quartic_chow_pencils.md#properness-and-generic-cycle)
+give \(x^2G_1-A^2=(1+xy)F_1\) and \(yA=-xh\) on \(F_1=0\), with
+\(A=x^3-y\). On the new quartic the [quintic restriction](../../results/quartic_quintic_nonzero_first_moment.md#proof)
+is \(h^2(h-(xy-w))/(x-y^2)^2\). The coefficient of \(h^2\) vanishes
+at mark \(+1\) and survives at mark \(-1\), giving the extra order on
+\(C_+\). Replacing \(w\) by \(-w\) in the latter pair gives
+identical equations modulo two and \(M_1=2-3=-1\) in characteristic
+zero. In fact every lift of that special pair whose entire generic
+cycle is translated has \(M_1\equiv 1\) in the residue field.
+[The two sign lifts](../torus/quintic_mate_family.md#two-opposite-realizations-in-one-pencil)
+
+### The degree-sixteen residual curves and their spectral map
+
+For the [degree-\((16,p)\) equations](arithmetic_equations_and_jet_gaps.md#4-explicit-degree-p-mates-and-exact-minimum-for-p-at-least-43),
+\(p\ge43\), put \(t=x_1,\ y=x_2,\ w=x_3\) on \(x_0=1\). The equations
+on the carrier are \(y-t^3=(w-t^4)^4\) and \(y^p=t^{3p}\). In
+characteristic \(p\) the second cuts \((w-t^4)^{4p}=0\).
+Over \(\mathbf C\) it factors by \(y=\zeta t^3\) for \(\zeta^p=1\).
+The factor \(\zeta=1\) cuts \(4[C_0]\). Each other factor cuts a
+reduced rational curve \(R_\zeta\) given by \((w-t^4)^4=(\zeta-1)t^3\).
+Choose \(c^4=\zeta-1\). Its parametrization and spectral function are
+\[
+ t=u^4,\qquad y=\zeta u^{12},\qquad w=u^{16}+cu^3,\qquad
+ q=\frac{ty}{w}=\frac{\zeta u^{13}}{u^{13}+c}.
+\]
+The parameter is recovered by \(u=ct/(w-t^4)\) off the endpoint.
+Homogenizing \([1:t:y:w]\) gives a basepoint-free parametrization of
+degree sixteen, so each \(R_\zeta\) has degree sixteen. The affine
+factors are simple there, and the degrees \(4\cdot4+(p-1)16=16p\)
+account for the entire proper intersection. Each residual curve maps
+with degree thirteen onto the spectral pencil. Only \(C_0\) has a
+constant mark.
+
 ## Exact two-binomial reduced support and endpoint contacts
 
 ## 1.2C Exact Frobenius-binomial criterion for a quartic first carrier

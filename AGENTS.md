@@ -51,7 +51,9 @@ translates of the fixed quartic in characteristic zero. The
 [quartic–quintic counterexample](research/results/quartic_quintic_nonzero_first_moment.md)
 settles that objective negatively. The unrestricted single-quartic STCI
 question remains open. The [strategic reassessment](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-records the completed objective. Selection of a successor rests with the research lead.
+records the completed objective and the current inquiry. Study how actual pairs
+realize weighted arrangements, starting with what the Chow projection and
+the spectral cusp recover and what still depends on the carrier and its mate.
 
 In comparing actual equation presentations, embedded structures and Chow
 configurations, retain the hypotheses of each surviving vanishing theorem.

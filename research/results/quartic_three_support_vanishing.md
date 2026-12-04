@@ -113,6 +113,13 @@ translate. The \((4,1)\) profile is excluded on this open locus.
 [Residual conic comparison](../arguments/torus/two_support_residual_conics.md)
 and [two-character contact proof](../arguments/torus/two_support_overlap_quadric_residual.md)
 
+This preservation of the full cycle also gives the [exact spectral and
+paired images](quartic_spectral_inverse.md) for mate degrees at least six
+with three or more distinct marks. In degree five the [two possible
+orbits](../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum)
+have disjoint interior spectral image from the one-mark diagonal, including
+after closure.
+
 ## Limitations
 
 The all-mate vanishing theorem here applies to quartic carriers with at

@@ -7,7 +7,7 @@ scope: "#scope"
 bridges: "#bridges"
 relations:
   - kind: uses
-    from: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089]
+    from: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091]
     to: [STCI-F-0010]
     at: "#scope"
 ---
@@ -15,9 +15,17 @@ relations:
 
 ## Current research direction
 
-The adopted UM1 objective is closed. The research lead chooses the
-successor direction. The [current research priorities](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-record the disposition.
+The current inquiry asks which weighted arrangements two homogeneous
+equations realize. The [post-UM1 reassessment](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+compares recovery of a cycle with restrictions on its realization.
+Start with the [opposite marks of a quartic–quintic pair](../../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum),
+the [inverse spectral theorem on quartic carriers](../../results/quartic_spectral_inverse.md),
+and the [endpoint contact that forces the mate weights on every quintic generator of the explicit ideal](../../arguments/torus/quintic_endpoint_contact.md).
+The [transverse Chow coefficient bound](../../arguments/torus/residue_moments_and_joint_spectrum.md#a-degree-bound-for-recovering-paired-marks-from-chow-polars)
+also applies to repeated marks in higher degrees. For two sextics
+whose entire translated cycle has one spectral mark, the
+[ruling pencil and residual norm](../../results/sextic_single_spectral_quadric.md)
+force the reduced support to be a single quartic.
 
 Use the homogeneous Chow polynomial as the primary coordinate object:
 \[
@@ -231,6 +239,12 @@ hyperplane. See the [complete low-degree spectral
 images](../../arguments/torus/chow_realization_moment_separation.md#13-complete-quadric-spectrum-projections-in-degrees-34-and-44).
 
 ## First moment and endpoint tests
+
+The [longitudinal plane pencil](../../arguments/torus/longitudinal_plane_pencil_endpoints.md)
+views a pair disjoint from the axis as a moving length-\(ab\) configuration.
+It gives a joint endpoint test from the Koszul multiplication matrices and
+explains why collapse at both ends forces a zero sum in every fiber while
+allowing the mixed trace that records \(M_1\) for entire translated cycles.
 
 The [selected-block CI family](../../arguments/torus/intrinsic_limits_linked_rao_defects.md)
 has explicit full intrinsic limits. The two directions can share a
