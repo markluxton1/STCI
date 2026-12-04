@@ -95,22 +95,7 @@ remain those in the [relative construction](relative_arrangement_blowup_family.m
 Call an endpoint germ **planar** when the reduced union is contained
 in a smooth formal surface in the completed ambient threefold.
 
-**Lemma.** The germ at \(p_0\) is planar if and only if either all
-\(u_i=U\), or \(v_i=A+Bu_i\) for all \(i\). At \(p_\infty\) the
-same alternatives hold for \((\alpha_i,\beta_i)\).
-
-**Proof.** At \(p_0\), put \((r,y,z)=(x_1/x_0,x_2/x_0,x_3/x_0)\).
-A smooth formal equation \(F\) vanishing on every
-\((r,u_i r^3,v_i r^4)\) has zero \(r\)-linear coefficient. Write
-its remaining linear part as \(by+cz\), where \((b,c)\ne(0,0)\).
-If \(b\ne0\), the coefficient of \(r^3\) in each restriction is
-\(bu_i+q\), with one common scalar \(q\); all \(u_i\) agree.
-If \(b=0\), then \(c\ne0\), and the coefficient of \(r^4\) is
-\(cv_i+eu_i+f\); this is the asserted affine relation. Conversely,
-the equations \(y-Ur^3\) and \(z-Ar^4-Bry\) are smooth common
-surface equations in the respective cases. At infinity the branch
-coordinates are \((w,\alpha_i w^3,\beta_i w^4)\), giving the same
-proof. \(\square\)
+By [R-0105](../../results/translated_arrangement_endpoint_planarity.md), planarity at \(p_0\) is equivalent to all \(u_i\) being constant or all \(v_i=A+Bu_i\) for fixed scalars \(A,B\). At \(p_\infty\) the same alternatives apply to \((\alpha_i,\beta_i)\). This criterion uses the first two relevant normal coefficients of a smooth formal equation and has no characteristic restriction.
 
 **Proposition.** If \(m\ge5\) and both endpoint germs are planar,
 then \(v_i=Bu_i\) for one \(B\ne0\). Thus all components lie on

@@ -7,7 +7,7 @@ statement: "#statement"
 proofs:
   - name: ruling ramification and the parity of the local residual norm
     at: "#the-ruling-pencil-of-the-actual-equations"
-    using: []
+    using: [STCI-R-0104]
     review:
       state: accepted
       basis: reconstructed
@@ -132,16 +132,12 @@ completed carrier after inverting \(q\). Over the generic point of
 \(q=0\) the two roots are distinct, each of residue degree one, and
 the orders of \(h\) are seven and zero.
 
-Write \(h=P+US\), \(P,S\in K\). Since \(h\) vanishes on the heavy
-branch, its value on the simple branch at \(q=0\) is
-\((k_2-k_1)T^3 S(T,0)\). Hence \(e_0=3+\operatorname{ord}_T S(T,0)\),
-with \(S(T,0)\ne0\). If \(S\) is a unit, the latter order is zero.
-Otherwise \(K/(S)\) is finite free over \(k[[q]]\) of rank
-\(j=\operatorname{ord}_T S(T,0)\). Modulo \(S\), the rank-two norm
-identity gives \(P^2=q^7\) times a unit. In \(L=K/(S)\), both \(q\)
-and \(P\) are nonzerodivisors. Consequently
-\(2\operatorname{length}(L/PL)=\operatorname{length}(L/q^7L)=7j\).
-In either case \(j\) is even and \(e_0\) is odd, contradicting fourteen.
+Apply [R-0104](quadratic_residual_norm_parity.md#proof) to this completed carrier, with \(a(T)=k_1T^3\), \(b(T)=k_2T^3\) and norm exponent seven. The residual equation vanishes on the heavy branch and is nonzero on the simple branch. The lemma gives
+\[
+ e_0=3+\operatorname{ord}_T S(T,0),\qquad
+ \operatorname{ord}_T S(T,0)\ \text{even},
+\]
+where \(h=P+US\). Thus \(e_0\) is odd, contradicting fourteen.
 
 ## Limitations
 

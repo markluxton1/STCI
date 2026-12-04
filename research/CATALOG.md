@@ -112,6 +112,9 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0101](results/finite_algebra_unit_phase_criterion.md) | Exact unit-power descent in finite characteristic-zero algebras | canonical etale lifts and the logarithmic defect: accepted | [scope](results/finite_algebra_unit_phase_criterion.md#scope) |
 | [STCI-R-0102](results/cartier_ray_differential_obstruction.md) | Differential obstruction to descent along a prescribed Cartier ray | uniqueness of the pulled-back divisor and tangent-kernel test: accepted | [scope](results/cartier_ray_differential_obstruction.md#scope) |
 | [STCI-R-0103](results/fixed_whole_cycle_mate_uniqueness.md) | Fixed whole-cycle mate uniqueness on an integral carrier | degree exhaustion and codimension-one unit extension: accepted | [scope](results/fixed_whole_cycle_mate_uniqueness.md#scope) |
+| [STCI-R-0104](results/quadratic_residual_norm_parity.md) | Parity of contact from a rank-two residual norm | norm reduction and length additivity: accepted | [scope](results/quadratic_residual_norm_parity.md#scope) |
+| [STCI-R-0105](results/translated_arrangement_endpoint_planarity.md) | Formal planarity criterion at the endpoints of a translated arrangement | lowest normal coefficients and explicit smooth equations: accepted | [scope](results/translated_arrangement_endpoint_planarity.md#scope) |
+| [STCI-R-0106](results/opposite_sign_quartic_union_canonical_module.md) | Hilbert-Burch geometry and canonical module of the opposite-sign quartic union | Hilbert-Burch resolution and residual-line liaison: accepted | [scope](results/opposite_sign_quartic_union_canonical_module.md#scope) |
 
 ## Arguments
 
@@ -261,10 +264,10 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0076: target rulings and a Cartier zero scheme on the residual divisor; joint premises []; proof `research/arguments/carriers/elliptic_double_inverse_construction.md#a-length-twelve-scheme-testing-every-basepoint-free-fiber`; review accepted, reconstructed at `#review`.
 - STCI-R-0077: quadric restriction, connectedness and the normal bundle of the surviving section; joint premises [STCI-R-0020, STCI-R-0094]; proof `#proof`; review accepted, reconstructed at `#review`.
 - STCI-R-0078: separated covers, transverse lattices and the osculating quadric; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
-- STCI-R-0079: endpoint contact, liaison residual genus, and canonical-module rigidity; joint premises [STCI-R-0074]; proof `research/arguments/torus/quartic_chow_pencils.md#proof-route`; review accepted, reconstructed at `#review`.
+- STCI-R-0079: endpoint contact, liaison residual genus, and canonical-module rigidity; joint premises [STCI-R-0074, STCI-R-0106]; proof `research/arguments/torus/quartic_chow_pencils.md#proof-route`; review accepted, reconstructed at `#review`.
 - STCI-R-0080: universal center jets and finite Laurent trace matching; joint premises []; proof `research/arguments/equations/fixed_depth_determinant_incidence.md#1-the-common-finite-jet-source`; review accepted, reconstructed at `#review`.
 - STCI-R-0081: finite projection and the Artinian Jacobian socle; joint premises []; proof `research/arguments/equations/jacobian_radical_support.md#radical-recovery-for-any-proper-pair-missing-the-projection-center`; review accepted, reconstructed at `#review`.
-- STCI-R-0082: endpoint ranks, formal planarity and exceptional valuations; joint premises []; proof `research/arguments/torus/arrangement_strata_and_orders.md#arrangement-strata-endpoint-planarity-and-separate-vanishing-orders`; review accepted, reconstructed at `#review`.
+- STCI-R-0082: endpoint ranks, formal planarity and exceptional valuations; joint premises [STCI-R-0105]; proof `research/arguments/torus/arrangement_strata_and_orders.md#arrangement-strata-endpoint-planarity-and-separate-vanishing-orders`; review accepted, reconstructed at `#review`.
 - STCI-R-0083: low-degree linkage symmetry and conormal filtration; joint premises [STCI-R-0020, STCI-R-0084]; proof `research/arguments/torus/chow_moment_residual_speciality.md#1-a-low-degree-symmetry-criterion-from-linkage`; review accepted, reconstructed at `#review`.
 - STCI-R-0083: paired endpoints for mixed residual multiplicities; joint premises [STCI-R-0020, STCI-R-0084]; proof `research/arguments/torus/paired_residual_endpoint_bound.md#the-residual-conductor-estimate`; review accepted, reconstructed at `#review`.
 - STCI-R-0083: paired conormal separation of residual pieces; joint premises [STCI-R-0020, STCI-R-0084]; proof `research/arguments/torus/paired_conormal_endpoint_separation.md#the-uniform-estimate`; review accepted, reconstructed at `#review`.
@@ -289,7 +292,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0089: the two realized parameters of the opposite-weight quintic pencil; joint premises []; proof `research/arguments/torus/quintic_mate_family.md#two-opposite-realizations-in-one-pencil`; review accepted, reconstructed at `#review`.
 - STCI-R-0090: invariant coefficient elimination, normalization and paired recovery; joint premises []; proof `research/arguments/torus/invariant_quartic_spectral_image.md#the-conductor-equations-in-spectral-coefficients`; review accepted, reconstructed at `#review`.
 - STCI-R-0090: the actual cycle image with at least three distinct marks; joint premises [STCI-R-0087]; proof `research/arguments/torus/invariant_quartic_spectral_image.md#scope-and-exact-inverse`; review accepted, reconstructed at `#review`.
-- STCI-R-0091: ruling ramification and the parity of the local residual norm; joint premises []; proof `#the-ruling-pencil-of-the-actual-equations`; review accepted, reconstructed at `#review`.
+- STCI-R-0091: ruling ramification and the parity of the local residual norm; joint premises [STCI-R-0104]; proof `#the-ruling-pencil-of-the-actual-equations`; review accepted, reconstructed at `#review`.
 - STCI-R-0092: purity and Gorenstein duality on the saturated filtration; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/spectral/saturated_duality_and_moving_powers.md#7-arbitrary-conormal-the-resultant-upgrade`.
 - STCI-R-0093: planar Hilbert envelope and flatness of ordinary quotients; joint premises []; proof `#proof`; review accepted, inherited at `#7-necessary-failure-shield-nonsaturated-first-relation`.
 - STCI-R-0094: effective strict intersection and nef exceptional class; joint premises []; proof `#proof`; review accepted, inherited at `research/results/connected_normal_directions.md#review`.
@@ -302,6 +305,9 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0101: canonical etale lifts and the logarithmic defect; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#4-the-logarithmic-defects-are-bounded-algebraic-equations`.
 - STCI-R-0102: uniqueness of the pulled-back divisor and tangent-kernel test; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/conductor_descent_algebra.md#7-what-is-reusable-and-what-remains-to-compute`.
 - STCI-R-0103: degree exhaustion and codimension-one unit extension; joint premises []; proof `#proof`; review accepted, inherited at `research/results/whole_cycle_cofactor_and_spectral_comparison.md#review`.
+- STCI-R-0104: norm reduction and length additivity; joint premises []; proof `#proof`; review accepted, inherited at `research/results/sextic_single_spectral_quadric.md#review`.
+- STCI-R-0105: lowest normal coefficients and explicit smooth equations; joint premises []; proof `#proof`; review accepted, inherited at `research/results/arrangement_strata_and_orders.md#review`.
+- STCI-R-0106: Hilbert-Burch resolution and residual-line liaison; joint premises []; proof `#proof`; review accepted, inherited at `research/results/quartic_chow_pencil_classification.md#review`.
 
 ## Research relationships (grouped)
 
@@ -452,3 +458,6 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0101: premise of STCI-R-0004 (full conductor specialization and torsion cosets).
 - STCI-R-0102: no declared backlinks.
 - STCI-R-0103: premise of STCI-R-0088 (marked row functional and global cofactor extension).
+- STCI-R-0104: premise of STCI-R-0091 (ruling ramification and the parity of the local residual norm).
+- STCI-R-0105: premise of STCI-R-0082 (endpoint ranks, formal planarity and exceptional valuations).
+- STCI-R-0106: premise of STCI-R-0079 (endpoint contact, liaison residual genus, and canonical-module rigidity).

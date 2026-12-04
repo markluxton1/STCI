@@ -7,7 +7,7 @@ statement: "#statement"
 proofs:
   - name: endpoint ranks, formal planarity and exceptional valuations
     at: "research/arguments/torus/arrangement_strata_and_orders.md#arrangement-strata-endpoint-planarity-and-separate-vanishing-orders"
-    using: []
+    using: [STCI-R-0105]
     review:
       state: accepted
       basis: reconstructed
@@ -29,7 +29,7 @@ blowup model.
    polynomial, the finite full endpoint-rank vector is locally constant.
    Forming the union anew there gives a flat family whose ideal intersection
    commutes with every further base change.
-2. If both endpoint germs of an arrangement of at least five components lie
+2. By the [local planarity criterion (R-0105)](translated_arrangement_endpoint_planarity.md), if both endpoint germs of an arrangement of at least five components lie
    on smooth formal surfaces, every component lies on one common smooth
    quadric. Thus a reduced scheme-theoretic CI arrangement with at least five
    components must be nonplanar at an endpoint. For four components, reduced
