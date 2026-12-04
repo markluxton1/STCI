@@ -21,7 +21,7 @@ missing implications.
 - **[STCI-R-0025 — Fixed sextic sharp bounds and maximal-mate rigidity](ci_fixed_sextic_jet_rigidity.md)**
 - **[STCI-R-0024 — Independent residual-node smoothing at fixed boundary (explicit pencil)](ci_quartic_fixed_boundary_smoothing.md)**
 - **[STCI-R-0023 — Explicit quartic residual geometry (fixed examples)](ci_quartic_explicit_residual_geometry.md)**
-- **[STCI-R-0022 — Shorter filtered-contact (4,4) exclusion (inherited inputs)](quartic_44_filtered_exclusion.md)**
+- **[STCI-R-0022 — Quartic-pair exclusion (factor-degree corollary and distinct mechanisms)](quartic_44_filtered_exclusion.md)**
 - **[STCI-R-0019 — Saturated quasiprimitive residual cycles and first-normal bound (conditional)](quasiprimitive_residual_cycles.md)**
 - **[STCI-R-0018 — Reduced singular movement-two roots: regular-formal-surface obstruction (conditional)](regular_singular_root_formal_obstruction.md)**
 - **[STCI-R-0017 — Degree-sixteen singleton plane subfamily: no mates (fixed family)](singleton_plane_conductor_descent.md)**
