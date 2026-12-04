@@ -11,8 +11,18 @@ statement: "The prescribed arithmetic ruled model has the normalization, conduct
 dependencies:
   - STCI-R-0021
 evidence:
-  - "research/arguments/arithmetic/arithmetic_four_section_family.md"
+  - "research/arguments/arithmetic/arithmetic_four_section_family.md#arithmetic-graph-sections-endpoint-images-and-normalization"
 independent_audits: []
+
+proofs:
+  - name: relative graph divisor and arithmetic normalization
+    at: "research/arguments/arithmetic/arithmetic_four_section_family.md#arithmetic-graph-sections-endpoint-images-and-normalization"
+    using: 
+      - STCI-R-0021
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/arithmetic/arithmetic_four_section_family.md#5-normalization-of-total-space-versus-normalization-of-fibers"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -39,7 +49,7 @@ Graded normalization, conductor calculations, Cartier finite flatness, root-valu
 R-0021 records the related projective complete-intersection degeneration; its flatness is not inferred from the Cartier divisor alone.
 
 ## Evidence and verification
-Written calculations and independent arithmetic audit, without a fresh execution during consolidation.
+The [arithmetic graph-section argument](../arguments/arithmetic/arithmetic_four_section_family.md) computes the full endpoint algebras, ramified vertical intersection lengths, and the normalization of the reduced total family.
 
 ## Consequences
 Distinguishes specialization of a finite flat divisor, normalization of the total space, and normalization of a special fiber.
@@ -49,4 +59,4 @@ No unrestricted characteristic-two lifting or STCI theorem.
 
 ## Current proof
 
-[Arithmetic graph sections, endpoint images and normalization](../arguments/arithmetic/arithmetic_four_section_family.md). The full proof and exact scope are retained in these mathematical homes; the independent review described there covers the inherited result.
+[Arithmetic graph sections, endpoint images and normalization](../arguments/arithmetic/arithmetic_four_section_family.md).
