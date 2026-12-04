@@ -177,3 +177,142 @@ good reduction over a number field). It does not supply a global
 mate. The common feature with the inverse elliptic construction is
 a test for descending a divisor, not an identification of the two
 elliptic curves.
+
+
+## Second pass: reserve negative directions before classifying the bad points
+
+### Sextic singleton: the degree-nine residual gcd requires a fixed non-Du-Val point
+
+In the globally Du Val sector, the existing ADE reduction gives
+\(\ell=6,\ D_2=0,\ \deg T=7\). In each remaining marked ADE row the
+root rank is at least \(2T_P\): this is immediate for \(k=1,2\) and
+\(E_6\), and for \(k=3\) it is \(3c-1\ge2c\). At a moving simple
+\(A_8\) the rank is eight and \(T_P=0\). Thus after setting aside the
+moving contributions the fixed points must contribute at least fourteen:
+\[
+       B_6\ge 8(18-\deg E)+2\deg T=8(18-\deg E)+14.
+\]
+In particular \(\deg E\ge10\) in the globally Du Val sector. If
+\(\deg E=9\), nine moving \(A_8\)'s leave only thirteen negative
+directions, so at least one fixed point must be non-Du-Val.
+There are at most two such points by the six-direction minimum.
+This does not exclude the non-Du-Val degree-nine case; the unresolved
+comparison is between its local socle defect and the Milnor form.
+
+### A simple translate forces a singular shared endpoint on either carrier
+
+For any proper entire translated \((a,b)\) cycle with \(a,b\ge5\),
+a component \(C_i\) of weight one forces **each generator surface**
+to be singular at at least one of the two shared endpoints.
+Off those endpoints \(C_i\) is isolated in the support, and the
+weight-one CM intersection there is the reduced smooth curve.
+Both generators are therefore regular along that open curve.
+If the degree-\(a\) carrier were smooth at both ends as well, its
+adjunction self-intersection along \(C_i\) would be \(14-4a\).
+Every other translate has intersection length at least three
+with \(C_i\) at each endpoint, as they have identical two-jets there.
+These are the ambient scheme-theoretic intersection lengths;
+on a smooth carrier they equal local surface intersection numbers.
+Restricting the actual degree-\(b\) divisor to \(C_i\) now gives
+\[
+   4b=14-4a+\sum_{j\ne i}n_j(C_i\cdot C_j)
+      \ \ge\ 14-4a+6(ab/4-1)>4b .
+\]
+The strict excess is \(\tfrac32ab-4a-4b+8>0\) for \(a,b\ge5\).
+No normality away from \(C_i\) is needed. This also applies when the
+same-mark parity argument has a simple component; a rank-two norm
+cannot be made into a smooth-at-both-ends argument on that carrier.
+
+More generally, if a normal carrier is smooth at the shared endpoints
+and is Du Val at the private singularities on \(C_i\), let \(\Delta_i\)
+be the sum of the rational square corrections at those points. By
+adjunction on a resolution the same equality becomes
+\[
+  n_i\Delta_i
+  =4b-n_i(14-4a)-\sum_{j\ne i}n_j(C_i\cdot C_j).
+\]
+Indeed each \(C_i\) is \(\mathbf Q\)-Cartier (the marked Cartier
+multiple supplies this at private points), and there are no
+mixed exceptional corrections. On a sextic in a \((6,6)\) pair
+write \(C_i\cdot C_j=6+d_{ij}\), where the two endpoint contact
+orders are three or four. Then for a weight-two component
+\(2\Delta_i=2-\sum_{j\ne i}n_jd_{ij}\).
+For a \((3,2,2,2)\) weight profile the weight-three component
+cannot share a cubic coefficient with any weight-two component
+at either end. The three weight-two components cannot all share
+one cubic coefficient at either end. Thus at least three cubic
+coefficients occur at each end, and the previous endpoint incidence
+test forces collinearity at both ends. This does not classify the
+collinear rows or singular-endpoint rows.
+
+### The balanced pair has a separate quintic rank obstruction
+
+For \(C_{1,1}\) and \(C_{-1,1}\) in the \((U,V)\) notation
+(the two opposite cubic coefficients), their contact is three
+at each end. Suppose a normal quintic in type \((5,8)\) has the
+entire cycle \(5[C_{1,1}]+5[C_{-1,1}]\) (here \(C_{U,V}\) is
+subscripted by \(U,V\)), is smooth at both ends, and has only Du Val
+singularities on the two curves. The preceding equality gives
+\(\Delta_i=32/5\) separately on each curve. At a private singularity
+the marked index divides five and is not one. By
+[Jaffe's marked classification](https://arxiv.org/pdf/alg-geom/9410008)
+this leaves \(A_{5h-1}^{h}\) or \(A_{5h-1}^{2h}\), with corrections
+\(4h/5\) or \(6h/5\) and rank \(5h-1\ge4h\).
+On each curve, summing \(h\) by the two kinds gives
+\(2u+3v=16\); hence \(v\le4\), \(u+v\ge6\), and the rank
+is at least 24. The private points of the two curves are disjoint,
+so they already need 48 negative directions, more than 44 on a
+smooth quintic. Any such normal quintic must have a singular
+shared endpoint or a non-Du-Val private point.
+
+### A sole-support normal quintic needs a non-Du-Val point on the quartic
+
+Assume a normal quintic in type \((5,8)\) has only Du Val
+singularities along the sole support \(C\), but make no assumption
+off \(C\). The marked budgets in the
+[existing quintic proof](../../arguments/carriers/quintic_octic_ade_cover_and_triple.md)
+still hold: \(\sum\Delta_P=46/5\), \(\sum s_P=q+6\le13\), and
+each local index divides ten. For the square correction, off-curve
+exceptional components are disjoint from the marked strict transform
+and hence do not affect its crepant adjunction even when the
+resolution is not globally crepant. The symbol and index budgets
+are independent of the type of an off-curve point.
+
+The marked ADE table gives the direct local estimate
+\[
+      \rho_P\ge 10\Delta_P-4s_P.
+\]
+It suffices to test the five arithmetic base types in that table;
+their right sides are \(1,4,4,5,9\), compared to ranks
+\(1,4,4,9,9\), and every replacement preserves \(\Delta_P,s_P\)
+while weakly decreasing rank. Hence the marked points alone
+contribute at least \(46-4\cdot13=40\) negative directions.
+An off-curve non-Du-Val point needs at least six more, against
+the bound 44. If there are none, the existing globally ADE
+exclusion applies. Thus **every sole-support normal quintic in
+type \((5,8)\) must have a non-Du-Val singularity on \(C\)**.
+Together with the ordinary-point test above, that marked point
+cannot be ordinary. This is a narrower remaining lane, not a
+normal-quintic exclusion or a restriction on nonnormal quintics.
+
+### What the comparison does and does not transport
+
+The transferable method is to reserve the negative directions
+at controlled points using the actual marked multiplicities,
+then compare the remaining capacity with a universal local
+Milnor cost. It localizes the bad singularity in the quintic
+and in the first unresolved sextic residual row. Neither
+a Chow invariant nor an analogue of universal trace vanishing
+enters the comparison.
+
+A separate constructive diagnostic: on an elliptic octic
+fiber whose residual curve \(D\) is smooth, if \(Z\) has full
+inverse support and \(G=Z\cap E\) has length one at \(P\), then
+\(Z=12P\) on \(D\). The
+[divided graph section](../../arguments/carriers/elliptic_double_inverse_construction.md#fiberwise-support-and-actual-descending-equations)
+has bundle \(A^2|_D\), with \(A\) the pulled-back first ruling of
+degree six. Thus \(A|_D(-6P)\in\operatorname{Pic}^0(D)[2]\).
+This can reject a full-support candidate with length-one meeting
+before the actual section's zero divisor or the conductor is tested.
+The torsion condition is not sufficient. This \(D\) is not the
+exceptional tangent cubic of an ordinary point.
