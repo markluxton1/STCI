@@ -316,3 +316,49 @@ This can reject a full-support candidate with length-one meeting
 before the actual section's zero divisor or the conductor is tested.
 The torsion condition is not sufficient. This \(D\) is not the
 exceptional tangent cubic of an ordinary point.
+
+
+### Ordinary triple points cannot account for the degree-nine sextic row
+
+This uses the actual socle divisor, not just the local Cartier index.
+At an ordinary triple point on \(C\), its tangent \(P\) is a smooth
+point on the exceptional plane cubic \(D\). The carrier first symbol
+has order \(s_P=2\): the gradient of the leading cubic at the tangent
+direction is nonzero. Choose \(z\) in the ideal of \(C\) with linear
+form cutting \(D\) transversely at \(P\); equivalently its class
+generates the saturated first quotient at \(P\). On the resolution let
+\(t=0\) cut \(D\) and \(v=0\) cut the strict transform of \(C\).
+Then \(z=t v\) up to a unit. Indeed the strict transform of \(z\)
+contains that of \(C\), and its intersection with \(D\) is simple at
+\(P\). A mate \(h\) cutting \(9C\) pulls back to \(t^3v^9\) up to a unit,
+by the exceptional intersection calculation. So \((z^9/h)|_{C}\)
+has order six. The
+[power–socle identity](../../arguments/carriers/normal_index_socle_and_torsion.md#2026-10-14-generalization-normal-index-socle-theorem)
+gives \(s_P+D_{8,P}=6\), hence \(D_{8,P}=4\) and \(T_P=2\).
+The negative Milnor index is six: on this resolution the exceptional
+elliptic curve has square \(-3\), local \(p_g=1\) by formal functions
+and conormal positivity, and its link has \(b_1=2\). Thus the
+ordinary triple has the same \((s_P,T_P,\mu_-)\) as marked \(E_6\).
+No equality of earlier normal layers is asserted.
+
+If \(\deg E=9\) there are nine moving \(A_8\)'s, leaving at most
+thirteen fixed negative directions. Assume all fixed singularities
+are Du Val or ordinary. Any ordinary non-Du-Val point must be triple
+since its multiplicity divides nine and is at most six. The
+[all-pair filtration](../../arguments/carriers/sextic_pair_reduction.md)
+gives \(\ell\in\{5,6,7\}\), total first-symbol order \(\ell+10\)
+and \(\deg T=4\ell-17\); the nine moving points each have \(s=1,T=0\).
+The listed Du Val types and the ordinary triple all satisfy
+\(\mu_-\ge 8(s-T)\). This excludes \(\ell=5\), with total budget
+at least 96. For \(\ell=6\), the only marked row with
+\(\mu_-<2T\) is the \(k=4\) row. Without it the fixed budget is
+at least 14. With it, \(T=7\) permits only \(h=1\), consuming
+\(s=4,T=6\) and rank eight; the remaining fixed points have
+\(s=3,T=1\) and cost at least sixteen. For \(\ell=7\), the fixed
+first-symbol and torsion totals would be \(s=8,T=11\). Only \(k=4\)
+can have \(T>s\), with surplus \(2h\) and cost \(4h\) in first-symbol
+order. One unit of \(h\) gives at most \(T=10\); two units would
+already give \(T=12\). Neither is possible. Therefore a singleton
+sextic with \(\deg E=9\) needs a **nonordinary non-Du-Val fixed point**.
+The proof does not bound such a point's top-socle cost in terms of its
+Milnor form. This is now the same local gap as on the normal quintic.
