@@ -860,3 +860,122 @@ escape. This uses neither an assumption that the blowup is
 everywhere smooth nor a classification of reducible cubics
 with non-nodal crossings. Marks at crossings, non-nodal
 reducible cones and nonreduced tangent cones are not treated.
+
+
+## Sixth pass: the combined Cartier class at a marked node
+
+At a node of a reduced cubic tangent cone, let the residual model
+be \(UV=t^n\) with \(n\ge2\). The strict smooth marked curve \(C'\)
+is a graph over \(t\), of orders \(p,q>0\) in \(U,V\), with
+\(p+q=n\). Denote the two exceptional axes by
+\(D_U=(U,t)\), \(D_V=(V,t)\), and their coefficients in the pullback
+of the genuine mate by \(a,b\). The actual marked Cartier condition
+is not that \(9C'\) be Cartier. In fact
+\[
+ \operatorname{div}(U-U|_{C'}(t))=C'+pD_U,\quad
+ \operatorname{div}(U)=nD_U,\quad \operatorname{div}(t)=D_U+D_V .
+\]
+Thus the combined condition is
+\(n\mid a-b-9p\). The rational intersections of \(C'\) with the axes
+are \(p/n,q/n\), by restricting \(\operatorname{div}(U)\) and
+\(\operatorname{div}(V)\) to \(C'\). At unmarked nodes the old
+difference-divisibility and conductance \(1/n\) still hold.
+
+After interchanging \(U,V\) if needed, take \(p\le q\), and write
+\(j=(a-b-9p)/n\). The mate is a unit times
+\((U-U|_{C'})^9 U^j t^b\), by the displayed divisors and normality;
+the expression is in the fraction field and the divisor is
+effective. The first-quotient generator downstairs pulls back as
+\(z=t(U-U|_{C'})\), up to a choice of representative of its saturated
+linear class. Indeed the \(U\) direction is the free one after
+saturating the residual first relation, as the \(V\) coefficient
+has smaller order \(p\). The coordinate changes to split the node
+preserve \(t\); a residual germ function vanishing on \(C'\) has a
+linear normal part along \(C'\) with coefficients in \(t\), giving
+the claimed lift for this linear class. Higher-normal terms have no
+effect on the quotient \(z^9/h\) restricted to \(C\) in the generic
+transverse DVR. Hence
+\[
+                s=2+p,\qquad 2T=9-b-jp-s .
+\]
+Equations with \(p>q\) are read with the two axial labels reversed.
+This computes the socle from the whole Cartier divisor rather than
+an assumed Cartier multiple of the strict mark alone.
+
+### Nodal reducible cubic cones are exhausted in the degree-nine row
+
+First let the marked crossing join a line of coefficient \(a\)
+and a conic of coefficient \(b\). At their other crossing
+write \(k\) for the residual parameter (\(k=1\) means smooth).
+The budget is \(n+k\le7\), and the equations are
+\[
+    a+2b=9,\qquad
+    na=9p+(1+n/k)(b-a),\qquad k\mid b-a .
+\]
+Here the labels \(U,V\) are assigned to line, conic before
+possibly reversing them for the socle formula. Positivity gives
+\(1\le b\le4\). For \(b=1\), the right side is at most
+\(9(n-1)-6(1+n/k)\), less than \(7n\) for \(n\le6\).
+For \(b=4\), \(k\mid3\) gives
+\(9p=n-3-3n/k\le0\). At \(b=2\), \(k=1\) would give
+\(9p=8n+3>9(n-1)\); \(k=3\) forces \((n,p)=(4,3)\).
+At \(b=3\), \(n=3p\), leaving \((n,p)=(3,1),(6,2)\).
+The three possibilities give \((s,T)=(3,2),(3,3),(4,4)\)
+respectively, with negative indices at least thirteen, ten
+and thirteen. They all obey the three inequalities used in the
+global \(\ell\)-rows.
+
+Next let the cone be a triangle. Let \(a,b\) be the coefficients
+of the two lines at the marked crossing, and \(c\) the third.
+Let \(k,l\) be the parameters at its crossings with those two
+lines. Then
+\[
+ a+b+c=9,\quad c=(a-c)/k+(b-c)/l,\quad
+ n+k+l\le7.
+\]
+Both fractions in the second equation are integers by unmarked
+Cartierness. Positivity forces \(c\le2\): if \(a,b\ge c\)
+then \(c\le9-3c\); if \(a<c\) (or \(b<c\)), then
+\(c<b-c<9-2c\). For \(c=1\) the two nonnegative integer
+fractions must be zero and one, forcing parameters at least
+\(1,6\) on those edges. For \(c=2\), the positive pairs
+\(a+b=7\), up to reversal, are \((1,6),(2,5),(3,4)\);
+only \((3,4)\) works, with \(k=1,l=2\).
+Then \(n\le4\) and the first marked-line equation is
+\(3n=9p+1-n\), which has no solution. Thus the triangle
+has no marked-crossing row. Together with the preceding
+smooth-mark calculation, **none of the reduced nodal
+reducible cubic cones accounts for the degree-nine escape**.
+The remaining cubic types have non-nodal crossings or
+nonreduced cone.
+
+### What a crossing can distinguish in a weighted arrangement
+
+The same identities replace \(9p\) by \(\sum n_i p_i\) in the
+Cartier congruence, and distribute the marked source to the two
+axes according to \(\sum n_i p_i/n\) and \(\sum n_i q_i/n\).
+For two strict graph branches, evaluated in the residual surface,
+the local numerical intersection is
+\[
+ \operatorname{ord}_t(U_i-U_j)-p_ip_j/n,
+\]
+provided their \(U\)-graphs differ. This follows by restricting
+the Cartier function \(U-U_i(t)\) to the other branch and
+subtracting \(p_iD_U\). It can be used for different branch
+contact orders without asserting that either branch is Cartier.
+
+Translates at a shared endpoint already have at least
+second-order contact in the two normal coordinates of this
+blowup chart. Their first jets therefore agree, also after
+splitting the node by changes preserving \(t\).
+If \(n\le4\), the alternatives for \((p_i,q_i)\) are determined
+by which of the \(U,V\) first derivatives are nonzero; for
+\(n=4\) both can vanish only in the \((2,2)\) case.
+Thus in those small nodes the Cartier charge still sees
+only total weight, not how it is distributed among the translates.
+For \(n=5,6\) the distribution can matter; if the original
+contact was at least four, the second jets in the blowup also
+agree, and these parameters still cannot distinguish them.
+This isolates where an endpoint correction can actually
+give finer information than the total, but does not turn it
+into a global statement about spectral moments.
