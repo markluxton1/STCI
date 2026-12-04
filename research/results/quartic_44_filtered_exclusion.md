@@ -19,6 +19,23 @@ evidence:
   - "research/computations/audit_mf6_e1_primitive_2026_10_07.py"
 independent_audits:
   - "https://github.com/markluxton1/STCI/blob/f2f5c4dbe5bef0eeb5112d402ffeb513133b43bc/research/computations/audit_44_filtered_contact_2026_10_23.py"
+proofs:
+  - name: carrier and low-degree factor corollary
+    at: "#factor-degree-corollary"
+    using: 
+      - STCI-R-0001
+    review:
+      state: accepted
+      basis: inherited
+      at: "#consequences-and-limitations"
+  - name: rank-four local algebra and global exceptional-curve bound
+    at: "research/arguments/normal-geometry/quartic_pair_obstruction.md#common-reduction-and-direct-surface-proof"
+    using: 
+      - STCI-R-0020
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/normal-geometry/quartic_pair_obstruction.md#4-direct-blowups-and-the-global-contradiction"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -38,8 +55,9 @@ The curve is \(C_0=[s^4:s^3t:st^3:t^4]\), or a projective equivalent. A proper q
 
 ## Proof and dependencies
 
-**Canonical shortest proof: reduce to the all-degree quartic-carrier
-theorem R-0001.** If two quartics \(F,G\) cut out only \(C_0\)
+### Factor-degree corollary
+
+The shortest proof uses the all-degree quartic-carrier theorem R-0001. If two quartics \(F,G\) cut out only \(C_0\)
 set-theoretically, their irreducible factors are positive-degree
 carriers with the other equation as a sole-support mate. Every
 irreducible factor must therefore have degree at least five by
@@ -49,8 +67,8 @@ impossible for a quartic. This proves the present exclusion for
 analysis. It is a **corollary** of a strictly stronger theorem,
 not an independent replacement proof of R-0001.
 
-**Independent mechanism proofs (preserved, not required for the
-shortest result).** The [quartic-pair chapter](../arguments/normal-geometry/quartic_pair_obstruction.md)
+### Distinct mathematical mechanisms
+ The [quartic-pair chapter](../arguments/normal-geometry/quartic_pair_obstruction.md)
 establishes the same result **without using R-0001**, and gives
 stronger intermediate statements that remain relevant to
 higher-degree filtrations and global singularity budgets.
@@ -65,7 +83,7 @@ The surface proof uses the same local data to obtain a first-symbol pencil of de
 
 ## Evidence and verification
 
-The theorem's scope and prior independent reviews of the filtered-contact and K3 proofs remain unchanged. Independent consolidation review reconstructed and accepted the replacement proof, the conditional rank-four pencil budget, the general contact-module lemma and its characteristic scope, and the preservation of the alternative proofs and controls. The computation scripts are necessary only for the finite-source route, not for the direct surface proof; no inherited calculation was rerun for this consolidation.
+The computation scripts supply the finite-source route's exact calculations. The direct surface proof instead uses the actual rank-four local algebra and the characteristic-zero exceptional-curve bound.
 
 Within that finite-source route, the
 [primitive-triple interpolation proof](../arguments/carriers/sextic_triple_intrinsic_contact.md#quartic-interpolation-from-five-sparse-sections)
@@ -76,4 +94,4 @@ does not change the exclusion's scope.
 
 ## Consequences and limitations
 
-The exclusion itself is subsumed by R-0001; the alternate bounded proofs remain useful because their **mechanisms** (actual-source lifting, intrinsic extensions, and global exceptional-rank budgets) extend beyond this corollary in ways the complete quartic-carrier theorem alone does not describe. They do not resolve unrestricted characteristic-zero STCI. The [independently reconstructed fourth-extension proof](../arguments/normal-geometry/intrinsic_fourth_extension.md) now supplies an embedded-neighborhood argument. It classifies the two allowed saturated quadruple types through their contact-extension classes, leaving only 4C on Q; elementary quadric restriction then rules out a proper quartic pair. This alternative uses exact transition calculations but no source-pencil orbit list or global surface bound. The stronger intermediate classification is recorded as a reviewed mathematical result; it has no separate result ID.
+The exclusion itself is subsumed by R-0001; the alternate bounded proofs remain useful because their **mechanisms** (actual-source lifting, intrinsic extensions, and global exceptional-rank budgets) extend beyond this corollary in ways the complete quartic-carrier theorem alone does not describe. They do not resolve unrestricted characteristic-zero STCI. The [fourth-extension proof](../arguments/normal-geometry/intrinsic_fourth_extension.md) now supplies an embedded-neighborhood argument. It classifies the two allowed saturated quadruple types through their contact-extension classes, leaving only 4C on Q; elementary quadric restriction then rules out a proper quartic pair. This alternative uses exact transition calculations but no source-pencil orbit list or global surface bound. The stronger intermediate classification has no separate result ID.
