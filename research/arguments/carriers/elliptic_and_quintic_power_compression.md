@@ -40,19 +40,28 @@ split double conductors.
 
 ## Arithmetic ceiling for the fixed elliptic family
 
-For parameters over \(\mathbf Q(i)\), there is also an arithmetic
-ceiling \(N\le32760\) when a mate exists. A general plane octic has
-arithmetic genus 21; its normalization is the smooth \((2,2)\)
-hyperplane section on the source quadric of genus one. Four ordinary
-nodes occur on \(C\), leaving delta at most 16 off \(C\).
-At a plane point with \(r\) branches delta is at least
+Suppose the normalization, projection and section \(e\) are defined
+over \(\mathbf Q(i)\), and compute \(N\) after base change to its
+algebraic closure. If a geometric mate exists, then \(N\le32760\).
+
+A general plane section of the integral octic has arithmetic genus 21.
+The pullback belongs to the basepoint-free \((2,2)\) linear system
+on the smooth source quadric. Bertini gives a smooth section, which
+is connected by ampleness (or the intersection pairing on the quadric)
+and has genus one by adjunction. The finite restriction is birational
+since the plane meets the open where the normalization is an isomorphism;
+thus the pullback is the normalization of the plane octic. The general
+plane avoids the exceptional finite subset of the marked quartic where
+the generic split ordinary-node description fails, and meets it
+transversely in four points. These contribute four ordinary nodes,
+leaving total delta at most 16 off \(C\).
+By the usual plane-curve branch formula (see [the formula following Theorem 4.1](https://doi.org/10.1007/s40687-024-00457-8)), at a plane point with \(r\) branches delta is at least
 \(\binom r2\), hence at most 32 ordered distinct-branch slots are
 available off \(C\). For each conductor component restrict to an
 open on which the inverse reduced branches form a finite étale
 cover and the ambient plane cuts transversely. A torsion ratio is
 constant on its geometric component of the ordered fiber product
-of that cover; a general plane meeting the good open sees it on
-its plane branches. Thus the same 32 slots bound the number of
+of that cover. Each such component dominates its conductor curve; choose the good open so that these components are finite étale and surjective over it. Every general plane meeting that curve in this open therefore sees every such ratio on its plane branches. Nonconstant ratios are excluded by the assumed eventual descent. Thus the same 32 slots bound the number of
 distinct ratios. The set of ratios is stable under inversion and
 Galois over \(\mathbf Q(i)\). For orders divisible by four,
 inversion exchanges the two Galois cosets of primitive roots;
@@ -70,13 +79,7 @@ states and maximum \(32760\), attained arithmetically with orders
 On a fixed fiber use its \(N\), not an enumeration of mate degrees.
 
 
-The arithmetic statement assumes that the projection and the section
-are defined over \(\mathbf Q(i)\), and that a general plane has the
-stated smooth normalization and the four ordinary marked nodes.
-It bounds the minimum exponent only after eventual full descent is
-established. The finite enumeration was reproduced: 483 states,
-maximum 32760. Full inverse support and full local membership are
-separate tests.
+The arithmetic ceiling is geometric: it bounds the minimum exponent after eventual full descent is established. It does not assert that the bound is attained by a fiber. Full inverse support and full local membership remain separate tests.
 
 ## Genus-one quintic: conditional degree-eight compression
 
