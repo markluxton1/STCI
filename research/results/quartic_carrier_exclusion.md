@@ -17,10 +17,17 @@ evidence:
   - "research/arguments/carriers/genus_two_nonendpoint_proof.md"
   - "research/arguments/carriers/genus_two_endpoint_proof.md"
   - "research/arguments/carriers/genus_two_endpoint_local_corrections.md"
-independent_audits:
-  - "research/arguments/carriers/quartic_carrier_proof.md#9-verification-and-logical-boundaries"
+independent_audits: []
+proofs:
+  - name: exhaustive normal and nonnormal carrier proof
+    at: "research/arguments/carriers/quartic_carrier_proof.md#why-a-degree-four-carrier-cannot-have-a-mate"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/carriers/quartic_carrier_proof.md#9-verification-and-logical-boundaries"
 legacy_ids: []
-supersedes: []
+supersedes: [STCI-R-0022]
 superseded_by: []
 limitations:
   - "Does not settle whether C0 is an STCI using surfaces of degrees at least five."
@@ -53,11 +60,6 @@ whole correction-column denominators, actual ideal vanishing and the
 independent low-degree inputs; it is not a consequence of a narrower
 quartic-pair theorem.
 
-The current proof links every specialized full argument and necessary exact
-computation, and records the scope of reused independent review. The
-original accepted assembly dates from October11; consolidation changes its
-proof organization, not its quantifiers or mathematical conclusions.
-
 ## Consequences and boundaries
 
 If \(V(F,G)_{\mathrm{red}}=C_0\), coprimality and purity imply that each
@@ -69,7 +71,7 @@ reducible or repeated equations. The [factor argument and cubic literature
 input](../frameworks/carrier-normalization/degree_exclusions.md#52-factors-and-the-degree-bound) give the
 precise reduction.
 
-The unrestricted characteristic-zero existence question remains **open**.
+The [certificate hypotheses and logical boundaries](../arguments/carriers/quartic_carrier_proof.md#9-verification-and-logical-boundaries) delimit the normal-graph, weighted simple-elliptic and genus-one computations. The unrestricted characteristic-zero existence question remains **open**.
 This theorem does not cover every smooth rational quartic embedding,
 compute common-quartic ancestor incidence, or exclude arbitrary higher-
 degree carriers and entirely thick pairs.
@@ -80,6 +82,15 @@ and [mechanism-by-mechanism boundary](../arguments/carriers/quartic_carrier_proo
 explain why the characteristic-zero proof cannot be transported unchanged.
 
 ## Earlier partial mechanisms
+
+The [quartic-pair exclusion R-0022](quartic_44_filtered_exclusion.md) is a
+corollary of the factor-degree consequence above. Its distinct surface,
+filtered-contact and intrinsic fourth-extension arguments retain useful
+mathematical inputs beyond the corollary, so keep their proof routes.
+The [normal-order reduction R-0059](quartic_pair_normal_order_reduction.md)
+also applies in positive characteristic and gives an exact local-length
+criterion for actual quartic pairs; the characteristic-zero exclusion
+does not replace that reduction.
 
 The quartic-mate exclusion subsumes the earlier partial cases in
 [normal carriers](normal_carriers.md), [order-one structures](order_one.md),

@@ -3,22 +3,18 @@
 **Status: independently reviewed classification and alternative proof.** Work over an algebraically closed field of characteristic zero with
 \(C=[s^4:s^3t:st^3:t^4]\subset\mathbf P^3\). The classification below proves that every embedded quasiprimitive locally complete-intersection quadruple with the two saturated numerical types allowed for a `(4,4)` complete intersection is the primitive structure \(4C\subset Q\), where \(Q=(x_0x_3-x_1x_2=0)\). In particular no defective type occurs. The argument computes the obstruction to **extending an embedded triple**, without a matrix of ambient quartics or an orbit list. The universal transition identities and the displayed elimination supply the argument.
 
-Dependencies: [quartic-pair obstruction](quartic_pair_obstruction.md), §§1–2 for the allowed types and §6 for the torsion-free contact-module sequence; balanced conormal [R-0020](../../results/quartic_conormal_characteristic_jump.md). The primitive extension criterion is Bănică–Forster, *Multiplicity Structures on Space Curves*, Proposition 2.4; the quasiprimitive extension framework and equal-defect local model are Proposition 3.7 and §3.9(i), [author-hosted text](https://www.mathematik.uni-muenchen.de/~forster/eprints/multip_struct.pdf). The local proofs below supply the needed equal-defect specialization rather than invoking a stronger unstated classification.
+Dependencies: [quartic-pair obstruction](quartic_pair_obstruction.md), §1 for the numerical types and [R-0097](../../results/curvilinear_quadruple_local_form.md) for the local quadruple algebra; [R-0098](../../results/quasiprimitive_triple_contact_module.md) and [R-0099](../../results/embedded_fourth_extension_criterion.md) for the contact module and extension criterion; balanced conormal [R-0020](../../results/quartic_conormal_characteristic_jump.md). The primitive extension criterion is Bănică–Forster, *Multiplicity Structures on Space Curves*, Proposition 2.4; the quasiprimitive extension framework and equal-defect local model are Proposition 3.7 and §3.9(i), [author-hosted text](https://www.mathematik.uni-muenchen.de/~forster/eprints/multip_struct.pdf). The local proofs below supply the needed equal-defect specialization rather than invoking a stronger unstated classification.
 
-## 1. What the contact extension detects
+## Intrinsic proof assembly
 
-For a pure quasiprimitive embedded triple \(T\) with ideal \(J\), first layer \(L\), second layer \(E_2=L^2(D)\), and \(M=\ker(E\twoheadrightarrow L)\), set
-\[
-\mathcal M_T=(J/I_CJ)/\mathrm{tors},\qquad
-0\longrightarrow K:=LE_2\longrightarrow\mathcal M_T\longrightarrow B:=M(-D)\longrightarrow0.\tag{1}
-\]
-This extension splits if and only if \(T\) admits an embedded quasiprimitive l.c.i. quadruple whose multiplication map \(L E_2\to E_3\) is an isomorphism, equivalently with the same actual defect divisor at its second and third layers. This is stronger than merely requiring linearly equivalent divisors.
+### 1. What the contact extension detects
 
-Indeed, a retraction \(\beta:\mathcal M_T\to K\) defines \(I_Z=\ker(J\to K)\). At a primitive point write \(J=(m,l^3)\); its kernel is \((m-cl^3,l^4)\). At a defect write \(J=(x^2-ay,xy,y^2)\), where \(a\) cuts out \(D\). The torsion class of \(y^2\) maps to zero, and a retraction takes \([xy]\) to its chosen generator and \([x^2-ay]\) to \(c\) times that generator. The kernel is
-\[
-(y^2,x^2-ay-cxy).
-\]
-Its quotient is free of rank four over the support parameter ring, with basis \(1,x,y,xy\); it is a complete intersection, and its second and third defects both equal \(\operatorname{div}(a)\). Conversely, the quotient \(J/I_Z=LE_2\) of such a quadruple kills torsion and restricts to the identity on the product subline \(LE_2\subset\mathcal M_T\). It is a retraction. These constructions are inverse. Any two retractions differ by \(\operatorname{Hom}(B,K)\).
+Use the [contact module R-0098](../../results/quasiprimitive_triple_contact_module.md)
+and the [splitting criterion R-0099](../../results/embedded_fourth_extension_criterion.md).
+In the latter notation the sequence (1) is
+\(0\to K=LE_2\to\mathcal M_T\to B=M(-D)\to0\).
+The equal-defect fourth extension exists exactly when it splits.
+The possible retractions differ by \(\operatorname{Hom}(B,K)\).
 
 In both allowed quartic types \(K=\mathcal O(-18)\):
 \[
@@ -27,9 +23,9 @@ In both allowed quartic types \(K=\mathcal O(-18)\):
 \]
 Thus the obstruction lies in \(H^1(\mathcal O(-8))\) or \(H^1(\mathcal O(-10))\), respectively. If an extension exists, it is unique because the respective \(H^0\)'s vanish.
 
-There is also a source interpretation. For any extension \(0\to K\to V\to B\to0\), two sections of \(V\otimes A\) whose images generate \(B\otimes A\) and whose wedge is zero force the extension to split: wherever one quotient section is a unit, divide its lift by that section; zero wedge makes these local splittings agree. For the quartic types \(K(16)=\mathcal O(-2)\), so a split extension conversely forces the wedge of every pair of global sections of \(\mathcal M_T(16)\) to vanish. Under the exact fixed-divisor condition of a hypothetical `(4,4)` pair, its first-symbol sections generate \(B(16)\). This explains why the extension class is a sufficient intrinsic target; it does not infer anything about arbitrary source images from numerical degrees alone.
+The source interpretation in R-0099 applies to a pair whose quotient sections generate the quotient line. For the quartic types \(K(16)=\mathcal O(-2)\), so a split extension conversely forces the wedge of every pair of global sections of \(\mathcal M_T(16)\) to vanish. Under the exact fixed-divisor condition of a hypothetical `(4,4)` pair, its first-symbol sections generate \(B(16)\). This explains why the extension class is a sufficient intrinsic target; it does not infer anything about arbitrary source images from numerical degrees alone.
 
-## 2. Charts and coverage of embedded triples
+### 2. Charts and coverage of embedded triples
 
 On \(x_0=1\) use
 \[
@@ -73,7 +69,7 @@ v_3&=-2PQ/z^{12}+P^3/z^{16}-3w_1P^2/z^{11}+3w_1Q/z^7
 \]
 These follow by expanding \(W=(z^3+V)/x_3\), \(U'=(z/x_3-W^3)/2\), and the useful identity \(V'=(2-3zW)/x_3+W^4\).
 
-## 3. The defective type has a nonzero fourth-extension class
+### 3. The defective type has a nonzero fourth-extension class
 
 For constant \((a,b)\), the quadratic cocycle for \(m=bU-aV\), with normal direction \((U,V)=(ay,by)\), is
 \[
@@ -123,7 +119,7 @@ Equations (2)–(3), with
 \]
 The apparent division by \(\delta\) cancels: (5) is a Laurent polynomial regular on the chart overlap. In \(H^1(\mathcal O(-8))\), the powers \(z^{-1},\ldots,z^{-7}\) form the Čech basis; the \(z^{-8}\) term is a coboundary. The coefficient \(b^6/16\) is nonzero. Therefore the contact extension does not split, and this triple admits no equal-defect l.c.i. quadruple.
 
-## 4. The primitive split locus is exactly the quadric direction
+### 4. The primitive split locus is exactly the quadric direction
 
 Use \(m=BU-AV\) and \(y=(b_1U-a_1V)/d\). The upper direction forms are \(A'=a_1+a_0W\), \(B'=b_1+b_0W\), and
 \(m'=B'U'-A'V'\), \(y'=(-b_0U'+a_0V')/d\).
@@ -183,7 +179,7 @@ Here is a direct elimination, without a list of triple orbits or any assumption 
 
 Thus the only possible split direction has \(a_0=b_1=0\), \(a_1=-b_0/2\). It is \(A=-fz/2,B=f\). Here \(\gamma=0\), and \(m=f(U+zV/2)=fq\) on the lower chart. The unique triple is \(3C\subset Q\). The existing \(4C\subset Q\) is its unique fourth extension by §1. This identifies the entire split locus, including the open and boundary parameter strata, without enumerating possible actual quartic pencils.
 
-## 5. The embedded-neighborhood proof and its scope
+### 5. The embedded-neighborhood proof and its scope
 
 The admissible Gorenstein quadruple is \(4C\subset Q\). Every quartic containing it is divisible by \(q\), since
 \[

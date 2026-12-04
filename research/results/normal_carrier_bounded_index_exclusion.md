@@ -14,10 +14,21 @@ dependencies:
   - STCI-R-0034
   - STCI-R-0001
 evidence:
-  - research/arguments/carriers/normal_index_socle_and_torsion.md
-  - research/arguments/carriers/normal_carrier_symbolic_torsion.md#normal-carriers-class-group-torsion-symbolic-triples-and-local-indices
-independent_audits:
-  - research/arguments/carriers/normal_carrier_symbolic_torsion.md#normal-carriers-class-group-torsion-symbolic-triples-and-local-indices
+  - "research/arguments/carriers/normal_index_socle_and_torsion.md"
+  - "research/arguments/carriers/normal_carrier_symbolic_torsion.md#normal-carriers-class-group-torsion-symbolic-triples-and-local-indices"
+independent_audits: []
+
+proofs:
+  - name: index bound and primitive symbolic triple contradiction
+    at: "research/arguments/carriers/normal_carrier_symbolic_torsion.md#bounded-index-exclusion"
+    using:
+      - STCI-R-0001
+      - STCI-R-0034
+      - STCI-R-0113
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/carriers/normal_carrier_symbolic_torsion.md#6-primitive-symbolic-triple-contradiction"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -39,12 +50,11 @@ Required hypotheses:
 
 ## Proof and verification
 
-- [Source proof](../arguments/carriers/normal_index_socle_and_torsion.md#2026-10-14-generalization-normal-index-socle-theorem)
-- [Source proof](../arguments/carriers/normal_carrier_symbolic_torsion.md#2026-10-14-generalization-normal-carrier-torsion)
-- [Independent audit](../arguments/carriers/normal_carrier_symbolic_torsion.md#2026-10-14-generalization-index12-filtered-compatibility)
+- [Bounded-index exclusion and symbolic triple](../arguments/carriers/normal_carrier_symbolic_torsion.md#bounded-index-exclusion)
+- [Actual class-group torsion and minimal mate degree](../arguments/carriers/normal_carrier_symbolic_torsion.md#normal-carriers-global-torsion-is-exactly-the-local-index-obstruction)
 
 ## Dependencies and limitations
 
-Dependencies: STCI-R-0034, STCI-R-0001. Additional inherited premises are in the proof and audit.
+Dependencies: STCI-R-0034, STCI-R-0001. The proof also uses the inherited Cartier-ray reduction, [exact mate-degree formula R-0113](normal_carrier_hodge_and_exact_index.md), and quadratic direction classes.
 - Indices six, twelve and higher are not excluded
 - No conclusion for nonnormal or entirely-thick presentations

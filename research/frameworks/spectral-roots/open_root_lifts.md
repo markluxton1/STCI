@@ -2,6 +2,10 @@
 
 ## The intrinsic sextic map over the order-three family
 
+**Closed slice.** The [completed four-parameter calculation](../../arguments/spectral/order_three_roots_and_sextic_lifts.md#5-completion-of-the-four-parameter-slice) gives exactly 24 geometric smooth-root points passing the first embedded test on that affine slice in characteristic zero. Twenty-two fail the sextic symbol test and two fail cubic lifting; none has an actual compatible sextic. This is not a scheme-length assertion or coverage of the entire seven-dimensional smooth order-three locus. The [octic comparison](../../arguments/spectral/actual_octic_root_lift_comparison.md#application-to-the-24-first-compatible-order-three-roots) retains positive first-compatible octic source spaces at those roots; this does not produce sole support.
+
+**Remaining question.** Beyond the closed slice, the intrinsic map is a resource for comparing actual embedded source incidence across the larger fixed-frame smooth-root family. Do not repeat the completed sextic test on the same slice.
+
 The
 [fixed-frame parameterization](../../arguments/spectral/order_three_roots_and_sextic_lifts.md)
 and [comparison map](../../arguments/spectral/actual_octic_root_lift_comparison.md) reduce

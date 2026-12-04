@@ -211,45 +211,14 @@ common ideal `J`, and no such assertion is needed for descent.
 
 ### 4. The logarithmic defects are bounded algebraic equations
 
-Here is the relevant finite-algebra construction. Let `F=k(x)` and let
-`A subset B` be one of the resulting finite-dimensional commutative
-`F`-algebra inclusions, allowing products. Write `N_A,N_B` for their
-nilradicals. Characteristic zero makes the residue algebras finite
-etale. Their unique etale lifts give compatible subalgebras
+Apply [R-0101](../../results/finite_algebra_unit_phase_criterion.md#proof) to each finite algebra inclusion A subset B over F=k(x). With canonical etale reductions K,E, write u=v exp(w) and put D_A=E tensor_K E, rho=(v tensor 1)/(1 tensor v). The exact criterion is
 
 ```
-A=K direct_sum N_A,       B=E direct_sum N_B.
-```
-
-For a unit `u` representing `Q` in a target frame, write uniquely
-
-```
-u=v exp(w),       v in E^*, w in N_B.
-```
-
-Then for every positive integer `n`,
-
-```
-u^n in A iff w in N_A and v^n in K.                     (5)
-```
-
-Indeed the etale and nilpotent parts of `u^n` are `v^n` and `nw`;
-characteristic zero gives `nw in N_A iff w in N_A`. Put
-
-```
-D_A=E tensor_K E,        rho=(v tensor 1)/(1 tensor v).
-```
-
-The injective finite etale map `K -> E` is faithfully flat, including
-when both are products. Its equalizer identity gives
-
-```
+u^n in A iff w in N_A and v^n in K,                     (5)
 v^n in K iff rho^n=1.                                  (6)
 ```
 
-Thus eventual descent is exactly a nilpotent equation `w in N_A`
-together with a residual torsion test. Once eventual descent holds,
-the least exponent at this model is the exact order of `rho`.
+The least full exponent, if one exists, is the order of rho. This separates the full nilpotent defect from the reduced phase; the parameter argument below must still show that the equations specialize correctly.
 
 All nilpotent equations in (5) have a bounded finite presentation on
 each matrix stratum. To make that precise, the radical of the trace

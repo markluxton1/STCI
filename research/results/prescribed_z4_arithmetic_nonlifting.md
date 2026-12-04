@@ -12,8 +12,18 @@ scope:
 statement: "No such flat embedded family exists; every hypothetical family forces a primitive triple whose obstruction in H^1(P1_R,O(-4)) has middle Laurent coefficient congruent to 2 modulo 4."
 dependencies: []
 evidence:
-  - "research/arguments/arithmetic/z4_lifting_and_deformation.md"
+  - "research/arguments/arithmetic/z4_lifting_and_deformation.md#flat-deformation-and-integral-triple-obstruction"
+  - "research/arguments/arithmetic/z4_lifting_and_deformation.md#exact-computational-support-and-scope"
 independent_audits: []
+
+proofs:
+  - name: forced primitive triple and integral Laurent obstruction
+    at: "research/arguments/arithmetic/z4_lifting_and_deformation.md#flat-deformation-and-integral-triple-obstruction"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/arithmetic/z4_lifting_and_deformation.md#exact-computational-support-and-scope"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -35,9 +45,9 @@ No such flat embedded family exists; every hypothetical family forces a primitiv
 
 ## Proof, verification, and acceptance
 
-The source proves persistence of the global quartic complete-intersection equations under flat embedded deformation, containment of the fourth ideal power and forced primitive intermediate stages. An integral two-chart calculation then produces the universal middle Laurent coefficient `C2=(b-d)(4ah+3b^2-8bd+6d^2)=2 (mod 4)` for all permitted quotient directions and quadratic corrections. The independent audit reconstructs these reductions and checks the integer and Macaulay2 certificates. This is an arithmetic nonlifting result, logically independent of STCI-R-0001.
+The source proves persistence of the global quartic complete-intersection equations under flat embedded deformation, containment of the fourth ideal power and forced primitive intermediate stages. An integral two-chart calculation then produces the universal middle Laurent coefficient `C2=(b-d)(4ah+3b^2-8bd+6d^2)=2 (mod 4)` for all permitted quotient directions and quadratic corrections. The integral and Macaulay2 certificates support the exhaustive cocycle calculation. This is an arithmetic nonlifting result, logically independent of STCI-R-0001.
 
-The complete proof and the independently reconstructed scope are retained in [the arithmetic nonlifting chapter](../arguments/arithmetic/z4_lifting_and_deformation.md). The quotient-family parameterization and every intermediate-stage flatness assertion are proved there; an execution result alone is not substituted for that reduction.
+The [flat-deformation and integral obstruction proof](../arguments/arithmetic/z4_lifting_and_deformation.md#flat-deformation-and-integral-triple-obstruction) retains both essential steps. The quotient-family parameterization and every intermediate-stage flatness assertion are proved there; an execution result alone is not substituted for that reduction.
 
 ## Limitations
 

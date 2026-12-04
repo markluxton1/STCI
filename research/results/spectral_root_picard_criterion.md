@@ -13,8 +13,15 @@ statement: "A degree-s second quotient relation coprime in every fiber exists if
 dependencies: []
 evidence:
   - "research/arguments/spectral/moving_power_and_spectral_roots.md"
-independent_audits:
-  - "research/arguments/spectral/moving_power_and_spectral_roots.md"
+independent_audits: []
+proofs:
+  - name: finite-flat root divisor and Picard descent
+    at: "research/arguments/spectral/moving_power_and_spectral_roots.md#root-curve-descent-and-the-geometry-of-moving-binary-relations"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/spectral/moving_power_and_spectral_roots.md#moving-first-relations-spectral-descent-criterion-and-elliptic-gap-examples"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -57,7 +64,7 @@ The spectral criterion covers singular and nonreduced root schemes; [STCI-R-0005
 
 ## Evidence
 
-- [Original spectral root-curve proof](../arguments/spectral/moving_power_and_spectral_roots.md#2026-10-14-generalization-spectral-root-curve-relations).
-- [Independent spectral audit](../arguments/spectral/moving_power_and_spectral_roots.md#2026-10-14-generalization-spectral-root-curve-independent-audit).
+- [Original spectral root-curve proof](../arguments/spectral/moving_power_and_spectral_roots.md#root-curve-descent-and-the-geometry-of-moving-binary-relations).
+- [Second proof and elliptic gap examples](../arguments/spectral/moving_power_and_spectral_roots.md#moving-first-relations-spectral-descent-criterion-and-elliptic-gap-examples).
 
-The current full proof and its independently reconstructed scope are linked above; no ambient existence claim is asserted.
+No ambient existence claim is asserted.

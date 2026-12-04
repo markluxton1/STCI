@@ -9,7 +9,7 @@ The first part gives one complete proof of projective normal flatness through sa
 
 ## Projective normal flatness by duality and resultants
 
-## 1. Exact setting, claim, and authority
+### 1. Exact setting, claim, and authority
 
 Let `C` be a smooth connected projective curve over an algebraically
 closed field, in a smooth threefold `X`, and suppose
@@ -71,63 +71,24 @@ excludes every nonreduced moving full root under (1)--(2). The independent
 audit of that latter obstruction remains its own evidence; it is not
 replaced by this audit.
 
-## 2. Saturation and perfect complementary pairings
+### 2. Saturation and perfect complementary pairings
 
-Because `Y` is a pure one-dimensional lci scheme with unique reduced
-support `C`, a generically zero subsheaf of `A` is zero. The generic
-socle degree in (1) is `d`, so `J^(d+1)=0` globally.
+Apply [R-0092](../../results/saturated_complementary_pairings.md).
+With P_i the saturated powers, B_i=P_i/P_(i+1), and S=Ann_A(J),
+the lemma gives J^(d+1)=0, P_0=A, P_1=J, P_(d+1)=0,
+P_i P_j contained in P_(i+j), and J P_i contained in P_(i+1).
+The B_i are vector bundles. The generic and global annihilator identities
+and multiplication pairing are
 
-Let `P_i` be the saturation of `J^i` in `A`, meaning the inverse image of
-the maximal finite-support subsheaf of `A/J^i`. Locally it is the
-inverse image of `(J_eta)^i` in `A_eta`. We have
-
-    P_0=A,        P_1=J,        P_(d+1)=0,
-    P_i P_j subset P_(i+j),     J P_i subset P_(i+1).
-
-The product inclusions hold generically, then globally by saturation.
-Every `A/P_i` is CM of dimension one or zero, and
-
-    B_i=P_i/P_(i+1)
-
-is a vector bundle on `C`: it embeds in the pure sheaf `A/P_(i+1)` and
-is annihilated by `J`.
-
-Let `S=Ann_A(J)`. The accepted socle theorem makes `S` a line bundle
-on `C`. For the generic Artin Gorenstein algebra, the Gorenstein graded
-algebra in (1) has symmetric Hilbert function and gives
-
-    Ann_(A_eta)((J_eta)^i)=(J_eta)^(d+1-i).              (4)
-
-One can check the equality without assuming a homogeneous splitting of
-`A_eta`: the right side annihilates `(J_eta)^i`, and its length is the
-length of `A_eta/(J_eta)^i` by Hilbert-function symmetry. Frobenius
-duality gives exactly that length for the annihilator, so inclusion is
-equality.
-
-Each `Ann_A(P_i)` is saturated. Indeed, if a section is generically in
-this annihilator, its products with `P_i` vanish generically in the pure
-sheaf `A`, and therefore vanish. Consequently equality of generic
-fibers in (4) yields
-
-    Ann_A(P_i)=P_(d+1-i).                               (5)
-
-Apply `Hom_A(-,A)` to
-
-    0 -> B_i -> A/P_(i+1) -> A/P_i -> 0.
-
-The first sheaf Ext of the CM quotient `A/P_i` into the Gorenstein
-curve `A` vanishes. Thus the dual sequence is exact, and (5) gives
-
+    Ann_(A_eta)((J_eta)^i)=(J_eta)^(d+1-i),              (4)
+    Ann_A(P_i)=P_(d+1-i),                               (5)
     B_(d-i)=Hom_A(B_i,A)=Hom_C(B_i,S).                  (6)
 
-The map is induced by multiplication. In particular all complementary
-pairings `B_i tensor B_(d-i) -> S` are perfect on all of `C`.
+These perfect saturated pairings permit torsion in the ordinary layers.
+No saturation of the first relation or global retraction is used in this
+step.
 
-This is a statement about the saturated filtration. It permits torsion
-in the original ordinary layers, and requires no global retraction
-`Y->C` or splitting of the formal neighborhood.
-
-## 3. The actual saturated first relation determines all early layers
+### 3. The actual saturated first relation determines all early layers
 
 For `j<r`, `K_j` has zero generic rank and is a subsheaf of a vector
 bundle, so `K_j=0`. For `r<=j<s`, products of the actual relation (2)
@@ -161,7 +122,7 @@ with the denominator zero at `j=r-1`. Its degree is
 
 and for `r-1<=j<s`, (7)--(8) give `B_j=H^-j tensor Q_j`.
 
-## 4. Determinants force a zero-degree second spectral section
+### 4. Determinants force a zero-degree second spectral section
 
 The complementary middle pair in (6) is `(r-1,s-1)`. Its two ranks are
 `r`, with degrees
@@ -212,7 +173,7 @@ initial generator `g_s` modulo `f_r`. The full generic coprimality in
 (1) says that this section is a unit on the entire generic root scheme,
 including its nilpotents.
 
-## 5. Why nilpotents and special fibers cannot hide zeros
+### 5. Why nilpotents and special fibers cannot hide zeros
 
 The full root `Z` is an effective Cartier divisor in a smooth surface
 and is finite flat over `C`. Thus it is one-dimensional CM, and every
@@ -245,7 +206,7 @@ existence of a uniform abstract second quotient relation; that relation
 need not be a globally lifted second polynomial line. This distinction
 is required by R-0008 and is preserved here.
 
-## 6. The uniform quotient forces normal flatness
+### 6. The uniform quotient forces normal flatness
 
 Let
 
@@ -307,7 +268,7 @@ algebra is itself a uniform fiberwise binary complete intersection.
 This conclusion was not assumed in Sections 2--5; it follows from
 their spectral section and the top-line comparison.
 
-## 7. Arbitrary conormal: the resultant upgrade
+### 7. Arbitrary conormal: the resultant upgrade
 
 The projective normal-flatness conclusion actually requires no balanced
 splitting of `E`. Let `C` again be a smooth connected projective curve,
@@ -394,7 +355,7 @@ argument is recorded in
 [the normal-flatness proposal](../normal-geometry/normal_flatness_and_filtered_ci.md#2026-10-19-filtered-generic-ci-normal-flatness);
 that broader variant is not needed as a premise here.
 
-## 8. Independent pure-power shortcut
+### 8. Independent pure-power shortcut
 
 For the moving-power specialization, write the moving direction as
 `M_1 subset V tensor O_C`, `deg M_1=-e<0`, so the coefficient line in
@@ -431,7 +392,7 @@ pure-power first relation and full generic coprime CI initial ideal on
 does not require proving that all late ordinary powers are saturated,
 and it does not assume everywhere coprimality in advance.
 
-## 9. Adversarial checks and retained boundaries
+### 9. Adversarial checks and retained boundaries
 
 * **Saturation of the actual first relation is indispensable.** If
   `K_r=R(-D0)` for an effective nonzero divisor, multiplying actual
@@ -1025,7 +986,7 @@ load-only CAS tests are offered as a substitute for the geometric proof.
 
 The reduced singular-root exclusion requires the formal surface to be regular at **every point of the root**. An arbitrary all-orders Cartier lift or actual complete intersection need not satisfy this hypothesis.
 
-## 1. Exact scope and authority
+### 1. Exact scope and authority
 
 Work over an algebraically closed field `k` of characteristic zero with the
 fixed rational quartic `C0` and the accepted balanced normal bundle
@@ -1050,7 +1011,7 @@ not reopen the inherited proof or its accepted numerical inequalities.
 is not needed: ampleness and smoothing below hold for every finite-flat
 root of the indicated class, including components of differing slopes.
 
-## 2. Normal line, connectedness, and algebraization
+### 2. Normal line, connectedness, and algebraization
 
 Let `u` be an exceptional equation and `g` a local equation of `Vhat`.
 Since `g mod u` cuts out the Cartier divisor `Z` in `E`, `u` remains a
@@ -1087,7 +1048,7 @@ closure `W` of dimension two containing the formal branch. The dimension
 condition is `dim Z>=1`; the PDF text extraction renders its sign
 incorrectly. This is the appropriate variant for singular `Z`.
 
-## 3. Normalization still preserves the entire singular root
+### 3. Normalization still preserves the entire singular root
 
 At a closed point `z` of `Z`, the maximal-ideal completion of the chosen
 formal surface is regular of dimension two. It is a minimal completed
@@ -1125,7 +1086,7 @@ surface in `P3` and `H` is its hyperplane pullback to `T`, then
 `W` is not `E`, since `u` is nonzero on the formal surface. Thus `W` is
 the strict transform of `S` and the map to `S` is birational. `H` is nef.
 
-## 4. Independent cohomology calculation
+### 4. Independent cohomology calculation
 
 The divisor sequence tensored by `O_E(7,-1)` is
 
@@ -1153,7 +1114,7 @@ that `Z` is integral or nonsingular. Equivalently, the two proposed
 Kunneth computations have kernels `O_E(5,-r-1)` and
 `O_E(4,-r-1)` respectively and give the same vanishings.
 
-## 5. Smoothing on the fixed algebraic surface
+### 5. Smoothing on the fixed algebraic surface
 
 This is the new step. Embedded deformations of the Cartier curve `Z` in
 the smooth surface `T` have tangent space `H0(N)` and obstruction space
@@ -1207,7 +1168,7 @@ divisor, or that it yields a new embedded formal lift in `B`, is needed.
 Its only role is to permit the established ruled-surface numerical
 argument on `T` with the invariants (2).
 
-## 6. Numerical contradiction and boundary
+### 6. Numerical contradiction and boundary
 
 For `r>=2`,
 

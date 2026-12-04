@@ -228,18 +228,19 @@ produces an effective resultant divisor with an exact degree determined
 by saturated-filtration generation defects. It then charges a moving
 nonreduced root to those defects, and ultimately to `D`.
 
-Accepted inputs are [STCI-R-0010](../../results/saturated_first_relation_normal_flatness.md),
-its saturated Gorenstein-duality proof in
-[the filtered-duality evidence](spectral_pushforward_powers.md#focused-cyclic-cover-and-spectral-power-developments),
-and [STCI-R-0011](../../results/moving_nonreduced_spectral_root_obstruction.md).
-The characteristic-zero pure-power quotient formula is an accepted input
-of [STCI-R-0009](../../results/moving_purepower_boundary.md).
-The local exact-order normal-flatness lemma is independently reviewed
-supporting evidence in
-[the local theorem](../normal-geometry/normal_flatness_and_filtered_ci.md#2026-10-19-filtered-generic-ci-normal-flatness)
-and [its audit](../normal-geometry/normal_flatness_and_filtered_ci.md#2026-10-19-filtered-local-normal-flatness-independent-audit);
-it is not itself a separate result. Its codimension-two
-Gorenstein Hilbert-function drop input is explicitly identified there.
+The principal defect formula uses
+[perfect saturated Gorenstein pairings R-0092](../../results/saturated_complementary_pairings.md).
+This lemma does not require saturation of the first actual relation.
+[R-0010](../../results/saturated_first_relation_normal_flatness.md) is the
+zero-defect comparison, not an application of its saturated-kernel theorem
+to the present nonsaturated kernel. For support and the small-gap conclusion,
+use the [local exact-order normal-flatness theorem R-0093](../../results/local_exact_order_normal_flatness.md),
+whose codimension-two Gorenstein Hilbert-function input is identified there.
+The optional repeated-root strengthening uses
+[R-0011](../../results/moving_nonreduced_spectral_root_obstruction.md);
+the pure-power quotient calculation comes from
+[R-0009](../../results/moving_purepower_boundary.md).
+The two principal supporting lemmas have their own Results and proof routes.
 
 The elementary torsion upper bound in section 3 below is inherited in
 substance from section 9 of
@@ -316,8 +317,8 @@ an injection
                                                 r<=j<s. (4)
 
 All the displayed defects can also be treated as effective length
-divisors on `C`. Write `d_i=length(P_i/J^i)`. The exact comparison of
-ordinary and saturated filtrations gives
+divisors on `C`. Write `d_i=length(P_i/J^i)`. The [exact ordinary/saturated comparison R-0095](../../results/ordinary_saturated_filtration_comparison.md)
+gives
 
     tau_j=d_(j+1)-d_j+c_j, c_j<=d_j, d_r=0.          (5)
 
@@ -631,9 +632,9 @@ The setting is an actual locally complete-intersection thickening `Y` of a smoot
 
 The primitive saturation `R` of the actual first relation `K_r` is a line subbundle, but the actual kernel is allowed to be `K_r=R(-D)` for a nonzero effective divisor `D`. This allowance is essential: it prevents direct application of [STCI-R-0010](../../results/saturated_first_relation_normal_flatness.md) to the entire curve.
 
-The accepted saturated-duality input is the construction and proof in [the filtered-duality note](spectral_pushforward_powers.md#focused-cyclic-cover-and-spectral-power-developments), section 3, as independently checked in [its audit](spectral_pushforward_powers.md#focused-cyclic-cover-and-spectral-power-developments), section 2. That lemma does not require a saturated first relation. It uses actual Gorenstein CM duality, purity, unique support, and generic graded Gorenstein symmetry.
+The [saturated complementary pairing lemma R-0092](../../results/saturated_complementary_pairings.md) uses actual Gorenstein CM duality, purity, unique support and generic graded Gorenstein symmetry. It does not require a saturated first relation.
 
-The local exact-order normal-flatness theorem used for the support statement and small-gap conclusion is [the reviewed local theorem](../normal-geometry/normal_flatness_and_filtered_ci.md#2026-10-19-filtered-generic-ci-normal-flatness), with [its separate independent audit](../normal-geometry/normal_flatness_and_filtered_ci.md#2026-10-19-filtered-local-normal-flatness-independent-audit). Its classical planar Gorenstein Hilbert-function drop input is accepted as stated there; this audit does not re-prove an inherited theorem.
+The [local exact-order normal-flatness theorem R-0093](../../results/local_exact_order_normal_flatness.md) used for the support statement and small-gap conclusion has its own planar Gorenstein Hilbert-function drop input.
 
 The doubled-positive-divisor lemma is accepted evidence for [STCI-R-0011](../../results/moving_nonreduced_spectral_root_obstruction.md). The apolar pure-power calculation is accepted evidence for [STCI-R-0009](../../results/moving_purepower_boundary.md). The general defect package and its new numerical consequences remain proposals.
 
@@ -664,7 +665,8 @@ These map assertions pass. In particular, using `c_s` for the **cokernel** lengt
 
 ### 3. The sharper first-defect upper budget
 
-Write `d_i=length(P_i/J^i)` and let `c_i` denote the generation-cokernel length. The ordinary-to-saturated exact comparison yields
+Write `d_i=length(P_i/J^i)` and let `c_i` denote the generation-cokernel length. The [ordinary-to-saturated exact comparison R-0095](../../results/ordinary_saturated_filtration_comparison.md)
+yields
 
     tau_i=d_(i+1)-d_i+c_i.
 
@@ -851,66 +853,11 @@ the actual ambient formal neighborhood or arbitrary defining surfaces.
 
 ### 2. Differential restriction lemma
 
-**Lemma 1.** Let `X` be a smooth scheme over a field, `D` an effective
-Cartier divisor, and `L` a line bundle. If `L|2D` is trivial, then the
-Hodge first Chern class
-
-    c1(L) in H1(X,Omega_X)
-
-restricts to zero in `H1(D,Omega_X|D)`.
-
-**Proof.** Let `I=I_D`. On a sufficiently fine affine cover of `D`, choose
-frames of `L` lifting a fixed trivialization on `2D`. Such frames exist
-after shrinking ambient open sets: a lift of a unit modulo `I^2` is a
-unit near `D`. The resulting transition functions satisfy
-`g_ij=1 mod I^2`. The Leibniz rule gives `d(I^2) subset I Omega_X`.
-Consequently `(dg_ij)/g_ij` restricts to zero in `Omega_X|D`.
-These logarithmic differentials represent the restriction of `c1(L)`,
-proving the claim. Equivalently, differentiation of a lift defines a
-map `O_2D -> Omega_X|D`, independent of the lift because
-`d(I^2) subset I Omega_X`, and it annihilates the transition cocycle of
-a trivial line bundle. This argument does not require `D` to be smooth
-or reduced. Square.
-
-The use of **ambient** differentials restricted to `D`, rather than
-`Omega_D`, is essential. Triviality only on `D` would not prove the lemma.
+The general differential statement is [R-0111, differential restriction](../../results/doubled_divisor_picard_injectivity.md#differential-restriction): a trivialization on 2D kills the ambient logarithmic Chern cocycle on D because d(I_D^2) lies in I_D Omega_X. The argument uses ambient differentials and does not assume D reduced.
 
 ### 3. Picard injectivity on a doubled ample divisor
 
-**Theorem 2.** Let `D subset S=P1 x P1` be an effective Cartier divisor of
-bidegree `(a,b)` with `a,b>0`, over characteristic zero. Then
-
-    Pic(S) -> Pic(2D)
-
-is injective. More explicitly, if `O_S(u,v)|2D` is trivial, then
-`u=v=0`. The divisor `D` may be singular, reducible, or nonreduced.
-
-**Proof.** The restriction sequence for ambient differentials is exact:
-
-    0 -> Omega_S(-D) -> Omega_S -> Omega_S|D -> 0.
-
-Since
-
-    Omega_S(-D)=O(-a-2,-b) direct sum O(-a,-b-2),
-
-Kunneth and the usual cohomology of `P1` give
-`H1(S,Omega_S(-D))=0`. Indeed, each Kunneth summand contributing to `H1`
-has an `H0(P1,O(c))` factor with `c<0`. Hence
-
-    H1(S,Omega_S) -> H1(D,Omega_S|D)
-
-is injective. By Lemma 1, triviality on `2D` forces
-`c1(O_S(u,v))=0` in `H1(S,Omega_S)`.
-
-For completeness, `H1(S,Omega_S)=k direct sum k`, one summand for each
-ruling. On a standard two-chart cover of `P1`, the transition `z` of
-`O(1)` gives the nonzero Cech class `dz/z` in `H1(P1,Omega_P1)`.
-The two ruling classes therefore form a basis, and
-`c1(O_S(u,v))=(u,v)` in this basis, up to simultaneous conventions for
-sign. Characteristic zero implies `u=v=0` as integers. Square.
-
-This is a restriction theorem for line bundles on `S`. It is not an
-assertion that all line bundles on `2D` come from `S`.
+By [R-0111, Picard injectivity](../../results/doubled_divisor_picard_injectivity.md#picard-injectivity), for D of strictly positive bidegrees on P1 x P1 in characteristic zero the restriction Pic(S) -> Pic(2D) is injective. The two ruling Chern classes are independent, and H1(Omega_S(-D))=0. This is Theorem 2 for the application below.
 
 ### 4. Nonreduced moving roots cannot have spectral descent
 

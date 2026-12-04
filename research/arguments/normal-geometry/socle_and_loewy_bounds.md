@@ -663,7 +663,9 @@ This note retains that rejection. The higher data used below is the full
 dualizing sheaf. It requires neither constant tangent roots nor clean
 normalization/conductor hypotheses.
 
-## 2. A theorem for any smooth support curve
+## General socle identity and proof
+
+### 2. A theorem for any smooth support curve
 
 Let `C` be a smooth integral projective curve in `P3` over an algebraically
 closed field. Write its degree as `e` and genus as `g`. Let
@@ -744,7 +746,7 @@ These assertions are independent of any upper bound on the degrees,
 normal orders, or higher contact lengths. They apply equally to thick
 and order-one presentations of a smooth support curve.
 
-## 3. Proof: purity and the actual socle
+### 3. Proof: purity and the actual socle
 
 Since `Y` is Cohen--Macaulay of pure dimension one and has only the
 irreducible support `C`, the only associated point of `O_Y` is `eta`.
@@ -776,7 +778,7 @@ In particular the Loewy index at the generic point is a global
 nilpotency bound, but special points can still contribute precisely
 through the torsion of intermediate quotients and through `D`.
 
-## 4. Proof: conormal quotients and Euler characteristic
+### 4. Proof: conormal quotients and Euler characteristic
 
 The regular embedding `C->P3` gives
 
@@ -809,7 +811,7 @@ Combining them yields the exact relation
 
     2 Delta = 2 lambda M - n L.                  (E)
 
-## 5. Proof: a Frobenius inequality retaining all higher jets
+### 5. Proof: a Frobenius inequality retaining all higher jets
 
 Choose a coefficient field in the completed generic Artin algebra; this
 has residue field `K=k(C)`. Since `A` is Artin Gorenstein, choose a

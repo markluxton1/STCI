@@ -8,7 +8,9 @@ identifies the pure image and its embedded correction; the
 [flat-boundary inequality](../torus_hilbert_boundary.md#pure-quotient-cohomology-is-a-flat-boundary-obstruction)
 supplies the necessary cohomology comparison used here.
 
-**Review.** The finite-kernel cohomology comparison and its original
+## Review of section cohomology
+
+The finite-kernel cohomology comparison and its original
 Cartier controls were independently reconstructed in the linked proof.
 The all-degree diagonal exclusion below and its \((6,6)\), \((5,8)\)
 consequences were independently reconstructed during the November 23,
@@ -19,83 +21,36 @@ free; this does not extend the separate involutivity theorem's scope.
 
 ## 1. The constant image gives a two-lattice interpolation map
 
-Let \(k\) be algebraically closed, in any characteristic, and let
-\(B=k[u^{\pm1},v^{\pm1}]/K\) have finite length \(n\), with its named
-units. Write \(Y_B\) for its pure projective orbit image and
-\(\nu:\mathbf P^1_B\to Y_B\) for the finite modification. The
-[finite-image proof](../torus_embedded_quotients.md#endpoint-defects-and-hilbert-polynomial)
-gives
-\[
-0\longrightarrow\mathcal O_{Y_B}(d)
- \longrightarrow\nu_*\mathcal O_{\mathbf P^1_B}(4d)
- \longrightarrow Q_0(d)\oplus Q_\infty(d)\longrightarrow0,
-\qquad \ell(Q_i(d))=D_i(B).                         \tag{BC1}
-\]
-Here \(Q_i(d)\) denotes the twisted image cokernel, not just a vector
-space with the indicated dimension. For \(d\ge0\), the middle sheaf
-has zero \(H^1\), so
-\[
-\boxed{\quad
-H^1(Y_B,\mathcal O_{Y_B}(d))=
-\operatorname{coker}\!\left[
-B\otimes_k H^0(\mathbf P^1,\mathcal O(4d))
- \xrightarrow{\operatorname{ev}_d}
- H^0(Q_0(d)\oplus Q_\infty(d))\right].\quad}         \tag{BC2}
-\]
+Let \(k\) be algebraically closed of arbitrary characteristic, \(B=k[u^{\pm1},v^{\pm1}]/K\) a finite embedded quotient of length \(n\), \(Y_B\) its pure projective orbit image, and \(\nu:\mathbf P^1_B\to Y_B\) the finite modification of R-0051. Let \(D_i(B)\) be its endpoint image-cokernel lengths.
 
-The map is restriction modulo the two actual endpoint image lattices.
-At zero these use \(r^3u,r^4v\); at infinity they use
-\(z^3v^2/u^3,z^4v^3/u^4\), with \(z=(u/v)r^{-1}\).
-The transition of the degree-four polarization must also be retained.
-Thus the same embedded algebra supplies both ends of one interpolation
-problem. The scalar sum \(D_0(B)+D_\infty(B)\) gives the target dimension,
-but does not determine the rank of \(\operatorname{ev}_d\).
-
-If \(Y_B\) is the pure quotient of a flat CI\((a,b)\) boundary, then
-for every \(d\ge0\), (BC2) must have cokernel dimension at least
-\(h^1(\mathcal O_{X_{a,b}}(d))\). This is a test on the actual
-endpoint algebra, available without reconstructing all generators of the
-full limit. Passing it does not supply those generators.
+The [two-lattice proof in R-0115](../../results/pure_boundary_section_cohomology.md#the-constant-image-interpolation-map) uses the exact sequence
+\[
+ 0\to\mathcal O_{Y_B}(d)\to\nu_*\mathcal O_{\mathbf P^1_B}(4d)
+ \to Q_0(d)\oplus Q_\infty(d)\to0,\qquad\ell(Q_i(d))=D_i(B). \tag{BC1}
+\]
+For \(d\ge0\),
+\[
+ H^1(Y_B,\mathcal O_{Y_B}(d))=
+ \operatorname{coker}\left[B\otimes_k H^0(\mathbf P^1,\mathcal O(4d))
+ \xrightarrow{\mathrm{ev}_d}H^0(Q_0(d)\oplus Q_\infty(d))\right]. \tag{BC2}
+\]
+The map must retain both actual endpoint lattices and the polarization transition; the sum of the lengths does not determine its rank.
 
 ## 2. The whole section-hull profile is constrained
 
-More generally, let \(Y\) be a pure curve whose support avoids
-\(V(x_0,x_3)\) and whose finite projection
-\(\pi:Y\to\mathbf P^1_{[x_0:x_3]}\) has every component dominating the
-base. Purity makes \(\pi_*\mathcal O_Y\) torsion-free, hence locally
-free on this smooth curve. Write
+For the finite projection of a pure curve in the scope of [R-0115](../../results/pure_boundary_section_cohomology.md#splitting-profile), write \(\pi_*\mathcal O_Y=\bigoplus_i\mathcal O(-d_i)\), and use \(c_i\) for the CI shifts. Then the section-hull profile satisfies
 \[
-\pi_*\mathcal O_Y=\bigoplus_i\mathcal O_{\mathbf P^1}(-d_i).
+ h^1(\mathcal O_Y(d))=\sum_i\max(d_i-d-1,0), \tag{BC3}
 \]
-Since \(\mathcal O_Y(1)=\pi^*\mathcal O_{\mathbf P^1}(1)\), finiteness
-of \(\pi\) and the projection formula give, for every integer \(d\),
 \[
-h^1(\mathcal O_Y(d))=\sum_i\max(d_i-d-1,0).           \tag{BC3}
+ \sum_i\max(d_i-d-1,0)\ge\sum_i\max(c_i-d-1,0),\qquad(d\in\mathbf Z), \tag{BC4}
 \]
-Equivalently these are the generator degrees of the free section hull
-\(N=\bigoplus_d H^0(Y,\mathcal O_Y(d))\) over
-\(A=k[x_0,x_3]\), so \(N=\bigoplus_i A(-d_i)\).
+\[
+ \sum_i d_i=\frac{ab(a+b-2)}2+t,\quad t=\ell(T). \tag{BC5}
+\]
+The rank is \(ab\) on each side. The entire profile is stronger than its sum.
 
-Suppose \(Y\) is the pure quotient of a flat CI\((a,b)\) limit \(L\),
-with finite kernel \(T\) and \(t=\ell(T)\). Let \(c_i\) be the
-CI section-module degrees: their multiplicities are the coefficients of
-\((1+q+\cdots+q^{a-1})(1+q+\cdots+q^{b-1})\).
-The finite-kernel comparison and flat semicontinuity give
-\[
-\boxed{\quad
-\sum_i\max(d_i-d-1,0)\ \ge
-\sum_i\max(c_i-d-1,0)\qquad(d\in\mathbf Z).
-\quad}                                                   \tag{BC4}
-\]
-Comparison of Euler characteristics also gives
-\[
-\sum_i d_i=\sum_i c_i+t
- =\frac{ab(a+b-2)}2+t.                              \tag{BC5}
-\]
-The rank is \(ab\) on each side. The sum in (BC5) retains only one
-part of the profile inequality (BC4).
-
-For a saturated coordinate algebra \(E=S/I_Y\), the finite quotient
+Write \(A=k[x_0,x_3]\) and \(N=\bigoplus_d H^0(Y,\mathcal O_Y(d))=\bigoplus_i A(-d_i)\) for the free section hull. For a saturated coordinate algebra \(E=S/I_Y\), the finite quotient
 \(D=N/E\) is the section/Rao defect. For an entire translated cycle,
 in characteristic different from two, actual sign invariance and nonzero
 first moment additionally require opposite signs among equal-degree

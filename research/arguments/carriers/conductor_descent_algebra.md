@@ -60,51 +60,7 @@ replace the actual R-subspace membership test (1).
 
 ## 2. Powering cannot repair unit nilpotent jets
 
-Assume more generally that `R ⊂ T` is a finite extension of Noetherian
-Q-algebras, and q∈T is a unit. Write Rred and Tred for their reductions.
-The induced map Rred→Tred is injective: a member of R which is nilpotent
-in T is already nilpotent in R.
-
-**Unit jet lemma.** If qred belongs to Rred, then
-
-    q^k ∈ R for one positive k  ⇔  q ∈ R.        (2)
-
-Proof. Integrality shows that qred is a unit in Rred: an element of Rred
-which becomes a unit in the integral extension Tred cannot lie in a
-maximal ideal, by lying over. Choose a lift r∈R of qred. The nilradical
-of R is nilpotent, so r is a unit of R. Now q/r=1+n with n in the
-nilradical N of T; N is nilpotent. Finite polynomials define
-
-    log(1+n)=n−n^2/2+n^3/3−...,
-    exp(z)=1+z+z^2/2!+...,
-
-on N, and they are inverse. If q^k∈R, then (q/r)^k∈R and
-
-    k log(q/r)=log((q/r)^k) ∈ R.
-
-Since k is invertible, log(q/r)∈R∩N. Taking its finite exponential gives
-q/r∈R and hence q∈R. The reverse implication is immediate. This proof
-retains every nilpotent layer of T; it is not a first-jet argument.
-
-There is a useful exact reformulation. For a unit q define
-
-    Ered={n∈Z : qred^n ∈ Rred^×}.
-
-This is a subgroup of Z. If Ered={0}, no positive full power descends.
-Otherwise write Ered=dZ with d≥1. Then the set of positive full
-descending powers is either empty or precisely
-
-    {d,2d,3d,...}.                               (3)
-
-Indeed, a successful k has k=dm. Applying (2) to the unit q^d shows
-that (q^d)^m∈R forces q^d∈R. Conversely its multiples then descend.
-Thus the nilpotent structure can invalidate every reduced candidate,
-but cannot force a larger multiple of the reduced minimum d to become
-the first successful power.
-
-The unit condition is essential. For A=k[t^2,t^3]⊂B=k[t], q=t does not
-descend whereas every q^k with k≥2 does. Its conductor residue is
-nilpotent and is not a unit.
+By [R-0109](../../results/unit_power_nilpotent_descent.md), for a finite inclusion of Noetherian Q-algebras R⊂T and a unit q whose reduced image belongs to Rred, q^k∈R for some positive k if and only if q∈R (2). More generally, if the reduced exponent group is dZ with d>0, the full positive exponents are either empty or exactly the positive multiples of d (3). If the reduced exponent group is zero, no positive full power descends. The finite logarithm proof retains every nilpotent layer. The unit restriction cannot be removed: the cusp k[t^2,t^3]⊂k[t] has t^k descending for k≥2 but not t.
 
 ## 3. Reduced generic phases and the unibranch bound
 
@@ -164,29 +120,7 @@ unit locus, but not on every unit locus of a normalization.
 
 ## 4. Purity converts generic full membership into global descent
 
-Let ν:S→X be a finite birational normalization of an integral surface,
-and let
-
-    M=ν_*O_S/O_X.
-
-Assume M is pure of dimension one: it has no nonzero coherent subsheaf
-supported on finitely many points. If L is invertible on X, then a global
-section s of ν^*L descends to a section of L if and only if its germ
-belongs to L at every generic point of Supp(M).
-
-Proof. Its image σ in M⊗L is a global section. If its generic germs
-vanish, the coherent subsheaf generated locally by σ has finite support.
-Purity makes this subsheaf zero, so σ=0 and s descends. Necessity follows
-from the defining exact sequence. For a one-dimensional Cohen–Macaulay
-module, purity follows either from a nonzerodivisor killing no finite
-length submodule, or from the absence of embedded associated primes;
-the latter is [Stacks, Lemma 10.103.7](https://stacks.math.columbia.edu/tag/00N2).
-
-It is essential that these generic tests use the full Artinian conductor
-algebras, rather than only their residue fields. Purity removes an extra
-obstruction supported at finitely many points only after the entire
-generic obstruction has vanished. The example in section 1 fails this
-full generic test.
+Apply [R-0110](../../results/pure_normalization_quotient_descent.md). For a finite birational normalization ν:S→X of an integral surface with pure one-dimensional quotient M=ν_*O_S/O_X, a section of ν^*L for an invertible L descends exactly when its obstruction vanishes at every generic point of Supp(M). This uses full Artinian membership, not just residue-field tests. The depth argument for the fixed Cohen–Macaulay carrier supplies the purity hypothesis separately.
 
 ## 5. Exact application to the quintic A4 lane
 
@@ -239,15 +173,7 @@ extra isolated descent obstructions after full generic membership succeeds.
 
 ## 6. Differential obstruction on a prescribed Cartier ray
 
-Let `nu:S->X` be a finite birational normalization of an integral projective surface over an algebraically closed characteristic-zero field, `L` invertible on X, and `H=nu*L`. Suppose the full reduced inverse support of an integral curve C is a nonzero smooth ample Cartier curve c mapping isomorphically to C. Suppose a section Q of H has divisor m c. Let p be a smooth point of S outside c, h a local frame of L at nu(p), and q=Q/(nu*h). If some v in ker(dnu_p) satisfies dq_p(v)!=0, no positive power of L has a section with zero support exactly C.
-
-Indeed, a hypothetical section of L^b pulls back to a divisor r c. Since `(r-mb)c~0`, intersection with an ample divisor gives r=mb. The ratio to Q^b has divisor zero on normal projective integral S, so is a nonzero scalar. Its local expression is lambda q^b. Every pulled-back function annihilates ker(dnu_p), whereas
-
-    d(lambda q^b)_p(v)=lambda b q(p)^(b-1)dq_p(v)!=0.
-
-This contradiction uses q(p)!=0 and characteristic zero. A different downstairs frame multiplies q by a pulled-back unit, whose derivative kills ker(dnu_p), so the test is frame independent. The target X may be singular: its Zariski tangent space suffices. [Plane projection examples](projection_support_differential_obstructions.md) realize this obstruction even when full inverse support and the upstairs divisor class both pass.
-
-The hypothesis that Q is a section of the pullback of an actual downstairs line bundle is essential for this comparison. The unit-power lemma applies to the full nilpotent structure, while this differential test can already detect a nonzero first defect. In characteristic p, the derivative of a p-th power is zero; the all-power conclusion is unavailable.
+The [Cartier-ray differential obstruction (R-0102)](../../results/cartier_ray_differential_obstruction.md#proof) isolates the geometric argument. On a finite birational normalization with full reduced inverse support a smooth ample Cartier curve c, a section Q of the pullback of an actual downstairs line bundle L with divisor m c determines every candidate pulled-back mate on that ray up to scalar. At a smooth point off c, if its expression in a downstairs frame has nonzero derivative on a vector in the kernel of the normalization differential, no positive power descends with the specified support in characteristic zero. The criterion is frame independent. [Plane projection examples](projection_support_differential_obstructions.md) show the obstruction even when the full inverse support and divisor class pass. It does not apply to a p-th power by the same derivative argument in characteristic p.
 
 ## 7. What is reusable, and what remains to compute
 

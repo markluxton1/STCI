@@ -2,40 +2,17 @@
 
 This is the complete proof home for [R-0019](../../results/quasiprimitive_residual_cycles.md), retaining its finite-flat, saturated-flag, nonzero generic first-class and proper auxiliary residual-intersection hypotheses. The local determinant and first-normal inequality are characteristic-free; the fixed-quartic illustrations use characteristic zero. They are length-cycle/divisor statements, not scheme decompositions.
 
-## Local determinant statement
+## Saturated flag determinant and residual cycle proof
 
-Let R be a complete DVR, K its fraction field, and B a finite flat
-R-algebra whose reduced quotient is R and whose generic fiber is
-K[y]/(y^m). Let B_i be the saturated order flag
+### Local determinant statement
 
-    B_i = B intersect (y^i) B_K,  B_0=B, B_m=0.
-
-Suppose its successive quotients are invertible R-modules, globally denoted
-E_i=L^i(D_i), with D_0=D_1=0. These are the hypotheses used by the
-repository's quasiprimitive BF filtration; an unsaturated I-adic flag is
-insufficient. Take q in B_1 whose class in E_1 is nonzero over K. Write its
-first-class vanishing order as t_q.
-
-Choose an R-basis b_0=1,b_1,...,b_(m-1) adapted to the saturated flag.
-This is possible because every quotient is free over the DVR. Multiplication
-by q has zero row indexed by b_0 and zero column indexed by b_(m-1).
-The remaining square block, rows 1,...,m-1 and columns 0,...,m-2, is
-triangular with nonzero diagonal. Its i-th diagonal entry is the leading
-map E_i -> E_(i+1), and therefore has valuation
-
-    t_q + ord(D_(i+1)) - ord(D_i).
-
-All other maximal minors vanish. Thus the cokernel is one free copy of R
-plus a finite torsion module whose length is the valuation of this
-determinant. Summing proves
+The general DVR argument is now owned by [R-0100](../../results/saturated_flag_multiplication_determinant.md#proof). Retain its notation: R is a complete DVR, B is finite flat with reduced quotient R and generic algebra K[y]/(y^m), and the saturated flag has invertible quotients E_i=L^i(D_i), D_0=D_1=0. For q in B_1 with nonzero generic first class of order t_q, its multiplication cokernel satisfies
 
     length_R tors(B/qB) = (m-1)t_q + ord(D_(m-1)).       (RC)
 
-Higher coefficients of q affect off-diagonal entries but do not affect
-this determinant. No assumption that q itself generates the quotient
-direction at the closed point is needed.
+The formula needs neither a primitive special fiber nor characteristic zero. The following applications use this local determinant, not a scheme-level decomposition.
 
-## Residual intersection statement
+### Residual intersection statement
 
 Let C be a smooth curve on a smooth surface Q in a smooth threefold, and
 let X=V(F,G) be a complete-intersection multiple curve with reduced support
@@ -72,7 +49,7 @@ L tensor O_C(Q). Twisting the finite kernel does not change its lengths.
 This proof allows special-point normal-order jumps of q and nonprimitive
 fibers of X. The identity is of length cycles, not of ideals or schemes.
 
-## Application to a quartic carrier on a smooth rational quartic
+### Application to a quartic carrier on a smooth rational quartic
 
 Work in characteristic zero. Let C=C_0, let Q be its unique smooth quadric,
 and suppose X=(F_4,G_b) has reduced support C and generic multiplicity b.
@@ -120,7 +97,7 @@ The right side must be effective and supported at actual intersections of
 the four residual rulings with rho. This is a new pointwise constraint;
 it does not by itself identify H with a BF defect or exclude all pairs.
 
-## A uniform first-normal bound
+### A uniform first-normal bound
 
 Let A be the divisor of the first-normal image I_X -> I_C/I_C^2, with
 primitive horizontal kernel line M. Choose local ambient normal coordinates

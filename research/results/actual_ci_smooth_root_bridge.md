@@ -16,9 +16,15 @@ dependencies:
   - STCI-R-0005
 evidence:
   - "research/arguments/spectral/uniform_root_towers_and_inseparable_bridges.md"
-independent_audits:
-  - "research/arguments/spectral/uniform_root_towers_and_inseparable_bridges.md"
-  - "research/arguments/spectral/uniform_root_towers_and_inseparable_bridges.md"
+independent_audits: []
+proofs:
+  - name: actual local standard basis and smooth strict root
+    at: "research/arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#the-actual-ci-blowup-bridge-does-not-require-separable-root-fields"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#independent-audit-of-the-inseparable-root-actual-ci-bridge"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -54,11 +60,11 @@ For the balanced rational-space-curve movement-two smooth-root setting of [STCI-
 ## Evidence
 
 - [Actual-CI bridge theorem](../arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#2026-10-15-generalization-inseparable-root-blowup-bridge)
-- [Independent generic local-algebra review](../arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#2026-10-15-generalization-inseparable-root-blowup-local-algebra-review)
-- [Independent full-scope audit (PASS)](../arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#2026-10-15-generalization-inseparable-root-blowup-bridge-independent-audit)
+- [Uncompleted local algebra and inseparable fields](../arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#2026-10-15-generalization-inseparable-root-blowup-local-algebra-review)
+- [Arbitrary-characteristic bridge reconstruction](../arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#2026-10-15-generalization-inseparable-root-blowup-bridge-independent-audit)
 
 The characteristic-zero predecessor and characteristic-free formal-tower addendum are cited and treated as inherited premises in these notes.
 
 ## Current proof navigation
 
-The evidence paths above point directly to the retained mathematical proofs. The consolidation incorporates reviewed corrections; the statement and limitations remain unchanged. The [filtration chapter](../frameworks/formal-normal-geometry/from_symbols_to_equations.md) explains how these hypotheses differ from arbitrary STCI equations.
+The [filtration chapter](../frameworks/formal-normal-geometry/from_symbols_to_equations.md) explains how these hypotheses differ from arbitrary STCI equations.

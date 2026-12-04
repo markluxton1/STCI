@@ -50,6 +50,13 @@ source executions are reused, without claiming a fresh Macaulay2 run here.
 Independent comparison with the complete later source proofs and audits
 accepted this integration's proof preservation, support bindings and scopes.
 
+For focused retrieval of the geometric proof, choose the actual stage:
+
+- [Source and determinant strata](#1-the-actual-source-and-its-two-determinant-strata), [excluded coefficient loci](#2-uniform-excluded-coefficient-loci-and-why-local-counts-are-insufficient), or [order-two residual boundary](#3-the-complete-bad-boundary-of-the-order-two-residual).
+- [Elliptic incidence and interpolation](#4-the-surviving-elliptic-incidence-and-actual-source-interpolation), [target equations and controls](#5-exact-target-equations-constructive-controls-and-incomplete-charts), or [reconstruction from a marked target](#6-reconstructing-an-actual-source-from-a-marked-elliptic-target).
+- [Component polarization](#7-a-balanced-target-passes-the-incidence-and-fails-component-polarization), [paired construction and node gluing](#8-a-paired-elliptic-construction-clears-the-component-gate-and-fails-node-gluing), or [synthesis and remaining questions](#9-synthesis-what-is-shared-what-is-still-missing).
+- [Ambient coincidence and tame phase lemmas](#geometric-restrictions-and-tame-phase); the two computational-source sections following them are retained separately as evidence.
+
 ## 1. The actual source and its two determinant strata
 
 Use Segre coordinates \([a:b:c:d]\), \(ad=bc\), on
@@ -1297,6 +1304,8 @@ for unchanged scoped claims. Historical logs and candidate-selection
 narratives have no mathematical role in the statements above.
 
 ## Ambient coincidence and local conductor phase
+
+### Geometric restrictions and tame phase
 
 The following restrictions concern prescribed normalization or pinching
 data. They do not construct a conductor, its full finite algebra, or

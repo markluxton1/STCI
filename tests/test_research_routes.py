@@ -66,3 +66,25 @@ class ResearchRouteTests(unittest.TestCase):
                 Repository(root).read_sections([address], line_range=(3, 5))
             with self.assertRaisesRegex(ValueError, "unsafe/nonlocal"):
                 Repository(root).read_sections(["../owner.md#scope"])
+
+    def test_actual_chow_route_has_retrievable_starting_sections(self):
+        root = Path(__file__).resolve().parents[1]
+        repo = Repository(root)
+        index, start, _ = repo.route_columns("chow")
+        expected = [
+            "research/frameworks/chow-realization/index.md#current-question-and-coordinate-hierarchy",
+            "research/frameworks/chow-realization/index.md#fiber-geometry-and-recognition-tools",
+        ]
+        compact = repo.compact_route("chow")
+        for address in expected:
+            self.assertIn(address, compact)
+        self.assertIn("research/frameworks/chow-realization/index.md#mixed-residues-and-fixed-cycle-source-deformation", compact)
+        self.assertIn("research/arguments/torus/universal_first_moment_proof_boundary.md#established-balance-mechanisms", compact)
+        self.assertIn("research/investigations/proof-audit/open-items.md#strategic-decisions", compact)
+        self.assertNotIn("The current inquiry asks", compact)
+        selected = repo.read_sections(expected)
+        self.assertIn("The current inquiry asks", selected)
+        self.assertIn("## Fiber geometry and recognition tools", selected)
+        self.assertNotIn("### Actual invariant limits and Hilbert boundaries", selected)
+        self.assertNotIn("## First moment and endpoint tests", selected)
+        self.assertIn("The current inquiry asks", repo.read_route("chow"))

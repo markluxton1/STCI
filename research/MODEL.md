@@ -14,6 +14,45 @@ Keep small evidence with its proof when practical; share reusable code by
 linking one copy. An open implication can live in a Framework until there is
 bounded work to undertake.
 
+## Research judgment in practice
+
+Within the active direction, exercise independent mathematical judgment. Begin
+with the question or phenomenon worth understanding, its conceptual picture and
+what could be learned. Choose methods and notation to serve that inquiry. In
+planning and exposition, explain the mathematical idea and significance before
+developing the technical details needed to support it.
+
+Use the existing mathematics and strongest applicable literature to choose among
+actual questions. Favor general structure, explanatory connections and consequential
+uncertainties. A concrete calculation or accessible special case earns its place
+through the understanding it could provide; tractability alone does not establish
+priority. Reframing the question, changing methods or stopping a route can be the
+right next step. Do not manufacture another test to keep an investigation running.
+
+For each substantive topic, compare what it already explains, what bounded
+exploration could change that assessment, and what it could teach another approach.
+A broad research objective does not by itself outrank a specific construction
+that could advance it.
+
+Examples and computations can reveal phenomena, distinguish models, explain a
+construction or motivate a new question without a known theorem or solution bridge.
+Explain what is learned and use it to reassess the broader question before adding
+cases. A new presentation of a known invariant can be valuable for its interpretation
+or access to new structure; identify that gain instead of treating a reformulation
+as an additional constraint.
+
+Seek constructions, maps, equivalences, explanations and proofs. Do not frame
+research as a hunt for obstructions or append routine disclaimers that an insight
+does not solve STCI. Develop the geometry on its own terms while preserving the
+actual relation to the central question.
+
+Use [literature as mathematical discovery](#literature-as-mathematical-discovery).
+Review new results for justified generality, implications, connections and gaps,
+then [iterate the synthesis](#extract-implications-and-track-approach-gaps).
+Own [continuity of the question](#preserve-the-question-through-continuations):
+a short acceptance of a follow-up does not adopt a hidden replacement objective.
+Explicit user changes of direction remain binding.
+
 ## Research roles and delegation
 
 The repository owns durable mathematics; agents are temporary workers, not
@@ -45,10 +84,12 @@ that adds more coordination than mathematical value.
 
 ## Progressive mathematical retrieval
 
-When selecting an approach, start at the [Framework map](MAP.md) or
-`python3 scripts/research.py frameworks`. Read the relevant Framework
-`index.md` for substantive mathematical orientation, then retrieve only
+When selecting an approach, start at the [central problem and research selection](MAP.md#central-problem-and-research-selection) or
+`python3 scripts/research.py frameworks`. Read the relevant Framework's
+orientation section (for Chow realization, [current question and coordinate hierarchy](frameworks/chow-realization/index.md#current-question-and-coordinate-hierarchy)), then retrieve only
 coherent topic sections or companion documents pertinent to the question.
+Use compact routes and exact topic headings in preference to loading a whole
+map or index. Existing broad section addresses remain available for synthesis.
 Follow exact Results, Arguments, literature, computations, and proof
 dependencies as needed, including connections to other Frameworks. Use
 `show ID`, `route LANE --compact`, and `section ADDRESS` (with line ranges
@@ -56,7 +97,14 @@ when helpful) instead of loading an entire Framework by default.
 
 Minimize irrelevant context, never essential hypotheses or proof support.
 Framework indexes should explain the approach and its mathematical interfaces;
-topic documents should be independently retrievable where practical. Create
+topic documents should be independently retrievable where practical.
+The research index provides stable entry routes, not a running list of new
+results. The framework map owns cross-framework relationships, not duplicate
+within-framework inventories. Keep detailed statements, scope and topical links
+in the appropriate mathematical owner; use generated catalog records for exact
+locators. Update the index or map when a route or substantive relationship
+changes, not merely because a result was added. Existing current-state and
+claim-propagation requirements still apply. Create
 relationship documents only when substantive synthesis needs them. Existing
 links, catalog records, and retrieval commands suffice unless a concrete
 limitation requires additional infrastructure.
@@ -507,6 +555,16 @@ their consumers. Replace essential certificates only with reviewed support
 covering the same claim. Cite removed evidence by full Git commit and path.
 Preserve useful counterexamples and genuinely different arguments.
 
+Retain review-derived mathematics for its content: a distinct proof, corrected
+hypothesis, counterexample, coverage argument, or necessary computational
+evidence. Place it with the mathematical owner and describe the mathematics,
+not the reviewing agent. Do not duplicate evidence locations as independent
+verification references or add procedural attestations, review chronology, or
+PASS notices to the mathematical exposition when they add no mathematical
+information. Git history and PR review retain those administrative details.
+Keep required structured proof-review metadata and material qualifications of
+scope and evidence; a review label alone does not establish a proof.
+
 ## Files and fields
 
 ### Compact files and agent retrieval
@@ -518,6 +576,18 @@ summaries and superseded development narrative; split independent mechanisms,
 proofs or source computations into focused owners with a short overview and exact
 links. Put bulky executable support in linked support files. A section-address
 tool does not excuse an account that keeps accumulating unrelated developments.
+
+Separate reusable lemmas into the existing Result infrastructure when their
+independent mathematical significance, applicability beyond the original
+proof, broader hypotheses, or explanatory mechanism warrants it. Give the
+lemma an exact statement and a proof home; use it as an explicit premise of
+its consumers. Where moving the proof makes the enclosing argument clearer,
+replace its embedded proof by the precise application and retain useful
+section locators. A superseded conclusion may contain lemmas with continuing
+mathematical value. Exercise judgment about granularity rather than
+extracting every intermediate step. Mathematical clarity for human readers,
+reuse and cross-framework connections are the objectives; context efficiency
+is secondary. Do not introduce a parallel lemma taxonomy.
 
 Preserve all necessary hypotheses, dependencies, proof steps, distinct arguments
 and reproducible evidence. Avoid fragments that force an agent to reconstruct one

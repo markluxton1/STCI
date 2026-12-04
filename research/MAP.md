@@ -24,6 +24,8 @@ The [quartic inverse theorem](arguments/torus/invariant_quartic_spectral_image.m
 | [Arithmetic supported lifts](frameworks/arithmetic-supported-lifts/index.md) | Positive-characteristic equations, normal specialization and obstruction to prescribed lifts. Endpoint root defects have no proved identification with spectral Picard torsion or carrier Weil classes. |
 | [Local cohomology](frameworks/local-cohomology/index.md) | Simultaneous ancestors in actual homogeneous multiplication spaces. The quartic two-target reduction gives a bounded problem; higher multiplier degrees belong to the full-module question. |
 
+For scoped retrieval of this account, choose the relevant topic: [Chow cycle and embedded fibers](#chow-cycle-and-embedded-fibers); [Actual translated realization and source comparisons](#actual-translated-realization-and-source-comparisons); [Marked linkage and repeated sources](#marked-linkage-and-repeated-sources); [Source jets and sole-support recognition](#source-jets-and-sole-support-recognition); [Mixed residues and actual-source deformation](#mixed-residues-and-actual-source-deformation); [Fixed-depth determinant incidence and residual controls](#fixed-depth-determinant-incidence-and-residual-controls).
+
 ## Current mathematical interfaces
 
 ### Carriers, divisor classes, and normal replacement
@@ -87,6 +89,8 @@ Sylvester index or resolve the nonprimitive source incidence.
 
 ### Chow cycles, actual equations, and finite source depth
 
+#### Chow cycle and embedded fibers
+
 The characteristic-zero [product Chow isomorphism](arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power)
 identifies the product image with the symmetric power of the single-orbit
 Chow surface, including repeated and toric boundary factors. The
@@ -116,6 +120,8 @@ has a double-cover branch even over simple-root spectra, and simultaneous
 coordinate reversal exchanges its generic sheets.
 
 The [literature discovery synthesis](literature/chow_realization_connections.md) connects character-layer compactifications, multigraded reconstruction, actual CI parameter spaces and limiting sectional discriminants. The [equal-degree Chow morphism](arguments/torus/chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) is affine on the proper-pencil locus. A nonconstant complete fixed-Chow curve must leave that locus. For a nonconstant complete fixed-Chow curve in unequal degrees, the mates vanish on the base of the lower equations. When those equations span a pencil, this forces \(b=ka\) and every ideal is \((F,H^k)\) for an independent pencil member \(H\). A nonconstant complete all-double family in type \((a,2a-2)\), \(a\ge5\), forces \((F,T^2)\) at each integral lower member, with \((F,T)\) cutting out the reduced support. [Moving pencils and square extraction](arguments/torus/chow_source_parameter_geometry.md#what-a-complete-moving-pencil-forces-on-every-mate)
+
+#### Actual translated realization and source comparisons
 
 The [Chow realization framework](frameworks/chow-realization/index.md)
 starts with the full translated-cycle incidence. It routes to exact reduced
@@ -148,6 +154,8 @@ records how a crossed cycle and its trace vary for a fixed original
 CI ideal. Use the [geometric synthesis](arguments/torus/geometry_of_translated_intersections.md#crossed-residue-is-not-a-carrier-correction)
 to compare the two constructions without treating either as a
 cycle-level vanishing criterion.
+
+#### Marked linkage and repeated sources
 
 For generically repeated sources, the
 [square-zero marked pairing](arguments/torus/marked_pairing_rao_socle.md)
@@ -197,6 +205,8 @@ memberships of degrees \(a+b\) and \(a+b+1\). It globalizes the classical
 Artinian Jacobian-socle mechanism and supplies a compact exact source
 incidence, without forcing nonvanishing.
 
+#### Source jets and sole-support recognition
+
 The [first-jet source condition](arguments/torus/first_jet_source_compatibility.md)
 works in the equations-to-residue direction: at a monomial binary center,
 the leading translated-cycle Jacobian identity imposes explicit quadratic
@@ -235,28 +245,14 @@ paired Chow configuration, even with repeated multiplicities; collisions
 need higher polars or the mixed-residue tower below. This parameter compression does not replace full-chain membership or
 the norm condition by the two first polars.
 
-The [paired source determinant](arguments/torus/chow_arrangement_moments.md#a-two-operator-determinant-recovers-the-full-transverse-chow-polynomial)
-has a [mixed-residue extraction route](arguments/torus/residue_moments_and_joint_spectrum.md)
-recovering the paired cycle even at spectral collisions. Actual reduced
-quartic CIs can have equal marginal spectra but different mixed residues.
-The [cycle/scheme distinction](arguments/torus/residue_cycle_and_scheme.md)
-also has flat actual-source controls: the full spectrum and central binary
-CI can stay fixed as generic nilpotent multiplication changes. The perfect
-unweighted pairing, its Jacobian-weighted traces and the actual multiplication
-are different levels of information. The same fixed-cycle
-family also changes the endpoint slope from noncyclic (minimal-polynomial
-degree twelve) to cyclic (degree sixteen), so cycle recovery does not remove
-that endpoint hypothesis.
+#### Mixed residues and actual-source deformation
 
-The [actual-source differential comparison](arguments/torus/actual_ci_chow_deformation_geometry.md)
-shows that these fixed-cycle sources also have different full Chow
-differential images. Its witness leaves the whole-translated incidence;
-at their zero first normal layers, first-moment variation can first appear
-at quadratic order. The [opposite-endpoint factorization](arguments/torus/opposite_endpoint_moment_compatibility.md)
-identifies missing-coefficient evaluation as moment times cyclicity and
-distinguishes the minimal spectral scheme from the weighted characteristic
-divisor. Proportional root lengths transfer balance from an independently
-derived depressed divisor. That input can fail for actual sources, as the quartic–quintic example shows.
+The [Chow framework's source-fiber comparison](frameworks/chow-realization/index.md#mixed-residues-and-fixed-cycle-source-deformation)
+owns the detailed account of paired-cycle recovery, nilpotent multiplication,
+endpoint cyclicity, source differentials, closure and relative jets. These
+distinguish the cycle from its embedded realizations: recovering the full
+paired Chow form does not recover the source or the deformations available
+to it.
 
 The [selected-block limits](arguments/torus/intrinsic_limits_linked_rao_defects.md)
 have explicit full initial ideals. Opposite limits can share a non-ACM
@@ -274,14 +270,7 @@ track which source data survive those constructions. The
 [relative plane section](literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
 identify the first jet in three source constructions. The two global equations of R-0089 let this jet survive.
 
-The [connected source/Chow synthesis](arguments/torus/chow_source_compatibility_synthesis.md)
-compares the trace form on the actual Chow image, marked linkage-to-jet maps, punctured Hilbert extension and the weighted spectral determinant. At the quartic–quintic point its trace pairing detects the nonzero first coefficient.
-The [relative first-jet theorem](arguments/torus/relative_chow_source_jets.md)
-now controls the flat-support comparison across proper-CI traits. The
-[actual collision control](arguments/torus/relative_chow_collision_control.md)
-separates its Tor kernel from new special-reduction jets and identifies
-the discarded nilpotent layer's exact spectral contribution. Marked
-equation residues specialize without an additional correction.
+#### Fixed-depth determinant incidence and residual controls
 
 The [paired source determinant](arguments/torus/chow_arrangement_moments.md#a-two-operator-determinant-recovers-the-full-transverse-chow-polynomial)
 recovers the full transverse Chow polynomial on the translated locus and

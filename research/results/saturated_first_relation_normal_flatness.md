@@ -12,13 +12,27 @@ scope:
 statement: "All ordinary J-adic layers J^i/J^(i+1) are locally free on C and every graded fiber is a binary complete intersection of degrees (r,s)."
 dependencies: []
 evidence:
-  - "research/arguments/spectral/spectral_pushforward_powers.md#saturated-duality-root-descent-and-embedded-formal-surfaces"
-independent_audits:
-  - "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md"
-  - "research/arguments/spectral/spectral_pushforward_powers.md#saturated-duality-root-descent-and-embedded-formal-surfaces"
+  - "research/arguments/spectral/saturated_duality_and_moving_powers.md#projective-normal-flatness-by-duality-and-resultants"
+  - "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#local-normal-flatness-theorem"
+independent_audits: []
+proofs:
+  - name: local Hilbert envelope and DVR flatness
+    at: "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#local-normal-flatness-theorem"
+    using: [STCI-R-0093]
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#exact-arithmetic-support-and-boundary-checks"
+  - name: saturated duality and degree-zero resultant
+    at: "research/arguments/spectral/saturated_duality_and_moving_powers.md#projective-normal-flatness-by-duality-and-resultants"
+    using: [STCI-R-0092]
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/spectral/saturated_duality_and_moving_powers.md#7-arbitrary-conormal-the-resultant-upgrade"
 legacy_ids: []
 supersedes: []
-superseded_by: []
+superseded_by: [STCI-R-0093]
 limitations:
   - "Does not cover nonsaturated first relations, non-CI generic initial ideals, or residual curve components."
   - "Does not prove unrestricted STCI nonexistence."
@@ -33,7 +47,9 @@ Then every J^i/J^(i+1) is locally free and every ordinary graded fiber is a bina
 
 The proof saturates the J-filtration, uses perfect Gorenstein pairings to compute the second quotient relation T, and obtains a generically nonzero resultant in (det E)^(rs) tensor R^(-s) tensor T^(-r) of degree zero. Projectivity makes it nowhere zero. A top-socle pairing identifies the saturated graded algebra with the ordinary one. The second generator is a quotient relation; a global polynomial splitting is **not** assumed.
 
-This strengthens the actual-CI bridge beyond smooth roots and balanced conormal bundles but does not supersede the separately scoped STCI-R-0006. The proof uses the saturated-duality lemma from the linked supporting note, with its independent audit.
+This strengthens the actual-CI bridge beyond smooth roots and balanced conormal bundles but does not supersede the separately scoped STCI-R-0006. The [global proof](../arguments/spectral/saturated_duality_and_moving_powers.md#projective-normal-flatness-by-duality-and-resultants) uses saturated duality and a degree-zero resultant. The [local exact-order theorem R-0093](local_exact_order_normal_flatness.md) instead uses the codimension-two Gorenstein Hilbert function and exact special order. Its actual-first-kernel criterion proves this corollary and also treats equal degrees under its separate hypotheses. The projective proof uses [R-0092](saturated_complementary_pairings.md) to obtain perfect complementary pairings before deriving its determinant identity.
+
+The normal-flatness conclusion is subsumed by the broader [R-0093](local_exact_order_normal_flatness.md#supersession). Keep this projective corollary and both proof routes: the degree-zero resultant argument explains the global geometry in a way that is not replaced by the local Hilbert envelope.
 
 ## Combined consequence for C0
 

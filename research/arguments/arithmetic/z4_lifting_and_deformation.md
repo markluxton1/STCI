@@ -61,9 +61,11 @@ checked by exact homogeneous computations.
 
 Detailed evidence: [local and global structure](../normal-geometry/actual_equation_filtration.md#source-2026-10-20-z4-local-structuremd).
 
-## Deformation persistence and canonical intermediate stages
+## Flat deformation and integral triple obstruction
 
-## Proposition 1: every flat embedded lift is a global (4,4) complete intersection
+### Deformation persistence and canonical intermediate stages
+
+### Proposition 1: every flat embedded lift is a global (4,4) complete intersection
 
 Let \(R=\mathbf Z_{(2)}\) or \(R=\mathbf Z_2\), let \(K=\operatorname{Frac}(R)\),
 and let \(X=\mathbf P^3_R\). Suppose \(Z\hookrightarrow X\) is closed and
@@ -147,7 +149,7 @@ If \(2h=aF'+bG'\), the reduced regular-sequence syzygy implies
 flatness over the DVR. This assertion alone says nothing about its generic
 support.
 
-## Proposition 2: the fourth normal power is forced, not an extra restriction
+### Proposition 2: the fourth normal power is forced, not an extra restriction
 
 Let \(C_R\) be the displayed relative rational quartic. In addition to
 Proposition 1, suppose the reduced support of \(Z_K\) is exactly \(C_K\),
@@ -192,7 +194,7 @@ support hypothesis is imposed: the (4,4) complete intersection has degree
 generic length \(16/4=4\). Keeping the hypothesis explicit makes the source
 of the nilpotence bound transparent.
 
-## Corollary 3: relative primitiveness and the first conormal quotient are forced
+### Corollary 3: relative primitiveness and the first conormal quotient are forced
 
 Suppose the hypotheses of Propositions 1 and 2 hold, and use the independently
 checked special local structure \(\mathcal O_{Z_0}=\mathcal O_{C_k}[y]/(y^4)\)
@@ -304,9 +306,9 @@ Using \(\operatorname{Pic}(\mathbf P^1_R)\simeq\mathbf Z\), one gets
 \(L\simeq\mathcal O_{\mathbf P^1_R}(-6)\). This observation does not by
 itself construct the nonlinear multiplication or gluing through cubic order.
 
-## Exhaustive integral triple obstruction
+### Exhaustive integral triple obstruction
 
-## Raw integral normal coordinates
+### Raw integral normal coordinates
 
 Write `u=x1/x0`, `X=x3/x0-u^4`, `Y=x2/x0-u^3` and on the other chart
 `c=x2/x3`, `A=x0/x3-c^4`, `B=x1/x3-c^3`.  Expansion of the exact rational
@@ -348,7 +350,7 @@ special ribbon requires `a,b,h in 2R` and `d in R^times` with `d=1 mod 2`
 after scalar trivialization.  The impossibility below holds on this entire
 parameter space, so imposing basepoint-freeness adds no loophole.
 
-## Exact triple cocycle and all quadratic corrections
+### Exact triple cocycle and all quadratic corrections
 
 Set `m_U=qX-pY`, `m_V=Q(c)A-P(c)B`.  Its linear transition is
 `m_V=-u^-8 m_U`.  For a general local primitive triple write
@@ -405,7 +407,7 @@ coordinate change is already covered by `r,s,t,gamma_U,gamma_V`.  Therefore
 these freedoms cannot remove the obstruction.  Generator changes of the
 full ideal have no effect on this intrinsic quotient and its extension.
 
-## Global coefficient coverage and a lifting ribbon
+### Global coefficient coverage and a lifting ribbon
 
 The unrestricted global coefficient check uses **all 35 quartic monomials**.
 A monomial x0^i0*x1^i1*x2^i2*x3^i3 restricts on C to u^(i1+3i2+4i3).

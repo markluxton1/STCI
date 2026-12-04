@@ -7,14 +7,14 @@ statement: "#statement"
 proofs:
   - name: marked row functional and global cofactor extension
     at: "research/arguments/torus/whole_cycle_cofactor_transfer.md#2-a-canonical-functional-on-the-marked-row-obstruction"
-    using: [STCI-R-0083]
+    using: [STCI-R-0083, STCI-R-0103, STCI-R-0107]
     review:
       state: accepted
       basis: reconstructed
       at: "#review"
   - name: spectral multiplication and the distinguished different section
     at: "research/arguments/torus/annihilator_spectral_endomorphisms.md#3-the-different-supplies-one-distinguished-regular-spectral-product"
-    using: []
+    using: [STCI-R-0108]
     review:
       state: accepted
       basis: reconstructed
@@ -66,7 +66,7 @@ are actual product maps, not ordinary multiplication traces.
 
 ### What the whole-cycle mate condition supplies
 
-Under the additional carrier hypotheses, \(\tau G\) is generically
+By [R-0107](whole_cycle_cofactor_extension.md), under the additional carrier hypotheses, \(\tau G\) is generically
 divisible by \(\tau F\) in the actual CI algebra. On the once-residual
 curve with ideal \(I_R=J:I_Y\), its global extension has two exact stages:
 
@@ -103,8 +103,8 @@ Meanwhile \(\tau G=2\gamma\) on \(R\), and the coefficient of \(h\) in
 Thus \(\tau G\) is not divisible by \(\tau F\) on \(R\) at \(P\).
 The obstruction occurs at the singular point of the conjugate carrier.
 
-For a fixed carrier and fixed entire multiplicity cycle, the exact
-mate-order kernel inside \(S_b/FS_{b-a}\) has dimension zero or one.
+By [R-0103](fixed_whole_cycle_mate_uniqueness.md), for a fixed carrier
+and fixed entire multiplicity cycle, the exact mate-order kernel inside \(S_b/FS_{b-a}\) has dimension zero or one.
 Thus the mate, if it exists, is unique up to scaling and allowed row changes;
 there is no independent mate freedom with which to repair these defects.
 
@@ -127,7 +127,7 @@ norm likewise gives the full framed classical Chow product (to the
 fourth power for the rank-\(4m\) projection).
 
 Globally \(Uzw-Vxy\) is a graded pencil on \(A,D,L\) and the residue
-sequence. A degree-zero \(\mu_q\) preserves \(L\) **if and only if all
+sequence. By [R-0108](spectral_annihilator_stability.md), a degree-zero \(\mu_q\) preserves \(L\) **if and only if all
 \(q_i\) agree**. Nevertheless, with \(J_{xy}=F_xG_y-F_yG_x\) and
 \(J_{zw}=F_zG_w-F_wG_z\), the whole-cycle identity gives
 \[

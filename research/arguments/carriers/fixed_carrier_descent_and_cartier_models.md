@@ -85,7 +85,7 @@ in `A_eta`, because `phi(v)` is torsion. At the generic point of `C`,
 if it is itself a conductor curve, `Q_v` vanishes on **all** branches
 above `C`. In the semilocal normal one-dimensional normalization ring, conductor membership can be checked in its DVR localizations at those branches. A sufficiently large power therefore belongs to the actual conductor ideal. Such a power
 automatically belongs to `O_X,eta`. Take a common multiple large
-enough for both requirements. The [purity/depth argument](conductor_descent_algebra.md#4-purity-converts-generic-full-membership-into-global-descent) gives global descent to `L^(Nd)`. Its pullback still has full
+enough for both requirements. The [generic-to-global purity lemma R-0110](../../results/pure_normalization_quotient_descent.md) gives global descent to `L^(Nd)`. Its pullback still has full
 support `W`; surjectivity of `nu` gives zero support exactly `C`.
 
 If `X` is a degree-`a` hypersurface in `P^3` and `L=O_X(1)`, every
@@ -323,88 +323,24 @@ central task.
 
 ### The normalized Hodge matrix and downstairs almost-Cartier indices
 
-**Status: new synthesis of established inputs, covered by the scoped correctness review above.** The
-class-group criterion in [Hartshorne--Polini, Proposition 7.1 and Lemma 7.6,
-*Divisors class groups of singular surfaces*](https://arxiv.org/abs/1301.3222)
-already works on nonnormal carriers in characteristic zero. Their Lemma 7.6
-is precisely hyperplane saturation, not merely torsion-freeness of Picard.
-[Česnavičius--Scholze, Corollary 7.2.3](https://annals.math.princeton.edu/2024/199-1/p02)
-and [Cotner--Zavyalov, Theorem 1.1.8](https://www.cambridge.org/core/journals/compositio-mathematica/article/lefschetz-theorems-in-flat-cohomology-and-applications/8556201EDB51D7F2F76F5950A800CD64)
-give the needed Picard saturation and trivial numerically trivial Picard scheme
-in arbitrary characteristic for any projective complete intersection of
-dimension at least two.
-
-Let \(X\subset\mathbf P^3\) be an **integral, possibly nonnormal** degree-\(a\)
-hypersurface over an algebraically closed field. Let \(C_i\) be distinct
-integral curves of degree \(e_i\), with \(X\) regular at each generic point.
-They define almost-Cartier divisors (Cartier off a finite set), with strict
-transforms \(\Gamma_i\) on the finite normalization \(\nu:S\to X\).
-Take \(H_S=\nu^*H\), so \(H_S^2=a,\ H_S\cdot\Gamma_i=e_i\).
-Using Mumford numerical pullback on a resolution of the normal surface \(S\),
-put
+The [normalized Hodge matrix and almost-Cartier monoid theorem R-0114](../../results/normalized_hodge_almost_cartier_monoid.md) isolates the existing AC1--AC3 criterion. Let \(X\subset\mathbf P^3\) be an integral degree-\(a\) hypersurface, regular at the generic points of the distinct integral marked curves \(C_i\) of degrees \(e_i\), and let \(\Gamma_i\) be their strict transforms on the finite normalization. With Mumford intersection products and \(D(n)=\sum_i n_iC_i\), put
 \[
- D(n)=\sum_i n_i C_i,\qquad
- Q^{\nu}_{ij}=\Gamma_i\cdot\Gamma_j-e_i e_j/a.
+ Q^\nu_{ij}=\Gamma_i\cdot\Gamma_j-e_i e_j/a.
 \]
-This rational Gram matrix is negative semidefinite by Hodge index.
-
-**Exact criterion (AC1).** The actual supported mate multiplicity monoid on
-\(X\), including zero, is
+Then the exact supported mate monoid, including zero, is
 \[
- M_X=\{\,n\in\mathbf Z_{\ge0}^s:Q^\nu n=0,\ 
-          [D(n)]_P=0\text{ in }\operatorname{APic}(\mathcal O_{X,P})
-          \text{ for every }P\,\}.
- \tag{AC1}
+ M_X=\{n\in\mathbf Z_{\ge0}^s:Q^\nu n=0,\
+       [D(n)]_P=0\text{ in }\operatorname{APic}(\mathcal O_{X,P})\ \forall P\}. \tag{AC1}
 \]
-Only the finitely many singular points on the curves need checking.
-The degree of the mate, when \(n\ne0\), is necessarily
-\(b=\sum_i e_i n_i/a\), automatically integral.
-
-Proof. The local-to-global almost-Cartier sequence (Hartshorne--Polini,
-Proposition 2.2(c)) identifies the kernel of local classes with
-\(\operatorname{Pic}(X)\). For an actual divisor this means that \(D(n)\)
-is Cartier, not that its numerical pullback has integral coefficients.
-Its effectivity extends from codimension one by \(S_2\); a local defining
-rational function regular in codimension one is regular on the whole
-local ring. Its support is exactly the selected curves by purity of an
-effective Cartier divisor. The normalization pullback has Weil divisor
-\(\sum_i n_i\Gamma_i\), since \(\nu\) is an isomorphism at the marked generic
-points and finite elsewhere. In particular, no extra isolated inverse
-points over the selected support can occur when its positive combination
-is Cartier. The equation \(Q^\nu n=0\) says that this Cartier pullback is
-numerically proportional to \(H_S\). After clearing the denominator,
+The degree of a nonzero mate is \(\sum_i e_i n_i/a\), automatically integral. The proof uses actual downstairs Cartierness, \(S_2\), Hodge index and complete-intersection Picard saturation. In particular for a singleton let \(R_X\) be the lcm of the actual local almost-Cartier orders (possibly infinite) and \(\gamma=\Gamma^2\). Then
 \[
- \nu^*(aD(n)-(\sum_i e_i n_i)H)
+ C\text{ has a mate}\iff R_X<\infty\ \text{and}\ \gamma=e^2/a, \tag{AC2}
 \]
-is numerically trivial. Finite surjective pullback of line bundles detects
-numerical triviality: each integral curve downstairs is dominated by an
-integral curve upstairs, and intersection degrees scale by its mapping
-degree. Thus the Cartier difference downstairs is numerically trivial,
-hence trivial by the complete-intersection Picard theorem. Hyperplane
-saturation then implies \(D(n)\sim bH\) with \(b\) an integer.
-The canonical section lifts from \(X\) by the hypersurface restriction
-sequence. Conversely an actual mate gives both the Cartier relation and
-the normalized numerical ray. This proves AC1.
-
-For a single degree-\(e\) curve, define \(R_X\) as the lcm of the orders of
-its local almost-Cartier classes, allowing infinity for a nontorsion
-class. Write \(\gamma=\Gamma^2\) for Mumford's numerical square. Then
+and in the affirmative case
 \[
- \boxed{C\text{ has a mate on }X\ \Longleftrightarrow\
- R_X<\infty\quad\text{and}\quad\gamma=e^2/a .} \tag{AC2}
+ R_X C\sim(eR_X/a)H,\qquad m_{\min}=R_X,\qquad b_{\min}=eR_X/a,\qquad a\mid eR_X. \tag{AC3}
 \]
-When these conditions hold,
-\[
- R_X C\sim(eR_X/a)H,\qquad
- m_{\min}=R_X,\qquad b_{\min}=eR_X/a,\qquad a\mid eR_X . \tag{AC3}
-\]
-All mate degrees are positive multiples of \(b_{\min}\). In particular
-the minimum actual-carrier compression below is just AC3 followed by
-minimality: \(b_{\min}\ge a\) forces \(R_X\ge a^2/e\).
-This does not require rationality or smoothness of the support; all that
-is needed for AC1--AC3 is regularity of \(X\) at its generic point.
-Normality is one way to ensure this hypothesis. The characteristic-zero
-low-degree exclusions retain their original scope.
+Every mate degree is a positive multiple of \(b_{\min}\). This does not require smoothness or rationality of the curve, and is distinct from an assertion of descent of a particular section on an entirely-thick carrier.
 
 **What this unifies and what it does not.** On a normal carrier,
 \(R_X\) is the ordinary Cartier index, \(\Gamma=C\), and AC1 is the
@@ -486,7 +422,7 @@ fields, and it does not prove the universal STCI statement.
 
 ## Cartier singleton models: the complete proof
 
-## 1. Exact theorem
+### 1. Exact theorem
 
 Work over an algebraically closed field of characteristic zero. Let
 `C subset P3` be a smooth rational curve of degree `d`, and let
@@ -509,7 +445,7 @@ The conclusion is about the normalization and its polarization. It
 does not assert that every four-coordinate projection of these models
 has a mate. Full support and entire conductor descent remain required.
 
-## 2. Why Cartierness gives enough smoothness
+### 2. Why Cartierness gives enough smoothness
 
 At a point `P in c`, take a local defining nonzerodivisor `f` in the
 normal surface ring `R=O_S,P`. The quotient `R/(f)=O_c,P` is regular
@@ -542,7 +478,7 @@ Normality gives `sigma*O_M=O_S`. The Leray edge map injects
 singularity hypothesis was assumed here; the eventual minimal-degree
 classification will impose the actual singularity type.
 
-## 3. The complete linear system and cone polarization
+### 3. The complete linear system and cone polarization
 
 The sequence
 
@@ -578,7 +514,7 @@ For `n=1` the cone is simply `P2` and belongs to the plane entry.
 No additional singular minimal-degree surface is missing in dimension
 two. The theorem is now proved with every displayed hypothesis retained.
 
-## 4. Fixed C0 and a new non-Cartier boundary
+### 4. Fixed C0 and a new non-Cartier boundary
 
 For the literal degree-four `C0`, the accepted all-quartic theorem
 removes the `a=4` entries. Every remaining carrier under the theorem's

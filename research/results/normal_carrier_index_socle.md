@@ -12,9 +12,17 @@ scope:
 statement: "At P, the actual top ordinary-power socle defects satisfy D_n,P=(k-1)A_F,P+k D_r,P. The ordinary curvilinear filtration satisfies 2 sum_i length(T_i)_P=n D_n,P."
 dependencies: []
 evidence:
-  - research/arguments/carriers/normal_index_socle_and_torsion.md
-independent_audits:
-  - research/arguments/carriers/normal_carrier_symbolic_torsion.md#normal-carriers-class-group-torsion-symbolic-triples-and-local-indices
+  - "research/arguments/carriers/normal_carrier_symbolic_torsion.md#local-power-socle-identities"
+  - "research/arguments/carriers/normal_index_socle_and_torsion.md"
+independent_audits: []
+proofs:
+  - name: local Cartier power and Frobenius lattice identities
+    at: "research/arguments/carriers/normal_carrier_symbolic_torsion.md#local-power-socle-identities"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/carriers/normal_carrier_symbolic_torsion.md#3-the-local-normal-index-theorem"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -36,11 +44,11 @@ Required hypotheses:
 
 ## Proof and verification
 
-- [Source proof](../arguments/carriers/normal_index_socle_and_torsion.md#2026-10-14-generalization-normal-index-socle-theorem)
-- [Independent audit](../arguments/carriers/normal_carrier_symbolic_torsion.md#2026-10-14-generalization-index12-filtered-compatibility)
+- [Local Cartier-power and Frobenius lattice proof](../arguments/carriers/normal_carrier_symbolic_torsion.md#local-power-socle-identities)
+- [Degree and index consequences](../arguments/carriers/normal_index_socle_and_torsion.md#local-power-socle-theorem-and-bounded-index-exclusion)
 
 ## Dependencies and limitations
 
-Inherited premises are described in the proof and audit.
+The local theorem uses the actual Cartier index and the full ordinary filtration.
 - Actual local Cartier index cannot be replaced by surface multiplicity
 - No unconditional carrier exclusion follows

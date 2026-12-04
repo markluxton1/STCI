@@ -3,9 +3,11 @@
 This is the proof home for [R-0023](../../results/ci_quartic_explicit_residual_geometry.md). It concerns only the displayed characteristic-zero actual quartic pairs. The exact ideal, Hilbert-polynomial, Jacobian and connectedness checks are essential computational support; no inherited computation is rerun in this consolidation.
 
 
-## The smooth degree-twelve genus-sixteen benchmark
+## The two certified residual configurations
 
-## 1. The pair
+### The smooth degree-twelve genus-sixteen benchmark
+
+### 1. The pair
 
 Retain the fixed curve
 
@@ -63,7 +65,7 @@ Consequently the total curve is exactly \(C\cup D\), where \(D=\operatorname{Pro
 
 This gives a particularly useful comparison with the four-quartic reference: the twelve residual units of degree form one smooth positive-genus component, and all residual contact has moved away from both special endpoints.
 
-## 2. What was checked over the rationals
+### 2. What was checked over the rationals
 
 The [Macaulay2 verifier](https://github.com/markluxton1/STCI/blob/e47e0170c1cfb779cabe2868ff89f5ef01c226fb/research/computations/verify_ci_smooth_residual_example_2026_10_25.m2) makes the following exact checks.
 
@@ -91,7 +93,7 @@ One computational detail matters: Macaulay2's `dim` of this cohomology module re
 
 Since both curves are smooth, a reduced scheme-theoretic intersection point means that their tangent lines are distinct. Thus all 18 attachments are ordinary nodes of the total curve. There is no unexamined assertion of transversality hidden behind the degree count alone.
 
-## 3. The attachment divisor is explicit and avoids both endpoints
+### 3. The attachment divisor is explicit and avoids both endpoints
 
 On \(x_0=1\), set \(u=x_1\), \(X=x_3-u^4\), \(Y=x_2-u^3\). Restrict the quadratic perturbations to \(C\):
 
@@ -144,7 +146,7 @@ with 18 distinct terms. Both cycles have degree 18, just as the distinguished \(
 
 At both distinguished endpoints this example has \(e_p(W)=e_q(W)=m_C=1\), while residual components are present elsewhere. This is a concrete benchmark against any strategy that fixes those two points in advance. An adaptive witness must be allowed to move.
 
-## 4. Where the genus goes
+### 4. Where the genus goes
 
 For the new example,
 
@@ -158,7 +160,7 @@ Over \(\mathbf C\), the new curve has first Betti number \(32+17=49\): the smoot
 
 The geometry is therefore more than a numerical test of Bertini. It exhibits a redistribution from concentrated singular gluing to intrinsic genus and many simple attachment points.
 
-## 5. A nearby failed choice is geometrically informative
+### 5. A nearby failed choice is geometrically informative
 
 The coefficients 1,1 in place of 2,3 initially looked equally plausible. Its residual has the same Hilbert polynomial and a reduced degree 18 attachment, but fails smoothness. The failure is structural: it contains the line
 
@@ -172,9 +174,9 @@ This is a useful caution for reproducible examples: a squarefree attachment divi
 
 
 
-## The line-plus-degree-eleven degeneration
+### The line-plus-degree-eleven degeneration
 
-## 1. The actual two-parameter family
+### 1. The actual two-parameter family
 
 Work over \(\mathbf Q\), taking geometric fibers or embedding into
 \(\mathbf C\) when discussing irreducibility and topology. Retain
@@ -212,7 +214,7 @@ The general deformation framework and its review are in
 concerns the original prescribed \((F,G)\) family, not (1). All new finite
 scheme computations here remain research evidence.
 
-## 2. Exact residual decomposition at (1,1)
+### 2. Exact residual decomposition at (1,1)
 
 Let \(I_C\) be the actual four-generator quartic-curve ideal. The
 [QQ Macaulay2 experiment](https://github.com/markluxton1/STCI/blob/abf1f66b1c97b6f2e79703a0029e2baeb340f2e3/research/computations/ci_cycle_line_degeneration_2026_10_25.m2)
@@ -255,7 +257,7 @@ The unique point of \(C\cap L\) is the curve parameter \(u=t/s=-1\), or
 Neither distinguished endpoint of \(C\) occurs in this configuration's
 attachment divisor.
 
-## 3. Why the line occurs: a ruling stratum, not an accidental factor
+### 3. Why the line occurs: a ruling stratum, not an accidental factor
 
 The fixed line \(L\) is contained in (1) exactly at \(a=b=1\), because
 \[
@@ -295,7 +297,7 @@ stratum retains a degree-eleven genus-twelve component and a line joined
 to it at five points. This is an openness statement local to the checked
 member, not a claim about every point of the whole hyperbola.
 
-## 4. All five nodes smooth in the same parameter direction
+### 4. All five nodes smooth in the same parameter direction
 
 For an explicit infinitesimal check, use normal coordinates to \(L\),
 \(n_0=x_0+x_1\) and \(n_1=x_2+x_3\). The first-normal matrix of
@@ -366,7 +368,7 @@ separately checked smooth benchmark. No assertion is made that every
 intermediate parameter on the full affine path avoids all other bad
 strata.
 
-## 5. Four units of genus come from five gluing points
+### 5. Four units of genus come from five gluing points
 
 The residual genus is constant:
 \[
@@ -421,7 +423,7 @@ The six marked points on the line are geometrically meaningful. In
 particular, it is a stable rational component of the total nodal curve,
 not an unstable component discarded by forgetting the embedding.
 
-## 6. The boundary on C stays ordinary throughout this change
+### 6. The boundary on C stays ordinary throughout this change
 
 Let \(u=t/s\) be the affine parameter on \(C\), and set
 \[
@@ -458,9 +460,9 @@ curve's own incidence graph supplies independent data.
 
 
 
-## Why the exact certificates imply the claimed geometry
+### Why the exact certificates imply the claimed geometry
 
-## 3. Why the computations imply geometric smoothness and irreducibility
+### 3. Why the computations imply geometric smoothness and irreducibility
 
 The residual construction is linkage to the locally Cohen–Macaulay curve
 \(C\) inside a proper complete intersection. Its residual is an unmixed curve;
@@ -496,7 +498,7 @@ The Hilbert polynomial now yields genus sixteen because \(D\) is a smooth
 connected curve. No inference of smoothness from its numerical polynomial
 was made.
 
-## 4. Eighteen reduced attachments really give eighteen nodes
+### 4. Eighteen reduced attachments really give eighteen nodes
 
 The ideal \(T\) is the actual scheme intersection \(C\cap D\). Its projective
 zero-dimensional scheme has degree eighteen. The rank-three Jacobian test,
@@ -518,7 +520,7 @@ p_a(C\cup D)=0+16+18-1=33.
 There are no other singularities of this union because both components are
 smooth and they are disjoint away from \(T\).
 
-## 5. A separate check from the global first-normal sections
+### 5. A separate check from the global first-normal sections
 
 On \(x_0=1\), let \(u=x_1\), \(X=x_3-u^4\), \(Y=x_2-u^3\). Restricting the
 two quadrics to \(C\) gives
@@ -557,7 +559,7 @@ for eighteen simple attachments and for endpoint avoidance; the projective
 residual smoothness comes from the separate Jacobian and cohomology checks.
 
 
-## Characteristic reach and limitation
+### Characteristic reach and limitation
 
 The rational Jacobian, connectedness, and attachment certificates establish the stated **characteristic-zero examples**, not a full exceptional-prime list or reduction-mod-\(p\) smoothness. The separate [binomial degeneration](../../results/quartic_mu4_degeneration.md) has four reduced quartics in characteristic zero and sole support in characteristic two; [quartic-carrier constructions](../arithmetic/positive_characteristic_constructions.md#every-positive-characteristic-quartic-carrier) exist in every positive characteristic. Scheme-union and genus bookkeeping are characteristic-free, but these certificates are not uniformly valid in \(p\).
 

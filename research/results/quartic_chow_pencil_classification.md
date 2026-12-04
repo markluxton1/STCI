@@ -7,7 +7,7 @@ statement: "#statement"
 proofs:
   - name: endpoint contact, liaison residual genus, and canonical-module rigidity
     at: "research/arguments/torus/quartic_chow_pencils.md#proof-route"
-    using: [STCI-R-0074]
+    using: [STCI-R-0074, STCI-R-0106]
     review:
       state: accepted
       basis: reconstructed
@@ -80,7 +80,7 @@ quartic classification also implies the
 
 The mechanism for the exceptional uniqueness is
 [liaison/canonical-module rigidity](../arguments/torus/quartic_chow_pencils.md#proof-route)
-of \(Y=C_+\cup C_-\): an lci, arithmetically
+of [the opposite-sign union (R-0106)](opposite_sign_quartic_union_canonical_module.md) \(Y=C_+\cup C_-\): an lci, arithmetically
 Cohen--Macaulay curve with two planar \(A_7\)
 singularities. The residual line
 \(L_{\mathrm{res}}\) in the \((3,3)\) intersection

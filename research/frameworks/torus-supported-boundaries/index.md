@@ -7,7 +7,7 @@ scope: "#scope"
 bridges: "#bridges"
 relations:
   - kind: uses
-    from: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073]
+    from: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116]
     to: [STCI-F-0001]
     at: "#available-results"
   - kind: limits
@@ -78,7 +78,7 @@ surjection \(H^1(I_L(d))\twoheadrightarrow D_d\); the
 retains its cohomological source. The question is which classes and
 parity pairings the same two equations can induce, rather than whether
 an unspecified comparison map exists. The
-[section-cohomology profile](../../arguments/torus/boundary_section_cohomology.md)
+[section-cohomology profile R-0115](../../results/pure_boundary_section_cohomology.md)
 also constrains every such pure hull, independently of the scalar
 endpoint budget.
 Before taking a limit, [actual-source sign symmetrization](../../results/sign_symmetrized_source_defect.md)
@@ -512,7 +512,7 @@ The [general-coordinate boundary calculation](../../arguments/torus/general_coor
 
 ### Poisson restriction on full supported boundaries
 
-A sole-supported CI is involutive by the reviewed contact theorem.  The
+A sole-supported CI is involutive by the reviewed contact theorem; [R-0116](../../results/involutive_weight_limits_and_endpoint_contact.md) gives the saturated-limit and endpoint map.  The
 intrinsic torus weight filtration is compatible with the bracket (weight
 shift \(-4\)), so initial ideals remain involutive; localization,
 contraction and projective saturation preserve self-involutivity.  Hence
