@@ -98,7 +98,7 @@ This is a statement about the saturated filtration. It permits torsion
 in the original ordinary layers, and requires no global retraction
 `Y->C` or splitting of the formal neighborhood.
 
-## Applications and limitations
+## Limitations
 
 This is the shared duality mechanism in [R-0010](saturated_first_relation_normal_flatness.md)
 and [R-0016](nonsaturated_first_relation_resultant.md).
