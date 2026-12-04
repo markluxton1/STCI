@@ -12,7 +12,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "#7-necessary-failure-shield-nonsaturated-first-relation"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0093"
 ---
 
 # Local exact-order criterion for normal flatness

@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#3-the-sharper-first-defect-upper-budget"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0095"
 ---
 
 # Ordinary torsion and saturated layer generation defects

@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#4-the-logarithmic-defects-are-bounded-algebraic-equations"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0101"
 ---
 
 # Exact unit-power descent in finite characteristic-zero algebras

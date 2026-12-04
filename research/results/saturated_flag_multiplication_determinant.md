@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/arguments/residuals/quasiprimitive_residual_cycles.md#a-uniform-first-normal-bound"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0100"
 ---
 
 # Multiplication determinant on a saturated curvilinear flag

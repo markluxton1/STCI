@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/results/whole_cycle_cofactor_and_spectral_comparison.md#review"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0103"
 ---
 
 # Fixed whole-cycle mate uniqueness on an integral carrier

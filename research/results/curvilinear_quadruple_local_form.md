@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/arguments/normal-geometry/quartic_pair_obstruction.md#4-direct-blowups-and-the-global-contradiction"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0097"
 ---
 
 # Local form and fixed first-symbol divisor of a quasiprimitive lci quadruple

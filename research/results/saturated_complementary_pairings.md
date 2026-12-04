@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/arguments/spectral/saturated_duality_and_moving_powers.md#7-arbitrary-conormal-the-resultant-upgrade"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0092"
 ---
 
 # Perfect complementary pairings for saturated normal layers

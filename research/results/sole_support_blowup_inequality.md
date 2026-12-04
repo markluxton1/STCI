@@ -11,14 +11,14 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/results/connected_normal_directions.md#review"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0094"
 ---
 
 # Nef exceptional-divisor inequality for a sole-support intersection
 
 ## Scope
 
-Let B be a smooth projective threefold and let two effective Cartier divisors \(D_1,D_2\) have no common surface and intersect with sole reduced support a smooth curve T, with cycle \(c[T]\). Put r,s for their exact orders along T and \(A_i=\deg(\mathcal O_B(D_i)|_T)\). 
+Let B be a smooth projective threefold and let two effective Cartier divisors \(D_1,D_2\) have no common surface and intersect with sole reduced support a smooth curve T, with cycle \(c[T]\). Put r,s for their exact orders along T and \(A_i=\deg(\mathcal O_B(D_i)|_T)\).
 ## Statement
 
 If a line bundle M of degree \(\lambda\) makes \(N_{T/B}^{\vee}\otimes M\) nef, then

@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/arguments/carriers/conductor_descent_algebra.md#7-what-is-reusable-and-what-remains-to-compute"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0102"
 ---
 
 # Differential obstruction to descent along a prescribed Cartier ray

@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/arguments/normal-geometry/intrinsic_fourth_extension.md#5-the-embedded-neighborhood-proof-and-its-scope"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0099"
 ---
 
 # Embedded fourth extensions and splitting of the triple contact module

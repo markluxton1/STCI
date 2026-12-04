@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "#limitations"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0098"
 ---
 
 # Contact module and determinant of an embedded quasiprimitive triple
