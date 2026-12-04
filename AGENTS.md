@@ -15,7 +15,7 @@ are means, not objectives; brevity is subordinate to understanding.
 Distinguish discovery, justification and significance: a correct result may
 teach little; a failed conjecture may teach much. Preserve the controlling
 question and explicit user decisions. See
-[research judgment in practice](research/MODEL.md#research-judgment-in-practice).
+[research judgment in practice](research/guidance/judgment.md#research-judgment-in-practice).
 
 ## Current research direction
 
@@ -33,7 +33,7 @@ In comparing actual equation presentations, embedded structures and Chow
 configurations, retain the hypotheses of each surviving vanishing theorem.
 Use homogeneous Chow coordinates as the primary formulation. For invariant
 limits, retain the actual source, the full-ideal limit and the reason the
-moment survives. See the [mathematical conventions](research/MODEL.md#um1-scope-and-mathematical-conventions).
+moment survives. See the [mathematical conventions](research/guidance/conventions.md#um1-scope-and-mathematical-conventions).
 
 ## Research context
 
@@ -54,10 +54,10 @@ Prefer explanations that reveal why a result holds and how broadly it applies.
 ## Research shorthand
 
 In STCI, **“do a deep dive”** invokes the full
-[six independent review perspectives](research/MODEL.md#six-independent-review-perspectives),
+[six independent review perspectives](research/guidance/review.md#six-independent-review-perspectives),
 including distinct **creative explorer**, **constructive advocate (optimist)** and
 **mathematical critic** assignments, and
-[iterative synthesis](research/MODEL.md#extract-implications-and-track-approach-gaps).
+[iterative synthesis](research/guidance/synthesis.md#extract-implications-and-track-approach-gaps).
 Apply them to the question or work being discussed; if no narrower subject is
 named, reassess the current STCI research picture across the corpus, including
 which questions deserve attention. Begin independent creative exploration before
@@ -73,20 +73,20 @@ Delegate intellectual responsibilities or bounded technical tasks as needed,
 without a standing hierarchy. Allocate reasoning according to mathematical
 demand; retire children whose context no longer adds value. Challenge a route's
 scope and value during discovery, not only at review. See the
-[research workflow](research/MODEL.md#research-roles-and-delegation) and
-[contribution workflow](research/MODEL.md#contribution-workflow).
+[research workflow](research/guidance/delegation.md#research-roles-and-delegation) and
+[contribution workflow](research/guidance/workflow.md#contribution-workflow).
 
-Require [fresh-context independent verification](research/MODEL.md#evidence-and-review)
+Require [fresh-context independent verification](research/guidance/review.md#evidence-and-review)
 of consequential proofs. Substantive research PRs retain the
-[six independent review perspectives](research/MODEL.md#six-independent-review-perspectives)
+[six independent review perspectives](research/guidance/review.md#six-independent-review-perspectives)
 and full synthesis and current-state review. Reuse valid review work.
 
 ## Integration
 
 Integrate reviewed mathematics into its appropriate owner. Reassess the significance of new mathematics for the central problem, existing results, and related frameworks. Preserve consequential connections, stronger formulations, and unresolved generalizations for future research.
 
-Every PR must leave the research account consistent with the resulting understanding. Apply the [current-state acceptance requirement](research/MODEL.md#claim-propagation-at-integration) during the existing final review, including relevant unchanged summaries and next steps across the repository. Materially superseded claims or research tasks make the PR incomplete.
+Every PR must leave the research account consistent with the resulting understanding. Apply the [current-state acceptance requirement](research/guidance/synthesis.md#claim-propagation-at-integration) during the existing final review, including relevant unchanged summaries and next steps across the repository. Materially superseded claims or research tasks make the PR incomplete.
 
-The task lead owns [branch and worktree closeout](research/MODEL.md#branch-and-worktree-closeout). After authorized integration or retirement, remove unneeded worktrees and local/remote branches, reconcile temporary edits and refresh main. Keep only work with a current purpose and next action; routine cleanup does not wait for the user to manage it.
+The task lead owns [branch and worktree closeout](research/guidance/workflow.md#branch-and-worktree-closeout). After authorized integration or retirement, remove unneeded worktrees and local/remote branches, reconcile temporary edits and refresh main. Keep only work with a current purpose and next action; routine cleanup does not wait for the user to manage it.
 
-Keep files small, focused and independently retrievable. Remove superseded development narrative and split growing accounts at mathematical boundaries before they become costly to load or revise; preserve essential proof and evidence. Apply the [file-size and retrieval review](research/MODEL.md#compact-files-and-agent-retrieval), and run relevant [checks](research/MODEL.md#commands-and-integration).
+Keep files small, focused and independently retrievable. Remove superseded development narrative and split growing accounts at mathematical boundaries before they become costly to load or revise; preserve essential proof and evidence. Apply the [file-size and retrieval review](research/guidance/repository.md#compact-files-and-agent-retrieval), and run relevant [checks](research/guidance/repository.md#commands-and-integration).
