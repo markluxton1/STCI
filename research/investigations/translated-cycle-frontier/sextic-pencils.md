@@ -1252,3 +1252,104 @@ extends the clean simple-ramification obstruction
 to the genus-three **one-vertex conic** lane.
 It says nothing about its two-vertex case or the
 two generically finite adjoint-map cases.
+
+
+### In the adjoint-plane lane, a line mark also has index three
+
+A smooth marked branch intersects the reduced exceptional
+divisor of its resolution at a single smooth point
+transversely. For this elementary observation, its strict
+transform is isomorphic to the original smooth branch.
+A local function on the normal surface restricting to a
+uniformizer of the branch pulls back into the ideal of the
+reduced exceptional divisor. The order of that divisor's
+local equation on the strict branch is therefore at most
+one, proving the assertion. In particular distinct
+exceptional components met by the mark lie in distinct
+exceptional blocks.
+
+Now use the birational adjoint-plane model of normalized
+sectional genus three, and suppose \(C'\) maps to a line,
+so its class is \(P\). Then every \(\pi\)-exceptional curve
+with positive plane degree has \(P\cdot E=C'\cdot E=1\),
+by this observation. It maps to a distinct plane line;
+its class is a line through four of the ten successive
+base centers, by \(L\cdot E=0\). Such lines are in distinct
+exceptional blocks, so all their plane pair intersections
+must be blown up.
+
+Over any proper plane basepoint, the successive blowups
+form a single chain of free points. Indeed every exceptional
+curve of the plane blowup has \(P\)-degree zero, and
+\(L=-K_Y+P\) is nef, so each such curve has square at least
+\(-2\). It can be blown up at most once after creation,
+and a blowup at a crossing of two plane exceptional
+components would make an older \((-2)\)-curve square
+\(-3\). Thus every chain is free, with a \((-1)\) tip and
+the other members \((-2)\)-curves. In an extended cluster
+any projected exceptional lines through its initial point
+separate after the first blowup. At most one can follow the
+subsequent centers. If two lines had already left the
+chain before its tip, they would meet the same connected
+\((-2)\)-block, contrary to their distinct images in \(X\).
+Consequently an extended cluster can contain at most two
+exceptional lines, and when there are two, one follows
+all the centers and the other only the first.
+
+Write \(c_i>0\) for the multiplicity of each exceptional
+line in the integral correction \(9Z_C\).
+The plane divisor of this correction has degree fifteen,
+since \(9Z_C\sim6L-9P=15P-6\sum e_i\).
+Over any cluster with \(k\) centers, summing its
+exceptional coefficients in the total-transform basis
+gives the rule: the weighted number of centers traversed
+by the lines is \(6k\). The other exceptional corrections
+in that cluster are differences of successive total
+exceptionals and cancel in this sum. In particular no
+center cluster is unused. A private cluster forces
+\(c_i\ge6\); an extended pair cluster with chased line
+\(i\) and other line \(j\) gives \(kc_i+c_j=6k\).
+
+Let \(N\) be the number of exceptional lines.
+As each line traverses four centers and the only sharing
+is at the first center over a plane intersection of lines,
+\[
+            4N-10=\sum_{p}(\#\text{lines at }p-1).
+\]
+Here the sum is over the line intersections.
+Thus \(3\le N\le5\).
+For \(N=3\), the lines must concur and their common
+cluster cannot be extended. The rule there gives
+\(\sum c_i=6\), contrary to fifteen.
+For \(N=5\), all ten pair intersections are distinct and
+are the only centers, giving \(c_i+c_j=6\) for every pair,
+so every \(c_i=3\).
+For \(N=4\), there are six distinct pair intersections
+and each line uses exactly one additional center.
+Any extended pair cluster thus has length two.
+If no \(c_i\ge6\), no line uses a private center;
+every line must chase its own extra center along a pair
+cluster, forcing \(c_i\ge4\) from the pair rule.
+This contradicts their total fifteen.
+If a line has \(c_i\ge6\), it cannot be chased in a pair
+cluster, and every intersection with the other lines
+must be extended. Its own extra center is private,
+so \(c_i=6\). The three other lines chase those three
+pair clusters, and the pair rule gives each coefficient
+three.
+
+All noncontracted plane-line coefficients in \(9Z_C\)
+are therefore divisible by three. The remaining
+exceptional coefficients are also divisible by three:
+after subtracting the line classes, an integral
+total-transform vector of sum zero in each cluster is
+an integral combination of the successive differences.
+Apply this to one third of \(9Z_C\), using the integral
+class \(5P-2\sum e_i\). This gives integral numerical
+\(3C\); its actual Cartierness follows from the same
+cube torsor argument on the exceptional rational trees.
+Indeed each block met by \(C'\) here consists of one
+line and the free chains that attach to it. Thus this
+genus-three adjoint-plane **line** subcase also cannot
+absorb clean simple ramification. The conic-mark subcase
+and the adjoint double-plane subcase remain separate.
