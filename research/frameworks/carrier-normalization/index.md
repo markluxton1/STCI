@@ -212,6 +212,8 @@ Since \(Q_0^b\) is a global normalized section for every degree,
 a valuation bound depending only on that normalization and polarization
 cannot exclude the family; the actual subalgebra or conductor must enter.
 
+Two candidate frontier tools are the [Milnor negative-index budget](../../arguments/carriers/milnor_negative_index_budget.md), which charges certified moving singularities even in the presence of non-Du-Val points, and the [ordinary multiple-point Cartier test](../../arguments/carriers/ordinary_point_cartier_picard_test.md), which is exact locally for smooth exceptional conics and cubics. The former bounds available singularities, while the latter tests an actual marked divisor class. Neither supplies a global mate. Both await independent mathematical review.
+
 ## Boundary valuations as a mate-degree obstruction
 
 The [fixed-sextic rigidity theorem](../../results/ci_fixed_sextic_jet_rigidity.md) provides a different necessary test from divisor-class and conductor descent. On an affine normalization chart, the restriction of a degree-\(b\) mate factors as \(g=Q^nP\), with \(Q\) defining the marked preimage and \(P\) regular. Boundary divisorial valuations constrain the pole budget of \(g\); when no nonzero regular \(P\) can have positive order at every selected boundary, they bound \(n\) linearly in \(b\). A separate generic-local calculation converts that bound into a lower bound for residual degree.
