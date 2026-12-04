@@ -59,16 +59,20 @@ For its saturated data \(L,E_2=L^2(D)\), and \(M=\ker(E\to L)\), there is an exa
 \quad \det\mathcal M_T=\det(E)L^2.
 \tag{13}
 \]
-At a defect, lift a generator of the first saturated layer to \(x\), and a generator of the second to \(y\). Since the embedding generates the triple algebra and the first generator has square zero in the defect fiber, the second ambient normal parameter must supply \(y\). Saturated weights give \(x^2=ay\), \(xy=y^2=0\); the rank-three basis \(1,x,y\) proves that the exact ambient completed ideal is \(J=(x^2-ay,xy,y^2)\). Independence of the two normal parameters in the defect fiber ensures their ambient validity, by independence in the cotangent space at the defect. Its Hilbert--Burch relations are
+At a defect, lift a generator of the first saturated layer to \(x\), and a generator of the second to \(y\). Since the embedding generates the triple algebra and the first generator has square zero in the defect fiber, the second ambient normal parameter must supply \(y\). Saturated weights give \(x^2=ay\), \(xy=y^2=0\); the rank-three basis \(1,x,y\) proves that the exact ambient completed ideal is \(J=(x^2-ay,xy,y^2)\). Independence of the two normal parameters in the cotangent space at the defect ensures that they lift to regular ambient parameters. Its Hilbert--Burch relations are
 \(y(x^2-ay)-x(xy)+ay^2=0\), \(y(xy)-xy^2=0\). Modulo \(I_CJ\), the only relation is \(a[y^2]=0\); removing torsion leaves the free generators \([x^2-ay],[xy]\). Their first-symbol image is \(M(-D)\), and the kernel has transition \(L E_2\). This identification is canonical: multiply lifts of a first-layer and a second-layer section. Changing either lift by \(J\) adds an element of \(I_CJ\); changing the first-layer lift by a second-layer lift adds a product represented by \(y^2\), which is torsion and disappears in \(\mathcal M_T\). At primitive points use \(J=(m,l^3)\). These computations prove (13) and explain why its determinant loses the defect divisor even though its extension class retains embedded information.
 
-For the line bundle A on the ambient threefold, write A_C=A|_C. An actual two-dimensional source W of sections of J tensor A induces
+For the line bundle \(A\) on the ambient threefold write \(A_C=A|_C\).
+An actual two-dimensional source \(W\subset H^0(J\otimes A)\) induces
 \[
 \rho_T:W\otimes\mathcal O_C\to\mathcal M_T\otimes A_C,\quad
 \det\rho_T\in H^0(\det(W)^*\otimes\det(E)L^2\otimes A_C^2).
 \tag{14}
 \]
-At the generic point, choose the triple ideal (n,l^3), with n=m-f_2 l^2 in the adapted coordinates m,l. The two equation classes are h_i n+tau_i l^3 modulo I_C J, so the matrix is (h_i,tau_i). With a nonzero first symbol and contact at least three, nonvanishing is equivalent to generic intersection length three. Adapted target changes scale its local expression by a unit; changing the triple's fourth lift adds a multiple of \(h_i\) to \(\tau_i\) and leaves the determinant unchanged. Thus this is a geometric section, not a coordinate-dependent numerical test.
+At the generic point choose the triple ideal \((n,l^3)\), with
+\(n=m-f_2l^2\) in adapted coordinates \(m,l\). Write \(H_i\) for the two
+equations; their classes are \(h_i n+\tau_i l^3\) modulo \(I_CJ\).
+The resulting matrix is \((h_i,\tau_i)\). With a nonzero first symbol and contact at least three, nonvanishing is equivalent to generic intersection length three. Adapted target changes scale its local expression by a unit; changing the triple's fourth lift adds a multiple of \(h_i\) to \(\tau_i\) and leaves the determinant unchanged. Thus this is a geometric section, not a coordinate-dependent numerical test.
 
 For clarity, the exact adapted-basis law at the generic point is
 \[
