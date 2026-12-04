@@ -14,9 +14,9 @@ Keep small evidence with its proof when practical; share reusable code by
 linking one copy. An open implication can live in a Framework until there is
 bounded work to undertake.
 
-Read the relevant guidance owner below rather than loading every policy. The
-section headings in this index preserve existing navigation addresses; the
-linked documents own the complete guidance. Use direct links for new references.
+The lead's required startup reading and responsibility-specific retrieval are
+specified in [AGENTS.md](../AGENTS.md#research-context). The headings below
+preserve legacy navigation; the linked documents own the policies.
 
 | Guidance owner | Responsibility |
 | --- | --- |
