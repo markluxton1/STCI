@@ -15,8 +15,9 @@ curves meet. This account connects the positive results and the
 counterexample to the other frameworks. The
 [exact proof boundary](universal_first_moment_proof_boundary.md#target-and-proved-coverage)
 records their precise hypotheses. The
-[historical Result crosswalk](universal_first_moment_result_crosswalk.md)
-locates earlier statements.
+[retired historical Result crosswalk](universal_first_moment_result_crosswalk.md)
+links to the immutable pre-counterexample classification. Use the current
+[catalog](../../CATALOG.md) to locate statements and proof routes.
 
 ## I. What the geometric arguments explain
 
