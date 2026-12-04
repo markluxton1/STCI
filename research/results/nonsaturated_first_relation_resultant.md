@@ -17,10 +17,7 @@ evidence:
   - "research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#first-relation-defects-and-the-effective-resultant-budget"
   - "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md"
   - "research/arguments/spectral/spectral_pushforward_powers.md#saturated-duality-root-descent-and-embedded-formal-surfaces"
-independent_audits:
-  - "research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#first-relation-defects-and-the-effective-resultant-budget"
-  - "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md"
-  - "research/arguments/spectral/spectral_pushforward_powers.md#saturated-duality-root-descent-and-embedded-formal-surfaces"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -45,7 +42,6 @@ The quotient-relation resultant defines an effective divisor Delta supported on 
 
 The principal formula uses the separately proved saturated Gorenstein-duality and local exact-order normal-flatness lemmas listed as evidence, not R0010 applied to a nonsaturated first relation. R0010 is a comparison theorem for the zero-defect saturated case; R0011 enters only the additional repeated-root payment argument. Saturated Gorenstein duality computes the quotient relation line and the degree of its resultant section; the independent audit reconstructs the defect sheaves, signs, support and gap-two local classification. The source separately supplies the stronger pure-power defect payment with the denominator restriction s-r>=2. R0010 covers the zero-defect saturated special case; this record does not weaken its assumptions.
 
-Full proofs and their recorded independent reconstruction reside in the linked evidence and audits above.
 
 ## Limitations
 
