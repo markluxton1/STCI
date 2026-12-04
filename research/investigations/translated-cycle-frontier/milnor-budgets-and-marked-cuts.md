@@ -1411,3 +1411,119 @@ integral divisor \(T\). The argument uses the mixed
 Cartier divisor, not Cartierness of \(9C'\) separately.
 Consequently the remaining cubic discriminant has one
 **triple tangent direction, the marked tangent**.
+
+
+## Ninth pass: the remaining double plane also fits the old inequalities
+
+The sole double-plane discriminant still unaccounted for has
+multiplicity three and unique (marked) tangent. By Weierstrass
+preparation, absorbing the unit into \(x^2\), and by a shift in
+\(y\), write
+\[
+         x^2=y^3+b(t)y+c(t),
+ \qquad \operatorname{ord} b\ge3,\quad \operatorname{ord} c\ge4 .
+\]
+The projected mark is now a graph \(y=f(t)\) of order at least
+two. If \(\operatorname{ord}c=4\), the weighted leading
+form is \(E_6\). If \(\operatorname{ord}b=3\) and
+\(\operatorname{ord}c\ge5\), it is \(E_7\). In the remaining
+case \(\operatorname{ord}c=5,\ \operatorname{ord}b\ge4\),
+it is \(E_8\). In each case the omitted terms have strictly
+larger weights in the corresponding simple hypersurface
+normal form, hence do not change its Du Val type. Thus an
+unhandled point has \(\operatorname{ord}b\ge4\), \(\operatorname{ord}c\ge6\).
+
+Now take the weighted blowup of weights \((3,2,1)\) on
+\((x,y,t)\). On the chart containing the strict mark set
+\(x=t^3X,\ y=t^2Y\). The exceptional weighted curve is the
+integral Weierstrass cubic
+\[
+              D:\quad X^2=Y^3+b_4Y+c_6
+\]
+completed by a single smooth point \(P_\infty\). The ambient
+weighted quotient points are off \(D\): at infinity \(X,Y\)
+are both nonzero and their weights are coprime. The curve
+is smooth at infinity, and the weight-one coordinate \(t\)
+cuts it simply at \(P_\infty\). Hence the exceptional
+conormal is \(\mathcal O_D(P_\infty)\), with \(D^2=-1\).
+The transform is normal near \(D\) since it is a hypersurface
+there and is smooth at all smooth points of \(D\). In the
+displayed chart the canonical residue \(dt\,dy/(2x)\)
+acquires factor \(t^{-1}\), so the relative canonical
+divisor is \(-D\).
+
+The earlier blowup calculation now gives
+\(\mu_-(S)=10-b_1(D)+\sum_R\mu_-(R)\): the added geometric
+genus is one by formal functions (positive degree twists
+on the integral genus-one curve have \(H^1=0\)); the relative
+canonical square is \(-1\); and the component count gains one.
+The topological Betti-number difference is \(b_1(D)\) as
+before. If \(D\) is smooth the point is simple elliptic.
+If \(D\) is nodal, the sole possible residual point has at
+most four negative directions and is Du Val; its quadratic
+form has rank at least two, from the node in \(X,Y\).
+If \(D\) is cuspidal it has at most three negative directions,
+also Du Val. In either case the residual points are \(A\)-type.
+
+The strict mark meets \(D\) once in the finite chart, with
+\(t\) still its parameter. The pullback divisor of the
+actual mate is \(9C'+9D\). Locally at the mark \(h/t^9\)
+therefore cuts \(9C'\). If the mark meets a smooth point
+\(P\) on \(D\), it cannot have \(X(P)=0\):
+such a point is a smooth Weierstrass ramification point,
+with \(2(P-P_\infty)\sim0\) by the function \(Y-Y(P)\).
+The class is nonzero (a function with the sole simple pole
+\(P_\infty\) would make the integral arithmetic-genus-one
+cubic isomorphic to \(\mathbf P^1\)). But \(9C\) Cartier
+requires \(9(P-P_\infty)\sim0\) by restriction of the
+pullback to \(D\). This works also for the singular integral
+cubic. Thus at a smooth mark \(X(P)\ne0\), the first symbol
+has order three, and \(y-f(t)\) lifts as \(t^2\) times a
+first-quotient generator upstairs. The ratio
+\(((y-f(t))^9/h)|_C\) then has order \(18-9=9\).
+This gives \((s,T)=(3,3)\).
+
+If the mark is at the singular point of \(D\), the transform
+is singular there (a smooth surface cannot cut its singular
+exceptional divisor to order one on a smooth strict branch).
+The residual marked index divides nine, because \(h/t^9\)
+really cuts \(9C'\). The low-rank \(A\)-type list consequently
+leaves only \(A_2\), whose marked values are \(s'=T'=1\).
+It matters that this row is seen in the \(Y\) first-quotient
+slot, as the two normal coordinates have different weights.
+
+- At a **node** of \(D\), use the parameterized Morse lemma
+  in \(Y\) to write the residual model \(X^2-V^2=t^3\)
+  up to a unit on the right, with \(\partial V/\partial Y\)
+  a unit. On the strict mark both \(X,V\) have order one:
+  the two factors have orders one and two. Thus the
+  first derivative in \(X\) has minimal order and the
+  \(Y\) class generates the saturated quotient.
+- At a **cusp** of \(D\), the rank-two Hessian of \(A_2\)
+  consists of the \(X^2\) term and a nonzero \(t^2\) term
+  (a \(tY\) term would give rank three, and there is no
+  \(Y^2\) on \(D\)). Along the strict mark \(X\) has order
+  one, whereas the \(Y\) derivative has order at least two.
+  Again the \(Y\) class is the required generator.
+
+Consequently the old first symbol has order \(3+s'=4\)
+(the \(X\) derivative has the factor \(t^3\), the \(Y\)
+derivative \(t^4\)). The old quotient generator \(y-f(t)\)
+lifts to \(t^2(Y-f(t)/t^2)\), and the exponent in \(h\)
+is nine. Thus the order of the old power–socle ratio is
+\(18-9+s'+2T'=12\), giving \((s,T)=(4,4)\).
+The negative index is at least eleven in the nodal case
+and twelve in the cuspidal one.
+
+All new rows have \(T=s\), \(\mu_-\ge2T\), and
+\(\mu_-\ge8(s-T)\). They therefore do not provide the
+missing contribution in any of the three original
+\(\ell\)-row contradictions. Combined with the ordinary
+cubic, simple elliptic, reduced and nonreduced cone,
+and discriminant analyses above, this removes the
+degree-nine gcd row altogether. In particular, for a
+hypothetical **characteristic-zero singleton \((6,6)\) pair
+on the fixed quartic, \(\deg E\ge10\)** without making a
+Du Val assumption on the pencil. This is a bound on the
+quadric residual gcd of actual equations, not a proof of
+nonexistence of the remaining degree-ten-or-higher cases.
