@@ -83,6 +83,8 @@ compactify different amounts of marked data and give a paired forgetful
 map on the distinct-character open. Extending actual source data and
 their gluing to such a boundary remains a separate realization question.
 
+For scoped retrieval of this account, choose the relevant topic: [Longitudinal pencils and intrinsic limits](#longitudinal-pencils-and-intrinsic-limits); [Translation graph and projection geometry](#translation-graph-and-projection-geometry); [Residual Cartier models and full-support compatibility](#residual-cartier-models-and-full-support-compatibility); [Jet compatibility and toric boundary controls](#jet-compatibility-and-toric-boundary-controls); [Mixed residues and fixed-cycle source deformation](#mixed-residues-and-fixed-cycle-source-deformation); [Repeated-source pairings and linkage](#repeated-source-pairings-and-linkage); [Whole-cycle norms and spectral limits](#whole-cycle-norms-and-spectral-limits); [Group laws and endpoint parity](#group-laws-and-endpoint-parity).
+
 ### Actual invariant limits and Hilbert boundaries
 
 The [research queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
@@ -240,6 +242,8 @@ images](../../arguments/torus/chow_realization_moment_separation.md#13-complete-
 
 ## First moment and endpoint tests
 
+### Longitudinal pencils and intrinsic limits
+
 The [longitudinal plane pencil](../../arguments/torus/longitudinal_plane_pencil_endpoints.md)
 views a pair disjoint from the axis as a moving length-\(ab\) configuration.
 It gives a joint endpoint test from the Koszul multiplication matrices and
@@ -257,6 +261,8 @@ and its torsion-free quotient retains the marked trace. The
 varies at fixed bidegree and cycle, and can stay constant when a shear
 changes the moment. The open geometric question concerns source-imposed
 relations on the marked multiplication of the quotient.
+
+### Translation graph and projection geometry
 
 The [common translation graph](../../arguments/torus/spectral_translation_projection_graph.md)
 places the marked tangent directions and the exceptional line marking
@@ -326,6 +332,8 @@ has no flat first-order image after blowdown for an actual
 source. The [tilted conormal jets](../../arguments/torus/tilted_endpoint_conormal_jets.md)
 use one coupled evaluation map to improve the separation range.
 
+### Residual Cartier models and full-support compatibility
+
 The [residual Cartier model](../../arguments/torus/quadric_residual_cartier_geometry.md)
 keeps just the first cusp gap and admits a finite graph from every actual
 source. Effective Cartierness of the weighted representative is equivalent
@@ -362,6 +370,8 @@ natural support homotopy detects only \(K_0P\), already zero by socle
 degree. The mixed cofactor retains the marked residue, which can be
 nonzero on the full source incidence.
 
+### Jet compatibility and toric boundary controls
+
 The reviewed [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
 and [second-layer response theorem](../../arguments/torus/second_layer_source_compatibility.md)
 distinguish restrictions on prescribed first jets from the image of all
@@ -382,6 +392,8 @@ arbitrary \(\Theta\) while satisfying all five low trace targets and the
 leading Jacobian class. Their residual components remain outside the translated
 family. The degree grows with \(N\); exact growing-depth support criteria
 and fixed-rank whole-support tests retain their scope.
+
+### Mixed residues and fixed-cycle source deformation
 
 The [mixed residue tower](../../arguments/torus/residue_moments_and_joint_spectrum.md)
 recovers the full paired Chow cycle from the actual source, including at
@@ -439,6 +451,8 @@ follows the latter layer through linkage, its explicit quintic jet and
 its spectral determinant. It restores the weight discarded by reduction
 while the actual marked residue specializes unchanged.
 
+### Repeated-source pairings and linkage
+
 The [marked repeated-source investigation](../../arguments/torus/marked_pairing_rao_socle.md)
 now factors the square-zero determinant through signed Rao socles of the
 entire reduced support. Missing signed pieces or a common cyclic module
@@ -485,6 +499,8 @@ the [full mate classification](../../results/quartic_quintic_nonzero_first_momen
 gives exactly degrees \(5j\), with cycles \(3j[C_+]+2j[C_-]\) and
 mate sections proportional to \(G^j\).
 
+### Whole-cycle norms and spectral limits
+
 The [general whole-cycle comparison](../../results/whole_cycle_cofactor_and_spectral_comparison.md)
 now proves generic cofactor existence and fixed-mate uniqueness on integral
 carriers regular at the support's generic points. Its exact extension
@@ -519,6 +535,8 @@ of a nodal gluing ratio. At spectral infinity its normalized expansion is
 \(1-4M_1t+O(t^2)\), with \(t=1/q\). The norm of R-0089 has linear
 coefficient \(-4\) and fails descent to \(k[[t^2,t^3]]\). The ordinary
 principal-divisor relation still holds.
+
+### Group laws and endpoint parity
 
 One [Weierstrass line section](../../arguments/torus/elliptic_line_and_translated_quartics.md)
 exhibits all three group laws on the same marked divisor family. Its
