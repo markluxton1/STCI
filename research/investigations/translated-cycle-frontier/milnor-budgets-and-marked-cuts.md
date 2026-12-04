@@ -147,3 +147,33 @@ binomial pair in type \((5,8)\). Away from the endpoints, on just
 one of its curves, the weight is five and even an ordinary node is
 impossible. Nonordinary points and singularities off the support
 remain a separate question.
+
+### The ordinary triple point test is exact locally
+
+For an ordinary triple point the exceptional \(D\) is elliptic, so the
+displayed condition is also sufficient for local Cartierness. Let
+\(L\) be the line bundle of the strict weighted divisor plus the
+integral exceptional correction on the resolution over the local
+surface. If \(L|_D\) is trivial, a nowhere-zero section on \(D\)
+lifts through every thickening: the successive obstruction groups
+are \(H^1(D,\mathcal O_D(n))=0\) for \(n>0\).
+The exceptional-adic and maximal-ideal-adic filtrations are cofinal.
+[Formal functions](https://stacks.math.columbia.edu/tag/02OC) gives
+a completed section, and approximation by an actual section of the
+finite module of sections gives one with the same nonzero
+restriction to \(D\). Its vanishing locus misses the fiber and hence
+misses a neighborhood of the fiber by properness. Thus \(L\) is
+trivial there and the local generator gives the required Cartier
+divisor by pushforward. The same proof works when the exceptional
+curve is a smooth conic. For an ordinary point of multiplicity
+higher than three, the obstruction groups in this argument need not
+vanish.
+
+On the tangent cubic of a putative singleton sextic, with \(P\) the
+tangent of \(C\) and tangent-line cut \(2P+R\), the local condition is
+\(3(R-P)=0\) in the elliptic group based at \(P\). This is an exact
+small local test on actual tangent cones (and can be falsified by
+good reduction over a number field). It does not supply a global
+mate. The common feature with the inverse elliptic construction is
+a test for descending a divisor, not an identification of the two
+elliptic curves.
