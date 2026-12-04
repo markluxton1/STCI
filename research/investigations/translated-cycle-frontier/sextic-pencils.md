@@ -1166,3 +1166,89 @@ These reductions do not give the normalized Cartier
 index in genus three. They separate a conic lane, an
 adjoint plane lane, and a double-plane lane in which
 the actual conductor and ramification must be tested.
+
+
+### The one-vertex genus-three conic lane still has no marked index nine
+
+In the genus-three conic lane write \(L=2F-K_Y\), with
+\(F\) the rational fiber and \(C'\) a section. Exceptional
+curves horizontal over the pencil are again sections:
+the general fiber embeds as a conic. Now they have square
+\(-4\), since \(K_Y\cdot E=2F\cdot E=2\).
+There are at most two vertices, as before. Assume only
+one horizontal \(J\). Its coefficient in \(Z_C\) is
+\(Z_C\cdot F=(2/3)L\cdot F-1=1/3\).
+There are ten vertical blowups of a ruled surface
+(\(K_Y^2=-2\)), with the same fiber configurations as
+in genus two, because \(L\) is still nef and
+\(L\cdot E=-K_Y\cdot E\) on vertical components.
+Here \(\Delta=8/3\).
+
+For an attached vertical chain \(A_{n-1}\), attached
+at \(i\), let \(z_i\) be its coefficient at attachment.
+The equation \(A z=v+\epsilon_i/3\) is unchanged.
+The horizontal equation has right side \(4/3-v_J\),
+where \(v_J=C'\cdot J\) is zero or one. In units of
+ninths this means \(\sum 9z_i=12\) or \(3\).
+Chains with determinant prime to three, and all
+\(D\)-blocks, have denominator at most three since
+\(9C\) is Cartier. The only attached chains which can
+raise the index to nine have \(n=3,6,9\), with costs
+\(3,6,9\) blowups, respectively. In an \(A_2\) the
+attachment contribution \(9z_i\) is \(2\bmod3\).
+In an \(A_5\) it is \(1\bmod3\) if the attachment
+raises the index: if \(i=3\) the column has denominator
+two and cannot raise it; otherwise the inverse
+formula gives
+\[
+         9z_i=\frac{i(6-i)+3M_{ik}}2\equiv1\bmod3,
+         \qquad M_{ik}=\min(i,k)(6-\max(i,k)).
+\]
+The mark is at a single multiplicity-one component
+\(k\), or absent, in each fiber.
+
+Thus the chains raising the index must spend at
+least nine blowups, by the horizontal equation
+modulo three (or the cost of an \(A_8\) alone).
+The possible combinations are three \(A_2\)'s,
+one \(A_2\) and one \(A_5\), or one \(A_8\).
+There is then no remaining exceptional block
+elsewhere: a single further blowup on a fresh
+fiber produces two \((-1)\)'s, and these ordinary
+chain fibers already include all their \((-2)\)'s.
+Also \(v_J=0\): the minimum attachment sum already
+exceeds three in units of ninths, using the inverse
+diagonal and integrality (for \(A_8\) integrality
+forces \(i=3\) or \(6\)).
+Any unattached \(A_8\) supplying index nine on its
+own also fails: it leaves just one blowup, so \(J\)
+would be isolated with coefficient \(v_J/4\),
+not \(1/3\).
+
+None of the attached possibilities gives
+\(9\Delta=24\):
+
+- For three \(A_2\)'s the contact contribution on
+  each is at most eight; achieving 24 would require
+  all three contacts at their attachment vertices,
+  which would give attachment sum 24 instead of 12.
+- For \(A_2+A_5\), the first contributes at most
+  eight. In the \(A_5\) the contact contribution
+  \(9z_k\) is at most fifteen: substituting
+  \(k=1,2,3,4,5\) in the inverse formula, the only
+  larger integral value with \(i\ne3\) is sixteen
+  for \(i=k=2\) or \(4\), already too large in the
+  attachment sum. Thus the total is at most 23.
+- For \(A_8\), take \(i=3\) by reflection.
+  The attachment sum 12 gives
+  \(\min(3,k)(9-\max(3,k))=6\),
+  so \(k=1\) or \(7\). Its contact contribution
+  is ten or sixteen, not 24.
+
+As in genus two the numerical index at most three
+promotes to Cartierness of \(3C\) by the cube torsor
+on the reduced rational exceptional tree. This
+extends the clean simple-ramification obstruction
+to the genus-three **one-vertex conic** lane.
+It says nothing about its two-vertex case or the
+two generically finite adjoint-map cases.
