@@ -247,28 +247,12 @@ the norm condition by the two first polars.
 
 #### Mixed residues and actual-source deformation
 
-The [paired source determinant](arguments/torus/chow_arrangement_moments.md#a-two-operator-determinant-recovers-the-full-transverse-chow-polynomial)
-has a [mixed-residue extraction route](arguments/torus/residue_moments_and_joint_spectrum.md)
-recovering the paired cycle even at spectral collisions. Actual reduced
-quartic CIs can have equal marginal spectra but different mixed residues.
-The [cycle/scheme distinction](arguments/torus/residue_cycle_and_scheme.md)
-also has flat actual-source controls: the full spectrum and central binary
-CI can stay fixed as generic nilpotent multiplication changes. The perfect
-unweighted pairing, its Jacobian-weighted traces and the actual multiplication
-are different levels of information. The same fixed-cycle
-family also changes the endpoint slope from noncyclic (minimal-polynomial
-degree twelve) to cyclic (degree sixteen), so cycle recovery does not remove
-that endpoint hypothesis.
-
-The [actual-source differential comparison](arguments/torus/actual_ci_chow_deformation_geometry.md)
-shows that these fixed-cycle sources also have different full Chow
-differential images. Its witness leaves the whole-translated incidence;
-at their zero first normal layers, first-moment variation can first appear
-at quadratic order. The [opposite-endpoint factorization](arguments/torus/opposite_endpoint_moment_compatibility.md)
-identifies missing-coefficient evaluation as moment times cyclicity and
-distinguishes the minimal spectral scheme from the weighted characteristic
-divisor. Proportional root lengths transfer balance from an independently
-derived depressed divisor. That input can fail for actual sources, as the quartic–quintic example shows.
+The [Chow framework's source-fiber comparison](frameworks/chow-realization/index.md#mixed-residues-and-fixed-cycle-source-deformation)
+owns the detailed account of paired-cycle recovery, nilpotent multiplication,
+endpoint cyclicity, source differentials, closure and relative jets. These
+distinguish the cycle from its embedded realizations: recovering the full
+paired Chow form does not recover the source or the deformations available
+to it.
 
 The [selected-block limits](arguments/torus/intrinsic_limits_linked_rao_defects.md)
 have explicit full initial ideals. Opposite limits can share a non-ACM
@@ -285,15 +269,6 @@ track which source data survive those constructions. The
 [Newton defect](arguments/torus/toric_residue_newton_defect.md), and
 [relative plane section](literature/cuspidal_periods_relative_classes.md#transferable-argument-2-relative-koszul-classes)
 identify the first jet in three source constructions. The two global equations of R-0089 let this jet survive.
-
-The [connected source/Chow synthesis](arguments/torus/chow_source_compatibility_synthesis.md)
-compares the trace form on the actual Chow image, marked linkage-to-jet maps, punctured Hilbert extension and the weighted spectral determinant. At the quartic–quintic point its trace pairing detects the nonzero first coefficient.
-The [relative first-jet theorem](arguments/torus/relative_chow_source_jets.md)
-now controls the flat-support comparison across proper-CI traits. The
-[actual collision control](arguments/torus/relative_chow_collision_control.md)
-separates its Tor kernel from new special-reduction jets and identifies
-the discarded nilpotent layer's exact spectral contribution. Marked
-equation residues specialize without an additional correction.
 
 #### Fixed-depth determinant incidence and residual controls
 
