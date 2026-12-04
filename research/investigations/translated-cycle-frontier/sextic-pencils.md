@@ -173,3 +173,101 @@ have a non-Du-Val fixed point where **every** transverse slice has
 \(e\le5\). If one such slice has \(e\ge4\), both restrictions on \(Q\)
 have zero cubic term there. The screen does not exclude these
 remaining local data, or the sector \(\deg E\ge8\).
+
+
+## The degree-ten row: fixed ADE types and a ramification test
+
+For \(\deg E=10\), the first-symbol pencil has degree eight
+after removing its fixed divisor. There are eight moving
+primitive \(A_8\)'s; their negative rank is 64. A general
+carrier still has 21 negative directions available at fixed
+points. The degree-nine classification does not transfer
+to this larger allowance.
+
+### Two configurations in the globally Du Val sector
+
+In the [ADE table](../../arguments/carriers/sextic_ade_reduction.md#the-rank-budget-and-the-surviving-row)
+only \(\ell=6,D_2=0\) survives, with
+\(U+V=9,\ V+W+2N_{E_6}=7\). The eight moving primitive
+points contribute eight to \(U\), hence \(V=0\) or \(1\).
+If \(V=0\), the additional primitive term in \(U\) is one
+fixed \(A_8\), using eight directions, and the index-three
+rows must provide \(T=7\), using at least \(2T=14\)
+more. This exceeds 21. If \(V=1\), there is exactly
+one fixed marked \(A_8\) of type \(k=2\), using eight
+directions and one unit of \(T\). The additional
+index-three rows must supply \(T=6\). Their total root
+rank is \(18-N_A\), with \(N_A\) the number of their
+\(A\)-type points (each such rank is \(3T_P-1\), and the
+\(E_6\) rank is \(3T_P\)). Hence \(N_A\ge5\).
+The only configurations are
+\[
+ \begin{array}{c|c|c}
+ \text{fixed index-three points}&\text{fixed rank including the marked }A_8
+             &\text{total rank}\\ \hline
+ 6A_2 &20&84\\
+ 4A_2+A_5 &21&85 .
+ \end{array}
+\]
+These are necessary profiles for the globally Du Val general
+carrier, not actual pencils. The non-Du-Val sector is separate.
+
+### A collision at a primitive point adds negative directions
+
+Let a surface pencil have an actual sole smooth base branch
+and generic transverse multiplicity \(m>1\), and consider a
+point where one generator is smooth. In completed coordinates
+choose that generator \(u\). Its intersection with the other
+generator in \(u=0\) is the divisor \(mC\), so after a unit
+root change of \(v\) the special member has equation
+\[
+               F=uA(t,u,v)+v^m .
+\]
+If the reduced first-symbol pencil has ramification here,
+write \(e=\operatorname{ord}_t A(t,0,0)\ge2\) for the
+resulting multiplicity of the moving zero. This is a **clean**
+collision: the point lies outside the fixed-symbol divisor.
+Assume that the singularity of the special member at this
+point is isolated. Then
+\[
+                         \mu_-(F)\ \ge\ me-1.
+\]
+
+To prove it, deform this single germ by adding \(\epsilon uv\);
+this preserves \(A(t,0,0)\) and makes \(A_v(0)\ne0\) for a
+general arbitrarily small \(\epsilon\). In that germ the
+Hessian has rank two. Solving \(F_u=F_v=0\) gives
+\(\operatorname{ord}_t v(t)=e\) and
+\(\operatorname{ord}_t u(t)=(m-1)e\): first solve
+\(uA_v=-mv^{m-1}\), then solve \(A+uA_u=0\) for \(v\).
+For \(m=2\) the rank-two quadratic in \((u,v)\) is still
+nondegenerate after a generic \(\epsilon\), and the same
+order conclusion follows from the two-variable implicit
+system (or one can restrict this statement to \(m\ge3\)).
+Along the resulting critical curve, \(A_t\) has order
+\(e-1\) since \(u,v\) have order at least \(e\). The remaining
+derivative \(F_t=uA_t\) therefore has order \(me-1\).
+With the rank-two Hessian this is an \(A_{me-1}\)
+singularity. The negative Milnor space of that nearby
+germ embeds in the local Milnor fiber of \(F\), by
+smoothing in a small ball and preserving the intersection
+pairing. The argument is local; the auxiliary perturbation
+need not preserve the pencil or the marked curve globally.
+
+For \((6,6)\), \(e\) simple moving points use \(8e\)
+directions but an isolated clean collision requires
+\(9e-1\), an extra \(e-1\). The same local smoothing
+inequality shows that persisting or colliding singularities
+at other isolated points cannot decrease the *combined*
+negative budget relative to the nearby general member.
+Thus for the globally Du Val profile of total rank 85,
+**there is no clean ramification over a normal pencil
+member**. For the rank-84 profile, each normal member
+allows at most one unit of clean ramification in total.
+This also applies to a primitive moving point on one
+branch of an arrangement, away from the other supports.
+It says nothing at a fixed-symbol collision or at a
+nonisolated special point. Riemann--Hurwitz gives total
+ramification fourteen, but does not say how much falls in
+these clean normal fibers, so it cannot by itself exclude
+either profile.
