@@ -1419,3 +1419,83 @@ index nine **only if every positive plane-degree
 exceptional image is a line**. No claim is made here
 about that line-only subcase, or about the adjoint
 double plane.
+
+
+### Two exceptional plane lines would make an index-nine conic mark cuspidal
+
+Continue in the conic-mark adjoint-plane lane, now with
+exactly two positive-plane-degree exceptional curves,
+both lines. Their coefficients in \(9Z_C\) are positive
+and sum to six. If they are not both multiples of three,
+neither is. A private cluster of one line has its traversal
+count divisible by three, from the cluster coefficient
+rule modulo three. As each line traverses four centers,
+the two lines must share a center. They share only their
+first center at their plane intersection, since their
+tangent directions there are different. Their respective
+traversals at this common cluster are \(1\bmod3\), so
+either both traverse it once or one traverses it four times.
+
+A private cluster of traversal three has length \(k\ge3\),
+and the marked conic traverses it \(m\le2\) times: otherwise
+the mark meets that plane line with multiplicity at least
+three, contrary to Bézout. Its rule is \(c=2k-3m\) for
+the line coefficient \(c\). In particular coefficient
+one is impossible in such a cluster; coefficients-two
+and four clusters require respectively \((k,m)=(4,2)\)
+and \((5,2)\) (for four, \(m=0\) would give \(k<3\)).
+Coefficient five requires \((4,1)\).
+If one line traversed the shared cluster four times,
+the other would have its private traversal-three cluster.
+Coefficient pair \((1,5)\) is then impossible because
+the mark has four total centers, at most two at the
+shared cluster and only one at the private one.
+For pair \((2,4)\) the mark would traverse both clusters
+twice. The private line would then meet the marked conic
+at least twice at its own cluster and once at the shared
+intersection, also impossible.
+
+Thus the only non-divisible configuration is
+coefficients \(2,4\), with two private clusters of
+length four and five, and one shared simple center.
+The marked conic is tangent to both lines at their
+private clusters and passes the first two centers of
+each. Choose coordinates with lines \(x=0,\ y=0\),
+shared point \([0:0:1]\), and mark \(xy=z^2\).
+At the length-five cluster, take plane chart \(x=1\)
+with transverse coordinate \(y=w\) and parameter \(z=t\).
+The first three centers follow the line \(w=0\),
+then the fourth diverges; the five-point condition
+is ordinary jet vanishing under
+\(w=c t^3+d t^4+\cdots\) to order five, with \(c\ne0\).
+The length-four cluster has the corresponding three
+centers following its own line. Quartics through the
+clusters have on \(y=0\) only the monomial \(xz^3\)
+(the first three vanishings and the shared point
+remove the other terms). At \(x=1\), their terms of
+order three and four under the substituted jet are
+therefore
+\[
+         \alpha+c\beta=0,\qquad d\beta+c\gamma=0,
+\]
+where \(\alpha,\beta,\gamma\) are the coefficients
+of \(xz^3,x^3y,x^2yz\), respectively. On the marked
+conic \(w=t^2\), after removing the prescribed two
+base orders, the constant and linear terms are
+\(\beta\) and \(\alpha+\gamma\).
+The displayed constraints make both proportional
+to \(\beta\) for every quartic section. Thus the
+restricted full linear system has only one-dimensional
+first-jet image at this marked point; no four-section
+subsystem can map it immersively to the given smooth
+quartic. This contradicts the actual normalization
+projection along \(C\).
+
+Hence if the conic-mark adjoint-plane lane has at most
+two positive-plane-degree exceptional images, the
+marked index is three. In the lines-only case with
+more components the above argument does not supply a
+classification. The point of the two-line calculation
+is that the numerical exceptional graph alone would
+permit index nine; the actual projected quartic jet
+rules it out.
