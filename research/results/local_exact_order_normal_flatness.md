@@ -272,7 +272,7 @@ unique-support purity argument yielding (3) is then unavailable for that
 whole intersection. No vertical exceptional degeneration is identified
 here with an additional component downstairs.
 
-## Applications
+## Limitations
 
 This is the local theorem behind the saturated-first-relation corollary
 [R-0010](saturated_first_relation_normal_flatness.md) and the support
