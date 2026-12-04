@@ -53,29 +53,20 @@ Generic order one does not imply global primitiveness; omitting the first row wo
 
 ### 2. Rank-four Gorenstein algebra and the fixed divisor
 
-This local argument applies to any smooth supported curve with generic curvilinear length four in a smooth threefold, under the complete-intersection hypothesis and with two invertible. It is not specific to the chosen monomial coordinates.
+Apply [R-0097](../../results/curvilinear_quadruple_local_form.md) to the
+actual lci quadruple. It gives the perfect saturated pairing \(LE_2\to E_3\),
+the identities (1), and the exact defect model
 
-Complete at a point of the support, choose a lift of a parameter \(t\), and put \(R=k[[t]]\). The completed algebra \(B\) is finite over \(R\) because its special fiber is Artinian; the parameter is a nonzerodivisor by Cohen--Macaulayness. Thus \(B\) is free of rank four. This local coefficient ring does not assert a global retraction to \(C\).
-
-Choose a saturated basis \(1,y,x,z\), of respective filtration weights \(0,1,2,3\), and write \(yx=cz\). All products of weight at least four vanish. A relative Frobenius functional \(\lambda:B\to R\) exists because \(B\) is finite flat Gorenstein. The determinant of its multiplication-pairing matrix is
 \[
-c^2\lambda(z)^4.
+B=R[x,y]/(x^2,y^2-a(t)x),\qquad \operatorname{ord}_t(a)=d_p.\tag{2}
 \]
-It is a unit. Thus \(c\) is a unit, proving that \(E_1E_2\to E_3\) is perfect, including at defects. Take \(z=xy\) and write \(y^2=a(t)x+b(t)xy\). Replacing \(y\) by \(y-bx/2\) yields
-\[
-B=R[x,y]/(x^2,y^2-a(t)x),\qquad \operatorname{ord}_t(a)=d_p:=\operatorname{mult}_pD.
-\tag{2}
-\]
-The four displayed basis elements prove this is an algebra isomorphism, not merely a list of relations. They also prove (1): the zero divisor of \(L^2\to E_2\) is exactly \(D\), while \(L E_2\to E_3\) is perfect.
 
-If \(d_p>0\), the images of \(t,x,y\) are independent modulo the square of the maximal ideal. Their lifts are regular ambient parameters; the ambient completed ideal is exactly
-\[
-I_Z=(x^2,y^2-a(t)x)\subset k[[t,x,y]].
-\tag{3}
-\]
-Indeed the surjection from this power-series quotient sends its free \(R\)-basis to a basis of \(B\). If \(d_p=0\), eliminate \(x\) instead: the ambient ideal is \((m,l^4)\). Applying the two-parameter defect model at a primitive point would be incorrect.
-
-Let \(M=\ker(E\twoheadrightarrow L)=\mathcal O(-7-e)\). The actual first symbols of \(F,G\) are \(h_F,h_G\in H^0(M(16))\). Their common divisor is **exactly** \(D\). At a defect, express the actual generators \(F,G\) in the minimal generators of (3). The coefficient matrix is invertible. Their first symbols are the coefficients of \(y^2-ax\), restricted to \(C\), times \(-a\bar x\); these coefficients generate the unit ideal. The common vanishing order is therefore \(d_p\). At a primitive point the same argument with \((m,l^4)\) gives no common zero.
+At a defect the ambient ideal is exactly
+\(I_Z=(x^2,y^2-a(t)x)\) in \(k[[t,x,y]]\), as in (3); at a primitive
+point it is \((m,l^4)\). The same lemma identifies the common divisor
+of the first symbols of the actual generators as precisely \(D\).
+Here \(M=\ker(E\twoheadrightarrow L)=\mathcal O(-7-e)\), so those
+symbols are sections of \(M(16)\).
 
 Removing \(D\) gives a basepoint-free pencil in
 \[
@@ -274,50 +265,27 @@ The exact finite rank/kernel assertions and contact identities are supported by 
 
 ## 6. What a neighborhood-only proof still needs
 
-The module lemma, determinant construction, transformation laws and generic two-blowup criterion in this section have wider scope: let a smooth curve \(C\) lie in a smooth threefold over any algebraically closed field, and let \(T\) be a pure quasiprimitive triple with a surjective conormal quotient \(E\twoheadrightarrow L\) and saturated second layer \(E_2=L^2(D)\). They work in every characteristic; no Gorenstein hypothesis on the triple is needed. For a general hypersurface line bundle \(A\), replace the twists \((16)\) by tensoring with \(A|_C\), and \((32)\) by \((A|_C)^2\). The numerical target degrees and the assertion about actual quartic-source nonvanishing specialize to the fixed characteristic-zero embedding.
+The [contact module lemma R-0098](../../results/quasiprimitive_triple_contact_module.md)
+applies to the embedded triple with its actual saturated data.
+It gives the canonical sequence
 
-There is an intrinsic target for (8), relative to the **embedded triple**, not the abstract curve. Let \(T\) be an allowed triple with ideal \(J\), and define
 \[
-\mathcal M_T=(J/I_CJ)/\operatorname{tors}_C.
+0\to LE_2\to\mathcal M_T\to M(-D)\to0,\quad
+\det\mathcal M_T=\det(E)L^2.\tag{13}
 \]
-For its saturated data \(L,E_2=L^2(D)\), and \(M=\ker(E\to L)\), there is an exact sequence
-\[
-0\to L E_2\to\mathcal M_T\to M(-D)\to0,
-\quad \det\mathcal M_T=\det(E)L^2.
-\tag{13}
-\]
-At a defect, lift a generator of the first saturated layer to \(x\), and a generator of the second to \(y\). Since the embedding generates the triple algebra and the first generator has square zero in the defect fiber, the second ambient normal parameter must supply \(y\). Saturated weights give \(x^2=ay\), \(xy=y^2=0\); the rank-three basis \(1,x,y\) proves that the exact ambient completed ideal is \(J=(x^2-ay,xy,y^2)\). Independence of the two normal parameters in the defect fiber ensures their ambient validity, as in the rank-four argument. Its Hilbert--Burch relations are
-\(y(x^2-ay)-x(xy)+ay^2=0\), \(y(xy)-xy^2=0\). Modulo \(I_CJ\), the only relation is \(a[y^2]=0\); removing torsion leaves the free generators \([x^2-ay],[xy]\). Their first-symbol image is \(M(-D)\), and the kernel has transition \(L E_2\). This identification is canonical: multiply lifts of a first-layer and a second-layer section. Changing either lift by \(J\) adds an element of \(I_CJ\); changing the first-layer lift by a second-layer lift adds a product represented by \(y^2\), which is torsion and disappears in \(\mathcal M_T\). At primitive points use \(J=(m,l^3)\). These computations prove (13) and explain why its determinant loses the defect divisor even though its extension class retains embedded information.
 
-An actual two-dimensional source \(W\subset H^0(\mathcal I_T(4))\) induces
+For the actual quartic equation space \(W\), its determinant is
+
 \[
 \rho_T:W\otimes\mathcal O_C\to\mathcal M_T(16),\quad
-\det\rho_T\in H^0(\det(W)^*\otimes\det(E)L^2(32)).
-\tag{14}
+\det\rho_T\in H^0(\det(W)^*\otimes\det(E)L^2(32)).\tag{14}
 \]
-The line has degree four for \(e=0\), six for \(e=1\). Generically the matrix is exactly \((h_i,\tau_i)\). With a nonzero first symbol and contact at least three, nonvanishing is equivalent to generic intersection length three. Adapted target changes scale its local expression by a unit; changing the triple's fourth lift adds a multiple of \(h_i\) to \(\tau_i\) and leaves the determinant unchanged. Thus this is a geometric section, not a coordinate-dependent numerical test.
 
-For clarity, the exact adapted-basis law at the generic point is
-\[
-n'=an+bl^3,\qquad (l')^3=d^3l^3\pmod{I_CJ},\qquad
-h_i'=h_i/a,\quad \tau_i'=(\tau_i-bh_i/a)/d^3,\quad
-\Delta'=\Delta/(ad^3).
-\tag{16}
-\]
-Here \(a,d\in k(C)^\times\); the factor is the transition of the determinant line, not an assertion that a chosen polynomial is invariant. A source-basis change multiplies \(\Delta\) by its determinant. Replacing \(n\) by \(n-rl^3\) keeps the triple ideal fixed and adds \(rh_i\) to \(\tau_i\), leaving the wedge unchanged. Changing \(f_2\) itself changes the embedded triple and the quartic containment conditions.
-
-There is also a geometric interpretation in the generic normal slice \(k(C)[[m,l]]\). Choose a pencil basis with both first coefficients nonzero. Blow up the origin using \(m=lm_1\), then its common infinitely near point using \(m_1=lm_2\). At \(u=m_2-f_2\), the twice-transformed equations are
-\[
-H_i/l^2=h_i u+\tau_i l+\text{terms in }(u,l)^2.
-\]
-Thus \(\Delta\) is the wedge of their tangent covectors. Its nonvanishing means transverse intersection at the second infinitely near point; the successive contributions are \(1,1,1\), giving length three. Algebraically, solve one equation for \(n=m-f_2l^2\); the other has leading coefficient \(\Delta/h_0\) at \(l^3\). For finite colength and the stated nonzero first symbol,
-\[
-\Delta\ne0\iff\operatorname{length}=3,\qquad
-\Delta=0\iff\operatorname{length}\ge4.
-\]
-Vanishing does not specify length exactly four or a global fourth extension. The formal local pair \((n,n+l^4)\) has zero determinant and length four, showing directly that formal contact compatibility is possible. It is not a pair of actual global quartics on the fixed embedding. The blowup charts are valid off the triple's defect divisor; poles of \(f_2\) can prevent their extension over a defect, whereas the module map (14) remains defined there. No exceptional vertical locus in these blowups is being identified with a residual component downstairs.
-
-With weights \(\operatorname{wt}(n)=3,\operatorname{wt}(l)=1\), the displayed leading forms are \(h_i n+\tau_i l^3\). A nonzero determinant makes them generate \((n,l^3)\). If they align, their cancellation must be continued: after solving one equation exactly, the **full** initial ideal is \((n_0,l^r)\), where \(r\) is the actual generic length. The separate leading forms do not determine it. A scalar ideal valuation can give the same minimum on \((n,l^3)\) and \((n,l^4)\); the determinant records independence in a residue graded piece and therefore retains coefficient data beyond the minimum value. The contact module, transformation laws and two-blowup interpretation themselves involve no division by two and apply over any coefficient field; characteristic enters through the allowed embedded triples and actual global source.
+The target line has degree four for \(e=0\), six for \(e=1\).
+The generic nonvanishing criterion, adapted-frame laws and second
+infinitely-near contact interpretation are proved in R-0098. The
+lemma distinguishes generic length three from length at least four;
+it gives no unrestricted global nonvanishing.
 
 **Intrinsic resolution for the allowed quartic types.** The [fourth-extension proof](intrinsic_fourth_extension.md) now supplies the embedded-transition argument. A determinant-zero pencil generating the quotient line forces this contact extension to split. Its class never vanishes in the defective type, and in the primitive type it vanishes only for 3C on Q, whose unique equal-defect fourth extension is 4C on Q. Every containing quartic then has the factor q. Thus a proper quartic pair is excluded without enumerating its source matrices or using the surface bound. The target-module construction alone still proves no general nonvanishing theorem. Positive determinant degree is insufficient: in abstract models \(\mathcal M_T(16)=\mathcal O(2)^2\) or \(\mathcal O(3)^2\), two independent global sections can both lie in one summand and have zero wedge. They can even have the required exact-sequence shapes
 \[
