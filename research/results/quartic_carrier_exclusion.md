@@ -84,6 +84,15 @@ explain why the characteristic-zero proof cannot be transported unchanged.
 
 ## Earlier partial mechanisms
 
+The [quartic-pair exclusion R-0022](quartic_44_filtered_exclusion.md) is a
+corollary of the factor-degree consequence above. Its distinct surface,
+filtered-contact and intrinsic fourth-extension arguments retain useful
+mathematical inputs beyond the corollary, so keep their proof routes.
+The [normal-order reduction R-0059](quartic_pair_normal_order_reduction.md)
+also applies in positive characteristic and gives an exact local-length
+criterion for actual quartic pairs; the characteristic-zero exclusion
+does not replace that reduction.
+
 The quartic-mate exclusion subsumes the earlier partial cases in
 [normal carriers](normal_carriers.md), [order-one structures](order_one.md),
 [primitive e2 incidence](quartic_e2.md) and MF6. Those records retain distinct normal, conductor, primitive, local-cohomology and ancestor calculations. A no-mate theorem does not prove a separate
