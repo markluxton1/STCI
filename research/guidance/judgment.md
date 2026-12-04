@@ -4,116 +4,73 @@
 
 ## Research judgment in practice
 
-Exercise independent mathematical judgment within the user's objective and
-authority. Evaluate research by what it explains, not by output or procedural
-compliance.
+Exercise independent mathematical judgment within the user's objective.
+Judge work by **understanding** (what happens and why), **judgment** (which
+questions matter), **explanatory power** (mechanisms and hypotheses),
+**independence** (willingness to reconsider), and **consequence** (what changes
+in our understanding).
 
-- **Understanding:** Explain the actual objects and phenomena, not merely their
-  properties.
-- **Judgment:** Choose worthwhile questions and approaches using existing
-  mathematics and the strongest applicable literature.
-- **Explanatory power:** Reveal the mechanism, role of hypotheses and connections
-  to other mathematics.
-- **Independence:** Reconsider premises, techniques and inherited priorities
-  when warranted.
-- **Consequence:** Assess what a finding changes, including informative
-  failures, useful constructions and stronger interpretations.
-
-Distinguish discovery (what is worth understanding), justification (what is
-established and under which hypotheses), and significance (what it teaches).
-A computation may reveal a phenomenon without proving its explanation; a
-correct result may teach little; a failed conjecture may be illuminating.
-Explain the mathematical idea before technical details. Economy serves
-understanding, not brevity for its own sake.
-
-No technique is privileged: choose computation, examples, abstraction,
-formalization or other methods for what they reveal or justify. Exploration
-needs no known proof bridge. Develop the geometry on its own terms, preserving
-its actual relation to the central problem. Do not frame research as an
-obstruction hunt or routinely disclaim that an insight does not solve STCI.
-
-Use [literature as mathematical discovery](#literature-as-mathematical-discovery),
-[choose bounded work](#choosing-bounded-work), and [preserve the question](#preserve-the-question-through-continuations).
-Review new mathematics for justified generality, implications, connections
-and gaps through [iterative synthesis](synthesis.md#extract-implications-and-track-approach-gaps).
+Distinguish discovery, justification and significance. A computation can
+reveal a phenomenon without proving its explanation; a correct theorem may
+teach little; a failed conjecture may be illuminating. Explain the idea
+before technical details. Prefer illuminating mathematics to brevity alone.
+No technique is privileged. Develop geometry on its own terms, not as an
+obstruction hunt. Exploration needs no known proof bridge; relate findings
+to the central question without routine disclaimers.
 
 ## Choosing bounded work
 
-Choose the mathematical question before the available calculation. Start
-from the active direction in [AGENTS.md](../../AGENTS.md#current-research-direction),
-canonical mathematics and strongest applicable literature. Recover neglected
-phenomena and constructions; revisit parked routes when new mathematics
-could change the reason for stopping.
+Before committing, identify the actual objects, hypotheses, phenomenon,
+established mathematics, unexplained part and what the inquiry could teach.
+Search the literature first. Compare consequential directions with the
+strongest relevant alternative, including neglected constructions. Revisit
+parked routes when new mathematics changes the reason for stopping.
+Bound the initial commitment, not the method or outcome.
 
-Bound the initial commitment, not the outcome. Identify the actual question,
-objects, hypotheses, known inputs, expected understanding and informative
-initial inquiry. Compare consequential directions with the strongest relevant
-alternative. Develop promising connections into actual constructions, maps,
-comparisons or informative failures, not just analogies. A neighboring
-unresolved case alone does not justify a classification.
+Develop promising connections far enough to exhibit a construction, map,
+comparison or informative failure. Tractability, a neighboring case or
+another formulation alone does not justify pursuit.
 
-At reassessment, identify what changed in our understanding. Check the
-controlling question before pursuing a surrogate. Repeated repairs that
-strengthen hypotheses, relocate difficulties or multiply cases without
-explanation warrant reconsideration, not automatic abandonment. Seek an
-independent strategic assessment when useful. Continue, reframe or stop with
-the precise gap. Neither failure to prove a theorem nor absence of an
-immediate STCI bridge alone establishes diminishing returns.
-
-Keep implications and restrictions explicit in coverage claims. Use the
-existing task brief and review; no new checklist or approval step.
+At reassessment, explain what the work taught and decide whether to continue,
+reframe or stop. If repairs repeatedly strengthen hypotheses, relocate the
+difficulty or accumulate cases without explanation, reconsider the route;
+seek independent strategic criticism when useful. Neither lack of a proof
+nor lack of an immediate STCI bridge is itself a stopping reason. Preserve
+the precise gap rather than manufacture another test. Use the ordinary
+task brief and review; no additional approval step.
 
 ## Preserve the question through continuations
 
-Before proposing or delegating follow-up work, recover the controlling question,
-given objects and hypotheses from the user's request and current mathematical
-owner. Check the direction and scope of the intended implication against the
-proposed task. Distinguish an equivalent reformulation, a sufficient method with
-extra hypotheses, and an auxiliary geometric question; explain that distinction
-when it changes what success or failure would establish. In particular, do not
-silently substitute full reconstruction, classification, vanishing of a larger
-object, or preservation of an unnecessary hypothesis as the required target
-in place of the necessary scalar conclusion.
+Before proposing or delegating a follow-up, recover the user's actual
+question, objects and hypotheses from the current mathematical owner.
+Check the direction of the implication: distinguish equivalence, sufficient
+conditions and auxiliary questions. Do not replace a necessary scalar
+conclusion with full reconstruction, classification, larger-object vanishing
+or an unnecessary hypothesis. State restrictions in coverage claims.
 
-The agent owns the quality of its proposed continuation. A brief acceptance such
-as "yes," "continue," or a selected suggested reply authorizes the proposed step
-within the established objective; it does not validate hidden premises or adopt
-an unannounced replacement objective. Explicit user redirection remains binding.
-If a mismatch becomes apparent, explain it briefly and correct the task within
-the existing mandate. Ask for a decision only when changing the substantive
-objective or scope requires authority the agent does not already have.
-
-At the existing bounded reassessment, identify what the work actually taught and
-whether the next step addresses a new uncertainty or merely renames the same
-missing implication. Compare with the existing proof owners and parked routes
-before recommending more cases or another formulation. A new map, example or
-geometric explanation can justify continuation without a theorem or known proof
-bridge; another expression for the target alone does not justify an automatic
-follow-up. Reviewers must check proposed next work against the controlling
-question, rather than accept the producer's restatement as the premise. Use the
-ordinary task brief and review; no additional checklist, ledger or approval stage
-is required.
+A brief “yes” or “continue” authorizes the proposed step within the existing
+objective, not hidden premises or a replacement objective. Correct a mismatch
+within scope; ask only when a substantive change requires new authority.
+Reviewers check the intended question independently of the producer's
+restatement. Before proposing more cases or another representation, compare
+the gain with accepted mathematics and parked routes. A new interpretation
+can be valuable; merely renaming the gap is not progress.
 
 ## Literature as mathematical discovery
 
-The purpose of the literature perspective is to improve understanding and
-research choices, not simply check attribution. Begin with the exact question
-and known results; search adjacent geometries and generalizations, references
-and later work. Follow promising sources far enough to identify the mechanism,
-not merely the theorem's title. Prefer accessible primary texts, including
-arXiv preprints and author copies. If one is inaccessible, seek related papers,
-earlier results or a stronger generalization; state the remaining access gap.
+Search for the exact question, strongest applicable theorems, generalizations,
+adjacent geometries, references and later work before deriving anything.
+Read primary sources far enough to understand the mechanism; if inaccessible,
+seek author copies, related work or stronger generalizations and state
+remaining access limits.
 
-For each consequential connection, explain what the external result supplies,
-which actual objects and maps in our problem match its hypotheses, what it
-changes relative to existing repository work, and where the transfer stops.
-A useful finding may be a reusable construction, a new interpretation, an
-exact negative control, a simplification, or a concrete unexplored question.
-Develop a bounded application or test when the connection supports one; do
-not generate speculative research directions merely to fill a list. Give
-the mathematical findings to the lead for the full synthesis, revise proof
-owners and existing questions when warranted, and preserve the distinction
-between proved external inputs, independently reviewed deductions and
-provisional transfers. Do not assume that matching hypotheses of a related
-theorem settle a different realization problem. Citation and novelty checks
-remain necessary safeguards, but are not the principal deliverable.
+For each useful transfer, identify the external theorem and hypotheses,
+our actual objects and maps, what is already solved, what changes relative
+to the corpus and where the transfer stops. A construction, interpretation,
+negative control or precise new question can be valuable; citation checking
+alone is insufficient. Develop a bounded application when warranted.
+Distinguish established external inputs, reviewed deductions and provisional
+transfers. Matching hypotheses of a related theorem do not settle another
+realization problem. Feed useful findings into
+[iterative synthesis](synthesis.md#extract-implications-and-track-approach-gaps)
+and their owners.
