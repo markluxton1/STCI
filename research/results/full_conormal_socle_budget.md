@@ -13,6 +13,15 @@ dependencies: []
 evidence:
   - "research/arguments/normal-geometry/socle_and_loewy_bounds.md"
 independent_audits: []
+
+proofs:
+  - name: actual socle and conormal Euler characteristic
+    at: "research/arguments/normal-geometry/socle_and_loewy_bounds.md#general-socle-identity-and-proof"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/normal-geometry/socle_and_loewy_bounds.md#full-conormal-socle-budget-independent-audit-and-general-consequences"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -28,4 +37,4 @@ Let C have degree e and genus g, and let Y=V(F_a,G_b) be an actual complete inte
 
 The actual socle is omega_C tensor O_C(4-a-b). In particular lambda*d>=L. Equality gives globally Gorenstein graded self-duality; identifying a constant algebra requires the additional balanced rational hypothesis.
 
-The [original proof](../arguments/normal-geometry/socle_and_loewy_bounds.md#source-2026-10-13-evening-entirely-thick-rees-progressmd), [independent audit](../arguments/normal-geometry/socle_and_loewy_bounds.md#source-2026-10-13-generalization-socle-independent-auditmd) delimit the claim. No general STCI exclusion follows.
+The [full socle identity and proof](../arguments/normal-geometry/socle_and_loewy_bounds.md#general-socle-identity-and-proof) uses purity, duality, Riemann–Roch and the generic Frobenius inequality. The [equality and torsion consequences](../arguments/normal-geometry/socle_and_loewy_bounds.md#full-conormal-socle-budget-independent-audit-and-general-consequences) include global self-duality and filtered annihilator identities. No general STCI exclusion follows.
