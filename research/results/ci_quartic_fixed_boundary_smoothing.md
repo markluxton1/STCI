@@ -15,6 +15,16 @@ evidence:
   - "research/computations/verify_ci_fixed_boundary_node_smoothing_2026_10_25.py"
   - "research/computations/ci_fixed_boundary_node_smoothing_2026_10_25.json"
 independent_audits: []
+
+proofs:
+  - name: restriction interpolation and formal node smoothing
+    at: "research/arguments/residuals/fixed_boundary_smoothing.md#independent-node-smoothing-with-the-marked-boundary-fixed"
+    using: 
+      - STCI-R-0023
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/residuals/fixed_boundary_smoothing.md#6-formal-interpretation-kept-separate-from-the-tangent-calculation"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -37,7 +47,7 @@ Quadratic multiples of the common quadric fill all boundary directions vanishing
 R-0023 supplies the residual geometry and five nodes.
 
 ## Evidence and verification
-The geometric tangent-surjectivity proof was independently reconstructed. The exact Python verifier and saved JSON provide a separate check of the ranks and explicit homogeneous tangent witnesses; they are not needed for the surjectivity argument. The certified residual geometry and local node functionals are retained from the original proof.
+The [geometric proof](../arguments/residuals/fixed_boundary_smoothing.md) gives the tangent ranks by interpolation. The Python verifier and saved JSON retain explicit homogeneous tangent witnesses and the exact rank calculation; they are not premises of the surjectivity argument.
 
 ## Consequences
 Residual nodes can be smoothed independently with the attachment divisor exactly fixed, locally.
