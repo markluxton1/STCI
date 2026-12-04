@@ -13,12 +13,20 @@ evidence:
   - "research/results/ci_fixed_sextic_jet_rigidity.md"
   - "research/results/ci_fixed_sextic_jet_rigidity.support/verify.py"
 independent_audits: []
+
+proofs:
+  - name: three boundary valuations and even-degree rigidity
+    at: "#proof"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "#characteristic-boundary-of-the-argument"
 legacy_ids: []
 supersedes: []
 superseded_by: []
 limitations:
   - "Only one selected sextic; no arbitrary-carrier or unrestricted STCI theorem"
-  - "Saved certificates were source-inspected; independent normal-division replay passed in GitHub Actions run 40434021004 (2026-10-26). Macaulay2 was not rerun in that workflow."
   - "Primary theorem and metadata are characteristic zero; numbered Corollaries 1 and 2 state the separate positive-characteristic assertions"
 ---
 <a id="fixed-sextic-jet-rigidity"></a>
