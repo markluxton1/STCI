@@ -206,12 +206,71 @@ inequalities in the small-symbol sector without classifying
 its tangent cone. The last inequality, and the cases \(s\ge3\),
 are not consequences of this estimate alone.
 
+## Primitive fixed points have a larger negative-index cost
+
+The remaining inequality has a direct proof when the actual top
+defect is zero. For an actual local curvilinear CI \(W=(F,h)\)
+with \(D_{m-1}=0\), the established
+[pointwise Frobenius identity](../normal-geometry/curvilinear_genus_and_defects.md#5-complete-intersection-duality-fixes-a-top-divisor)
+gives zero total ordinary-layer torsion. The normal layers are
+then all free of rank one up to order \(m-1\); a lift of a
+first-quotient generator generates the nilradical. The local
+scheme is primitive: in smooth ambient coordinates \(t,u,z\),
+its ideal is \((u,z^m)\). For example, the free filtration implies
+that the completed local algebra is \(k[[t,z]]/(z^m)\); a
+generator of the ambient ideal with nonzero linear part gives
+the smooth coordinate \(u\). Over the complex numbers the
+coordinates can be chosen analytic: take the smooth generator
+in the actual local ideal and use the analytic implicit
+function theorem, with faithful flatness of completion for
+the asserted ideal equality.
+
+Write \(F=A u+Bz^m\), \(h=C_0 u+D_0z^m\). The coefficient
+matrix is invertible at the point because both pairs generate
+the same height-two CI ideal. At a singular point of \(F\),
+\(A(P)=0\), hence \(B(P)\ne0\). Along the reduced curve,
+\(A(t,0,0)\) vanishes to order \(s\).
+
+Perturb just the carrier equation to
+\[
+ F_\epsilon=(A+\epsilon)u+Bz^m .
+\]
+For small general complex \(\epsilon\), the order-\(s\) root
+splits into \(s\) simple roots of \(A(t,0,0)+\epsilon\) near
+\(P\). At each root \(B\) is a unit, and using
+\((A+\epsilon)/B\) as the longitudinal coordinate gives an
+\(A_{m-1}\) point. A subsequent small smoothing of
+\(F_\epsilon\) inside a Milnor neighborhood of \(F\)
+contains the disjoint local Milnor fibers of these points.
+As in the [global negative-index proof](milnor_negative_index_budget.md#global-bound),
+their mutually orthogonal negative definite subspaces embed
+in the original Milnor intersection space (choose a regular
+nearby fiber of the deformation in the Milnor ball).
+Consequently
+\[
+ \mu_-(F)\ge (m-1)s \qquad (D_{m-1}=0). \tag{D5}
+\]
+This perturbation is local, and does not claim to realize a
+global pencil of the prescribed projective degrees.
+
+In the fixed degree-nine gcd row with \(\mu_-\le13\), a
+primitive point must have \(s\le1\). A singular point of
+first-symbol order one has Hessian rank at least two
+(the nonzero paired longitudinal/normal term), hence is Du Val
+by the splitting lemma and isolatedness. Thus every non-Du-Val
+fixed point has \(T\ge1\). Combined with D4, the non-Du-Val
+small-symbol row is \(s=2,T=1\) or \(2\); multiplicity two
+forces \(T=1\) because D4 gives \(\delta\ge3/2\).
+Only the \(\mu_-\ge8\) requirement at \(T=1,s=2\) remains
+in that small-symbol sector. This narrows the required local
+classification without asserting its completion.
+
 ## Review boundary
 
 The different identity and mixed transformation provide a
-short route to several existing calculations. D4 is a
-candidate bound to check independently against the standard
-minimal-resolution and hyperplane intersection inputs.
+short route to several existing calculations. D4 and D5 are
+candidate bounds to check independently against the standard
+minimal-resolution, hyperplane intersection and local deformation inputs.
 These arguments do not yet prove the full local target
 or close the degree-nine gcd exclusion. Preserve the detailed
 local arguments while testing whether further general estimates
