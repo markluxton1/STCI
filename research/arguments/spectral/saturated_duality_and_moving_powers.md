@@ -73,59 +73,20 @@ replaced by this audit.
 
 ### 2. Saturation and perfect complementary pairings
 
-Because `Y` is a pure one-dimensional lci scheme with unique reduced
-support `C`, a generically zero subsheaf of `A` is zero. The generic
-socle degree in (1) is `d`, so `J^(d+1)=0` globally.
+Apply [R-0092](../../results/saturated_complementary_pairings.md).
+With P_i the saturated powers, B_i=P_i/P_(i+1), and S=Ann_A(J),
+the lemma gives J^(d+1)=0, P_0=A, P_1=J, P_(d+1)=0,
+P_i P_j contained in P_(i+j), and J P_i contained in P_(i+1).
+The B_i are vector bundles. The generic and global annihilator identities
+and multiplication pairing are
 
-Let `P_i` be the saturation of `J^i` in `A`, meaning the inverse image of
-the maximal finite-support subsheaf of `A/J^i`. Locally it is the
-inverse image of `(J_eta)^i` in `A_eta`. We have
-
-    P_0=A,        P_1=J,        P_(d+1)=0,
-    P_i P_j subset P_(i+j),     J P_i subset P_(i+1).
-
-The product inclusions hold generically, then globally by saturation.
-Every `A/P_i` is CM of dimension one or zero, and
-
-    B_i=P_i/P_(i+1)
-
-is a vector bundle on `C`: it embeds in the pure sheaf `A/P_(i+1)` and
-is annihilated by `J`.
-
-Let `S=Ann_A(J)`. The accepted socle theorem makes `S` a line bundle
-on `C`. For the generic Artin Gorenstein algebra, the Gorenstein graded
-algebra in (1) has symmetric Hilbert function and gives
-
-    Ann_(A_eta)((J_eta)^i)=(J_eta)^(d+1-i).              (4)
-
-One can check the equality without assuming a homogeneous splitting of
-`A_eta`: the right side annihilates `(J_eta)^i`, and its length is the
-length of `A_eta/(J_eta)^i` by Hilbert-function symmetry. Frobenius
-duality gives exactly that length for the annihilator, so inclusion is
-equality.
-
-Each `Ann_A(P_i)` is saturated. Indeed, if a section is generically in
-this annihilator, its products with `P_i` vanish generically in the pure
-sheaf `A`, and therefore vanish. Consequently equality of generic
-fibers in (4) yields
-
-    Ann_A(P_i)=P_(d+1-i).                               (5)
-
-Apply `Hom_A(-,A)` to
-
-    0 -> B_i -> A/P_(i+1) -> A/P_i -> 0.
-
-The first sheaf Ext of the CM quotient `A/P_i` into the Gorenstein
-curve `A` vanishes. Thus the dual sequence is exact, and (5) gives
-
+    Ann_(A_eta)((J_eta)^i)=(J_eta)^(d+1-i),              (4)
+    Ann_A(P_i)=P_(d+1-i),                               (5)
     B_(d-i)=Hom_A(B_i,A)=Hom_C(B_i,S).                  (6)
 
-The map is induced by multiplication. In particular all complementary
-pairings `B_i tensor B_(d-i) -> S` are perfect on all of `C`.
-
-This is a statement about the saturated filtration. It permits torsion
-in the original ordinary layers, and requires no global retraction
-`Y->C` or splitting of the formal neighborhood.
+These perfect saturated pairings permit torsion in the ordinary layers.
+No saturation of the first relation or global retraction is used in this
+step.
 
 ### 3. The actual saturated first relation determines all early layers
 
