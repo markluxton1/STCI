@@ -19,6 +19,14 @@ evidence:
   - "research/arguments/carriers/genus_two_endpoint_local_corrections.md"
 independent_audits:
   - "research/arguments/carriers/quartic_carrier_proof.md#9-verification-and-logical-boundaries"
+proofs:
+  - name: exhaustive normal and nonnormal carrier proof
+    at: "research/arguments/carriers/quartic_carrier_proof.md#why-a-degree-four-carrier-cannot-have-a-mate"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/carriers/quartic_carrier_proof.md#9-verification-and-logical-boundaries"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -52,11 +60,6 @@ included. The normal case retains exact necessary graph enumerations,
 whole correction-column denominators, actual ideal vanishing and the
 independent low-degree inputs; it is not a consequence of a narrower
 quartic-pair theorem.
-
-The current proof links every specialized full argument and necessary exact
-computation, and records the scope of reused independent review. The
-original accepted assembly dates from October11; consolidation changes its
-proof organization, not its quantifiers or mathematical conclusions.
 
 ## Consequences and boundaries
 
