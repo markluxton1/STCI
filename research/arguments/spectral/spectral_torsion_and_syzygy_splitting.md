@@ -228,18 +228,20 @@ produces an effective resultant divisor with an exact degree determined
 by saturated-filtration generation defects. It then charges a moving
 nonreduced root to those defects, and ultimately to `D`.
 
-Accepted inputs are [STCI-R-0010](../../results/saturated_first_relation_normal_flatness.md),
-its saturated Gorenstein-duality proof in
-[the filtered-duality evidence](spectral_pushforward_powers.md#focused-cyclic-cover-and-spectral-power-developments),
-and [STCI-R-0011](../../results/moving_nonreduced_spectral_root_obstruction.md).
-The characteristic-zero pure-power quotient formula is an accepted input
-of [STCI-R-0009](../../results/moving_purepower_boundary.md).
-The local exact-order normal-flatness lemma is independently reviewed
-supporting evidence in
-[the local theorem](../normal-geometry/normal_flatness_and_filtered_ci.md#2026-10-19-filtered-generic-ci-normal-flatness)
-and [its audit](../normal-geometry/normal_flatness_and_filtered_ci.md#2026-10-19-filtered-local-normal-flatness-independent-audit);
-it is not itself a separate result. Its codimension-two
-Gorenstein Hilbert-function drop input is explicitly identified there.
+The principal defect formula uses
+[perfect saturated Gorenstein pairings](saturated_duality_and_moving_powers.md#2-saturation-and-perfect-complementary-pairings).
+This lemma does not require saturation of the first actual relation.
+[R-0010](../../results/saturated_first_relation_normal_flatness.md) is the
+zero-defect comparison, not an application of its saturated-kernel theorem
+to the present nonsaturated kernel. For support and the small-gap conclusion,
+use the [local exact-order normal-flatness theorem](../normal-geometry/normal_flatness_and_filtered_ci.md#local-normal-flatness-theorem),
+whose codimension-two Gorenstein Hilbert-function input is identified there.
+The optional repeated-root strengthening uses
+[R-0011](../../results/moving_nonreduced_spectral_root_obstruction.md);
+the pure-power quotient calculation comes from
+[R-0009](../../results/moving_purepower_boundary.md).
+The two principal supporting lemmas have their own proof sections but
+are not yet separately cataloged Results.
 
 The elementary torsion upper bound in section 3 below is inherited in
 substance from section 9 of
@@ -631,9 +633,9 @@ The setting is an actual locally complete-intersection thickening `Y` of a smoot
 
 The primitive saturation `R` of the actual first relation `K_r` is a line subbundle, but the actual kernel is allowed to be `K_r=R(-D)` for a nonzero effective divisor `D`. This allowance is essential: it prevents direct application of [STCI-R-0010](../../results/saturated_first_relation_normal_flatness.md) to the entire curve.
 
-The accepted saturated-duality input is the construction and proof in [the filtered-duality note](spectral_pushforward_powers.md#focused-cyclic-cover-and-spectral-power-developments), section 3, as independently checked in [its audit](spectral_pushforward_powers.md#focused-cyclic-cover-and-spectral-power-developments), section 2. That lemma does not require a saturated first relation. It uses actual Gorenstein CM duality, purity, unique support, and generic graded Gorenstein symmetry.
+The [saturated complementary pairing lemma](saturated_duality_and_moving_powers.md#2-saturation-and-perfect-complementary-pairings) uses actual Gorenstein CM duality, purity, unique support and generic graded Gorenstein symmetry. It does not require a saturated first relation.
 
-The local exact-order normal-flatness theorem used for the support statement and small-gap conclusion is [the reviewed local theorem](../normal-geometry/normal_flatness_and_filtered_ci.md#2026-10-19-filtered-generic-ci-normal-flatness), with [its separate independent audit](../normal-geometry/normal_flatness_and_filtered_ci.md#2026-10-19-filtered-local-normal-flatness-independent-audit). Its classical planar Gorenstein Hilbert-function drop input is accepted as stated there; this audit does not re-prove an inherited theorem.
+The [local exact-order normal-flatness theorem](../normal-geometry/normal_flatness_and_filtered_ci.md#local-normal-flatness-theorem) used for the support statement and small-gap conclusion has its own planar Gorenstein Hilbert-function drop input.
 
 The doubled-positive-divisor lemma is accepted evidence for [STCI-R-0011](../../results/moving_nonreduced_spectral_root_obstruction.md). The apolar pure-power calculation is accepted evidence for [STCI-R-0009](../../results/moving_purepower_boundary.md). The general defect package and its new numerical consequences remain proposals.
 
