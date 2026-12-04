@@ -99,6 +99,25 @@ is therefore the rank-one double plane.
 
 The [marked different and socle comparison](marked_different_and_socle.md) expresses the actual defect as \(2T=8s-9\delta\), where \(\delta\) is the classical different of the marked pair. Its transformation formula recovers the mixed nodal crossing calculation without lifting the saturated quotient generator. The candidate minimal-resolution estimate \(\delta\ge1+1/\operatorname{mult}S\) and primitive deformation estimate \(\mu_-\ge8s\) when \(T=0\) reduce the small-symbol non-Du-Val sector to \(s=2,T=1,2\). In multiplicity two only \(T=1\) survives. These refinements still require independent review; they do not establish the entire local target.
 
+## A smaller double-plane target via link topology
+
+The [odd-Cartier double-plane budget](odd_cartier_double_plane_budget.md)
+combines the discriminant norm parity, Seifert-matrix link bound
+and Enokizono's signature inequality. It proves, as a review
+candidate, that every non-Du-Val double-plane point admitting a
+smooth odd-Cartier mark has \(\mu_-\ge8\).
+Within the thirteen-direction budget there can therefore be only
+one non-Du-Val fixed point if a double plane occurs. The ADE
+remainder has \(s=T=j\le2\). The global rows force the double
+plane to have \(s=\ell+1-j\), \(T=4\ell-17-j\); hence it has
+\(s\ge4\). It suffices for the double-plane exclusion to prove
+\(s\le4\) and rule out the remaining \((s,T)=(4,1)\) case.
+In that case the ADE remainder uses at least four directions,
+so the double-plane point has \(\mu_-\le9\).
+This is a reduction of the review target, not acceptance of
+the full degree-nine exclusion. It also gives the discriminant
+branch bound \(r\le3\) and \(p_g\le3\) in the fixed budget.
+
 ## Review record and outstanding obligations
 
 The lead reconstructed the global inequalities and multiplicity
