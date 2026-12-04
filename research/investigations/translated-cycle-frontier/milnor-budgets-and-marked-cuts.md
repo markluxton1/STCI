@@ -514,3 +514,49 @@ This is an exact local Cartier test, not a global pair test;
 it does not treat a singular marked direction or a reducible
 tangent cone. Those are precisely the two mechanisms still
 available in the sextic row.
+
+
+### Reduced reducible tangent cone with smooth point blowup
+
+Suppose \(D=\sum_i D_i\) is reduced, with at least two components
+of degrees \(d_i\), and the point blowup is smooth along \(D\).
+Let \(r=\sum_i d_i\). Assume all the marked branches through
+the old point meet \(D\) at the same smooth direction on \(D_j\).
+Here there is a closed formula for every exceptional coefficient.
+The intersections of distinct \(D_i,D_k\) equal \(d_i d_k\)
+by plane Bézout: at their meeting the blown-up hypersurface
+equation has nonzero derivative in the exceptional parameter,
+so their intersections on it are computed in the two plane
+coordinates. From \(D\cdot D_i=-d_i\) the diagonal is
+\(D_i^2=-d_i(r+1-d_i)\). If \(M\) is the intersection matrix,
+\[
+ -M=(r+1)\operatorname{diag}(d_i)-(d_id_k)_{ik},
+ \qquad
+ (-M)^{-1}=\frac{\operatorname{diag}(1/d_i)+\mathbf 1\mathbf 1^t}{r+1}.
+\]
+Multiplying the two matrices verifies the inverse directly.
+The strict weighted cycle meets only \(D_j\), with total \(m\).
+A Cartier total cycle must therefore have exceptional coefficients
+\[
+        \beta_i=\frac{m}{r+1}\quad(i\ne j),\qquad
+        \beta_j=\frac{m}{r+1}\left(1+\frac1{d_j}\right).
+\]
+In particular \(r+1\mid m\) and \(d_j\mid m/(r+1)\).
+This condition differs from \(r\mid m\) for integral tangent
+cone and is not a claim of sufficiency: restriction of the
+pullback line bundle to the whole reducible exceptional curve
+can still detect gluing.
+
+For a sextic singleton \(m=9\), or an entire translated sextic
+cycle at a shared endpoint, the only such reduced reducible cone
+has \(r=2\), i.e. two distinct lines. Smoothness of the blowup
+at the line intersection means the cubic term is nonzero
+on the rank-two kernel, so the singularity is \(A_2\).
+Consequently a fixed non-Du-Val point in the degree-nine gcd
+row cannot have a reduced reducible tangent cone with smooth
+point blowup and smooth marked direction.
+For a normal quintic of type \((5,8)\), sole support or the
+equal balanced pair, \(m=10\) and the only such non-Du-Val row
+has \(r=4\); the marked component is a line or a conic.
+Nonreduced cones, singular marked directions and singular
+point blowups require a separate analysis.
