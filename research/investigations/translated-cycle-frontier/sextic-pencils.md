@@ -939,3 +939,51 @@ genus-two lane to a conic family with a section, and
 explicitly localizes the noncanonical behavior. It
 does not yet decide which divisors descend through
 the actual conductor.
+
+
+### Two vertices force only index-three points on the normalized mark
+
+In the genus-two conic lane, suppose there are two horizontal
+exceptional sections \(E_1,E_2\). They are disjoint, since a
+general fiber embeds in its conic and their two fixed image
+vertices are distinct. The vertical numerical class
+\(V=L-E_1-E_2\) satisfies \(V^2=6-3-3=0\). On the
+orthogonal complement of the nef isotropic fiber \(P\),
+the intersection form is negative semidefinite with
+radical \(\mathbf R P\). Hence \(V\) is proportional
+to \(P\), and intersection with either section gives
+\[
+                       L\sim E_1+E_2+3P
+\]
+(using rationality to pass from numerical to linear
+equivalence). Intersecting with \(C'\) now gives
+\(C'\cdot(E_1+E_2)=1\).
+
+For the exceptional block containing the horizontal
+curve met by \(C'\), the diagonal entry of the inverse
+positive exceptional matrix is at least \(1/3\),
+with strict inequality if that \((-3)\)-curve is
+attached to any other vertex; this is the Schur
+complement of the rest of the matrix.
+Since the total horizontal coefficient of \(Z_C\)
+is exactly \(1/3\), this block is an isolated
+\((-3)\)-curve and the other horizontal block does
+not meet the mark, even indirectly through its
+vertical exceptional curves. The mark's local
+index at the isolated \((-3)\) point is three
+(the smooth rational exceptional single-curve
+cyclic quotient, or its numerical index since this
+singularity is rational). It uses square gap \(1/3\);
+the remaining marked points are Du Val and use
+total square gap \(4/3\). There can be no \(A_8\)
+block: the rational resolution has Picard rank
+eight and an ample pullback direction orthogonal
+to all exceptional curves. Among the remaining
+marked Du Val points, whose indices divide nine,
+all local indices therefore divide three.
+Consequently in the two-vertex genus-two lane
+the normalized Cartier index of the mark is
+exactly three. The previous divisibility test
+then rules out a clean simple ramification over
+such a member as well. The one-vertex conic
+lane does not follow from this argument.
