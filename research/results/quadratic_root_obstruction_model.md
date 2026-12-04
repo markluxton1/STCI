@@ -14,9 +14,22 @@ dependencies:
   - STCI-R-0005
   - STCI-R-0006
 evidence:
-  - "research/arguments/spectral/quadratic_root_and_blowup_incidence.md#quadratic-root-and-blowup-incidence"
-  - "research/arguments/spectral/quadratic_root_second_obstruction.md#quadratic-root-second-zero-and-dual-compression"
+  - "research/arguments/spectral/quadratic_root_and_blowup_incidence.md#universal-quadratic-root-incidence-and-a-smooth-torsion-compatible-zero"
+  - "research/arguments/spectral/quadratic_root_and_blowup_incidence.md#the-second-ambient-obstruction-is-nonzero-on-the-smooth-torsion-two-seed"
+  - "research/arguments/spectral/quadratic_root_second_obstruction.md#a-chart-free-complete-25-pairing-test-for-the-universal-second-obstruction"
+  - "research/arguments/spectral/quadratic_root_and_blowup_incidence.md#independent-review-of-the-universal-quadratic-incidence-and-smooth-seed"
+  - "research/arguments/spectral/quadratic_root_and_blowup_incidence.md#independent-review-of-the-actual-second-obstruction-at-the-smooth-seed"
+  - "research/arguments/spectral/quadratic_root_second_obstruction.md#independent-audit-of-the-twenty-five-global-second-obstruction-tests"
 independent_audits: []
+
+proofs:
+  - name: joint first incidence second obstruction and dual compression
+    at: "#proof-assembly"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "#mathematical-scope-and-complementary-arguments"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -51,12 +64,21 @@ The second zero locus, its other components, and its intersection with spectral 
 
 The second obstruction is a necessary condition for actual supported complete intersections **only** when the full hypotheses of [STCI-R-0006](actual_ci_smooth_root_bridge.md) hold and the next relation degree s>4. At s=4 the next relation changes the obstruction target. No general STCI conclusion follows.
 
-## Proofs and independent reviews
+## Proof assembly
 
-- [Universal first incidence](../arguments/spectral/quadratic_root_and_blowup_incidence.md#source-2026-10-14-generalization-quadratic-root-universal-incidencemd) and [independent audit](../arguments/spectral/quadratic_root_and_blowup_incidence.md#2026-10-14-generalization-quadratic-root-universal-incidence-independent-audit).
-- [Actual second obstruction](../arguments/spectral/quadratic_root_and_blowup_incidence.md#2026-10-14-generalization-quadratic-root-second-obstruction) and [independent audit](../arguments/spectral/quadratic_root_and_blowup_incidence.md#2026-10-14-generalization-quadratic-root-second-obstruction-independent-audit).
-- [Global second-dual compression](../arguments/spectral/quadratic_root_second_obstruction.md#2026-10-15-generalization-quadratic-root-global-second-dual-compression) and [independent audit](../arguments/spectral/quadratic_root_second_obstruction.md#2026-10-15-generalization-quadratic-root-global-second-dual-compression-independent-audit).
+The first calculation identifies the rank-twelve multiplication map and the augmented rank condition; it also gives the torsion-two seed and a smooth four-dimensional first-compatibility component. The actual chart and its base-motion and equation-unit terms give the second class, with seed pairing 1/8. The kernel bundle W and its dual exact sequence then show that the twenty-five pairings detect that entire second class, including splitting-jump loci. All three ingredients are needed for the combined record. R-0006 enters only when applying the necessary condition to an actual CI satisfying its hypotheses and s>4.
 
+- [First incidence and smooth seed](../arguments/spectral/quadratic_root_and_blowup_incidence.md#universal-quadratic-root-incidence-and-a-smooth-torsion-compatible-zero)
+- [Actual second class](../arguments/spectral/quadratic_root_and_blowup_incidence.md#the-second-ambient-obstruction-is-nonzero-on-the-smooth-torsion-two-seed)
+- [Global dual compression](../arguments/spectral/quadratic_root_second_obstruction.md#a-chart-free-complete-25-pairing-test-for-the-universal-second-obstruction)
+
+## Mathematical scope and complementary arguments
+
+The first-incidence reconstruction computes the seed differential and its rank. The sparse second-class reconstruction retains the chart corrections and nonzero pairing; the pairing-test reconstruction proves the uniform bundle surjection, not emptiness of the second zero locus.
+
+- [First-incidence reconstruction](../arguments/spectral/quadratic_root_and_blowup_incidence.md#independent-review-of-the-universal-quadratic-incidence-and-smooth-seed)
+- [Sparse second-class reconstruction](../arguments/spectral/quadratic_root_and_blowup_incidence.md#independent-review-of-the-actual-second-obstruction-at-the-smooth-seed)
+- [Pairing test reconstruction](../arguments/spectral/quadratic_root_second_obstruction.md#independent-audit-of-the-twenty-five-global-second-obstruction-tests)
 
 ## Current proof navigation
 
