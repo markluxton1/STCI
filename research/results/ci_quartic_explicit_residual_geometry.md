@@ -12,8 +12,7 @@ dependencies:
   - STCI-R-0021
 evidence:
   - "research/arguments/residuals/explicit_quartic_residuals.md"
-independent_audits:
-  - "research/arguments/residuals/explicit_quartic_residuals.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
