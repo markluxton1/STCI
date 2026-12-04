@@ -34,8 +34,8 @@ Required hypotheses:
 
 ## Proof and verification
 
-- [Source proof](../arguments/equations/global_lifting_interfaces.md#source-2026-10-13-generalization-thick-equality-geometrymd)
-- [Constant initial relations and positive degree-defect argument](../arguments/equations/global_lifting_interfaces.md#source-2026-10-13-generalization-thick-relation-obstruction-independent-auditmd)
+- [Quadratic formal-neighborhood proof](../arguments/equations/global_lifting_interfaces.md#quadratic-formal-neighborhood-obstruction-to-zero-defect-thickenings)
+- [Constant initial relations and positive degree-defect argument](../arguments/equations/global_lifting_interfaces.md#constant-initial-relations-and-the-strict-c0-socle-budget)
 
 ## Dependencies and limitations
 
