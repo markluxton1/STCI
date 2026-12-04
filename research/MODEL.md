@@ -555,6 +555,16 @@ their consumers. Replace essential certificates only with reviewed support
 covering the same claim. Cite removed evidence by full Git commit and path.
 Preserve useful counterexamples and genuinely different arguments.
 
+Retain review-derived mathematics for its content: a distinct proof, corrected
+hypothesis, counterexample, coverage argument, or necessary computational
+evidence. Place it with the mathematical owner and describe the mathematics,
+not the reviewing agent. Do not duplicate evidence locations as independent
+verification references or add procedural attestations, review chronology, or
+PASS notices to the mathematical exposition when they add no mathematical
+information. Git history and PR review retain those administrative details.
+Keep required structured proof-review metadata and material qualifications of
+scope and evidence; a review label alone does not establish a proof.
+
 ## Files and fields
 
 ### Compact files and agent retrieval
