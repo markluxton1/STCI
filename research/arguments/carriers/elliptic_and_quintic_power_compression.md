@@ -55,7 +55,7 @@ plane avoids the exceptional finite subset of the marked quartic where
 the generic split ordinary-node description fails, and meets it
 transversely in four points. These contribute four ordinary nodes,
 leaving total delta at most 16 off \(C\).
-By the usual plane-curve branch formula (see [the formula following Theorem 4.1](https://doi.org/10.1007/s40687-024-00457-8)), at a plane point with \(r\) branches delta is at least
+By the usual plane-curve branch formula (see [Example 4.3](https://doi.org/10.1007/s40687-024-00457-8)), at a plane point with \(r\) branches delta is at least
 \(\binom r2\), hence at most 32 ordered distinct-branch slots are
 available off \(C\). For each conductor component restrict to an
 open on which the inverse reduced branches form a finite étale
@@ -78,8 +78,7 @@ states and maximum \(32760\), attained arithmetically with orders
 \(5,7,8,9,13\). This does not say that any fiber attains the ceiling.
 On a fixed fiber use its \(N\), not an enumeration of mate degrees.
 
-
-The arithmetic ceiling is geometric: it bounds the minimum exponent after eventual full descent is established. It does not assert that the bound is attained by a fiber. Full inverse support and full local membership remain separate tests.
+The arithmetic ceiling is geometric: it bounds the minimum exponent after eventual full descent is established. Full inverse support and full local membership remain separate tests.
 
 ## Genus-one quintic: conditional degree-eight compression
 
