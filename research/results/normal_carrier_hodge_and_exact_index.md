@@ -107,7 +107,7 @@ is needed here. Those hypotheses are retained wherever used later.
 
 ### Exact mate degree
 
-Assume the equivalent conditions of Section 1. For every point of `C` on
+Assume the equivalent conditions of the Hodge-equality statement. For every point of `C` on
 `Sing(X)`, let `r_P` be the actual local Cartier index, and put
 
 ```
@@ -132,8 +132,10 @@ t = R/mu,    b_min = v t = eR/a,                   (9)
 n_min = R,   b = k b_min (k positive integer).      (10)
 ```
 
-The prior formula t=R/gcd(R,mu) agrees, but the saturation theorem
-rules out mu not dividing R. Its divisibility condition
+Here t is the order of the integral Weil class Delta=mu C-vH:
+for a positive integer j, j Delta is principal exactly when j mu C is
+linearly equivalent to j v H. By (8) this holds exactly when R divides
+j mu. Since mu divides R, the least such j is R/mu. Its divisibility condition
 
 ```
 a divides e R                                     (11)

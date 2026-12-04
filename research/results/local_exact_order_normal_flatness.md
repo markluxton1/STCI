@@ -74,13 +74,9 @@ algebra has first ideal order `r`, then its Hilbert function begins
 Its characteristic-free proof is preserved in
 [Reflection, higher moments, and sharp codimension-two Loewy bounds,
 section 2](../arguments/normal-geometry/socle_and_loewy_bounds.md#source-2026-10-13-generalization-higher-moment-and-loewy-boundsmd).
-The delicate separate restriction calculations and Jordan-block argument
-were independently checked in
-[the independent socle audit](../arguments/normal-geometry/socle_and_loewy_bounds.md#source-2026-10-13-generalization-socle-independent-auditmd),
-section 6. These inherited proofs are inputs and were not rerun here.
+The [restriction and Jordan-block calculations](../arguments/normal-geometry/socle_and_loewy_bounds.md#source-2026-10-13-generalization-socle-independent-auditmd), section 6, give the accompanying codimension-two argument.
 
-A current primary research statement was directly checked during this
-investigation: J. Jelisiejew, S. K. Masuti, M. E. Rossi,
+A primary reference for this Hilbert-function input is J. Jelisiejew, S. K. Masuti, M. E. Rossi,
 *On the Hilbert function of Artinian local complete intersections of
 codimension three*, arXiv:2202.04021v3 (1 August 2023), printed page 7,
 equation (3.2):
@@ -90,7 +86,7 @@ equation (3.2):
 The statement concerns codimension-two local Artinian Gorenstein/complete
 intersection Hilbert functions. It credits Macaulay, Briancon, and
 Iarrobino, and refers to Bertella's Theorem 2.6 for realizations.
-Verified primary PDF: <https://arxiv.org/pdf/2202.04021>.
+Primary PDF: <https://arxiv.org/pdf/2202.04021>.
 
 The proof passes from this numerical theorem to uniformity of all ordinary normal powers in an actual thickening.
 The proof is independent of the global spectral/apolar bridge in

@@ -28,6 +28,8 @@ is a pure quotient of \(L\) with finite kernel
  \qquad \dim T=0.                                     \tag{HB-C1}
 \]
 
+Here \(d\) denotes the ambient projective twist. Length of the finite kernel denotes its dimension of global sections over the residue field (equivalently degree, with residue-field weights if the field is not algebraically closed).
+
 For the splitting-profile version, assume the pure quotient is a curve whose support avoids \(V(x_0,x_3)\) and whose finite projection to \(\mathbf P^1_{[x_0:x_3]}\) has every component dominating the base. For the two-lattice version take the constant embedded quotient and image of R-0051 and R-0052.
 
 ## Statement

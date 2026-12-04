@@ -57,8 +57,9 @@ If `r=s`, the filtration has one jump and identifies `M` with the
 rank-two degree-`r` relation bundle. Neither statement asserts that the
 filtered algebra `O_Y` or the embedded formal neighborhood splits.
 
-The formulation (1) applies to any smooth support curve. A balanced
-normal bundle is needed only to identify the relation bundles below.
+The formulation (1) applies to any smooth support curve. Identifying
+the relation bundles in the fixed-quartic application requires its
+separate balanced-conormal input.
 
 ## Proof
 

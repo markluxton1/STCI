@@ -24,11 +24,15 @@ K[y]/(y^m). Let B_i be the saturated order flag
 
     B_i = B intersect (y^i) B_K,  B_0=B, B_m=0.
 
-Suppose its successive quotients are invertible R-modules, globally denoted
-E_i=L^i(D_i), with D_0=D_1=0. These are the hypotheses used by the
-repository's quasiprimitive BF filtration; an unsaturated I-adic flag is
-insufficient. Take q in B_1 whose class in E_1 is nonzero over K. Write its
-first-class vanishing order as t_q.
+Assume m >= 2. Write E_i=B_i/B_(i+1) and L=E_1. The saturated
+quotients are free rank-one R-modules. Define d_i to be the length of the
+cokernel of the actual multiplication map L^tensor i -> E_i, which is
+nonzero generically. In geometric notation E_i=L^i(D_i) via that map,
+with d_i=ord(D_i) and d_0=d_1=0. These are the multiplication defects,
+not arbitrary choices of divisors representing abstract isomorphism
+classes of the layers. An unsaturated I-adic flag is insufficient.
+Take q in B_1 whose class in E_1 is nonzero over K. Write t_q for its
+vanishing order in the free rank-one module L.
 
 ## Statement
 
@@ -45,7 +49,10 @@ This is possible because every quotient is free over the DVR. Multiplication
 by q has zero row indexed by b_0 and zero column indexed by b_(m-1).
 The remaining square block, rows 1,...,m-1 and columns 0,...,m-2, is
 triangular with nonzero diagonal. Its i-th diagonal entry is the leading
-map E_i -> E_(i+1), and therefore has valuation
+map E_i -> E_(i+1). Associativity identifies the composite from
+L^tensor (i+1) with multiplication by the first class of q after the
+map L^tensor i -> E_i. Comparing the three rank-one multiplication
+maps therefore gives valuation
 
     t_q + ord(D_(i+1)) - ord(D_i).
 

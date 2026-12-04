@@ -57,7 +57,7 @@ ideal saturated. Its Hilbert series follows *from the resolution*:
 \]
 The numerator has a double zero at \(q=1\), with second
 derivative \(16\); the corresponding Cohen--Macaulay curve has
-degree eight. The ideal contains both distinct smooth quartics
+degree eight. The subscheme defined by the ideal contains both distinct smooth quartics
 \(C_+\) and \(C_-\), whose degrees already total eight.
 The quotient is therefore generically reduced and has no
 additional components. Cohen--Macaulayness implies Serre's
