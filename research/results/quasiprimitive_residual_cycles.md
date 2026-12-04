@@ -18,7 +18,7 @@ independent_audits: []
 proofs:
   - name: saturated flag multiplication determinant and residual cycle
     at: "research/arguments/residuals/quasiprimitive_residual_cycles.md#saturated-flag-determinant-and-residual-cycle-proof"
-    using: []
+    using: [STCI-R-0100]
     review:
       state: accepted
       basis: inherited
@@ -45,7 +45,7 @@ For q with nonzero generic first class, length tors(B/qB)=(m-1)ord(q_1)+ord(D_(m
 
 ## Proof, verification, and acceptance
 
-The [determinant and residual-cycle proof](../arguments/residuals/quasiprimitive_residual_cycles.md#saturated-flag-determinant-and-residual-cycle-proof) chooses a saturated DVR-adapted basis, computes a triangular nonzero minor for multiplication by q and telescopes valuations. Cancellation on Q and finite flatness identify the torsion quotient with the proper residual intersection. The conormal quotient bounds A, with an explicit example showing why equality need not hold. The local determinant and bound generalize beyond quartic carriers; the explicit classes, bidegrees, and historical numerical consequences on the unique quadric do not.
+The [determinant and residual-cycle proof](../arguments/residuals/quasiprimitive_residual_cycles.md#saturated-flag-determinant-and-residual-cycle-proof) applies the [saturated flag multiplication determinant (R-0100)](saturated_flag_multiplication_determinant.md), which computes a triangular nonzero minor for multiplication by q and telescopes valuations. Cancellation on Q and finite flatness identify the torsion quotient with the proper residual intersection. The conormal quotient bounds A, with an explicit example showing why equality need not hold. The local determinant and bound generalize beyond quartic carriers; the explicit classes, bidegrees, and historical numerical consequences on the unique quadric do not.
 
 
 ## Limitations

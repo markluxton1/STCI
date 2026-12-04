@@ -108,6 +108,9 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0097](results/curvilinear_quadruple_local_form.md) | Local form and fixed first-symbol divisor of a quasiprimitive lci quadruple | rank-four Frobenius pairing and exact ambient normal forms: accepted | [scope](results/curvilinear_quadruple_local_form.md#scope) |
 | [STCI-R-0098](results/quasiprimitive_triple_contact_module.md) | Contact module and determinant of an embedded quasiprimitive triple | torsion-free equation module and generic infinitely-near contact: accepted | [scope](results/quasiprimitive_triple_contact_module.md#scope) |
 | [STCI-R-0099](results/embedded_fourth_extension_criterion.md) | Embedded fourth extensions and splitting of the triple contact module | retractions and exact local quadruple ideals: accepted | [scope](results/embedded_fourth_extension_criterion.md#scope) |
+| [STCI-R-0100](results/saturated_flag_multiplication_determinant.md) | Multiplication determinant on a saturated curvilinear flag | adapted DVR basis and telescoping of valuations: accepted | [scope](results/saturated_flag_multiplication_determinant.md#scope) |
+| [STCI-R-0101](results/finite_algebra_unit_phase_criterion.md) | Exact unit-power descent in finite characteristic-zero algebras | canonical etale lifts and the logarithmic defect: accepted | [scope](results/finite_algebra_unit_phase_criterion.md#scope) |
+| [STCI-R-0102](results/cartier_ray_differential_obstruction.md) | Differential obstruction to descent along a prescribed Cartier ray | uniqueness of the pulled-back divisor and tangent-kernel test: accepted | [scope](results/cartier_ray_differential_obstruction.md#scope) |
 
 ## Arguments
 
@@ -161,7 +164,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0002: minimal-degree normalization and Cartier polarization; joint premises [STCI-R-0001]; proof `research/arguments/carriers/fixed_carrier_descent_and_cartier_models.md#cartier-singleton-models-the-complete-proof`; review accepted, inherited at `research/arguments/spectral/quadratic_root_and_blowup_incidence.md#independent-audit-cartier-rational-lifts-on-normalizations-of-arbitrary-degree`.
 - STCI-R-0003: divisorial relation and full conductor descent; joint premises []; proof `research/arguments/carriers/fixed_carrier_descent_and_cartier_models.md#4-an-exact-fixed-carrier-criterion-including-thick-support`; review accepted, inherited at `#current-mathematical-evidence`.
 - STCI-R-0004: recorded references (dependencies) [STCI-R-0002, STCI-R-0003]; no synthesized accepted route.
-- STCI-R-0004: full conductor specialization and torsion cosets; joint premises [STCI-R-0003]; proof `research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#actual-families-and-their-finite-phase-image`; review accepted, inherited at `research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#3-full-conductor-quotients-survive-specialization`.
+- STCI-R-0004: full conductor specialization and torsion cosets; joint premises [STCI-R-0003, STCI-R-0101]; proof `research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#actual-families-and-their-finite-phase-image`; review accepted, inherited at `research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#3-full-conductor-quotients-survive-specialization`.
 - STCI-R-0005: positive-normal algebraization and incompatible degree bounds; joint premises []; proof `research/arguments/spectral/finite_root_families_and_smooth_obstructions.md#positive-normal-algebraization-excludes-every-smooth-movement-two-formal-root`; review accepted, inherited at `research/arguments/spectral/finite_root_families_and_smooth_obstructions.md#characteristic-only-addendum-for-the-smooth-root-theorem`.
 - STCI-R-0006: recorded references (dependencies) [STCI-R-0005]; no synthesized accepted route.
 - STCI-R-0006: actual local standard basis and smooth strict root; joint premises []; proof `research/arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#the-actual-ci-blowup-bridge-does-not-require-separable-root-fields`; review accepted, inherited at `research/arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#independent-audit-of-the-inseparable-root-actual-ci-bridge`.
@@ -187,7 +190,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0017: plane inverse support and boundary derivative; joint premises []; proof `research/arguments/carriers/projection_support_differential_obstructions.md#plane-normalization-actual-support-but-no-descending-power`; review accepted, inherited at `research/arguments/carriers/projection_support_differential_obstructions.md#5a-every-full-singleton-projection-with-the-first-two-coordinates-fixed`.
 - STCI-R-0018: recorded references (dependencies) [STCI-R-0005]; no synthesized accepted route.
 - STCI-R-0018: regular formal surface smoothing and opposing degree bounds; joint premises [STCI-R-0005]; proof `research/arguments/spectral/saturated_duality_and_moving_powers.md#smoothing-a-singular-movement-two-root-on-a-regular-formal-surface`; review accepted, inherited at `research/arguments/spectral/saturated_duality_and_moving_powers.md#regularity-boundary`.
-- STCI-R-0019: saturated flag multiplication determinant and residual cycle; joint premises []; proof `research/arguments/residuals/quasiprimitive_residual_cycles.md#saturated-flag-determinant-and-residual-cycle-proof`; review accepted, inherited at `research/arguments/residuals/quasiprimitive_residual_cycles.md#a-uniform-first-normal-bound`.
+- STCI-R-0019: saturated flag multiplication determinant and residual cycle; joint premises [STCI-R-0100]; proof `research/arguments/residuals/quasiprimitive_residual_cycles.md#saturated-flag-determinant-and-residual-cycle-proof`; review accepted, inherited at `research/arguments/residuals/quasiprimitive_residual_cycles.md#a-uniform-first-normal-bound`.
 - STCI-R-0020: two-chart quadric conormal transition; joint premises []; proof `research/arguments/quartic_specialization_and_symbols.md#conormal-transition-p-009-characteristic-jump-in-the-normal-bundle-of-c_0`; review accepted, reconstructed at `#review`.
 - STCI-R-0021: monic flatness and two-chart scheme decomposition; joint premises []; proof `research/arguments/quartic_specialization_and_symbols.md#1-what-actually-coalesces`; review accepted, reconstructed at `#review`.
 - STCI-R-0022: recorded references (dependencies) [STCI-R-0001, STCI-R-0020]; no synthesized accepted route.
@@ -294,6 +297,9 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0097: rank-four Frobenius pairing and exact ambient normal forms; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/normal-geometry/quartic_pair_obstruction.md#4-direct-blowups-and-the-global-contradiction`.
 - STCI-R-0098: torsion-free equation module and generic infinitely-near contact; joint premises []; proof `#proof`; review accepted, inherited at `#limitations`.
 - STCI-R-0099: retractions and exact local quadruple ideals; joint premises [STCI-R-0098]; proof `#proof`; review accepted, inherited at `research/arguments/normal-geometry/intrinsic_fourth_extension.md#5-the-embedded-neighborhood-proof-and-its-scope`.
+- STCI-R-0100: adapted DVR basis and telescoping of valuations; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/residuals/quasiprimitive_residual_cycles.md#a-uniform-first-normal-bound`.
+- STCI-R-0101: canonical etale lifts and the logarithmic defect; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#4-the-logarithmic-defects-are-bounded-algebraic-equations`.
+- STCI-R-0102: uniqueness of the pulled-back divisor and tangent-kernel test; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/conductor_descent_algebra.md#7-what-is-reusable-and-what-remains-to-compute`.
 
 ## Research relationships (grouped)
 
@@ -440,3 +446,6 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0097: premise of STCI-R-0022 (intrinsic contact-extension classification and quadric restriction); premise of STCI-R-0022 (rank-four local algebra and global exceptional-curve bound).
 - STCI-R-0098: premise of STCI-R-0022 (intrinsic contact-extension classification and quadric restriction); premise of STCI-R-0099 (retractions and exact local quadruple ideals).
 - STCI-R-0099: premise of STCI-R-0022 (intrinsic contact-extension classification and quadric restriction).
+- STCI-R-0100: premise of STCI-R-0019 (saturated flag multiplication determinant and residual cycle).
+- STCI-R-0101: premise of STCI-R-0004 (full conductor specialization and torsion cosets).
+- STCI-R-0102: no declared backlinks.

@@ -279,7 +279,7 @@ an obstruction and an explicit family calculation, not a computation of
 the full plane-model phase image or a general exclusion of that model.
 
 
-For the explicit member (1), the differential test in [full conductor algebra, §6](conductor_descent_algebra.md#6-differential-obstruction-on-a-prescribed-cartier-ray) applies at `(r,y)=(0,1)` with frame U2. There `q=1/(1+ry^3)`, the target differentials satisfy `da0=da1=0`, `dw=-dr+4dy`, and `v=partial_r+(1/4)partial_y` has `dq(v)=-1`. This geometric proof and the polynomial derivative proof detect the same obstruction at different levels and are both retained.
+For the explicit member (1), the differential test in [Cartier-ray differential obstruction (R-0102)](../../results/cartier_ray_differential_obstruction.md#proof) applies at `(r,y)=(0,1)` with frame U2. There `q=1/(1+ry^3)`, the target differentials satisfy `da0=da1=0`, `dw=-dr+4dy`, and `v=partial_r+(1/4)partial_y` has `dq(v)=-1`. This geometric proof and the polynomial derivative proof detect the same obstruction at different levels and are both retained.
 
 ## Smooth quadric: isolated inverse points prohibit every mate
 

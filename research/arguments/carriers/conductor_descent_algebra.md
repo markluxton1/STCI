@@ -239,15 +239,7 @@ extra isolated descent obstructions after full generic membership succeeds.
 
 ## 6. Differential obstruction on a prescribed Cartier ray
 
-Let `nu:S->X` be a finite birational normalization of an integral projective surface over an algebraically closed characteristic-zero field, `L` invertible on X, and `H=nu*L`. Suppose the full reduced inverse support of an integral curve C is a nonzero smooth ample Cartier curve c mapping isomorphically to C. Suppose a section Q of H has divisor m c. Let p be a smooth point of S outside c, h a local frame of L at nu(p), and q=Q/(nu*h). If some v in ker(dnu_p) satisfies dq_p(v)!=0, no positive power of L has a section with zero support exactly C.
-
-Indeed, a hypothetical section of L^b pulls back to a divisor r c. Since `(r-mb)c~0`, intersection with an ample divisor gives r=mb. The ratio to Q^b has divisor zero on normal projective integral S, so is a nonzero scalar. Its local expression is lambda q^b. Every pulled-back function annihilates ker(dnu_p), whereas
-
-    d(lambda q^b)_p(v)=lambda b q(p)^(b-1)dq_p(v)!=0.
-
-This contradiction uses q(p)!=0 and characteristic zero. A different downstairs frame multiplies q by a pulled-back unit, whose derivative kills ker(dnu_p), so the test is frame independent. The target X may be singular: its Zariski tangent space suffices. [Plane projection examples](projection_support_differential_obstructions.md) realize this obstruction even when full inverse support and the upstairs divisor class both pass.
-
-The hypothesis that Q is a section of the pullback of an actual downstairs line bundle is essential for this comparison. The unit-power lemma applies to the full nilpotent structure, while this differential test can already detect a nonzero first defect. In characteristic p, the derivative of a p-th power is zero; the all-power conclusion is unavailable.
+The [Cartier-ray differential obstruction (R-0102)](../../results/cartier_ray_differential_obstruction.md#proof) isolates the geometric argument. On a finite birational normalization with full reduced inverse support a smooth ample Cartier curve c, a section Q of the pullback of an actual downstairs line bundle L with divisor m c determines every candidate pulled-back mate on that ray up to scalar. At a smooth point off c, if its expression in a downstairs frame has nonzero derivative on a vector in the kernel of the normalization differential, no positive power descends with the specified support in characteristic zero. The criterion is frame independent. [Plane projection examples](projection_support_differential_obstructions.md) show the obstruction even when the full inverse support and divisor class pass. It does not apply to a p-th power by the same derivative argument in characteristic p.
 
 ## 7. What is reusable, and what remains to compute
 

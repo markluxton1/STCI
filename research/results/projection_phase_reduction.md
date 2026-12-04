@@ -23,6 +23,7 @@ proofs:
     at: "research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#actual-families-and-their-finite-phase-image"
     using: 
       - STCI-R-0003
+      - STCI-R-0101
     review:
       state: accepted
       basis: inherited
@@ -50,7 +51,7 @@ For the constructible phase image W=z(Z), the torsion points of W are a finite u
 
 ## Hypotheses and proof outline
 
-The original proof uses flattening and monic Noether-normalization equations before rational localization to preserve all generic conductor components on specialization. Finite Artinian matrix calculations retain the full nilpotent conductor defect. A finite root-ordering cover produces a phase tuple in a fixed torus. Laurent's theorem gives the torsion-coset envelope for the constructible phase image, with excluded parameter boundaries still excluded. The [full-conductor specialization argument](../arguments/carriers/projection_torsion_and_rational_phase_bounds.md#3-full-conductor-quotients-survive-specialization) retains all generic components and nilpotent equations.
+The original proof uses flattening and monic Noether-normalization equations before rational localization to preserve all generic conductor components on specialization. Finite Artinian matrix calculations retain the full nilpotent conductor defect using the [unit-power criterion (R-0101)](finite_algebra_unit_phase_criterion.md). A finite root-ordering cover produces a phase tuple in a fixed torus. Laurent's theorem gives the torsion-coset envelope for the constructible phase image, with excluded parameter boundaries still excluded. The [full-conductor specialization argument](../arguments/carriers/projection_torsion_and_rational_phase_bounds.md#3-full-conductor-quotients-survive-specialization) retains all generic components and nilpotent equations.
 
 ## Consequences for fixed C0
 
