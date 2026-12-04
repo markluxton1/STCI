@@ -48,6 +48,10 @@ with both equations, so this criterion is outside a fixed finite-jet test.
 
 ## Interfaces
 
+Choose the relevant source comparison: [jets](#source-jet-and-finite-depth-compatibility), [embedded fibers](#embedded-source-fibers-and-differential-images), [sign and norm descent](#sign-projection-and-marked-norm-descent), or [fixed carriers](#fixed-carriers-and-actual-generator-replacement). The detailed statements are in the sections below.
+
+### Source-jet and finite-depth compatibility
+
 The [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
 and [second-layer response](../../arguments/torus/second_layer_source_compatibility.md)
 give an equations-to-residue boundary. Prescribed monomial-center first
@@ -102,6 +106,8 @@ factors and maps, extended multiplication and full-support incidence must
 remain; torsion existence, head parity or that signed profile are not
 independent discriminators in these controls.
 
+### Embedded source fibers and differential images
+
 The [Hilbert-form control](../../arguments/torus/chow_hilbert_symplectic_form.md)
 and the [cycle/scheme residue comparison](../../arguments/torus/residue_cycle_and_scheme.md)
 distinguish scalar residues, trace-derived spectra and the actual
@@ -132,6 +138,8 @@ likewise shows why missing-coefficient rank loss alone does not recover
 weighted balance when the spectral element fails to generate the actual
 algebra. Neither calculation replaces full translated-support conditions.
 
+### Sign projection and marked norm descent
+
 The [Hilbert-form control](../../arguments/torus/chow_hilbert_symplectic_form.md)
 shows why axis collapse and a Gorenstein center do not force isotropy.
 For a hypothetical sole-support source in characteristic zero, parity
@@ -151,6 +159,8 @@ remain distinct concrete tasks. Every actual translated-cycle pair gives
 an ordinary norm relation. Its aggregate jet equals \(-4M_1\), which is
 \(-4\) for R-0089. The normalized norm in that case fails descent
 through the marked cusp.
+
+### Fixed carriers and actual generator replacement
 
 [Formal normal geometry](../formal-normal-geometry/index.md) concerns local
 compatibility; [carrier normalization](../carrier-normalization/index.md)
@@ -185,6 +195,8 @@ and weight data describe available equations; properness, higher contact
 and terminal support remain conditions on those equations.
 
 ## Available mathematics and controls
+
+### Cycle rigidity and source controls
 
 The [full Chow-polytope rigidity theorem](../../arguments/equations/chow_polytope_rigidity.md) classifies effective one-cycles whose full, unshifted column-weight polytope equals a multiple of that of the fixed quartic, in every characteristic: they are sums of diagonal translates of the quartic. This controls cycle support types only. It neither forces those translates to coincide nor constructs a scheme or a pair with the prescribed Sylvester determinant. The
 [quartic realization theorem](../../results/quartic_chow_pencil_classification.md)
@@ -455,6 +467,10 @@ The provisional [plane-pencil generator-bundle comparison](../../arguments/torus
 
 ## Bridges
 
+For focused retrieval, choose [actual source spaces](#actual-source-spaces-and-bounded-realization), [Chow realization](#chow-cycle-realizations-and-fixed-carrier-mates), [boundary lifting](#boundary-lifting-and-finite-index-source-conditions), or [equality-boundary geometry](#what-the-equality-boundary-correspondence-leaves-to-realization). Current priorities remain in the [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment).
+
+### Actual source spaces and bounded realization
+
 The [source-parameter argument](../../arguments/torus/chow_source_parameter_geometry.md)
 distinguishes framed equations from CI ideals and gives affine
 equal-degree Chow fibers. In unequal degrees, the negative mate-line
@@ -508,6 +524,8 @@ For witness bounds and fixed-degree tests, see [exact finite certificates](../..
 [Chow and determinantal representations](../../literature/README.md#chow-forms-and-global-determinant-representations)
 and for [affine results and the projective gap](../../literature/README.md#affine-lci-theorems-and-the-projective-gap).
 
+### Chow cycle realizations and fixed-carrier mates
+
 The canonical [R-0074](../../results/chow_polytope_rigidity.md) classifies **all** effective cycles in this rigid Chow-polytope fiber; invariance is deduced, not assumed. Its [proper-pair reformulation](../../arguments/equations/chow_polytope_rigidity.md#proper-surface-pairs-and-the-remaining-equation-question) is a classical resultant coefficient condition, not a criterion in the Newton polytopes of the equations alone. The [R-0050 integration](../../arguments/equations/chow_polytope_rigidity.md#eigenpairs-and-transverse-finite-quotients) keeps boundary exclusion and binomial-only subgroup structure explicit.
 
 The [H16 cycle parameterization](../../arguments/equations/chow_polytope_rigidity.md#set-level-symmetric-power-fiber-h16) is set-theoretic and supplies neither homogeneous equations nor scheme structure. The [proof-dependency inventory](../../investigations/proof-audit/README.md) separates essential computations from evidence, and records the geometric R-0024 rank replacement.
@@ -529,6 +547,8 @@ realizes nonnegative integer combinations of actual supported section
 cycles by clearing their codimension-one denominators. The two-support
 sextic criterion identifies one family in which the carrier symmetry
 would supply the needed sections.
+
+### Boundary lifting and finite-index source conditions
 
 The [clean common-quadric boundary](../../arguments/equations/common_quadric_chow_boundary.md)
 determines the full special scheme in every degree \(a,b\ge3\), for
