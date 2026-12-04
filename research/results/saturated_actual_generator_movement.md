@@ -15,8 +15,7 @@ dependencies:
   - STCI-R-0010
 evidence:
   - "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md"
-independent_audits:
-  - "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -40,7 +39,6 @@ The actual-generator sequence 0 -> T -> O(-4a)⊕O(-4b) -> R -> 0, where deg T=-
 
 The generator-filtration quotient identifies the two original homogeneous equations with generators of the first-relation line, and R0010 provides the second quotient line. The independent audit verifies the nonsplitting argument, exact-order and joint-generation consequence, no-quadric-factor degree lower bound, and integral contradiction at epsilon one. The underlying graded-generator interface is preserved in the source and audited dependency note; its use here is reconstructed in the cited audit.
 
-Full proofs and their recorded independent reconstruction reside in the linked evidence and audits above.
 
 ## Limitations
 
