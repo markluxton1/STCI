@@ -18,7 +18,11 @@ opposite polar chain from the plus chain and spectral membership.
 The counterexample therefore satisfies the polar compatibility.
 [Paired polar comparison](spectral_interpolation_and_polar_saturation.md)
 
+For scoped retrieval of this account, choose the relevant topic: [The target and single-support question](#the-target-and-single-support-question); [Established balance mechanisms](#established-balance-mechanisms); [Residual quartic and marked Rao-socle coverage](#residual-quartic-and-marked-rao-socle-coverage); [Chow fiber and full-support recognition](#chow-fiber-and-full-support-recognition).
+
 ## Target and proved coverage
+
+### The target and single-support question
 
 For a proper homogeneous pair \(F_a,G_b\) with entire fundamental cycle
 \[
@@ -55,6 +59,8 @@ excludes two distinct supports sharing the sole mark. Singleton
 existence and multiquadric cancellation remain open in this degree.
 Without the containment requirement, scaling the marks of
 the \((3,2)\) example to \(5,-5\) gives an actual cycle with \(M_1=m=5\).
+
+### Established balance mechanisms
 
 The [reviewed first-moment theorem](chow_arrangement_moments.md)
 proves balance when the ideal is torus-invariant, when an actual generator
@@ -139,6 +145,8 @@ The [quartic-carrier exclusion](../../results/quartic_carrier_exclusion.md)
 rules out that alternative.
 [Fixed-carrier mate classification](../../results/quartic_quintic_nonzero_first_moment.md#all-mate-degrees-on-this-quartic)
 
+### Residual quartic and marked Rao-socle coverage
+
 The residual quartic boundary supplies restrictions on the second
 partition, \((4,1)\). The witness also has positive residual speciality.
 If \(Y\) is its reduced support and \(R\) its once-link, the two cubic
@@ -190,6 +198,8 @@ of those root restrictions.
 For CI realization, these conclusions concern the **entire actual cycle**;
 arbitrary reduced support, a containing surface or an uncontrolled flat
 Hilbert limit does not supply the stated hypotheses.
+
+### Chow fiber and full-support recognition
 
 The equation \(M_1=0\) is a regular hypersurface equation on the interior
 \(\operatorname{Sym}^m T\). More strongly, the linear Chow coefficient
