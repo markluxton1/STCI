@@ -103,6 +103,8 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0092](results/saturated_complementary_pairings.md) | Perfect complementary pairings for saturated normal layers | purity and Gorenstein duality on the saturated filtration: accepted | [scope](results/saturated_complementary_pairings.md#scope) |
 | [STCI-R-0093](results/local_exact_order_normal_flatness.md) | Local exact-order criterion for normal flatness | planar Hilbert envelope and flatness of ordinary quotients: accepted | [scope](results/local_exact_order_normal_flatness.md#scope) |
 | [STCI-R-0094](results/sole_support_blowup_inequality.md) | Nef exceptional-divisor inequality for a sole-support intersection | effective strict intersection and nef exceptional class: accepted | [scope](results/sole_support_blowup_inequality.md#scope) |
+| [STCI-R-0095](results/ordinary_saturated_filtration_comparison.md) | Ordinary torsion and saturated layer generation defects | exact filtration comparison and telescoping of lengths: accepted | [scope](results/ordinary_saturated_filtration_comparison.md#scope) |
+| [STCI-R-0096](results/strict_initial_ci_generator_filtration.md) | Strict generator filtration for a complete-intersection initial ideal | regular initial symbols and finite Koszul cancellation: accepted | [scope](results/strict_initial_ci_generator_filtration.md#scope) |
 
 ## Arguments
 
@@ -171,13 +173,13 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0011: doubled-divisor Picard injectivity and component degrees; joint premises []; proof `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#a-doubled-divisor-obstruction-to-nonreduced-moving-spectral-roots`; review accepted, inherited at `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#independent-audit-double-divisor-picard-detection-and-nonreduced-moving-roots`.
 - STCI-R-0012: forced primitive triple and integral Laurent obstruction; joint premises []; proof `research/arguments/arithmetic/z4_lifting_and_deformation.md#flat-deformation-and-integral-triple-obstruction`; review accepted, inherited at `research/arguments/arithmetic/z4_lifting_and_deformation.md#exact-computational-support-and-scope`.
 - STCI-R-0013: recorded references (dependencies) [STCI-R-0001, STCI-R-0010]; no synthesized accepted route.
-- STCI-R-0013: actual generator filtration and movement-one arithmetic; joint premises [STCI-R-0010]; proof `research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#generator-sequence-and-movement-one`; review accepted, inherited at `research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#exact-arithmetic-support-and-boundary-checks`.
+- STCI-R-0013: actual generator filtration and movement-one arithmetic; joint premises [STCI-R-0010, STCI-R-0096]; proof `research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#generator-sequence-and-movement-one`; review accepted, inherited at `research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#exact-arithmetic-support-and-boundary-checks`.
 - STCI-R-0014: recorded references (dependencies) [STCI-R-0001, STCI-R-0008, STCI-R-0010, STCI-R-0011, STCI-R-0013]; no synthesized accepted route.
 - STCI-R-0014: movement-two divisor exhaustion; joint premises [STCI-R-0013]; proof `research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#6-exhaustive-movement-two-list`; review accepted, inherited at `research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#exact-arithmetic-support-and-boundary-checks`.
 - STCI-R-0015: recorded references (dependencies) [STCI-R-0013]; no synthesized accepted route.
 - STCI-R-0015: fixed-movement discriminant and divisor factorization; joint premises [STCI-R-0013]; proof `research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#7-finiteness-for-each-fixed-movement-at-most-eight`; review accepted, inherited at `research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#exact-arithmetic-support-and-boundary-checks`.
 - STCI-R-0016: recorded references (dependencies) [STCI-R-0010, STCI-R-0011]; no synthesized accepted route.
-- STCI-R-0016: saturated layer generation defects and quotient resultant; joint premises [STCI-R-0092, STCI-R-0093]; proof `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#first-relation-defects-and-the-effective-resultant-budget`; review accepted, inherited at `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#independent-audit-first-relation-defects-and-the-effective-resultant-budget`.
+- STCI-R-0016: saturated layer generation defects and quotient resultant; joint premises [STCI-R-0092, STCI-R-0093, STCI-R-0095]; proof `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#first-relation-defects-and-the-effective-resultant-budget`; review accepted, inherited at `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#independent-audit-first-relation-defects-and-the-effective-resultant-budget`.
 - STCI-R-0017: recorded references (dependencies) [STCI-R-0002, STCI-R-0003]; no synthesized accepted route.
 - STCI-R-0017: plane inverse support and boundary derivative; joint premises []; proof `research/arguments/carriers/projection_support_differential_obstructions.md#plane-normalization-actual-support-but-no-descending-power`; review accepted, inherited at `research/arguments/carriers/projection_support_differential_obstructions.md#5a-every-full-singleton-projection-with-the-first-two-coordinates-fixed`.
 - STCI-R-0018: recorded references (dependencies) [STCI-R-0005]; no synthesized accepted route.
@@ -283,6 +285,8 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0092: purity and Gorenstein duality on the saturated filtration; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/spectral/saturated_duality_and_moving_powers.md#7-arbitrary-conormal-the-resultant-upgrade`.
 - STCI-R-0093: planar Hilbert envelope and flatness of ordinary quotients; joint premises []; proof `#proof`; review accepted, inherited at `#7-necessary-failure-shield-nonsaturated-first-relation`.
 - STCI-R-0094: effective strict intersection and nef exceptional class; joint premises []; proof `#proof`; review accepted, inherited at `research/results/connected_normal_directions.md#review`.
+- STCI-R-0095: exact filtration comparison and telescoping of lengths; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#3-the-sharper-first-defect-upper-budget`.
+- STCI-R-0096: regular initial symbols and finite Koszul cancellation; joint premises []; proof `#proof`; review accepted, inherited at `#4-quotienting-by-iq-why-minimal-initial-relations-survive`.
 
 ## Research relationships (grouped)
 
@@ -424,3 +428,5 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0092: premise of STCI-R-0010 (saturated duality and degree-zero resultant); premise of STCI-R-0016 (saturated layer generation defects and quotient resultant).
 - STCI-R-0093: premise of STCI-R-0010 (local Hilbert envelope and DVR flatness); premise of STCI-R-0016 (saturated layer generation defects and quotient resultant).
 - STCI-R-0094: premise of STCI-R-0077 (quadric restriction, connectedness and the normal bundle of the surviving section).
+- STCI-R-0095: premise of STCI-R-0016 (saturated layer generation defects and quotient resultant).
+- STCI-R-0096: premise of STCI-R-0013 (actual generator filtration and movement-one arithmetic).
