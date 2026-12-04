@@ -17,9 +17,7 @@ dependencies:
   - STCI-R-0013
 evidence:
   - "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md"
-independent_audits:
-  - "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md"
-  - "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -73,7 +71,6 @@ arbitrary STCI presentation to this class is known here.
 
 The audit verifies global degree and first-blowup inequalities and a complete signed-divisor/discriminant argument; the exact Python arithmetic verifier cross-checks the finite candidate list but is not used in place of an exhaustion proof.
 
-Full proofs and their recorded independent reconstruction reside in the linked evidence and audits above.
 
 ## Limitations
 
