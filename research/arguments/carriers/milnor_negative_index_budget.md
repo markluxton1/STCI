@@ -139,9 +139,7 @@ In every allowed local row with \(D_2=0\), the coefficient of
 Hence every characteristic-zero singleton \((6,6)\) pair must
 have \(\deg E\ge9\). A degree-nine gcd spends 72 negative
 directions on nine moving points and leaves 13 at fixed points;
-degree ten spends 64 and leaves 21. The stronger degree-nine
-exclusion in the frontier is a separate candidate and is not
-established by this argument alone.
+degree ten spends 64 and leaves 21. The [degree-nine exclusion candidate](sextic_degree_nine_gcd.md) separates the global implication of three local inequalities from the cubic-cone and double-plane analyses needed to establish them. The stronger bound is not established by the smoothing argument alone.
 
 ## Scope of reuse
 
