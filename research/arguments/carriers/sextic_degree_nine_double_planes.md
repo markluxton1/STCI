@@ -365,10 +365,7 @@ and twelve in the cuspidal one.
 All new rows have \(T=s\), \(\mu_-\ge2T\), and
 \(\mu_-\ge8(s-T)\). They therefore do not provide the
 missing contribution in any of the three original
-\(\ell\)-row contradictions. Combined with the ordinary
-cubic, simple elliptic, reduced and nonreduced cone,
-and discriminant analyses above, this removes the
-degree-nine gcd row altogether. In particular, for a
+\(\ell\)-row contradictions. Combined with the [cubic-cone cases](sextic_degree_nine_cubic_cones.md), this would remove the degree-nine gcd row, subject to independent verification of the local coverage. In particular, for a
 hypothetical **characteristic-zero singleton \((6,6)\) pair
 on the fixed quartic, \(\deg E\ge10\)** without making a
 Du Val assumption on the pencil. This is a bound on the
