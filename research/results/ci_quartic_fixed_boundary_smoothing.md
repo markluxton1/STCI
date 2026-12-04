@@ -14,8 +14,7 @@ evidence:
   - "research/arguments/residuals/fixed_boundary_smoothing.md"
   - "research/computations/verify_ci_fixed_boundary_node_smoothing_2026_10_25.py"
   - "research/computations/ci_fixed_boundary_node_smoothing_2026_10_25.json"
-independent_audits:
-  - "research/arguments/residuals/fixed_boundary_smoothing.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
