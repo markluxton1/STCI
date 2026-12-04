@@ -20,7 +20,7 @@ necessarily have that Hessian rank. Straighten its projection to
 \(y=0\). It cannot be a ramification component, since then its
 Cartier index would be exactly two.
 
-The [discriminant norm test](sextic_degree_nine_double_planes.md#a-local-double-plane-cartier-test)
+The [discriminant norm test](double_plane_cartier_norm.md#a-local-double-plane-cartier-test)
 gives even intersection order with each irreducible discriminant branch.
 Write \(r\) for the number of these branches, \(e\) for the number
 of components of the minimal exceptional resolution, \(p_g\) for
