@@ -18,7 +18,7 @@ independent_audits: []
 proofs:
   - name: quadratic relation lifting and factor extraction
     at: "research/arguments/equations/global_lifting_interfaces.md#quadratic-formal-neighborhood-obstruction-to-zero-defect-thickenings"
-    using: 
+    using:
       - STCI-R-0032
     review:
       state: accepted

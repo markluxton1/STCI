@@ -22,7 +22,7 @@ independent_audits: []
 proofs:
   - name: movement-two divisor exhaustion
     at: "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#6-exhaustive-movement-two-list"
-    using: 
+    using:
       - STCI-R-0013
     review:
       state: accepted

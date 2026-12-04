@@ -19,7 +19,7 @@ independent_audits: []
 proofs:
   - name: restriction interpolation and formal node smoothing
     at: "research/arguments/residuals/fixed_boundary_smoothing.md#independent-node-smoothing-with-the-marked-boundary-fixed"
-    using: 
+    using:
       - STCI-R-0023
     review:
       state: accepted

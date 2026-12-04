@@ -20,7 +20,7 @@ independent_audits: []
 proofs:
   - name: actual generator filtration and movement-one arithmetic
     at: "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#generator-sequence-and-movement-one"
-    using: 
+    using:
       - STCI-R-0010
       - STCI-R-0096
     review:

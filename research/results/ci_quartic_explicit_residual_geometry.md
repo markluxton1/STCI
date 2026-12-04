@@ -17,7 +17,7 @@ independent_audits: []
 proofs:
   - name: exact residual linkage and geometric certification
     at: "research/arguments/residuals/explicit_quartic_residuals.md#the-two-certified-residual-configurations"
-    using: 
+    using:
       - STCI-R-0021
     review:
       state: accepted

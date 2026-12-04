@@ -21,7 +21,7 @@ independent_audits: []
 proofs:
   - name: minimal-degree normalization and Cartier polarization
     at: "research/arguments/carriers/fixed_carrier_descent_and_cartier_models.md#cartier-singleton-models-the-complete-proof"
-    using: 
+    using:
       - STCI-R-0001
     review:
       state: accepted

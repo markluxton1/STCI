@@ -329,7 +329,7 @@ The [normalized Hodge matrix and almost-Cartier monoid theorem R-0114](../../res
 \]
 Then the exact supported mate monoid, including zero, is
 \[
- M_X=\{n\in\mathbf Z_{\ge0}^s:Q^\nu n=0,\ 
+ M_X=\{n\in\mathbf Z_{\ge0}^s:Q^\nu n=0,\
        [D(n)]_P=0\text{ in }\operatorname{APic}(\mathcal O_{X,P})\ \forall P\}. \tag{AC1}
 \]
 The degree of a nonzero mate is \(\sum_i e_i n_i/a\), automatically integral. The proof uses actual downstairs Cartierness, \(S_2\), Hodge index and complete-intersection Picard saturation. In particular for a singleton let \(R_X\) be the lcm of the actual local almost-Cartier orders (possibly infinite) and \(\gamma=\Gamma^2\). Then

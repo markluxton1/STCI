@@ -17,7 +17,7 @@ independent_audits: []
 proofs:
   - name: relative graph divisor and arithmetic normalization
     at: "research/arguments/arithmetic/arithmetic_four_section_family.md#arithmetic-graph-sections-endpoint-images-and-normalization"
-    using: 
+    using:
       - STCI-R-0021
     review:
       state: accepted

@@ -19,7 +19,7 @@ independent_audits: []
 proofs:
   - name: regular formal surface smoothing and opposing degree bounds
     at: "research/arguments/spectral/saturated_duality_and_moving_powers.md#smoothing-a-singular-movement-two-root-on-a-regular-formal-surface"
-    using: 
+    using:
       - STCI-R-0005
     review:
       state: accepted

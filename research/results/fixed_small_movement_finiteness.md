@@ -18,7 +18,7 @@ independent_audits: []
 proofs:
   - name: fixed-movement discriminant and divisor factorization
     at: "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#7-finiteness-for-each-fixed-movement-at-most-eight"
-    using: 
+    using:
       - STCI-R-0013
     review:
       state: accepted

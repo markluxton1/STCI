@@ -21,7 +21,7 @@ independent_audits: []
 proofs:
   - name: full conductor specialization and torsion cosets
     at: "research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#actual-families-and-their-finite-phase-image"
-    using: 
+    using:
       - STCI-R-0003
       - STCI-R-0101
     review:

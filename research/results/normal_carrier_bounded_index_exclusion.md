@@ -21,7 +21,7 @@ independent_audits: []
 proofs:
   - name: index bound and primitive symbolic triple contradiction
     at: "research/arguments/carriers/normal_carrier_symbolic_torsion.md#bounded-index-exclusion"
-    using: 
+    using:
       - STCI-R-0001
       - STCI-R-0034
       - STCI-R-0113
