@@ -13,8 +13,17 @@ dependencies:
   - STCI-R-0002
   - STCI-R-0003
 evidence:
-  - "research/arguments/carriers/projection_support_differential_obstructions.md"
+  - "research/arguments/carriers/projection_support_differential_obstructions.md#plane-normalization-actual-support-but-no-descending-power"
 independent_audits: []
+
+proofs:
+  - name: plane inverse support and boundary derivative
+    at: "research/arguments/carriers/projection_support_differential_obstructions.md#plane-normalization-actual-support-but-no-descending-power"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/carriers/projection_support_differential_obstructions.md#5a-every-full-singleton-projection-with-the-first-two-coordinates-fixed"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -35,7 +44,7 @@ The specified birational open family gives finite normalizations P2 -> integral 
 
 ## Proof, verification, and acceptance
 
-The audit reconstructs basepoint freedom, finiteness, birationality, exact inverse support, the all-degree derivative contradiction, and the broader two-fixed-coordinate boundary case. The obstruction detects a first-order nilpotent conductor term invisible in reduced residue data. The general question STCI-Q-0001 remains open.
+The [plane normalization proof](../arguments/carriers/projection_support_differential_obstructions.md#plane-normalization-actual-support-but-no-descending-power) establishes basepoint freedom, finiteness, birationality, exact inverse support and the all-degree boundary derivative contradiction, including the broader two-fixed-coordinate sublane. The obstruction detects a first-order nilpotent conductor term invisible in reduced residue data. The general question STCI-Q-0001 remains open.
 
 
 ## Limitations
