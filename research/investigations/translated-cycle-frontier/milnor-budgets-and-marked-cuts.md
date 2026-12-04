@@ -979,3 +979,63 @@ agree, and these parameters still cannot distinguish them.
 This isolates where an endpoint correction can actually
 give finer information than the total, but does not turn it
 into a global statement about spectral moments.
+
+
+### Nonreduced cubic cones are impossible if the first blowup is normal
+
+The cubic-cone Milnor formula holds with a nonreduced plane
+cubic \(D\) whenever the first blowup is normal. In the proof,
+\(c\) counts *reduced* components, \(b_1(D)\) is topological,
+and \(D\) itself is the full Cartier exceptional divisor in
+the adjunction and conormal computations. Even for a nonreduced
+plane cubic \(H^1(\mathcal O_D(k))=0\) for \(k>0\), by the
+plane hypersurface sequence. Thus the baseline is eight for
+a triple line and nine for a double line plus another line.
+All residual singularities in the degree-nine row are then
+Du Val, with total residual ranks at most five or four.
+
+Write the original equation as \(F_3+F_4+\cdots\), and let
+\(L\) be the repeated line. Normality of the blowup requires
+\(F_4|_L\not\equiv0\), since in an exceptional chart its equation
+is \(F_3+tF_4+\cdots\) and the gradient otherwise vanishes
+along \(L\). The four zeros of \(F_4|_L\) count multiplicity.
+A simple zero gives an \(A_2\) at a triple line and an \(A_1\)
+at a double line away from the other line: the quadratic
+part splits \(t\) against the coordinate along the line at
+that zero, leaving the transverse cube or square. For a
+multiple zero, perturb \(F_4|_L\) to split its roots locally.
+The sum of the Milnor numbers of the resulting isolated
+points is at most the original local Milnor number, by
+conservation of number for the gradient. This is a local
+perturbation of the equation of the blowup; no supported
+global smoothing is being claimed. Consequently the triple
+line costs at least eight residual directions, impossible.
+
+For a double line \(L\) and a line \(M\), the four roots
+already cost at least four residual directions. If \(F_4\)
+vanishes at \(L\cap M\), keep one of those roots there while
+splitting the others in a perturbation. At the crossing
+one then has the cubic \(u^2v\) on \(t=0\), and quadratic
+part \(t(\alpha u+\beta v+\gamma t)\), with generic
+\(\alpha,\beta\ne0\). The restriction of \(u^2v\) to the
+rank-two Hessian kernel is a nonzero cube, giving \(A_2\)
+instead of \(A_1\). Hence at least five residual directions
+would be needed. In the only remaining case \(F_4\) is nonzero
+at the crossing, so the blowup is smooth there and \(L\cdot M=1\).
+Because \(D=2L+M\) and \(D\cdot L=D\cdot M=-1\), the
+numerical self-squares on the normal blowup are \(-1,-3\).
+
+A smooth strict mark cannot meet the crossing (the exceptional
+parameter has order at least three there), or any smooth point
+of the blowup on the repeated line away from the crossing.
+If it meets \(M\) away from \(L\), its numerical intersections
+with \((L,M)\) are \((0,1)\); if it meets \(L\) away from \(M\)
+at a residual point, they are \((1/2,0)\), since \(t\) cuts
+\(2L\) there and has order one along the mark. For the actual
+Cartier pullback \(9C'+aL+bM\), the equations in the first
+case are \(-a+b=0,\ a-3b+9=0\), and in the second
+\(-a+b+9/2=0,\ a-3b=0\). They force \(b=9/2\) or \(9/4\),
+respectively. Neither is integral. Thus the nonreduced
+cubic escape, if present, needs a **nonnormal point blowup**.
+This argument does not apply to a nonnormal blowup or
+to a nonreduced quadric cone.
