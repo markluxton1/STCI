@@ -1119,7 +1119,9 @@ for every constant first direction. Those inputs were not reverified.
 Only the new filtered/index compatibility and its consequences are
 proved and audited here. No state file is edited.
 
-### 1. Ordinary free layers are powers, even in the presence of torsion
+### Local power-socle identities
+
+#### 1. Ordinary free layers are powers, even in the presence of torsion
 
 Let Y be a complete-intersection thickening of a smooth integral curve C,
 whose generic transverse algebra is curvilinear of length n >= 2. Put
@@ -1159,7 +1161,7 @@ ordinary Euler-characteristic budget, together with (1), yields
 No primitive hypothesis on Y, torsion-free layer hypothesis, or global
 retraction to C is used.
 
-### 2. The Frobenius identity is pointwise
+#### 2. The Frobenius identity is pointwise
 
 Complete at P in C and choose a lift t of its curve parameter. The
 local algebra A of Y is finite free of rank n over R = k[[t]]. Indeed
@@ -1197,7 +1199,7 @@ The independent reconstruction checks both the strict filtration and
 the socle identification; no trace pairing on a nonreduced algebra is
 mistaken for a perfect pairing.
 
-### 3. The local normal-index theorem
+#### 3. The local normal-index theorem
 
 Work in the complete regular ambient ring
 
@@ -1231,7 +1233,7 @@ compatibility theorem is
 
 Its proof retains the full embedded algebra, not only the tangent cone.
 
-#### 3.1 Normality gives the colon comparison
+##### 3.1 Normality gives the colon comparison
 
 For the ideal I in S,
 
@@ -1259,7 +1261,7 @@ z^(n-1) = h^(k-1) w^(k-1) z^(r-1) and (9)
 
     D_n,P = D_r,P + (k-1)v.                   (10)
 
-#### 3.2 The relative Jacobian is an actual socle generator
+##### 3.2 The relative Jacobian is an actual socle generator
 
 The key standard input is the formal Artinian CI Jacobian theorem:
 over a field of characteristic zero, the determinant of the defining
@@ -1288,7 +1290,7 @@ dual algebra. Consequently j_r generates the actual R-socle by
 Nakayama. This is the needed global-over-R justification; being a
 generic socle generator alone would not suffice.
 
-#### 3.3 Differentiation identifies the extra defect
+##### 3.3 Differentiation identifies the extra defect
 
 In S the exact identity z^r = h w holds. Lift it to T, differentiate
 with respect to z,y, wedge with dF, and reduce modulo (F,h). The term
@@ -1411,7 +1413,9 @@ independently reviewed normal statements below are retained;
 the extension, including actual Cartier support and the symbolic primary
 quotients, is covered by the scoped independent reconstruction above.
 
-### 4. A pointwise index bound gives a linear carrier-degree bound
+### Bounded index exclusion
+
+#### 4. A pointwise index bound gives a linear carrier-degree bound
 
 For C0 let F have degree a, let the mate have degree b, and put
 n = ab/4. A normal carrier makes the generic CI algebra curvilinear.
@@ -1467,7 +1471,7 @@ with zero numerator and denominator are outside the non-Cartier
 application. The characteristic-zero Jacobian hypothesis remains in
 force.
 
-### 5. Closing the entire actual-index-at-most-four class
+#### 5. Closing the entire actual-index-at-most-four class
 
 Apply the accepted index12 reduction: a minimal mate yields the same
 unordered pair (6,8), length12. The other defining surface is not
@@ -1507,7 +1511,7 @@ vanishing order one. Simultaneous index-four points are all retained;
 their total first-symbol vanishing order is sixteen. No classification
 or independent bound on their higher local jets has been used.
 
-### 6. Primitive symbolic triple contradiction
+#### 6. Primitive symbolic triple contradiction
 
 For each index-three/four point, (5) applied to W_r and (17) give zero
 ordinary layer torsion. The R[z]/(z^r) lattice is therefore the entire
