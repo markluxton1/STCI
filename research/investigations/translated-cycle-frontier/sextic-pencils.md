@@ -81,3 +81,95 @@ implies \(H^1(\mathcal O_R(2))=0\): for two reduced residual branches
 the total endpoint cost is at most eight, and for a residual double
 on one branch it is at most seven. Linkage symmetry in equal degree
 forces invariance. The reduced case is invariant immediately.
+
+## A transverse-cut test and a general rank bound
+
+Let an actual characteristic-zero CI have sole smooth support \(C\)
+and generic multiplicity \(m\). At a common singular point choose a
+transverse parameter \(t\) on \(C\), and let \(q=0\) be a smooth
+surface containing \(C\) there. Write \(e\) for the length after first
+cutting by \(t=0\) and then by \(q=0\). The transverse Artin CI has
+length \(m\): the completed curve algebra is finite free over
+\(k[[t]]\) by pure dimension one and transversality.
+
+Assume \(e\ge4\). On the transverse slice choose generators \(F,G\)
+with \(q\mid F\) and \(G\bmod q\) of order \(e\). This is row
+reduction in \(k[[s]]\), where \(s\) is the parameter on the line
+\(q=t=0\); it changes the span of quadratic parts only by constant
+row operations, since both equations are singular. If the ambient
+quadratic pencil has no rank-two or rank-three member, it is either
+zero or spanned by a square. This follows since two independent
+squares span a rank-two form. The linear form of that square kills
+the tangent to \(C\) and, since \(e\ge4\), vanishes on \(q=t=0\).
+Thus the square is proportional to \(dq^2\).
+
+Write \(F=qH\) on the slice. If \(H\) has no linear term,
+\(i(H,G)\ge4\) by plane local intersection multiplicity. Otherwise
+\(H=0\) is a graph \(q=O(s^2)\) on which \(G\) has order at least
+four: the only allowed quadratic is a multiple of \(q^2\), and
+\(G(s,0)\) starts in degree at least four. As \(i(q,G)=e\), the
+pencil without a rank-two or rank-three quadratic has \(m\ge e+4\).
+In particular \(e\ge m-3\) forces a quadratic of rank at least two,
+hence a Du Val point on a general normal carrier. If the entire
+quadratic pencil is zero, then \(i(H,G)\ge2\cdot3=6\), so
+\(m\ge e+6\). These are slice bounds, not adequate conditions for
+the existence of a CI. The length-nine slice
+\((q(q-s^2),q^2+s^5)\) has \(e=5\) and only a square quadratic.
+
+### A cubic test for odd multiplicity
+
+Suppose \(m\) is odd and \(e\ge\max(4,m-5)\). A non-Du-Val
+fixed point on the general normal carrier would now require a
+nonzero square \(dq^2\). If some reduced restriction to \(q=0\)
+has a nonzero cubic term, the general member has one too.
+This binary cubic is divisible by the equation \(s\) of the tangent
+of \(C\) on \(q=0\); it is zero on \(t=0\) by \(e\ge4\). It
+cannot be a cube, since the only cube divisible by \(s\) is
+proportional to \(s^3\). Splitting off the nondegenerate square
+leaves the same cubic on its kernel. A non-cube binary cubic gives
+a \(D\)-type singularity in this rank-one situation: split off
+its simple tangent branch \(y=0\) from the residual plane series,
+apply Weierstrass preparation to the second factor, and complete
+the square to obtain \(q'^2+y(x'^2+h(y))\), with
+\(2\le\operatorname{ord}h<\infty\) by isolatedness. But the
+\(D\)-type local class group is 2-primary, so the Cartier multiple
+\(mC\) would force \(C\) Cartier there. The quotient of a singular
+surface local ring by a single equation cannot be a smooth curve.
+Thus this cubic also excludes the non-Du-Val case.
+[Marked ADE classes](../../arguments/carriers/sextic_ade_reduction.md#marked-local-models-and-exact-defects).
+
+### From the reduced quadric pencil to a global budget
+
+For a sole-support \((a,b)\) pair, \(a\le b\), assume the generic
+algebra is curvilinear and the containing quadric \(q\) has
+generic normal order one. Let \(E\) be the gcd on \(C\) of the
+two reduced residual restrictions \(A|_C,B|_C\) after dividing
+the equations on \(Q\) by the equation of \(C\). Then
+\(E=B_1+\Theta\), with \(B_1\) the first-symbol gcd and \(\Theta\)
+the zero divisor of the quadric class. Indeed projection of the
+saturated common first-symbol line to the normal within \(Q\)
+vanishes exactly at \(\Theta\). The general degree-\(b\) replacement
+has \(4b-6-\deg E\) moving simple zeros: the residual restriction
+has degree \(4b-6\), and after removing the fixed part the system
+is basepoint free by global generation of the row multipliers.
+At each moving zero the primitive local CI is \((u,v^m)\), and the
+carrier can be written locally as \(Au+Bv^m\) with \(B\) a unit and
+\(A|_C\) simply zero. Taking \(A/B\) as the curve coordinate gives
+\(A_{m-1}\).
+[General moving-symbol mechanism](../../arguments/carriers/normal_carrier_divisor_geometry.md#reduced-common-first-normal-divisor-a-uniform-marked-ade-and-rank-test).
+
+If the fixed points are also Du Val, these moving points alone force
+\[
+ (m-1)(4b-6-\deg E)
+ \ \le\ b(b^2-4b+6)-3-2\binom{b-1}{3}.
+\]
+In particular \(\deg E\ge8\) for two sextics, and the analogous
+bounds for \((8,8)\) and \((10,10)\) in this sector are 11 and 14.
+The slice tests certify the Du Val hypothesis at some multiple
+fixed zeros, beyond the reduced-gcd regime.
+
+For sextics with \(\deg E\le7\), a putative singleton must therefore
+have a non-Du-Val fixed point where **every** transverse slice has
+\(e\le5\). If one such slice has \(e\ge4\), both restrictions on \(Q\)
+have zero cubic term there. The screen does not exclude these
+remaining local data, or the sector \(\deg E\ge8\).
