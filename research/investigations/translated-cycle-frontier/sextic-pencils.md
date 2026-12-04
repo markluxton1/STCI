@@ -620,3 +620,41 @@ ramification argument does not simply transfer. The
 calculation gives a geometric support test *before* the
 cube-root conductor check. It neither produces a projection
 passing the support test nor excludes all such projections.
+
+
+### A coincidence bound without a global deck involution
+
+Let \(R\) be a smooth projective curve, with ruling maps
+\(u,v\) of degrees \(d,n\), such that the pair \((u,v)\)
+is birational onto its image. At a point \(P\) with
+\(u(P)\notin\{0,\infty\}\), let \(v\) have ramification index
+\(r\), and suppose the finite graph equation \(v-u^k\)
+has vanishing order \(M\) at \(P\). Then
+\[
+                         (r-1)M\le 2d(n-1).
+\]
+Normalize the closure of the off-diagonal part of
+\(R\times_{\mathbf P^1_v}R\). Each projection from this
+correspondence has total degree \(n-1\). The coincidence
+divisor of the two \(u\)-maps has degree \(2d(n-1)\)
+by pullback of the diagonal; it is defined on every
+component because the pair is birational onto its image.
+Near \((P,P)\) there are \(r-1\) normalized off-diagonal
+branches, from the analytic form \(v-v(P)=z^r\) in
+a local parameter. Along each branch the two graph
+values agree to order at least \(M\); subtract these
+values and use \(u(P)\ne0,\infty\) to get order at
+least \(M\) for the coincidence itself. Summing gives
+the bound.
+
+For the elliptic inverse octic it recovers the exclusion
+of a length-one meeting at a ramification point of the
+degree-two ruling: contact at least thirteen against
+bound twelve. In the smooth genus-two del Pezzo
+residual lane, with reduced residual image, a length-one
+meeting at a **nonendpoint** has contact at least
+thirteen. Here \(d=5,n=3\), so at a totally ramified
+point the bound permits at most ten. This excludes
+total ramification there even when the degree-three map
+is not Galois. It does not exclude simple ramification,
+endpoints, or meetings at several points.
