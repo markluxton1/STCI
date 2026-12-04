@@ -1216,3 +1216,40 @@ cannot supply the missing local contribution. Therefore
 **some fixed point must be a multiplicity-two non-Du-Val
 double plane beyond the simple elliptic cases**. This does not
 claim that there are no cubic points on the pencil member.
+
+
+### What the last two cubic shapes see in an arrangement
+
+The source columns computed here apply to each smooth strict
+branch. At common tangent endpoints the strict translates have
+the same first jet after one blowup. Consequently in the
+concurrent \(A_2,A_3\) and tacnodal \(A_1,A_3,D_4\) residual
+models, the source into the exceptional intersection system
+is a fixed vector times total weight. In the tacnodal \(A_4\)
+model there are two source columns, but they are distinguished
+by which linear isotropic factor of the residual Hessian has
+nonzero derivative. The common first jet chooses the same
+column for all translates. Hence these particular mixed
+Cartier budgets do not detect a balanced partition or the
+weighted center. A difference would have to enter through
+strict mutual contact or through another residual cone, not
+through these source columns.
+
+For the remaining rank-one double plane in the singleton,
+the norm also directly expresses the top socle. After
+straightening \(C\) to \(y=0,\ x=a(t)\), write a normalized
+mate \(h=P+xQ\) with norm \(y^9\).
+Let \(A=\operatorname{ord}_t(a)\), \(B=\operatorname{ord}_t(g_y(t,0))\)
+and \(L=\operatorname{ord}_t(Q(t,0))\), allowing \(B=\infty\).
+The first symbol is \(s=\min(A,B)\). On the generic smooth
+transverse germ, \(y^9/h=h^\iota\), whose value on the marked
+curve is \(-2aQ\). If \(B<A\), the quotient of the \(x-a\)
+first class by the \(y\) first class is \(g_y/(2a)\);
+otherwise \(y\) itself generates the saturated quotient.
+The power–socle identity therefore gives
+\[
+                 2T=A+L+9\min(0,B-A)-s.
+\]
+This is an exact reformulation of the marked invariant in a
+rank-two norm equation; it is not yet a bound on \(L\).
+The branchwise parity condition alone does not bound \(T\).
