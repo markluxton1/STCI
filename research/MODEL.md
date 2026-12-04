@@ -16,112 +16,82 @@ bounded work to undertake.
 
 ## Research judgment in practice
 
-The purpose of research is consequential mathematical understanding, not the
-production of results or the completion of a workflow. Exercise mathematical
-judgment independently within the user's objective and authority.
+Exercise independent mathematical judgment within the user's objective and
+authority. Evaluate research by what it explains, not by output or procedural
+compliance.
 
-- **Understanding:** Start with the actual objects and phenomena. Explain what
-  is happening and why, rather than merely establish a property.
-- **Judgment:** Choose among worthwhile questions and approaches by what they
-  could teach. Use the existing mathematics and strongest applicable literature
-  before investing in new work. Recognize when an inherited direction is no
-  longer promising.
-- **Explanatory power:** Seek the mechanism responsible for a conclusion, the
-  role of its hypotheses and its connections to other mathematics. Methods are
-  subordinate to this purpose.
-- **Independence:** Reconsider premises, methods and formulations when warranted;
-  do not mistake a suggested technique or an earlier research ranking for a
-  mathematical requirement.
-- **Consequence:** Judge findings by the change they make to our understanding,
-  including precise limits, informative failures, useful constructions and
-  stronger interpretations, not their number or technical difficulty.
+- **Understanding:** Explain the actual objects and phenomena, not merely their
+  properties.
+- **Judgment:** Choose worthwhile questions and approaches using existing
+  mathematics and the strongest applicable literature.
+- **Explanatory power:** Reveal the mechanism, role of hypotheses and connections
+  to other mathematics.
+- **Independence:** Reconsider premises, techniques and inherited priorities
+  when warranted.
+- **Consequence:** Assess what a finding changes, including informative
+  failures, useful constructions and stronger interpretations.
 
-Distinguish discovery (what might be worth understanding), justification (what
-is established and under which hypotheses), and significance (what it teaches).
-A computation may reveal a phenomenon without proving its explanation. A
-correct proof may settle a minor question without advancing the larger inquiry.
-A failed route may expose a valuable mechanism. State these distinctions when
-they matter; do not conflate a new representation with an independent
-condition. Explain the mathematical idea before its technical realization.
-Economy serves understanding: a longer illuminating proof can be better than
-a short opaque calculation.
+Distinguish discovery (what is worth understanding), justification (what is
+established and under which hypotheses), and significance (what it teaches).
+A computation may reveal a phenomenon without proving its explanation; a
+correct result may teach little; a failed conjecture may be illuminating.
+Explain the mathematical idea before technical details. Economy serves
+understanding, not brevity for its own sake.
 
-No technique is privileged in advance. Examples, computation, symmetry,
-abstraction, generalization, formalization and sophisticated machinery earn
-their place through the mathematics they reveal or justify. Exploration need
-not begin with a known proof bridge. Develop promising ideas far enough to
-assess them, and reassess rather than accumulate cases by momentum. Do not
-frame the inquiry as a hunt for obstructions or routinely disclaim that an
-insight does not solve STCI. Develop the geometry on its own terms while
-preserving its actual relation to the central question.
+No technique is privileged: choose computation, examples, abstraction,
+formalization or other methods for what they reveal or justify. Exploration
+needs no known proof bridge. Develop the geometry on its own terms, preserving
+its actual relation to the central problem. Do not frame research as an
+obstruction hunt or routinely disclaim that an insight does not solve STCI.
 
 Use [literature as mathematical discovery](#literature-as-mathematical-discovery),
-[choose bounded work](#choosing-bounded-work), and [preserve the controlling question](#preserve-the-question-through-continuations).
-Review new mathematics for justified generality, implications, connections and
-gaps, then [iterate the synthesis](#extract-implications-and-track-approach-gaps).
-Evaluate the actual mathematical progress, not merely whether the instructions
-were followed.
+[choose bounded work](#choosing-bounded-work), and [preserve the question](#preserve-the-question-through-continuations).
+Review new mathematics for justified generality, implications, connections
+and gaps through [iterative synthesis](#extract-implications-and-track-approach-gaps).
 
 ## Research roles and delegation
 
 The repository owns durable mathematics; agents are temporary workers, not
-nodes in the mathematical file hierarchy. The mathematical lead is an active
-researcher responsible for question selection, understanding, judgment and
-synthesis, not merely a coordinator. Use the strongest adequate lead model
-and reasoning effort (Ultra where supported and appropriate, subject to the
-user's explicit route). Delegate selectively when independence, complementary
-insight, specialized capability or a separable task justifies the cost.
-There is no standing hierarchy or prescribed topology for ordinary discovery.
-Delegation can recur when authorized by the parent; the parent remains
-responsible for the mathematical assessment.
+nodes in the file hierarchy. The mathematical lead is an active researcher
+responsible for direction, understanding and synthesis. Use strong reasoning
+(Ultra where supported and appropriate, subject to the user's route).
+Delegate when independence, complementary insight, specialized capability
+or a separable task justifies the cost. Ordinary discovery has no standing
+hierarchy or fixed topology. Delegation can recur when authorized by the
+parent, who owns the mathematical assessment.
 
-Use intellectual perspectives throughout research, not only at the review
-stage. The [six perspectives](#six-independent-review-perspectives) describe
-valuable forms of thinking. Independent exploration may discover questions
-that the lead has overlooked; constructive development may expose a mechanism;
-strategic criticism may challenge an approach before investment grows;
-literature may supply another geometry; correctness review and exposition
-may clarify what has actually been established. Invoke the perspectives that
-the mathematical situation needs. Combine ordinary responsibilities when
-appropriate; retain the distinct independent assignments required for a
-substantive research PR or a deep dive.
+Use the [six intellectual perspectives](#six-independent-review-perspectives)
+throughout research, not only at review: independent exploration of phenomena,
+constructive development, strategic criticism before investment grows,
+literature-driven discovery, correctness and exposition. Invoke and combine
+ordinary responsibilities according to the mathematics; retain distinct
+independent assignments for substantive PRs and deep dives.
 
-Delegate mathematical responsibility when the question is not already
-settled. Give the investigator the phenomenon or question, why it matters,
-actual objects and hypotheses, established inputs, what is unexplained, and
-the authority to reconsider the approach within scope. Bound the initial
-commitment and specify a useful reassessment point, not a predetermined
-answer or technique. For a genuinely technical task, give precise inputs,
-the needed output and stopping condition instead.
+For open-ended work, delegate mathematical responsibility: communicate the
+question, why it matters, actual objects and hypotheses, established inputs,
+unexplained phenomena and authority to reconsider the approach within scope.
+Bound the initial commitment, not the technique or answer. For technical
+tasks, specify precise inputs, output and stopping condition.
 
-Select context by intellectual responsibility. Independent explorers need
-the central question, constraints, relevant corpus access and current
-authoritative mathematics, but not the lead's preferred new proposal or
-earlier verdict before forming an assessment. Developers need the motivating
-geometry and dependencies; critics need the controlling question, actual
-proposals, alternatives and evidence; technical workers need their precise
-inputs. A proof verifier needs the complete statement, argument and required
-premises without prior acceptance judgments. Do not withhold mathematical
-evidence in the name of independence or load unrelated history in the name
-of completeness. Refresh the authoritative repository state when relying
-on an inherited research conclusion.
+Select context by responsibility. Independent exploration needs the central
+question, constraints, canonical mathematics and corpus access before the
+lead's preferred proposal; development needs motivating geometry and
+dependencies; criticism needs actual proposals, alternatives and evidence;
+technical work needs precise inputs. Proof verification needs complete
+mathematical evidence without earlier acceptance judgments. Refresh the
+authoritative repository state when relying on inherited conclusions.
 
-Choose model capability and reasoning effort by the intellectual demand and
-available platform controls. Strong reasoning belongs in difficult discovery,
-strategic judgment and consequential proof assessment. Routine retrieval,
-mechanical edits and deterministic checks need not consume the same resources;
-literature synthesis and computational interpretation may demand deep
-mathematical reasoning. Escalate when a task exceeds the assigned capability.
-Do not assume a newer model, higher effort or more parallel workers is
-automatically better. Preserve enough capacity to assess and integrate work;
-avoid delegating work merely for concurrency. User-specified routes govern.
+Allocate model and effort by intellectual demand and available controls.
+Reserve deep reasoning for difficult discovery, strategic judgment and
+consequential review. Use lighter adequate resources for retrieval and routine
+edits, scripts for deterministic checks; escalate when needed. Neither newer
+models, greater effort nor more concurrency guarantee better mathematics.
+Preserve capacity to assess and integrate findings. Explicit user routes govern.
 
-Reports return mathematical findings, supporting evidence, limitations and
-potential consequences to the parent. The lead decides whether to develop,
-challenge, redirect or stop. Reuse relevant work and retire agents when
-retained context no longer serves the inquiry. For consequential verification
-use the [fresh-context review standard](#evidence-and-review). No additional
-administrative lead, reporting framework or fixed retirement threshold is required.
+Reports return findings, evidence, limitations and potential consequences.
+The parent decides whether to develop, challenge, redirect or stop.
+Reuse relevant work and retire agents when their context no longer helps.
+No additional administrative hierarchy or reporting framework is required.
 
 ## Progressive mathematical retrieval
 
@@ -241,36 +211,29 @@ escalate only genuinely unresolved content, ownership or authority decisions.
 
 ## Choosing bounded work
 
-Use the [research judgment principles](#research-judgment-in-practice) to
-choose the mathematical question before the available calculation. Start
+Choose the mathematical question before the available calculation. Start
 from the active direction in [AGENTS.md](../AGENTS.md#current-research-direction),
-canonical mathematics and strongest applicable literature. Recover
-unexplained phenomena and neglected constructions; revisit parked approaches
-only when new mathematics could change the reason for stopping.
+canonical mathematics and strongest applicable literature. Recover neglected
+phenomena and constructions; revisit parked routes when new mathematics
+could change the reason for stopping.
 
 Bound the initial commitment, not the outcome. Identify the actual question,
-objects and hypotheses, known inputs, what remains unexplained, the expected
-understanding and an informative initial inquiry. Compare with the strongest
-relevant alternative when selecting a consequential direction. A promising
-connection deserves enough development to exhibit an actual construction,
-map, comparison or informative failure; merely listing analogies is not enough.
-An unresolved neighboring case alone does not justify classification or
-automatic follow-up.
+objects, hypotheses, known inputs, expected understanding and informative
+initial inquiry. Compare consequential directions with the strongest relevant
+alternative. Develop promising connections into actual constructions, maps,
+comparisons or informative failures, not just analogies. A neighboring
+unresolved case alone does not justify a classification.
 
-At a natural mathematical reassessment, ask what changed: did we uncover a
-mechanism, narrow a genuine uncertainty, discover a useful relationship, or
-just restate the original difficulty? Check the original question and exact
-objects before pursuing a surrogate. Repeated repairs that strengthen
-hypotheses, relocate the difficulty or multiply cases without explanation
-are reasons to reconsider the route, not automatic reasons to abandon it.
-When needed, seek an independent strategic assessment before committing
-further resources. Choose a better question, develop the current one, or stop
-with the precise remaining gap. Neither failure to prove a theorem nor lack
-of an immediate STCI bridge alone establishes diminishing returns.
+At reassessment, identify what changed in our understanding. Check the
+controlling question before pursuing a surrogate. Repeated repairs that
+strengthen hypotheses, relocate difficulties or multiply cases without
+explanation warrant reconsideration, not automatic abandonment. Seek an
+independent strategic assessment when useful. Continue, reframe or stop with
+the precise gap. Neither failure to prove a theorem nor absence of an
+immediate STCI bridge alone establishes diminishing returns.
 
-Keep intended implications and all restrictions explicit when making coverage
-claims. Use the existing task brief and ordinary review; no new checklist,
-approval stage or artificial output target is required.
+Keep implications and restrictions explicit in coverage claims. Use the
+existing task brief and review; no new checklist or approval step.
 
 ### UM1 scope and mathematical conventions
 
@@ -414,8 +377,6 @@ the choice against the strongest relevant alternative. A recommendation of a
 promising proof route needs a mathematical mechanism and an early stress test of
 its vulnerable assumption against available results, examples and failure models.
 A correct special-case theorem does not by itself justify widening its hypotheses.
-Reassess repeated repairs that relocate the difficulty or accumulate cases
-without yielding a mechanism; compare their actual contribution with alternatives.
 Exploratory value can justify an inquiry without a known proof bridge; distinguish
 that rationale from evidence for a proof strategy. Momentum, an existing rank and
 reviewer agreement are not comparative evidence. Preserve uncertainty when the
