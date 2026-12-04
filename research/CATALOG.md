@@ -115,6 +115,10 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0104](results/quadratic_residual_norm_parity.md) | Parity of contact from a rank-two residual norm | norm reduction and length additivity: accepted | [scope](results/quadratic_residual_norm_parity.md#scope) |
 | [STCI-R-0105](results/translated_arrangement_endpoint_planarity.md) | Formal planarity criterion at the endpoints of a translated arrangement | lowest normal coefficients and explicit smooth equations: accepted | [scope](results/translated_arrangement_endpoint_planarity.md#scope) |
 | [STCI-R-0106](results/opposite_sign_quartic_union_canonical_module.md) | Hilbert-Burch geometry and canonical module of the opposite-sign quartic union | Hilbert-Burch resolution and residual-line liaison: accepted | [scope](results/opposite_sign_quartic_union_canonical_module.md#scope) |
+| [STCI-R-0107](results/whole_cycle_cofactor_extension.md) | Whole-cycle local divisibility and the two-stage cofactor extension | purity, sheaf lifting and residual liaison: accepted | [scope](results/whole_cycle_cofactor_extension.md#scope) |
+| [STCI-R-0108](results/spectral_annihilator_stability.md) | Spectral stability of the nilradical annihilator | residue duality and connected reduced support: accepted | [scope](results/spectral_annihilator_stability.md#scope) |
+| [STCI-R-0109](results/unit_power_nilpotent_descent.md) | Unit powers cannot repair nilpotent descent defects | finite logarithm and minimal reduced exponent: accepted | [scope](results/unit_power_nilpotent_descent.md#scope) |
+| [STCI-R-0110](results/pure_normalization_quotient_descent.md) | Purity of the normalization quotient gives generic-to-global descent | support of the section obstruction: accepted | [scope](results/pure_normalization_quotient_descent.md#scope) |
 
 ## Arguments
 
@@ -166,7 +170,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0001: exhaustive normal and nonnormal carrier proof; joint premises []; proof `research/arguments/carriers/quartic_carrier_proof.md#why-a-degree-four-carrier-cannot-have-a-mate`; review accepted, inherited at `research/arguments/carriers/quartic_carrier_proof.md#9-verification-and-logical-boundaries`.
 - STCI-R-0002: recorded references (dependencies) [STCI-R-0001]; no synthesized accepted route.
 - STCI-R-0002: minimal-degree normalization and Cartier polarization; joint premises [STCI-R-0001]; proof `research/arguments/carriers/fixed_carrier_descent_and_cartier_models.md#cartier-singleton-models-the-complete-proof`; review accepted, inherited at `research/arguments/spectral/quadratic_root_and_blowup_incidence.md#independent-audit-cartier-rational-lifts-on-normalizations-of-arbitrary-degree`.
-- STCI-R-0003: divisorial relation and full conductor descent; joint premises []; proof `research/arguments/carriers/fixed_carrier_descent_and_cartier_models.md#4-an-exact-fixed-carrier-criterion-including-thick-support`; review accepted, inherited at `#current-mathematical-evidence`.
+- STCI-R-0003: divisorial relation and full conductor descent; joint premises [STCI-R-0110]; proof `research/arguments/carriers/fixed_carrier_descent_and_cartier_models.md#4-an-exact-fixed-carrier-criterion-including-thick-support`; review accepted, inherited at `#current-mathematical-evidence`.
 - STCI-R-0004: recorded references (dependencies) [STCI-R-0002, STCI-R-0003]; no synthesized accepted route.
 - STCI-R-0004: full conductor specialization and torsion cosets; joint premises [STCI-R-0003, STCI-R-0101]; proof `research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#actual-families-and-their-finite-phase-image`; review accepted, inherited at `research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#3-full-conductor-quotients-survive-specialization`.
 - STCI-R-0005: positive-normal algebraization and incompatible degree bounds; joint premises []; proof `research/arguments/spectral/finite_root_families_and_smooth_obstructions.md#positive-normal-algebraization-excludes-every-smooth-movement-two-formal-root`; review accepted, inherited at `research/arguments/spectral/finite_root_families_and_smooth_obstructions.md#characteristic-only-addendum-for-the-smooth-root-theorem`.
@@ -282,8 +286,8 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0087: quartic weight spaces and irreducible extreme components; joint premises [STCI-R-0084]; proof `research/arguments/torus/quartic_three_support_vanishing.md#quartic-weight-spaces`; review accepted, reconstructed at `#review`.
 - STCI-R-0087: two-support common-cubic reduction and marked carrier forms; joint premises [STCI-R-0084]; proof `research/arguments/torus/two_support_quartic_source_reduction.md#setup-and-the-all-degree-reduction`; review accepted, reconstructed at `#review`.
 - STCI-R-0087: residual conics and quartics on two-support carriers; joint premises [STCI-R-0084]; proof `research/arguments/torus/two_support_residual_conics.md#the-mate-on-each-conic`; review accepted, reconstructed at `#review`.
-- STCI-R-0088: marked row functional and global cofactor extension; joint premises [STCI-R-0083, STCI-R-0103]; proof `research/arguments/torus/whole_cycle_cofactor_transfer.md#2-a-canonical-functional-on-the-marked-row-obstruction`; review accepted, reconstructed at `#review`.
-- STCI-R-0088: spectral multiplication and the distinguished different section; joint premises []; proof `research/arguments/torus/annihilator_spectral_endomorphisms.md#3-the-different-supplies-one-distinguished-regular-spectral-product`; review accepted, reconstructed at `#review`.
+- STCI-R-0088: marked row functional and global cofactor extension; joint premises [STCI-R-0083, STCI-R-0103, STCI-R-0107]; proof `research/arguments/torus/whole_cycle_cofactor_transfer.md#2-a-canonical-functional-on-the-marked-row-obstruction`; review accepted, reconstructed at `#review`.
+- STCI-R-0088: spectral multiplication and the distinguished different section; joint premises [STCI-R-0108]; proof `research/arguments/torus/annihilator_spectral_endomorphisms.md#3-the-different-supplies-one-distinguished-regular-spectral-product`; review accepted, reconstructed at `#review`.
 - STCI-R-0089: the proper pair and its generic lengths outside characteristic two; joint premises []; proof `research/results/quartic_quintic_nonzero_first_moment.md#proof`; review accepted, reconstructed at `#review`.
 - STCI-R-0089: flatness over the integers and the characteristic-two collision; joint premises []; proof `research/results/quartic_quintic_nonzero_first_moment.md#arithmetic-specialization`; review accepted, reconstructed at `#review`.
 - STCI-R-0089: the entire translated mate system on the fixed quartic; joint premises []; proof `research/results/quartic_quintic_nonzero_first_moment.md#all-mate-degrees-on-this-quartic`; review accepted, reconstructed at `#review`.
@@ -308,6 +312,10 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0104: norm reduction and length additivity; joint premises []; proof `#proof`; review accepted, inherited at `research/results/sextic_single_spectral_quadric.md#review`.
 - STCI-R-0105: lowest normal coefficients and explicit smooth equations; joint premises []; proof `#proof`; review accepted, inherited at `research/results/arrangement_strata_and_orders.md#review`.
 - STCI-R-0106: Hilbert-Burch resolution and residual-line liaison; joint premises []; proof `#proof`; review accepted, inherited at `research/results/quartic_chow_pencil_classification.md#review`.
+- STCI-R-0107: purity, sheaf lifting and residual liaison; joint premises []; proof `#proof`; review accepted, inherited at `research/results/whole_cycle_cofactor_and_spectral_comparison.md#review`.
+- STCI-R-0108: residue duality and connected reduced support; joint premises []; proof `#proof`; review accepted, inherited at `research/results/whole_cycle_cofactor_and_spectral_comparison.md#review`.
+- STCI-R-0109: finite logarithm and minimal reduced exponent; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/conductor_descent_algebra.md#7-what-is-reusable-and-what-remains-to-compute`.
+- STCI-R-0110: support of the section obstruction; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/conductor_descent_algebra.md#7-what-is-reusable-and-what-remains-to-compute`.
 
 ## Research relationships (grouped)
 
@@ -461,3 +469,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0104: premise of STCI-R-0091 (ruling ramification and the parity of the local residual norm).
 - STCI-R-0105: premise of STCI-R-0082 (endpoint ranks, formal planarity and exceptional valuations).
 - STCI-R-0106: premise of STCI-R-0079 (endpoint contact, liaison residual genus, and canonical-module rigidity).
+- STCI-R-0107: premise of STCI-R-0088 (marked row functional and global cofactor extension).
+- STCI-R-0108: premise of STCI-R-0088 (spectral multiplication and the distinguished different section).
+- STCI-R-0109: no declared backlinks.
+- STCI-R-0110: premise of STCI-R-0003 (divisorial relation and full conductor descent).

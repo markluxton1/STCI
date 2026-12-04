@@ -188,39 +188,7 @@ regular different section; its regularity alone is already proved.
 
 ## 4. Why the entire annihilator is generally not spectrally stable
 
-There is an exact criterion:
-\[
-             QL\subseteq L
- \quad\Longleftrightarrow\quad \text{all spectral values \(q_i\) are equal}.
-                                                                    \tag{AE10}
-\]
-Here \(QL\) is formed in \(L_K\). Indeed residue identifies
-\(L=C_B^*(-e)\). If \(Q\) preserves \(L\), duality makes multiplication by
-\(q\) preserve \(C_B^{**}\). Applying it to \(1\) puts
-\(q\in(C_B^{**})_0=H^0(Y,\mathcal O_Y)\).
-The reduced projective support \(Y\) is connected: all its translated
-components pass through the same two endpoints. Since it is reduced and
-proper over the algebraically closed field, this space is \(k\). Thus
-all its branch values agree. Conversely, when they all equal \(q_0\),
-\(q-q_0\in D_K\) annihilates \(L_K\), so \(Q\) acts as \(q_0I\) on \(L\).
-
-On the translated interior \(q_0\ne0\), so such stability would give
-\(M_1=mq_0\ne0\) in characteristic zero. This is a conditional
-consequence, not an assertion that a stable actual source exists. It
-explains why global stability of the annihilator cannot be adopted as a
-sufficient vanishing mechanism.
-
-One can enlarge \(L\) to the finite graded \(B\)-module
-\[
- L^{\mathrm{sp}}=\sum_{j=0}^{s-1}Q^jL\subset L_K,\qquad
- s=\#\{\text{distinct }q_i\}.
-\]
-The squarefree polynomial \(\prod_q(T-q)\) annihilates \(Q\) on \(L_K\);
-it proves finiteness and stability of this sum. This changes the lattice.
-Its generic characteristic polynomial still has only four copies of each
-full paired support value, rather than \(4n_i\). A spectral completion of
-the annihilator therefore does not recover the original weighted source
-characteristic polynomial or preserve its central marked maps automatically.
+By [R-0108](../../results/spectral_annihilator_stability.md), residue duality and connectedness give \(QL\subseteq L\) if and only if all \(q_i\) agree (AE10). In that case \(Q\) acts as \(q_0I\) on \(L\) and \(M_1=mq_0\ne0\) in characteristic zero. This is conditional on an actual source, not an existence assertion. For distinct marks the finite enlargement \(L^{\mathrm{sp}}=\sum_{j=0}^{s-1}Q^jL\), with \(s=\#\{q_i\}\), is stable but changes the lattice and does not retain the weighted generic polynomial or automatically preserve the central marked maps.
 
 ## 5. The row adjustment is equality of actual multiplication maps
 

@@ -13,7 +13,7 @@ dependencies: []
 proofs:
   - name: divisorial relation and full conductor descent
     at: "research/arguments/carriers/fixed_carrier_descent_and_cartier_models.md#4-an-exact-fixed-carrier-criterion-including-thick-support"
-    using: []
+    using: [STCI-R-0110]
     review:
       state: accepted
       basis: inherited
@@ -54,7 +54,7 @@ Necessity comes from pulling back the mate divisor. For sufficiency, torsion of 
 
 ## Consequences and limitations
 
-The descending lattice is saturated relative to Lambda and has a finite support-covering test using its nonnegative cone. This is not a general effective algorithm: class groups and conductor unit maps remain to be computed. In characteristic zero, residual torsion alone does not ensure that a particular unit descends; the nilpotent logarithmic defect must vanish. Split residual phases may have unbounded orders.
+The descending lattice is saturated relative to Lambda and has a finite support-covering test using its nonnegative cone. This is not a general effective algorithm: class groups and conductor unit maps remain to be computed. In characteristic zero, residual torsion alone does not ensure that a particular unit descends; the [unit-power lemma R-0109](unit_power_nilpotent_descent.md) explains why the nilpotent logarithmic defect must vanish. Split residual phases may have unbounded orders.
 
 For a singleton branch when X is generically regular along C, set a=H^2, c=H.Gamma, g=gcd(a,c). Let t be the order of (a/g)[Gamma]-(c/g)[H], and E the full-conductor unit order of the resulting primitive upstairs section. A mate exists exactly when both are finite; possible mate degrees are k*t*E*c/g for positive integers k. This formula requires all the singleton and generic-regularity assumptions.
 

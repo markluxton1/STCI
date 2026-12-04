@@ -60,51 +60,7 @@ replace the actual R-subspace membership test (1).
 
 ## 2. Powering cannot repair unit nilpotent jets
 
-Assume more generally that `R ⊂ T` is a finite extension of Noetherian
-Q-algebras, and q∈T is a unit. Write Rred and Tred for their reductions.
-The induced map Rred→Tred is injective: a member of R which is nilpotent
-in T is already nilpotent in R.
-
-**Unit jet lemma.** If qred belongs to Rred, then
-
-    q^k ∈ R for one positive k  ⇔  q ∈ R.        (2)
-
-Proof. Integrality shows that qred is a unit in Rred: an element of Rred
-which becomes a unit in the integral extension Tred cannot lie in a
-maximal ideal, by lying over. Choose a lift r∈R of qred. The nilradical
-of R is nilpotent, so r is a unit of R. Now q/r=1+n with n in the
-nilradical N of T; N is nilpotent. Finite polynomials define
-
-    log(1+n)=n−n^2/2+n^3/3−...,
-    exp(z)=1+z+z^2/2!+...,
-
-on N, and they are inverse. If q^k∈R, then (q/r)^k∈R and
-
-    k log(q/r)=log((q/r)^k) ∈ R.
-
-Since k is invertible, log(q/r)∈R∩N. Taking its finite exponential gives
-q/r∈R and hence q∈R. The reverse implication is immediate. This proof
-retains every nilpotent layer of T; it is not a first-jet argument.
-
-There is a useful exact reformulation. For a unit q define
-
-    Ered={n∈Z : qred^n ∈ Rred^×}.
-
-This is a subgroup of Z. If Ered={0}, no positive full power descends.
-Otherwise write Ered=dZ with d≥1. Then the set of positive full
-descending powers is either empty or precisely
-
-    {d,2d,3d,...}.                               (3)
-
-Indeed, a successful k has k=dm. Applying (2) to the unit q^d shows
-that (q^d)^m∈R forces q^d∈R. Conversely its multiples then descend.
-Thus the nilpotent structure can invalidate every reduced candidate,
-but cannot force a larger multiple of the reduced minimum d to become
-the first successful power.
-
-The unit condition is essential. For A=k[t^2,t^3]⊂B=k[t], q=t does not
-descend whereas every q^k with k≥2 does. Its conductor residue is
-nilpotent and is not a unit.
+By [R-0109](../../results/unit_power_nilpotent_descent.md), for a finite inclusion of Noetherian Q-algebras R⊂T and a unit q whose reduced image belongs to Rred, q^k∈R for some positive k if and only if q∈R (2). More generally, if the reduced exponent group is dZ with d>0, the full positive exponents are either empty or exactly the positive multiples of d (3). If the reduced exponent group is zero, no positive full power descends. The finite logarithm proof retains every nilpotent layer. The unit restriction cannot be removed: the cusp k[t^2,t^3]⊂k[t] has t^k descending for k≥2 but not t.
 
 ## 3. Reduced generic phases and the unibranch bound
 
@@ -164,29 +120,7 @@ unit locus, but not on every unit locus of a normalization.
 
 ## 4. Purity converts generic full membership into global descent
 
-Let ν:S→X be a finite birational normalization of an integral surface,
-and let
-
-    M=ν_*O_S/O_X.
-
-Assume M is pure of dimension one: it has no nonzero coherent subsheaf
-supported on finitely many points. If L is invertible on X, then a global
-section s of ν^*L descends to a section of L if and only if its germ
-belongs to L at every generic point of Supp(M).
-
-Proof. Its image σ in M⊗L is a global section. If its generic germs
-vanish, the coherent subsheaf generated locally by σ has finite support.
-Purity makes this subsheaf zero, so σ=0 and s descends. Necessity follows
-from the defining exact sequence. For a one-dimensional Cohen–Macaulay
-module, purity follows either from a nonzerodivisor killing no finite
-length submodule, or from the absence of embedded associated primes;
-the latter is [Stacks, Lemma 10.103.7](https://stacks.math.columbia.edu/tag/00N2).
-
-It is essential that these generic tests use the full Artinian conductor
-algebras, rather than only their residue fields. Purity removes an extra
-obstruction supported at finitely many points only after the entire
-generic obstruction has vanished. The example in section 1 fails this
-full generic test.
+Apply [R-0110](../../results/pure_normalization_quotient_descent.md). For a finite birational normalization ν:S→X of an integral surface with pure one-dimensional quotient M=ν_*O_S/O_X, a section of ν^*L for an invertible L descends exactly when its obstruction vanishes at every generic point of Supp(M). This uses full Artinian membership, not just residue-field tests. The depth argument for the fixed Cohen–Macaulay carrier supplies the purity hypothesis separately.
 
 ## 5. Exact application to the quintic A4 lane
 

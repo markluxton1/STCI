@@ -85,7 +85,7 @@ in `A_eta`, because `phi(v)` is torsion. At the generic point of `C`,
 if it is itself a conductor curve, `Q_v` vanishes on **all** branches
 above `C`. In the semilocal normal one-dimensional normalization ring, conductor membership can be checked in its DVR localizations at those branches. A sufficiently large power therefore belongs to the actual conductor ideal. Such a power
 automatically belongs to `O_X,eta`. Take a common multiple large
-enough for both requirements. The [purity/depth argument](conductor_descent_algebra.md#4-purity-converts-generic-full-membership-into-global-descent) gives global descent to `L^(Nd)`. Its pullback still has full
+enough for both requirements. The [generic-to-global purity lemma R-0110](../../results/pure_normalization_quotient_descent.md) gives global descent to `L^(Nd)`. Its pullback still has full
 support `W`; surjectivity of `nu` gives zero support exactly `C`.
 
 If `X` is a degree-`a` hypersurface in `P^3` and `L=O_X(1)`, every
