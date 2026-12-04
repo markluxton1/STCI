@@ -10,7 +10,7 @@
 
 ## Coverage of the conversation, in order
 
-The [complete chronological coverage table](https://github.com/markluxton1/STCI/blob/10800788325e90fb0d40589d401190f439a9bfaf/research/arguments/torus/chow_homogeneous_endpoint_conversation_coverage.md#coverage-of-the-conversation-in-order)
+The [complete chronological coverage table](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/arguments/torus/chow_homogeneous_endpoint_conversation_coverage.md#coverage-of-the-conversation-in-order)
 is retained at an immutable Git snapshot. Its mathematical derivations and
 scope are in the following owners:
 
