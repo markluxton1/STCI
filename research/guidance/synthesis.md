@@ -32,7 +32,7 @@ as established inputs. Resolve comparisons with existing constructions when
 they determine value; otherwise state the uncertainty. Repeating compatible
 accounts or unchanged gap labels is not synthesis.
 
-**Stop only after a full pass finds no material change** in justified
+**Declare synthesis stable only after a full pass finds no material change** in justified
 generality, implications, connections, gaps or research decisions. No fixed
 round count, novelty quota or reviewer agreement substitutes for this.
 Unavailable evidence or genuinely new research may leave a precise gap;
