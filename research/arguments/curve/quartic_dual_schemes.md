@@ -4,7 +4,9 @@ The fixed marked system is \(C=[s^4:s^3t:st^3:t^4]\), over an algebraically clos
 
 <a id="quartic-dual-intersections"></a>
 
-## Three dual surfaces and their full intersection schemes
+## Dual intersections and the complete Jacobian scheme
+
+### Three dual surfaces and their full intersection schemes
 
 Dual coordinates \([A:B:C:D]\) mean the hyperplane
 \(Ax_0+Bx_1+Cx_2+Dx_3=0\). Its section on the parameter line is
@@ -32,7 +34,7 @@ Write \(\Delta\) for the ordinary discriminant of
 \(A+Bu+Cu^3+Du^4\), interpreted homogeneously as the binary-quartic
 discriminant. Thus \(C^\vee=V(\Delta)\).
 
-## 2. The invariant bridge
+### 2. The invariant bridge
 
 **Proposition 1.** There are exact polynomial identities
 \[
@@ -79,7 +81,7 @@ Equation (1) does not assert that \(C^\vee\) is globally a product of a
 cusp with a curve. The map given by the invariant expressions can have
 critical loci; local singular-scheme analysis must retain that map.
 
-## 3. Full intersection with the dual cubic
+### 3. Full intersection with the dual cubic
 
 **Proposition 2.** The full projective scheme intersection is
 \[
@@ -179,7 +181,7 @@ The last factor is the colength-one endpoint correction. Thus the full
 inverse ideal and the strict Cartier curve differ even though the
 pullback of their union with the endpoint fibers is principal.
 
-## 4. Full intersection with the dual quadric
+### 4. Full intersection with the dual quadric
 
 **Proposition 3.** The full projective scheme intersection is
 \[
@@ -241,7 +243,7 @@ provides its interpretation and the Gauss maps. The minus and plus
 signs in (8) and this last equation cannot be interchanged. In
 particular \(\Gamma_Q\), \(O\), and this third quartic are distinct.
 
-## 5. Full dual intersections versus common-point traces
+### 5. Full dual intersections versus common-point traces
 
 The quadric-tangent section of the conormal surface maps to
 \(\Gamma_Q\), while the closure of the Gauss trace of \(R\) along
@@ -280,9 +282,9 @@ triple-intersection scheme if it is needed.
 
 <a id="quartic-dual-singular-scheme"></a>
 
-## Jacobian scheme and the two embedded endpoint classes
+### Jacobian scheme and the two embedded endpoint classes
 
-## 2. A compact global equation and the exact Jacobian ideal
+### 2. A compact global equation and the exact Jacobian ideal
 
 Write a plane section as
 \[
@@ -327,7 +329,7 @@ and the two hyperosculating planes, viewed as points of the dual space, are
 e_0=[0:0:0:1],\qquad e_\infty=[1:0:0:0].
 \]
 
-## 3. Generic transverse structures
+### 3. Generic transverse structures
 
 **Proposition.** Away from \(e_0,e_\infty\), the singular scheme is a
 curvilinear double structure along the osculating quartic and each pencil
@@ -367,7 +369,7 @@ multiplicities, is therefore
 \]
 Zero-dimensional embedded pieces do not change this degree.
 
-## 4. The two embedded endpoint points
+### 4. The two embedded endpoint points
 
 Define a homogeneous quintic
 \[
@@ -454,7 +456,7 @@ U/J\cong (S/(B,C,AD))(-5),
 The elementary local proof proves the corresponding sheaf statement;
 the exact graded equality is independently checked in the replay.
 
-## 5. A finite global presentation of the unmixed part
+### 5. A finite global presentation of the unmixed part
 
 For readers who need explicit ideals, set
 \[
