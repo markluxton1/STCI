@@ -19,6 +19,8 @@ records their precise hypotheses. The
 links to the immutable pre-counterexample classification. Use the current
 [catalog](../../CATALOG.md) to locate statements and proof routes.
 
+For targeted retrieval, start with the [framework assessment](#ii-framework-by-framework-assessment), [literature and applicability](#iii-relevant-literature-strongest-applicable-statements-and-non-implications), or [upward mathematical comparisons](#iv-upward-iteration-what-newly-changes). The detailed source discussion separates [residue and deformation](#source-fibers-residues-and-deformation), [linkage and graph comparisons](#actual-linkage-endpoint-and-graph-comparisons), [spectral collisions](#spectral-collision-coverage-and-remaining-source-incidence), and [Chow fibers](#chow-fibers-and-the-all-cases-cusp-comparison). For the conclusions, use [quartic mates and the marked cusp](#quartic-mates-and-the-marked-cusp), [balance hypotheses](#balance-and-actual-source-hypotheses), [embedded information](#embedded-realization-information), or [sole support and arithmetic](#remaining-sole-support-question-and-arithmetic-specialization). The [six-perspective review record](#disposition-of-the-six-perspectives) is separate from those mathematical conclusions.
+
 ## I. What the geometric arguments explain
 
 The [source-to-Chow transfer comparison](actual_pair_to_chow_transfers.md)
@@ -281,6 +283,8 @@ so the norm exclusion does not dispose of this constructive family.
 
 ## V. Bounded source questions and geometric alternatives
 
+### Source fibers, residues and deformation
+
 The equations-to-residue comparisons describe source fibers and the
 data that Chow and spectral projection forget. For balance they retain
 source hypotheses that can now be checked against the nonzero-moment
@@ -349,6 +353,8 @@ are different finite-test limitations. Neither imposes the entire translated
 cycle or a prescribed higher multiplicity on \(C\), and neither rules
 out source-dependent, growing-depth support criteria. The full residue
 tower gives a way to study source fibers and collisions.
+
+### Actual linkage, endpoint and graph comparisons
 
 The [source comparison](chow_source_compatibility_synthesis.md) retains
 the original presentation of \(J\), \(\tau J\), their sum and intersection
@@ -497,6 +503,8 @@ from the first coefficient they can recover on a specified family.
 
 ### Synthesis coverage and stopping judgment
 
+#### Quartic mates and the marked cusp
+
 **Actual quartic mates.** Three or more distinct translates force a
 balanced cycle in every quartic mate degree, by a full invariant limit
 of the same degree type. In \((4,5)\) the one-character strata are
@@ -546,6 +554,8 @@ the weighted Chow divisor.
 · [Longitudinal cuts](separated_longitudinal_cusp_cut.md)
 · [Endpoint contraction](spectral_cusp_endpoint_contraction.md)
 
+#### Balance and actual-source hypotheses
+
 **Endpoint and residual hypotheses for balance.** The embedded cuts
 determine the framed jet. A suitable one-end scaling, joint endpoint
 exchange, or framed local reflection forces vanishing on the stated
@@ -578,6 +588,8 @@ class, and realization there remain open.
 · [Seven-support bound](paired_conormal_endpoint_separation.md#five-reduced-residual-branches-in-type-68)
 · [Auxiliary plane cuts](marked_pairing_rao_socle.md#the-auxiliary-plane-cut-dichotomy)
 
+#### Embedded realization information
+
 **What the source comparisons retain.** On the Weierstrass traits
 the framed residual line jet determines the same moment, while the
 actual linked curves have arc-dependent punctual modules. Canonical
@@ -597,6 +609,8 @@ realization image or embedded lifts across collisions.
 · [Complete-pencil theorem](chow_source_parameter_geometry.md#what-a-complete-moving-pencil-forces-on-every-mate)
 · [Quintic support cap](chow_source_parameter_geometry.md#a-quintic-generator-can-contain-at-most-four-supports)
 · [Crossed-parity incidence](sign_source_controls.md#exact-translated-cycle-incidence-in-the-parity-family)
+
+#### Remaining sole-support question and arithmetic specialization
 
 **Sole support.** The quartic–quintic witness has two distinct
 spectral marks. On the one-mark stratum, the ruling comparison
