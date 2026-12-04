@@ -1,6 +1,6 @@
 # First-moment reinterpretation: inherited Result crosswalk
 
-**Retired historical index.** The [complete November 23 snapshot](https://github.com/markluxton1/STCI/blob/ba8ffb245535d76aea29dc533320cc655a635152/research/arguments/torus/universal_first_moment_result_crosswalk.md)
+**Retired historical index.** The [complete November 23 snapshot](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/arguments/torus/universal_first_moment_result_crosswalk.md)
 classifies 84 inherited Results by relevance to the former universal first-moment
 conjecture (44 possible bridges, 11 direct inputs, 25 controls, 4 background).
 It is preserved at an immutable Git commit, not a current inventory or a
