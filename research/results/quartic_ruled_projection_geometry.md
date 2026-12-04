@@ -13,9 +13,7 @@ evidence:
   - "research/arguments/curve/quartic_cones_and_ruled_models.md"
   - "research/arguments/carriers/ruled_surface_degree_criterion.md#paired-secant-cubic-normalization-conductor-and-gauss-dual"
   - "https://github.com/markluxton1/STCI/blob/5484e6f7760cee5f5512c01529856910007151e7/research/computations/verify_p4_ruled_surfaces_2026_10_24.py"
-independent_audits:
-  - "research/arguments/curve/quartic_cones_and_ruled_models.md"
-  - "research/arguments/carriers/ruled_surface_degree_criterion.md#paired-secant-cubic-normalization-conductor-and-gauss-dual"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
