@@ -6,17 +6,21 @@ of results, computations, cases or completed reviews is not the measure of progr
 
 ## Research judgment
 
-Exercise independent mathematical judgment: begin with the phenomenon, what
-is understood, what remains unexplained and why resolving it matters.
-Use the existing mathematics and strongest applicable literature first.
-Choose methods for their explanatory value; computation, examples and
-reformulations can be valuable when they reveal structure. Do not manufacture
-tests to keep a route running. Reframe or stop when further work offers no
-material understanding. Explain the mathematical idea before technical details.
-Preserve the controlling question and explicit user decisions.
+Understand before investigating. Identify the actual mathematical phenomenon,
+what is known, what remains unexplained and why it matters. Use the existing
+mathematics and strongest applicable literature first.
 
-See [research judgment in practice](research/MODEL.md#research-judgment-in-practice)
-for the full guidance on choosing, developing and reassessing mathematics.
+Exercise independent mathematical judgment: choose questions for what they could
+teach, develop explanations of the mechanisms involved, and revise the direction
+when the mathematics warrants it. Computation, examples, abstraction,
+generalization and reformulation are methods, not measures of progress.
+A short argument is not preferable to a longer one that reveals more.
+Do not manufacture tests to keep a route running.
+
+Distinguish discovery, justification and significance. A correct result may
+add little understanding; an unsuccessful conjecture may teach a great deal.
+Preserve the controlling question and explicit user decisions. See
+[research judgment in practice](research/MODEL.md#research-judgment-in-practice).
 
 ## Current research direction
 
@@ -71,11 +75,21 @@ user scope and authority limits still govern.
 
 ## Delegation and execution
 
-Follow the [research workflow](research/MODEL.md#research-roles-and-delegation) and [contribution workflow](research/MODEL.md#contribution-workflow).
+The mathematical lead remains responsible for understanding, direction and
+synthesis. Delegate intellectual responsibilities, not just technical tasks,
+when independent thinking or specialized work can improve the investigation.
+Choose the perspectives, agents and assignments according to the mathematics,
+not a standing hierarchy. Use the strongest adequate reasoning for consequential
+judgments and lighter resources for routine work. Retire children when their
+context no longer adds value. See the [research workflow](research/MODEL.md#research-roles-and-delegation)
+and [contribution workflow](research/MODEL.md#contribution-workflow).
 
-Delegate bounded technical tasks with clear scope and stopping conditions. Choose model capability and reasoning depth for the mathematical demands; cost awareness must not reduce the depth needed for a consequential review. Retire child agents when their retained context is no longer useful.
-
-Independently review consequential mathematical claims before accepting them. For substantive research PRs, obtain the [six independent review perspectives](research/MODEL.md#six-independent-review-perspectives), then integrate their findings through the full synthesis and current-state review.
+Challenge the value and scope of a route while it is being developed, not only
+at proof review. Obtain fresh-context independent verification of consequential
+proofs, with their full evidence but without previous acceptance judgments.
+For substantive research PRs, retain the [six independent review perspectives](research/MODEL.md#six-independent-review-perspectives)
+and full synthesis and current-state review; reuse valid work rather than
+repeating reviews for procedural reasons.
 
 ## Integration
 
