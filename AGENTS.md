@@ -1,7 +1,9 @@
 # STCI research
 
-Advance mathematical understanding of the unrestricted STCI problem, not the
-number of results, computations or completed reviews.
+Advance mathematical understanding of the unrestricted STCI problem: is
+the fixed rational quartic \(C=[s^4:s^3t:st^3:t^4]\subset\mathbf P^3\)
+a set-theoretic complete intersection in characteristic zero? Judge progress
+by understanding, not the number of results, computations or reviews.
 
 ## Research judgment
 
@@ -12,38 +14,32 @@ objective, exercise independent judgment, and change direction when warranted.
 
 ## Current research direction
 
-UM1 (first spectral Chow moment vanishing for all proper homogeneous CIs with
-entire translated support in characteristic zero) is false by the
-[quartic–quintic counterexample](research/results/quartic_quintic_nonzero_first_moment.md).
-The unrestricted single-quartic STCI question remains open. Consult the
-[current strategic reassessment](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment).
-Study realization of weighted arrangements, what Chow projection and the
-spectral cusp recover, and what depends on the carrier and mate. Retain the
-scope of surviving vanishing results. Use homogeneous Chow coordinates and
-justify the actual source, full-ideal limit and moment preservation in
-degeneration arguments.
+The problem is open. The
+[strategic queue](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+owns the current research selection, not standing instructions. Treat its
+priorities as revisable judgments, subject to explicit user decisions.
+Consult it to continue existing work or after forming an independent
+assessment when reconsidering direction.
 
 ## Research context
 
-**Before directing research**, the mathematical lead reads
-[judgment](research/guidance/judgment.md),
-[delegation](research/guidance/delegation.md),
-[synthesis](research/guidance/synthesis.md), and the applicable
+**Before directing research**, the lead reads
+[judgment](research/guidance/judgment.md) and
+[delegation](research/guidance/delegation.md).
+Choose [continuation or independent reassessment](research/guidance/delegation.md#starting-a-research-lead)
+according to the assignment. Retrieve current mathematical facts from their
+owners; do not rely on inherited conversation. Apply relevant
 [mathematical conventions](research/guidance/conventions.md).
-Read the [central problem](research/MAP.md#central-problem-and-research-selection)
-and current research state; do not rely on inherited conversation for
-authoritative conclusions. Before reviewing or integrating, read
-[review](research/guidance/review.md) and the relevant
-[workflow](research/guidance/workflow.md) and
+Before substantive synthesis, read [synthesis](research/guidance/synthesis.md);
+before review or integration, read [review](research/guidance/review.md)
+and applicable [workflow](research/guidance/workflow.md) and
 [repository policy](research/guidance/repository.md).
 
-Delegated workers read the governing guidance for their intellectual
-responsibility and retrieve the actual mathematical inputs. The lead supplies
-the controlling question and relevant constraints, not its entire history.
-Use the [lane routes](research/INDEX.md#find-a-statement-proof-or-open-question),
+Delegated workers read guidance for their responsibility and retrieve actual
+mathematical inputs. Supply the controlling question and constraints, not
+the lead's entire history. Use [lane routes](research/INDEX.md#find-a-statement-proof-or-open-question),
 `python3 scripts/research.py frameworks`, `show ID`, `route LANE --compact`
-and `section ADDRESS`. [MODEL.md](research/MODEL.md) locates the complete
-policies; do not load all of them merely to find a source.
+and `section ADDRESS`. [MODEL.md](research/MODEL.md) locates policies.
 
 ## Mathematical standards
 
