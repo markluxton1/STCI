@@ -1,12 +1,12 @@
 # Context-efficient corpus inventory (structural baseline)
 
-This is a **structural inventory, not a mathematical review or completed proof classification**. It is an agent entry point for the *existing* Results / Arguments / Frameworks / Investigations corpus. Its baseline is the head of `chatgpt/math-content-consolidation` (PR #136) when this inventory branch was created. Do not infer proof equivalence, independence, or correctness from metadata alone.
+This is a **retired historical structural inventory, not a mathematical review or completed proof classification**. It records the earlier corpus consolidation; it is not the agent entry point for current research. Use the [research index](INDEX.md) and [generated catalog](CATALOG.md) instead. Its baseline is the head of `chatgpt/math-content-consolidation` (PR #136) when this inventory branch was created. Do not infer proof equivalence, independence, or correctness from metadata alone.
 
 For a file-by-file index of catalog-linked mathematical sources, see [CORPUS_FILE_INDEX.md](CORPUS_FILE_INDEX.md), extended by [87 verified Framework-linked files](CORPUS_LINK_CANDIDATES.md). The canonical [516-path snapshot inventory](CORPUS_TREE_INVENTORY.md) supersedes these preliminary partial indexes.
 
 ## Authoritative routes
 
-- [Research entry and six retrieval lanes](INDEX.md)
+- [Research entry and retrieval lanes](INDEX.md)
 - [Generated complete record catalog](CATALOG.md) — do not edit directly
 - [Result topic and legacy locators](results/INDEX.md)
 - [Framework map and cross-framework interfaces](MAP.md)
@@ -69,9 +69,9 @@ Do not mark a proof duplicate based on shared conclusions or similar titles. Do 
 
 ## Execution boundary
 
-**Current stage: structural inventory only.** No proof deduplication, topic splitting, new mathematics, or modifications to existing mathematical source files are authorized by this stage.
+**Historical stage: structural inventory only.** The original planning constraints below document the earlier audit, not current instructions. The current [MODEL.md](MODEL.md) governs new contributions.
 
-Next: inspect the complete files and catalog links by topic, identify candidate Result/proof ownership, and populate the inventory before moving text. Prioritize long mixed-topic files and repeated retrieval paths, not arbitrary size thresholds. A coherent long proof is preferable to fragmented short files.
+Historical next step: inspect the complete files and catalog links by topic, identify candidate Result/proof ownership, and populate the inventory before moving text. Prioritize long mixed-topic files and repeated retrieval paths, not arbitrary size thresholds. A coherent long proof is preferable to fragmented short files.
 
 After any subsequent refactor, validate `python3 scripts/research.py validate`, `python3 scripts/research.py catalog --check`, and `python3 scripts/check_markdown_links.py --anchors` where an execution environment is available. Compare the same representative Result-to-proof and Framework-to-question retrieval tasks before and after, counting actual text consumed; do not treat structural checks as mathematical verification.
 
