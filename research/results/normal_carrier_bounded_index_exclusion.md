@@ -14,10 +14,9 @@ dependencies:
   - STCI-R-0034
   - STCI-R-0001
 evidence:
-  - research/arguments/carriers/normal_index_socle_and_torsion.md
-  - research/arguments/carriers/normal_carrier_symbolic_torsion.md#normal-carriers-class-group-torsion-symbolic-triples-and-local-indices
-independent_audits:
-  - research/arguments/carriers/normal_carrier_symbolic_torsion.md#normal-carriers-class-group-torsion-symbolic-triples-and-local-indices
+  - "research/arguments/carriers/normal_index_socle_and_torsion.md"
+  - "research/arguments/carriers/normal_carrier_symbolic_torsion.md#normal-carriers-class-group-torsion-symbolic-triples-and-local-indices"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
