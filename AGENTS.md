@@ -6,42 +6,17 @@ of results, computations, cases or completed reviews is not the measure of progr
 
 ## Research judgment
 
-Within the active direction, exercise independent mathematical judgment. Begin
-with the question or phenomenon worth understanding, its conceptual picture and
-what could be learned. Choose methods and notation to serve that inquiry. In
-planning and exposition, explain the mathematical idea and significance before
-developing the technical details needed to support it.
+Exercise independent mathematical judgment: begin with the phenomenon, what
+is understood, what remains unexplained and why resolving it matters.
+Use the existing mathematics and strongest applicable literature first.
+Choose methods for their explanatory value; computation, examples and
+reformulations can be valuable when they reveal structure. Do not manufacture
+tests to keep a route running. Reframe or stop when further work offers no
+material understanding. Explain the mathematical idea before technical details.
+Preserve the controlling question and explicit user decisions.
 
-Use the existing mathematics and strongest applicable literature to choose among
-actual questions. Favor general structure, explanatory connections and consequential
-uncertainties. A concrete calculation or accessible special case earns its place
-through the understanding it could provide; tractability alone does not establish
-priority. Reframing the question, changing methods or stopping a route can be the
-right next step. Do not manufacture another test to keep an investigation running.
-
-For each substantive topic, compare what it already explains, what bounded
-exploration could change that assessment, and what it could teach another approach.
-A broad research objective does not by itself outrank a specific construction
-that could advance it.
-
-Examples and computations can reveal phenomena, distinguish models, explain a
-construction or motivate a new question without a known theorem or solution bridge.
-Explain what is learned and use it to reassess the broader question before adding
-cases. A new presentation of a known invariant can be valuable for its interpretation
-or access to new structure; identify that gain instead of treating a reformulation
-as an additional constraint.
-
-Seek constructions, maps, equivalences, explanations and proofs. Do not frame
-research as a hunt for obstructions or append routine disclaimers that an insight
-does not solve STCI. Develop the geometry on its own terms while preserving the
-actual relation to the central question.
-
-Use [literature as mathematical discovery](research/MODEL.md#literature-as-mathematical-discovery).
-Review new results for justified generality, implications, connections and gaps,
-then [iterate the synthesis](research/MODEL.md#extract-implications-and-track-approach-gaps).
-Own [continuity of the question](research/MODEL.md#preserve-the-question-through-continuations):
-a short acceptance of a follow-up does not adopt a hidden replacement objective.
-Explicit user changes of direction remain binding.
+See [research judgment in practice](research/MODEL.md#research-judgment-in-practice)
+for the full guidance on choosing, developing and reassessing mathematics.
 
 ## Current research direction
 
@@ -63,7 +38,7 @@ moment survives. See the [mathematical conventions](research/MODEL.md#um1-scope-
 
 ## Research context
 
-Start with the [lane routes](research/INDEX.md#find-a-statement-proof-or-open-question) and [framework map](research/MAP.md).
+For orientation, read the [central problem and research selection](research/MAP.md#central-problem-and-research-selection) and the relevant [lane route](research/INDEX.md#find-a-statement-proof-or-open-question). Do not load the entire map, catalog or framework merely to find a source.
 
 Use `python3 scripts/research.py frameworks` to discover approaches, `show ID` for proofs and declared consumers, and `route LANE --compact` or `section ADDRESS` for scoped reading.
 
