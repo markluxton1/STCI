@@ -11,9 +11,8 @@ scope:
 statement: "The full socle and conormal filtration identity n(lambda*d-L)=lambda*(n*d-2*M)+2*Delta holds, including intermediate torsion."
 dependencies: []
 evidence:
-  - research/arguments/normal-geometry/socle_and_loewy_bounds.md
-independent_audits:
-  - research/arguments/normal-geometry/socle_and_loewy_bounds.md
+  - "research/arguments/normal-geometry/socle_and_loewy_bounds.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
