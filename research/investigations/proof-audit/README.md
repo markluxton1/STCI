@@ -65,11 +65,11 @@ No determinant rank computes the decomposable higher-contact incidence.
 
 # Canonical Results/Arguments: evidence-bearing linear algebra inventory
 
-[Historical section](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#canonical-resultsarguments-evidence-bearing-linear-algebra-inventory). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
+[Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#canonical-resultsarguments-evidence-bearing-linear-algebra-inventory). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
 
 ## Archived snapshot material
 
-The [full historical workbench](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md) retains all 44 groups, classifications, branch comparisons and certificate locations. The current integration delta above remains in this file. The old inventories are not current instructions or proof certification; use exact proof owners and the [executable file-level appendix](executable-evidence.md) for present dependencies. The original section addresses below route to the matching archived text.
+The [full historical workbench](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md) retains all 44 groups, classifications, branch comparisons and certificate locations. The current integration delta above remains in this file. The old inventories are not current instructions or proof certification; use exact proof owners and the [executable file-level appendix](executable-evidence.md) for present dependencies. The original section addresses below route to the matching archived text.
 
 ## Version and scope
 
@@ -79,55 +79,55 @@ Canonical corpus: 74 typed Results, 86 files in results overall, 210 Argument Ma
 
 ## I. Core embedded-source, contact and deformation calculations
 
-[Historical section](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#i-core-embedded-source-contact-and-deformation-calculations). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
+[Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#i-core-embedded-source-contact-and-deformation-calculations). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
 
 ## II. Root incidence and spectral constructions
 
-[Historical section](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#ii-root-incidence-and-spectral-constructions). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
+[Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#ii-root-incidence-and-spectral-constructions). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
 
 ## III. Local cohomology common-ancestor computations
 
-[Historical section](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#iii-local-cohomology-common-ancestor-computations). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
+[Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#iii-local-cohomology-common-ancestor-computations). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
 
 ## IV. Carrier/projection and discriminant calculations
 
-[Historical section](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#iv-carrierprojection-and-discriminant-calculations). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
+[Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#iv-carrierprojection-and-discriminant-calculations). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
 
 ## V. Torus, arithmetic, and formal-algebra representations
 
-[Historical section](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#v-torus-arithmetic-and-formal-algebra-representations). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
+[Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#v-torus-arithmetic-and-formal-algebra-representations). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
 
 ## Coverage and unresolved audit work
 
-[Historical section](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#coverage-and-unresolved-audit-work). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
+[Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#coverage-and-unresolved-audit-work). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
 
 # STCI framework/investigation linear-algebra crosswalk
 
-[Historical section](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#stci-frameworkinvestigation-linear-algebra-crosswalk). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
+[Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#stci-frameworkinvestigation-linear-algebra-crosswalk). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
 
 ## Main conclusion
 
-[Historical section](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#main-conclusion). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
+[Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#main-conclusion). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
 
 ## Editorial proof-replacement target (not a research-priority ranking)
 
-[Historical section](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#editorial-proof-replacement-target-not-a-research-priority-ranking). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
+[Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#editorial-proof-replacement-target-not-a-research-priority-ranking). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
 
 ## Crosswalk of proof-bearing calculations (deduplicate against canonical inventory)
 
-[Historical section](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#crosswalk-of-proof-bearing-calculations-deduplicate-against-canonical-inventory). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
+[Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#crosswalk-of-proof-bearing-calculations-deduplicate-against-canonical-inventory). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
 
 ## Investigations and unperformed work (not independent evidence)
 
-[Historical section](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#investigations-and-unperformed-work-not-independent-evidence). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
+[Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#investigations-and-unperformed-work-not-independent-evidence). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
 
 ## Exclusions from counting
 
-[Historical section](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#exclusions-from-counting). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
+[Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#exclusions-from-counting). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
 
 ## Active branch
 
-[Historical section](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#active-branch). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
+[Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#active-branch). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.
 
 ### Executable evidence and retained certificates
 
@@ -155,4 +155,4 @@ Scope: pinned to [STCI main at `9b7f3075`](https://github.com/markluxton1/STCI/t
 
 ## Unmerged solution-search branch: separate delta
 
-[Historical branch comparison](https://github.com/markluxton1/STCI/blob/a838022bfab356c100bc40f7d788c5fb7428e5a2/research/investigations/proof-audit/README.md#unmerged-solution-search-branch-separate-delta). The branch state is that recorded in the snapshot, not a statement about present branches. Check the current mathematical owners and Git refs before applying its dispositions.
+[Historical branch comparison](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#unmerged-solution-search-branch-separate-delta). The branch state is that recorded in the snapshot, not a statement about present branches. Check the current mathematical owners and Git refs before applying its dispositions.
