@@ -59,7 +59,7 @@ h^1(\mathcal O_{Y_i}(d))\ge
 h^1(\mathcal O_{X_{a,b}}(d))\qquad(d\in\mathbf Z).
 \]
 The endpoint correction cannot change \(H^1(\mathcal O)\). The
-[section-cohomology proof](../arguments/torus/boundary_section_cohomology.md)
+[section-cohomology theorem R-0115](pure_boundary_section_cohomology.md)
 expresses the pure cohomology as the cokernel of one two-endpoint
 interpolation map for \(d\ge0\), or by the whole splitting profile of
 the free section hull for every integer \(d\). Neither follows just from
@@ -94,3 +94,5 @@ For the quadratic conductor, the [simultaneous selected-graph comparison](../arg
 uses these embedded lengths together with the graph's own embedded correction.
 The finite-modification indices in this result are not themselves quadratic
 conductor lengths; the additional comparison is required.
+
+The [involutive-boundary theorem R-0116](involutive_weight_limits_and_endpoint_contact.md) separately identifies the finite endpoint conormal map that must vanish for contact. Its vanishing is not implied by the length formula.

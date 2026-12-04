@@ -122,6 +122,9 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0111](results/doubled_divisor_picard_injectivity.md) | Picard injectivity on a doubled divisor of positive bidegree | ambient logarithmic Chern class and ruling cohomology: accepted | [scope](results/doubled_divisor_picard_injectivity.md#scope) |
 | [STCI-R-0112](results/rational_ample_curve_torsion_detection.md) | Local detection of Weil-class torsion along an ample rational curve | connected cyclic cover and ample support connectedness: accepted | [scope](results/rational_ample_curve_torsion_detection.md#scope) |
 | [STCI-R-0113](results/normal_carrier_hodge_and_exact_index.md) | Hodge equality and exact mate degrees on normal hypersurface carriers | Hodge index and flat-cohomological Lefschetz saturation: accepted | [scope](results/normal_carrier_hodge_and_exact_index.md#scope) |
+| [STCI-R-0114](results/normalized_hodge_almost_cartier_monoid.md) | Normalized Hodge matrix and actual almost-Cartier mate monoid | Hodge index, actual local Cartierness and Picard saturation: accepted | [scope](results/normalized_hodge_almost_cartier_monoid.md#scope) |
+| [STCI-R-0115](results/pure_boundary_section_cohomology.md) | Cohomology and section-hull restrictions on pure flat CI boundaries | finite correction, semicontinuity and projection splitting: accepted | [scope](results/pure_boundary_section_cohomology.md#scope) |
+| [STCI-R-0116](results/involutive_weight_limits_and_endpoint_contact.md) | Involutive weight limits and the finite endpoint contact obstruction | homogeneous bracket, saturation and constant-orbit localization: accepted | [scope](results/involutive_weight_limits_and_endpoint_contact.md#scope) |
 
 ## Arguments
 
@@ -322,6 +325,9 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0111: ambient logarithmic Chern class and ruling cohomology; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#independent-audit-double-divisor-picard-detection-and-nonreduced-moving-roots`.
 - STCI-R-0112: connected cyclic cover and ample support connectedness; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/normal_carrier_symbolic_torsion.md#normal-carriers-global-torsion-is-exactly-the-local-index-obstruction`.
 - STCI-R-0113: Hodge index and flat-cohomological Lefschetz saturation; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/normal_carrier_divisor_geometry.md#divisor-equality-and-local-socle-criteria-on-a-normal-carrier`.
+- STCI-R-0114: Hodge index, actual local Cartierness and Picard saturation; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices`.
+- STCI-R-0115: finite correction, semicontinuity and projection splitting; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/torus_hilbert_boundary.md#pure-quotient-cohomology-is-a-flat-boundary-obstruction`.
+- STCI-R-0116: homogeneous bracket, saturation and constant-orbit localization; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/torus_hilbert_boundary.md#involutivity-persists-through-the-full-torus-boundary`.
 
 ## Research relationships (grouped)
 
@@ -481,4 +487,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0110: premise of STCI-R-0003 (divisorial relation and full conductor descent).
 - STCI-R-0111: premise of STCI-R-0011 (doubled-divisor Picard injectivity and component degrees).
 - STCI-R-0112: no declared backlinks.
-- STCI-R-0113: premise of STCI-R-0035 (index bound and primitive symbolic triple contradiction).
+- STCI-R-0113: premise of STCI-R-0035 (index bound and primitive symbolic triple contradiction); superseded by STCI-R-0114.
+- STCI-R-0114: no declared backlinks.
+- STCI-R-0115: no declared backlinks.
+- STCI-R-0116: no declared backlinks.

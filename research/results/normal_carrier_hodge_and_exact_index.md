@@ -153,3 +153,5 @@ unbounded indices occur even in elementary local hypersurface models.
 ## Limitations
 
 The proof invokes the established Hodge index theorem and the stated complete-intersection Picard saturation and numerically trivial Picard results, not a new general Lefschetz theorem. It characterizes mate existence on a specified normal carrier in arbitrary characteristic; it does not decide which carriers satisfy equality. The [fixed-carrier conductor criterion R-0003](fixed_carrier_conductor_criterion.md) applies to nonnormal carriers under its separate hypotheses. The [rational-ample torsion detection theorem R-0112](rational_ample_curve_torsion_detection.md) is a distinct result on general normal surfaces. Pointwise socle identities, low-index exclusions and cyclic-cover Euler calculations in the source have their own assumptions.
+
+The broader [normalized Hodge and actual almost-Cartier monoid theorem R-0114](normalized_hodge_almost_cartier_monoid.md#supersession) subsumes this normal singleton criterion. The present proof is retained as the direct normal case and explains the exact-index argument independently of conductor notation.
