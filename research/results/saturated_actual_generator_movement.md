@@ -16,6 +16,16 @@ dependencies:
 evidence:
   - "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md"
 independent_audits: []
+
+proofs:
+  - name: actual generator filtration and movement-one arithmetic
+    at: "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#generator-sequence-and-movement-one"
+    using: 
+      - STCI-R-0010
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/normal-geometry/normal_flatness_and_filtered_ci.md#exact-arithmetic-support-and-boundary-checks"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -37,7 +47,7 @@ The actual-generator sequence 0 -> T -> O(-4a)⊕O(-4b) -> R -> 0, where deg T=-
 
 ## Proof, verification, and acceptance
 
-The generator-filtration quotient identifies the two original homogeneous equations with generators of the first-relation line, and R0010 provides the second quotient line. The independent audit verifies the nonsplitting argument, exact-order and joint-generation consequence, no-quadric-factor degree lower bound, and integral contradiction at epsilon one. The underlying graded-generator interface is preserved in the source and audited dependency note; its use here is reconstructed in the cited audit.
+The [generator-filtration proof](../arguments/normal-geometry/normal_flatness_and_filtered_ci.md#generator-sequence-and-movement-one) uses R-0010 and its second quotient-line degree calculation. Nonsplitting forces both original first symbols to be nonzero and jointly generate the relation line. Restriction to the unique quadric gives a,b>=3r; the integral determinant identity excludes movement one. The quadric argument does not need R-0001.
 
 
 ## Limitations
