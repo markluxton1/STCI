@@ -15,8 +15,18 @@ dependencies:
   - STCI-R-0002
   - STCI-R-0003
 evidence:
-  - "research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md"
+  - "research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#actual-families-and-their-finite-phase-image"
 independent_audits: []
+
+proofs:
+  - name: full conductor specialization and torsion cosets
+    at: "research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#actual-families-and-their-finite-phase-image"
+    using: 
+      - STCI-R-0003
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#3-full-conductor-quotients-survive-specialization"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -40,7 +50,7 @@ For the constructible phase image W=z(Z), the torsion points of W are a finite u
 
 ## Hypotheses and proof outline
 
-The original proof uses flattening and monic Noether-normalization equations before rational localization to preserve all generic conductor components on specialization. Finite Artinian matrix calculations retain the full nilpotent conductor defect. A finite root-ordering cover produces a phase tuple in a fixed torus. Laurent's theorem gives the torsion-coset envelope for the constructible phase image, with excluded parameter boundaries still excluded. The [independent review](../arguments/carriers/projection_torsion_and_rational_phase_bounds.md#2026-10-15-generalization-projection-torsion-coset-independent-review) records the corrections needed for specialization and confirms the result.
+The original proof uses flattening and monic Noether-normalization equations before rational localization to preserve all generic conductor components on specialization. Finite Artinian matrix calculations retain the full nilpotent conductor defect. A finite root-ordering cover produces a phase tuple in a fixed torus. Laurent's theorem gives the torsion-coset envelope for the constructible phase image, with excluded parameter boundaries still excluded. The [full-conductor specialization argument](../arguments/carriers/projection_torsion_and_rational_phase_bounds.md#3-full-conductor-quotients-survive-specialization) retains all generic components and nilpotent equations.
 
 ## Consequences for fixed C0
 
@@ -48,14 +58,8 @@ The three Cartier singleton models from [STCI-R-0002](cartier_singleton_lift.md)
 
 ## Evidence
 
-[Source theorem](../arguments/carriers/projection_torsion_and_rational_phase_bounds.md#2026-10-15-generalization-projection-torsion-coset-reduction).
-
-[Independent review (PASS with recorded corrections)](../arguments/carriers/projection_torsion_and_rational_phase_bounds.md#2026-10-15-generalization-projection-torsion-coset-independent-review).
+[Complete finite-phase-image theorem](../arguments/carriers/projection_torsion_and_rational_phase_bounds.md#actual-families-and-their-finite-phase-image).
 
 ## Limitations
 
 The torsion set and mate locus need not be constructible. The actual C0 projection-family phase images, torsion cosets, and admissible parameters remain uncomputed. This reduction does not address non-Cartier or multiple inverse lifts and does not settle the unrestricted STCI problem.
-
-## Current mathematical evidence
-
-The metadata identifies the live proof owners. Their statements retain the original theorem hypotheses and recorded independent reconstructions; consolidation does not imply an unrestricted conclusion. The full proof, unique corrections and necessary mathematical support are retained in those homes.
