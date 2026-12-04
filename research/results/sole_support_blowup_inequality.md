@@ -47,7 +47,7 @@ In particular the degree over T is \(c-rs\), including all scheme multiplicities
 which is (2). A vertical fiber has \(\xi\)-degree one and pulled-back M-degree zero, so its positive contribution is retained even if \(c-rs=0\).
 [Exceptional bundle convention](https://stacks.math.columbia.edu/tag/0FUT).
 
-## Applications and limitations
+## Limitations
 
 The [constant-section application in R-0077](connected_normal_directions.md#application-to-the-marked-constant-section)
 uses the actual normal bundle of the surviving section to obtain its
