@@ -12,8 +12,19 @@ statement: "No such all-orders formal Cartier lift exists. In particular, any su
 dependencies:
   - STCI-R-0005
 evidence:
-  - "research/arguments/spectral/spectral_pushforward_powers.md#saturated-duality-root-descent-and-embedded-formal-surfaces"
+  - "research/arguments/spectral/saturated_duality_and_moving_powers.md#smoothing-a-singular-movement-two-root-on-a-regular-formal-surface"
+  - "research/arguments/spectral/saturated_duality_and_moving_powers.md#regular-formal-surfaces-and-the-equal-split-root"
 independent_audits: []
+
+proofs:
+  - name: regular formal surface smoothing and opposing degree bounds
+    at: "research/arguments/spectral/saturated_duality_and_moving_powers.md#smoothing-a-singular-movement-two-root-on-a-regular-formal-surface"
+    using: 
+      - STCI-R-0005
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/spectral/saturated_duality_and_moving_powers.md#regularity-boundary"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -34,7 +45,7 @@ No such all-orders formal Cartier lift exists. In particular, any surviving all-
 
 ## Proof, verification, and acceptance
 
-The audit verifies p_*O_Z(7,-1)=O_P1(5)^r, generation and H1 vanishing, algebraization of an lci center, normalization preserving the formal regular branch, smoothing inside a smooth projective surface, and the contradictory ruled-model and plane-section numerical bounds. It explicitly checks use of singular-lci deformation references.
+The [regular-surface smoothing proof](../arguments/spectral/saturated_duality_and_moving_powers.md#smoothing-a-singular-movement-two-root-on-a-regular-formal-surface) uses p_*O_Z(7,-1)=O_P1(5)^r, generation and H1 vanishing, algebraization of the lci center, and smoothing on a fixed smooth projective surface. The degree comparison reuses the mechanism of R-0005, without assuming the singular root smooth in the exceptional surface. The [equal-split-root argument](../arguments/spectral/saturated_duality_and_moving_powers.md#regular-formal-surfaces-and-the-equal-split-root) gives a separate Hodge-index proof for that restricted class.
 
 
 ## Limitations
