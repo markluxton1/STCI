@@ -304,22 +304,7 @@ order two.
 
 ## 6. A fixed whole-cycle mate is one line
 
-Keep the integral carrier and generic-regularity hypotheses. For a fixed
-profile \(\sigma=\sum n_i[C_i]\), of total degree \(ab\), the kernel
-\[
- S_b/FS_c\longrightarrow
- \bigoplus_i\mathcal O_F(b)_{\eta_i}/
-                 \mathfrak m_{F,\eta_i}^{n_i}\mathcal O_F(b)_{\eta_i}
- \tag{WC15}
-\]
-has dimension zero or one. A nonzero class has at least those generic
-orders; degree exhaustion leaves exactly that entire Cartier cycle.
-For two such classes, their quotient is a unit at every codimension-one
-point: use equal orders in the DVRs at the \(C_i\), and units elsewhere.
-The integral hypersurface is \(S_2\), so this quotient and its inverse
-extend across the remaining codimension-two set. Projectivity makes
-them constants, proving uniqueness up to scalar modulo \(FS_c\).
-Normality away from the prescribed components is not required.
+Apply [R-0103](../../results/fixed_whole_cycle_mate_uniqueness.md#proof) to the fixed profile and integral carrier regular at its supported generic points. Its mate-order kernel (WC15) inside \(S_b/FS_c\) has dimension zero or one. Degree exhaustion fixes the entire cycle, and the S2 extension property then forces the ratio of two candidate sections to be a constant. This conclusion does not require normality away from the supported generic points.
 
 This bounds the fixed-profile mate kernel, not the whole space
 \(S_b/FS_c\). The original mate's existence and ambient lift do not

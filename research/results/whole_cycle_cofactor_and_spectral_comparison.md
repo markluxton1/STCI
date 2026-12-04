@@ -7,7 +7,7 @@ statement: "#statement"
 proofs:
   - name: marked row functional and global cofactor extension
     at: "research/arguments/torus/whole_cycle_cofactor_transfer.md#2-a-canonical-functional-on-the-marked-row-obstruction"
-    using: [STCI-R-0083]
+    using: [STCI-R-0083, STCI-R-0103]
     review:
       state: accepted
       basis: reconstructed
@@ -103,8 +103,8 @@ Meanwhile \(\tau G=2\gamma\) on \(R\), and the coefficient of \(h\) in
 Thus \(\tau G\) is not divisible by \(\tau F\) on \(R\) at \(P\).
 The obstruction occurs at the singular point of the conjugate carrier.
 
-For a fixed carrier and fixed entire multiplicity cycle, the exact
-mate-order kernel inside \(S_b/FS_{b-a}\) has dimension zero or one.
+By [R-0103](fixed_whole_cycle_mate_uniqueness.md), for a fixed carrier
+and fixed entire multiplicity cycle, the exact mate-order kernel inside \(S_b/FS_{b-a}\) has dimension zero or one.
 Thus the mate, if it exists, is unique up to scaling and allowed row changes;
 there is no independent mate freedom with which to repair these defects.
 

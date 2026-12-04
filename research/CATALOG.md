@@ -111,6 +111,7 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0100](results/saturated_flag_multiplication_determinant.md) | Multiplication determinant on a saturated curvilinear flag | adapted DVR basis and telescoping of valuations: accepted | [scope](results/saturated_flag_multiplication_determinant.md#scope) |
 | [STCI-R-0101](results/finite_algebra_unit_phase_criterion.md) | Exact unit-power descent in finite characteristic-zero algebras | canonical etale lifts and the logarithmic defect: accepted | [scope](results/finite_algebra_unit_phase_criterion.md#scope) |
 | [STCI-R-0102](results/cartier_ray_differential_obstruction.md) | Differential obstruction to descent along a prescribed Cartier ray | uniqueness of the pulled-back divisor and tangent-kernel test: accepted | [scope](results/cartier_ray_differential_obstruction.md#scope) |
+| [STCI-R-0103](results/fixed_whole_cycle_mate_uniqueness.md) | Fixed whole-cycle mate uniqueness on an integral carrier | degree exhaustion and codimension-one unit extension: accepted | [scope](results/fixed_whole_cycle_mate_uniqueness.md#scope) |
 
 ## Arguments
 
@@ -278,7 +279,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0087: quartic weight spaces and irreducible extreme components; joint premises [STCI-R-0084]; proof `research/arguments/torus/quartic_three_support_vanishing.md#quartic-weight-spaces`; review accepted, reconstructed at `#review`.
 - STCI-R-0087: two-support common-cubic reduction and marked carrier forms; joint premises [STCI-R-0084]; proof `research/arguments/torus/two_support_quartic_source_reduction.md#setup-and-the-all-degree-reduction`; review accepted, reconstructed at `#review`.
 - STCI-R-0087: residual conics and quartics on two-support carriers; joint premises [STCI-R-0084]; proof `research/arguments/torus/two_support_residual_conics.md#the-mate-on-each-conic`; review accepted, reconstructed at `#review`.
-- STCI-R-0088: marked row functional and global cofactor extension; joint premises [STCI-R-0083]; proof `research/arguments/torus/whole_cycle_cofactor_transfer.md#2-a-canonical-functional-on-the-marked-row-obstruction`; review accepted, reconstructed at `#review`.
+- STCI-R-0088: marked row functional and global cofactor extension; joint premises [STCI-R-0083, STCI-R-0103]; proof `research/arguments/torus/whole_cycle_cofactor_transfer.md#2-a-canonical-functional-on-the-marked-row-obstruction`; review accepted, reconstructed at `#review`.
 - STCI-R-0088: spectral multiplication and the distinguished different section; joint premises []; proof `research/arguments/torus/annihilator_spectral_endomorphisms.md#3-the-different-supplies-one-distinguished-regular-spectral-product`; review accepted, reconstructed at `#review`.
 - STCI-R-0089: the proper pair and its generic lengths outside characteristic two; joint premises []; proof `research/results/quartic_quintic_nonzero_first_moment.md#proof`; review accepted, reconstructed at `#review`.
 - STCI-R-0089: flatness over the integers and the characteristic-two collision; joint premises []; proof `research/results/quartic_quintic_nonzero_first_moment.md#arithmetic-specialization`; review accepted, reconstructed at `#review`.
@@ -300,6 +301,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0100: adapted DVR basis and telescoping of valuations; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/residuals/quasiprimitive_residual_cycles.md#a-uniform-first-normal-bound`.
 - STCI-R-0101: canonical etale lifts and the logarithmic defect; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md#4-the-logarithmic-defects-are-bounded-algebraic-equations`.
 - STCI-R-0102: uniqueness of the pulled-back divisor and tangent-kernel test; joint premises []; proof `#proof`; review accepted, inherited at `research/arguments/carriers/conductor_descent_algebra.md#7-what-is-reusable-and-what-remains-to-compute`.
+- STCI-R-0103: degree exhaustion and codimension-one unit extension; joint premises []; proof `#proof`; review accepted, inherited at `research/results/whole_cycle_cofactor_and_spectral_comparison.md#review`.
 
 ## Research relationships (grouped)
 
@@ -449,3 +451,4 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0100: premise of STCI-R-0019 (saturated flag multiplication determinant and residual cycle).
 - STCI-R-0101: premise of STCI-R-0004 (full conductor specialization and torsion cosets).
 - STCI-R-0102: no declared backlinks.
+- STCI-R-0103: premise of STCI-R-0088 (marked row functional and global cofactor extension).
