@@ -14,8 +14,7 @@ dependencies:
   - STCI-R-0003
 evidence:
   - "research/arguments/carriers/projection_support_differential_obstructions.md"
-independent_audits:
-  - "research/arguments/carriers/projection_support_differential_obstructions.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -38,7 +37,6 @@ The specified birational open family gives finite normalizations P2 -> integral 
 
 The audit reconstructs basepoint freedom, finiteness, birationality, exact inverse support, the all-degree derivative contradiction, and the broader two-fixed-coordinate boundary case. The obstruction detects a first-order nilpotent conductor term invisible in reduced residue data. The general question STCI-Q-0001 remains open.
 
-Full proofs and their recorded independent reconstruction reside in the linked evidence and audits above.
 
 ## Limitations
 
