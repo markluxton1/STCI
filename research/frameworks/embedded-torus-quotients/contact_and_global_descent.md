@@ -9,14 +9,7 @@ showing why several proposed shortcuts do not answer that question.
 For an intersection containing residual curves, the sole-support conclusions
 below require separate justification on its primary part.
 
-**Review status (2026-10-31).** Independent mathematical and preservation review reconstructed this replacement and its explicit characteristic extensions. The varying-Hilbert-function local control, degree-four defect notation, and ribbon section calculation were checked in their corrected homes. No material finding remains unresolved within the stated scopes. These remain reviewed deductions; no computation or inherited certificate rerun was needed.
-
-All deductions in the four linked proof chapters retain **independently
-reviewed** status. Their source proofs and corrections were
-reviewed on the source branch. Inputs, including the conormal splitting and
-full-socle formula, remain governed by their result records. Every displayed
-calculation below has a complete algebraic proof in its owning chapter;
-no recorded rank or unperformed computation substitutes for one.
+The linked proof chapters contain the algebraic arguments and characteristic extensions. Use the corrected varying-Hilbert-function local control, degree-four defect notation, and ribbon section calculation in their respective owners. Inputs, including the conormal splitting and full-socle formula, remain governed by their Result records. No recorded rank or unperformed computation substitutes for the algebraic arguments.
 
 ## The approaches and their exact reach
 
