@@ -397,3 +397,107 @@ pencil member**. This is a necessary condition, not
 an exclusion of rank 85. Proving or disproving this
 nonnormal escape is separate from refining the
 negative-direction count on normal fibers.
+
+
+## Sectional genus of a nonnormal member: an adjunction test on its normalization
+
+Let \(S\) be an integral degree-\(a\) hypersurface in
+\(\mathbf P^3\), generically regular along the fixed smooth
+rational quartic \(C\), with an actual mate of sole support
+\(C\). Let \(X\to S\) be its finite normalization, \(H\) the
+pulled-back hyperplane class, and \(g\) the genus of a general
+hyperplane section on \(X\). The pullback of the mate has
+no extra inverse curves and no isolated points in its
+support (it is a Cartier divisor on a normal surface).
+The reduced inverse curve maps finitely and birationally
+onto the smooth \(C\), so it is isomorphic to \(C\). Denote
+it again by \(C\). In particular, over every point of \(C\)
+there is exactly one normalization preimage. A nonnormal
+member therefore cannot use a generically split local
+model with two distinct normalization preimages at a
+marked point.
+
+Write \(B\) for the divisorial conductor on \(X\).
+By finite duality for the normalization of the Gorenstein
+hypersurface,
+\(K_X=(a-4)H-B\) as Weil classes. The general hyperplane
+avoids the singularities of \(X\), and adjunction gives
+\[
+                B\cdot H=a(a-3)+2-2g .
+\]
+The actual pullback relation \(mC\sim bH\), with
+\(4m=ab\), gives \(C^2=16/a\) and \(C\equiv4H/a\).
+
+Let \(\pi:Y\to X\) be the minimal resolution, \(C'\) the
+strict mark, \(\Delta=C^2-(C')^2\), and
+\(K_{\rm rel}=K_Y-\pi^*K_X\), using
+[Mumford's numerical pullback for Weil divisors](https://msp.org/pjm/2023/324-1/pjm-v324-n1-p03-s.pdf#page=26)
+if necessary. The exceptional intersection matrix is
+negative definite, so \(\Delta\ge0\), strictly positive
+if \(C'\) meets the exceptional set. Also \(K_{\rm rel}\)
+has nonpositive coefficients: \(K_Y\cdot E_i\ge0\)
+for each exceptional component on a minimal resolution
+by adjunction, and the inverse exceptional matrix has
+nonpositive entries. This sign requires no
+\(\mathbf Q\)-Gorenstein assumption on \(X\).
+Since \(C'\cong C\) is rational, smooth-curve adjunction
+on \(Y\) gives the exact equality
+\[
+ \boxed{\quad \Delta-K_{\rm rel}\cdot C'
+       =\frac{8(g+1)}{a}-2\ .\quad}
+\]
+In particular \(g\ge a/4-1\), with strict inequality
+when the mark hits a singularity of the normalization.
+Thus **no generically regular nonnormal carrier of
+degree at least five and normalized sectional genus
+zero can occur**. This applies beyond the sextic
+rank-85 sector and is independent of local Milnor
+bounds, including when the original nonnormal
+surface has singular curves.
+
+### Normalized sectional genus one for a sextic
+
+For a nonnormal member of a hypothetical sole-supported
+\((6,6)\) pencil, if \(g=1\) the right side is \(2/3\).
+Since \(C^2=8/3\), the square gap \(\Delta\) lies in
+\(2/3+\mathbf Z\); nonnegativity makes \(\Delta=2/3\)
+and gives \(K_{\rm rel}\cdot C'=0\). On each connected
+exceptional block met by \(C'\), the inverse matrix has
+strictly negative entries. Hence \(K_Y\cdot E_i=0\)
+there for every component, so these blocks are configurations
+of smooth rational \((-2)\)-curves and are Du Val.
+The index of \(C\) at all such points divides nine.
+In the marked ADE list the smallest possible correction
+is \(2/3\), attained only by a single marked \(A_2^1\)
+(type \(A_{r-1}^c\) contributes \(c(r-c)/r\); the only
+other odd-index type is \(E_6\), of larger correction).
+Thus there is exactly one singular point of \(X\) on the
+mark and \(3C\) is Cartier on \(X\).
+
+Moreover \(Y\) is rational. Its canonical divisor has
+negative intersection with the nef pullback of \(H\)
+(since \(K_X\cdot H=-6\)), so all positive plurigenera
+vanish. An Albanese map would contract the rational
+\(C'\), which has square two. The pullback of an
+ample class under a nonconstant Albanese map is a
+nonzero nef class orthogonal to \(C'\), contrary to the
+Hodge index theorem. Thus \(q(Y)=0\) and Castelnuovo's
+criterion applies. The Picard group of \(X\) injects
+into the torsion-free Picard group of \(Y\).
+Since \(9C\sim6H\), this forces \(3C\sim2H\) on \(X\).
+
+Consequently an upstairs section \(e\) of \(2H\)
+cutting \(3C\) has \(e^3\) descending (up to scalar)
+to the actual sextic mate. The
+[single-power conductor argument](conductor-power-test.md#the-local-test)
+shows that at least one off-marked conductor point must
+have a primitive cube-root ratio of geometric residues:
+otherwise the ratio exponents are all one, the local
+principal-unit test puts \(e\) downstairs, and \(S_2\)
+extends it. A downstairs section of \(2H\) lifts to
+an actual quadric, contrary to the established low-degree
+carrier exclusion. In particular, the genus-one escape
+cannot consist solely of conductor components having
+one normalized branch of residue degree at most two
+at their generic points. This does not classify the
+allowed conductor or exclude genus at least two.
