@@ -12,7 +12,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/arguments/carriers/fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0114"
 ---
 
 # Normalized Hodge matrix and actual almost-Cartier mate monoid
@@ -38,7 +38,7 @@ This rational Gram matrix is negative semidefinite by Hodge index.
 **Exact criterion (AC1).** The actual supported mate multiplicity monoid on
 \(X\), including zero, is
 \[
- M_X=\{\,n\in\mathbf Z_{\ge0}^s:Q^\nu n=0,\ 
+ M_X=\{\,n\in\mathbf Z_{\ge0}^s:Q^\nu n=0,\
           [D(n)]_P=0\text{ in }\operatorname{APic}(\mathcal O_{X,P})
           \text{ for every }P\,\}.
  \tag{AC1}

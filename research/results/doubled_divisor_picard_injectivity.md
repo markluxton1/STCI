@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#independent-audit-double-divisor-picard-detection-and-nonreduced-moving-roots"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0111"
 ---
 
 # Picard injectivity on a doubled divisor of positive bidegree

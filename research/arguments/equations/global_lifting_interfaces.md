@@ -1161,6 +1161,8 @@ for Frobenius reasons; moreover the displayed C0 coefficients use 2 and
 <a id="source-2026-10-13-generalization-thick-generator-filtration-auditmd"></a>
 ## Actual generator bundle from a constant graded complete intersection
 
+The [general strict-filtration theorem R-0096](../../results/strict_initial_ci_generator_filtration.md) is the canonical standalone entry point for the regular-initial-pair argument. The original reconstruction below retains its local generators, strictness and quotient calculation, followed by the distinct balanced rational and actual homogeneous generator applications.
+
 Assuming equality rigidity for the globally constant initial complete intersection, the filtered-module argument identifies the actual generator bundle. This is a necessary structural bridge, not an STCI exclusion.
 
 ## 1. Statement and canonical filtration

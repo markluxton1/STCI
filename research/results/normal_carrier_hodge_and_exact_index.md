@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/arguments/carriers/normal_carrier_divisor_geometry.md#divisor-equality-and-local-socle-criteria-on-a-normal-carrier"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0113"
 ---
 
 # Hodge equality and exact mate degrees on normal hypersurface carriers

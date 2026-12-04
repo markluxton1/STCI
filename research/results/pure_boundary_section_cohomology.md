@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/arguments/torus_hilbert_boundary.md#pure-quotient-cohomology-is-a-flat-boundary-obstruction"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0115"
 ---
 
 # Cohomology and section-hull restrictions on pure flat CI boundaries

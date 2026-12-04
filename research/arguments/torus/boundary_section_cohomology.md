@@ -8,7 +8,9 @@ identifies the pure image and its embedded correction; the
 [flat-boundary inequality](../torus_hilbert_boundary.md#pure-quotient-cohomology-is-a-flat-boundary-obstruction)
 supplies the necessary cohomology comparison used here.
 
-**Review.** The finite-kernel cohomology comparison and its original
+## Review of section cohomology
+
+The finite-kernel cohomology comparison and its original
 Cartier controls were independently reconstructed in the linked proof.
 The all-degree diagonal exclusion below and its \((6,6)\), \((5,8)\)
 consequences were independently reconstructed during the November 23,

@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/arguments/carriers/normal_carrier_symbolic_torsion.md#normal-carriers-global-torsion-is-exactly-the-local-index-obstruction"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0112"
 ---
 
 # Local detection of Weil-class torsion along an ample rational curve

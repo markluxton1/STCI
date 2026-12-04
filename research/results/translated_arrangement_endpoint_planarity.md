@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/results/arrangement_strata_and_orders.md#review"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0105"
 ---
 
 # Formal planarity criterion at the endpoints of a translated arrangement

@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/results/quartic_chow_pencil_classification.md#review"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0106"
 ---
 
 # Hilbert-Burch geometry and canonical module of the opposite-sign quartic union

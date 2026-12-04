@@ -11,7 +11,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/arguments/torus_hilbert_boundary.md#involutivity-persists-through-the-full-torus-boundary"
+      at: "research/investigations/proof-audit/phase-a-extraction-review.md#r-0116"
 ---
 
 # Involutive weight limits and the finite endpoint contact obstruction
@@ -79,7 +79,7 @@ term without an explicit factor \(a\) or \(b\) is a unit multiple of
 \]
 Intersections of involutive ideals are involutive.  Therefore
 \[
- \boxed{\ 
+ \boxed{\
  \bigl(\operatorname{in}_w I\bigr)^{\rm sat}
  \text{ is involutive whenever }I\text{ is involutive}.
  \ }                                                   \tag{HB-P3}
@@ -158,7 +158,7 @@ embedded quotient construction R-0051](constant_embedded_orbit_image.md) and ass
 is supported only at \((u,v)=(1,1)\).  In characteristic zero, the pure
 projective image \(Z_B\) is automatically involutive for the quartic
 symplectic bracket.  Thus involutivity places no additional restriction on
-the finite transverse algebra \(B\) or on the pure endpoint lattices (2)--(5).
+the finite transverse algebra \(B\) or on the [pure endpoint lattices (2)--(5)](../arguments/torus_embedded_quotients.md#finite-image-and-purity); the [completed lattices (5)](../arguments/torus_embedded_quotients.md#endpoint-defects-and-hilbert-polynomial) are the actual endpoint inclusions.
 
 On the dense orbit, the
 [explicit transverse calculation](../arguments/torus/contact_jacobians_and_hamiltonian_actions.md#dense-orbit-contact-is-automatic-after-sole-support-collapse)
