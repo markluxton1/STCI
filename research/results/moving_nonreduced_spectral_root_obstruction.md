@@ -21,7 +21,7 @@ proofs:
     review:
       state: accepted
       basis: inherited
-      at: "research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#2026-10-19-spectral-nonreduced-root-independent-audit"
+      at: "research/arguments/spectral/spectral_torsion_and_syzygy_splitting.md#independent-audit-double-divisor-picard-detection-and-nonreduced-moving-roots"
 legacy_ids: []
 supersedes: []
 superseded_by: []
@@ -44,4 +44,4 @@ STCI-R-0008 provides the abstract graded Picard-descent interface. STCI-R-0010 s
 
 ## Proof
 
-[Full doubled-divisor argument](../arguments/spectral/spectral_torsion_and_syzygy_splitting.md#a-doubled-divisor-obstruction-to-nonreduced-moving-spectral-roots), including the component classification and characteristic boundary. The [complementary reconstruction](../arguments/spectral/spectral_torsion_and_syzygy_splitting.md#2026-10-19-spectral-nonreduced-root-independent-audit) supplies the Euler-characteristic degree calculation and counterexamples to dropping positivity, characteristic zero, or the full doubled scheme.
+[Full doubled-divisor argument](../arguments/spectral/spectral_torsion_and_syzygy_splitting.md#a-doubled-divisor-obstruction-to-nonreduced-moving-spectral-roots), including the component classification and characteristic boundary. The [complementary reconstruction](../arguments/spectral/spectral_torsion_and_syzygy_splitting.md#independent-audit-double-divisor-picard-detection-and-nonreduced-moving-roots) supplies the Euler-characteristic degree calculation and counterexamples to dropping positivity, characteristic zero, or the full doubled scheme.
