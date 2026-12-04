@@ -16,9 +16,7 @@ dependencies:
 evidence:
   - "research/arguments/spectral/moving_power_and_spectral_roots.md"
   - "research/arguments/spectral/moving_power_second_relation.md"
-independent_audits:
-  - "research/arguments/spectral/moving_power_and_spectral_roots.md"
-  - "research/arguments/spectral/moving_power_and_spectral_roots.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
