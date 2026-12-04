@@ -71,7 +71,10 @@ For the separate spectral line of translated **cycles**, the
 constructs an ordinary product of norms for every actual
 translated-support pair, including nonnormal and entirely-thick
 carriers after row replacement and factorization. Its aggregate
-first jet is already \(-4M_1=-2\Theta(F,G)\); the remaining task
-is a geometric cancellation constraint, not another scalar evaluation.
-That assertion remains distinct from root Picard torsion and from
-homogeneous realization.
+first jet is already \(-4M_1=-2\Theta(F,G)\). [R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
+has \(M_1=1\) on an actual characteristic-zero translated cycle, so
+ordinary norm existence does not imply cancellation. A geometric
+cancellation constraint can only be sought on source classes supplying
+additional hypotheses, rather than as a universal consequence of the
+norm. This cycle comparison remains distinct from root Picard torsion
+and from homogeneous realization.
