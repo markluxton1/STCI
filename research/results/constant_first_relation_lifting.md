@@ -14,6 +14,16 @@ dependencies:
 evidence:
   - "research/arguments/equations/global_lifting_interfaces.md#quadratic-formal-neighborhood-obstruction-to-zero-defect-thickenings"
 independent_audits: []
+
+proofs:
+  - name: quadratic relation lifting and factor extraction
+    at: "research/arguments/equations/global_lifting_interfaces.md#quadratic-formal-neighborhood-obstruction-to-zero-defect-thickenings"
+    using: 
+      - STCI-R-0032
+    review:
+      state: accepted
+      basis: inherited
+      at: "research/arguments/equations/global_lifting_interfaces.md#constant-initial-relations-and-the-strict-c0-socle-budget"
 legacy_ids: []
 supersedes: []
 superseded_by: []
