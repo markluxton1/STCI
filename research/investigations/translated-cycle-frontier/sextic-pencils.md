@@ -860,3 +860,82 @@ are restrictions on *where* low-genus fibers can
 carry the ramification, not an exclusion of higher
 genus nonnormal members or of the marked fixed
 \(A_8\) case.
+
+
+### Sectional genus two leads to an adjoint conic pencil
+
+Let a nonnormal sextic pencil member have normalized sectional
+genus two. Keep \(L=\pi^*H\) on the minimal resolution \(Y\)
+and \(C'\) for the strict mark. Normalization adjunction gives
+\(\Delta-K_{\rm rel}\cdot C'=2\), so
+\((C')^2\) is either one or two. Also \(K_Y\cdot L=-4\),
+by hyperplane adjunction. Thus all plurigenera vanish,
+and the Albanese map would contract the rational \(C'\) of
+positive square, which is impossible by the Hodge index
+theorem. As in the genus-one argument, \(Y\) is rational.
+
+A smooth general hyperplane section has genus two. Its
+canonical pencil lifts by adjunction, since \(p_g(Y)=q(Y)=0\),
+to the complete pencil \(|K_Y+L|\). Write \(P+Z\) for its
+moving and fixed parts. Restriction to a general hyperplane
+is the basepoint-free canonical pencil of that section,
+so \(L\cdot Z=0,\ L\cdot P=2\); \(Z\) is exceptional
+for \(\pi\). Two different members of the moving pencil
+have no common curve and give \(P^2\ge0\), whereas Hodge
+index gives \(P^2\le4/6<1\). Thus \(P^2=0\) and the
+moving pencil has no base points. Its fibers are connected:
+otherwise its Stein factor has rational base, since \(Y\)
+is rational, and \(P\) is pulled back from a line bundle
+of degree at least two on that rational base. This would
+give at least three sections, contrary to \(h^0(P)=2\).
+
+The general fiber maps birationally to its image under
+the composite \(Y\to X\to S\), as it meets the open set
+where that map is an isomorphism. Its \(L\)-degree is two,
+so its image is a smooth plane conic and the fiber is
+rational. By adjunction \(K_Y\cdot P=-2\), whence
+\(P\cdot Z=0\) and \(K_Y\cdot Z=Z^2\). On a minimal
+resolution the left side is nonnegative for effective
+exceptional \(Z\). Negative definiteness now gives
+\(Z=0\). In particular
+\[
+       P=K_Y+L,\qquad K_Y^2=2,\qquad
+       P\cdot C'=2-(C')^2 .
+\]
+Since \(C'\) has positive square it cannot be contained
+in a fiber. Consequently it is a section of this conic
+pencil, \((C')^2=1\), \(\Delta=5/3\), and
+\[
+                     -K_{\rm rel}\cdot C'=\tfrac13 .
+\]
+Thus unlike the genus-one del Pezzo lane, genus two
+requires a **noncanonical point on the normalized mark**.
+This is a conclusion about the normalization, not about
+the already nonnormal original fiber.
+
+There is further structure without classifying the conic
+bundles. An exceptional curve horizontal for \(P\)
+has \(P\)-degree one, and at most one such curve lies
+over a given point of \(X\): otherwise a general conic
+fiber, mapping isomorphically to a smooth plane conic,
+would identify two points. A horizontal exceptional curve
+is therefore a rational section, with \(K_Y\cdot E=1\)
+and \(E^2=-3\). The other exceptional curves have
+\(K_Y\cdot E=0\) and are vertical \((-2)\)-curves.
+There are at most two distinct horizontal exceptional
+images in \(\mathbf P^3\): all image conics go through
+them; if three were noncollinear they would fix the
+plane of every conic, and if collinear they contradict
+the line--conic intersection bound. Writing the numerical
+pullback of the mark as \(C'+Z_C\), the total coefficient
+of \(Z_C\) on these horizontal exceptional curves is
+\[
+             Z_C\cdot P=\tfrac23 L\cdot P-1=\tfrac13 .
+\]
+The normalized local indices divide nine, so the positive
+horizontal coefficients are either one \(1/3\), or
+\(1/9\) and \(2/9\) at two points. This reduces the
+genus-two lane to a conic family with a section, and
+explicitly localizes the noncanonical behavior. It
+does not yet decide which divisors descend through
+the actual conductor.
