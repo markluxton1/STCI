@@ -118,6 +118,10 @@ This is a reduction of the review target, not acceptance of
 the full degree-nine exclusion. It also gives the discriminant
 branch bound \(r\le3\) and \(p_g\le3\) in the fixed budget.
 
+## Reusable proof ownership
+
+The [marked surface modification lemmas](marked_surface_modification_lemmas.md) now own the cubic-blowup Milnor formula (including the normal nonreduced exceptional case), mixed Cartier congruence at a residual node, and weighted gradient estimate. The [double-plane norm lemma](double_plane_cartier_norm.md) owns odd-index branch parity, even-index compression under its sign hypothesis, and the arrangement extension. The two case analyses reference these proofs rather than duplicate them. The alternative different and odd-Cartier budget approach is preserved but deferred; no additional proof search is required for this integration review.
+
 ## Review record and outstanding obligations
 
 The lead reconstructed the global inequalities and multiplicity
