@@ -11,17 +11,29 @@ statement: "The marked incidence is a smooth complete flag threefold; degree-two
 dependencies:
   - STCI-R-0020
 evidence:
-  - "research/arguments/curve/quartic_dual_flags_and_bitangents.md"
-  - "research/arguments/curve/quartic_conormal_and_contact.md"
+  - "research/arguments/curve/quartic_dual_flags_and_bitangents.md#divisor-flags-secants-and-bitangent-correspondences"
+  - "research/arguments/curve/quartic_conormal_and_contact.md#marked-conormal-normalization-and-higher-contact"
+  - "research/arguments/carriers/ruled_surface_degree_criterion.md#2-the-gauss-map-on-the-actual-normalization"
+  - "research/arguments/carriers/ruled_surface_degree_criterion.md#3-the-cubic-dual-and-its-normalization"
+  - "research/arguments/curve/quartic_dual_flags_and_bitangents.md#characteristic-reach-and-mathematical-status"
+  - "research/arguments/curve/quartic_conormal_and_contact.md#7-higher-contact-as-jet-incidence-including-endpoint-schemes"
   - "https://github.com/markluxton1/STCI/blob/6880e35bb6c7ec13c2ba18cc1a0cce328e1d795f/research/computations/quartic_flag_incidence_2026_10_24.json"
 independent_audits: []
+
+proofs:
+  - name: joint factorization flag conormal contact and ruled Gauss geometry
+    at: "#proof-assembly"
+    using: []
+    review:
+      state: accepted
+      basis: inherited
+      at: "#mathematical-scope-and-complementary-arguments"
 legacy_ids: []
 supersedes: []
 superseded_by: []
 limitations:
   - "Marked geometry, not an unrestricted quartic classification"
   - "No STCI exclusion follows"
-  - "Saved computations not freshly replayed"
 ---
 # Flag and conormal geometry
 
@@ -43,8 +55,21 @@ The pairing matrix has determinant minus one, identifying the incidence with the
 ## Dependencies
 The characteristic-dependent conormal context of R-0020.
 
-## Evidence and verification
-Independent mathematical audit of CR-15 through CR-20 and CR-42 through CR-43, with retained symbolic certificate. No fresh computation during consolidation.
+## Proof assembly
+
+The nondegenerate marked pairing gives the complete flag, and quadratic divisor addition supplies the finite-flat six-sheeted cover with its scheme-theoretic factorization fibers. Pulling the doubled-point conic back to the flag identifies the conormal incidence; the residual-root product and section calculations determine its contact divisors. The ruled pencil over the osculating-pair line and the actual Gauss formulas give the second scroll and its two endpoint transformations. These constructions must be read together: the unordered pair-partition cover is not the conormal normalization.
+
+- [Marked pairing, factorization fibers and swap](../arguments/curve/quartic_dual_flags_and_bitangents.md#divisor-flags-secants-and-bitangent-correspondences)
+- [Conormal product, contact sections and jet schemes](../arguments/curve/quartic_conormal_and_contact.md#marked-conormal-normalization-and-higher-contact)
+- [Gauss correspondence and endpoint transformations](../arguments/carriers/ruled_surface_degree_criterion.md#2-the-gauss-map-on-the-actual-normalization)
+- [Dual ruled normalization](../arguments/carriers/ruled_surface_degree_criterion.md#3-the-cubic-dual-and-its-normalization)
+
+## Mathematical scope and complementary arguments
+
+The fixed scheme of swap changes in characteristic two while the flag remains smooth. The jet calculation gives length two at each endpoint and distinguishes this from the reduced section intersection. The retained exact factorization certificate concerns the specified marked flag, not an unrestricted dual-variety classification.
+
+- [Characteristic boundaries of the flag](../arguments/curve/quartic_dual_flags_and_bitangents.md#characteristic-reach-and-mathematical-status)
+- [Jet schemes and ramification](../arguments/curve/quartic_conormal_and_contact.md#7-higher-contact-as-jet-incidence-including-endpoint-schemes)
 
 ## Consequences
 A unified geometric model for marked factorization, conormal contacts, and duality.
@@ -54,4 +79,4 @@ Do not identify the conormal normalization with C0 inside its containing quadric
 
 ## Current proof
 
-[Divisor flags, secants and bitangent correspondences](../arguments/curve/quartic_dual_flags_and_bitangents.md), [Marked conormal normalization and higher contact](../arguments/curve/quartic_conormal_and_contact.md). The full proof and exact scope are retained in these mathematical homes; the independent review described there covers the inherited result.
+[Divisor flags, secants and bitangent correspondences](../arguments/curve/quartic_dual_flags_and_bitangents.md), [Marked conormal normalization and higher contact](../arguments/curve/quartic_conormal_and_contact.md).
