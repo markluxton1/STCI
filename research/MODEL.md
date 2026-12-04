@@ -577,6 +577,18 @@ proofs or source computations into focused owners with a short overview and exac
 links. Put bulky executable support in linked support files. A section-address
 tool does not excuse an account that keeps accumulating unrelated developments.
 
+Separate reusable lemmas into the existing Result infrastructure when their
+independent mathematical significance, applicability beyond the original
+proof, broader hypotheses, or explanatory mechanism warrants it. Give the
+lemma an exact statement and a proof home; use it as an explicit premise of
+its consumers. Where moving the proof makes the enclosing argument clearer,
+replace its embedded proof by the precise application and retain useful
+section locators. A superseded conclusion may contain lemmas with continuing
+mathematical value. Exercise judgment about granularity rather than
+extracting every intermediate step. Mathematical clarity for human readers,
+reuse and cross-framework connections are the objectives; context efficiency
+is secondary. Do not introduce a parallel lemma taxonomy.
+
 Preserve all necessary hypotheses, dependencies, proof steps, distinct arguments
 and reproducible evidence. Avoid fragments that force an agent to reconstruct one
 argument from many tiny files. Line counts and growth are warning signals, not
