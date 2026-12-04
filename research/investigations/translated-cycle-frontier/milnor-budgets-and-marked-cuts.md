@@ -802,3 +802,61 @@ points, the degree-nine case would still be impossible.
 There must instead be an unhandled fixed point on the
 double-plane or the reducible/nonreduced-cubic boundary.
 No general exclusion is claimed for those cones.
+
+
+### Two reduced reducible cubic cones with a smooth mark
+
+Suppose the reduced cubic cone is a transverse line and conic,
+or a triangle of lines, and the mark meets a smooth direction
+on one component. These are the reducible nodal cubics, for
+which the formula above gives baseline eight and nine,
+respectively, when \(b_1(D)=1\). At a node of \(D\), the residual
+germ is \(UV+t^n=0\) in coordinates preserving the exceptional
+parameter \(t\) (the parameterized Morse lemma in \(U,V\)); \(n=1\)
+means smooth. Its two axes in \(t=0\) have numerical mutual
+intersection \(1/n\), by pulling back to the two coordinate
+axes of the cyclic cover of degree \(n\). Individually their
+classes are opposite and have order \(n\). In the marked
+smooth-direction case, Cartierness of the pullback therefore
+requires \(n\mid(\beta_i-\beta_k)\) at each node between
+exceptional components, since the strict mark does not pass
+through those nodes.
+
+Write \(w_{ik}\) for the sum of \(1/n\) over their common nodes.
+Intersecting with each component of \(D\), using
+\(D\cdot D_i=-d_i\), gives
+\[
+ d_i\beta_i=9\,\mathbf 1_{i=j}+
+               \sum_{k\ne i}w_{ik}(\beta_k-\beta_i),
+ \qquad \sum_i d_i\beta_i=9 .
+\]
+All \(\beta_i\) are positive integers; the equations show
+that the maximum occurs on the marked component \(j\).
+At the mark \(s=2,\ T=(7-\beta_j)/2\) by pulling back
+the normal generator and the local mate. Integrality of \(T\)
+from the all-pair filtration makes \(\beta_j\) odd.
+
+For line plus conic, \(w=1/n_1+1/n_2\) and
+\(n_1+n_2\le7\) by the residual Milnor budget
+\((n_1-1)+(n_2-1)\le5\). In particular \(w\ge4/7>1/3\).
+If the mark is on the conic, the maximum condition and
+weighted sum force \((\beta_{\rm line},\beta_{\rm conic})=(1,4)\),
+which gives \(w=1/3\) (and also fails the parity of the
+marked coefficient). If it is on the line, the two candidates
+are \((7,1),(5,2)\); the former again gives \(w=1/3\).
+The latter gives \(w=4/3\) and \(n_1,n_2\in\{1,3\}\) by
+the Cartier difference condition, so exactly one node has
+a residual \(A_2\). The row gives \(s=2,T=1,\mu_-=10\).
+
+For a triangle the marked maximum is strictly greater than
+three, hence is five or seven. For seven, the two unmarked
+coefficients would both be one. At each unmarked vertex the
+equation forces its edge to the marked one to have \(n=6\),
+already exceeding the residual rank allowance of four.
+Thus \(\beta_j=5,\ s=2,\ T=1\), with \(\mu_-\ge9\).
+Both reducible rows satisfy the same three inequalities as
+the integral rows and do not account for the degree-nine
+escape. This uses neither an assumption that the blowup is
+everywhere smooth nor a classification of reducible cubics
+with non-nodal crossings. Marks at crossings, non-nodal
+reducible cones and nonreduced tangent cones are not treated.
