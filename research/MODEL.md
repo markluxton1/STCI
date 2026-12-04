@@ -14,6 +14,45 @@ Keep small evidence with its proof when practical; share reusable code by
 linking one copy. An open implication can live in a Framework until there is
 bounded work to undertake.
 
+## Research judgment in practice
+
+Within the active direction, exercise independent mathematical judgment. Begin
+with the question or phenomenon worth understanding, its conceptual picture and
+what could be learned. Choose methods and notation to serve that inquiry. In
+planning and exposition, explain the mathematical idea and significance before
+developing the technical details needed to support it.
+
+Use the existing mathematics and strongest applicable literature to choose among
+actual questions. Favor general structure, explanatory connections and consequential
+uncertainties. A concrete calculation or accessible special case earns its place
+through the understanding it could provide; tractability alone does not establish
+priority. Reframing the question, changing methods or stopping a route can be the
+right next step. Do not manufacture another test to keep an investigation running.
+
+For each substantive topic, compare what it already explains, what bounded
+exploration could change that assessment, and what it could teach another approach.
+A broad research objective does not by itself outrank a specific construction
+that could advance it.
+
+Examples and computations can reveal phenomena, distinguish models, explain a
+construction or motivate a new question without a known theorem or solution bridge.
+Explain what is learned and use it to reassess the broader question before adding
+cases. A new presentation of a known invariant can be valuable for its interpretation
+or access to new structure; identify that gain instead of treating a reformulation
+as an additional constraint.
+
+Seek constructions, maps, equivalences, explanations and proofs. Do not frame
+research as a hunt for obstructions or append routine disclaimers that an insight
+does not solve STCI. Develop the geometry on its own terms while preserving the
+actual relation to the central question.
+
+Use [literature as mathematical discovery](#literature-as-mathematical-discovery).
+Review new results for justified generality, implications, connections and gaps,
+then [iterate the synthesis](#extract-implications-and-track-approach-gaps).
+Own [continuity of the question](#preserve-the-question-through-continuations):
+a short acceptance of a follow-up does not adopt a hidden replacement objective.
+Explicit user changes of direction remain binding.
+
 ## Research roles and delegation
 
 The repository owns durable mathematics; agents are temporary workers, not
@@ -45,10 +84,12 @@ that adds more coordination than mathematical value.
 
 ## Progressive mathematical retrieval
 
-When selecting an approach, start at the [Framework map](MAP.md) or
-`python3 scripts/research.py frameworks`. Read the relevant Framework
-`index.md` for substantive mathematical orientation, then retrieve only
+When selecting an approach, start at the [central problem and research selection](MAP.md#central-problem-and-research-selection) or
+`python3 scripts/research.py frameworks`. Read the relevant Framework's
+orientation section (for Chow realization, [current research direction](frameworks/chow-realization/index.md#current-research-direction)), then retrieve only
 coherent topic sections or companion documents pertinent to the question.
+Use compact routes and exact topic headings in preference to loading a whole
+map or index. Existing broad section addresses remain available for synthesis.
 Follow exact Results, Arguments, literature, computations, and proof
 dependencies as needed, including connections to other Frameworks. Use
 `show ID`, `route LANE --compact`, and `section ADDRESS` (with line ranges
