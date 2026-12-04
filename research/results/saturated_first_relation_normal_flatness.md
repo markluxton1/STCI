@@ -32,7 +32,7 @@ proofs:
       at: "research/arguments/spectral/saturated_duality_and_moving_powers.md#7-arbitrary-conormal-the-resultant-upgrade"
 legacy_ids: []
 supersedes: []
-superseded_by: []
+superseded_by: [STCI-R-0093]
 limitations:
   - "Does not cover nonsaturated first relations, non-CI generic initial ideals, or residual curve components."
   - "Does not prove unrestricted STCI nonexistence."
@@ -48,6 +48,8 @@ Then every J^i/J^(i+1) is locally free and every ordinary graded fiber is a bina
 The proof saturates the J-filtration, uses perfect Gorenstein pairings to compute the second quotient relation T, and obtains a generically nonzero resultant in (det E)^(rs) tensor R^(-s) tensor T^(-r) of degree zero. Projectivity makes it nowhere zero. A top-socle pairing identifies the saturated graded algebra with the ordinary one. The second generator is a quotient relation; a global polynomial splitting is **not** assumed.
 
 This strengthens the actual-CI bridge beyond smooth roots and balanced conormal bundles but does not supersede the separately scoped STCI-R-0006. The [global proof](../arguments/spectral/saturated_duality_and_moving_powers.md#projective-normal-flatness-by-duality-and-resultants) uses saturated duality and a degree-zero resultant. The [local exact-order theorem R-0093](local_exact_order_normal_flatness.md) instead uses the codimension-two Gorenstein Hilbert function and exact special order. Its actual-first-kernel criterion proves this corollary and also treats equal degrees under its separate hypotheses. The projective proof uses [R-0092](saturated_complementary_pairings.md) to obtain perfect complementary pairings before deriving its determinant identity.
+
+The normal-flatness conclusion is subsumed by the broader [R-0093](local_exact_order_normal_flatness.md#supersession). Keep this projective corollary and both proof routes: the degree-zero resultant argument explains the global geometry in a way that is not replaced by the local Hilbert envelope.
 
 ## Combined consequence for C0
 

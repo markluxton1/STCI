@@ -28,7 +28,7 @@ proofs:
       basis: inherited
       at: "research/arguments/carriers/quartic_carrier_proof.md#9-verification-and-logical-boundaries"
 legacy_ids: []
-supersedes: []
+supersedes: [STCI-R-0022]
 superseded_by: []
 limitations:
   - "Does not settle whether C0 is an STCI using surfaces of degrees at least five."

@@ -4,6 +4,7 @@ type: result
 title: Local exact-order criterion for normal flatness
 scope: "#scope"
 statement: "#statement"
+supersedes: [STCI-R-0010]
 proofs:
   - name: planar Hilbert envelope and flatness of ordinary quotients
     at: "#proof"
@@ -282,3 +283,7 @@ projectivity nor characteristic zero. The hypothesis is the exact order in
 each actual transverse fiber; it cannot be replaced by generic information
 alone. The [ordinary/saturated torsion identities](../arguments/normal-geometry/normal_flatness_and_filtered_ci.md#8-optional-comparison-with-ordinary-torsion-before-applying-the-theorem)
 remain useful when the order hypothesis fails.
+
+## Supersession
+
+The exact-order criterion, including its sufficient actual-first-kernel condition, subsumes the normal-flatness statement of [R-0010](saturated_first_relation_normal_flatness.md). The latter assumes a smooth connected projective curve in characteristic zero, unequal generic binary-CI degrees and a saturated first relation. These hypotheses imply the exact special order required here. R-0010 remains a useful corollary and retains its distinct global proof by saturated duality and the degree-zero resultant, as well as its local proof route. The supersession concerns the theorem's scope, not the mathematical value of either proof or of its combined moving-root consequence with R-0011.

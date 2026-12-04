@@ -46,7 +46,7 @@ proofs:
       at: "research/arguments/normal-geometry/intrinsic_fourth_extension.md#5-the-embedded-neighborhood-proof-and-its-scope"
 legacy_ids: []
 supersedes: []
-superseded_by: []
+superseded_by: [STCI-R-0001]
 limitations:
   - "Does not exclude mates of degree other than four."
   - "The filtered-contact route uses exact complete-source calculations; the surface route instead uses global characteristic-zero surface theory. Neither follows from symmetric algebra alone."
