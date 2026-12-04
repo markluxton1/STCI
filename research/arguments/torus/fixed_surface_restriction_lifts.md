@@ -331,7 +331,7 @@ of degrees \(e_i\), write
  D(n)=\sum_i n_i C_i.
 \]
 Here intersections are Mumford numerical pullbacks, even for non-Q-Cartier
-curves. The matrix is negative semidefinite, and its kernel consists of
+curves (see [Kollár, *Minimal models and their singularities*, §11.57](https://web.math.princeton.edu/~kollar/FromMyHomePage/modbook-final.pdf)). The matrix is negative semidefinite, and its kernel consists of
 the combinations whose numerical pullbacks are proportional to the
 hyperplane class, by Hodge index. Since the local almost-Cartier classes
 on a normal carrier are its local Weil classes, AC1 gives
@@ -343,7 +343,7 @@ For every nonzero vector in this set the mate degree is
 \(b=\sum_i e_i n_i/a\), automatically integral. No separate global
 torsion or ambient lifting test remains. This holds in arbitrary
 characteristic. The proof of Picard saturation and lifting belongs to
-R-0114; the rational-section proof of (MON) remains independent of it.
+R-0114 (see also the [normal singleton degree formula](../carriers/normal_carrier_divisor_geometry.md#3-exact-exponent-and-minimal-mate-once-the-boundary-is-reached)); the rational-section proof of (MON) remains independent of it.
 
 The Cartier condition in (HM) is imposed on the **total** divisor;
 individual curve classes may cancel at common singular points.
