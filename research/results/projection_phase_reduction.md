@@ -16,8 +16,7 @@ dependencies:
   - STCI-R-0003
 evidence:
   - "research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md"
-independent_audits:
-  - "research/arguments/carriers/projection_torsion_and_rational_phase_bounds.md"
+independent_audits: []
 legacy_ids: []
 supersedes: []
 superseded_by: []
