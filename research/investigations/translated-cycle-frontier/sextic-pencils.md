@@ -515,3 +515,31 @@ cannot consist solely of conductor components having
 one normalized branch of residue degree at most two
 at their generic points. This does not classify the
 allowed conductor or exclude genus at least two.
+
+
+In fact the genus-one normalization is a degree-six Du Val
+del Pezzo surface with \(H\sim-K_X\). On the rational
+resolution \(Y\), use
+\[
+ 0\longrightarrow \mathcal O_Y(K_Y)
+  \longrightarrow \mathcal O_Y(K_Y+\pi^*H)
+  \longrightarrow \mathcal O_{D}(K_D)\longrightarrow 0
+\]
+for a smooth general genus-one hyperplane section \(D\).
+Since \(p_g(Y)=q(Y)=0\), the nonzero constant on \(D\)
+lifts to the unique adjoint section. Its effective
+divisor misses a general hyperplane (its restriction
+there is nowhere zero), so it is exceptional.
+Pushing it forward gives \(K_X+H\sim0\). Its exceptional
+divisor is then the relative canonical divisor up to
+linear equivalence; the coefficients are identified
+numerically by the invertible exceptional intersection
+matrix. Minimal-resolution discrepancies are
+nonpositive, while the divisor is effective, so
+it is zero. Thus all singularities of \(X\), not just
+the on-mark \(A_2\), are Du Val. The special fiber in
+this genus-one lane must be a linear image of an
+anticanonically polarized degree-six Du Val del Pezzo
+surface together with the actual conductor descent
+above. This makes the lane a concrete projection and
+gluing problem rather than arbitrary nonnormal sextics.
