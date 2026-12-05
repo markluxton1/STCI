@@ -2,55 +2,89 @@
 
 **Review candidate, extracted without changing the mathematical claims.** These calculations are reusable inputs to the [degree-nine sextic argument](sextic_degree_nine_gcd.md). The original source is the [translated-cycle frontier](https://github.com/markluxton1/STCI/blob/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier/milnor-budgets-and-marked-cuts.md). Work with isolated complex hypersurface germs. The existing [smoothing budget](milnor_negative_index_budget.md) and [ordinary point Cartier criterion](ordinary_point_cartier_picard_test.md) supply the background. No independent review is asserted.
 
+## Negative-index comparison on a partial resolution
+
+This is the common calculation underlying the three modification
+arguments in the frontier, not a new independent singularity classification.
+The input is Steenbrink's signature formula, stated in Popescu-Pampu,
+[*Complex singularities and contact topology*, Theorem 4.18](https://www.numdam.org/item/10.5802/wbln.14.pdf#page=44).
+
+**Scope.** Let \(S\) be an isolated complex normal hypersurface surface
+germ, and let \(\pi:X\to S\) be a proper normal Gorenstein modification
+which is an isomorphism away from its distinguished point. Assume the
+reduced exceptional fiber \(D_{\rm red}\) is a connected compact curve
+with \(c\) irreducible components, and the finitely many residual
+singularities \(R_i\) of \(X\) are isolated hypersurface singularities.
+Work over a sufficiently small Stein representative of \(S\).
+Write \(p=h^1(X,\mathcal O_X)\) and let \(K_{X/S}\) denote its Cartier
+relative canonical divisor, supported over the point.
+
+**Statement.** With the square calculated by numerical pullback,
+\[
+ \boxed{\mu_-(S)=10p+K_{X/S}^2+c-b_1(D_{\rm red})
+                      +\sum_i\mu_-(R_i).} \tag{M}
+\]
+All Betti numbers are topological. The scheme multiplicities in an
+exceptional Cartier divisor may affect \(p\) and the canonical square,
+but not \(c\) or \(b_1(D_{\rm red})\).
+
+**Proof.** Resolve \(X\) and use the Leray sequence over the local Stein
+base: \(p_g(S)=p+\sum_i p_g(R_i)\), since \(H^2(X,\mathcal O_X)=0\)
+(the fibers of \(\pi\) have dimension at most one).
+On the resolution the relative canonical divisor is the pullback
+of \(K_{X/S}\) plus the relative canonical terms of the resolutions
+of the \(R_i\). The pullback is orthogonal to all those exceptional
+components, so the squares add. Before extra blowups for normal
+crossings, the number of exceptional components over \(S\) is
+\(c\) plus the total of the component counts over the \(R_i\).
+Each additional point blowup adds one component and subtracts one
+from the canonical square, preserving their sum.
+
+The first Betti number of the resolved exceptional curve over \(S\)
+is \(b_1(D_{\rm red})+\sum_i b_1(\operatorname{link}R_i)\).
+Collapse each connected exceptional fiber over \(R_i\); the quotient
+recovers the underlying curve of \(X\). The map on second rational
+homology is surjective since each component of \(D_{\rm red}\) has
+a strict transform mapping onto it with degree one. The long exact
+sequence for the collapse then identifies the first homology ranks
+additively. Additional blowups at smooth points preserve this rank.
+The first homology of the resolved exceptional curve computes the
+rational first Betti number of the link by negative definiteness.
+Apply Steenbrink's formula
+\(\mu_-=10p_g+Z_K^2+\#\mathrm{exc}-b_1(\operatorname{link})\)
+on both sides to obtain (M).
+
+This comparison is not an assertion that local Milnor fibers on the
+modification embed into a common smoothing of \(S\); no smoothing
+compatible with the modification is assumed.
+
 ## The negative index after one blowup of a reduced cubic cone
 
-Let a normal hypersurface germ of multiplicity three have reduced
-projectivized tangent cone \(D\), a plane cubic, with \(c\) irreducible
-components. Its point blowup \(X\) is normal near the exceptional
-Cartier divisor \(D\), since it is regular away from the finite
-singular directions of \(D\). Let \(R_i\) be the residual singularities
-of \(X\) on \(D\). Then
+Let a normal isolated hypersurface surface germ of multiplicity
+three have projectivized tangent cone \(D\), a plane cubic.
+Assume its point blowup is normal. This is automatic for a reduced
+tangent cone, since the blowup is regular along its smooth directions
+and is a hypersurface with only isolated residual singularities.
+
+The full exceptional Cartier divisor is \(D\), even when it is
+nonreduced. Its conormal bundle is \(\mathcal O_D(1)\).
+The plane hypersurface sequence gives
+\(H^1(D,\mathcal O_D(j))=0\) for all \(j>0\), and
+\(h^1(D,\mathcal O_D)=1\). Formal functions, using the exceptional
+ideal pulled back from the maximal ideal, therefore gives
+\(h^1(X,\mathcal O_X)=1\). Ambient adjunction gives
+\(K_{X/S}=-D\) with square \(-3\). Substitute in (M):
 \[
-           \mu_-(S)=7+c-b_1(D)+\sum_i\mu_-(R_i),
+ \mu_-(S)=7+c-b_1(D_{\rm red})+\sum_i\mu_-(R_i).
 \]
-where \(b_1(D)\) is the topological first Betti number of the reduced
-projective cubic. This compares Milnor forms of actual isolated
-hypersurface germs; it is not a supported smoothing.
+Here \(c\) counts reduced components. This specializes to the original
+reduced-cubic formula and includes nonreduced cubic cones with normal
+blowup. It does not apply to a nonnormal blowup.
 
-Indeed \(\mathcal O_D(-D)=\mathcal O_D(1)\) and positive twists
-of \(\mathcal O_D\) have \(H^1=0\) by duality, even if \(D\) is reducible
-(the dualizing sheaf is trivial and a negative twist has no
-sections on any component). Formal functions gives
-\(h^1(X,\mathcal O_X)=h^1(D,\mathcal O_D)=1\) over the local base.
-Resolve \(X\) and use the Leray sequence for this resolution:
-\(p_g(S)=1+\sum p_g(R_i)\), since \(H^2(X,\mathcal O_X)=0\)
-(the fibers of the map to the affine local surface are at most
-one-dimensional). Ambient adjunction gives \(K_{X/S}=-D\).
-On the resolution its pullback has square \(-3\) and is orthogonal
-to all exceptional classes of the resolution of \(X\).
-The remaining squared canonical terms are exactly the local
-terms for \(R_i\). The exceptional component count gains \(c\),
-one for each component of \(D\). If further point blowups are
-used to get normal crossings of the total exceptional curve,
-each raises the component count by one and lowers the squared
-canonical term by one.
-
-Finally the first Betti number of the resolved exceptional divisor
-over \(S\) is \(b_1(D)+\sum b_1(\mathrm{link}(R_i))\).
-One way to see the equality is to collapse each connected
-exceptional fiber over a residual point: the quotient recovers
-\(D\), and each fiber contributes its own \(H_1\).
-On a normal-crossings model \(H_2\) is spanned by components,
-so the collapse is surjective on \(H_2\) of the quotient and
-does not kill a fiber \(H_1\) in the long exact sequence.
-Resolving points where \(X\) is smooth adds only trees.
-The \(H_1\) of the resolved exceptional curve computes \(b_1\)
-of the link, by the negative-definite intersection matrix.
-Substitute these identities into the
-[Steenbrink formula](https://www.numdam.org/item/10.5802/wbln.14.pdf),
-\(\mu_-=10p_g+Z_K^2+\#\mathrm{exc}-b_1(\mathrm{link})\).
-
-The same formula applies when the full exceptional plane cubic is nonreduced, provided its point blowup is normal: use the full Cartier divisor in the conormal and canonical computations and count reduced components and the Betti number of the underlying space. For a possibly nonreduced plane cubic the vanishing of positive twists follows directly from the plane hypersurface sequence and duality. Normality ensures isolated residual singularities. This is not a formula for a nonnormal blowup.
+The [double-plane argument](sextic_degree_nine_double_planes.md)
+uses (M) for its normalized plane blowup and its weighted Weierstrass
+blowup. Those sections retain their separate computations of \(p\)
+and the relative canonical square.
 
 ## The combined Cartier class at a marked node
 
