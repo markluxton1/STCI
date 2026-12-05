@@ -1,6 +1,6 @@
 # Degree-nine sextic: double-plane singularities
 
-**Review candidate.** Local case analysis of the rank-one Hessian sector for the [degree-nine sextic gcd](sextic_degree_nine_gcd.md). The [cubic-cone analysis](sextic_degree_nine_cubic_cones.md) establishes the comparison formulas for residual singularities and the mixed Cartier class at crossings. The negative-index bound is thirteen at each fixed point. The geometric case analysis remains a candidate for independent review.
+**Reviewed local analysis for R-0130.** Local case analysis of the rank-one Hessian sector for the [degree-nine sextic gcd](sextic_degree_nine_gcd.md). The [cubic-cone analysis](sextic_degree_nine_cubic_cones.md) establishes the comparison formulas for residual singularities and the mixed Cartier class at crossings. The negative-index bound is thirteen at each fixed point. The independent reconstruction on PR #214 checked the geometric case analysis, including the weighted Weierstrass transfer.
 
 Source: [frontier development](https://github.com/markluxton1/STCI/blob/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier/milnor-budgets-and-marked-cuts.md). The original branch is retained.
 

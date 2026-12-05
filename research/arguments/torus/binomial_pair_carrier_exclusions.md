@@ -1,6 +1,6 @@
 # Carrier exclusions for opposite U-marks at common V
 
-Candidate for independent review, reconstructed from the
+Reviewed opposite-U pair exclusions (R-0119 and R-0120), reconstructed from the
 [frontier argument](https://github.com/markluxton1/STCI/blob/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier/low-degree-cycles.md#no-quartic-carrier-for-the-balanced-binomial-pairs).
 The scope is the entire weighted pair, not the sole-support theorem
 [R-0001](../../results/quartic_carrier_exclusion.md), and not the

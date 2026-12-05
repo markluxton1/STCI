@@ -1,8 +1,8 @@
 # Adjoint-plane normalization and marked Cartier indices
 
-**Review candidate.** The birational adjoint-plane lane of the [sectional-genus-three reduction](normalization_sectional_genus_adjunction.md#sectional-genus-three-rationality-and-the-possible-adjoint-maps). The mark is a line or a conic; the remaining larger line-only and adjoint double-plane cases are open.
+**Reviewed scoped adjoint-plane index reductions; the remaining cases below are open.** The birational adjoint-plane lane of the [sectional-genus-three reduction](normalization_sectional_genus_adjunction.md#sectional-genus-three-rationality-and-the-possible-adjoint-maps). The mark is a line or a conic; the remaining larger line-only and adjoint double-plane cases are open.
 
-Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained; this transfer does not assert independent verification.
+Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained. See the [PR #214 independent review](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the linked Result records for the exact reconstructed proof scopes.
 
 ### In the adjoint-plane lane, a line mark also has index three
 

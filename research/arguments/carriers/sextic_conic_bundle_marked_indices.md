@@ -1,8 +1,8 @@
 # Conic-bundle normalization and marked Cartier indices
 
-**Review candidate.** The sectional-genus-two conic lane and the one-vertex sectional-genus-three conic lane, under the hypotheses of the [adjunction reduction](normalization_sectional_genus_adjunction.md). These are necessary conditions on actual normalized marks. They do not establish a descending mate.
+**Reviewed scoped conic-bundle reductions; this does not classify the two-vertex genus-three lane.** The sectional-genus-two conic lane and the one-vertex sectional-genus-three conic lane, under the hypotheses of the [adjunction reduction](normalization_sectional_genus_adjunction.md). These are necessary conditions on actual normalized marks. They do not establish a descending mate.
 
-Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained; this transfer does not assert independent verification.
+Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained. See the [PR #214 independent review](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the linked Result records for the exact reconstructed proof scopes.
 
 ### Two vertices force only index-three points on the normalized mark
 

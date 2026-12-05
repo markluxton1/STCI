@@ -1,10 +1,10 @@
 # Degree-nine residual gcd in a singleton sextic pair
 
-**Candidate exclusion, independently reviewed on PR #214.**
+**Degree-ten gcd bound (R-0130), independently reconstructed and accepted on PR #214.**
 This account separates the global implication from the local case analysis
 in the [frontier source](https://github.com/markluxton1/STCI/blob/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier/milnor-budgets-and-marked-cuts.md).
-The [pending moving-symbol bound R-0124](../../results/singleton_sextic_residual_gcd_nine.md)
-gives \(\deg E\ge9\). The proposed fixed-point strengthening
+The [moving-symbol bound R-0124](../../results/singleton_sextic_residual_gcd_nine.md)
+gives \(\deg E\ge9\). The fixed-point strengthening
 \(\deg E\ge10\) still leaves the higher gcd degrees open.
 
 ## Global reduction
@@ -97,7 +97,7 @@ is therefore the rank-one double plane.
 
 ## Intrinsic adjunction comparison
 
-The [marked different and socle comparison](marked_different_and_socle.md) expresses the actual defect as \(2T=8s-9\delta\), where \(\delta\) is the classical different of the marked pair. Its transformation formula recovers the mixed nodal crossing calculation without lifting the saturated quotient generator. In particular, D1 and D2 in that account provide an explicit independent calculation of the nodal socle order from the full mixed Cartier correction. Use this comparison when checking the local cases; the deferred inequalities are not joint premises of R-0130. The candidate minimal-resolution estimate \(\delta\ge1+1/\operatorname{mult}S\) and primitive deformation estimate \(\mu_-\ge8s\) when \(T=0\) reduce the small-symbol non-Du-Val sector to \(s=2,T=1,2\). In multiplicity two only \(T=1\) survives. These refinements still require independent review; they do not establish the entire local target.
+The [marked different and socle comparison](marked_different_and_socle.md) expresses the actual defect as \(2T=8s-9\delta\), where \(\delta\) is the classical different of the marked pair. Its transformation formula recovers the mixed nodal crossing calculation without lifting the saturated quotient generator. In particular, D1 and D2 in that account provide an explicit independent calculation of the nodal socle order from the full mixed Cartier correction. This comparison provides a separate check on the local cases; the deferred inequalities are not joint premises of R-0130. The candidate minimal-resolution estimate \(\delta\ge1+1/\operatorname{mult}S\) and primitive deformation estimate \(\mu_-\ge8s\) when \(T=0\) reduce the small-symbol non-Du-Val sector to \(s=2,T=1,2\). In multiplicity two only \(T=1\) survives. These refinements still require independent review; they do not establish the entire local target.
 
 ## A smaller double-plane target via link topology
 
@@ -149,5 +149,4 @@ The [independent correctness review on PR #214](https://github.com/markluxton1/S
 reconstructed both local branches and the transfers of the marked
 Cartier and socle data, including the nonreduced exceptional cubic,
 normalized plane blowup and weighted Weierstrass case. It also replayed
-the finite numerical systems. The Result remains pending integration
-acceptance. The deferred estimates retain their separate review status.
+the finite numerical systems. The two local analyses and the global implication are accepted as R-0130. The deferred estimates retain their separate review status.

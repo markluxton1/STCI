@@ -1,6 +1,6 @@
 # Cartier classes at ordinary surface multiple points
 
-Candidate reconstruction from the
+Reviewed Cartier criterion (R-0123 and R-0126), reconstructed from the
 [frontier ordinary-point argument](https://github.com/markluxton1/STCI/blob/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier/milnor-budgets-and-marked-cuts.md#ordinary-singularities-and-the-exceptional-picard-condition).
 This is a local application of numerical pullback and formal functions,
 not a criterion for global mate existence.

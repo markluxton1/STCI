@@ -1,6 +1,6 @@
 # The quartic–quintic translated-cycle image
 
-Candidate for independent mathematical review. The proof combines residual
+Accepted cycle-image classification (R-0118). The proof combines residual
 liaison, balanced ordinary normal layers, and the integral pullback of a
 Cartier divisor at a rational double point. It is extracted and clarified from
 the [frontier proof](https://github.com/markluxton1/STCI/blob/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier/low-degree-cycles.md#the-quarticquintic-profile-41-is-empty).

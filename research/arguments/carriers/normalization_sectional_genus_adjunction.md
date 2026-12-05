@@ -1,8 +1,8 @@
 # Normalization adjunction and sectional-genus reductions
 
-**Review candidate.** Sole smooth support and a generically regular integral carrier. The general formula uses numerical canonical pullback, not Q-Gorensteinness. The genus-one, two and three sextic reductions are specializations of the adjunction mechanism.
+**Reviewed numerical adjunction identity (R-0133) and scoped low-genus reductions; the new two-blowup model is not a marked Cartier-index classification.** Sole smooth support and a generically regular integral carrier. The general formula uses numerical canonical pullback, not Q-Gorensteinness. The genus-one, two and three sextic reductions are specializations of the adjunction mechanism.
 
-Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained; this transfer does not assert independent verification.
+Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained. See the [PR #214 independent review](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the linked Result records for the exact reconstructed proof scopes.
 
 ## Sectional genus of a nonnormal member: an adjunction test on its normalization
 

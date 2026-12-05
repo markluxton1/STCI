@@ -1,6 +1,6 @@
 # Degree-nine sextic: cubic tangent cones
 
-**Review candidate.** Local case analysis for a singleton sextic pair with residual gcd of degree nine. The fixed negative-index budget is at most thirteen. Read the [global reduction](sextic_degree_nine_gcd.md) for the meaning of s, T and the required inequalities. The [ordinary-point criterion](ordinary_point_cartier_picard_test.md) and [Milnor budget](milnor_negative_index_budget.md) supply the prior inputs. Local analytic coordinate and divisor pullback details still require independent reconstruction.
+**Reviewed local analysis for R-0130.** Local case analysis for a singleton sextic pair with residual gcd of degree nine. The fixed negative-index budget is at most thirteen. Read the [global reduction](sextic_degree_nine_gcd.md) for the meaning of s, T and the required inequalities. The [ordinary-point criterion](ordinary_point_cartier_picard_test.md) and [Milnor budget](milnor_negative_index_budget.md) supply the prior inputs. The independent reconstruction on PR #214 checked the local analytic coordinates and divisor pullbacks, including the final concurrent-line and tacnodal cases.
 
 Source: [frontier development](https://github.com/markluxton1/STCI/blob/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier/milnor-budgets-and-marked-cuts.md). The original branch is retained.
 

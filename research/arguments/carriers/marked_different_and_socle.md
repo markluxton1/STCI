@@ -1,6 +1,6 @@
 # The marked different and the local socle defect
 
-**Candidate synthesis for review.** The local correction here is the
+**Reviewed different–socle identity (R-0129).** The separate quantitative estimates below remain candidates. The local correction here is the
 classical different, not a new singularity invariant. This account
 connects it to the repository's actual power--socle identity, and
 gives a uniform calculation on birational modifications. It does

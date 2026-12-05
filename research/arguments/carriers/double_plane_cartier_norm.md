@@ -1,6 +1,6 @@
 # Double-plane Cartier norm tests
 
-**Review candidate, extracted from the existing frontier proof.** This local argument is independent of the sextic degree and concerns actual Cartier multiples on a normal double-plane hypersurface germ. The [degree-nine double-plane analysis](sextic_degree_nine_double_planes.md) and [odd-Cartier negative-index budget](odd_cartier_double_plane_budget.md) use it. No new classification or independent review is asserted.
+**Reviewed norm lemma (R-0128), extracted from the frontier proof.** This local argument is independent of the sextic degree and concerns actual Cartier multiples on a normal double-plane hypersurface germ. The [degree-nine double-plane analysis](sextic_degree_nine_double_planes.md) and [odd-Cartier negative-index budget](odd_cartier_double_plane_budget.md) use it. The norm lemma is accepted in its stated scope; the separate odd-Cartier negative-index estimates remain deferred.
 
 ## A local double-plane Cartier test
 

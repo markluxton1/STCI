@@ -1,6 +1,6 @@
 # Invariant translated-cycle degree types
 
-Candidate proof for mathematical review, extracted from the [frontier branch](https://github.com/markluxton1/STCI/blob/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier/low-degree-cycles.md#invariant-degree-types). Work over an algebraically closed field of characteristic zero, with coordinates \([z:x:y:w]\) and translates \(C_{U,V}=[s^4:s^3t:Ust^3:Vt^4]\), \(UV\ne0\). Invariance refers to the entire homogeneous ideal under the intrinsic torus of weights \((0,1,3,4)\), not its support alone.
+Accepted degree-type classification (R-0117), extracted from the [frontier branch](https://github.com/markluxton1/STCI/blob/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier/low-degree-cycles.md#invariant-degree-types). Work over an algebraically closed field of characteristic zero, with coordinates \([z:x:y:w]\) and translates \(C_{U,V}=[s^4:s^3t:Ust^3:Vt^4]\), \(UV\ne0\). Invariance refers to the entire homogeneous ideal under the intrinsic torus of weights \((0,1,3,4)\), not its support alone.
 
 ## Invariant degree types
 

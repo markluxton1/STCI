@@ -1,6 +1,6 @@
 # Integral numerical pullback and torsion on rational exceptional trees
 
-**Review candidate, extracted from the marked index-three argument.** This is the local algebraization step shared by the conic-bundle and adjoint-plane cases; it is not a numerical criterion for arbitrary surface singularities.
+**Reviewed Cartier promotion lemma (R-0137), extracted from the marked index-three argument.** This is the local algebraization step shared by the conic-bundle and adjoint-plane cases; it is not a numerical criterion for arbitrary surface singularities.
 
 ## Numerical-to-actual Cartier promotion
 

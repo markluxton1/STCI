@@ -1,6 +1,6 @@
 # Negative-index budgets on singular projective hypersurfaces
 
-Candidate integration, reconstructed from the
+Reviewed Milnor budget and degree-nine bound (R-0121, R-0122, R-0124), reconstructed from the
 [frontier smoothing-budget proof](https://github.com/markluxton1/STCI/blob/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier/milnor-budgets-and-marked-cuts.md#negative-directions-survive-arbitrary-bad-fixed-points).
 This extends the established ADE rank test without assuming a crepant
 resolution of the whole carrier. The local singularity estimates below
@@ -139,7 +139,7 @@ In every allowed local row with \(D_2=0\), the coefficient of
 Hence every characteristic-zero singleton \((6,6)\) pair must
 have \(\deg E\ge9\). A degree-nine gcd spends 72 negative
 directions on nine moving points and leaves 13 at fixed points;
-degree ten spends 64 and leaves 21. The [degree-nine exclusion candidate](sextic_degree_nine_gcd.md) separates the global implication of three local inequalities from the cubic-cone and double-plane analyses needed to establish them. The stronger bound is not established by the smoothing argument alone.
+degree ten spends 64 and leaves 21. The [degree-nine exclusion (R-0130)](sextic_degree_nine_gcd.md) separates the global implication of three local inequalities from the cubic-cone and double-plane analyses needed to establish them. The stronger bound follows from the reviewed local classifications, not from the smoothing argument alone.
 
 ## Scope of reuse
 

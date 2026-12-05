@@ -1,8 +1,8 @@
 # Cartier indices and first-symbol pencil ramification
 
-**Review candidate.** Actual Cartier equations on normal general and possibly nonnormal special fibers, with smooth normalized mark. The divisibility conclusion is independent of the surface degree.
+**Reviewed Cartier-index divisibility (R-0136).** Actual Cartier equations on normal general and possibly nonnormal special fibers, with smooth normalized mark. The divisibility conclusion is independent of the surface degree.
 
-Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained; this transfer does not assert independent verification.
+Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained. See the [PR #214 independent review](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the linked Result records for the exact reconstructed proof scopes.
 
 ### Cartier indices on a nonnormal fiber constrain the reduced pencil ramification
 

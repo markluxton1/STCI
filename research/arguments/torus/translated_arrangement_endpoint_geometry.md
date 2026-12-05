@@ -1,8 +1,8 @@
 # Endpoint incidence and mixed contact for translated arrangements
 
-**Review candidate.** Characteristic zero; actual proper entire translated cycles. The main mechanisms are the invariant degree restriction, linkage and marked numerical intersection, not a universal trace identity.
+**Reviewed marked intersection identity (R-0138) and scoped endpoint applications; centered cancellation remains open.** Characteristic zero; actual proper entire translated cycles. The main mechanisms are the invariant degree restriction, linkage and marked numerical intersection, not a universal trace identity.
 
-Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained; this transfer does not assert independent verification.
+Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained. See the [PR #214 independent review](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the linked Result records for the exact reconstructed proof scopes.
 
 ## An endpoint incidence restriction for several marks
 

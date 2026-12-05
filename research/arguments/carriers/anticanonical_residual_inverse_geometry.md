@@ -1,8 +1,8 @@
 # Anticanonical residual inverse support and projection descent
 
-**Review candidate.** Finite birational anticanonical projection, with the fixed marked curve generically regular and quadric order one where specified. Keep the residual-support test separate from actual conductor descent.
+**Reviewed residual-support and coincidence lemmas (R-0134, R-0135); the conductor and existence questions retain their stated scope.** Finite birational anticanonical projection, with the fixed marked curve generically regular and quadric order one where specified. Keep the residual-support test separate from actual conductor descent.
 
-Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained; this transfer does not assert independent verification.
+Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained. See the [PR #214 independent review](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the linked Result records for the exact reconstructed proof scopes.
 
 ## Residual inverse support in arbitrary degree
 

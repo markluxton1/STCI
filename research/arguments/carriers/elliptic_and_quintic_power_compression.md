@@ -1,6 +1,6 @@
 # Power compression on elliptic octics and genus-one quintics
 
-Candidate applications for review. The local algebra is already proved in
+Reviewed conditional applications of conductor power compression. The local algebra is already proved in
 [R-0109](../../results/unit_power_nilpotent_descent.md) and the
 [conductor algebra](conductor_descent_algebra.md#3-reduced-generic-phases-and-the-unibranch-bound).
 Use [R-0110](../../results/pure_normalization_quotient_descent.md) for

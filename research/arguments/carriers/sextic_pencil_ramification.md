@@ -1,8 +1,8 @@
 # Sextic pencil ramification and transverse cuts
 
-**Review candidate.** The generic multiplicity-nine pencil has eight moving primitive points in the degree-ten gcd row. Retain the actual local generator presentations. A normal special member has isolated singularities; nonnormal special members are a different regime.
+**Reviewed transverse slice and primitive collision bounds (R-0131, R-0132), and scoped fixed-point ramification calculations.** The generic multiplicity-nine pencil has eight moving primitive points in the degree-ten gcd row. Retain the actual local generator presentations. A normal special member has isolated singularities; nonnormal special members are a different regime.
 
-Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained; this transfer does not assert independent verification.
+Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained. See the [PR #214 independent review](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the linked Result records for the exact reconstructed proof scopes.
 
 ## A transverse-cut test and a general rank bound
 
@@ -309,4 +309,4 @@ negative-direction count on normal fibers.
 
 ## Retired lift example and redundant moving bound
 
-The specified (14,14,2) residual pencil has gcd degree seven; the [projective Milnor budget R-0121](../../results/projective_milnor_negative_index_budget.md) gives a budget of 85 directions. The pencil would require eleven moving \(A_8\) points, using 88 directions. The [pending degree-nine gcd bound R-0124](../../results/singleton_sextic_residual_gcd_nine.md) includes this application. The original slice proof is retained at the [source](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md#the-14142-residual-pencil-does-not-lift-to-a-singleton) for its independent local Hessian mechanism. Do not repeat the superseded restriction that the global moving-point budget requires ADE fixed points.
+The specified (14,14,2) residual pencil has gcd degree seven; the [projective Milnor budget R-0121](../../results/projective_milnor_negative_index_budget.md) gives a budget of 85 directions. The pencil would require eleven moving \(A_8\) points, using 88 directions. The [degree-nine gcd bound R-0124](../../results/singleton_sextic_residual_gcd_nine.md) includes this application. The original slice proof is retained at the [source](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md#the-14142-residual-pencil-does-not-lift-to-a-singleton) for its independent local Hessian mechanism. Do not repeat the superseded restriction that the global moving-point budget requires ADE fixed points.
