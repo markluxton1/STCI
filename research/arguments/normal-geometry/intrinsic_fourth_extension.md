@@ -190,3 +190,7 @@ Two such quartics cannot intersect properly, proving the embedded-neighborhood \
 The [exact universal cocycle derivation](../../computations/quartic_fourth_extension_cocycles.py) works in \(k(z,\mathrm{parameters})[y]/(y^4)\), reconstructing the defective class, kernel transitions, and three primitive coefficients independently of (2)–(3). The formulas and hand elimination, not numerical sampling, prove parameter exhaustion.
 
 The classification is confined to the two stated saturated quadruple types in characteristic zero. It does not address arbitrary higher-degree STCI pairs.
+
+## Arbitrary quasiprimitive lci extensions: complementary products and a splitting
+
+See the [separate proof](quasiprimitive_lci_extensions.md) for the statement, hypotheses and comparison with the existing results.

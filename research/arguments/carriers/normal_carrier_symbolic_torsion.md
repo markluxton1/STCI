@@ -1505,4 +1505,6 @@ simultaneous support points. They do not claim that any remaining
 system lifts to a global pair or that C0 is non-STCI. The unrestricted
 normal, nonnormal, and entirely thick branches remain open.
 
+## Recovering the downstairs index from the entire symbolic multiplication flag
 
+See the [separate proof](symbolic_flag_cartier_index.md) for the statement, hypotheses and comparison with the existing results.
