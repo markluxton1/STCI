@@ -67,6 +67,23 @@ divisors agree, and their ratio is a global unit on integral projective X.
 The section q cannot descend to S, since hypersurface section lifting would
 then supply a forbidden ambient quartic mate. Its square must descend.
 
+In this order-two descent case the obstruction has a more precise
+description by the extracted results. Since the carrier is regular
+at the generic point of C, no generic conductor curve is C. After
+trivializing the downstairs quartic line bundle at each generic
+conductor point, q is a unit in the full upstairs conductor algebra:
+its entire inverse-image zero support is c. Its square belongs to
+the downstairs algebra. By [R-0109](../../results/unit_power_nilpotent_descent.md),
+membership of the reduced unit would already imply membership of the
+full unit. By [R-0110](../../results/pure_normalization_quotient_descent.md)
+and purity of the normalization quotient of this Cohen--Macaulay
+hypersurface, failure of global descent therefore requires at least
+one generic conductor point with reduced phase of exact order two.
+At every other generic conductor point the reduced phase has order
+dividing two, and there is no independent nilpotent defect preventing
+eventual descent. This is a necessary description of the existing
+(t,E)=(1,2) case, not an exclusion or a classification of the conductor.
+
 If U has order two, its nontrivial reflexive class defines a connected
 normal double cover of X, etale in codimension one, on which U trivializes.
 Nothing here proves that its singularities are ADE, that its smooth

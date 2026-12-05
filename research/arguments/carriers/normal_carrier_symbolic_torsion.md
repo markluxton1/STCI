@@ -136,7 +136,15 @@ not invert this implication without a separate global relation.
 
 ### 4. Cartier-index integrality and new all-degree exclusions
 
-**Stronger literature input (included in the scoped correctness review above).** Hartshorne--Polini, Lemma 7.6, already proves hyperplane saturation for all surfaces in projective three-space in characteristic zero. Česnavičius–Scholze, [*Purity for flat cohomology*, Corollary 7.2.3](https://annals.math.princeton.edu/2024/199-1/p02), prove `Pic(X)/Z[H]` torsion-free for any projective complete intersection of dimension at least two over a field. As `RC0` is Cartier and some multiple is linearly equivalent to a multiple of `H`, it follows that `RC0 ~ (4R/a)H`. Thus `a | 4R`, `mu | R`, `t=R/mu`, `b_min=4R/a`, and `m_min=R`, without a rationality or characteristic restriction on the fixed-carrier Picard argument. See the [strengthened exact theorem](normal_carrier_divisor_geometry.md#3-exact-exponent-and-minimal-mate-once-the-boundary-is-reached). The earlier weaker integrality calculation below is retained as an elementary independent necessary condition; applications of the characteristic-zero quartic exclusion remain characteristic-zero.
+**Exact-index strengthening.** Apply [R-0113, exact mate degrees](../../results/normal_carrier_hodge_and_exact_index.md#exact-mate-degree) (the normal singleton case of [R-0114](../../results/normalized_hodge_almost_cartier_monoid.md)). The actual mate supplies Hodge equality and finite local Cartier indices. Thus
+`RC0 ~ (4R/a)H`, `a | 4R`, `mu | R`, `t=R/mu`, `b_min=4R/a`, and `m_min=R`.
+This uses hyperplane saturation for projective complete intersections,
+in arbitrary characteristic, without rationality of the support. The
+cyclic-cover proof in Section 2 remains independent and has wider
+surface scope; the elementary weaker integrality test below also
+remains. See the [normal-carrier exact theorem](normal_carrier_divisor_geometry.md#3-exact-exponent-and-minimal-mate-once-the-boundary-is-reached).
+Applications of the characteristic-zero quartic exclusion remain
+characteristic-zero.
 
 The global Cartier index of `C0` is exactly `R`: a Weil divisor on
 a normal surface is Cartier if and only if it is Cartier at every
@@ -160,15 +168,9 @@ This is separate from the torsion order `t` of `Delta_0`. The stronger complete-
 
 #### Index-dividing-degree exclusion
 
-If every local Cartier index of `C0` divides the carrier degree
-`a`, then `R|a=g mu`, hence
-
-```
-R/gcd(R,mu) divides g.
-```
-
-Under a hypothetical mate, the exact index formula gives
-`b_min = (4/g)t <=4`, contradicting section 1. Therefore:
+If every local Cartier index of `C0` divides `a`, then
+`R|a`. Under a hypothetical mate, R-0113 immediately gives
+`b_min=4R/a<=4`, contradicting section 1. Therefore:
 
 **No normal integral carrier of any degree can admit a mate if all
 local Cartier indices of `C0` divide its degree.**

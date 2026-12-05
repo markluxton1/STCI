@@ -106,18 +106,16 @@ requires its degree to be divisible by five. In characteristic different
 from two, the [endpoint contact proof](quintic_endpoint_contact.md) gives
 generic regularity along both marked curves and excludes every singleton mate.
 
-For distinct marks, let \(T\) be a degree-\(d\) mate on \(S_L\) with
-entire translated cycle of weights \((r,s)\), so \(4(r+s)=5d\). On
-\(S_L\), the rational section \(T^2/F^s\) has orders \(2r-3s,0\) at
-the marked curves and is a unit in local frames
-at every other codimension-one point. Its degree is
-\(2d-4s=4(2r-3s)/5\). If \(2r-3s\ne0\), this section or its inverse
-has nonnegative orders and positive degree. The \(S_2\) property
-extends it over \(S_L\), and the hypersurface restriction sequence
-lifts it to a homogeneous singleton mate. Hence \(2r=3s\), so
-\((r,s)=(3j,2j)\) and \(d=4j\) with \(j\ge1\). Now \(T/F^j\) and
-its inverse extend to global regular functions and are constant by
-projectivity and integrality.
+For distinct marks, the [fixed-carrier section-division theorem](fixed_surface_restriction_lifts.md#comparing-multiplicities-on-one-fixed-carrier)
+and the exclusion of singleton mates force every actual weight vector
+to be proportional to the known \((3,2)\). Thus \((r,s)=(3j,2j)\)
+for a positive integer \(j\), and Bézout gives \(d=4j\).
+The same section-division theorem, in its zero-vector case, gives
+\(T/F^j\in k^\times\) on \(S_L\): the quotient has degree zero and
+zero order at each marked generic point and is a unit elsewhere
+in codimension one. This uses the arbitrary-characteristic seed proof,
+not the narrower recorded scope \(b\ge a\) and characteristic zero
+of [R-0103](../../results/fixed_whole_cycle_mate_uniqueness.md).
 The entire translated mates on \(S_L\) are exactly
 \[
  T=cF^j+(G+LF)K,\qquad j\ge1,\quad c\in k^\times,\quad K\in S_{4j-5}.
@@ -142,8 +140,8 @@ possible support. A degree-\(d\) mate of multiplicity \(m\) then has
 \(\partial_u(G+LF)\) is
 \(\xi^3(1+\xi^5)^2(\xi^2+\ell)\). It is nonzero at the generic point
 because \(\ell\) has no term of degree two. The section \(F^j\) has
-the same multiplicity \(5j\), so \(T/F^j\) and its inverse extend by
-\(S_2\) and are constant. This gives the displayed formula in
+the same multiplicity \(5j\), so the zero-vector case of the same
+section-division theorem again gives uniqueness up to scalar. This gives the displayed formula in
 characteristic two as well.
 
 The residual plane section can still change with the generator.

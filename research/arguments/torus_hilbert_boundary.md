@@ -973,8 +973,10 @@ endpoint fiber. The all-pair
 gives generic curvilinearity on the curve, so noncurvilinear endpoint
 fibers with nonzero fourth power remain among the possibilities.
 
-There is a separate cohomology restriction on the same endpoint algebra:
-the [diagonal exclusion](torus/boundary_section_cohomology.md#3-diagonal-endpoint-algebras-can-fail-despite-finite-correction)
+The index inequality (5) and the degree-six source restriction do not
+subsume the [pure-boundary cohomology criterion R-0115](../results/pure_boundary_section_cohomology.md)
+or the [full-boundary involutivity criterion R-0116](../results/involutive_weight_limits_and_endpoint_contact.md).
+For the cohomology test, the [diagonal exclusion](torus/boundary_section_cohomology.md#3-diagonal-endpoint-algebras-can-fail-despite-finite-correction)
 removes \(u=v=1+\epsilon\), \(\epsilon^9=0\), even after the required
 embedded correction of length 63. It does not exclude every departure
 from that diagonal or the order-eight quadric direction above.
@@ -1151,12 +1153,8 @@ The [full proof and section-hull profile](../results/pure_boundary_section_cohom
 
 ### Cartier controls are excluded as pure CI boundaries
 
-Apply (HB-C4) to the Cartier multiples \(nC\subset Q\).  From
-\[
- 0\to\mathcal O_Q(dH-nC)\to\mathcal O_Q(dH)
- \to\mathcal O_{nC}(d)\to0
-\]
-and \(C=(3,1)\) up to ruling exchange, one obtains
+Apply R-0115 to the Cartier multiples \(nC\subset Q\), using the
+[diagonal cohomology formula (BC6)](torus/boundary_section_cohomology.md#3-diagonal-endpoint-algebras-can-fail-despite-finite-correction):
 \[
  h^1(nC,\mathcal O_{nC}(d))
  =
@@ -1165,6 +1163,8 @@ and \(C=(3,1)\) up to ruling exchange, one obtains
   0,&d\ge n-1.
  \end{cases}                                           \tag{HB-C6}
 \]
+The divisor-sequence and Künneth proof, and the exact exclusion range of
+the complete splitting profile, are retained in that account.
 For \(4C\) and the matching \((4,4)\) polynomial,
 \[
  h^1(4C,\mathcal O_{4C}(4))=0,
