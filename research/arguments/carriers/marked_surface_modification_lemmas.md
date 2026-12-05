@@ -86,6 +86,37 @@ uses (M) for its normalized plane blowup and its weighted Weierstrass
 blowup. Those sections retain their separate computations of \(p\)
 and the relative canonical square.
 
+## Reduced reducible tangent cone with smooth point blowup
+
+Suppose \(D=\sum_i D_i\) is reduced, with at least two components
+of degrees \(d_i\), and the point blowup is smooth along \(D\).
+Let \(r=\sum_i d_i\). Assume all the marked branches through
+the old point meet \(D\) at the same smooth direction on \(D_j\).
+Here there is a closed formula for every exceptional coefficient.
+The intersections of distinct \(D_i,D_k\) equal \(d_i d_k\)
+by plane Bézout: at their meeting the blown-up hypersurface
+equation has nonzero derivative in the exceptional parameter,
+so their intersections on it are computed in the two plane
+coordinates. From \(D\cdot D_i=-d_i\) the diagonal is
+\(D_i^2=-d_i(r+1-d_i)\). If \(M\) is the intersection matrix,
+\[
+ -M=(r+1)\operatorname{diag}(d_i)-(d_id_k)_{ik},
+ \qquad
+ (-M)^{-1}=\frac{\operatorname{diag}(1/d_i)+\mathbf 1\mathbf 1^t}{r+1}.
+\]
+Multiplying the two matrices verifies the inverse directly.
+The strict weighted cycle meets only \(D_j\), with total \(m\).
+A Cartier total cycle must therefore have exceptional coefficients
+\[
+        \beta_i=\frac{m}{r+1}\quad(i\ne j),\qquad
+        \beta_j=\frac{m}{r+1}\left(1+\frac1{d_j}\right).
+\]
+In particular \(r+1\mid m\) and \(d_j\mid m/(r+1)\).
+This condition differs from \(r\mid m\) for integral tangent
+cone and is not a claim of sufficiency: restriction of the
+pullback line bundle to the whole reducible exceptional curve
+can still detect gluing.
+
 ## The combined Cartier class at a marked node
 
 At a node of a reduced cubic tangent cone on a normal point blowup, let the residual model
