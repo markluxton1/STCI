@@ -56,7 +56,7 @@ elliptic**. This leaves other minimally elliptic points
 and higher geometric genus; the statement is not a
 classification of all singularities of gluing type.
 
-## Eighth pass: the remaining double plane has a cubic discriminant
+## Normalized plane blowup: discriminant multiplicities four and five
 
 Let \(x^2=g(t,y)\) be the fixed double plane, and let
 \(\nu=\operatorname{mult}_0(g)\). Blow up the **plane base**
@@ -70,25 +70,21 @@ Write \(D=\eta^*E_b\) for the full exceptional Cartier divisor
 and \(D_{\mathrm{red}}\) for its underlying curve.
 This is not the ordinary point blowup of the surface.
 
-Here the same Milnor-form calculation works with an explicit
-genus term. The trace decomposition of the new double cover
-over the plane blowup \(B\) is
+The trace decomposition over the plane blowup \(B\) is
 \(\eta_*\mathcal O_X=\mathcal O_B\oplus\mathcal O_B(kE_b)\).
 For \(k=2\) the second summand has \(H^1\) of dimension one
 (use the two exceptional quotients \(\mathcal O_{\mathbf P^1}(-1)\)
 and \(\mathcal O_{\mathbf P^1}(-2)\)); the first has no \(H^1\).
-Thus the old \(p_g\) is one plus the residual genera.
-The relative canonical divisor is \((1-k)D\), either by
-the double-cover branch formula or by pulling back the
-residue \(dt\wedge dy/(2x)\) in a blowup chart.
-Since \(D^2=-2\), its square for \(k=2\) is \(-2\).
-Resolving any residual singularities adds their local
-canonical terms orthogonally, and the link Betti-number
-difference is \(b_1(D_{\mathrm{red}})\) by the same collapse
-argument as for a cubic cone. Hence for \(\nu=4,5\),
+Hence \(h^1(X,\mathcal O_X)=1\).
+The relative canonical divisor is \((1-k)D\), either by the
+double-cover branch formula or by pulling back the residue
+\(dt\wedge dy/(2x)\). Since \(D^2=-2\), its square for \(k=2\)
+is \(-2\). The normal cover has only isolated hypersurface
+singularities, so the
+[partial-resolution negative-index comparison](marked_surface_modification_lemmas.md#negative-index-comparison-on-a-partial-resolution)
+applies. For \(\nu=4,5\) it gives
 \[
-   \mu_-(S)=8+c-b_1(D_{\mathrm{red}})
-                   +\sum_R\mu_-(R),
+ \mu_-(S)=8+c-b_1(D_{\rm red})+\sum_R\mu_-(R),
 \]
 where \(c\) counts reduced exceptional components and \(R\)
 the residual points of the normalized plane blowup.
@@ -214,7 +210,7 @@ Consequently the remaining cubic discriminant has one
 **triple tangent direction, the marked tangent**.
 
 
-## Ninth pass: the remaining double plane also fits the old inequalities
+## Triple tangent discriminant: the weighted Weierstrass blowup
 
 The sole double-plane discriminant still unaccounted for has
 multiplicity three and unique (marked) tangent. By Weierstrass
@@ -253,13 +249,13 @@ displayed chart the canonical residue \(dt\,dy/(2x)\)
 acquires factor \(t^{-1}\), so the relative canonical
 divisor is \(-D\).
 
-The earlier blowup calculation now gives
-\(\mu_-(S)=10-b_1(D)+\sum_R\mu_-(R)\): the added geometric
-genus is one by formal functions (positive degree twists
-on the integral genus-one curve have \(H^1=0\)); the relative
-canonical square is \(-1\); and the component count gains one.
-The topological Betti-number difference is \(b_1(D)\) as
-before. If \(D\) is smooth the point is simple elliptic.
+Positive degree twists on the integral genus-one exceptional curve
+have \(H^1=0\); formal functions gives \(h^1(X,\mathcal O_X)=1\).
+The canonical square is \(-1\) and there is one exceptional component.
+The same
+[partial-resolution negative-index comparison](marked_surface_modification_lemmas.md#negative-index-comparison-on-a-partial-resolution)
+gives \(\mu_-(S)=10-b_1(D)+\sum_R\mu_-(R)\).
+If \(D\) is smooth the point is simple elliptic.
 If \(D\) is nodal, the sole possible residual point has at
 most four negative directions and is Du Val; its quadratic
 form has rank at least two, from the node in \(X,Y\).
