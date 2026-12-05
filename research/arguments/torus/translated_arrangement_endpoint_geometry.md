@@ -179,6 +179,18 @@ Together with the ordinary-point test above, that marked point
 cannot be ordinary. This is a narrower remaining lane, not a
 normal-quintic exclusion or a restriction on nonnormal quintics.
 
+Combining this necessary marked non-Du-Val point with the
+[integral tangent-cone divisibility](../../results/reduced_tangent_cone_cartier_correction.md)
+forces its tangent cone to be reducible or nonreduced. Indeed a reduced
+integral cone would have multiplicity \(r\mid10\), \(3\le r\le5\);
+hence \(r=5\), making the quintic a cone over a plane quintic.
+Normality forces that plane curve to be smooth (otherwise the
+corresponding generator line is singular), and projection from the
+vertex would map the rational quartic to a positive-genus curve.
+Riemann--Hurwitz forces constant image, putting the mark in one line,
+a contradiction. This is a restriction on a normal sole-support
+quintic, not its exclusion.
+
 ### Mixed correction at a common tangent
 
 Suppose the shared marked tangent \(P\) is smooth on a reduced
