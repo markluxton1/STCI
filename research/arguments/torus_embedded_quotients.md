@@ -759,6 +759,5 @@ correction is allowed. More generally the diagonal endpoint algebra
 fails precisely the cohomology-profile test when \(n=ab/4\le a+b-3\)
 for \(a,b\ge2,\ n\ge2\); passing the test is not realization. The
 fixed-component source argument above answers a different question:
-whether the pure image itself is a CI. The full limit's contact condition
-is the finite conormal map in R-0116, not a test on the pure image.
+whether the pure image itself is a CI. For the characteristic-zero full intrinsic torus boundary, the additional contact condition is the finite conormal map in R-0116, not a test on the pure image.
 
