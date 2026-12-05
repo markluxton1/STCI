@@ -128,6 +128,8 @@ has \(M_1=1\). On its [fixed quartic](two_support_overlap_quadric_residual.md#al
 all whole-translated mates are powers of the quintic restriction,
 with exactly the degrees \(5j\) and weights \((3j,2j)\).
 
+For the particular common-\(\eta\) pair with opposite \(U\) and common \(V\), the [candidate all-mate carrier exclusion](binomial_pair_carrier_exclusions.md#no-quartic-carrier-in-any-mate-degree) combines the extreme-binomial degeneration with an endpoint line comparison on the residual carrier. This is narrower in support but stronger in mate-degree scope than the \((4,5)\) conic comparison. It remains pending independent mathematical review.
+
 ## Generic normal structure and the exact mate condition
 
 The [ruling argument on every used quadric](minimal_spectral_annihilator_layers.md#a-single-full-block-on-each-used-quadric-in-smaller-degree-at-most-five)
