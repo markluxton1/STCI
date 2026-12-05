@@ -752,3 +752,7 @@ Thus factoring the seven-dimensional form (8) decides the partitions in (7)
 without treating either r or T as independent weighted variables. It supplies
 no higher-contact bound at the singular point or at projection ramification
 points.
+
+## Sectional genus five: the entire double-line conductor algebra
+
+See the [separate proof](quintic_genus_five_conductor.md) for the statement, hypotheses and comparison with the existing results.
