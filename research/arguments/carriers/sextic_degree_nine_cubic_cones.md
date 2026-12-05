@@ -19,7 +19,7 @@ contains that of \(C\), and its intersection with \(D\) is simple at
 \(P\). A mate \(h\) cutting \(9C\) pulls back to \(t^3v^9\) up to a unit,
 by the exceptional intersection calculation. So \((z^9/h)|_{C}\)
 has order six. The
-[power–socle identity](../../arguments/carriers/normal_index_socle_and_torsion.md#2026-10-14-generalization-normal-index-socle-theorem)
+[power–socle identity](../../arguments/carriers/normal_index_socle_and_torsion.md#local-power-socle-theorem-and-bounded-index-exclusion)
 gives \(s_P+D_{8,P}=6\), hence \(D_{8,P}=4\) and \(T_P=2\).
 The negative Milnor index is six: on this resolution the exceptional
 elliptic curve has square \(-3\), local \(p_g=1\) by formal functions
@@ -46,8 +46,9 @@ can have \(T>s\), with surplus \(2h\) and cost \(4h\) in first-symbol
 order. One unit of \(h\) gives at most \(T=10\); two units would
 already give \(T=12\). Neither is possible. Therefore a singleton
 sextic with \(\deg E=9\) needs a **nonordinary non-Du-Val fixed point**.
-The proof does not bound such a point's top-socle cost in terms of its
-Milnor form. This is now the same local gap as on the normal quintic.
+The sections below bound the top-socle cost at the remaining cubic
+points. The companion [double-plane analysis](sextic_degree_nine_double_planes.md)
+handles multiplicity-two fixed points.
 
 ### Reduced irreducible tangent cone
 
@@ -142,9 +143,8 @@ These inequalities are exactly what the three original
 \(\ell\)-row contradictions need. In particular if all fixed
 singularities were either previously handled or integral-cubic
 points, the degree-nine case would still be impossible.
-There must instead be an unhandled fixed point on the
-double-plane or the reducible/nonreduced-cubic boundary.
-No general exclusion is claimed for those cones.
+This leaves double planes and reducible or nonreduced cubic cones.
+The following sections handle the remaining cubic cones.
 
 
 ### Two reduced reducible cubic cones with a smooth mark
@@ -252,8 +252,8 @@ Then \(n\le4\) and the first marked-line equation is
 has no marked-crossing row. Together with the preceding
 smooth-mark calculation, **none of the reduced nodal
 reducible cubic cones accounts for the degree-nine escape**.
-The remaining cubic types have non-nodal crossings or
-nonreduced cone.
+The remaining sections treat nonreduced cones and reduced cones
+with non-nodal crossings.
 
 ### Nonreduced cubic cones are impossible if the first blowup is normal
 

@@ -66,8 +66,17 @@ is at the first center over a plane intersection of lines,
 \[
             4N-10=\sum_{p}(\#\text{lines at }p-1).
 \]
-Here the sum is over the line intersections.
-Thus \(3\le N\le5\).
+The sum runs over the line intersections, so \(4N\ge10\)
+and \(N\ge3\). For the upper bound the exceptional lines
+\(E_i\) are pairwise disjoint on \(Y\), with \(E_i^2=-3\),
+\(P\cdot E_i=1\) and \(L\cdot E_i=0\). The self-intersection
+follows by adjunction from \(K_Y=P-L\). Set
+\(W=P+\frac13\sum_i E_i\). Then \(W^2=1+N/3\) and
+\(W\cdot L=4\). Hodge index gives
+\[
+1+N/3\le \frac{(W\cdot L)^2}{L^2}=\frac{16}{6},
+\]
+so \(N\le5\).
 For \(N=3\), the lines must concur and their common
 cluster cannot be extended. The rule there gives
 \(\sum c_i=6\), contrary to fifteen.

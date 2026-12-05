@@ -182,7 +182,12 @@ carrier forms. The [annihilator comparison](arguments/torus/higher_nilpotent_mar
 joins higher nilpotent layers to the Rao socle-to-head map and an actual
 ambient cofactor-jet interpolation question. In \((4,5)\), comparing the
 mate on the two residual conics excludes the exact one-character case.
-Every actual quartic–quintic source has two opposite marks and unequal weights. The \((3,2)\) example has five singular contacts on its heavier component. The \((4,1)\) profile is excluded on the locus with ten simple torus contacts and remains open on its boundary.
+Every actual quartic–quintic source has two opposite marks and unequal
+weights. The \((3,2)\) example has five singular contacts on its heavier
+component. The simple-contact calculation excludes \((4,1)\) when all ten
+torus contacts are simple. [Pending R-0118](results/quartic_quintic_cycle_image.md)
+excludes the remaining boundary and identifies the exact cycle image
+with the realized \((3,2)\) orbit.
 [Residual sections](arguments/torus/two_support_residual_conics.md) and [two-character contact calculation](arguments/torus/two_support_overlap_quadric_residual.md)
 The [general cofactor/spectral theorem](results/whole_cycle_cofactor_and_spectral_comparison.md)
 supplies generic cofactor divisibility, fixed-mate uniqueness and the

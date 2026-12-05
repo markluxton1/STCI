@@ -15,9 +15,9 @@ one writes its actual special pencil member as
 \]
 up to a unit, where \(u\) cuts \(sC\) on the normal
 carrier \(F=0\), and \(F\) cuts \(mC\) on \(H=0\).
-This is precisely the presentation at the fixed \(A_2,A_5\)
-above, and at a clean primitive point use \(s=1\) and
-\(u=v\) in the earlier notation. Let the normalized
+Use the [fixed \(A_2,A_5\) presentation](sextic_pencil_ramification.md#ramification-at-a-fixed-index-three-point-also-costs-extra)
+at a fixed index-three point. At a [clean primitive point](sextic_pencil_ramification.md#a-collision-at-a-primitive-point-adds-negative-directions),
+take \(s=1\) and \(u=v\) in that presentation. Let the normalized
 mark on the special member have local Cartier index
 \(r\mid m\) over the point considered. Write \(w\)
 for a function cutting \(rC\) on the normalization.

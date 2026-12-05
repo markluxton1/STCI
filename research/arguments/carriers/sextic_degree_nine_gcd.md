@@ -1,11 +1,11 @@
 # Degree-nine residual gcd in a singleton sextic pair
 
-**Candidate exclusion, pending independent local geometric review.**
+**Candidate exclusion, independently reviewed on PR #214.**
 This account separates the global implication from the local case analysis
 in the [frontier source](https://github.com/markluxton1/STCI/blob/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier/milnor-budgets-and-marked-cuts.md).
-The [Milnor budget](milnor_negative_index_budget.md) already yields
-\(\deg E\ge9\); the proposed strengthening is \(\deg E\ge10\).
-It does not exclude higher gcd degrees or the entire sextic pair.
+The [pending moving-symbol bound R-0124](../../results/singleton_sextic_residual_gcd_nine.md)
+gives \(\deg E\ge9\). The proposed fixed-point strengthening
+\(\deg E\ge10\) still leaves the higher gcd degrees open.
 
 ## Global reduction
 
@@ -145,9 +145,9 @@ checks found no counterexample to the required inequalities. The
 follow-up also makes the mixed nodal quotient-generator lift
 explicit via its linear normal class, and spells out the Hessian
 and gradient-length comparison for the nonreduced-cone perturbation.
-The full local proof remains pending independent acceptance.
-Verify the scope of each Milnor comparison, including the
-nonreduced exceptional divisor and the normalized plane blowup.
-Check every proof dependency and link after splitting the source.
-No claim is made that the degree-nine case is closed until these
-checks and independent review are complete.
+The [independent correctness review on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431)
+reconstructed both local branches and the transfers of the marked
+Cartier and socle data, including the nonreduced exceptional cubic,
+normalized plane blowup and weighted Weierstrass case. It also replayed
+the finite numerical systems. The Result remains pending integration
+acceptance. The deferred estimates retain their separate review status.

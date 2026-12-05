@@ -64,8 +64,8 @@ The parts of the
 [one-mark ruling-pencil argument](../../results/sextic_single_spectral_quadric.md#the-ruling-pencil-of-the-actual-equations)
 through ramification are unchanged: both sextic restrictions factor
 by the two distinct branch equations with binary quartic remainders;
-a common ruling root would be a line in the CI. Their degree-four
-Wronskian is nonzero. The normal determinant is nonzero on at least
+a common ruling root would be a line in the CI. The Wronskian
+of the degree-four pencil is a nonzero binary sextic. The normal determinant is nonzero on at least
 one branch, which is simple. Off the two endpoints an individual
 translate is disjoint from all others, so the determinant has no
 other zeros there. If both occupied branches are simple, the outside

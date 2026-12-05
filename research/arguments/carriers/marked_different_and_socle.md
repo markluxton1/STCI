@@ -14,7 +14,7 @@ local equation of the Cartier divisor \(mC\), \(m>1\).
 Write \(s\) for the order of the saturated first normal symbol of
 the surface along \(C\), and \(D_{m-1}\) for the coefficient of
 the saturated top multiplication divisor (socle defect, not torsion of the top ordinary graded layer) of the actual thickening \(S/(h)\).
-The [power--socle identity](normal_index_socle_and_torsion.md#2026-10-14-generalization-normal-index-socle-theorem)
+The [power--socle identity](normal_index_socle_and_torsion.md#local-power-socle-theorem-and-bounded-index-exclusion)
 gives
 \[
  \operatorname{ord}_P((z^m/h)|_C)=s+D_{m-1}

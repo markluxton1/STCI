@@ -11,7 +11,7 @@ Use the [double-plane Cartier norm lemma](double_plane_cartier_norm.md#a-local-d
 ### A degree-nine sextic residual gcd needs more than simple elliptic points
 
 Use the three simple elliptic hypersurface
-[normal forms](https://intlpress.com/site/pub/files/_fulltext/journals/ajm/2012/0016/0003/ajm-2012-0016-0003-a003.pdf#page=5).
+[normal forms (Table 1)](https://link.springer.com/content/pdf/10.1007/s00029-023-00890-7.pdf#page=8).
 The \(\widetilde E_6\) model is the ordinary triple point,
 already contributing \((s,T,\mu_-)=(2,2,6)\).
 For \(\widetilde E_7\) the double-plane discriminant is an ordinary
@@ -173,8 +173,8 @@ in the degree-nine sextic row is a double plane with
 **multiplicity-three discriminant**. Branchwise parity
 further limits the tangent directions to a triple
 direction at the mark or a simple direction at the
-mark and a doubled direction elsewhere. It does not
-yet decide either cubic-discriminant case.
+mark and a doubled direction elsewhere. The next two sections
+handle these cubic-discriminant cases.
 
 
 ### A simple marked direction of the cubic discriminant is also impossible
@@ -250,8 +250,11 @@ displayed chart the canonical residue \(dt\,dy/(2x)\)
 acquires factor \(t^{-1}\), so the relative canonical
 divisor is \(-D\).
 
-Positive degree twists on the integral genus-one exceptional curve
-have \(H^1=0\); formal functions gives \(h^1(X,\mathcal O_X)=1\).
+The ideal of \(D\) and the pulled-back maximal ideal have the
+same radical, so their powers define cofinal systems near \(D\).
+The successive quotients along \(D\) are positive-degree twists
+of its structure sheaf and have \(H^1=0\) by genus-one duality.
+Formal functions therefore gives \(h^1(X,\mathcal O_X)=1\).
 The canonical square is \(-1\) and there is one exceptional component.
 The same
 [partial-resolution negative-index comparison](marked_surface_modification_lemmas.md#negative-index-comparison-on-a-partial-resolution)
@@ -270,9 +273,11 @@ therefore cuts \(9C'\). If the mark meets a smooth point
 \(P\) on \(D\), it cannot have \(X(P)=0\):
 such a point is a smooth Weierstrass ramification point,
 with \(2(P-P_\infty)\sim0\) by the function \(Y-Y(P)\).
-The class is nonzero (a function with the sole simple pole
-\(P_\infty\) would make the integral arithmetic-genus-one
-cubic isomorphic to \(\mathbf P^1\)). But \(9C\) Cartier
+The class is nonzero. A function with its only pole a simple pole at
+the smooth point \(P_\infty\) would define a finite degree-one morphism
+\(D\to\mathbf P^1\). A finite birational morphism to the normal curve
+\(\mathbf P^1\) is an isomorphism, which contradicts \(p_a(D)=1\).
+But \(9C\) Cartier
 requires \(9(P-P_\infty)\sim0\) by restriction of the
 pullback to \(D\). This works also for the singular integral
 cubic. Thus at a smooth mark \(X(P)\ne0\), the first symbol

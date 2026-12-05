@@ -69,9 +69,11 @@ the higher-order extensions of the two-cut data. The
 [general cubic and slice criterion](../../arguments/carriers/sextic_cubic_compatibility.md)
 expresses generic quadratic and cubic cancellation as divisibility
 conditions on the doubled cut, including compatibility with a fixed
-transverse slice. A residual scheme of lengths \(14,14,2\) passes these
-local tests on the same doubled-quadric pencil. Generic orders four
-through eight and a common homogeneous completion are further conditions.
+transverse slice. The residual scheme of lengths \(14,14,2\) passes
+these local tests on one doubled-quadric pencil. It has gcd degree
+seven, so the [pending moving-symbol bound](../../arguments/carriers/sextic_pencil_ramification.md#retired-lift-example-and-redundant-moving-bound)
+rules out a sole-support lift of that pencil. The example remains a
+control for the local tests.
 
 **Current inquiry.** Which weighted arrangements occur as the entire
 intersection of two surfaces, and how much of one can we recover from
@@ -91,7 +93,9 @@ multiplicities, or both.
   The equations force the paired support to be \([w:u:v],[w:u:-v]\).
   The entire \((3,2)\) orbit occurs. Its cusp sum recovers the heavier
   mark and hence the spectrum, leaving one common scale in the full cycle.
-  The only other candidate orbit has weights \((4,1)\). [Actual orbits
+  The accepted partition bound also allows \((4,1)\), and
+  [pending R-0118](../../results/quartic_quintic_cycle_image.md) excludes
+  it. [Actual orbits
   and their closures](../../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum)
   The [ordinary quadric-pencil fibers](../../arguments/torus/two_support_overlap_quadric_residual.md#the-graph-fibers-distinguish-the-two-marks)
   distinguish the heavier mark of the explicit pair by punctual
@@ -131,15 +135,14 @@ mixed parameters remains open.
 [Endpoint contact proof](../../arguments/torus/quintic_endpoint_contact.md)
 · [Mixed family](../../arguments/torus/quintic_mate_family.md#varying-both-parameters)
 
-**Where to take the comparison.** A different weight ratio requires
-carriers outside this generator family. The \((4,1)\) orbit remains an
-open test of which weighted arrangements occur. In characteristic
-different from two, endpoint contact confines quintics through the two marked
-curves admitting a singleton mate to four codimension-five linear
-subspaces. This condition concerns singleton mates, whereas the
-\((4,1)\) orbit requires a two-support mate. The generic plane restriction
-supplies a different test through divisor classes and the hyperplane
-polarization. [Endpoint contact and linear subspaces](../../arguments/torus/quintic_endpoint_contact.md)
+**Where to take the comparison.** [Pending R-0118](../../results/quartic_quintic_cycle_image.md)
+would identify the entire quartic–quintic cycle image with the
+realized \((3,2)\) orbit. The realizing carriers and ideals are still
+open. In characteristic different from two, endpoint contact confines
+quintics through the two marked curves admitting a singleton mate to
+four codimension-five linear subspaces. The generic plane restriction
+gives a further singleton test through divisor classes and the
+hyperplane polarization. [Endpoint contact and linear subspaces](../../arguments/torus/quintic_endpoint_contact.md)
 · [General plane restriction](../../arguments/torus/actual_pair_to_chow_transfers.md#the-generic-plane-through-the-two-endpoints)
 · [Single-support proof routes](../../arguments/torus/problem_framing_and_proof_routes.md)
 
@@ -149,9 +152,10 @@ the exact one-character form in this bidegree. The known retained
 exceptional \((4,4)\) carriers have only balanced mates, in degrees
 divisible by four. On the overlap the residual quartics on the spectral
 quadrics give a contact bound, including the exclusion of endpoint-free
-residuals with smooth contacts on the heavier support. Partition
-\((4,1)\) remains open outside the excluded strata, and the explicit
-\((3,2)\) example realizes its whole arrangement orbit. The carriers and embedded ideals over that orbit remain unclassified.
+residuals with smooth contacts on the heavier support. The explicit
+\((3,2)\) example realizes its whole arrangement orbit. The pending
+classification addresses \((4,1)\) on all carriers. The carriers and
+embedded ideals over the realized orbit remain unclassified.
 [Partition coverage](../../arguments/torus/chow_quintic_mate_partitions.md#3-the-characteristic-zero-frontier) · [Residual conics](../../arguments/torus/two_support_residual_conics.md) · [Overlap residual quartics](../../arguments/torus/two_support_overlap_quadric_residual.md)
 
 ## Retained research problems
@@ -287,7 +291,12 @@ quadric restrictions and a first-order member the sharp length is five,
 whereas the target is nine. The intrinsic source and determinant
 calculation controls the stated full sources but leaves the higher
 normal-contact restriction on decomposable proper pencils with
-independent quadric restrictions. The conditional \((6,16)\) incidence
+independent quadric restrictions. Pending [R-0124](../../results/singleton_sextic_residual_gcd_nine.md)
+gives \(\deg E\ge9\) via the moving \(A_8\) budget. Pending
+[R-0130](../../results/singleton_sextic_residual_gcd_ten.md) strengthens
+this to \(\deg E\ge10\) via the fixed-point classification. The singleton
+question remains open, including special-fiber compatibility in the
+degree-ten row. The conditional \((6,16)\) incidence
 is separate from the equal-degree case. [ADE contact gate](../../arguments/carriers/sextic_ade_reduction.md) · [Intrinsic source and determinant](../../arguments/carriers/sextic_triple_intrinsic_contact.md) · [Actual sextic incidence](../supported-generator-incidence/index.md#reconciled-fixed-degree-decision-target)
 
 ### KG08. The entire quadratic-root obstruction locus

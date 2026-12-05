@@ -197,8 +197,11 @@ by \(q^2\) makes the resulting sextic lifts proper.
 This gives one global doubled-quadric datum passing the local cubic and
 length-nine slice tests at both multiple points and the full simple
 test at \(S\). The checks at the two multiple points allow local
-formal higher coefficients. A common homogeneous completion and the
-order-four through order-eight conditions there remain open. Singular
-over \(\mathbb Q(\zeta)\) reproduced the ruling restrictions, the leading
+formal higher coefficients. The common orders \((3,3,1)\) give gcd
+degree seven. A sole-support lift would have eleven moving \(A_8\)
+points by the [pending global moving-symbol argument](sextic_pencil_ramification.md#retired-lift-example-and-redundant-moving-bound),
+using 88 negative directions against the sextic budget of 85.
+The example serves as a control for the local tests. Singular over
+\(\mathbb Q(\zeta)\) reproduced the ruling restrictions, the leading
 coefficients of \(B|_C\) and \(B_s|_C\), and the punctual lengths
 \((14,14,2)\) and \((26,26,4)\) in the two cuts of an aligned lift.

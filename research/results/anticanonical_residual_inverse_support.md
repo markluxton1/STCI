@@ -6,7 +6,7 @@ scope: "#scope"
 statement: "#statement"
 proofs:
   - name: "Gorenstein residual linkage and graph section"
-    at: "research/arguments/carriers/anticanonical_residual_inverse_geometry.md#the-genus-one-del-pezzo-projection-has-its-own-length-twelve-inverse-test"
+    at: "research/arguments/carriers/anticanonical_residual_inverse_geometry.md#residual-inverse-support-in-arbitrary-degree"
     using: []
     review:
       state: pending
@@ -24,7 +24,7 @@ The CM residual curve satisfies \(p_a(R)=a-4\), \(\deg_R(A,B)=(a-1,a-3)\), and \
 
 ## Proof
 
-See the [proof owner](../../research/arguments/carriers/anticanonical_residual_inverse_geometry.md#the-genus-one-del-pezzo-projection-has-its-own-length-twelve-inverse-test) and its mathematical premises.
+See the [proof owner](../../research/arguments/carriers/anticanonical_residual_inverse_geometry.md#residual-inverse-support-in-arbitrary-degree) and its mathematical premises.
 
 ## Limitations
 

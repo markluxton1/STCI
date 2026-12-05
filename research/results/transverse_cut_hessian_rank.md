@@ -20,7 +20,7 @@ Over an algebraically closed field of characteristic zero, at a common singular 
 
 ## Statement
 
-If the ambient quadratic pencil contains no member of rank at least two, then \(m\ge e+4\). If it is zero, then \(m\ge e+6\). In particular \(e\ge m-3\) forces a rank-at-least-two member and a Du Val point on a general normal carrier.
+If the ambient quadratic pencil contains no member of rank at least two, then \(m\ge e+4\). If it is zero, then \(m\ge e+6\). In particular \(e\ge m-3\) forces a quadratic pencil member of rank at least two. If the general carrier germ has an isolated singularity at the marked point, it is Du Val there by the splitting lemma.
 
 ## Proof
 

@@ -208,11 +208,13 @@ would identify two points. A horizontal exceptional curve
 is therefore a rational section, with \(K_Y\cdot E=1\)
 and \(E^2=-3\). The other exceptional curves have
 \(K_Y\cdot E=0\) and are vertical \((-2)\)-curves.
-There are at most two distinct horizontal exceptional
-images in \(\mathbf P^3\): all image conics go through
-them; if three were noncollinear they would fix the
-plane of every conic, and if collinear they contradict
-the line--conic intersection bound. Writing the numerical
+The images of distinct horizontal exceptional sections in the
+original \(\mathbf P^3\) are distinct, since their points on a
+general fiber have distinct images under its conic embedding.
+All image conics pass through these vertices. Three noncollinear
+vertices would force all the conics into their plane, and three
+collinear vertices would violate the line–conic intersection bound.
+Thus there are at most two vertices. Writing the numerical
 pullback of the mark as \(C'+Z_C\), the total coefficient
 of \(Z_C\) on these horizontal exceptional curves is
 \[
@@ -295,18 +297,45 @@ The following are the remaining geometric possibilities.
   maps to a line with square one on \(Y\), or to
   a conic with square zero, since it has
   \(P\)-degree \(2-(C')^2=1\) or \(2\).
-- For degree two, the Stein factor is a normal double
-  plane (finite flat by normality of the surface and
-  smoothness of the base). The general adjoint
-  curve has genus \(1+P\cdot Z/2\).
-  This is an adjoint double plane, not the local
-  double-plane model used for the degree-nine
-  Milnor calculation.
+- For degree two, the Stein factor is a normal double plane.
+  The fixed part vanishes by the argument below.
 
-These reductions do not give the normalized Cartier
-index in genus three. They separate a conic lane, an
-adjoint plane lane, and a double-plane lane in which
-the actual conductor and ramification must be tested.
+### The genus-three adjoint double plane
+
+Here \(P^2=2\). If \(Z\ne0\), set \(t=-Z^2\), a positive
+integer by negative definiteness on the exceptional curves.
+Minimality of the resolution gives \(K_Y\cdot Z\ge0\), so
+\(P\cdot Z\ge t\) from \(K_Y=P+Z-L\). The projection
+\(P-\frac23L\) to \(L^\perp\) has square \(-2/3\).
+Hodge index gives \((P\cdot Z)^2\le 2t/3\), contradicting
+\(t^2\le(P\cdot Z)^2\). Thus \(Z=0\), and a general
+adjoint curve has genus one by adjunction.
+
+The Stein factor \(T\to\mathbf P^2\) is finite flat of degree
+two since \(T\) is a normal surface and the base is smooth.
+A general line avoids the images of contracted curves, so
+its double cover is the general adjoint curve. Riemann–Hurwitz
+gives a quartic branch divisor. Factor \(Y\to T\) through the
+minimal resolution \(b:Y\to Y_0\to T\) and write \(P=b^*P_0\).
+The pushforward \(L_0=P_0-K_{Y_0}\) is nef. For each exceptional
+curve \(E\) on \(Y_0\), \(P_0\cdot E=0\) and minimality gives
+\(K_{Y_0}\cdot E\ge0\). Nefness of \(L_0\) therefore forces
+\(K_{Y_0}\cdot E=0\). These are rational \((-2)\)-curves, so \(T\)
+is Du Val. The quartic double-cover canonical formula gives
+\(K_{Y_0}=-P_0\), making \(Y_0\) weak del Pezzo of degree two.
+
+In the total-transform basis of \(b\), the identity \(L=P-K_Y\)
+gives \(L=2P-\sum e_i\). Hence \(6=L^2=8-\#\{e_i\}\), so \(Y\)
+is obtained by two point blowups. This agrees with the plane
+model for the complete polarization in [Ciliberto, Dedieu and Mendes
+Lopes, Proposition 5.6 and Theorem 10.4(b)](https://arxiv.org/pdf/2503.22299).
+The complete \(|L|\) image is a linearly normal sextic, with the
+same minimal resolution since its projection to the original
+carrier is birational and \(|L|\) contracts the same curves.
+The two blowups describe the geometry relevant to the normalized
+mark. Its Cartier index and descent through the original
+conductor remain open. This global adjoint model is independent
+of the local double-plane calculation for the degree-nine gcd.
 
 The [general sectional-genus correction R-0133](../../results/normalized_sectional_genus_adjunction.md) is independent of the sextic pencil. The [anticanonical residual-support account](anticanonical_residual_inverse_geometry.md) develops the genus-one case. The [conic-bundle index account](sextic_conic_bundle_marked_indices.md) and [adjoint-plane index account](sextic_adjoint_plane_marked_indices.md) retain the conditional genus-two and genus-three case analyses. The [ramification divisibility](sextic_normalization_ramification_indices.md) connects the local Cartier index to the original pencil.
 

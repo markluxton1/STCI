@@ -15,8 +15,10 @@ settles the universal translated-cycle first-moment question negatively.
 Every quintic generator \(G+LF\) of the known pair has only the
 \((3,2)\) weight ray in characteristic different from two.
 [Endpoint contact proof](../../arguments/torus/quintic_endpoint_contact.md)
-The remaining quartic–quintic arrangement question asks whether the
-\((4,1)\) orbit occurs on a different carrier.
+The accepted partition bound also allows \((4,1)\).
+[Pending R-0118](../../results/quartic_quintic_cycle_image.md) excludes
+that orbit on all carriers. The realizing ideals over the \((3,2)\)
+orbit remain unclassified.
 
 For a proper characteristic-zero \((6,6)\) CI with an entire translated
 cycle, [one spectral mark forces a single supporting quartic](../../results/sextic_single_spectral_quadric.md).
@@ -31,7 +33,7 @@ three or more marks remain open in this degree. [Marked feasibility](../../argum
 | What controls exceptional carriers outside the proved fixed-residual lifting opens? | [KG04](knowledge-gain-priorities.md#kg04-residual-capacity-outside-the-ordinary-open) |
 | Can the full elliptic inverse scheme have marked support and admit actual power descent? | [KG05](knowledge-gain-priorities.md#kg05-full-inverse-support-and-descent-for-the-elliptic-family) |
 | What controls the non-toric, non-Gorenstein nonnormal quintic lane? | [KG06](knowledge-gain-priorities.md#kg06-the-nonnormal-quintic-gap) |
-| Can the remaining actual sextic pencils reach length nine? | [KG07](knowledge-gain-priorities.md#kg07-the-genuine-sextic-frontier) |
+| Which actual sextic pencils survive the moving-symbol bounds and reach transverse length nine? | [KG07](knowledge-gain-priorities.md#kg07-the-genuine-sextic-frontier) |
 | What is the entire second root-obstruction zero locus, intersected with actual sources? | [KG08](knowledge-gain-priorities.md#kg08-the-entire-quadratic-root-obstruction-locus) |
 | Does two-target separation persist under changes of order, ancestor and degree? | [KG09](knowledge-gain-priorities.md#kg09-a-degree-uniform-common-ancestor-obstruction) |
 | What arithmetic obstruction survives changing the equation presentation? | [KG10](knowledge-gain-priorities.md#kg10-arithmetic-tests-that-survive-changing-the-equations) |
@@ -42,8 +44,8 @@ The consolidated integration registers R-0117–R-0138 as pending Results; regis
 
 - [Invariant translated-cycle degree types](../../results/invariant_translated_cycle_degree_types.md) and [power compression](../../arguments/carriers/elliptic_and_quintic_power_compression.md): degree-type classification and fixed-fiber descent applications of R-0109/R-0110.
 - [Quartic–quintic cycle classification](../../results/quartic_quintic_cycle_image.md) and [opposite-U carrier exclusions](../../arguments/torus/binomial_pair_carrier_exclusions.md): candidate refinements of the actual translated-cycle image.
-- [Milnor budgets](../../arguments/carriers/milnor_negative_index_budget.md) and [degree-nine sextic review](../../arguments/carriers/sextic_degree_nine_gcd.md): local classification review remains necessary for the proposed degree-ten lower bound.
-- [Normalization and adjunction](../../arguments/carriers/normalization_sectional_genus_adjunction.md) and [endpoint geometry](../../arguments/torus/translated_arrangement_endpoint_geometry.md): reusable lemmas and scoped applications, with low-genus and fixed-symbol verification still outstanding.
+- [Milnor budgets](../../arguments/carriers/milnor_negative_index_budget.md) and [degree-nine sextic review](../../arguments/carriers/sextic_degree_nine_gcd.md): the two local classifications for the proposed degree-ten lower bound have been independently reconstructed and the Result remains pending.
+- [Normalization and adjunction](../../arguments/carriers/normalization_sectional_genus_adjunction.md) and [endpoint geometry](../../arguments/torus/translated_arrangement_endpoint_geometry.md): reusable lemmas and scoped applications. The review narrowed the genus-three double-plane model and retained the open Cartier-index and descent questions.
 
 Retain the [source frontier branch](https://github.com/markluxton1/STCI/tree/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier) until acceptance and final propagation are complete.
 

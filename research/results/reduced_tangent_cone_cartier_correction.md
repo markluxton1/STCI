@@ -6,7 +6,7 @@ scope: "#scope"
 statement: "#statement"
 proofs:
   - name: "exceptional intersections and formal Picard comparison"
-    at: "research/arguments/carriers/marked_surface_modification_lemmas.md#reduced-reducible-tangent-cone-with-smooth-point-blowup"
+    at: "#proof"
     using: [STCI-R-0123]
     review:
       state: pending
@@ -29,11 +29,15 @@ In particular \(r+1\mid m\) and \(d_j\mid m/(r+1)\). For an integral tangent con
 
 ## Proof
 
-The proof has three complementary parts: [reducible cone intersection matrix](../arguments/carriers/marked_surface_modification_lemmas.md#reduced-reducible-tangent-cone-with-smooth-point-blowup), [integral tangent cones](../arguments/carriers/ordinary_point_cartier_picard_test.md#integral-tangent-cones), and [Picard criterion for singular integral tangent cubics](../arguments/carriers/ordinary_point_cartier_picard_test.md#picard-criterion-for-singular-integral-tangent-cubics). These establish the corresponding clauses, not alternative proofs of the entire statement.
+The proof uses three complementary calculations.
+
+- The [reducible cone intersection matrix](../arguments/carriers/marked_surface_modification_lemmas.md#reduced-reducible-tangent-cone-with-smooth-point-blowup) gives the componentwise coefficients and divisibilities.
+- The [integral tangent-cone calculation](../arguments/carriers/ordinary_point_cartier_picard_test.md#integral-tangent-cones) gives the scalar correction for any marked direction.
+- The [singular integral cubic Picard criterion](../arguments/carriers/ordinary_point_cartier_picard_test.md#picard-criterion-for-singular-integral-tangent-cubics) supplies the actual Cartier criterion when every marked direction is smooth.
 
 ## Limitations
 
-The integral-cone proof and cubic Picard extension are in ordinary_point_cartier_picard_test.md, sections Integral tangent cones and Picard criterion for singular integral tangent cubics. The reducible formula is not sufficient for Cartierness; the whole exceptional curve can carry extra gluing information.
+The reducible formula gives necessary numerical conditions. Actual Cartierness can depend on gluing across the whole exceptional curve.
 
 ## Review
 

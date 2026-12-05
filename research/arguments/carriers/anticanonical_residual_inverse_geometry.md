@@ -4,82 +4,75 @@
 
 Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier/sextic-pencils.md). The original proof and unresolved cases are retained; this transfer does not assert independent verification.
 
-### The genus-one del Pezzo projection has its own length-twelve inverse test
+## Residual inverse support in arbitrary degree
 
-Retain the anticanonical degree-six normalization \(X\) of
-a hypothetical nonnormal pencil member in the sectional-genus-one
-lane. More generally the following calculation applies to a
-finite birational projection of such an \(X\) to a sextic,
-generically regular along the marked quartic, for which its
-quadric has order one along that mark. Let \(Y=X\cap f^*Q\)
-denote the full inverse divisor of the marked target quadric
-(so \(Y\sim2H\)), and write \(Y=C+R\) for its actual
-Cohen--Macaulay residual curves. The mark \(C\) maps
-isomorphically onto the quartic. Denote the two pulled-back
-ruling bundles by \(A,B\), with conventions chosen so
-the mark has degrees \((1,3)\). Then \(\deg_R(A,B)=(5,3)\),
-since the total ruling degrees are \((6,6)\).
-No component of \(R\) can map onto \(C\): this also follows
-from generic regularity at \(C\) and the order-one cut.
+Let \(f:X\to S\subset\mathbf P^3\) be a finite birational projection
+of a Gorenstein normal surface with \(H=-K_X\), \(H^2=a\), and
+\(f^*\mathcal O_S(1)=H\). Suppose \(S\) is generically regular along
+the marked quartic and the marked quadric \(Q\) cuts it to order one
+there. Write the inverse Cartier divisor \(Y=f^*Q\sim2H\) as the mark
+\(C\) and its Cohen–Macaulay residual \(R\). The mark maps isomorphically
+to the quartic. The pulled-back ruling bundles \(A,B\) have degrees
+\((1,3)\) on \(C\). Since \(f_*Y=S\cap Q\) as cycles by the
+projection formula, their total degrees on \(Y\) are \((a,a)\), so
+\(\deg_R(A,B)=(a-1,a-3)\) and \(H\cdot R=2a-4\). Generic regularity
+and the order-one cut ensure that no component of \(R\) maps onto \(C\).
 
-Adjunction gives \(\omega_Y=\mathcal O_Y(H)\) and \(p_a(Y)=7\).
-The two residual ideal sheaves on this Gorenstein curve are
+Adjunction gives \(\omega_Y=\mathcal O_Y(H)\) and \(p_a(Y)=a+1\).
+On the Gorenstein curve \(Y\), residual duality gives
 \[
        \mathcal I_{C/Y}=\omega_R(-H),\qquad
        \mathcal I_{R/Y}=\omega_C(-H).
 \]
-For example \(\operatorname{Hom}_Y(\mathcal O_R,\omega_Y)\)
-is the canonical module of \(R\), and the annihilator of
-\(\mathcal I_{R/Y}\) is precisely \(\mathcal I_{C/Y}\).
-This only uses that the two curves exhaust the generic
-components with their multiplicities and have no embedded
-points. From the first sequence
-\(\chi(\mathcal O_Y)=\chi(\mathcal O_C)+\chi(\omega_R(-H))\),
-using \(H\cdot R=8\), we get \(p_a(R)=2\).
-The second residual ideal restricts injectively to \(C\)
-and cuts the intersection \(C\cap R\), of length six
-(\(-\deg\omega_C(-H)=6\)).
-
-The target graph equation has bundle \(A^3B\).
-It vanishes on the marked component, so its divided
-section on \(R\) is intrinsically a section of
+For example, \(\operatorname{Hom}_Y(\mathcal O_R,\omega_Y)\)
+is the dualizing sheaf of \(R\), and the annihilator of
+\(\mathcal I_{R/Y}\) is \(\mathcal I_{C/Y}\). Taking Euler
+characteristics in the restriction sequence to \(C\) gives
 \[
-                \mathcal I_{C/Y}\otimes A^3B
-                        =\omega_R\otimes A^2 ,
+  -a=\chi(\mathcal O_Y)
+     =1+p_a(R)-1-(2a-4),
+  \qquad p_a(R)=a-4 .
 \]
-using \(AB=H|_Y\). This expression is valid whether or not
-the mark is Cartier at the \(A_2\) point; no division by
-a fictitious Cartier equation of the mark is needed.
-It is nonzero at every associated point of \(R\):
-outside \(C\) a generic point of a residual component
-does not map into the target graph. It therefore embeds
-\(\mathcal O_R\) in \(\omega_R\otimes A^2\) with a
-finite cokernel of length
+The ideal \(\mathcal I_{R/Y}\) restricts injectively to \(C\) and
+cuts \(C\cap R\) there. Its degree on \(C\) is
+\(\deg\omega_C(-H)=-6\), so the intersection has length six.
+
+The target graph equation has bundle \(A^3B\) and vanishes on \(C\).
+It gives a section \(s'\) of
+\(\mathcal I_{C/Y}\otimes A^3B=\omega_R\otimes A^2\),
+using \(AB=H|_Y\). The residual ideal gives this section even when
+the mark fails to be Cartier on \(X\). The section is nonzero at
+each associated point of \(R\), since no component maps into the
+graph. Its cokernel has length
 \[
- \chi(\omega_R\otimes A^2)-\chi(\mathcal O_R)
-      =2p_a(R)-2+2\deg_R A=12.
+  \chi(\omega_R\otimes A^2)-\chi(\mathcal O_R)
+      =2p_a(R)-2+2\deg_R A=4a-12 .
 \]
-Call the support of this cokernel the residual inverse support.
-Off \(C\) the residual ideal is the unit ideal in \(Y\),
-so this is exactly the inverse cut of the graph there.
-Thus full inverse support is equivalent to all twelve
-residual lengths being supported at the at-most-six
-points of \(C\cap R\). If \(R\) is smooth the cokernel
-is the zero divisor of an ordinary line-bundle section,
-so a length-one underlying meeting forces
-\(K_R+2A\sim12P\) at that point.
+Away from \(C\), the residual ideal is the unit ideal in \(Y\), so
+the cokernel there measures the inverse cut of the graph. Full
+inverse support holds exactly when the cokernel is supported on
+\(C\cap R\).
 
-This parallels the
-[elliptic inverse octic](../../arguments/carriers/elliptic_double_inverse_construction.md#5-fiberwise-support-and-actual-descending-equations):
-both reduce full inverse support to a length-twelve section
-on a quadric residual curve, but here the source residual has
-arithmetic genus two, and its second ruling has degree three,
-rather than two. In particular the earlier double-cover
-ramification argument does not simply transfer. The
-calculation gives a geometric support test *before* the
-cube-root conductor check. It neither produces a projection
-passing the support test nor excludes all such projections.
+When \(R\) is smooth, let \(Z\) be the zero divisor of \(s'\) on
+\(R\). The inclusion of \(\mathcal I_{C/Y}\) in \(\mathcal O_R\)
+is the ideal of \(C\cap R\) on \(R\), so the undivided graph section
+on \(R\) has zero divisor \(Z+(C\cap R)\). If \(Z\) is supported
+at one point \(P\) of \(C\cap R\), then \(Z=(4a-12)P\), and the
+undivided graph section has order at least \(4a-11\) there. This
+one-point condition concerns \(Z\). The whole scheme \(C\cap R\)
+always has length six.
 
+### The genus-one del Pezzo projection has its own length-twelve inverse test
+
+For the degree-six normalization of the sectional-genus-one sextic,
+the residual calculation gives \(p_a(R)=2\), ruling degrees \((5,3)\)
+and cokernel length twelve. If \(R\) is smooth and \(Z\) is supported
+at one meeting point \(P\), then \(K_R+2A\sim12P\). The
+[elliptic inverse octic](../../arguments/carriers/elliptic_double_inverse_construction.md#5-fiberwise-support-and-actual-descending-equations)
+also has residual length twelve, with a degree-two second ruling.
+For the degree-three ruling, use the off-diagonal coincidence
+calculation below. Full inverse support precedes the separate
+cube-root conductor test.
 
 ### A coincidence bound without a global deck involution
 
@@ -109,32 +102,24 @@ the bound.
 For the elliptic inverse octic it recovers the exclusion
 of a length-one meeting at a ramification point of the
 degree-two ruling: contact at least thirteen against
-bound twelve. In the smooth genus-two del Pezzo
-residual lane, with reduced residual image, a length-one
-meeting at a **nonendpoint** has contact at least
-thirteen. Here \(d=5,n=3\), so at a totally ramified
+bound twelve. In the del Pezzo case, suppose \(R\) is smooth, its image
+is reduced, and \(Z\) is supported at a single **nonendpoint**
+\(P\in C\cap R\). The graph contact is at least thirteen. Here \(d=5,n=3\), so at a totally ramified
 point the bound permits at most ten. This excludes
 total ramification there even when the degree-three map
 is not Galois. It does not exclude simple ramification,
 endpoints, or meetings at several points.
 
 
-The same residual calculation applies to an anticanonically
-polarized Gorenstein normalization of degree \(a\), under
-the same generically regular, order-one, finite birational
-projection and ruling conditions. The formulas are
-\[
-  p_a(R)=a-4,\qquad \deg_R(A,B)=(a-1,a-3),\qquad
-  \operatorname{length}(C\cap R)=6,\qquad
-  \operatorname{length}(\operatorname{coker}s')=4a-12 .
-\]
-In particular the
+### The genus-one quintic application
+
+The
 [genus-one quintic del Pezzo lane](../../arguments/carriers/quintic_conormal_and_factor_geometry.md#6-sectional-genus-one-forces-a-single-a4-normalization)
 has residual length eight and ruling degrees \((4,2)\).
 Its quadric order is one: a quintic cut on the quadric
-could not contain \(2C\), by bidegrees. In the smooth
-residual lane with reduced image, a sole underlying
-meeting has graph contact at least nine. An endpoint is
+could not contain \(2C\), by bidegrees. If \(R\) is smooth
+with reduced image and \(Z\) is supported at a single point of
+\(C\cap R\), the graph contact there is at least nine. An endpoint is
 impossible, since the degree-two ruling has order at most
 two there whereas the cube of the other ruling has order
 at least three. At a nonendpoint the coincidence bound is

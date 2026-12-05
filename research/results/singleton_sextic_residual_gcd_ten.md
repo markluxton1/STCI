@@ -20,7 +20,7 @@ Over an algebraically closed characteristic-zero field, let a proper \((6,6)\) C
 
 ## Statement
 
-The proposed exclusion is \(\deg E\ge10\). Its proof route requires both the cubic-cone and double-plane local analyses linked from the global reduction. The global implication of their claimed inequalities has been reconstructed; local geometric verification remains pending.
+The proposed exclusion is \(\deg E\ge10\). Its proof route requires both the cubic-cone and double-plane local analyses linked from the global reduction. The global implication and the two local classifications were independently reconstructed on PR #214.
 
 ## Proof
 
@@ -28,8 +28,8 @@ See the [argument](../../research/arguments/carriers/sextic_degree_nine_gcd.md#g
 
 ## Limitations
 
-This is an unaccepted candidate, not an established theorem. It does not rule out degree ten or higher. The alternative approach via the different is not a premise of this proof route.
+This candidate addresses residual gcd degree nine. Degree ten and higher remain open. The proof route uses the cubic-cone and double-plane classifications.
 
 ## Review
 
-Pending fresh-context independent verification; see PR #208. No acceptance is asserted.
+The [PR #214 review](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) independently checked the global budget and both local analyses. Integration acceptance remains pending.
