@@ -151,9 +151,10 @@ satisfies
 Consequently \(k\) is odd, hence one or three.
 For \(k=1\), \(n=2,3,4,5\) gives respectively
 \(3n+2=8,11,14,17\), none dividing a nonzero admissible
-\(9(2p-n)\). For \(k=3\), the choices \(n=2,3\) give
-zero or \(\pm9\) on the right after dividing by \(k\),
-while \(d\ne0\) and the left coefficient is at least sixteen.
+\(9(2p-n)\). For \(k=3\), only \(n=2,3\) are possible. With \(n=2\)
+the equation is \(16d=0\). With \(n=3\) it is
+\(21d=\pm27\), i.e. \(7d=\pm9\). Neither has an admissible
+nonzero integral \(d\).
 Thus no two-direction case survives.
 
 At the unique quadruple direction the exceptional section
@@ -307,7 +308,13 @@ Consequently the old first symbol has order \(3+s'=4\)
 (the \(X\) derivative has the factor \(t^3\), the \(Y\)
 derivative \(t^4\)). The old quotient generator \(y-f(t)\)
 lifts to \(t^2(Y-f(t)/t^2)\), and the exponent in \(h\)
-is nine. Thus the order of the old power–socle ratio is
+is nine. The same transfer follows from the
+[marked different transformation](marked_different_and_socle.md#a-transformation-formula-on-a-marked-modification)
+with weights \((a,b,d)=(3,2,6)\) and exceptional exponent
+\(\beta=9\): since \(s-s'=3\), formula D3 gives
+\(D_8-D'_8=8\cdot3-9-9=6\).
+This is a check of the weighted generator calculation, not an
+additional classification premise. Thus the order of the old power–socle ratio is
 \(18-9+s'+2T'=12\), giving \((s,T)=(4,4)\).
 The negative index is at least eleven in the nodal case
 and twelve in the cuspidal one.

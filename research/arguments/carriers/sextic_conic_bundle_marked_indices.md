@@ -74,6 +74,17 @@ blocks begin with two separate \(A_1\)'s, then \(A_3\),
 then \(D_j\) for \(j\ge4\), using \(j\) blowups in the
 connected \(j\)-vertex cases. A section can meet only
 a multiplicity-one component and does so transversely.
+This follows by intersection with the full fiber: the sum of
+multiplicity-weighted local intersections is one. It also
+shows that the horizontal section attaches to at most one
+vertical exceptional component in any fiber. The two fiber
+shapes exhaust the blowup sequence: after the first blowup
+there are two \((-1)\)-curves; blowing up their crossing
+creates the double trunk, whereas extending either end
+makes that original crossing unavailable for further blowups
+without creating a \((-3)\)-curve. After creating the
+double trunk there is only one \((-1)\)-curve, so all
+further allowed blowups extend it at a smooth point.
 
 There is one horizontal \((-3)\) exceptional section
 \(J\), and its coefficient in \(Z_C\) is \(1/3\).
@@ -174,6 +185,10 @@ The mark is at a single multiplicity-one component
 Thus the chains raising the index must spend at
 least nine blowups, by the horizontal equation
 modulo three (or the cost of an \(A_8\) alone).
+This step uses only the inverse Cartan formula
+\((A^{-1})_{ij}=\min(i,j)(n-\max(i,j))/n\) and the
+integrality of \(9z\); no classification of the ambient
+normalization beyond the stated conic bundle is involved.
 The possible combinations are three \(A_2\)'s,
 one \(A_2\) and one \(A_5\), or one \(A_8\).
 There is then no remaining exceptional block

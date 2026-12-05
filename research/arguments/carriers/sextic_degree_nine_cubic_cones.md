@@ -365,23 +365,40 @@ Choose \(XY=z^n\) with linear term of \(X\) proportional to \(t\).
 The other linear factor is \(Y\), and the kernel is their common
 line in the exceptional plane. For \(n=3\) the kernel is not one
 of the three reduced lines: the cubic restricted to it is nonzero.
-For \(n=4\) exactly one line is the kernel. Choose the linear
-part of \(z\) generically off the finitely many tangents; this
-can be done by shifts by \(X,Y\) and compensation in the other
-factor of \(XY=z^n\), without changing their linear factors.
+For \(n=4\) exactly one line is the kernel. This is the
+restriction of the cubic term to the Hessian kernel in the
+splitting lemma. The reduced cubic on \(t=0\) has three
+distinct linear factors, so a zero on this kernel is precisely
+one of the three directions. Choose the linear part of \(z\)
+generically off the finitely many tangents of these lines and,
+when present, the mark. For example the change
+\[
+ z'=z+\lambda X,\quad X'=X,\quad
+ Y'=Y+\frac{(z+\lambda X)^n-z^n}{X}
+\]
+is analytic, invertible, and preserves \(X'Y'=(z')^n\);
+the analogous change using \(Y\) gives the other shift.
+Since \(n\ge3\), these shifts leave both linear factors
+unchanged.
 
 The lines not in the kernel have \(Y\)-order one and
 \(X\)-order \(n-1\). Write them as \(z=f_i(Y)\).
-The divisor of \(z-f_i(Y)\) is \(D_i+(Y,z)\);
-the axis \((Y,z)\) has numerical intersection
+Here \(f_i(Y)\) has order one. Substitution in \(XY=z^n\)
+gives \(Y(X-f_i(Y)^n/Y)=0\). Both branches of this
+divisor have multiplicity one, so the divisor of
+\(z-f_i(Y)\) is \(D_i+(Y,z)\).
+The axis \((Y,z)\) has numerical intersection
 \(\operatorname{ord}_C(Y)/n\) with any nonaxial \(C\).
 For two of these lines the order of the difference of
 graphs is one, giving mutual intersection \(1-1/n\).
 For \(n=4\) the kernel line has orders \(2,2\), giving
 mutual intersection \(1/2\) with each other line. A mark at
 the crossing has \(X\)-order one, \(Y\)-order \(n-1\)
-with the generic choice of \(z\). Its intersection with
-each nonkernel line is \(1/n\); in the \(n=4\) case it
+with the generic choice of \(z\). The difference
+\(z-f_i(Y)\) has order one on the mark, since its \(Y\)
+has order \(n-1\). Subtract the axial correction
+\((n-1)/n\): its intersection with each nonkernel line is
+\(1/n\); in the \(n=4\) case it
 intersects the kernel line with number \(1/2\), since
 the sum against all three lines is \(\operatorname{ord}_C(t)=1\).
 
@@ -436,10 +453,14 @@ intersection \(w\) of the line and conic are as follows.
   \(w=2-p_1p_2/n\); the same expression with \(n-p_i\)
   implies \(p_1+p_2=n\). Hence \(w=1\) for \(n=4\) and
   \(w=4/5\) for \(n=5\). At a crossing mark, one of \(X,Y\)
-  has order one because \(t\) does. Restricting its difference
-  of graphs with each exceptional branch shows that the
-  source fraction at either component is \(1/2\) for \(n=4\),
-  or \(2/5,3/5\) for \(n=5\).
+  has order one because \(t\) does. If it is \(X\), restrict
+  \(X-X_i(z)\) to the mark: its order is one, and its
+  divisor includes \(p_i\) times the \(X\)-axis divisor
+  \((X,z)\), which intersects the mark with number \(1/n\).
+  Thus the source fraction is \(1-p_i/n\). If instead it
+  is \(Y\), exchange the two factors. This gives \(1/2\)
+  for \(n=4\), or \(2/5,3/5\) for \(n=5\). The formula
+  does not require \(z\) to be a parameter of the mark.
 - The only rank-one row in budget is \(D_4\).
   Write it as a double plane by splitting the \(u\)-square,
   keeping \(t,v\) as parameters. Its discriminant has an
@@ -451,9 +472,13 @@ intersection \(w\) of the line and conic are as follows.
   equation is \(U^2=\tau(g_3+\tau g_4+\cdots)\) with
   \(g_3\) having a simple root at each such direction.
   Resolving the three nodes gives the central curve and three
-  arms of the \(D_4\) diagram. The two strict lifts of \(t=0\)
-  meet the same arm at two distinct points (their \(U\)-slopes
-  are opposite nonzero slopes at that node). Thus their
+  arms of the \(D_4\) diagram. For the direction of \(t=0\) use \(v=\tau,\ t=\tau T\)
+  and write the split square coordinate as \(u=\tau U\).
+  On \(T=0\) the discriminant has order four in \(v\),
+  so \(U=\pm\tau\) times a unit with nonzero constant.
+  At the residual node these are distinct tangent directions
+  on its resolving conic. Hence the two strict lifts meet
+  the same arm at distinct points. Thus their
   mutual intersection is the diagonal entry \(1\) of the
   inverse \(D_4\) Cartan matrix, with no strict intersection.
   A mark with \(t\)-derivative nonzero cannot use this arm.

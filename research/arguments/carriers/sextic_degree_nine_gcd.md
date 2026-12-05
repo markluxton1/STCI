@@ -136,12 +136,15 @@ the unmarked parameter \(k=1,2,3,4\) is allowed numerically.
 The other two systems have no solutions. These are numerical
 necessary cases, not existence statements.
 
-The lengthy local analytic and intersection-theoretic arguments
-remain unaccepted: in particular verify the coordinate choices
-and lifting of the saturated quotient generator at residual
-crossings, the numerical intersections for concurrent lines and
-the tacnode, the nonreduced-cone perturbation, and the weighted
-Weierstrass chart with its residual marked \(A_2\).
+A targeted follow-up on PR #214 reconstructed the concurrent-line
+and tacnodal numerical intersections, expanded the coordinate changes
+and marked source fractions, corrected the \(k=3\) arithmetic in
+the two-direction quartic discriminant, and cross-checked the weighted
+Weierstrass transfer against the marked different identity. These
+checks found no counterexample to the required inequalities. The
+lengthy local proof remains pending independent acceptance; the
+mixed nodal quotient-generator lift and nonreduced-cone perturbation
+should still be checked in a distinct review context.
 Verify the scope of each Milnor comparison, including the
 nonreduced exceptional divisor and the normalized plane blowup.
 Check every proof dependency and link after splitting the source.

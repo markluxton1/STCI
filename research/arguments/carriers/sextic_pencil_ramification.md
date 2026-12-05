@@ -238,8 +238,16 @@ cone is again a line and transverse conic, now
 \(u(u^2+vA_1)=0\). At the crossing \(v=u=0\)
 the residual equation in the \(t=s\) chart is
 \(U^3+B[(s+V)U-sV^3]\) with \(B\) a unit. Its quadratic
-part splits \(U,V+s\), and the critical value has order
-four (the leading term is \(-sB(-s)^3\)).
+part splits \(U,V+s\). More explicitly the two critical
+equations, with \(B\) a unit and holomorphic in these
+coordinates, give \(V=-s+O(s^2)\) and \(U=O(s^3)\):
+the \(V\)-equation has leading term \(BU\) and the
+remaining forcing term \(-3sBV^2\); the \(U\)-equation
+has leading term \(B(s+V)\).
+In the critical value the product \(B(s+V)U\) has order
+at least five and \(U^3\) order at least nine, while
+\(-sBV^3\) has nonzero leading term \(B(0)s^4\).
+The residual singularity is therefore \(A_3\).
 The other crossing has \(B=0,V\ne0\), and replacing \(U\)
 by \((s+V)U-sV^3\) gives residual \(A_2\) by the critical
 value computation above, with \(r=1\).
@@ -260,8 +268,16 @@ The equation becomes
 \]
 At \(s=0\), \(V_2=c+\beta' U_2+\gamma' B_2\)
 with \(\gamma'\ne0,\ c\ne-1\) after perturbation.
-The second tangent cone is therefore a line and
-transverse conic, with both crossings in this chart.
+In the unscaled coordinates \((s,U,B)\), the cubic
+initial equation is
+\[
+ U\bigl(U^2+B((1+c)s+\beta' U+\gamma'B)\bigr).
+\]
+The conic is smooth because \(1+c\ne0\); its restriction
+to the line \(U=0\) has two distinct linear factors, and
+both crossings have \(s\ne0\), since \(\gamma'\ne0\).
+Thus the second blowup has a reduced line-and-conic
+exceptional divisor with both crossings in the indicated chart.
 At \(U_2=0,\ V_2=-1\), \(B_2\ne0\), the Hessian has
 rank three: a split pair from \(U_2(1+V_2)\) and a
 nonzero \(s^2\) term. At \(U_2=B_2=0\), replace

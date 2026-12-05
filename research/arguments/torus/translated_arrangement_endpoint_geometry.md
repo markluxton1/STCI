@@ -21,8 +21,12 @@ Here \(d\ne0\) by independence and \(c\ne0\) if there are at least
 three distinct \(U\)'s, since a nonzero quadratic in \(U\) cannot
 vanish at all of them. The form is linear in \(w\) with coprime
 coefficient and constant term (\(a,d\ne0\)), so it is prime.
-The regular-initial-sequence lemma gives an invariant \((6,6)\)
-realization of the same cycle, contrary to the
+After a constant row operation if necessary the second sextic
+has an initial form not proportional to this prime sextic.
+The two initial forms are a regular sequence (a second
+homogeneous sextic divisible by the prime would be proportional).
+The [cycle-preserving regular-initial-sequence lemma](chow_realization_moment_separation.md#3-cycle-preserving-regular-initial-sequences)
+gives an invariant \((6,6)\) realization of the same cycle, contrary to the
 [invariant degree criterion](../../results/invariant_translated_cycle_degree_types.md).
 Reversal gives the statement for \((V^2/U^3,V^3/U^4)\) at infinity.
 Centered cancellation is still open on the surviving incidences.
@@ -33,8 +37,15 @@ generic points at most two. The
 [paired endpoint bound](../../arguments/torus/paired_residual_endpoint_bound.md#the-two-endpoint-costs)
 implies \(H^1(\mathcal O_R(2))=0\): for two reduced residual branches
 the total endpoint cost is at most eight, and for a residual double
-on one branch it is at most seven. Linkage symmetry in equal degree
-forces invariance. The reduced case is invariant immediately.
+on one branch it is at most seven. The relevant sufficient inequality is \(8\ge
+\alpha_i+\beta_i+7(d_i-1)-1\) on each residual component.
+For two reduced components the right side is at most seven;
+for a single double it is at most six. The
+[linkage symmetry criterion](chow_moment_residual_speciality.md#1-a-low-degree-symmetry-criterion-from-linkage)
+then identifies the actual sextic generator space with the
+invariant space of sextics vanishing on the reduced support.
+This contradicts R-0117. The empty residual case is invariant
+immediately and is excluded by the same criterion.
 
 ## Two branches on one spectral quadric: parity with other marks
 
@@ -43,6 +54,12 @@ distinct quartics on a spectral quadric \(Q\), with at least one
 quartic outside \(Q\). **At least one quartic outside \(Q\) has odd
 weight.**
 
+Neither restriction to \(Q\) is zero: if a generator
+contained \(Q\), its mate would cut a divisor of class
+\((6,6)\) there, supported on the two ruling-class
+\((1,3)\) curves. Outside supports meet \(Q\) only in
+points and cannot contribute to that divisor. The two
+ruling degrees would then be unequal, a contradiction.
 The parts of the
 [one-mark ruling-pencil argument](../../results/sextic_single_spectral_quadric.md#the-ruling-pencil-of-the-actual-equations)
 through ramification are unchanged: both sextic restrictions factor

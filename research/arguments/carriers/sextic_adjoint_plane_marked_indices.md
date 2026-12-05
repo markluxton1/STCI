@@ -185,7 +185,16 @@ tangent directions there are different. Their respective
 traversals at this common cluster are \(1\bmod3\), so
 either both traverse it once or one traverses it four times.
 
-A private cluster of traversal three has length \(k\ge3\),
+A cluster with no exceptional line traversals would satisfy
+\(6k=9m\), hence have length at least three. In the following
+two-line configurations this cannot supply any omitted
+marked centers: if one line uses all four traversals in the
+common cluster, that cluster and the other line's private
+traversal-three cluster already occupy at least seven
+centers, and the private coefficient constraints below raise
+the occupied count to at least eight. If both lines use
+private traversal-three clusters, their allowable lengths
+below use all ten centers. A private cluster of traversal three has length \(k\ge3\),
 and the marked conic traverses it \(m\le2\) times: otherwise
 the mark meets that plane line with multiplicity at least
 three, contrary to Bézout. Its rule is \(c=2k-3m\) for
