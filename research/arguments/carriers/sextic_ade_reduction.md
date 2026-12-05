@@ -49,6 +49,8 @@ one point of \(C_0\) has actual index nine. A list of
 ADE singularities without this integral Cartier constraint
 would be a weaker and less informative classification.
 
+The [smoothing-budget extension](milnor_negative_index_budget.md#the-sextic-singleton-the-degree-eight-gcd-is-impossible) removes the global ADE hypothesis from the moving-point rank bound and derives a residual gcd of degree at least nine for every singleton sextic pair. It uses this ADE reduction only after the smoothing budget has forced the general carrier to be globally ADE.
+
 ## Marked local models and exact defects
 
 The smooth marked rational-double-point classification in

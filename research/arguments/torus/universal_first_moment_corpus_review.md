@@ -509,8 +509,9 @@ from the first coefficient they can recover on a specified family.
 balanced cycle in every quartic mate degree, by a full invariant limit
 of the same degree type. In \((4,5)\) the one-character strata are
 excluded by restriction to the residual conics. The two-character
-overlap realizes the \((3,2)\) profile, and the \((4,1)\) profile
-remains open. In characteristic zero, on the displayed integral quartic the residual
+overlap realizes the \((3,2)\) profile. [R-0118](../../results/quartic_quintic_cycle_image.md)
+excludes the remaining \((4,1)\) profile. In characteristic zero,
+on the displayed integral quartic the residual
 \(K_-\) meets \(C_-\) at ten simple smooth torus contacts and misses
 \(C_+\). Restriction of any entire translated mate to \(K_-\) gives
 \(4b=10s\), with \(s\) the multiplicity at \(C_-\). The only mates on

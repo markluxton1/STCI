@@ -431,5 +431,7 @@ pencil section.
 The joint review of PRs #198 and #199 independently reconstructed the
 residual class, contact counts, first symbols, and quadratic-rank
 calculation, and checked the fixed-carrier section argument. The
-simple-contact result leaves the \((4,1)\) profile unresolved at
-endpoint or nonsimple contact on varying quartic carriers.
+simple-contact result covers the locus with ten simple torus contacts.
+[R-0118](../../results/quartic_quintic_cycle_image.md) extends
+the \((4,1)\) exclusion to endpoint and nonsimple contact on varying
+quartic carriers.

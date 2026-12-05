@@ -15,8 +15,10 @@ settles the universal translated-cycle first-moment question negatively.
 Every quintic generator \(G+LF\) of the known pair has only the
 \((3,2)\) weight ray in characteristic different from two.
 [Endpoint contact proof](../../arguments/torus/quintic_endpoint_contact.md)
-The remaining quartic–quintic arrangement question asks whether the
-\((4,1)\) orbit occurs on a different carrier.
+The earlier partition bound also allowed \((4,1)\).
+[R-0118](../../results/quartic_quintic_cycle_image.md) excludes
+that orbit on all carriers. The realizing ideals over the \((3,2)\)
+orbit remain unclassified.
 
 For a proper characteristic-zero \((6,6)\) CI with an entire translated
 cycle, [one spectral mark forces a single supporting quartic](../../results/sextic_single_spectral_quadric.md).
@@ -31,10 +33,21 @@ three or more marks remain open in this degree. [Marked feasibility](../../argum
 | What controls exceptional carriers outside the proved fixed-residual lifting opens? | [KG04](knowledge-gain-priorities.md#kg04-residual-capacity-outside-the-ordinary-open) |
 | Can the full elliptic inverse scheme have marked support and admit actual power descent? | [KG05](knowledge-gain-priorities.md#kg05-full-inverse-support-and-descent-for-the-elliptic-family) |
 | What controls the non-toric, non-Gorenstein nonnormal quintic lane? | [KG06](knowledge-gain-priorities.md#kg06-the-nonnormal-quintic-gap) |
-| Can the remaining actual sextic pencils reach length nine? | [KG07](knowledge-gain-priorities.md#kg07-the-genuine-sextic-frontier) |
+| Which actual sextic pencils survive the moving-symbol bounds and reach transverse length nine? | [KG07](knowledge-gain-priorities.md#kg07-the-genuine-sextic-frontier) |
 | What is the entire second root-obstruction zero locus, intersected with actual sources? | [KG08](knowledge-gain-priorities.md#kg08-the-entire-quadratic-root-obstruction-locus) |
 | Does two-target separation persist under changes of order, ancestor and degree? | [KG09](knowledge-gain-priorities.md#kg09-a-degree-uniform-common-ancestor-obstruction) |
 | What arithmetic obstruction survives changing the equation presentation? | [KG10](knowledge-gain-priorities.md#kg10-arithmetic-tests-that-survive-changing-the-equations) |
+
+## Translated-cycle frontier results and remaining questions
+
+The consolidated integration records the accepted proof routes R-0117–R-0138, within their stated scopes. The canonical proof owners and independent review are in [PR #214](https://github.com/markluxton1/STCI/pull/214).
+
+- [Invariant translated-cycle degree types](../../results/invariant_translated_cycle_degree_types.md) and [power compression](../../arguments/carriers/elliptic_and_quintic_power_compression.md): degree-type classification and fixed-fiber descent applications of R-0109/R-0110.
+- [Quartic–quintic cycle classification](../../results/quartic_quintic_cycle_image.md) and [opposite-U carrier exclusions](../../arguments/torus/binomial_pair_carrier_exclusions.md): exact (4,5) cycle image and scoped opposite-U carrier exclusions.
+- [Milnor budgets](../../arguments/carriers/milnor_negative_index_budget.md) and [degree-nine sextic review](../../arguments/carriers/sextic_degree_nine_gcd.md): the independently reconstructed local classifications establish the degree-ten lower bound on the residual gcd; higher degrees and singleton existence remain open.
+- [Normalization and adjunction](../../arguments/carriers/normalization_sectional_genus_adjunction.md) and [endpoint geometry](../../arguments/torus/translated_arrangement_endpoint_geometry.md): reusable lemmas and scoped applications. The review narrowed the genus-three double-plane model and retained the open Cartier-index and descent questions.
+
+Retain the [source frontier branch](https://github.com/markluxton1/STCI/tree/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier) until acceptance and final propagation are complete.
 
 ## Other scoped questions and mathematical resources
 
@@ -48,7 +61,7 @@ Their current hypotheses and controls remain at the linked source.
 - **Projection and liaison:** [actual homogeneous realization](../../frameworks/global-equation-realization/projection_and_liaison.md) asks for sources overcoming the missing-section or conductor-postulation gates; ACMness, AG and two-generation are different conditions.
 - **Octic multiplier kernels:** [actual kernels, fixed divisors and joint generation](../../frameworks/residual-construction/octic_multiplier_kernels.md) remain to be determined on the stated first-compatible roots.
 - **Finite common ancestors:** the [quartic tensor incidence remainder](../../frameworks/local-cohomology/open_quartic_ancestors.md) is a bounded question separate from KG09's all-degree persistence.
-- The [Chow realization framework](../../frameworks/chow-realization/index.md) records actual equation pairs and their translated cycles. The [quartic–quintic example](../../results/quartic_quintic_nonzero_first_moment.md) realizes the \((3,2)\) profile and classifies all entire translated mates on that carrier. The \((4,1)\) profile remains open on the [endpoint or nonsimple-contact boundary](../../arguments/torus/two_support_overlap_quadric_residual.md). The [closure comparisons](../../arguments/torus/spectral_closure_degree_tests.md) separate embedded, full Chow and spectral limits.
+- The [Chow realization framework](../../frameworks/chow-realization/index.md) records actual equation pairs and their translated cycles. The [quartic–quintic example](../../results/quartic_quintic_nonzero_first_moment.md) realizes the \((3,2)\) profile and classifies all entire translated mates on that carrier. The \((4,1)\) profile has an [exclusion](../../results/quartic_quintic_cycle_image.md) via residual genus rigidity and marked Cartier parity. The [closure comparisons](../../arguments/torus/spectral_closure_degree_tests.md) separate embedded, full Chow and spectral limits.
 
 ## Proof explanations with a distinct purpose
 
