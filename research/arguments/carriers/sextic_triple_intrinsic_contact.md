@@ -272,21 +272,22 @@ the integer intervals \([-2d,2d]\), \([-2d+3,2d-3]\),
 all source-weight profiles for \(d\ge4\), not merely the three
 finite rows in the sextic chapter.
 
-The primitive case of the existing
-[intrinsic triple contact module](../normal-geometry/quartic_pair_obstruction.md#6-what-a-neighborhood-only-proof-still-needs)
-is the rank-two generator bundle on \(C\),
+Apply [R-0098](../../results/quasiprimitive_triple_contact_module.md) to
+the primitive triple, so the defect divisor is zero and \(E_2=L^2\).
+Its torsion-free equation module is already locally free:
 \[
- D=J/(IJ),\qquad 0\to L^3\to D\to M\to0,                         \tag{10}
+ D=J/(IJ),\qquad 0\to L^3\to D\to M\to0.                         \tag{10}
 \]
-which is locally free because \(J=(q',y^3)\) is a local complete intersection.
-Its determinant is \(\mathcal O(-26)\). The contact map is the
-ordinary determinant of actual equation sections in \(D(6)\):
+Thus \(\det D=\det(E)L^2=\mathcal O(-26)\), and the intrinsic
+contact determinant of actual sextic sections is
 \[
  \Omega_3:\bigwedge^2 V_6\longrightarrow
  H^0((\det D)(12))=H^0(\mathcal O(22)).                            \tag{11}
 \]
-This proves the degree-22 target intrinsically, including cancellation
-of the apparently higher affine coefficients.
+The degree and invariance of the target are consequences of the
+general contact-module theorem, not additional affine cancellation
+identities. Its image, however, requires the actual equation-space
+interpolation above and the following argument.
 
 **Determinant-span lemma.** Let \(0\to B\to E\to A\to0\) be a
 rank-two extension on \(\mathbf P^1\), and let actual sections
@@ -408,5 +409,5 @@ here. The missing mathematical step is the actual six-jet interpolation
 above; none is needed for the proved mixed region (14).
 
 All these targets measure the first determinant condition for the fixed
-primitive triple. Their completeness does not establish the higher
+primitive triple. By [R-0099](../../results/embedded_fourth_extension_criterion.md), a zero-wedge pair in a common twist whose quotient sections generate the quotient line would also split (10), hence give an embedded lci fourth extension. Global generation of the entire equation space does not establish this generation property for a selected zero-wedge pair. Their completeness does not establish the higher
 contact or proper sole support required by an STCI pair.

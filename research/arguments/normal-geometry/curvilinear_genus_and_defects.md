@@ -329,6 +329,8 @@ In particular when \(k=1\), writing \(\Theta=\Theta_1\),
  \boxed{B_J=(c-1)\Theta+D_{\rm top}.}                     \tag{CF2}
 \]
 
+The first-order case (CF2) is exactly [R-0100](../../results/saturated_flag_multiplication_determinant.md), after trivializing the cutting line bundle: the local length of the torsion is the coefficient of the divisor. The following argument retains the stronger arbitrary-order formula (CF1); the rank-one determinants are now shifted by `k`, not merely by one. Neither case needs Gorensteinness, which enters only the later complementary-defect simplification.
+
 **Proof.** Locally trivialize the equation \(j\) of \(J\)
 and complete at a point of \(T\). Lift a uniformizer to the
 finite free DVR algebra as in §4. The element \(j\) belongs

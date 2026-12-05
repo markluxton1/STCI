@@ -132,30 +132,30 @@ and has the desired normalized divisor, but it does not land in the cusp
 ring.  Thus normalized rank-one data alone are not a substitute for the
 conductor condition.
 
-The numerical Cartier-index compression in P-015 extends further than originally
-stated.  Assume characteristic zero, allow \(C\) to be any integral curve,
-and let \(X\) have minimum degree among **all integral carriers admitting a mate for C**, across all defining pairs. This is not a minimum only within one given pair or among all surfaces containing C.  If \(X\) is regular at the generic point of \(C\), then
-\(C\cap\operatorname{Sing}X\) is finite and the same almost-Cartier argument
-gives
-
+The minimum-carrier compression in P-015 is an immediate application of
+[R-0114, AC2--AC3](../../results/normalized_hodge_almost_cartier_monoid.md#statement).
+Let \(C\) be any integral degree-\(d\) curve, and let \(X\) have minimum
+degree \(a\) among **all integral carriers admitting a mate for C**,
+not only the carriers of a chosen pair or all surfaces containing C.
+Assume \(X\) is regular at the generic point of \(C\), and let \(e\) be
+the lcm of the actual local almost-Cartier orders of \(C\). The existing
+mate supplies the Hodge equality in AC2. AC3 therefore gives
 \[
  eC\sim nH,\qquad n=\frac{de}{a}\in\mathbf Z_{>0},\qquad
  n\ge a,\qquad e\ge\frac{a^2}{d}.
 \]
+Here the first two assertions and ambient lifting follow from AC3;
+the inequality \(n\ge a\) follows by applying the factor lemma to the
+lifted degree-\(n\) mate, using
+[minimum actual-carrier compression](fixed_carrier_descent_and_cartier_models.md#canonical-compression-on-a-minimum-actual-carrier).
+This works in arbitrary characteristic. Intrinsic singularities of \(C\)
+on the regular locus of \(X\) cause no problem: a height-one prime on
+a regular surface is Cartier. When \(X\) is singular at the generic
+point of \(C\), AC3 is unavailable; the branch-valuation vector and
+full conductor condition above remain necessary.
 
-At the generic point the mate first gives a scalar relation
-\(r[C]=b[H]\) in \(\operatorname{APic}X\), with \(dr=ab\).  Here \(e\) is the
-lcm of the local orders of \([C]\) in the almost-Cartier groups at those
-finitely many singular points, so \(e\mid r\) and \(eC\) is Cartier.  The
-proof then uses the same
-characteristic-zero torsion-freeness of
-\(\operatorname{Pic}X/\mathbf ZH\) as P-015.  The inequality n≥a uses the degree-n lifted section and factor lemma from [minimum actual-carrier compression](fixed_carrier_descent_and_cartier_models.md#canonical-compression-on-a-minimum-actual-carrier). Intrinsic singularities of
-\(C\) on the regular locus of \(X\) cause no problem, since a height-one
-prime on a regular surface is Cartier.  What fails when \(X\) is singular at
-the generic point of \(C\) is the scalar relation \(r[C]=b[H]\); it must be
-replaced by the branch-valuation vector and conductor condition above.
-
-The [all-characteristic AC1--AC3 theorem](fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices) strengthens this compression mechanism to an exact fixed-carrier criterion without minimality, by combining a normalized Hodge equality with finite downstairs almost-Cartier index. It recovers minimum-carrier compression as a corollary, without a characteristic restriction. This extension was independently reconstructed on November 23, 2026 at its linked owner; the older proof above retains its scope.
+The more general fixed-carrier statement does not require minimality:
+see the [normalized Hodge matrix and downstairs almost-Cartier criterion](fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices).
 
 Finally, let
 \(\mathcal J=(F,G)O_{\mathbf P^3}\) have no common factor, let

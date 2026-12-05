@@ -750,3 +750,14 @@ does **not** recover the actual homogeneous two-generator presentation.
 The endpoint/contact program must retain minimal-generator incidence or an
 equivalent source condition.
 
+For the stronger question of occurring as the pure quotient of a flat CI
+limit, apply [R-0115](../results/pure_boundary_section_cohomology.md) and
+the [complete diagonal cohomology profile](torus/boundary_section_cohomology.md#4-the-complete-diagonal-profile).
+The matched-polynomial controls \(4C\) and \(6C\) fail this necessary
+condition for types \((4,4)\) and \((3,8)\), respectively, even if finite
+correction is allowed. More generally the diagonal endpoint algebra
+fails precisely the cohomology-profile test when \(n=ab/4\le a+b-3\)
+for \(a,b\ge2,\ n\ge2\); passing the test is not realization. The
+fixed-component source argument above answers a different question:
+whether the pure image itself is a CI. For the characteristic-zero full intrinsic torus boundary, the additional contact condition is the finite conormal map in R-0116, not a test on the pure image.
+
