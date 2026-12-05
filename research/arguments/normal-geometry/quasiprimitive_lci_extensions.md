@@ -2,8 +2,7 @@
 
 See the [related proof context](intrinsic_fourth_extension.md).
 
-**Status (2026-12-04): proposed application of existing extension theory
-and Gorenstein duality, not independently reviewed.** The general
+This is an application of existing extension theory and Gorenstein duality via the algebraic calculation below. The general
 classification of quasiprimitive embedded extensions is already
 [Bănică–Forster, *Multiplicity Structures on Space Curves*,
 Proposition 3.7 and §3.8](https://www.math.lmu.de/~forster/eprints/multip_struct.pdf).
