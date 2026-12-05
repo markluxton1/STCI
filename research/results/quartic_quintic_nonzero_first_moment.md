@@ -298,7 +298,7 @@ The uniform quintic-generator classification fixes the embedded ideal
 zero. Quintics through the same reduced pair can have different mate
 systems, as the two opposite realizations in the pencil show.
 In characteristic zero the exhibited cycle has two support components.
-[Pending R-0118](quartic_quintic_cycle_image.md) excludes the remaining
+[R-0118](quartic_quintic_cycle_image.md) excludes the remaining
 \((4,1)\) orbit in the quartic–quintic cycle image. Unrestricted
 sole-support STCI for the fixed quartic in characteristic zero remains open.
 
