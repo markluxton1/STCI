@@ -4,7 +4,7 @@ See the [related proof context](fixed_carrier_descent_and_cartier_models.md).
 
 **Status (2026-12-04): elementary refinement of R-0003, not independently
 reviewed.** The all-degree existence criterion and the common conductor
-power bound in §§4–5 already treat generically singular carriers. The
+power bound in [§4](fixed_carrier_descent_and_cartier_models.md#4-an-exact-fixed-carrier-criterion-including-thick-support) and [§5](fixed_carrier_descent_and_cartier_models.md#5-finite-lattice-reduction-rather-than-separate-mate-degrees) already treat generically singular carriers. The
 following makes their exact power sets explicit, rather than importing
 the minimum-index formula of the generically regular case.
 The underlying descent framework is
@@ -14,7 +14,7 @@ The cofinite additive monoid terminology is standard numerical semigroup
 theory (Rosales–García-Sánchez,
 [*Numerical Semigroups*](https://doi.org/10.1007/978-1-4419-0160-6)).
 
-In the setting of §4, let \(v=(n_1,\ldots,n_s,d)\in\Lambda\)
+In the setting of [§4](fixed_carrier_descent_and_cartier_models.md#4-an-exact-fixed-carrier-criterion-including-thick-support), let \(v=(n_1,\ldots,n_s,d)\in\Lambda\)
 be positive on every inverse branch of \(C\), and \(Q\) its
 regular section upstairs. Fix this normalization relation; no
 generic regularity along \(C\) is assumed. Work in characteristic
@@ -47,7 +47,7 @@ a generic conductor component. This is an additive monoid,
 independent of the local frame. If \(\kappa\) is the nilpotence
 index of \(q\) (the least positive integer with \(q^\kappa=0\)),
 then every \(j\ge\lceil\kappa/e\rceil\) belongs to \(\mathcal S_{Q,e}\).
-The valuation formula in §5 gives
+The valuation formula in [§5](fixed_carrier_descent_and_cartier_models.md#5-finite-lattice-reduction-rather-than-separate-mate-degrees) gives
 \(\kappa\le\max(1,\max_i\lceil c_i/n_i\rceil)\), with \(c_i\)
 the conductor valuations along the inverse branches. Thus
 \(\mathcal S_{Q,e}\) is a numerical semigroup, with a finite
