@@ -1,6 +1,6 @@
 # Marked surface modifications: Milnor index and Cartier class
 
-**Review candidate, extracted without changing the mathematical claims.** These calculations are reusable inputs to the [degree-nine sextic argument](sextic_degree_nine_gcd.md). The original source is the [translated-cycle frontier](https://github.com/markluxton1/STCI/blob/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier/milnor-budgets-and-marked-cuts.md). Work with isolated complex hypersurface germs. The existing [smoothing budget](milnor_negative_index_budget.md) and [ordinary point Cartier criterion](ordinary_point_cartier_picard_test.md) supply the background. No independent review is asserted.
+**Review candidate.** The shared comparison and class calculations have been separated from their degree-nine applications; their stated generality remains subject to independent review. These calculations are reusable inputs to the [degree-nine sextic argument](sextic_degree_nine_gcd.md). The original source is the [translated-cycle frontier](https://github.com/markluxton1/STCI/blob/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier/milnor-budgets-and-marked-cuts.md). Work with isolated complex hypersurface germs. The existing [smoothing budget](milnor_negative_index_budget.md) and [ordinary point Cartier criterion](ordinary_point_cartier_picard_test.md) supply the background. No independent review is asserted.
 
 ## Negative-index comparison on a partial resolution
 
@@ -124,19 +124,23 @@ be \(UV=t^n\) with \(n\ge2\). The strict smooth marked curve \(C'\)
 is a graph over \(t\), of orders \(p,q>0\) in \(U,V\), with
 \(p+q=n\). Denote the two exceptional axes by
 \(D_U=(U,t)\), \(D_V=(V,t)\), and their coefficients in the pullback
-of the genuine mate by \(a,b\). The actual marked Cartier condition
-is not that \(9C'\) be Cartier. The marked numerical and class-group calculations below specialize to weight nine for the sextic application. In fact
+of the genuine mate by \(a,b\). For any positive marked weight \(m\), the actual Cartier condition on the mixed divisor \(mC'+aD_U+bD_V\) concerns the full class, not the class of \(mC'\) alone. In fact
 \[
  \operatorname{div}(U-U|_{C'}(t))=C'+pD_U,\quad
  \operatorname{div}(U)=nD_U,\quad \operatorname{div}(t)=D_U+D_V .
 \]
-Thus the combined condition is
-\(n\mid a-b-9p\). The rational intersections of \(C'\) with the axes
+Since \(D_U\) generates the local cyclic class group of order \(n\), the mixed divisor is Cartier if and only if
+\[
+ n\mid a-b-mp.
+\]
+This local class calculation is independent of the degree and the origin of the partial modification. The rational intersections of \(C'\) with the axes
 are \(p/n,q/n\), by restricting \(\operatorname{div}(U)\) and
 \(\operatorname{div}(V)\) to \(C'\). At unmarked nodes the old
 difference-divisibility and conductance \(1/n\) still hold.
 
-After interchanging \(U,V\) if needed, take \(p\le q\), and write
+### Sextic application: the actual top-socle order
+
+For the cubic-cone blowup and weight \(m=9\), after interchanging \(U,V\) if needed, take \(p\le q\), and write
 \(j=(a-b-9p)/n\). The mate is a unit times
 \((U-U|_{C'})^9 U^j t^b\), by the displayed divisors and normality;
 the expression is in the fraction field and the divisor is
