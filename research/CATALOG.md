@@ -135,6 +135,14 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0128](results/double_plane_cartier_norm.md) | Double-plane norm parity and Cartier power compression | quadratic norm on discriminant branches: pending | [scope](results/double_plane_cartier_norm.md#scope) |
 | [STCI-R-0129](results/marked_different_socle_identity.md) | The marked adjunction different measures the local socle defect | adjunction residue and actual power–socle identity: pending | [scope](results/marked_different_socle_identity.md#scope) |
 | [STCI-R-0130](results/singleton_sextic_residual_gcd_ten.md) | Proposed degree-ten lower bound on the singleton sextic residual gcd | global fixed budget and joint local classification: pending | [scope](results/singleton_sextic_residual_gcd_ten.md#scope) |
+| [STCI-R-0131](results/transverse_cut_hessian_rank.md) | Transverse CI cut length constrains the quadratic pencil | transverse length and plane intersection multiplicity: pending | [scope](results/transverse_cut_hessian_rank.md#scope) |
+| [STCI-R-0132](results/primitive_pencil_collision_milnor_bound.md) | Negative-index cost of an isolated primitive pencil collision | transverse Morse perturbation: pending | [scope](results/primitive_pencil_collision_milnor_bound.md#scope) |
+| [STCI-R-0133](results/normalized_sectional_genus_adjunction.md) | Normalized sectional genus and marked adjunction correction | finite duality and numerical adjunction: pending | [scope](results/normalized_sectional_genus_adjunction.md#scope) |
+| [STCI-R-0134](results/anticanonical_residual_inverse_support.md) | Anticanonical projection residual inverse-support length | Gorenstein residual linkage and graph section: pending | [scope](results/anticanonical_residual_inverse_support.md#scope) |
+| [STCI-R-0135](results/off_diagonal_coincidence_bound.md) | Off-diagonal coincidence bound for ruling-map ramification | normalized fiber product and diagonal degree: pending | [scope](results/off_diagonal_coincidence_bound.md#scope) |
+| [STCI-R-0136](results/normalized_cartier_pencil_ramification.md) | Local Cartier indices constrain special-fiber pencil ramification | actual local power relation and valuation divisibility: pending | [scope](results/normalized_cartier_pencil_ramification.md#scope) |
+| [STCI-R-0137](results/exceptional_tree_torsion_cartier.md) | Integral numerical pullback promotes torsion to Cartierness on rational exceptional trees | finite etale root torsor and formal functions: pending | [scope](results/exceptional_tree_torsion_cartier.md#scope) |
+| [STCI-R-0138](results/common_tangent_numerical_contact.md) | Marked numerical contact and adjunction at an integral tangent cone | point blowup and numerical pullback: pending | [scope](results/common_tangent_numerical_contact.md#scope) |
 
 ## Arguments
 
@@ -349,6 +357,14 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0128: quadratic norm on discriminant branches; joint premises []; proof `research/arguments/carriers/double_plane_cartier_norm.md#a-local-double-plane-cartier-test`; review pending at `#review`.
 - STCI-R-0129: adjunction residue and actual power–socle identity; joint premises [STCI-R-0034]; proof `research/arguments/carriers/marked_different_and_socle.md#pointwise-identity-by-the-residue-definition-of-the-different`; review pending at `#review`.
 - STCI-R-0130: global fixed budget and joint local classification; joint premises [STCI-R-0124, STCI-R-0125, STCI-R-0126, STCI-R-0127, STCI-R-0128]; proof `research/arguments/carriers/sextic_degree_nine_gcd.md#global-reduction`; review pending at `#review`.
+- STCI-R-0131: transverse length and plane intersection multiplicity; joint premises []; proof `research/arguments/carriers/sextic_pencil_ramification.md#a-transverse-cut-test-and-a-general-rank-bound`; review pending at `#review`.
+- STCI-R-0132: transverse Morse perturbation; joint premises []; proof `research/arguments/carriers/sextic_pencil_ramification.md#a-collision-at-a-primitive-point-adds-negative-directions`; review pending at `#review`.
+- STCI-R-0133: finite duality and numerical adjunction; joint premises []; proof `research/arguments/carriers/normalization_sectional_genus_adjunction.md#sectional-genus-of-a-nonnormal-member-an-adjunction-test-on-its-normalization`; review pending at `#review`.
+- STCI-R-0134: Gorenstein residual linkage and graph section; joint premises []; proof `research/arguments/carriers/anticanonical_residual_inverse_geometry.md#the-genus-one-del-pezzo-projection-has-its-own-length-twelve-inverse-test`; review pending at `#review`.
+- STCI-R-0135: normalized fiber product and diagonal degree; joint premises []; proof `research/arguments/carriers/anticanonical_residual_inverse_geometry.md#a-coincidence-bound-without-a-global-deck-involution`; review pending at `#review`.
+- STCI-R-0136: actual local power relation and valuation divisibility; joint premises []; proof `research/arguments/carriers/sextic_normalization_ramification_indices.md#cartier-indices-on-a-nonnormal-fiber-constrain-the-reduced-pencil-ramification`; review pending at `#review`.
+- STCI-R-0137: finite etale root torsor and formal functions; joint premises []; proof `research/arguments/carriers/exceptional_tree_torsion_cartier.md#numerical-to-actual-cartier-promotion`; review pending at `#review`.
+- STCI-R-0138: point blowup and numerical pullback; joint premises [STCI-R-0126]; proof `research/arguments/torus/translated_arrangement_endpoint_geometry.md#mixed-correction-at-a-common-tangent`; review pending at `#review`.
 
 ## Research relationships (grouped)
 
@@ -517,8 +533,16 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0123: premise of STCI-R-0126 (exceptional intersections and formal Picard comparison).
 - STCI-R-0124: premise of STCI-R-0130 (global fixed budget and joint local classification).
 - STCI-R-0125: premise of STCI-R-0130 (global fixed budget and joint local classification).
-- STCI-R-0126: premise of STCI-R-0130 (global fixed budget and joint local classification).
+- STCI-R-0126: premise of STCI-R-0130 (global fixed budget and joint local classification); premise of STCI-R-0138 (point blowup and numerical pullback).
 - STCI-R-0127: premise of STCI-R-0130 (global fixed budget and joint local classification).
 - STCI-R-0128: premise of STCI-R-0130 (global fixed budget and joint local classification).
 - STCI-R-0129: no declared backlinks.
 - STCI-R-0130: no declared backlinks.
+- STCI-R-0131: no declared backlinks.
+- STCI-R-0132: no declared backlinks.
+- STCI-R-0133: no declared backlinks.
+- STCI-R-0134: no declared backlinks.
+- STCI-R-0135: no declared backlinks.
+- STCI-R-0136: no declared backlinks.
+- STCI-R-0137: no declared backlinks.
+- STCI-R-0138: no declared backlinks.

@@ -51,3 +51,24 @@ branches seeing *different* parities can obstruct. A smooth
 discriminant branch transverse to the shared tangent sees both
 orders one and provides no obstruction. Thus this test does not
 recover centered trace or rule out the balanced pair in general.
+
+## Actual socle ratio in the norm equation
+
+For the remaining rank-one double plane in the singleton,
+the norm also directly expresses the top socle. After
+straightening \(C\) to \(y=0,\ x=a(t)\), write a normalized
+mate \(h=P+xQ\) with norm \(y^9\).
+Let \(A=\operatorname{ord}_t(a)\), \(B=\operatorname{ord}_t(g_y(t,0))\)
+and \(L=\operatorname{ord}_t(Q(t,0))\), allowing \(B=\infty\).
+The first symbol is \(s=\min(A,B)\). On the generic smooth
+transverse germ, \(y^9/h=h^\iota\), whose value on the marked
+curve is \(-2aQ\). If \(B<A\), the quotient of the \(x-a\)
+first class by the \(y\) first class is \(g_y/(2a)\);
+otherwise \(y\) itself generates the saturated quotient.
+The power–socle identity therefore gives
+\[
+                 2T=A+L+9\min(0,B-A)-s.
+\]
+This is an exact reformulation of the marked invariant in a
+rank-two norm equation; it is not yet a bound on \(L\).
+The branchwise parity condition alone does not bound \(T\).
