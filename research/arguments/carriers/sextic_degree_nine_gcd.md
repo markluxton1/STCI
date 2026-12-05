@@ -142,9 +142,10 @@ and marked source fractions, corrected the \(k=3\) arithmetic in
 the two-direction quartic discriminant, and cross-checked the weighted
 Weierstrass transfer against the marked different identity. These
 checks found no counterexample to the required inequalities. The
-lengthy local proof remains pending independent acceptance; the
-mixed nodal quotient-generator lift and nonreduced-cone perturbation
-should still be checked in a distinct review context.
+follow-up also makes the mixed nodal quotient-generator lift
+explicit via its linear normal class, and spells out the Hessian
+and gradient-length comparison for the nonreduced-cone perturbation.
+The full local proof remains pending independent acceptance.
 Verify the scope of each Milnor comparison, including the
 nonreduced exceptional divisor and the normalized plane blowup.
 Check every proof dependency and link after splitting the source.

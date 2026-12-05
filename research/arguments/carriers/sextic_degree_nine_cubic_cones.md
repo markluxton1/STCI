@@ -273,14 +273,24 @@ Write the original equation as \(F_3+F_4+\cdots\), and let
 \(F_4|_L\not\equiv0\), since in an exceptional chart its equation
 is \(F_3+tF_4+\cdots\) and the gradient otherwise vanishes
 along \(L\). The four zeros of \(F_4|_L\) count multiplicity.
-A simple zero gives an \(A_2\) at a triple line and an \(A_1\)
-at a double line away from the other line: the quadratic
-part splits \(t\) against the coordinate along the line at
-that zero, leaving the transverse cube or square. For a
-multiple zero, perturb \(F_4|_L\) to split its roots locally.
-The sum of the Milnor numbers of the resulting isolated
-points is at most the original local Milnor number, by
-conservation of number for the gradient. This is a local
+At a simple zero, take local coordinates \(u,v\) in the
+exceptional plane with \(u=0\) the repeated line and \(v\)
+a parameter along it. Away from another component the
+exceptional equation is a unit times \(u^j\), \(j=2,3\).
+The full equation has the additional term
+\(t(\alpha v+\beta u+\gamma t+\cdots)\), with
+\(\alpha\ne0\). For \(j=2\) its Hessian has rank three.
+For \(j=3\) the Hessian has rank two with kernel in
+\(t=0\), and the cubic restricted to that kernel is a
+nonzero cube (its \(u\)-coordinate is nonzero).
+The splitting lemma gives \(A_1\) and \(A_2\), respectively.
+For a multiple zero, perturb the local coefficient of \(t\)
+so its restriction to the repeated line has distinct simple
+roots near that zero. The resulting critical points lie on
+\(t=u=0\), hence on the zero fiber. The sum of their Milnor
+numbers is bounded by the original local gradient length,
+by conservation of number in a sufficiently small Milnor
+neighborhood. This is a local
 perturbation of the equation of the blowup; no supported
 global smoothing is being claimed. Consequently the triple
 line costs at least eight residual directions, impossible.
@@ -291,7 +301,11 @@ vanishes at \(L\cap M\), keep one of those roots there while
 splitting the others in a perturbation. At the crossing
 one then has the cubic \(u^2v\) on \(t=0\), and quadratic
 part \(t(\alpha u+\beta v+\gamma t)\), with generic
-\(\alpha,\beta\ne0\). The restriction of \(u^2v\) to the
+\(\alpha,\beta\ne0\). One can fix the zero at this point
+while making both first derivatives nonzero, by perturbing
+the local coefficient of \(t\) by linear functions in
+\(u,v\) and higher terms. The Hessian kernel is then the
+line \(t=0,\ \alpha u+\beta v=0\). The restriction of \(u^2v\) to the
 rank-two Hessian kernel is a nonzero cube, giving \(A_2\)
 instead of \(A_1\). Hence at least five residual directions
 would be needed. In the only remaining case \(F_4\) is nonzero

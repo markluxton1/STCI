@@ -144,16 +144,29 @@ For the cubic-cone blowup and weight \(m=9\), after interchanging \(U,V\) if nee
 \(j=(a-b-9p)/n\). The mate is a unit times
 \((U-U|_{C'})^9 U^j t^b\), by the displayed divisors and normality;
 the expression is in the fraction field and the divisor is
-effective. The first-quotient generator downstairs pulls back as
-\(z=t(U-U|_{C'})\), up to a choice of representative of its saturated
-linear class. Indeed the \(U\) direction is the free one after
-saturating the residual first relation, as the \(V\) coefficient
-has smaller order \(p\). The coordinate changes to split the node
-preserve \(t\); a residual germ function vanishing on \(C'\) has a
-linear normal part along \(C'\) with coefficients in \(t\), giving
-the claimed lift for this linear class. Higher-normal terms have no
-effect on the quotient \(z^9/h\) restricted to \(C\) in the generic
-transverse DVR. Hence
+effective. To justify the normal generator, use coordinates \((t,x,y)\)
+with the original mark \(x=y=0\) and the blowup coordinates
+\(X=x/t,Y=y/t\). The parameter-preserving analytic coordinate
+change to \(U,V\), followed by subtracting their values on the
+mark, is invertible in the two normal directions over the
+completed parameter ring. The old hypersurface equation is
+\(t^3\) times the transformed one up to a unit, so its two
+normal derivatives along the mark are \(t^2\) times the
+transformed derivatives, up to an invertible change of basis
+and a unit. In \(UV=t^n\) these derivatives have orders
+\(q,p\). Removing the common factor, the coefficient of
+\(d(V-V|_{C'})\) is a unit; hence \(U-U|_{C'}\) generates the
+torsion-free first quotient, including when \(p=q\).
+Write its linear normal part in the blowup coordinates as
+\(\lambda(t)X+\mu(t)Y\). Choose \(z=\lambda(t)x+\mu(t)y\)
+in the completed downstairs ambient ring. The pullback of
+\(z\) equals \(t(U-U|_{C'})\) modulo the square of the strict
+mark ideal, and its saturated linear class is a generator.
+No nonlinear change of the blowup coordinates needs to
+descend. Higher-normal terms do not affect the ratio in
+the residue field of the generic transverse DVR; there
+\(z^9/h\) has residue equal, up to a unit on the mark, to
+\(t^{9-b}U^{-j}|_{C'}\). Hence
 \[
                 s=2+p,\qquad 2T=9-b-jp-s .
 \]
