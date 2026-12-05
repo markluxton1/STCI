@@ -120,7 +120,8 @@ sole-supported CI must be non-ACM and have the
 [section-parity defect](chow_section_parity_defect.md). The [selected-block actual CI family](intrinsic_limits_linked_rao_defects.md) exhibits both features at zero moment. The
 [quartic–quintic partition analysis](chow_quintic_mate_partitions.md)
 leaves only \((4,1)\) and \((3,2)\) as possible partitions of a
-nonzero moment in that bidegree. The
+nonzero moment in that bidegree. [R-0118](../../results/quartic_quintic_cycle_image.md)
+excludes \((4,1)\) and gives the exact cycle image. The
 [quartic three-support theorem](quartic_three_support_vanishing.md)
 gives a proper invariant full limit of the same degree type and cycle
 for every \((4,b)\), \(b\ge4\), with at least three distinct supports
@@ -147,8 +148,10 @@ rules out that alternative.
 
 ### Residual quartic and marked Rao-socle coverage
 
-The residual quartic boundary supplies restrictions on the second
-partition, \((4,1)\). The witness also has positive residual speciality.
+The residual quartic boundary supplies the earlier contact restrictions
+on \((4,1)\). [R-0118](../../results/quartic_quintic_cycle_image.md)
+extends the exclusion to the entire boundary. The \((3,2)\) witness
+also has positive residual speciality.
 If \(Y\) is its reduced support and \(R\) its once-link, the two cubic
 spaces \(H_US_1,H_hS_1\) in \((I_Y)_4\) already span an
 eight-dimensional subspace, since the cubics are coprime. The

@@ -112,7 +112,7 @@ Sole partition \((5)\) is excluded by the
 The preceding exclusions leave only \((4,1)\) and \((3,2)\).
 Partition \((3,2)\) is nonempty by R-0089, whose two supported
 curves have opposite marks and unequal weights. Partition \((4,1)\)
-is not settled by the arguments in this file. No sole-supported
+is not settled by the arguments in this file. The [complete cycle-image classification](quartic_quintic_cycle_classification.md) combines liaison, balanced conormal rigidity and the local Cartier parity at an \(A_7\) point to exclude it. No sole-supported
 realization follows from the \((3,2)\) example.
 
 The later [quartic three-support theorem](quartic_three_support_vanishing.md)
@@ -135,8 +135,11 @@ not to every quartic carrier through this paired support.
 
 ## 4. Recovering the paired arrangement from the spectrum
 
-The characteristic-zero reduction above leaves two possible profiles
-\((r,s)=(3,2),(4,1)\), with the heavier component listed first. The common
+The established characteristic-zero reduction leaves two candidate profiles
+\((r,s)=(3,2),(4,1)\), with the heavier component listed first. [R-0118](../../results/quartic_quintic_cycle_image.md) eliminates
+\((4,1)\), leaving precisely the realized \((3,2)\) orbit. The two-profile
+formulas below retain the previously established necessary bound and
+distinguish it from the stronger exact image. The common
 \(U,h\) conditions give homogeneous paired factors \([w:u:v]\) and
 \([w:u:-v]\), with \(wuv\ne0\). Thus the arrangement Chow form and the
 binary spectrum are
@@ -160,8 +163,8 @@ factors \([1:1:1],[1:1:-1]\) to any prescribed interior pair of the
 displayed form, carrying both equations and their multiplicities along.
 The same transitivity shows that the \((4,1)\) arrangement image is
 either the entire orbit or empty, according to whether one such pair
-exists. This reduces the unknown image to one existence question; the
-argument specifies no uniqueness for its realizing equations. [Explicit
+exists. R-0118 excludes that orbit. Neither the older bound nor the
+exact classification specifies uniqueness for the realizing equations. [Explicit
 pair and cycle calculation](../../results/quartic_quintic_nonzero_first_moment.md#proof)
 
 Within the realized \((3,2)\) arrangement, the intrinsic torus action
@@ -215,7 +218,8 @@ the finite chart satisfy \(M_1=(r-s)c\) and \(M_2=5c^2\), where
  2h_1^2+h_0h_2=0,\qquad -2h_1^2+9h_0h_2=0.
 \]
 The product of these equations vanishes on the closure of the actual
-spectral image. At \((A-qB)^5\) the factors are \(60q^2\) and
+spectral image by the earlier accepted reduction. By R-0118, the first equation alone, \(2h_1^2+h_0h_2=0\), holds throughout
+that closure, since only the \((3,2)\) orbit is realized. At \((A-qB)^5\) the factors are \(60q^2\) and
 \(40q^2\), respectively, in the monic frame.
 
 ### The two spectral divisors on the marked cusp
