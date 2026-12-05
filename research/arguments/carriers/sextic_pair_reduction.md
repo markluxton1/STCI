@@ -147,7 +147,7 @@ the generic branch. The [general cubic and slice criterion](sextic_cubic_compati
 gives the corresponding divisibility test for arbitrary aligned doubled
 cuts. The pencil with residual lengths \(14,14,2\) passes this local
 test at both multiple points and matches the exact simple germ at the
-third point. The [pending global moving-symbol bound](sextic_pencil_ramification.md#retired-lift-example-and-redundant-moving-bound)
+third point. The [global moving-symbol bound](sextic_pencil_ramification.md#retired-lift-example-and-redundant-moving-bound)
 excludes a sole-support lift of this gcd-degree-seven pencil.
 
 ## The constant-direction triple and its actual defects

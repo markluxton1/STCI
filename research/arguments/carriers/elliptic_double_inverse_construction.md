@@ -813,7 +813,7 @@ points of \(X\). Only then does the \(S_2\) extension property of the
 integral hypersurface imply global target regularity. Full support
 of \(Z\) and higher-degree coordinate-subalgebra descent remain open.
 
-The [candidate full-conductor power compression](elliptic_and_quintic_power_compression.md#elliptic-octic-exact-minimum-on-a-fixed-full-support-fiber) applies R-0109 and R-0110 to a fixed full-inverse-support fiber: the least reduced phase exponent is the only power that needs a full conductor membership test. The [arithmetic ceiling](elliptic_and_quintic_power_compression.md#arithmetic-ceiling-for-the-fixed-elliptic-family) is conditional on the field of definition and eventual descent. These refinements do not establish that a full-support fiber exists.
+The [full-conductor power compression](elliptic_and_quintic_power_compression.md#elliptic-octic-exact-minimum-on-a-fixed-full-support-fiber) applies R-0109 and R-0110 to a fixed full-inverse-support fiber: the least reduced phase exponent is the only power that needs a full conductor membership test. The [arithmetic ceiling](elliptic_and_quintic_power_compression.md#arithmetic-ceiling-for-the-fixed-elliptic-family) is conditional on the field of definition and eventual descent. These refinements do not establish that a full-support fiber exists.
 
 #### A finite descent test on the residual quadric curve
 

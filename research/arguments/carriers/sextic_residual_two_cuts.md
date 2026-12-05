@@ -346,6 +346,6 @@ computed length nine at \(t=0\) and generic local length three over
 The [general cubic compatibility calculation](sextic_cubic_compatibility.md)
 extracts the divisibility condition from any aligned doubled cut and
 constructs a different residual scheme of lengths \(14,14,2\) that
-passes the cubic and slice tests. The [pending global moving-symbol
+passes the cubic and slice tests. The [global moving-symbol
 bound](sextic_pencil_ramification.md#retired-lift-example-and-redundant-moving-bound)
 excludes a sole-support lift of that pencil.

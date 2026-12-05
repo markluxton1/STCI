@@ -199,7 +199,7 @@ length-nine slice tests at both multiple points and the full simple
 test at \(S\). The checks at the two multiple points allow local
 formal higher coefficients. The common orders \((3,3,1)\) give gcd
 degree seven. A sole-support lift would have eleven moving \(A_8\)
-points by the [pending global moving-symbol argument](sextic_pencil_ramification.md#retired-lift-example-and-redundant-moving-bound),
+points by the [global moving-symbol argument](sextic_pencil_ramification.md#retired-lift-example-and-redundant-moving-bound),
 using 88 negative directions against the sextic budget of 85.
 The example serves as a control for the local tests. Singular over
 \(\mathbb Q(\zeta)\) reproduced the ruling restrictions, the leading
