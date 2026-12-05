@@ -112,7 +112,7 @@ Sole partition \((5)\) is excluded by the
 The preceding exclusions leave only \((4,1)\) and \((3,2)\).
 Partition \((3,2)\) is nonempty by R-0089, whose two supported
 curves have opposite marks and unequal weights. Partition \((4,1)\)
-is not settled by the arguments in this file. No sole-supported
+is not settled by the arguments in this file. The [candidate complete cycle-image classification](quartic_quintic_cycle_classification.md) combines liaison, balanced conormal rigidity and the local Cartier parity at an \(A_7\) point to exclude it; this extension is pending independent mathematical review. No sole-supported
 realization follows from the \((3,2)\) example.
 
 The later [quartic three-support theorem](quartic_three_support_vanishing.md)

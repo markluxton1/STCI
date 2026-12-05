@@ -91,6 +91,8 @@ For scoped retrieval of this account, choose the relevant topic: [Longitudinal p
 
 ### Actual invariant limits and Hilbert boundaries
 
+The [candidate invariant degree-type classification](../../arguments/torus/invariant_translated_cycle_degree_types.md) gives the proposed exact degree pairs admitting an invariant CI ideal with entire translated cycle, with reduced realizations. The distinction between this existence classification and invariance of a full limit or pure hull is essential.
+
 The [research queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
 compares source-imposed relations on the actual realization image. The
 fixed-cycle boundary investigation supplies a complementary control:
