@@ -1,11 +1,10 @@
 # Sectional genus five: the rank-two conductor over a line
+
 Work over an algebraically closed field of characteristic zero. The genus is the genus of the normalization of a general plane section, not the genus of the conductor. In all applications to a mate, simultaneously require the actual homogeneous equation and its full inverse support.
 
 See the [related proof context](quintic_conormal_and_factor_geometry.md).
 
-**Status (2026-12-04): proposed reduction of the non-Gorenstein
-normalization gap, not independently reviewed.** Work in characteristic
-zero. This is a calculation on the actual normalization of an arbitrary
+This is a calculation on the actual normalization of an arbitrary
 integral quintic of normalization sectional genus five, not a return to the
 already excluded Gorenstein-normalization A4 family. It does not assume
 normalization Gorensteinness, toricity, or an ordinary projection.
