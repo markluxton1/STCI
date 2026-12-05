@@ -23,7 +23,7 @@ vanish at all of them. The form is linear in \(w\) with coprime
 coefficient and constant term (\(a,d\ne0\)), so it is prime.
 The regular-initial-sequence lemma gives an invariant \((6,6)\)
 realization of the same cycle, contrary to the
-[invariant degree criterion](https://github.com/markluxton1/STCI/blob/eb64c38c59422f73adf01097d34aa6c81b046e16/research/results/invariant_translated_cycle_degree_types.md).
+[invariant degree criterion](../../results/invariant_translated_cycle_degree_types.md).
 Reversal gives the statement for \((V^2/U^3,V^3/U^4)\) at infinity.
 Centered cancellation is still open on the surviving incidences.
 

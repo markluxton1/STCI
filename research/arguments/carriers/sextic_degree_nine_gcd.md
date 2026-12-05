@@ -97,7 +97,7 @@ is therefore the rank-one double plane.
 
 ## Intrinsic adjunction comparison
 
-The [marked different and socle comparison](marked_different_and_socle.md) expresses the actual defect as \(2T=8s-9\delta\), where \(\delta\) is the classical different of the marked pair. Its transformation formula recovers the mixed nodal crossing calculation without lifting the saturated quotient generator. The candidate minimal-resolution estimate \(\delta\ge1+1/\operatorname{mult}S\) and primitive deformation estimate \(\mu_-\ge8s\) when \(T=0\) reduce the small-symbol non-Du-Val sector to \(s=2,T=1,2\). In multiplicity two only \(T=1\) survives. These refinements still require independent review; they do not establish the entire local target.
+The [marked different and socle comparison](marked_different_and_socle.md) expresses the actual defect as \(2T=8s-9\delta\), where \(\delta\) is the classical different of the marked pair. Its transformation formula recovers the mixed nodal crossing calculation without lifting the saturated quotient generator. In particular, D1 and D2 in that account provide an explicit independent calculation of the nodal socle order from the full mixed Cartier correction. Use this comparison when checking the local cases; the deferred inequalities are not joint premises of R-0130. The candidate minimal-resolution estimate \(\delta\ge1+1/\operatorname{mult}S\) and primitive deformation estimate \(\mu_-\ge8s\) when \(T=0\) reduce the small-symbol non-Du-Val sector to \(s=2,T=1,2\). In multiplicity two only \(T=1\) survives. These refinements still require independent review; they do not establish the entire local target.
 
 ## A smaller double-plane target via link topology
 

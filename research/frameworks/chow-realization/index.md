@@ -42,7 +42,7 @@ defines the balanced locus, with \(M_1=-h_1/h_0\) on the translated
 interior. [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
 refutes UM1 in characteristic zero. Its proper \((4,5)\) pair has entire
 cycle \(3[C_+]+2[C_-]\) at spectral marks \(+1,-1\), so \(M_1=1\) and
-\(h_1\ne0\). The fixed-quartic single-support assertion remains open.
+\(h_1\ne0\). The [pending complete (4,5) cycle classification](../../results/quartic_quintic_cycle_image.md) excludes the residual \((4,1)\) candidate by liaison, balanced conormal rigidity and marked Cartier parity. If accepted, the actual characteristic-zero image is exactly the diagonal orbit of the realized \((3,2)\) cycle; this is stronger than the earlier two-orbit bound. The fixed-quartic single-support assertion remains open.
 Keep the homogeneous factors and all six Plücker coordinates in the
 [homogeneous invariant ring and classical quartic](../../arguments/torus/chow_section_spectral_geometry.md#homogeneous-intrinsic-invariants-and-the-classical-chow-factor).
 

@@ -219,8 +219,13 @@ contradicting \(P(1)=1\). Thus no invariant equal-weight
 \((6,8)\) realization exists.
 
 The degree pair \((6,8)\) is the first admissible invariant
-one after the quartic exclusion: an invariant generator pair
-requires each degree in \(\langle3,4\rangle\) and one divisible
-by four, as seen from the pure powers on the disjoint line
-and absence of plane factors. This result does not exclude
+degree type by total degree after the quartic exclusion, for
+equal weights: the degree product is divisible by eight, both
+degrees are at least five, and the eigenform degree restrictions
+require each degree in \(\langle3,4\rangle\) and at least one
+divisible by four. These necessary degree restrictions also
+form part of [R-0117](../../results/invariant_translated_cycle_degree_types.md),
+whose sufficiency concerns unrestricted translated cycles, not
+the particular equal-weight pair. The local exclusion above
+uses R-0038, not the sufficiency in R-0117. This result does not exclude
 noninvariant \((6,8)\) pairs or all higher degrees.
