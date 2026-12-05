@@ -125,6 +125,10 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0114](results/normalized_hodge_almost_cartier_monoid.md) | Normalized Hodge matrix and actual almost-Cartier mate monoid | Hodge index, actual local Cartierness and Picard saturation: accepted | [scope](results/normalized_hodge_almost_cartier_monoid.md#scope) |
 | [STCI-R-0115](results/pure_boundary_section_cohomology.md) | Cohomology and section-hull restrictions on pure flat CI boundaries | finite correction, semicontinuity and projection splitting: accepted | [scope](results/pure_boundary_section_cohomology.md#scope) |
 | [STCI-R-0116](results/involutive_weight_limits_and_endpoint_contact.md) | Involutive weight limits and the finite endpoint contact obstruction | homogeneous bracket, saturation and constant-orbit localization: accepted | [scope](results/involutive_weight_limits_and_endpoint_contact.md#scope) |
+| [STCI-R-0121](results/projective_milnor_negative_index_budget.md) | Projective hypersurface negative Milnor-index budget | disjoint Milnor neighborhoods and Hodge index: pending | [scope](results/projective_milnor_negative_index_budget.md#scope) |
+| [STCI-R-0122](results/non_du_val_negative_index.md) | Non-Du-Val hypersurface points cost at least six negative directions | Enokizono signature and minimally elliptic formulas: pending | [scope](results/non_du_val_negative_index.md#scope) |
+| [STCI-R-0123](results/ordinary_point_cartier_picard_criterion.md) | Exceptional Picard criterion at ordinary surface points | numerical pullback and formal functions: pending | [scope](results/ordinary_point_cartier_picard_criterion.md#scope) |
+| [STCI-R-0124](results/singleton_sextic_residual_gcd_nine.md) | Residual quadric gcd of a singleton sextic pair has degree at least nine | moving A8 budget and ADE surviving row: pending | [scope](results/singleton_sextic_residual_gcd_nine.md#scope) |
 
 ## Arguments
 
@@ -329,6 +333,10 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0114: Hodge index, actual local Cartierness and Picard saturation; joint premises []; proof `#proof`; review accepted, inherited at `research/investigations/proof-audit/phase-a-extraction-review.md#r-0114`.
 - STCI-R-0115: finite correction, semicontinuity and projection splitting; joint premises [STCI-R-0051, STCI-R-0052]; proof `#proof`; review accepted, inherited at `research/investigations/proof-audit/phase-a-extraction-review.md#r-0115`.
 - STCI-R-0116: homogeneous bracket, saturation and constant-orbit localization; joint premises [STCI-R-0037, STCI-R-0051]; proof `#proof`; review accepted, inherited at `research/investigations/proof-audit/phase-a-extraction-review.md#r-0116`.
+- STCI-R-0121: disjoint Milnor neighborhoods and Hodge index; joint premises []; proof `research/arguments/carriers/milnor_negative_index_budget.md#global-bound`; review pending at `#review`.
+- STCI-R-0122: Enokizono signature and minimally elliptic formulas; joint premises []; proof `research/arguments/carriers/milnor_negative_index_budget.md#every-non-du-val-hypersurface-singularity-costs-at-least-six`; review pending at `#review`.
+- STCI-R-0123: numerical pullback and formal functions; joint premises []; proof `research/arguments/carriers/ordinary_point_cartier_picard_test.md#necessary-exceptional-line-bundle-equality`; review pending at `#review`.
+- STCI-R-0124: moving A8 budget and ADE surviving row; joint premises [STCI-R-0121, STCI-R-0122]; proof `research/arguments/carriers/milnor_negative_index_budget.md#the-sextic-singleton-the-degree-eight-gcd-is-impossible`; review pending at `#review`.
 
 ## Research relationships (grouped)
 
@@ -492,3 +500,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0114: uses: [STCI-R-0075, STCI-R-0076, STCI-R-0114] → [STCI-F-0005] (owner STCI-F-0005).
 - STCI-R-0115: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] → [STCI-F-0002] (owner STCI-F-0002).
 - STCI-R-0116: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] → [STCI-F-0002] (owner STCI-F-0002).
+- STCI-R-0121: premise of STCI-R-0124 (moving A8 budget and ADE surviving row).
+- STCI-R-0122: premise of STCI-R-0124 (moving A8 budget and ADE surviving row).
+- STCI-R-0123: no declared backlinks.
+- STCI-R-0124: no declared backlinks.
