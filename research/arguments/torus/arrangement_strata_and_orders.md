@@ -221,3 +221,7 @@ order-one containment dictionary; it does not identify
 Rees base change for the singular union, or control the residual
 support of an equation pair. No nonflat relative specialization
 claim for these higher powers is made.
+
+## 4. Finite actual mate monoids on the rational-singularity locus
+
+See the [separate proof](rational_marked_mate_monoids.md) for the statement, hypotheses and comparison with the existing results.
