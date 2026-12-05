@@ -236,7 +236,7 @@ nonreduced tangent cone.
 
 ### What a crossing can distinguish in a weighted arrangement
 
-The same identities replace \(9p\) by \(\sum n_i p_i\) in the
+The [mixed nodal Cartier class calculation R-0127](../../results/mixed_cartier_nodal_class.md) replaces \(9p\) by \(\sum n_i p_i\) in the
 Cartier congruence, and distribute the marked source to the two
 axes according to \(\sum n_i p_i/n\) and \(\sum n_i q_i/n\).
 For two strict graph branches, evaluated in the residual surface,
@@ -267,8 +267,7 @@ into a global statement about spectral moments.
 
 ### What the last two cubic shapes see in an arrangement
 
-The source columns computed here apply to each smooth strict
-branch. At common tangent endpoints the strict translates have
+The [source columns in the concurrent and tacnodal residual models](../carriers/sextic_degree_nine_cubic_cones.md#three-concurrent-lines) apply to each smooth strict branch. At common tangent endpoints the strict translates have
 the same first jet after one blowup. Consequently in the
 concurrent \(A_2,A_3\) and tacnodal \(A_1,A_3,D_4\) residual
 models, the source into the exceptional intersection system
@@ -281,8 +280,3 @@ Cartier budgets do not detect a balanced partition or the
 weighted center. A difference would have to enter through
 strict mutual contact or through another residual cone, not
 through these source columns.
-
-For the remaining rank-one double plane in the singleton,
-the norm also directly expresses the top socle. After
-straightening \(C\) to \(y=0,\ x=a(t)\), write a normalized
-mate \(h=P+xQ\) with norm \(y^9\).

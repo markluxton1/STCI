@@ -96,8 +96,7 @@ total-transform vector of sum zero in each cluster is
 an integral combination of the successive differences.
 Apply this to one third of \(9Z_C\), using the integral
 class \(5P-2\sum e_i\). This gives integral numerical
-\(3C\); its actual Cartierness follows from the same
-cube torsor argument on the exceptional rational trees.
+\(3C\); its actual Cartierness follows from the [numerical-to-actual Cartier promotion](exceptional_tree_torsion_cartier.md#numerical-to-actual-cartier-promotion) on the exceptional rational trees.
 Indeed each block met by \(C'\) here consists of one
 line and the free chains that attach to it. Thus this
 genus-three adjoint-plane **line** subcase also cannot
@@ -163,7 +162,7 @@ blocks met by the mark are rational trees: the single
 exceptional plane conic is smooth and any chains attach
 at just one point (two attachments from a free chain
 to a smooth plane branch would require it to split).
-Formal cube-torsor descent again gives Cartier \(3C\).
+The [same Cartier promotion](exceptional_tree_torsion_cartier.md#numerical-to-actual-cartier-promotion) gives Cartier \(3C\).
 Thus the conic-mark adjoint plane case can support
 index nine **only if every positive plane-degree
 exceptional image is a line**. No claim is made here

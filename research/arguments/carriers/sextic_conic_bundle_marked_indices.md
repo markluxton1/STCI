@@ -118,24 +118,9 @@ index nine: they are Du Val, of rank at most six,
 and the only possible odd local indices beyond
 three dividing nine would require at least \(A_8\).
 
-This proves that \(3(C'+Z_C)\) is integral on
-the resolution. To pass from numerical to actual
-Cartierness, work over the completed local
-normalization at a marked point. The line bundle
-of \(3(C'+Z_C)\) has cube trivial there because
-\(9C\) is Cartier, and is trivial on the reduced
-exceptional tree (all components are rational and
-its degrees are zero). After a choice of cube
-trivialization, the resulting finite étale
-cube-root torsor is trivial on the reduced fiber:
-its units are constants and have cube roots.
-Finite étale covers are unchanged by nilpotent
-thickening, so this trivialization extends
-formally. Formal functions and properness give
-actual triviality near the exceptional fiber,
-and pushforward gives Cartier \(3C\) by normality.
-Faithful flatness transfers the local Cartier
-property from completion. Since \(C^2=8/3\)
+This proves that \(3(C'+Z_C)\) is integral on the resolution.
+Apply the [numerical-to-actual Cartier promotion](exceptional_tree_torsion_cartier.md#numerical-to-actual-cartier-promotion)
+with \(n=3,m=9\) to the rational exceptional trees. Since \(C^2=8/3\)
 excludes index one globally, **every genus-two
 normalization has marked Cartier index three**.
 
@@ -224,9 +209,7 @@ None of the attached possibilities gives
   so \(k=1\) or \(7\). Its contact contribution
   is ten or sixteen, not 24.
 
-As in genus two the numerical index at most three
-promotes to Cartierness of \(3C\) by the cube torsor
-on the reduced rational exceptional tree. This
+As in genus two, apply the [numerical-to-actual Cartier promotion](exceptional_tree_torsion_cartier.md#numerical-to-actual-cartier-promotion) to the reduced rational exceptional tree. This
 extends the clean simple-ramification obstruction
 to the genus-three **one-vertex conic** lane.
 It says nothing about its two-vertex case or the

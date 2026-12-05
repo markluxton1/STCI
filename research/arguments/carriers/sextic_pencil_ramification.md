@@ -8,7 +8,7 @@ Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/
 
 Let an actual characteristic-zero CI have sole smooth support \(C\)
 and generic multiplicity \(m\). At a common singular point choose a
-transverse parameter \(t\) on \(C\), and let \(q=0\) be a smooth
+local parameter \(t\) along \(C\), whose zero slice is transverse to \(C\), and let \(q=0\) be a smooth
 surface containing \(C\) there. Write \(e\) for the length after first
 cutting by \(t=0\) and then by \(q=0\). The transverse Artin CI has
 length \(m\): the completed curve algebra is finite free over

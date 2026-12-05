@@ -264,17 +264,9 @@ finite polynomial interpretation of the ordered-pair
 condition, without assuming that the conductor is
 connected or has a single transposition monodromy.
 
-The transferable method is to reserve the negative directions
-at controlled points using the actual marked multiplicities,
-then compare the remaining capacity with a universal local
-Milnor cost. It localizes the bad singularity in the quintic
-and in the first unresolved sextic residual row. Neither
-a Chow invariant nor an analogue of universal trace vanishing
-enters the comparison.
-
 ## Elliptic residual meeting: torsion diagnostic
 
- on an elliptic octic
+On an elliptic octic
 fiber whose residual curve \(D\) is smooth, if \(Z\) has full
 inverse support and \(G=Z\cap E\) has length one at \(P\), then
 \(Z=12P\) on \(D\). The
@@ -311,22 +303,14 @@ or doubled residual curves.
 
 ### Coincidence forces a length-one elliptic inverse meeting off ramification
 
-Assume the residual curve \(D\) in a birational octic fiber
-is smooth, the image residual curve is reduced, and that
-full inverse support holds with \(\operatorname{length}(Z\cap E)=1\).
-Thus \(Z=12P\) and the graph contact is at least thirteen.
-The two ruling maps \(u,v\) have degrees six and two,
-and their pair is birational onto the residual image.
-The point \(P\) cannot lie over a graph endpoint by the
-[endpoint contact bound](#the-elliptic-inverse-needs-nonendpoint-contact). If it were ramified for \(v\),
-the deck involution \(i\) would fix it. Subtracting the graph
-equation \(v-u^3\) from its transform by \(i\) shows
-\(u^3-(u\circ i)^3\) has order at least thirteen at \(P\).
-As \(u(P)\) is finite nonzero, \(u-u\circ i\) has the same
-order. But the coincidence divisor of two distinct degree-six
-maps to \(\mathbf P^1\) has degree twelve, by pullback of the
-diagonal. So \(u=u\circ i\), contradicting birationality of
-\((u,v)\). This filters the ramified part of the length-one
-locus, excluding it geometrically rather than through a
-descent-power enumeration. It does not address an unramified
-meeting or split residual curves.
+Assume a birational octic fiber has smooth residual curve \(D\),
+reduced residual image, full inverse support, and length-one
+meeting of \(Z\) and the mark \(E\) at \(P\). Then \(Z=12P\)
+and the graph contact is at least thirteen. The
+[endpoint contact bound](#the-elliptic-inverse-needs-nonendpoint-contact)
+rules out graph endpoints. Apply the
+[coincidence bound](#a-coincidence-bound-without-a-global-deck-involution)
+with ruling degrees \((d,n)=(6,2)\). At a ramification point
+the bound is twelve, so the meeting is unramified. This is a
+geometric filter before actual descent, not existence of the
+fiber; split residual curves and multiple meeting points are not covered.
