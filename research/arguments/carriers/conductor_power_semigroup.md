@@ -2,8 +2,7 @@
 
 See the [related proof context](fixed_carrier_descent_and_cartier_models.md).
 
-**Status (2026-12-04): elementary refinement of R-0003, not independently
-reviewed.** The all-degree existence criterion and the common conductor
+The all-degree existence criterion and the common conductor
 power bound in [§4](fixed_carrier_descent_and_cartier_models.md#4-an-exact-fixed-carrier-criterion-including-thick-support) and [§5](fixed_carrier_descent_and_cartier_models.md#5-finite-lattice-reduction-rather-than-separate-mate-degrees) already treat generically singular carriers. The
 following makes their exact power sets explicit, rather than importing
 the minimum-index formula of the generically regular case.
