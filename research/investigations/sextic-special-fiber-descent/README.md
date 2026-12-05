@@ -1,6 +1,6 @@
 # Special sextic fibers: conductor bounds and limits of the pencil argument
 
-Provisional continuation of the sextic frontier, after [the degree-nine gcd exclusion](../../arguments/carriers/sextic_degree_nine_gcd.md). These are working proof routes, not accepted Result entries. The branch does not close the characteristic-zero singleton problem and does not resume genus-by-genus research.
+Provisional continuation of the sextic frontier, after [the degree-nine gcd exclusion](../../arguments/carriers/sextic_degree_nine_gcd.md). The first three sections state scoped local bounds and the resulting numerical restrictions. The separate global reductions leave explicit provisional steps. This does not close the characteristic-zero singleton problem.
 
 ## Scope and proof dependencies
 
