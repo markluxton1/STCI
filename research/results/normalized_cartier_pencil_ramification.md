@@ -16,7 +16,7 @@ proofs:
 
 ## Scope
 
-Let a normal general carrier have marked Cartier index \(s\mid m\). Suppose the special pencil member has an actual local presentation \(H=u^{m/s}+AF\), up to a unit, where \(u\) cuts \(sC\) on \(F=0\), and \(F\) cuts \(mC\) on \(H=0\). On the normal special fiber (or its normalization with smooth unique reduced inverse mark), let \(r\mid m\) be the actual Cartier index. Assume \(e=\operatorname{ord}_C A\) is finite.
+Let a normal general carrier have marked Cartier index \(s\mid m\). Suppose the special pencil member has an actual local presentation \(H=u^{m/s}+AF\), up to a unit, where \(u\) cuts \(sC\) on \(F=0\), and \(F\) cuts \(mC\) on \(H=0\). On the normal special fiber (or its normalization with smooth unique reduced inverse mark mapping isomorphically to \(C\)), assume the pullback of \(F\) cuts precisely \(m\) times that mark. Let \(r\mid m\) be the actual Cartier index. Assume \(e=\operatorname{ord}_P(A|_C)\) is finite at the marked point \(P\).
 
 ## Statement
 

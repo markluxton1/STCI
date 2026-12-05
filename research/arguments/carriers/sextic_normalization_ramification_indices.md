@@ -21,7 +21,7 @@ above, and at a clean primitive point use \(s=1\) and
 mark on the special member have local Cartier index
 \(r\mid m\) over the point considered. Write \(w\)
 for a function cutting \(rC\) on the normalization.
-If \(e=\operatorname{ord}_C A\) is finite (the order
+Assume the smooth unique reduced inverse mark maps isomorphically to the original mark and the normalized pullback of \(F\) cuts exactly \(mC\). These hypotheses hold in the reduced first-symbol pencil applications with \(s<m\): \(u\) vanishes on the mark, the term \(u^{m/s}\) has zero first symbol, and \(A|_C\) is generically nonzero, so the special member is regular generically along the mark. The actual mate then has precisely the stated inverse Cartier support. When \(s=m\) the divisibility conclusion is tautological. If \(e=\operatorname{ord}_P(A|_C)\) is finite (the order
 on the smooth marked curve, hence the local degree of
 the reduced first-symbol pencil in these presentations),
 then

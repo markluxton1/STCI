@@ -16,7 +16,7 @@ proofs:
 
 ## Scope
 
-Let a characteristic-zero normal hypersurface surface germ contain a smooth marked curve \(C\) with actual Cartier multiple \(mC\), \(m>1\). Let \(s\) be the order of its saturated first normal symbol, \(D_{m-1}\) the actual top ordinary-power/socle defect, and \(\delta\) the coefficient of the classical adjunction different of the marked pair.
+Let a characteristic-zero normal hypersurface surface germ contain a smooth marked curve \(C\) with actual Cartier multiple \(mC\), \(m>1\). Let \(s\) be the order of its saturated first normal symbol, \(D_{m-1}\) the actual saturated top multiplication divisor (socle defect, not torsion of the top ordinary graded layer), and \(\delta\) the coefficient of the classical adjunction different of the marked pair.
 
 ## Statement
 

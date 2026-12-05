@@ -16,7 +16,7 @@ proofs:
 
 ## Scope
 
-At a common singular point of an actual characteristic-zero CI with sole smooth support and generic length \(m\), cut by a transverse slice \(t=0\) and by a smooth containing surface \(q=0\). Write \(e\ge4\) for the resulting zero-dimensional length.
+Over an algebraically closed field of characteristic zero, at a common singular point of an actual CI with sole smooth support and generic length \(m\), cut by a transverse slice \(t=0\) and by a smooth containing surface \(q=0\). Write \(e\ge4\) for the resulting zero-dimensional length.
 
 ## Statement
 

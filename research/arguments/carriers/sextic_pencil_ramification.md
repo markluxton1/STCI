@@ -6,7 +6,7 @@ Source: [commit-pinned frontier proof](https://github.com/markluxton1/STCI/blob/
 
 ## A transverse-cut test and a general rank bound
 
-Let an actual characteristic-zero CI have sole smooth support \(C\)
+Over an algebraically closed field of characteristic zero, let an actual CI have sole smooth support \(C\)
 and generic multiplicity \(m\). At a common singular point choose a
 local parameter \(t\) along \(C\), whose zero slice is transverse to \(C\), and let \(q=0\) be a smooth
 surface containing \(C\) there. Write \(e\) for the length after first
@@ -125,10 +125,18 @@ Hessian has rank two. Solving \(F_u=F_v=0\) gives
 \(\operatorname{ord}_t v(t)=e\) and
 \(\operatorname{ord}_t u(t)=(m-1)e\): first solve
 \(uA_v=-mv^{m-1}\), then solve \(A+uA_u=0\) for \(v\).
-For \(m=2\) the rank-two quadratic in \((u,v)\) is still
-nondegenerate after a generic \(\epsilon\), and the same
-order conclusion follows from the two-variable implicit
-system (or one can restrict this statement to \(m\ge3\)).
+For \(m=2\), write \(a=A_u(0)\), \(b=A_v(0)\) after the
+perturbation, and \(A(t,0,0)=c t^e+O(t^{e+1})\), \(c\ne0\).
+Choose the perturbation so \(b\ne0\) and \(4a-b^2\ne0\).
+The Hessian block in \((u,v)\) is then invertible, and
+the implicit critical solution has leading terms determined by
+\[
+  2a u+b v=-c t^e,\qquad b u+2v=0.
+\]
+In particular \(u=-2c t^e/(4a-b^2)+O(t^{e+1})\) and
+\(v=bc t^e/(4a-b^2)+O(t^{e+1})\); both have order \(e\).
+All higher terms in the implicit system contribute only at
+higher order. This proves the same order conclusion for \(m=2\).
 Along the resulting critical curve, \(A_t\) has order
 \(e-1\) since \(u,v\) have order at least \(e\). The remaining
 derivative \(F_t=uA_t\) therefore has order \(me-1\).
