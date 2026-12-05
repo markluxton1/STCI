@@ -140,7 +140,7 @@ not invert this implication without a separate global relation.
 `RC0 ~ (4R/a)H`, `a | 4R`, `mu | R`, `t=R/mu`, `b_min=4R/a`, and `m_min=R`.
 This uses hyperplane saturation for projective complete intersections,
 in arbitrary characteristic, without rationality of the support. The
-cyclic-cover proof in Section 3 remains independent and has wider
+cyclic-cover proof in Section 2 remains independent and has wider
 surface scope; the elementary weaker integrality test below also
 remains. See the [normal-carrier exact theorem](normal_carrier_divisor_geometry.md#3-exact-exponent-and-minimal-mate-once-the-boundary-is-reached).
 Applications of the characteristic-zero quartic exclusion remain
