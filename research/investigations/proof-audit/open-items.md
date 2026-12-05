@@ -36,6 +36,15 @@ three or more marks remain open in this degree. [Marked feasibility](../../argum
 | Does two-target separation persist under changes of order, ancestor and degree? | [KG09](knowledge-gain-priorities.md#kg09-a-degree-uniform-common-ancestor-obstruction) |
 | What arithmetic obstruction survives changing the equation presentation? | [KG10](knowledge-gain-priorities.md#kg10-arithmetic-tests-that-survive-changing-the-equations) |
 
+## Translated-cycle frontier integration (candidate review)
+
+The first integration pass preserves the following candidate developments in their mathematical homes, without changing the accepted Result catalog until review:
+
+- [Invariant translated-cycle degree types](../../arguments/torus/invariant_translated_cycle_degree_types.md): existence of an invariant CI ideal by degree type, distinct from moving pairs and cycle-profile classification.
+- [Power compression on elliptic octics and genus-one quintics](../../arguments/carriers/elliptic_and_quintic_power_compression.md): fixed-fiber minimum degree, arithmetic ceiling, and conditional unibranch compression. The general algebra is already in R-0109 and R-0110.
+
+These are pending review, not changes to the established strategic conclusions. The [source frontier branch](https://github.com/markluxton1/STCI/tree/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier) retains the quartic–quintic profile, balanced binomial pairs, sextic residual gcd and arrangement incidence, smoothing budgets, and further normalization analyses for separate integration. Do not retire that branch until these are reconciled with the canonical proofs and their remaining gaps.
+
 ## Other scoped questions and mathematical resources
 
 These owner-defined questions retain their mathematical scope; they are not parallel active assignments.

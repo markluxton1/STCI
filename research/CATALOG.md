@@ -125,6 +125,7 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0114](results/normalized_hodge_almost_cartier_monoid.md) | Normalized Hodge matrix and actual almost-Cartier mate monoid | Hodge index, actual local Cartierness and Picard saturation: accepted | [scope](results/normalized_hodge_almost_cartier_monoid.md#scope) |
 | [STCI-R-0115](results/pure_boundary_section_cohomology.md) | Cohomology and section-hull restrictions on pure flat CI boundaries | finite correction, semicontinuity and projection splitting: accepted | [scope](results/pure_boundary_section_cohomology.md#scope) |
 | [STCI-R-0116](results/involutive_weight_limits_and_endpoint_contact.md) | Involutive weight limits and the finite endpoint contact obstruction | homogeneous bracket, saturation and constant-orbit localization: accepted | [scope](results/involutive_weight_limits_and_endpoint_contact.md#scope) |
+| [STCI-R-0117](results/invariant_translated_cycle_degree_types.md) | Invariant translated-cycle complete-intersection degree types | eigenform boundary and binomial realization: pending | [scope](results/invariant_translated_cycle_degree_types.md#scope) |
 
 ## Arguments
 
@@ -329,6 +330,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0114: Hodge index, actual local Cartierness and Picard saturation; joint premises []; proof `#proof`; review accepted, inherited at `research/investigations/proof-audit/phase-a-extraction-review.md#r-0114`.
 - STCI-R-0115: finite correction, semicontinuity and projection splitting; joint premises [STCI-R-0051, STCI-R-0052]; proof `#proof`; review accepted, inherited at `research/investigations/proof-audit/phase-a-extraction-review.md#r-0115`.
 - STCI-R-0116: homogeneous bracket, saturation and constant-orbit localization; joint premises [STCI-R-0037, STCI-R-0051]; proof `#proof`; review accepted, inherited at `research/investigations/proof-audit/phase-a-extraction-review.md#r-0116`.
+- STCI-R-0117: eigenform boundary and binomial realization; joint premises [STCI-R-0038]; proof `research/arguments/torus/invariant_translated_cycle_degree_types.md#invariant-degree-types`; review pending at `#review`.
 
 ## Research relationships (grouped)
 
@@ -413,7 +415,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0035: no declared backlinks.
 - STCI-R-0036: no declared backlinks.
 - STCI-R-0037: premise of STCI-R-0116 (homogeneous bracket, saturation and constant-orbit localization); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
-- STCI-R-0038: premise of STCI-R-0040 (invariant-generator-lifting-and-trace).
+- STCI-R-0038: premise of STCI-R-0040 (invariant-generator-lifting-and-trace); premise of STCI-R-0117 (eigenform boundary and binomial realization).
 - STCI-R-0039: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
 - STCI-R-0040: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001).
 - STCI-R-0041: premise of STCI-R-0045 (prime cancellation and generic lengths).
@@ -492,3 +494,4 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0114: uses: [STCI-R-0075, STCI-R-0076, STCI-R-0114] → [STCI-F-0005] (owner STCI-F-0005).
 - STCI-R-0115: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] → [STCI-F-0002] (owner STCI-F-0002).
 - STCI-R-0116: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] → [STCI-F-0002] (owner STCI-F-0002).
+- STCI-R-0117: no declared backlinks.
