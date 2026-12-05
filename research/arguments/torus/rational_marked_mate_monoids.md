@@ -2,9 +2,7 @@
 
 See the [related proof context](arrangement_strata_and_orders.md).
 
-**Research status.** Proposed application of established surface divisor theory
-and R-0114, 2026-12-04; not independently reviewed. This addresses variation
-of actual multiplicity cones, not the unrestricted quartic STCI conjecture.
+This applies established surface divisor theory and R-0114 to variation of actual multiplicity cones. The rational-on-support condition is essential; this is not an unrestricted STCI criterion.
 
 ### Existing theory and the gap
 
