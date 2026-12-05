@@ -185,7 +185,7 @@ mate on the two residual conics excludes the exact one-character case.
 Every actual quartic–quintic source has two opposite marks and unequal
 weights. The \((3,2)\) example has five singular contacts on its heavier
 component. The simple-contact calculation excludes \((4,1)\) when all ten
-torus contacts are simple. [Pending R-0118](results/quartic_quintic_cycle_image.md)
+torus contacts are simple. [R-0118](results/quartic_quintic_cycle_image.md)
 excludes the remaining boundary and identifies the exact cycle image
 with the realized \((3,2)\) orbit.
 [Residual sections](arguments/torus/two_support_residual_conics.md) and [two-character contact calculation](arguments/torus/two_support_overlap_quadric_residual.md)

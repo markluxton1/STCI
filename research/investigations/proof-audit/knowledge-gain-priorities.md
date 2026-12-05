@@ -71,7 +71,7 @@ expresses generic quadratic and cubic cancellation as divisibility
 conditions on the doubled cut, including compatibility with a fixed
 transverse slice. The residual scheme of lengths \(14,14,2\) passes
 these local tests on one doubled-quadric pencil. It has gcd degree
-seven, so the [pending moving-symbol bound](../../arguments/carriers/sextic_pencil_ramification.md#retired-lift-example-and-redundant-moving-bound)
+seven, so the [moving-symbol bound](../../arguments/carriers/sextic_pencil_ramification.md#retired-lift-example-and-redundant-moving-bound)
 rules out a sole-support lift of that pencil. The example remains a
 control for the local tests.
 
@@ -93,8 +93,8 @@ multiplicities, or both.
   The equations force the paired support to be \([w:u:v],[w:u:-v]\).
   The entire \((3,2)\) orbit occurs. Its cusp sum recovers the heavier
   mark and hence the spectrum, leaving one common scale in the full cycle.
-  The accepted partition bound also allows \((4,1)\), and
-  [pending R-0118](../../results/quartic_quintic_cycle_image.md) excludes
+  The earlier partition bound also allowed \((4,1)\), and
+  [R-0118](../../results/quartic_quintic_cycle_image.md) excludes
   it. [Actual orbits
   and their closures](../../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum)
   The [ordinary quadric-pencil fibers](../../arguments/torus/two_support_overlap_quadric_residual.md#the-graph-fibers-distinguish-the-two-marks)
@@ -135,8 +135,8 @@ mixed parameters remains open.
 [Endpoint contact proof](../../arguments/torus/quintic_endpoint_contact.md)
 · [Mixed family](../../arguments/torus/quintic_mate_family.md#varying-both-parameters)
 
-**Where to take the comparison.** [Pending R-0118](../../results/quartic_quintic_cycle_image.md)
-would identify the entire quartic–quintic cycle image with the
+**Where to take the comparison.** [R-0118](../../results/quartic_quintic_cycle_image.md)
+identifies the entire quartic–quintic cycle image with the
 realized \((3,2)\) orbit. The realizing carriers and ideals are still
 open. In characteristic different from two, endpoint contact confines
 quintics through the two marked curves admitting a singleton mate to
@@ -153,8 +153,7 @@ exceptional \((4,4)\) carriers have only balanced mates, in degrees
 divisible by four. On the overlap the residual quartics on the spectral
 quadrics give a contact bound, including the exclusion of endpoint-free
 residuals with smooth contacts on the heavier support. The explicit
-\((3,2)\) example realizes its whole arrangement orbit. The pending
-classification addresses \((4,1)\) on all carriers. The carriers and
+\((3,2)\) example realizes its whole arrangement orbit. The exact classification excludes \((4,1)\) on all carriers. The carriers and
 embedded ideals over the realized orbit remain unclassified.
 [Partition coverage](../../arguments/torus/chow_quintic_mate_partitions.md#3-the-characteristic-zero-frontier) · [Residual conics](../../arguments/torus/two_support_residual_conics.md) · [Overlap residual quartics](../../arguments/torus/two_support_overlap_quadric_residual.md)
 
@@ -291,8 +290,8 @@ quadric restrictions and a first-order member the sharp length is five,
 whereas the target is nine. The intrinsic source and determinant
 calculation controls the stated full sources but leaves the higher
 normal-contact restriction on decomposable proper pencils with
-independent quadric restrictions. Pending [R-0124](../../results/singleton_sextic_residual_gcd_nine.md)
-gives \(\deg E\ge9\) via the moving \(A_8\) budget. Pending
+independent quadric restrictions. [R-0124](../../results/singleton_sextic_residual_gcd_nine.md)
+gives \(\deg E\ge9\) via the moving \(A_8\) budget.
 [R-0130](../../results/singleton_sextic_residual_gcd_ten.md) strengthens
 this to \(\deg E\ge10\) via the fixed-point classification. The singleton
 question remains open, including special-fiber compatibility in the
