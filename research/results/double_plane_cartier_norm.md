@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/carriers/double_plane_cartier_norm.md#a-local-double-plane-cartier-test"
     using: []
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Double-plane norm parity and Cartier power compression
@@ -32,4 +33,4 @@ The even-index compression requires the common sign hypothesis. Neither parity n
 
 ## Review
 
-Pending fresh-context independent verification; see PR #208. No acceptance is asserted.
+The #208 reconstruction and #214 correctness/connections review checked the rank-two norm, discriminant parity and the common-sign compression. No global mate existence is inferred. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

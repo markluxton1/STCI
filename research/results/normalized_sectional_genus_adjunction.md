@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/carriers/normalization_sectional_genus_adjunction.md#sectional-genus-of-a-nonnormal-member-an-adjunction-test-on-its-normalization"
     using: []
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Normalized sectional genus and marked adjunction correction
@@ -36,4 +37,4 @@ The minimal-resolution sign does not require a Q-Gorenstein normalization. The a
 
 ## Review
 
-Pending fresh-context independent verification. The original frontier proof has been transferred and its mathematical scope reviewed by the lead; no independent acceptance is asserted.
+The #210 reconstruction checked the normalization and finite duality, numerical adjunction, polarization and discrepancy sign. The #214 geometry/literature review used this scoped identity; the low-genus applications retain their separate hypotheses. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

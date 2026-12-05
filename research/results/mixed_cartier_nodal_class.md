@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/carriers/marked_surface_modification_lemmas.md#the-combined-cartier-class-at-a-marked-node"
     using: []
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Mixed Cartier classes at a marked A-type node
@@ -32,4 +33,4 @@ This does not assert that the strict marked multiple is separately Cartier. The 
 
 ## Review
 
-Pending fresh-context independent verification; see PR #208. No acceptance is asserted.
+The #208 reconstruction and #214 correctness review checked the local divisor calculation and class congruence. The mixed divisor, rather than separately Cartier branches, is the input. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

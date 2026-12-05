@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/carriers/milnor_negative_index_budget.md#the-sextic-singleton-the-degree-eight-gcd-is-impossible"
     using: [STCI-R-0091, STCI-R-0121, STCI-R-0122]
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Residual quadric gcd of a singleton sextic pair has degree at least nine
@@ -32,4 +33,4 @@ Uses the all-pair sextic and moving-symbol reductions and the established global
 
 ## Review
 
-Pending fresh-context independent verification. See PR #207 for the lead review and remaining obligations. No acceptance is asserted.
+The #207 reconstruction and #214 correctness review checked the moving-root count with the corrected theorem reference, the budget 85 and the ADE surviving-row contradiction. R-0130 gives the subsequent stronger bound. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

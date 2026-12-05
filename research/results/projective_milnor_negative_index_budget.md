@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/carriers/milnor_negative_index_budget.md#global-bound"
     using: []
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Projective hypersurface negative Milnor-index budget
@@ -36,4 +37,4 @@ The negative-definite summands, not necessarily the radicals or whole Milnor hom
 
 ## Review
 
-Pending fresh-context independent verification. See PR #207 for the lead review and remaining obligations. No acceptance is asserted.
+The #207 reconstruction and #214 correctness/literature review checked disjoint Milnor neighborhoods, the intersection pairing and Hodge/Chern calculation. No injectivity on radicals is required. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

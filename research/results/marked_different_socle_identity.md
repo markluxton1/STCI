@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/carriers/marked_different_and_socle.md#pointwise-identity-by-the-residue-definition-of-the-different"
     using: [STCI-R-0034]
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # The marked adjunction different measures the local socle defect
@@ -32,4 +33,4 @@ The classical different exists because the marked divisor is Q-Cartier; the iden
 
 ## Review
 
-Pending fresh-context independent verification; see PR #208. No acceptance is asserted.
+The #208 reconstruction checked the residue definition of the different and the power–socle identity; the #214 follow-up checked the anchor and saturated divisor terminology. The deferred alternative inequalities are not accepted by this route. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

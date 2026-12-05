@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/carriers/sextic_pencil_ramification.md#a-transverse-cut-test-and-a-general-rank-bound"
     using: []
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Transverse CI cut length constrains the quadratic pencil
@@ -32,4 +33,4 @@ This is a necessary local slice estimate, not a construction. The subsequent odd
 
 ## Review
 
-Pending fresh-context independent verification. The original frontier proof has been transferred and its mathematical scope reviewed by the lead; no independent acceptance is asserted.
+The #210 reconstruction and #214 inline review checked the transverse Artin length and intersection multiplicity argument. The isolated-singularity condition on the Du Val implication is now explicit. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

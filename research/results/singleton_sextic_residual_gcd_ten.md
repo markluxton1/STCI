@@ -1,7 +1,7 @@
 ---
 id: STCI-R-0130
 type: result
-title: "Proposed degree-ten lower bound on the singleton sextic residual gcd"
+title: "Degree-ten lower bound on the singleton sextic residual gcd"
 scope: "#scope"
 statement: "#statement"
 proofs:
@@ -9,10 +9,11 @@ proofs:
     at: "research/arguments/carriers/sextic_degree_nine_gcd.md#global-reduction"
     using: [STCI-R-0124, STCI-R-0125, STCI-R-0126, STCI-R-0127, STCI-R-0128]
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
-# Proposed degree-ten lower bound on the singleton sextic residual gcd
+# Degree-ten lower bound on the singleton sextic residual gcd
 
 ## Scope
 
@@ -20,7 +21,7 @@ Over an algebraically closed characteristic-zero field, let a proper \((6,6)\) C
 
 ## Statement
 
-The proposed exclusion is \(\deg E\ge10\). Its proof route requires both the cubic-cone and double-plane local analyses linked from the global reduction. The global implication and the two local classifications were independently reconstructed on PR #214.
+The conclusion is \(\deg E\ge10\). Its proof route requires both the cubic-cone and double-plane local analyses linked from the global reduction. The global implication and the two local classifications were independently reconstructed on PR #214.
 
 ## Proof
 
@@ -28,8 +29,8 @@ See the [argument](../../research/arguments/carriers/sextic_degree_nine_gcd.md#g
 
 ## Limitations
 
-This candidate addresses residual gcd degree nine. Degree ten and higher remain open. The proof route uses the cubic-cone and double-plane classifications.
+This bound excludes residual gcd degree nine. Degree ten and higher remain open. The proof route uses the cubic-cone and double-plane classifications.
 
 ## Review
 
-The [PR #214 review](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) independently checked the global budget and both local analyses. Integration acceptance remains pending.
+The #214 correctness review independently reconstructed the global fixed-point budget and both the cubic-cone and double-plane local classifications, including the concurrent and tacnodal intersections, discriminant budget, weighted transfer and finite numerical systems. The corrected integrated proof and its premises were read back; the deferred different-based and odd-Cartier estimates are not required. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

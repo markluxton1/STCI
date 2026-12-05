@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/carriers/ordinary_point_cartier_picard_test.md#necessary-exceptional-line-bundle-equality"
     using: []
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Exceptional Picard criterion at ordinary surface points
@@ -32,4 +33,4 @@ For higher multiplicity the proof supplies necessity only. This is not a criteri
 
 ## Review
 
-Pending fresh-context independent verification. See PR #207 for the lead review and remaining obligations. No acceptance is asserted.
+The #207 reconstruction and #214 local classification review checked the numerical pullback, restriction to the exceptional curve and the formal lifting argument at degrees two and three. Only necessity holds in higher degree. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

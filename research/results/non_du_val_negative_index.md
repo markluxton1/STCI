@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/carriers/milnor_negative_index_budget.md#every-non-du-val-hypersurface-singularity-costs-at-least-six"
     using: []
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Non-Du-Val hypersurface points cost at least six negative directions
@@ -32,4 +33,4 @@ Uses the Gorenstein hypersurface hypothesis. It is a consequence of the cited En
 
 ## Review
 
-Pending fresh-context independent verification. See PR #207 for the lead review and remaining obligations. No acceptance is asserted.
+The #207 reconstruction and #214 literature/correctness review checked the strict Enokizono signature bound, the minimally elliptic formula and the ordinary triple equality case. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

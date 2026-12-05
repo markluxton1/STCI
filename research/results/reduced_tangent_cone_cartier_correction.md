@@ -9,7 +9,8 @@ proofs:
     at: "#proof"
     using: [STCI-R-0123]
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Cartier corrections on reduced integral and reducible tangent cones
@@ -41,4 +42,4 @@ The reducible formula gives necessary numerical conditions. Actual Cartierness c
 
 ## Review
 
-Pending fresh-context independent verification; see PR #208. No acceptance is asserted.
+The #208 reconstruction and #214 correctness review checked the reducible-cone numerical system, integral-cone coefficient and formal cubic Picard criterion. The corrected joint proof entry reaches all three clauses. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

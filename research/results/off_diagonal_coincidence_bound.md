@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/carriers/anticanonical_residual_inverse_geometry.md#a-coincidence-bound-without-a-global-deck-involution"
     using: []
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Off-diagonal coincidence bound for ruling-map ramification
@@ -32,4 +33,4 @@ Requires birationality of the pair and the nonendpoint condition. No global deck
 
 ## Review
 
-Pending fresh-context independent verification. The original frontier proof has been transferred and its mathematical scope reviewed by the lead; no independent acceptance is asserted.
+The #210 reconstruction checked both projection degrees and the local off-diagonal coincidence orders in characteristic zero. The birationality and nonendpoint hypotheses are retained. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/torus/binomial_pair_carrier_exclusions.md#no-quartic-carrier-in-any-mate-degree"
     using: [STCI-R-0084, STCI-R-0087]
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Opposite-U translated pair excludes quartic carriers
@@ -32,4 +33,4 @@ The opposite-V pair of R-0089 is different. The proof uses the regular-initial-s
 
 ## Review
 
-Pending fresh-context independent verification. See PR #206 for the lead review and remaining obligations. No acceptance is asserted.
+The #206 reconstruction and #214 connections review checked the extreme weight and quartic reductions, D7 resolution, marked numerical pullback and restriction to the test line. The opposite-U scope is essential. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

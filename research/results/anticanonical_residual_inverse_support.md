@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/carriers/anticanonical_residual_inverse_geometry.md#residual-inverse-support-in-arbitrary-degree"
     using: []
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Anticanonical projection residual inverse-support length
@@ -32,4 +33,4 @@ The actual order-one residual and the fixed ordered ruling class are necessary. 
 
 ## Review
 
-Pending fresh-context independent verification. The original frontier proof has been transferred and its mathematical scope reviewed by the lead; no independent acceptance is asserted.
+The #210 reconstruction checked residual liaison, ruling degrees, the length-six intersection and the residual graph cokernel. The #214 review requested the dedicated arbitrary-degree route and distinction between the zero scheme and meeting scheme; the corrected argument was read back. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

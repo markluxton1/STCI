@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/torus/quartic_quintic_cycle_classification.md#reduction-by-liaison"
     using: [STCI-R-0001, STCI-R-0020, STCI-R-0083, STCI-R-0084, STCI-R-0087, STCI-R-0089]
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Quartic–quintic translated-cycle image
@@ -32,4 +33,4 @@ This classifies cycles, not realizing ideals. The proof additionally uses the pa
 
 ## Review
 
-Pending fresh-context independent verification. See PR #205 for the lead review and remaining obligations. No acceptance is asserted.
+The #205 reconstruction and the #214 connections review checked the partition reduction, residual genus and conormal rigidity, the marked A7 computation and Cartier parity. The conclusion is the exact characteristic-zero cycle image; realizing ideals remain open. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

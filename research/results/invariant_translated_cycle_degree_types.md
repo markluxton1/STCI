@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/torus/invariant_translated_cycle_degree_types.md#invariant-degree-types"
     using: [STCI-R-0038]
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Invariant translated-cycle complete-intersection degree types
@@ -32,4 +33,4 @@ This classifies degree types, not ideals or nonreduced multiplicity profiles. In
 
 ## Review
 
-Pending fresh-context independent verification. The proof has been reconstructed by the lead; see PR #204. No acceptance is asserted.
+The #204 reconstruction and the connections perspective on #214 checked necessity from the two boundary lines, eigenform lifting and the binomial realization, including reducedness and the boundary. The classification concerns invariant ideals, not merely invariant support. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

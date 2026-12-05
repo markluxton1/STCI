@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/torus/binomial_pair_carrier_exclusions.md#the-invariant-equal-weight-68-case"
     using: [STCI-R-0038]
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Invariant equal-weight sextic–octic opposite-U pair exclusion
@@ -32,4 +33,4 @@ Invariance of the entire ideal is essential. Noninvariant sextic–octic pairs a
 
 ## Review
 
-Pending fresh-context independent verification. See PR #206 for the lead review and remaining obligations. No acceptance is asserted.
+The #206 reconstruction and #214 connections review checked the exhaustive eigenweight lists and contact contradiction on the smooth quotient germ. This does not exclude a noninvariant pair. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.

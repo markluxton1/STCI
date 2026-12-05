@@ -9,7 +9,8 @@ proofs:
     at: "research/arguments/carriers/exceptional_tree_torsion_cartier.md#numerical-to-actual-cartier-promotion"
     using: []
     review:
-      state: pending
+      state: accepted
+      basis: reconstructed
       at: "#review"
 ---
 # Integral numerical pullback promotes torsion to Cartierness on rational exceptional trees
@@ -32,4 +33,4 @@ Requires the actual finite Cartier multiple and the rational tree. Integrality o
 
 ## Review
 
-Pending fresh-context independent verification. The original frontier proof has been transferred and its mathematical scope reviewed by the lead; no independent acceptance is asserted.
+The #210 reconstruction and #214 geometry review checked numerical integrality, the torsion bundle on the rational exceptional tree and lifting through the thickenings. The actual finite Cartier multiple is essential. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.
