@@ -285,7 +285,7 @@ c_j=\operatorname{length}\operatorname{coker}(A_j\to B_j).
 \]
 
 At degree s use the same map and its line kernel T; its cokernel
-again has finite length `c_s`. Saturated Gorenstein duality yields,
+again has finite length `c_s`. [Perfect complementary saturated pairings (R-0092)](../../results/saturated_complementary_pairings.md) yield,
 with `h=deg E`, `u=deg R`, `ell=deg S`, and `c=c_(s-1)`,
 
 \[
@@ -307,8 +307,7 @@ the exact identity and upper bound
 \]
 
 Delta is supported where the actual first relation fails saturation.
-The support assertion uses the separately reviewed local exact-order
-normal-flatness lemma. The degree identity itself follows directly
+The support assertion uses [R-0093, local exact-order normal flatness](../../results/local_exact_order_normal_flatness.md). The degree identity itself follows directly
 from duality and the resultant weights. In this setting
 `c_(s-1)=0` is equivalent to ordinary normal flatness.
 
@@ -333,8 +332,7 @@ that the paid-for configuration exists or lifts globally.
 There is also an exact local threshold: gaps `s-r<=2` force normal
 flatness automatically, without a first-saturation assumption. Every
 special transverse planar CI has first order q with
-`r<=q<=floor(sqrt(rs))`; for those gaps this forces q=r, allowing the
-reviewed local normal-flatness lemma. The threshold is sharp: the
+`r<=q<=floor(sqrt(rs))`; for those gaps this forces q=r, allowing application of R-0093. The threshold is sharp: the
 actual local lci
 
 \[
@@ -877,7 +875,7 @@ The Hilbert polynomial of the (d,e) complete intersection Z is P_Z(n)=de*n - de(
 
 ### Duality
 
-Z is Gorenstein and ω_Z=O_Z(d+e-4). Generic local algebra A=O_{Z,η_C} is an Artinian Gorenstein complete intersection. Its socle has dimension one, but the m-adic associated graded algebra need not be Gorenstein; therefore do not assume perfect pairings between opposite graded layers without an additional hypothesis. Globally, the dualizing sheaf and filtration interact through Ext/duality, but the exact associated-graded duality requires care with torsion and nonsaturated layers.
+Z is Gorenstein and ω_Z=O_Z(d+e-4). Generic local algebra A=O_{Z,η_C} is an Artinian Gorenstein complete intersection. Its socle has dimension one, but the m-adic associated graded algebra need not be Gorenstein; therefore do not assume perfect pairings between opposite graded layers without an additional hypothesis. Globally, the dualizing sheaf and filtration interact through Ext/duality, but the exact associated-graded duality requires care with torsion and nonsaturated layers. In the coprime full generic initial CI case with 2 <= r < s, [R-0092](../../results/saturated_complementary_pairings.md) gives perfect pairings on saturated layers without ordinary flatness. [R-0095](../../results/ordinary_saturated_filtration_comparison.md) measures the ordinary-to-saturated defects for 2 <= r <= s; [R-0093](../../results/local_exact_order_normal_flatness.md) eliminates them under exact transverse special order. None asserts ordinary graded duality for arbitrary initial ideals.
 
 ### Characteristic benchmark
 
@@ -887,7 +885,7 @@ F=x1^4-x0³x3, G=x2^4-x0x3³. On x0=1, local coordinates t=x1,u=x2-t³,v=x3-t⁴
 
 - [STCI-R-0020](../../results/quartic_conormal_characteristic_jump.md) proves the characteristic-dependent conormal splitting used in the degree bound.
 - [STCI-R-0021](../../results/quartic_mu4_degeneration.md) establishes the global characteristic benchmark for the specified quartic pair.
-- [STCI-R-0010](../../results/saturated_first_relation_normal_flatness.md) and [STCI-R-0016](../../results/nonsaturated_first_relation_resultant.md) concern restricted saturated/nonsaturated first-relation settings; the ordinary filtration and duality observations here do not assert their conclusions without those hypotheses.
+- [STCI-R-0093](../../results/local_exact_order_normal_flatness.md) (superseding R-0010) and [STCI-R-0016](../../results/nonsaturated_first_relation_resultant.md) concern restricted saturated/nonsaturated first-relation settings; the ordinary filtration and duality observations here do not assert their conclusions without those hypotheses.
 - The elementary Bézout residual-cycle identity is distinct from the conditional auxiliary-surface residual zero-cycle theorem [STCI-R-0019](../../results/quasiprimitive_residual_cycles.md).
 
 ### Investigation priorities
