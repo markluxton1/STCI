@@ -75,6 +75,60 @@ birational identification of function fields and normality of
 For \(r>3\) the obstruction groups need not vanish.
 This proof then gives necessity only, not sufficiency.
 
+## Integral tangent cones
+
+Let \(S\) be a normal hypersurface surface germ of multiplicity \(r\)
+and let \(D\) be its projectivized tangent cone. Suppose \(D\) is
+a reduced integral plane curve. The point blowup \(X\to S\) is
+normal near \(D\): it is a hypersurface and is regular at each
+smooth point of \(D\), so its singularities over the point are
+isolated. The exceptional Cartier divisor is exactly \(D\), with
+\(\mathcal O_D(D)=\mathcal O_D(-1)\). In particular \(D^2=-r\).
+For smooth marked branches \(C_i\), the intersection number
+\(C_i'\cdot D=1\) on the blowup even if their tangent direction
+is singular on \(D\): the pullback of the transverse parameter
+defining \(D\) on the strict branch has order one. If the total
+weighted cycle \(\sum n_i C_i\) is Cartier, write its pullback
+as \(\sum n_i C_i'+\beta D\). Intersecting with \(D\) gives
+\[
+                   \beta=\frac{\sum n_i}{r}\in\mathbf Z.
+\]
+The integer condition needs no smoothness of the marked direction.
+Intersection of the proper pushforward of the strict curve cycles
+with a Cartier divisor suffices, even if an individual \(C_i'\)
+is not Cartier.
+
+### Picard criterion for singular integral tangent cubics
+
+The preceding numerical correction is valid at every marked tangent
+on a reduced integral tangent cone, including singular directions.
+If all marked directions \(P_i\) are smooth on the integral curve
+\(D\), their strict transforms are Cartier near the exceptional fiber.
+Restricting the total Cartier pullback therefore gives the same
+exceptional Picard equality as for an ordinary point.
+
+For an integral plane cubic \(D\), even when nodal or cuspidal,
+\(H^1(D,\mathcal O_D(j))=0\) for \(j>0\) by plane adjunction
+and Serre duality. The proof by formal functions in
+[sufficiency at multiplicities two and three](#sufficiency-at-multiplicities-two-and-three)
+applies without change: the point blowup is normal, and the strict
+weighted divisor plus the integral exceptional correction is Cartier
+along the entire exceptional curve. Thus for marks at smooth
+directions of an integral tangent cubic, Cartierness is equivalent to
+\[
+ 3\mid m=\sum_i n_i,\qquad
+ \mathcal O_D\left(\sum_i n_i P_i\right)\simeq\mathcal O_D(m/3).
+\]
+For one mark \(P\) of weight nine and tangent-line divisor \(2P+R\)
+this is \(3[R-P]=0\) in \(\operatorname{Pic}^0(D)\).
+The normalization sequence for units gives \(\operatorname{Pic}^0(D)
+=\mathbf G_m\) for a nodal cubic and \(\mathbf G_a\) for a cuspidal cubic.
+In characteristic zero the latter has no nonzero torsion, so \(P\)
+must be a flex. This is an exact local Cartier criterion, not a
+criterion for a global mate. The sufficiency argument does not cover
+a singular marked direction or a reducible tangent cone.
+
+
 ## Marked quartic applications
 
 At the common endpoint of the translated quartics the tangent
