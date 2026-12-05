@@ -70,7 +70,7 @@ so a length-one underlying meeting forces
 \(K_R+2A\sim12P\) at that point.
 
 This parallels the
-[elliptic inverse octic](../../arguments/carriers/elliptic_double_inverse_construction.md#fiberwise-support-and-actual-descending-equations):
+[elliptic inverse octic](../../arguments/carriers/elliptic_double_inverse_construction.md#5-fiberwise-support-and-actual-descending-equations):
 both reduce full inverse support to a length-twelve section
 on a quadric residual curve, but here the source residual has
 arithmetic genus two, and its second ruling has degree three,
@@ -270,7 +270,7 @@ On an elliptic octic
 fiber whose residual curve \(D\) is smooth, if \(Z\) has full
 inverse support and \(G=Z\cap E\) has length one at \(P\), then
 \(Z=12P\) on \(D\). The
-[divided graph section](../../arguments/carriers/elliptic_double_inverse_construction.md#fiberwise-support-and-actual-descending-equations)
+[divided graph section](../../arguments/carriers/elliptic_double_inverse_construction.md#5-fiberwise-support-and-actual-descending-equations)
 has bundle \(A^2|_D\), with \(A\) the pulled-back first ruling of
 degree six. Thus \(A|_D(-6P)\in\operatorname{Pic}^0(D)[2]\).
 This can reject a full-support candidate with length-one meeting

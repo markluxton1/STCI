@@ -7,7 +7,7 @@ statement: "#statement"
 proofs:
   - name: "moving A8 budget and ADE surviving row"
     at: "research/arguments/carriers/milnor_negative_index_budget.md#the-sextic-singleton-the-degree-eight-gcd-is-impossible"
-    using: [STCI-R-0121, STCI-R-0122]
+    using: [STCI-R-0091, STCI-R-0121, STCI-R-0122]
     review:
       state: pending
       at: "#review"

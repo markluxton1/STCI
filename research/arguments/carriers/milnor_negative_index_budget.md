@@ -84,7 +84,7 @@ and attains six.
 ## Application to moving normal-symbol zeros
 
 The established
-[first-symbol movement theorem](normal_carrier_divisor_geometry.md#reduced-common-first-normal-divisor-a-uniform-marked-ade-and-rank-test)
+[first-symbol movement theorem](normal_carrier_divisor_geometry.md#the-global-moving-root-theorem-the-larger-normal-carrier-has-index-m)
 gives a normal general degree-\(b\) replacement for a proper
 sole-support pair \((a,b)\), \(a\le b\), in the generically curvilinear
 sector of length \(m=ab/4>1\). At the simple moving first-symbol
@@ -101,7 +101,7 @@ reduced residual restrictions on the quadric. The
 [quadric-cut account](sextic_pair_reduction.md#the-normal-profile-from-cuts-by-powers-of-the-occupied-quadric)
 gives \(E=B_1+\Theta\): restricting the first symbols to the
 normal inside the quadric has precisely the additional common zeros
-of the quadric class. The degree-\(b\) residual restriction has
+of the quadric class. More explicitly, in the rank-two conormal bundle the two equation symbols are sections of the same saturated kernel line of the quotient to \(L\). Their determinants with the quadric symbol therefore factor into their respective scalar coefficients times the projection of the quadric symbol to \(L\). The determinant is, up to a unit in local frames, the first symbol of the restriction to the quadric. Taking the gcd gives the asserted divisor identity, with no reducedness assumption on \(B_1\). The degree-\(b\) residual restriction has
 degree \(4b-6\) on the curve. The general row multiplier system
 is basepoint free after removal of this gcd. Thus the number of
 simple moving zeros is

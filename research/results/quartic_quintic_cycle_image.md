@@ -7,7 +7,7 @@ statement: "#statement"
 proofs:
   - name: "residual genus and A7 Cartier parity"
     at: "research/arguments/torus/quartic_quintic_cycle_classification.md#reduction-by-liaison"
-    using: [STCI-R-0020, STCI-R-0089]
+    using: [STCI-R-0001, STCI-R-0020, STCI-R-0083, STCI-R-0084, STCI-R-0087, STCI-R-0089]
     review:
       state: pending
       at: "#review"

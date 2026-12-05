@@ -38,12 +38,14 @@ three or more marks remain open in this degree. [Marked feasibility](../../argum
 
 ## Translated-cycle frontier integration (candidate review)
 
-The first integration pass preserves the following candidate developments in their mathematical homes, without changing the accepted Result catalog until review:
+The consolidated integration registers R-0117–R-0138 as pending Results; registration does not change their acceptance status. The canonical proofs and remaining review obligations are in [PR #214](https://github.com/markluxton1/STCI/pull/214).
 
-- [Invariant translated-cycle degree types](../../arguments/torus/invariant_translated_cycle_degree_types.md): existence of an invariant CI ideal by degree type, distinct from moving pairs and cycle-profile classification.
-- [Power compression on elliptic octics and genus-one quintics](../../arguments/carriers/elliptic_and_quintic_power_compression.md): fixed-fiber minimum degree, arithmetic ceiling, and conditional unibranch compression. The general algebra is already in R-0109 and R-0110.
+- [Invariant translated-cycle degree types](../../results/invariant_translated_cycle_degree_types.md) and [power compression](../../arguments/carriers/elliptic_and_quintic_power_compression.md): degree-type classification and fixed-fiber descent applications of R-0109/R-0110.
+- [Quartic–quintic cycle classification](../../results/quartic_quintic_cycle_image.md) and [opposite-U carrier exclusions](../../arguments/torus/binomial_pair_carrier_exclusions.md): candidate refinements of the actual translated-cycle image.
+- [Milnor budgets](../../arguments/carriers/milnor_negative_index_budget.md) and [degree-nine sextic review](../../arguments/carriers/sextic_degree_nine_gcd.md): local classification review remains necessary for the proposed degree-ten lower bound.
+- [Normalization and adjunction](../../arguments/carriers/normalization_sectional_genus_adjunction.md) and [endpoint geometry](../../arguments/torus/translated_arrangement_endpoint_geometry.md): reusable lemmas and scoped applications, with low-genus and fixed-symbol verification still outstanding.
 
-These are pending review, not changes to the established strategic conclusions. The [source frontier branch](https://github.com/markluxton1/STCI/tree/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier) retains the quartic–quintic profile, balanced binomial pairs, sextic residual gcd and arrangement incidence, smoothing budgets, and further normalization analyses for separate integration. Do not retire that branch until these are reconciled with the canonical proofs and their remaining gaps.
+Retain the [source frontier branch](https://github.com/markluxton1/STCI/tree/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier) until acceptance and final propagation are complete.
 
 ## Other scoped questions and mathematical resources
 
@@ -57,7 +59,7 @@ Their current hypotheses and controls remain at the linked source.
 - **Projection and liaison:** [actual homogeneous realization](../../frameworks/global-equation-realization/projection_and_liaison.md) asks for sources overcoming the missing-section or conductor-postulation gates; ACMness, AG and two-generation are different conditions.
 - **Octic multiplier kernels:** [actual kernels, fixed divisors and joint generation](../../frameworks/residual-construction/octic_multiplier_kernels.md) remain to be determined on the stated first-compatible roots.
 - **Finite common ancestors:** the [quartic tensor incidence remainder](../../frameworks/local-cohomology/open_quartic_ancestors.md) is a bounded question separate from KG09's all-degree persistence.
-- The [Chow realization framework](../../frameworks/chow-realization/index.md) records actual equation pairs and their translated cycles. The [quartic–quintic example](../../results/quartic_quintic_nonzero_first_moment.md) realizes the \((3,2)\) profile and classifies all entire translated mates on that carrier. The \((4,1)\) profile remains open on the [endpoint or nonsimple-contact boundary](../../arguments/torus/two_support_overlap_quadric_residual.md). The [closure comparisons](../../arguments/torus/spectral_closure_degree_tests.md) separate embedded, full Chow and spectral limits.
+- The [Chow realization framework](../../frameworks/chow-realization/index.md) records actual equation pairs and their translated cycles. The [quartic–quintic example](../../results/quartic_quintic_nonzero_first_moment.md) realizes the \((3,2)\) profile and classifies all entire translated mates on that carrier. The \((4,1)\) profile has a [pending exclusion](../../results/quartic_quintic_cycle_image.md) via residual genus rigidity and marked Cartier parity; acceptance remains outstanding. The [closure comparisons](../../arguments/torus/spectral_closure_degree_tests.md) separate embedded, full Chow and spectral limits.
 
 ## Proof explanations with a distinct purpose
 

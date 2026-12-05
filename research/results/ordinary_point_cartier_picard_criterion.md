@@ -16,7 +16,7 @@ proofs:
 
 ## Scope
 
-Let a characteristic-zero normal hypersurface surface germ have a smooth projectivized tangent cone \(D\) of degree \(r\ge2\). Let \(C_i\) be smooth marked branches with tangent directions \(P_i\in D\), and \(A=\sum_i n_i C_i\) an integral weighted divisor.
+Let an algebraically closed characteristic-zero ground field be given, and let a normal hypersurface surface germ have a smooth projectivized tangent cone \(D\) of degree \(r\ge2\). Let \(C_i\) be smooth marked branches with tangent directions \(P_i\in D\), and \(A=\sum_i n_i C_i\) an integral weighted divisor.
 
 ## Statement
 

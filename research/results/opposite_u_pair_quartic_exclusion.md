@@ -7,7 +7,7 @@ statement: "#statement"
 proofs:
   - name: "extreme eigenforms and marked D7 line"
     at: "research/arguments/torus/binomial_pair_carrier_exclusions.md#no-quartic-carrier-in-any-mate-degree"
-    using: []
+    using: [STCI-R-0084, STCI-R-0087]
     review:
       state: pending
       at: "#review"
