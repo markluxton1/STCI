@@ -279,6 +279,8 @@ differential rank-drop degrees by three in the sole-support lane.
 A surviving model must meet the full marked inverse and conductor
 tests and descend an actual section. [Open carrier cases](../../frameworks/carrier-normalization/open_carrier_cases.md#non-toric-non-gorenstein-quintic-normalizations) · [Quintic conormal defect](../../arguments/carriers/quintic_conormal_and_factor_geometry.md#the-conormal-defect-of-a-marked-cartier-multiple)
 
+For normalized sectional genus five, the [rank-two conductor over its reduced line](../../arguments/carriers/quintic_genus_five_conductor.md#a-marked-zero-of-the-quadratic-symbol-is-necessary) forces a marked common zero of the quadratic normal symbol for a sole-support quintic–octic mate. In particular, squarefree discriminant cannot realize such a mate. The unresolved test in this lane is the local marked Cartier index at those common zeros; the unmarked and other-genus cases are not settled by this comparison.
+
 ### KG07. The genuine sextic frontier
 
 The three surviving primitive triple orbits under the general-pencil
