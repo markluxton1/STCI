@@ -51,26 +51,7 @@ Milnor form. This is now the same local gap as on the normal quintic.
 
 ### Reduced irreducible tangent cone
 
-Let \(S\) be a normal hypersurface surface germ of multiplicity \(r\)
-and let \(D\) be its projectivized tangent cone. Suppose \(D\) is
-a reduced integral plane curve. The point blowup \(X\to S\) is
-normal near \(D\): it is a hypersurface and is regular at each
-smooth point of \(D\), so its singularities over the point are
-isolated. The exceptional Cartier divisor is exactly \(D\), with
-\(\mathcal O_D(D)=\mathcal O_D(-1)\). In particular \(D^2=-r\).
-For smooth marked branches \(C_i\), the intersection number
-\(C_i'\cdot D=1\) on the blowup even if their tangent direction
-is singular on \(D\): the pullback of the transverse parameter
-defining \(D\) on the strict branch has order one. If the total
-weighted cycle \(\sum n_i C_i\) is Cartier, write its pullback
-as \(\sum n_i C_i'+\beta D\). Intersecting with \(D\) gives
-\[
-                   \beta=\frac{\sum n_i}{r}\in\mathbf Z.
-\]
-The integer condition needs no smoothness of the marked direction.
-Intersection of the proper pushforward of the strict curve cycles
-with a Cartier divisor suffices, even if an individual \(C_i'\)
-is not Cartier.
+Use the [integral tangent cone Cartier criterion](ordinary_point_cartier_picard_test.md#integral-tangent-cones). If the total marked multiplicity is nine, the integral exceptional correction is \(9/r\), irrespective of whether the marked direction is singular.
 
 For a sextic singleton with \(\deg E=9\), a non-Du-Val point
 with such a tangent cone must have \(r=3\): \(r\mid9,\ r\le6\);
@@ -87,34 +68,7 @@ at a singular point of an integral cubic cone.**
 
 ### Reduced reducible tangent cone with smooth point blowup
 
-Suppose \(D=\sum_i D_i\) is reduced, with at least two components
-of degrees \(d_i\), and the point blowup is smooth along \(D\).
-Let \(r=\sum_i d_i\). Assume all the marked branches through
-the old point meet \(D\) at the same smooth direction on \(D_j\).
-Here there is a closed formula for every exceptional coefficient.
-The intersections of distinct \(D_i,D_k\) equal \(d_i d_k\)
-by plane Bézout: at their meeting the blown-up hypersurface
-equation has nonzero derivative in the exceptional parameter,
-so their intersections on it are computed in the two plane
-coordinates. From \(D\cdot D_i=-d_i\) the diagonal is
-\(D_i^2=-d_i(r+1-d_i)\). If \(M\) is the intersection matrix,
-\[
- -M=(r+1)\operatorname{diag}(d_i)-(d_id_k)_{ik},
- \qquad
- (-M)^{-1}=\frac{\operatorname{diag}(1/d_i)+\mathbf 1\mathbf 1^t}{r+1}.
-\]
-Multiplying the two matrices verifies the inverse directly.
-The strict weighted cycle meets only \(D_j\), with total \(m\).
-A Cartier total cycle must therefore have exceptional coefficients
-\[
-        \beta_i=\frac{m}{r+1}\quad(i\ne j),\qquad
-        \beta_j=\frac{m}{r+1}\left(1+\frac1{d_j}\right).
-\]
-In particular \(r+1\mid m\) and \(d_j\mid m/(r+1)\).
-This condition differs from \(r\mid m\) for integral tangent
-cone and is not a claim of sufficiency: restriction of the
-pullback line bundle to the whole reducible exceptional curve
-can still detect gluing.
+Use the [exceptional matrix and Cartier coefficient formula](marked_surface_modification_lemmas.md#reduced-reducible-tangent-cone-with-smooth-point-blowup): for a total marked weight \(m\) at a smooth direction of the component of degree \(d_j\), necessarily \(r+1\mid m\) and \(d_j\mid m/(r+1)\).
 
 For a sextic singleton \(m=9\), or an entire translated sextic
 cycle at a shared endpoint, the only such reduced reducible cone
