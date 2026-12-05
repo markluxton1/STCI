@@ -2,7 +2,6 @@
 
 See the [related proof context](normal_carrier_symbolic_torsion.md).
 
-**Status (2026-12-04): proposed deduction, not independently reviewed.**
 The [actual almost-Cartier power theorem](normal_carrier_symbolic_torsion.md#normality-is-unnecessary-the-actual-almost-cartier-power-theorem) already works on nonnormal
 carriers regular at the generic point of the support. Its top-power
 identity is not an open problem. The point here is to recover the actual
