@@ -129,6 +129,12 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0122](results/non_du_val_negative_index.md) | Non-Du-Val hypersurface points cost at least six negative directions | Enokizono signature and minimally elliptic formulas: pending | [scope](results/non_du_val_negative_index.md#scope) |
 | [STCI-R-0123](results/ordinary_point_cartier_picard_criterion.md) | Exceptional Picard criterion at ordinary surface points | numerical pullback and formal functions: pending | [scope](results/ordinary_point_cartier_picard_criterion.md#scope) |
 | [STCI-R-0124](results/singleton_sextic_residual_gcd_nine.md) | Residual quadric gcd of a singleton sextic pair has degree at least nine | moving A8 budget and ADE surviving row: pending | [scope](results/singleton_sextic_residual_gcd_nine.md#scope) |
+| [STCI-R-0125](results/partial_resolution_milnor_comparison.md) | Milnor negative-index comparison on partial resolutions | Steenbrink formula on the two resolutions: pending | [scope](results/partial_resolution_milnor_comparison.md#scope) |
+| [STCI-R-0126](results/reduced_tangent_cone_cartier_correction.md) | Cartier corrections on reduced integral and reducible tangent cones | exceptional intersections and formal Picard comparison: pending | [scope](results/reduced_tangent_cone_cartier_correction.md#scope) |
+| [STCI-R-0127](results/mixed_cartier_nodal_class.md) | Mixed Cartier classes at a marked A-type node | cyclic local class group and marked graph: pending | [scope](results/mixed_cartier_nodal_class.md#scope) |
+| [STCI-R-0128](results/double_plane_cartier_norm.md) | Double-plane norm parity and Cartier power compression | quadratic norm on discriminant branches: pending | [scope](results/double_plane_cartier_norm.md#scope) |
+| [STCI-R-0129](results/marked_different_socle_identity.md) | The marked adjunction different measures the local socle defect | adjunction residue and actual power–socle identity: pending | [scope](results/marked_different_socle_identity.md#scope) |
+| [STCI-R-0130](results/singleton_sextic_residual_gcd_ten.md) | Proposed degree-ten lower bound on the singleton sextic residual gcd | global fixed budget and joint local classification: pending | [scope](results/singleton_sextic_residual_gcd_ten.md#scope) |
 
 ## Arguments
 
@@ -337,6 +343,12 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0122: Enokizono signature and minimally elliptic formulas; joint premises []; proof `research/arguments/carriers/milnor_negative_index_budget.md#every-non-du-val-hypersurface-singularity-costs-at-least-six`; review pending at `#review`.
 - STCI-R-0123: numerical pullback and formal functions; joint premises []; proof `research/arguments/carriers/ordinary_point_cartier_picard_test.md#necessary-exceptional-line-bundle-equality`; review pending at `#review`.
 - STCI-R-0124: moving A8 budget and ADE surviving row; joint premises [STCI-R-0121, STCI-R-0122]; proof `research/arguments/carriers/milnor_negative_index_budget.md#the-sextic-singleton-the-degree-eight-gcd-is-impossible`; review pending at `#review`.
+- STCI-R-0125: Steenbrink formula on the two resolutions; joint premises []; proof `research/arguments/carriers/marked_surface_modification_lemmas.md#negative-index-comparison-on-a-partial-resolution`; review pending at `#review`.
+- STCI-R-0126: exceptional intersections and formal Picard comparison; joint premises [STCI-R-0123]; proof `research/arguments/carriers/marked_surface_modification_lemmas.md#reduced-reducible-tangent-cone-with-smooth-point-blowup`; review pending at `#review`.
+- STCI-R-0127: cyclic local class group and marked graph; joint premises []; proof `research/arguments/carriers/marked_surface_modification_lemmas.md#the-combined-cartier-class-at-a-marked-node`; review pending at `#review`.
+- STCI-R-0128: quadratic norm on discriminant branches; joint premises []; proof `research/arguments/carriers/double_plane_cartier_norm.md#a-local-double-plane-cartier-test`; review pending at `#review`.
+- STCI-R-0129: adjunction residue and actual power–socle identity; joint premises [STCI-R-0034]; proof `research/arguments/carriers/marked_different_and_socle.md#pointwise-identity-by-the-residue-definition-of-the-different`; review pending at `#review`.
+- STCI-R-0130: global fixed budget and joint local classification; joint premises [STCI-R-0124, STCI-R-0125, STCI-R-0126, STCI-R-0127, STCI-R-0128]; proof `research/arguments/carriers/sextic_degree_nine_gcd.md#global-reduction`; review pending at `#review`.
 
 ## Research relationships (grouped)
 
@@ -417,7 +429,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0031: no declared backlinks.
 - STCI-R-0032: premise of STCI-R-0033 (quadratic relation lifting and factor extraction); recorded reference from STCI-R-0033 (dependencies group [STCI-R-0032]).
 - STCI-R-0033: no declared backlinks.
-- STCI-R-0034: premise of STCI-R-0035 (index bound and primitive symbolic triple contradiction); recorded reference from STCI-R-0035 (dependencies group [STCI-R-0034, STCI-R-0001]).
+- STCI-R-0034: premise of STCI-R-0035 (index bound and primitive symbolic triple contradiction); premise of STCI-R-0129 (adjunction residue and actual power–socle identity); recorded reference from STCI-R-0035 (dependencies group [STCI-R-0034, STCI-R-0001]).
 - STCI-R-0035: no declared backlinks.
 - STCI-R-0036: no declared backlinks.
 - STCI-R-0037: premise of STCI-R-0116 (homogeneous bracket, saturation and constant-orbit localization); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
@@ -502,5 +514,11 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0116: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] → [STCI-F-0002] (owner STCI-F-0002).
 - STCI-R-0121: premise of STCI-R-0124 (moving A8 budget and ADE surviving row).
 - STCI-R-0122: premise of STCI-R-0124 (moving A8 budget and ADE surviving row).
-- STCI-R-0123: no declared backlinks.
-- STCI-R-0124: no declared backlinks.
+- STCI-R-0123: premise of STCI-R-0126 (exceptional intersections and formal Picard comparison).
+- STCI-R-0124: premise of STCI-R-0130 (global fixed budget and joint local classification).
+- STCI-R-0125: premise of STCI-R-0130 (global fixed budget and joint local classification).
+- STCI-R-0126: premise of STCI-R-0130 (global fixed budget and joint local classification).
+- STCI-R-0127: premise of STCI-R-0130 (global fixed budget and joint local classification).
+- STCI-R-0128: premise of STCI-R-0130 (global fixed budget and joint local classification).
+- STCI-R-0129: no declared backlinks.
+- STCI-R-0130: no declared backlinks.
