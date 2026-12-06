@@ -22,6 +22,8 @@ one sextic and all of its mates can be far stronger in its
 quantifiers than a proof about every \((6,6)\) pair, even
 though neither subsumes the other.
 
+The [exceptional and descent proof for the fixed cubic-carrier problem](../../arguments/carriers/cubic_carrier_exceptional_descent.md) is an alternative route for this embedding to the classical exclusion, including nonnormal carriers. It is not a new degree exclusion.
+
 ## 5.0b The classical primitive/STCI theorem already predicts the defect frontier
 
 Begin with [Ellia, Theorems 12, 15 and Corollary 16](../../literature/README.md#ellia). His primitive CI classification leaves precisely ten eligible unordered degree pairs for a smooth rational quartic:

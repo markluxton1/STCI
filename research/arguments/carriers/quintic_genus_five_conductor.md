@@ -253,3 +253,6 @@ degenerate discriminants, and the normalization class-group
 order still require geometry. Genus two through four are
 not covered by the defect-one argument. This does not assert
 a new general quintic exclusion.
+
+
+The [point-blowup denominator test](../../investigations/exceptional-endpoint-realization/marked_quintic_denominator.md) constrains the marked common zeros without determining all their Cartier indices or settling descent.

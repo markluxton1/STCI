@@ -147,6 +147,9 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0136](results/normalized_cartier_pencil_ramification.md) | Local Cartier indices constrain special-fiber pencil ramification | actual local power relation and valuation divisibility: accepted | [scope](results/normalized_cartier_pencil_ramification.md#scope) |
 | [STCI-R-0137](results/exceptional_tree_torsion_cartier.md) | Integral numerical pullback promotes torsion to Cartierness on rational exceptional trees | finite etale root torsor and formal functions: accepted | [scope](results/exceptional_tree_torsion_cartier.md#scope) |
 | [STCI-R-0138](results/common_tangent_numerical_contact.md) | Marked numerical contact and adjunction at an integral tangent cone | point blowup and numerical pullback: accepted | [scope](results/common_tangent_numerical_contact.md#scope) |
+| [STCI-R-0139](results/finite_exceptional_support_test.md) | A finite exceptional-thickening test for sole support | degree exhaustion and Artinian nilpotence: accepted | [scope](results/finite_exceptional_support_test.md#scope) |
+| [STCI-R-0140](results/isolated_shared_quadric_collision.md) | A sharp reduced translated CI with a collision of quadric labels | explicit sextic-octic family and invariant lower bound: accepted | [scope](results/isolated_shared_quadric_collision.md#scope) |
+| [STCI-R-0141](results/sextic_mixed_triple_quadric_ruling.md) | Marked ruling and singular point for the mixed sextic triple | normal coefficient and restriction to the ruling: accepted | [scope](results/sextic_mixed_triple_quadric_ruling.md#scope) |
 
 ## Arguments
 
@@ -186,6 +189,7 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-I-0005](investigations/stci-equation-search/index.md) | Bounded equation search through the elliptic double inverse | complete | [scope](investigations/stci-equation-search/index.md#scope) |
 | [STCI-I-0006](investigations/chow-quotient-arrangement-bridge/index.md) | Chow arrangements, embedded limits, and equation incidence | active | [scope](investigations/chow-quotient-arrangement-bridge/index.md#scope) |
 | [STCI-I-0007](investigations/trace-residue-projection-geometry/index.md) | Trace residues and simultaneous coordinate projections | complete | [scope](investigations/trace-residue-projection-geometry/index.md#scope) |
+| [STCI-I-0008](investigations/exceptional-endpoint-realization/index.md) | Exceptional comparisons of actual CIs and their endpoint limits | active | [scope](investigations/exceptional-endpoint-realization/index.md#scope) |
 
 ## Aliases
 
@@ -373,6 +377,9 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0136: actual local power relation and valuation divisibility; joint premises []; proof `research/arguments/carriers/sextic_normalization_ramification_indices.md#cartier-indices-on-a-nonnormal-fiber-constrain-the-reduced-pencil-ramification`; review accepted, reconstructed at `#review`.
 - STCI-R-0137: finite etale root torsor and formal functions; joint premises []; proof `research/arguments/carriers/exceptional_tree_torsion_cartier.md#numerical-to-actual-cartier-promotion`; review accepted, reconstructed at `#review`.
 - STCI-R-0138: point blowup and numerical pullback; joint premises [STCI-R-0126]; proof `research/arguments/torus/translated_arrangement_endpoint_geometry.md#mixed-correction-at-a-common-tangent`; review accepted, reconstructed at `#review`.
+- STCI-R-0139: degree exhaustion and Artinian nilpotence; joint premises []; proof `research/arguments/normal-geometry/exceptional_jet_and_flag_comparison.md#finite-exceptional-support-test`; review accepted, reconstructed at `#review`.
+- STCI-R-0140: explicit sextic-octic family and invariant lower bound; joint premises []; proof `research/arguments/torus/translated_quadric_collision_controls.md#3-two-exact-sexticoctic-controls`; review accepted, reconstructed at `#review`.
+- STCI-R-0141: normal coefficient and restriction to the ruling; joint premises [STCI-R-0094]; proof `research/arguments/carriers/sextic_exceptional_order_histories.md#3-a-repeated-ruling-and-a-forced-singular-point-in-the-surviving-mixed-case`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -381,6 +388,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - [STCI-F-0001] — motivates → [STCI-I-0001]; [explanation owned by STCI-I-0001](investigations/supported-generator-incidence/index.md#purpose).
 - [STCI-F-0001, STCI-F-0002] — motivates → [STCI-I-0002]; [explanation owned by STCI-I-0002](investigations/quotient-hilbert-comparison/index.md#purpose).
 - [STCI-F-0001, STCI-F-0002, STCI-F-0006] — motivates → [STCI-I-0006]; [explanation owned by STCI-I-0006](investigations/chow-quotient-arrangement-bridge/index.md#motivation).
+- [STCI-F-0003, STCI-F-0005, STCI-F-0010] — motivates → [STCI-I-0008]; [explanation owned by STCI-I-0008](investigations/exceptional-endpoint-realization/index.md#question).
 - [STCI-F-0005, STCI-F-0006] — motivates → [STCI-I-0005]; [explanation owned by STCI-I-0005](investigations/stci-equation-search/index.md#purpose).
 - [STCI-F-0010] — motivates → [STCI-I-0007]; [explanation owned by STCI-I-0007](investigations/trace-residue-projection-geometry/index.md#purpose).
 - [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] — uses → [STCI-F-0001]; [explanation owned by STCI-F-0001](frameworks/torus-supported-boundaries/index.md#available-results).
@@ -407,19 +415,20 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-A-0011: no declared backlinks.
 - STCI-F-0001: limits: [STCI-R-0043, STCI-R-0046] → [STCI-F-0001] (owner STCI-F-0001); motivates: [STCI-F-0001, STCI-F-0002, STCI-F-0006] → [STCI-I-0006] (owner STCI-I-0006); motivates: [STCI-F-0001, STCI-F-0002] → [STCI-I-0002] (owner STCI-I-0002); motivates: [STCI-F-0001] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001).
 - STCI-F-0002: limits: [STCI-R-0054] → [STCI-F-0002] (owner STCI-F-0002); motivates: [STCI-F-0001, STCI-F-0002, STCI-F-0006] → [STCI-I-0006] (owner STCI-I-0006); motivates: [STCI-F-0001, STCI-F-0002] → [STCI-I-0002] (owner STCI-I-0002); uses: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] → [STCI-F-0002] (owner STCI-F-0002).
-- STCI-F-0003: uses: [STCI-R-0077] → [STCI-F-0003] (owner STCI-F-0003).
+- STCI-F-0003: motivates: [STCI-F-0003, STCI-F-0005, STCI-F-0010] → [STCI-I-0008] (owner STCI-I-0008); uses: [STCI-R-0077] → [STCI-F-0003] (owner STCI-F-0003).
 - STCI-F-0004: no declared backlinks.
-- STCI-F-0005: motivates: [STCI-F-0005, STCI-F-0006] → [STCI-I-0005] (owner STCI-I-0005); uses: [STCI-R-0075, STCI-R-0076, STCI-R-0114] → [STCI-F-0005] (owner STCI-F-0005).
+- STCI-F-0005: motivates: [STCI-F-0003, STCI-F-0005, STCI-F-0010] → [STCI-I-0008] (owner STCI-I-0008); motivates: [STCI-F-0005, STCI-F-0006] → [STCI-I-0005] (owner STCI-I-0005); uses: [STCI-R-0075, STCI-R-0076, STCI-R-0114] → [STCI-F-0005] (owner STCI-F-0005).
 - STCI-F-0006: motivates: [STCI-F-0001, STCI-F-0002, STCI-F-0006] → [STCI-I-0006] (owner STCI-I-0006); motivates: [STCI-F-0005, STCI-F-0006] → [STCI-I-0005] (owner STCI-I-0005); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
 - STCI-F-0007: uses: [STCI-R-0075, STCI-R-0076, STCI-R-0077] → [STCI-F-0007] (owner STCI-F-0007).
 - STCI-F-0008: no declared backlinks.
 - STCI-F-0009: no declared backlinks.
-- STCI-F-0010: motivates: [STCI-F-0010] → [STCI-I-0007] (owner STCI-I-0007); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
+- STCI-F-0010: motivates: [STCI-F-0003, STCI-F-0005, STCI-F-0010] → [STCI-I-0008] (owner STCI-I-0008); motivates: [STCI-F-0010] → [STCI-I-0007] (owner STCI-I-0007); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
 - STCI-I-0001: motivates: [STCI-F-0001] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046] → [STCI-I-0001] (owner STCI-I-0001).
 - STCI-I-0002: motivates: [STCI-F-0001, STCI-F-0002] → [STCI-I-0002] (owner STCI-I-0002); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
 - STCI-I-0005: motivates: [STCI-F-0005, STCI-F-0006] → [STCI-I-0005] (owner STCI-I-0005); uses: [STCI-R-0076] → [STCI-I-0005] (owner STCI-I-0005).
 - STCI-I-0006: motivates: [STCI-F-0001, STCI-F-0002, STCI-F-0006] → [STCI-I-0006] (owner STCI-I-0006).
 - STCI-I-0007: motivates: [STCI-F-0010] → [STCI-I-0007] (owner STCI-I-0007).
+- STCI-I-0008: motivates: [STCI-F-0003, STCI-F-0005, STCI-F-0010] → [STCI-I-0008] (owner STCI-I-0008).
 - STCI-R-0001: premise of STCI-R-0002 (minimal-degree normalization and Cartier polarization); premise of STCI-R-0022 (carrier and low-degree factor corollary); premise of STCI-R-0035 (index bound and primitive symbolic triple contradiction); premise of STCI-R-0118 (residual genus and A7 Cartier parity); recorded reference from STCI-R-0002 (dependencies group [STCI-R-0001]); recorded reference from STCI-R-0013 (dependencies group [STCI-R-0001, STCI-R-0010]); recorded reference from STCI-R-0014 (dependencies group [STCI-R-0001, STCI-R-0008, STCI-R-0010, STCI-R-0011, STCI-R-0013]); recorded reference from STCI-R-0022 (dependencies group [STCI-R-0001, STCI-R-0020]); recorded reference from STCI-R-0035 (dependencies group [STCI-R-0034, STCI-R-0001]).
 - STCI-R-0002: recorded reference from STCI-R-0004 (dependencies group [STCI-R-0002, STCI-R-0003]); recorded reference from STCI-R-0017 (dependencies group [STCI-R-0002, STCI-R-0003]).
 - STCI-R-0003: premise of STCI-R-0004 (full conductor specialization and torsion cosets); premise of STCI-R-0075 (marked normalization and full inverse support at every projection center); recorded reference from STCI-R-0004 (dependencies group [STCI-R-0002, STCI-R-0003]); recorded reference from STCI-R-0017 (dependencies group [STCI-R-0002, STCI-R-0003]).
@@ -513,7 +522,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0091: premise of STCI-R-0124 (moving A8 budget and ADE surviving row); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
 - STCI-R-0092: premise of STCI-R-0010 (saturated duality and degree-zero resultant); premise of STCI-R-0016 (saturated layer generation defects and quotient resultant).
 - STCI-R-0093: premise of STCI-R-0010 (local Hilbert envelope and DVR flatness); premise of STCI-R-0016 (saturated layer generation defects and quotient resultant).
-- STCI-R-0094: premise of STCI-R-0077 (quadric restriction, connectedness and the normal bundle of the surviving section).
+- STCI-R-0094: premise of STCI-R-0077 (quadric restriction, connectedness and the normal bundle of the surviving section); premise of STCI-R-0141 (normal coefficient and restriction to the ruling).
 - STCI-R-0095: premise of STCI-R-0016 (saturated layer generation defects and quotient resultant).
 - STCI-R-0096: premise of STCI-R-0013 (actual generator filtration and movement-one arithmetic).
 - STCI-R-0097: premise of STCI-R-0022 (finite-source filtered contact and cubic determinant); premise of STCI-R-0022 (intrinsic contact-extension classification and quadric restriction); premise of STCI-R-0022 (rank-four local algebra and global exceptional-curve bound).
@@ -558,3 +567,6 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0136: no declared backlinks.
 - STCI-R-0137: no declared backlinks.
 - STCI-R-0138: no declared backlinks.
+- STCI-R-0139: no declared backlinks.
+- STCI-R-0140: no declared backlinks.
+- STCI-R-0141: no declared backlinks.

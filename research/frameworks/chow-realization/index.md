@@ -91,6 +91,8 @@ For scoped retrieval of this account, choose the relevant topic: [Longitudinal p
 
 ### Actual invariant limits and Hilbert boundaries
 
+The [two sextic–octic collision controls](../../arguments/torus/translated_quadric_collision_controls.md#3-two-exact-sexticoctic-controls) exhibit distinct reduced curves on a joined quadric and, separately, an actual CI-compatible double branch lying inside that quadric. The [matched collision comparisons](../../arguments/torus/translated_quadric_collision_controls.md#5-matched-branches-versus-matched-hilbert-polynomial) distinguish cycle, ribbon direction, and endpoint gluing. Neither control tests unrestricted singleton realization.
+
 The [invariant degree-type classification](../../arguments/torus/invariant_translated_cycle_degree_types.md) gives the exact degree pairs admitting an invariant CI ideal with entire translated cycle, with reduced realizations. The distinction between this existence classification and invariance of a full limit or pure hull is essential.
 
 The [research queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)

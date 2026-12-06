@@ -21,6 +21,8 @@ balanced normal bundle. Thus at least one equation has generic normal
 order one. The generic transverse algebra is consequently
 \(k(C_0)[v]/(v^9)\), because \(ab=36=4\cdot9\).
 
+For characteristic-zero exact orders \((1,2)\), the [exceptional order reduction](sextic_exceptional_order_histories.md) excludes the axis and degree-five defects from actual pairs in this order stratum. The degree-five example below remains a genuine triple-level possibility, not an actual mixed-order lift.
+
 ## The complete necessary divisor profile
 
 Apply the saturated filtration and actual perfect multiplication pairings
