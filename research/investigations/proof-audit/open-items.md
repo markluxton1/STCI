@@ -49,6 +49,8 @@ The consolidated integration records the accepted proof routes R-0117–R-0138, 
 
 Retain the [source frontier branch](https://github.com/markluxton1/STCI/tree/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier) until acceptance and final propagation are complete.
 
+The [exceptional endpoint comparison](../exceptional-endpoint-realization/index.md) records the new collision controls, the mixed-order sextic ruling and root restrictions, and the local denominator test on a nonnormal genus-five quintic. None of these settles singleton existence.
+
 ## Other scoped questions and mathematical resources
 
 These owner-defined questions retain their mathematical scope; they are not parallel active assignments.
