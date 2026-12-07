@@ -3,7 +3,7 @@
 **Scope.** A formal local control, followed by a conditional test for an
 actual homogeneous quintic–octic pair. This does not realize or exclude a
 projective pair. It supplements the [rank-two conductor algebra](quintic_genus_five_conductor.md)
-and the line–conic index screen in [draft #217](https://github.com/markluxton1/STCI/blob/2887036ca9f221fd9f6bf27ee370418596ab41c6/research/investigations/exceptional-endpoint-realization/marked_quintic_denominator.md).
+and the [line–conic index screen](../../investigations/exceptional-endpoint-realization/marked_quintic_denominator.md).
 
 ## A local descending equation with multiplicity ten
 

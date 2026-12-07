@@ -28,6 +28,8 @@ descent and sole support still require separate checks. The
 and [a further chart for partition 2,2](../../arguments/residuals/quasiprimitive_residual_cycles.md#an-additional-22-chart-for-continuation)
 retain their own higher-order lifting and conductor tests.
 
+The [mixed-order singleton analysis](../../arguments/carriers/sextic_exceptional_order_histories.md) applies without normality, but only to exact orders \((1,2)\) in type \((6,6)\). The residual ruling through the mixed agreement point forces a singularity on the order-one carrier; in the degree-three defect row it is doubled. This is not the same as imposing the general-pencil ADE hypothesis below.
+
 ## Higher contact in the ADE (6,6) triple orbits
 
 Use the [complete triple classification and actual sextic spaces](../../arguments/carriers/sextic_ade_reduction.md#three-remaining-primitive-triple-orbits),

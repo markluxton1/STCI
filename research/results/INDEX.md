@@ -97,3 +97,9 @@ mathematical rank.
 - [STCI-R-0090 — Inverting the spectral map for translated quartic intersections](quartic_spectral_inverse.md).
 
 - [STCI-R-0091 — A single spectral quadric detects a single quartic in sextic intersections](sextic_single_spectral_quadric.md).
+
+## Exceptional endpoint and collision comparisons
+
+- [STCI-R-0139 — Finite exceptional support](finite_exceptional_support_test.md).
+- [STCI-R-0140 — Sharp reduced quadric-label collision](isolated_shared_quadric_collision.md).
+- [STCI-R-0141 — Mixed sextic marked ruling and singular point](sextic_mixed_triple_quadric_ruling.md).
