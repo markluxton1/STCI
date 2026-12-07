@@ -47,10 +47,11 @@ Thus the top layer is \(O_{\mathbf P^1}(-14)\), as in the
 
 At the cuspidal endpoint of the quartic Frobenius family put
 \(R=k[[v^3,v^4]]\), \(S=k[[v]]\), and \(\epsilon=x-v\). The monic basis
-embeds \(A=R[x]/(x^N-v^N)\) into \(B=S[\epsilon]/\epsilon^N\).
+embeds \(A=R[x]/(x^N-v^N)\) into \(B=S[x]/(x^N-v^N)\).
 The extension adds length \(3N\) there, independently of characteristic
 for the same integral binomial, because \(S/R\) has length three.
-In the Frobenius fiber the top layer is \(A\cap S\epsilon^{N-1}\).
+In the Frobenius fiber \(B=S[\epsilon]/\epsilon^N\), and the top layer
+is \(A\cap S\epsilon^{N-1}\).
 The expansion
 \(\epsilon^{N-1}=\sum_{j=0}^{N-1}x^j v^{N-1-j}\) shows that its
 coefficient ideal is the conductor \((R:S)=v^6S\): the tested powers
