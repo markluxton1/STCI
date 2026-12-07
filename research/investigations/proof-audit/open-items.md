@@ -47,7 +47,7 @@ The consolidated integration records the accepted proof routes R-0117–R-0138, 
 - [Milnor budgets](../../arguments/carriers/milnor_negative_index_budget.md) and [degree-nine sextic review](../../arguments/carriers/sextic_degree_nine_gcd.md): the independently reconstructed local classifications establish the degree-ten lower bound on the residual gcd; higher degrees and singleton existence remain open.
 - [Normalization and adjunction](../../arguments/carriers/normalization_sectional_genus_adjunction.md) and [endpoint geometry](../../arguments/torus/translated_arrangement_endpoint_geometry.md): reusable lemmas and scoped applications. The review narrowed the genus-three double-plane model and retained the open Cartier-index and descent questions.
 
-Retain the [source frontier branch](https://github.com/markluxton1/STCI/tree/research/translated-cycle-frontier-review/research/investigations/translated-cycle-frontier) until acceptance and final propagation are complete.
+The [commit-pinned source packet](https://github.com/markluxton1/STCI/tree/5709f6a6e7d8ac1661ddff16b124b95905780d27/research/investigations/translated-cycle-frontier) preserves the original arguments and deferred alternatives.
 
 The [exceptional endpoint comparison](../exceptional-endpoint-realization/index.md) records the new collision controls, the mixed-order sextic ruling and root restrictions, and the local denominator test on a nonnormal genus-five quintic. None of these settles singleton existence.
 
