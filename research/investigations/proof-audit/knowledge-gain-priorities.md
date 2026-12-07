@@ -284,6 +284,8 @@ tests and descend an actual section. [Open carrier cases](../../frameworks/carri
 
 For normalized sectional genus five, the [rank-two conductor over its reduced line](../../arguments/carriers/quintic_genus_five_conductor.md#a-marked-zero-of-the-quadratic-symbol-is-necessary) forces a marked common zero of the quadratic normal symbol for a sole-support quintic–octic mate. In particular, squarefree discriminant cannot realize such a mate. The unresolved test in this lane is the local marked Cartier index at those common zeros; the unmarked and other-genus cases are not settled by this comparison.
 
+The [marked conductor comparison and denominator screen](../exceptional-endpoint-realization/index.md#what-still-needs-to-be-understood) excludes the all-ordinary marked-contact case in the stated genus-five quintic lane. The ramified or more complicated cases still require actual coefficient jets and descent.
+
 ### KG07. The genuine sextic frontier
 
 The three surviving primitive triple orbits under the general-pencil
@@ -299,6 +301,8 @@ this to \(\deg E\ge10\) via the fixed-point classification. The singleton
 question remains open, including special-fiber compatibility in the
 degree-ten row. The conditional \((6,16)\) incidence
 is separate from the equal-degree case. [ADE contact gate](../../arguments/carriers/sextic_ade_reduction.md) · [Intrinsic source and determinant](../../arguments/carriers/sextic_triple_intrinsic_contact.md) · [Actual sextic incidence](../supported-generator-incidence/index.md#reconciled-fixed-degree-decision-target)
+
+The [mixed-order exceptional analysis](../../arguments/carriers/sextic_exceptional_order_histories.md) is a different bounded lane from the general-pencil ADE primitive case. It forces a marked ruling and singularity in both remaining mixed defect degrees, and rules out the degree-three mixed case with a quadruple marked ruling. The [next comparison](../exceptional-endpoint-realization/index.md#what-still-needs-to-be-understood) starts with the same five-dimensional degree-three source in both the reduced exceptional and original quadric cuts. The other mixed cases and the genuinely two-order-one history remain.
 
 ### KG08. The entire quadratic-root obstruction locus
 

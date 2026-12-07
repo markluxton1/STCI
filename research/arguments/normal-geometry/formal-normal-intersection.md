@@ -223,7 +223,9 @@ R-0012 excludes a lift of precisely this special embedded scheme over Z_(2) or Z
 
 ## Successive ruled exceptional surfaces: a concrete open comparison
 
-After blowing up a chosen horizontal section or multisection Z_i in an exceptional ruled surface E_i=P(N_i), determine the actual normal bundle of Z_i in the transformed threefold and the splitting/extension class of the next ruled exceptional surface. Even when the first E_i is abstractly P1×P1, a chosen product identification need not be canonical, and later E_(i+1) is not automatically a product. A useful result would give exact hypotheses under which the transition is an elementary transformation of a ruled bundle, together with its effect on degree, marked attachment and common-center multiplicity. This is a concrete open geometry question in any characteristic where the chosen smooth centers and bundle maps exist, not an asserted recursion or an STCI obstruction.
+The [quadratic transition calculation](exceptional_quadratic_transition.md) identifies the next normal extension for a smooth section and shows why the first normal bundle and chosen line do not determine it. Actual homogeneous lifting, branching and boundary corrections remain separate.
+
+For a smooth section the next extension is explicit from the quadratic embedding transition. The remaining comparison concerns actual successive centers, including multisections and centers meeting the old boundary, and the realization of their quadratic transition by global equations. Even when the first E_i is abstractly P1×P1, a chosen product identification need not be canonical, and later E_(i+1) is not automatically a product. A useful result would give exact hypotheses under which the transition is an elementary transformation of a ruled bundle, together with its effect on degree, marked attachment and common-center multiplicity. This is a concrete open geometry question in any characteristic where the chosen smooth centers and bundle maps exist, not an asserted recursion or an STCI obstruction.
 
 ## Coprime first normal forms and the global resultant
 

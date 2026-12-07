@@ -421,6 +421,8 @@ equation residue and actual Hilbert extension remain compatible.
 
 ### Spectral-collision coverage and remaining source incidence
 
+The [sextic–octic controls](translated_quadric_collision_controls.md#3-two-exact-sexticoctic-controls) give clean quadric-label and tangential ribbon collisions in different actual source families. They add higher-degree realization controls, not a moment theorem or singleton existence.
+
 Spectral collision excess zero is balanced. The
 [paired endpoint bound](paired_residual_endpoint_bound.md)
 covers spectral collision excess at most three for \(b\ge8\).
