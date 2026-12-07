@@ -204,3 +204,7 @@ at both ends, and the generic DVR proof for the two plane images.
 As a separate calculation over \(\mathbf Q\), Singular elimination of
 \(z\) and \(w\) from each actual CI ideal gave \((H_h^3)\) and
 \((H_U^3)\), respectively, checked by mutual ideal reduction.
+
+## The paired fibers and the half-turn
+
+The [paired-projection rectangle](paired_projection_half_turn_rectangle.md) identifies the half-turn mismatch in a single generic fiber over the common ratio, and bounds the unused thickness using the actual cubic sections. It also separates preservation of the two plane cuts from preservation of the full paired image.

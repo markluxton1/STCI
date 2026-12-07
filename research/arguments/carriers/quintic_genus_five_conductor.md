@@ -256,3 +256,5 @@ a new general quintic exclusion.
 
 
 The [point-blowup denominator test](../../investigations/exceptional-endpoint-realization/marked_quintic_denominator.md) constrains the marked common zeros without determining all their Cartier indices or settling descent.
+
+The [ramified conductor control](quintic_ramified_contact_control.md) gives a local descending equation of multiplicity ten and a conditional tangent-cone and line-restriction test for the actual octic. It does not establish a new global exclusion.
