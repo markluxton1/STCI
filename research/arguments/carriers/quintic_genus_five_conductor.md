@@ -253,3 +253,5 @@ degenerate discriminants, and the normalization class-group
 order still require geometry. Genus two through four are
 not covered by the defect-one argument. This does not assert
 a new general quintic exclusion.
+
+The [ramified conductor control](quintic_ramified_contact_control.md) gives a local descending equation of multiplicity ten and a conditional tangent-cone and line-restriction test for the actual octic. It does not establish a new global exclusion.

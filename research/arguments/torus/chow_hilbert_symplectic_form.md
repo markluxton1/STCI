@@ -370,3 +370,7 @@ open-chart scope of the immersion. A second reviewer reconstructed the
 graded-chart argument for arbitrary central ideals and degrees. The
 projective twist is reused from its existing owner. This extension proves
 no new UM1 vanishing class and constructs no sole-supported CI.
+
+## Geometric proof of the fixed-symmetry obstruction
+
+The [paired-projection comparison](paired_projection_half_turn_rectangle.md#what-the-projection-geometry-sees) explains the same obstruction without choosing a residue frame: an even cone-slice family has zero first differential at the origin, so its homogeneous area vanishes. The full paired image records the mismatch that the two individual projected curves forget.
