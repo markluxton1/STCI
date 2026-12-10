@@ -527,8 +527,4 @@ algebra of dimension \(m+1\). In the supported quadruple the full
 comparison retains both torsion pieces, and the normal algebra
 still changes under transverse specialization.
 
-The [punctual relative-defect question under sole support](../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support)
-remains open. The general comparison between the
-[incoming normal Koszul filtration](../results/normal_koszul_comparison_defect.md)
-and the [extended Rees torsion filtration](normal-geometry/rees_equation_persistence.md#evidence-scope-and-the-remaining-geometric-bridge)
-also remains open.
+The [length-nine cubic pair](../results/minimal_punctual_equation_defect.md) attains the minimal nonzero punctual defect under sole support, in weight five and with arbitrary positive DVR length after ramification. The [normal Koszul and Rees comparison](../results/normal_koszul_rees_torsion_filtration.md) identifies the cumulative incoming images with the classes killed by powers of the deformation parameter and computes the duration for the residual-support family above.

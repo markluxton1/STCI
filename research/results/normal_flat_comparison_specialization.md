@@ -90,8 +90,8 @@ Without the generic-CI hypothesis, the comparison theorem alone gives
 no flatness or vanishing claim for \(Q\) or \(\Delta\). If \(G\) is
 flat, every torsion class of \(Q\) lies in \(\Delta\); the corollary
 rules it out when \(\Delta_\eta=0\). The
-[broader sole-support question](../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support)
-remains open away from this normal-flat locus.
+[small-length theorem](small_length_relative_equation_defect.md)
+gives relative vanishing through length eight for finite-free sole-support pairs in the split formal model with \(\Delta_\eta=0\), even when the ordinary normal layers have torsion. The [rank-nine cubic pair](minimal_punctual_equation_defect.md) realizes a nonzero relative defect with zero actual slice defect.
 No identification of the full filtered
 scheme from its cone or defect and no global quartic realization follows.
 

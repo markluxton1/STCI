@@ -236,8 +236,7 @@ closed fiber. The [transverse specialization argument](transverse_specialization
 gives the normal-flat comparison theorem. The
 [punctual comparison proofs](punctual_comparison_defects.md#statements-and-proofs)
 include examples with residual and sole support. The
-[punctual relative-defect question under sole support](../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support)
-remains open.
+[length-nine pair](../results/minimal_punctual_equation_defect.md) gives the reverse specialization behavior under sole support and attains the least possible transverse length.
 
 ## Exact finite checks
 

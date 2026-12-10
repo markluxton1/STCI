@@ -48,9 +48,4 @@ its generic point.
 
 ## Limitations
 
-This is a local characteristic-zero counterexample. Its defect after
-adjoining \(t\) has positive generic rank, so it leaves the generically
-defect-free punctual question open. It gives no homogeneous global pair
-for the fixed projective quartic.
-
-The example has nonzero generic defect and is not a punctual-only construction.
+After adjoining \(t\), this local characteristic-zero example has positive generic defect. The [two cubic cones](minimal_punctual_equation_defect.md) instead realize a purely punctual defect under sole support. Existence of a pair on the fixed projective quartic in characteristic zero remains open.

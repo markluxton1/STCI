@@ -498,7 +498,7 @@ Tor kernel profiles provide separate measurements for \(R/J\) and
 shows that a nonzero slice defect can coexist with zero relative
 defect. The
 [sole-support question](../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support)
-concerns the relative defect. The cone and equation defect retain specific filtered
+concerns the relative defect. With zero generic defect, the [small-length theorem](../results/small_length_relative_equation_defect.md) gives relative vanishing through length eight in the split formal finite-flat model, irrespective of the closed slice. The cone and equation defect retain specific filtered
 information about the actual embedding. Reconstruction of the full
 embedded scheme or a global homogeneous pair for \(C_0\) requires
 additional data.

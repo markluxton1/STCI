@@ -38,6 +38,8 @@ support and regular-sequence assertions hold over \(k[t]\) in the polynomial
 model. The actual generic algebra over \(K\) is \(K[y]/(y^5)\) with normal
 ideal \((y)\).
 
+Over an algebraically closed field of characteristic different from two and three, these equations occur in Manolache's multiplicity-five model. Exchange his \(x,y\) and put \(\alpha=-t,\ \beta=0\) in §4.3, p. 189. The calculations below apply over any field. [Manolache, Theorem 3.3 and §4.3](https://doi.org/10.1002/mana.19941670108)
+
 Put \(N=IT\), \(v=t^4x-t^3y^2\) and \(w=tv-t^2y^3\) in \(T\). The powers of
 \(N\) are given by
 \[
@@ -320,8 +322,6 @@ the generic line multiplicity and removes the component on \(z=0\).
 
 The result gives one supported family in which all relative comparison
 maps are invertible despite a nonzero defect on the actual closed fiber.
-The [bounded length-five question](../frameworks/formal-normal-geometry/open_normal_geometry.md#supported-length-five-degeneration)
-fixes the generic and closed transverse algebras within the
-[general sole-support question](../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support).
+The [small-length vanishing theorem](small_length_relative_equation_defect.md) proves relative vanishing for every finite-free generically curvilinear sole-support pair of length five, including every actual closed algebra in the [length-five question](../frameworks/formal-normal-geometry/open_normal_geometry.md#supported-length-five-degeneration).
 The example concerns a marked line. Its projective homogenization has
 the residual conic described above.
