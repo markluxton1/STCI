@@ -79,8 +79,10 @@ not a claim that every moving quotient
 comes from a constant embedded image.
 Both endpoint descent and generation
 by **two actual homogeneous equations**
-remain essential. The all-degree
-universal \(M_1=0\) theorem is not proved.
+remain essential. The normalized quartic–quintic pair has a quotient
+of this envelope with \(M_1=1\), disproving universal first-moment
+vanishing in characteristic zero.
+[Explicit equations and cycle](../../results/quartic_quintic_nonzero_first_moment.md)
 The [equation-source response theorem](../../arguments/torus/second_layer_source_compatibility.md)
 shows that all the specified linear/quadratic trace conditions, including
 the leading translated-cycle Jacobian class, admit arbitrary source residue
@@ -332,9 +334,7 @@ has generic length two on each of two translates and full opposite
 limits gaining embedded length two at opposite endpoints. Its
 [relative different](../../arguments/torus/chow_endpoint_different.md)
 recovers the reduced support count and the endpoint normalization
-colength from the actual finite pencil algebra. Extending the equation
-comparison to higher-degree repeated cycles requires the moving
-generators and their parameter relations.
+colength from the actual finite pencil algebra.
 
 The [exceptional quartic](../../arguments/torus/quartic_hilbert_chow_limits.md#hilbert-over-chow-and-the-characteristic-two-collision)
 is an exact control: a nontrivial \(\mathbf G_m\)-orbit of Hilbert
@@ -355,6 +355,16 @@ contrasts with the binomial \((1,1,1,1)\) split in characteristic
 zero. The [relative different](../../arguments/torus/chow_endpoint_different.md#classical-discriminant-and-index-interpretation)
 measures the reduced endpoint normalization lattice, not the
 complete Hilbert lift or its limit corrections.
+
+For the characteristic-zero \((4,5)\) cycle \(3[C_{1,1}]+2[C_{1,-1}]\),
+linking its reduced support gives a line-bundle quotient on \(C_{1,1}\).
+The return link recovers both generators and leaves one parameter
+\(\lambda\in\mathbf G_m\) over the full cycle. Prescribing only the
+binary spectrum also leaves the common scale of the two paired factors
+free. Within the translated CI locus the respective fibers are
+\(\mathbf G_m\) and \(\mathbf G_m^2\). For arbitrary repeated cycles,
+which moving quotients admit two global generators remains open.
+[Quartic–quintic ideal fiber and spectral projection](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
 
 
 ### From endpoint contacts to local divisor classes
@@ -390,12 +400,13 @@ It does not impose properness, exclude coordinate-boundary components,
 or compute transverse multiplicities. The smaller locus of proper pairs
 whose **entire** cycle consists of translates has the Chow-polytope
 criterion of [R-0074](../../results/chow_polytope_rigidity.md).
-[R-0079](../../results/quartic_chow_pencil_classification.md) gives its
-geometric pencils in \((4,4)\) **in characteristic zero**.
-The characteristic-two single-support example is a separate
-construction, not a positive-characteristic classification.
-Its incidence scheme structure and
-higher-degree repeated-cycle lifts require further work.
+In characteristic zero the geometric pencils are classified in
+\((4,4)\), and the proper \((4,5)\) CI space over its reduced translated
+Chow orbit is \(\mathbf G_m^2\times\mathbf G_m\). The
+characteristic-two quartic construction gives one single-support
+example. The translated CI incidence in arbitrary bidegree remains open.
+[Quartic pencils](../../results/quartic_chow_pencil_classification.md) ·
+[Quartic–quintic orbit](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
 
 For a fixed translate, the [common-quadric boundary](../../arguments/equations/common_quadric_chow_boundary.md)
 describes the full special scheme when ambient cofactors are coprime and

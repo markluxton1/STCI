@@ -305,6 +305,14 @@ equations on the image. See the [first-jet theorem](residue_cycle_and_scheme.md)
 [Hilbert projection](chow_hilbert_symplectic_form.md), [actual order](marked_cusp_trace_modules.md),
 and [Cartier test](quadric_residual_cartier_geometry.md).
 
+All these forgetful steps are explicit for an entire translated \((4,5)\)
+intersection. Fixing the spectrum \(3[q]+2[-q]\) leaves a common scale
+for its two Chow factors. Fixing those factors leaves one parameter for
+the ideal. Fixing the ideal fixes its quartic line and specifies its
+quintic up to scalar and addition of a linear multiple of the quartic.
+The two free parameters above \(q\) vary independently over the reduced
+realized Chow orbit. [Classification and product](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
+
 | Operation on the source | What the older work transfers | Where the transfer stops |
 |---|---|---|
 | **Restrict a mate to its carrier** (carrier normalization, spectral roots, global equations) | For an actual fixed carrier, a mate gives one polarized Cartier equation with its full inverse support. The [toric quartic](fixed_carrier_chow_arrangements.md#exact-realization-by-a-mate-on-x) forces the three gaps \(1,2,5\). The [intermediate carrier](quadric_residual_cartier_geometry.md#a-surface-that-retains-exactly-the-first-gap) retains precisely gap \(1\); unlike the original quartic's conductor, it tests exactly \(h_1=0\) for any spectrum. The [elliptic root comparison](../carriers/elliptic_contact_and_spectral_comparison.md) shows where a full Picard class, actual kernel saturation and ambient source lift are separate. | An actual mate on its own carrier does not uniformly transfer to a section cutting the weighted representative on \(X^\dagger\): R-0089 has a non-Cartier spectral representative. A factorization after normalization or torsion of an unrelated class does not furnish this section. |

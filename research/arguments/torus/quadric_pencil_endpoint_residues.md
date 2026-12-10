@@ -1,9 +1,9 @@
 # The same CI pair on the quadric pencil: endpoint residue response
 
-**Question.** Does restricting the same two defining surfaces to the
-canonical quadric pencil force the necessary implication
-actual entire translated CI \(\Rightarrow h_1=0\)? The calculation
-below tests global residue reciprocity with all six ambient Jacobian
+Restricting the same two defining surfaces to the canonical quadric
+pencil expresses balance as a section lifting condition at its endpoints.
+The actual quartic–quintic pair has nonzero first moment and fails that
+condition. The calculation tests global residue reciprocity with all six ambient Jacobian
 minors. It uses the actual pair and the precise quartic branching,
 including arbitrary generic multiplicities. It requires no reconstruction
 of the pair or characterization of the realizable cycles.

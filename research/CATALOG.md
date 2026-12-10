@@ -415,6 +415,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - [STCI-R-0076] — uses → [STCI-I-0005]; [explanation owned by STCI-I-0005](investigations/stci-equation-search/index.md#inputs).
 - [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] — uses → [STCI-F-0006]; [explanation owned by STCI-F-0006](frameworks/global-equation-realization/index.md#bridges).
 - [STCI-R-0077] — uses → [STCI-F-0003]; [explanation owned by STCI-F-0003](frameworks/formal-normal-geometry/index.md#exceptional-geometry-and-components-downstairs).
+- [STCI-R-0089, STCI-R-0147] — uses → [STCI-F-0005]; [explanation owned by STCI-F-0005](frameworks/carrier-normalization/index.md#normalization-and-full-inverse-support).
 - [STCI-R-0118, STCI-R-0147] — uses → [STCI-F-0010]; [explanation owned by STCI-F-0010](frameworks/chow-realization/index.md#current-question-and-coordinate-hierarchy).
 
 ## Object backlinks
@@ -432,7 +433,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-F-0002: limits: [STCI-R-0054] → [STCI-F-0002] (owner STCI-F-0002); motivates: [STCI-F-0001, STCI-F-0002, STCI-F-0006] → [STCI-I-0006] (owner STCI-I-0006); motivates: [STCI-F-0001, STCI-F-0002] → [STCI-I-0002] (owner STCI-I-0002); uses: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] → [STCI-F-0002] (owner STCI-F-0002).
 - STCI-F-0003: motivates: [STCI-F-0003, STCI-F-0005, STCI-F-0010] → [STCI-I-0008] (owner STCI-I-0008); uses: [STCI-R-0077] → [STCI-F-0003] (owner STCI-F-0003).
 - STCI-F-0004: no declared backlinks.
-- STCI-F-0005: motivates: [STCI-F-0003, STCI-F-0005, STCI-F-0010] → [STCI-I-0008] (owner STCI-I-0008); motivates: [STCI-F-0005, STCI-F-0006] → [STCI-I-0005] (owner STCI-I-0005); uses: [STCI-R-0075, STCI-R-0076, STCI-R-0114] → [STCI-F-0005] (owner STCI-F-0005).
+- STCI-F-0005: motivates: [STCI-F-0003, STCI-F-0005, STCI-F-0010] → [STCI-I-0008] (owner STCI-I-0008); motivates: [STCI-F-0005, STCI-F-0006] → [STCI-I-0005] (owner STCI-I-0005); uses: [STCI-R-0075, STCI-R-0076, STCI-R-0114] → [STCI-F-0005] (owner STCI-F-0005); uses: [STCI-R-0089, STCI-R-0147] → [STCI-F-0005] (owner STCI-F-0005).
 - STCI-F-0006: motivates: [STCI-F-0001, STCI-F-0002, STCI-F-0006] → [STCI-I-0006] (owner STCI-I-0006); motivates: [STCI-F-0005, STCI-F-0006] → [STCI-I-0005] (owner STCI-I-0005); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
 - STCI-F-0007: uses: [STCI-R-0075, STCI-R-0076, STCI-R-0077] → [STCI-F-0007] (owner STCI-F-0007).
 - STCI-F-0008: no declared backlinks.
@@ -532,7 +533,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0086: uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
 - STCI-R-0087: premise of STCI-R-0090 (the actual cycle image with at least three distinct marks); premise of STCI-R-0118 (residual genus and A7 Cartier parity); premise of STCI-R-0119 (extreme eigenforms and marked D7 line); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
 - STCI-R-0088: uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
-- STCI-R-0089: premise of STCI-R-0118 (residual genus and A7 Cartier parity); premise of STCI-R-0147 (link the reduced pair and recover the two generators); premise of STCI-R-0147 (scheme fiber by the full Chow differential); premise of STCI-R-0147 (transport over the reduced translated Chow orbit); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
+- STCI-R-0089: premise of STCI-R-0118 (residual genus and A7 Cartier parity); premise of STCI-R-0147 (link the reduced pair and recover the two generators); premise of STCI-R-0147 (scheme fiber by the full Chow differential); premise of STCI-R-0147 (transport over the reduced translated Chow orbit); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010); uses: [STCI-R-0089, STCI-R-0147] → [STCI-F-0005] (owner STCI-F-0005).
 - STCI-R-0090: uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
 - STCI-R-0091: premise of STCI-R-0124 (moving A8 budget and ADE surviving row); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
 - STCI-R-0092: premise of STCI-R-0010 (saturated duality and degree-zero resultant); premise of STCI-R-0016 (saturated layer generation defects and quotient resultant).
@@ -590,4 +591,4 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0144: premise of STCI-R-0146 (two cubics, a truncated parameter and the weight-five differential).
 - STCI-R-0145: no declared backlinks.
 - STCI-R-0146: no declared backlinks.
-- STCI-R-0147: uses: [STCI-R-0118, STCI-R-0147] → [STCI-F-0010] (owner STCI-F-0010).
+- STCI-R-0147: uses: [STCI-R-0089, STCI-R-0147] → [STCI-F-0005] (owner STCI-F-0005); uses: [STCI-R-0118, STCI-R-0147] → [STCI-F-0010] (owner STCI-F-0010).

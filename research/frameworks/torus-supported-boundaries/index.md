@@ -58,8 +58,10 @@ the [classification](../../results/quartic_chow_pencil_classification.md)
 finds non-invariant lifts outside the invariant Chow closure. These are
 one orbit over each \(2[C_{u,v}]+2[C_{u,-v}]\), and all still satisfy the
 moment. A [one-carrier trace argument](../../arguments/torus/chow_trace_cone_jets.md)
-reaches further presentation classes in arbitrary degrees. The general
-higher-degree realization locus remains open.
+reaches further presentation classes in arbitrary degrees. In type \((4,5)\)
+the entire characteristic-zero translated cycle image is the diagonal orbit
+of \(3[C_{1,1}]+2[C_{1,-1}]\). At the displayed marks its first moment is one.
+[Cycle classification](../../results/quartic_quintic_cycle_image.md)
 
 The [sign-symmetry theorem](../../results/chow_acm_parity_vanishing.md)
 now covers every actual sign-invariant ACM arrangement in characteristic
@@ -130,9 +132,10 @@ is conditional; neither this nor the K3 mechanism is a
 general-degree STCI obstruction.
 
 The [fixed-carrier arrangement and simultaneous conductor comparisons](supported_deformation_questions.md)
-add actual incidence geometry and an exact endpoint correction. The quartic
-carrier permits partial collisions but requires at least three distinct
-translates in characteristic zero; the smooth quadric permits no such section.
+add actual incidence geometry and an exact endpoint correction. The toric
+quartic \(x_2^4=x_0x_3^3\) permits partial collisions and requires at least
+three distinct translates in characteristic zero. The smooth quadric
+permits no such section.
 For full toric limits, the quadratic conductor changes by the difference of
 the base and selected graph's embedded endpoint lengths. Moving-carrier
 thickenings and control of that difference by global equations remain open.
@@ -264,8 +267,12 @@ quartic component outside the invariant-CI Chow closure. It does
 not assert that these two equations generate the CI ideal.
 The first moment is half a perfect skew residue of first projection-
 line jets. [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
-satisfies this exact incidence with pairing \(2\). Its moment survives
-the intrinsic limits, so their invariant pure hulls must be non-ACM.
+satisfies this exact incidence with pairing \(2\). On the entire
+characteristic-zero \((4,5)\) translated locus the marks are \(q,-q\)
+with weights \(3,2\), hence \(M_1=q\ne0\). The intrinsic limits
+preserve this value, so both invariant pure hulls are non-ACM.
+[Cycle image](../../results/quartic_quintic_cycle_image.md) ·
+[Sign and section defect](../../results/chow_acm_parity_vanishing.md#statement)
 Full toric limits can also lose generators. The memberships remain a
 support-recognition test on the original pair.
 
@@ -318,6 +325,17 @@ residuals after properness. In degree \((4,4)\) the explicit
 line-and-quartic model and the exceptional orbit exhaust the actual
 pencils. The latter has two [saturated five-generator limits](../../arguments/torus/quartic_hilbert_chow_limits.md#chow-closure-and-full-opposite-limits),
 each with an embedded length-two point, whereas its cycle is fixed.
+For the characteristic-zero \((4,5)\) cycle with weights \((3,2)\),
+the intrinsic torus orbit is the entire smooth fixed-cycle fiber on
+the proper-CI locus. Its reduced closure in the Hilbert scheme is
+\(\mathbf P^1\). Every ideal in that orbit has the same two intrinsic
+limits. Both preserve the weighted cycle and lose their proper
+\((4,5)\) presentation. Describing the full Hilbert–Chow fiber at
+this polynomial also requires the non-CI lifts, including their
+possible finite point corrections.
+[Orbit and Hilbert limits](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber) ·
+[Pure curves and finite quotients](../../arguments/torus/full_chow_scheme_fibers.md#hilbert-fibers-and-the-reduced-cycle-case)
+
 For an original proper Chow-matched pair in any degree, the
 [relative different](../../arguments/torus/chow_endpoint_different.md)
 detects single support from one finite jet. A global bound on that jet

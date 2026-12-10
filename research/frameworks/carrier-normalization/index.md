@@ -10,6 +10,10 @@ relations:
     from: [STCI-R-0075, STCI-R-0076, STCI-R-0114]
     to: [STCI-F-0005]
     at: "#projection-polarization-and-low-degree-scopes"
+  - kind: uses
+    from: [STCI-R-0089, STCI-R-0147]
+    to: [STCI-F-0005]
+    at: "#normalization-and-full-inverse-support"
 aliases:
   STCI-Q-0001: "#projection-and-conductor-descent-for-the-three-cartier-singleton-models"
 ---
@@ -82,17 +86,36 @@ degree-\(b\) mate to that residual gives \(4b=10s\), with \(s\) the
 lighter multiplicity.
 [All mate degrees on the quartic](../../results/quartic_quintic_nonzero_first_moment.md#all-mate-degrees-on-this-quartic)
 
-On the quintic of the same pair, a smooth cubic in the endpoint plane
-pencil also forces the ratio \(3:2\) in every degree. Its Picard group
-detects the difference between the two support divisors. In characteristic
-different from two, the pencil \(G_\kappa\) joining the quintic to its sign reversal
-admits an entire translated mate exactly at \(\kappa=\pm1\). On every
-quintic generator \(G+LF\) of the original ideal in characteristic
-different from two, contact at the shared endpoints excludes a
-singleton mate and hence a second weight direction.
+On the displayed quintic \(G\), the Picard group of a smooth cubic in
+the endpoint plane pencil forces the weight ratio \(3:2\) in characteristic
+zero. On every quintic generator \(G+LF\) of that ideal in characteristic
+different from two, contact at the shared endpoints excludes a singleton
+mate. Section division then gives all entire translated mates as powers of
+\(F\) up to scalar and a multiple of the quintic.
 [Plane cubic proof](../../arguments/torus/quintic_mate_plane_cubic.md)
-· [Both quintic families](../../arguments/torus/quintic_mate_family.md)
-· [Endpoint contact proof](../../arguments/torus/quintic_endpoint_contact.md)
+· [Endpoint contact and section division](../../arguments/torus/quintic_mate_family.md#varying-the-quintic-generator-of-the-same-complete-intersection)
+
+In characteristic zero every proper \((4,5)\) CI with entire translated
+cycle is a simultaneous diagonal translate of this ideal. Thus every
+realizing quartic has precisely the degree-\(5j\) restrictions \(cG^j\),
+and every quintic generator has precisely the degree-\(4j\) restrictions
+\(cF^j\), in the transported coordinates, with \(j\ge1,\ c\ne0\).
+For the fixed opposite pair \(C_\pm=[s^4:s^3t:st^3:\pm t^4]\), the quintics through both curves
+admitting a quartic mate with entire translated cycle are exactly
+\(cG_\lambda^\varepsilon+LF_\lambda^\varepsilon\), where \(\lambda,c\ne0\),
+\(L\) is linear, and \(\varepsilon=\pm1\) acts by \(w\mapsto\varepsilon w\)
+to choose the heavier curve.
+Indeed every transported quintic generator contains just its two marked
+curves among the translates. [Classification of both generators](../../results/quartic_quintic_ideal_fiber.md#statement)
+· [The translates on each generator](../../arguments/torus/quintic_mate_family.md#two-opposite-realizations-in-one-pencil)
+
+In the pencil \(G_\kappa\) through the opposite pair, exactly
+\(\kappa=\pm1\) admit entire translated mates in characteristic different
+from two. In the mixed family \(G_\kappa+LF\) in characteristic zero,
+the quartic-mate locus is \(\kappa=1\) with arbitrary \(L\), together with
+\((\kappa,L)=(-1,0)\). On the remaining special members with \(L\ne0\)
+the first possible mate degree is eight and existence is open.
+[Mixed quintic family](../../arguments/torus/quintic_mate_family.md#quartic-mates-in-the-mixed-family)
 
 ## Projection, polarization, and low-degree scopes
 
@@ -105,18 +128,13 @@ admissibility, inverse-support control, and conductor descent are separate
 stages. The [Cartier singleton models](#projection-and-conductor-descent-for-the-three-cartier-singleton-models)
 are a restricted necessary classification, not existence results.
 
-**Read the [full carrier-degree × mate-degree coverage
-map](degree_exclusions.md) before using isolated low-degree results.**
-The complete characteristic-zero theorem excludes every
-**integral quartic carrier with every mate degree**;
-it does **not** settle higher carrier degrees. The
-degree-five and degree-six programs contain
-**several entire all-mate exclusion families**,
-not just the pairs \((5,8)\) and \((6,6)\).
-These results overlap; a special-projection certificate
-already covered by a full normalization theorem
-is valuable proof geometry, but not additional
-disjoint carrier coverage.
+For **sole support on \(C_0\)** in characteristic zero, the integral
+quartic-carrier exclusion holds in every mate degree. In degrees five
+and six there are exclusions in every mate degree on specified families
+and separate results for particular bidegrees, including \((5,8)\) and
+\((6,6)\). A special-projection certificate can give a second proof for
+carriers already covered by a normalization theorem. The general
+quintic and sextic cases remain open. [Carrier-degree and mate-degree coverage](degree_exclusions.md)
 
 **All-degree normal replacement (independently reconstructed on November 23, 2026 at the scope recorded in the linked proof owner).**
 Over an algebraically closed field of characteristic zero, for any actual sole-supported pair of degrees \(a\le b\), the [normal-replacement theorem](../../arguments/carriers/normal_carrier_divisor_geometry.md#47-unequal-degree-pairs-can-acquire-an-actual-normal-carrier) gives a general normal integral \(K_b\in kG_b+F_aH^0(\mathcal O(b-a))\) defining the same CI with \(F_a\) exactly when the generic transverse embedding dimension is at most one. Equal degrees are included without a degree restriction. All hypothetical \((5,b)\) pairs satisfy the condition, even with a nonnormal quintic. The moving-root analysis gives \(R=m=ab/4\) and minimal mate degree \(a\) whenever the moving first-symbol divisor is nonempty; this is automatic for \(a<b\) with a nonzero smaller symbol, or for an equal-degree pencil with linearly independent symbols. Thus all general \((5,4n)\) replacements have \(R=5n\). These often automatic indices cannot be used alone to exclude the pair. In equal degrees a rank-one symbol pencil has a unique entirely order-at-least-two member and still has normal general members. Both originally thick is the precise case outside the replacement theorem for the fixed CI.

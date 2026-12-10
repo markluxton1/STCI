@@ -25,12 +25,21 @@ whose **entire fundamental cycle** is a positive integral sum of these
 translates, with degree exhausted. It allows multiple and nonreduced
 translated components but no other curve components. Use the homogeneous Chow form as the cycle coordinates. The parametrization above identifies the component family; retain the induced torus action on Chow forms, not a parallel transverse-coordinate model.
 
-For the [exact spectral inverse with a quartic generator](../../results/quartic_spectral_inverse.md)
-and the [two possible quartic–quintic orbits](../../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum),
-see their proofs. The same two marked curves support exactly the \(3:2\)
-ray on every quintic generator of the displayed ideal. In the separate
-\(G_\kappa\) pencil, two members have opposite rays and all others have
-no entire translated mate. [Moving quintic comparison](../../arguments/torus/quintic_mate_family.md)
+In type \((4,5)\) exactly one diagonal orbit of translated cycles occurs.
+Its paired factors have opposite spectral marks and multiplicities
+\((3,2)\). The intrinsic torus moves the CI ideal through a smooth
+\(\mathbf G_m\) over each fixed full cycle. For \((4,b)\),
+\(b\ge6\), the spectral inverse with at least three distinct marks has
+its own carrier classification.
+[Quartic–quintic cycle image](../../results/quartic_quintic_cycle_image.md) ·
+[Fixed-cycle ideal fiber](../../results/quartic_quintic_ideal_fiber.md) ·
+[Quartic spectral inverse](../../results/quartic_spectral_inverse.md)
+
+On every quintic generator of the displayed normalized ideal, the same
+two marked curves support exactly the \(3:2\) ray. In the separate
+\(G_\kappa\) pencil, the two members \(\kappa=\pm1\) realize opposite
+weight assignments on those curves and all others have no entire
+translated mate. [Moving quintic comparison](../../arguments/torus/quintic_mate_family.md)
 
 ## Question
 
@@ -256,11 +265,12 @@ The following are retained complementary tests, to pursue only when they inform 
   extend while retaining the same two generators. Use the
   [\((4,4)\) classification](../../results/quartic_chow_pencil_classification.md)
   as a control for both invariant and non-invariant pencils.
-- Compare the realization strata containing the nonzero-moment source
-  with the sign-invariant vanishing locus. The
-  [first-moment corpus review](../../arguments/torus/universal_first_moment_corpus_review.md)
-  gives the source comparisons and their limits. The open singleton
-  problem remains separate.
+- In characteristic zero every \((4,5)\) CI with entire translated cycle
+  has nonzero moment, so its ideal breaks sign symmetry. Comparisons
+  with vanishing on actual sources in other bidegrees require their own
+  cycle images. The single-support question remains open.
+  [Quartic–quintic classification](../../results/quartic_quintic_ideal_fiber.md) ·
+  [First-moment corpus review](../../arguments/torus/universal_first_moment_corpus_review.md)
 
 ## Arrangement-first compactification
 

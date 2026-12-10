@@ -48,7 +48,11 @@ Fixing a general \(B\ne0,\infty\) instead gives the symmetric substitution \([Q_
 \]
 This is exactly the already-proved pair of ruling Chow restrictions, read with the homogenizing factors of the product model. The normalization is separately by the nonzero value at infinity. Neither resultant degree is the length of the moving zero-dimensional scheme alone, because the degenerate quadric contributes a common boundary fiber.
 
-The first subleading coefficients are \(-M_1\) and \(-3M_1\) respectively. Degree exhaustion fixes the large root multiplicities at zero, and fixes the degrees of the remaining factors, but imposes no vanishing of the subleading coefficient by itself. In particular both monic factorizations are algebraically consistent for arbitrary monic \(H\) of degree \(m\) with nonzero constant term. The genuine remaining question is whether being the two resultant presentations of the **same global pair** implies the vanishing of that coefficient, in addition to the already automatic relation \(R_A^3=q^{16m}R_B\). This recovers the existing Chow/first-jet gate in a simple product/Bezout picture; no new independent moment condition follows. Provisional synthesis.
+The first subleading coefficients are \(-M_1\) and \(-3M_1\),
+respectively. For the [actual quartic–quintic pair](../../results/quartic_quintic_nonzero_first_moment.md),
+the common factor \(H(q)=(q-1)^3(q+1)^2\) gives coefficients
+\(-1,-3\). The two resultants of these same homogeneous equations
+satisfy \(R_A^3=q^{16m}R_B\) with both coefficients nonzero.
 
 
 ### Complete corner sections and the explicit logarithmic lift
@@ -138,7 +142,16 @@ This is also immediate from the two spectral sums. Differentiating at zero gives
 
 An exact control within the same substitution geometry is \(F=x^2-zy,\ G=y^2-wx\), the previously established twisted-cubic-plus-line example in [the Hilbert symplectic account](chow_hilbert_symplectic_form.md). Its graph has both corner sections with generic length \(4\) and its local plane family is \((x^2-y,y^2-\lambda x^2y)\), equivalent to \((x^2-y,(1-\lambda)x^4)\). For every \(\lambda\ne1\) the length is four, all at the origin. Here \(P=xy/2\) and the plane Jacobian modulo the ideal is \(4(1-\lambda)xy\). Hence \(\mathcal R_\lambda(P)=1/(2(1-\lambda))\), nonzero at zero. The example contains a twisted cubic and the coordinate line \(x=y=0\) (a moving component over \(q=0\) in the compact graph), not an entire translated-quartic cycle. It disproves using just the fixed local length and the special \(w=\lambda xy\) deformation, even for actual global homogeneous pairs. The distinct quartic hypothesis and the absence of any such degenerate-fiber moving component remain relevant; the control is not a counterexample to UM1.
 
-This is a direct local plane implementation of the corner differential, with all higher spectral moments available. It isolates an additional comparison needed for a proof: why the residue of the original minor \(J\), not the moving plane Jacobian, would be stationary at \(\lambda=0\) under the complete translated-quartic cycle hypothesis. No such stationarity theorem has been shown. In particular the Euler--Jacobi vanishing theorem cannot simply be applied to \(P\) at \(\lambda=0\), because its degree is the critical \(a+b-2\), not strictly below it. Provisional pending independent review.
+On the actual quartic–quintic pair the ordered endpoint formulas give
+\(\mathcal R_0(P)=1\) and \(\left.\frac{d}{d\lambda}\mathcal R_\lambda(J)\right|_0=4\).
+The varying term \(-4\lambda P\) keeps the residue of the moving
+Jacobian equal to twenty. For any entire translated pair in this
+scope, stationarity of the ambient minor at zero is equivalent to
+balance. At \(\lambda=0\) the degree of \(P\) equals the critical
+\(a+b-2\), outside the strict degree range for Euler–Jacobi vanishing.
+The endpoint-response proof obtains these identities directly
+from the actual equations. The corner construction above retains its
+provisional status. [Exact endpoint responses and derivative](quadric_pencil_endpoint_residues.md#why-constant-intersection-length-does-not-give-stationarity)
 
 
 ### Opposite degeneration and a reduced numerical control
@@ -157,7 +170,14 @@ At \(q=0\), the degenerate quadric is the union of \(x=0,y=0\), and
  P/(xy)=\tfrac12(dy/y-dx/x),\qquad
  S(0)=\tfrac12(3m-m)=m .
 \]
-All formulas involving Kähler differentials here mean their fundamental-class images. The two component plane intersection lengths are \(m,3m\), summing to \(ab\), and both contributions to the differential residue are the indicated signed halves. At infinity \(S=-M_1/q+O(q^{-2})\). Thus degree exhaustion plus the known weighted identities give the value at zero and a zero at infinity. The wanted stationarity is exactly a zero of order **at least two** at infinity; the value at zero supplies no independent cancellation. In fact \(S'(0)=\sum n_i/q_i\), the reciprocal first moment, already known not to vanish universally. The opposite residue formula is valid away from the spectral parameters and uses the same classical residue duality as the preceding section, not a new residue theorem.
+All formulas involving Kähler differentials use their fundamental-class
+images. The two plane intersection lengths \(m,3m\) sum to \(ab\) and
+give the indicated signed halves. At infinity
+\(S=-M_1/q+O(q^{-2})\), so a zero of order at least two is equivalent
+to balance. At the opposite end \(S'(0)=\sum_i n_i/q_i\) is the
+reciprocal first moment. For the quartic–quintic pair this gives
+\(S(q)=3/(1-q)+2/(1+q)\), with \(S(0)=5\), \(S'(0)=1\), and a
+simple zero at infinity.
 
 There is a useful entirely reduced control for the proposed implication from local geometry and numerical degree exhaustion. Take four distinct translates on \(Q_1\), with \(u_i=v_i\ne0\) pairwise distinct, and let \(D\) be their reduced union, a Cartier divisor of type \((4,12)\) on the smooth quadric (ordering the rulings so each quartic has type \((1,3)\)). It has the prescribed entire cycle \(m=4\), no components on either degenerate quadric, and is a projective lci. Its degree is sixteen and its arithmetic genus is \((4-1)(12-1)=33\), exactly those of a \((4,4)\) CI. The genus formula is classical Cartier adjunction on \(Q\) (Stacks [48.14.1](https://stacks.math.columbia.edu/tag/0B4B)). In particular this matches the full Hilbert polynomial, not just the degree. Its local equations near \(p_0\) are
 \[
@@ -172,7 +192,14 @@ The failure of global presentation is completely visible: any quartic vanishing 
 \]
 and the latter is nontrivial since
 \(0\to O_Q(-6,-6)\to O_Q(-2,6)\to O_D(-2,6)\to0\)
-gives \(H^0(O_D(-2,6))=0\) by the cohomology of the product. Similarly \(h^1(I_D(4))=h^1(O_Q(0,-8))=7\), via the ideal sequence of \(Q\). These are standard quadric-divisor computations (Hartshorne, *Algebraic Geometry*, III Ex. 5.6 for ACM curves on quadrics; the genus and canonical comparison follow directly from adjunction). This is not a candidate counterexample to UM1, nor a new low-degree exclusion. It demonstrates even in the reduced case that local lci, matching endpoint deformation lengths and corner cycles, absence of degenerate moving components and even the entire CI Hilbert polynomial cannot force the double zero. A successful use of the global two-equation hypothesis must retain genuine global equation/section compatibility (not only numerical adjunction or local residue conservation). The example is a control, not a proposal to classify quadric carriers. No new universal vanishing established; provisional pending review.
+gives \(H^0(O_D(-2,6))=0\) by the cohomology of the product. Similarly
+\(h^1(I_D(4))=h^1(O_Q(0,-8))=7\), via the ideal sequence of \(Q\).
+These are standard quadric-divisor computations (Hartshorne,
+*Algebraic Geometry*, III Ex. 5.6). This reduced curve meets the local
+complete-intersection, corner-length and Hilbert-polynomial conditions.
+Its quartic equation space nevertheless has the quadric as a common
+factor. The global section maps below detect this failure of ambient
+generation.
 
 
 ### Global section gluing: from the Hilbert polynomial to the actual graded maps
@@ -295,5 +322,6 @@ Thus regularity at either endpoint, the Hessian vanishing, and
 the first normal jet residue on the disjoint line are equivalent
 to spectral balance, not proofs of it. The exact first-jet
 Macaulay pairing is in [spectral--Jacobian bridge](spectral_jacobian_first_jet_bridge.md).
-A single local smooth branch \(y=ux^3,w=vx^4\) has all the local
-spectral identities yet a pole \(2q\,dx/x\); the missing input is global.
+A smooth local branch \(y=ux^3,w=vx^4\) satisfies the spectral
+identities with a pole \(2q\,dx/x\). In the actual \((4,5)\) pair the
+uncentered differential retains its opposite endpoint residues \(2,-2\).

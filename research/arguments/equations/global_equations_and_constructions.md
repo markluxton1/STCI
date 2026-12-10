@@ -465,7 +465,7 @@ The verifier expands the resultant of
 \]
 
 and its \(B\)-analogue and proves exact equality with this formula after
-substituting the six minors.  The exact verifier is [verify_chow_form.py](https://github.com/markluxton1/STCI/blob/5484e6f7760cee5f5512c01529856910007151e7/research/computations/verify_chow_form.py).  Thus a \((4,5)\) pair must satisfy
+substituting the six minors. The exact verifier is [verify_chow_form.py](https://github.com/markluxton1/STCI/blob/5484e6f7760cee5f5512c01529856910007151e7/research/computations/verify_chow_form.py). A proper \((4,5)\) pair with sole support \(C_0\) must satisfy
 
 \[
  R_{F,G}=\lambda\operatorname{Ch}_{C_0}^{5}.

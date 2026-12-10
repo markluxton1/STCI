@@ -222,11 +222,18 @@ The latter has the explicit rational cycle fibers (SF1) and the
 coinvariant infinitesimal structure (SF2). Repeated spectral roots alone
 do not identify repeated full factors or nonreduced curve schemes.
 
-Fixing \(\mathcal H\) fixes \(h_1=[A^{m-1}B]\mathcal H\), so
-changing a scheme within its full-Chow fiber preserves that coefficient.
-The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) gives an actual point over a
-spectrum with \(h_1\ne0\). This classification concerns the ambient
-fibers, which include both balanced and unbalanced spectra.
+For the quartic–quintic spectrum \(3[q]+2[-q]\), \(q=u/v\ne0\), the
+ambient cycle fiber (SF1)–(SF3) has reduction
+\(\mathbf A^3\times\mathbf G_m^2\) and generic multiplicity \(3!2!=12\)
+where all five full factors are distinct. The actual \((4,5)\) cycles
+over this spectrum are exactly those with paired factors
+\([w:u:v],[w:u:-v]\) of weights \(3,2\). Their common scale \(w/v\)
+parametrizes one \(\mathbf G_m\) of cycles. Pulling the proper-CI space
+back to the **reduced orbit of realized full cycles** gives a smooth
+\(\mathbf G_m^2\) over this spectrum. Its second parameter varies the
+embedded ideal over a fixed full cycle. All these ideals have first
+moment \(q\). [Actual cycle image](../../results/quartic_quintic_cycle_image.md)
+· [CI fiber and spectral projection](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
 
 ## Review scope
 

@@ -214,12 +214,17 @@ also illustrate the finite-quotient part of this classification. Their
 [proof owner](quartic_hilbert_chow_limits.md) distinguishes the orbit
 closure from the whole Hilbert fiber.
 
-The general contribution here is the explicit decomposition into embedded
-generic structures and point defects, plus the complete double-curve case.
-For higher-degree fiber parametrizations, it remains to determine
-explicitly which generic structures satisfy the constructive central
-tests. It is unnecessary to classify every such ideal to prove the
-necessary implication CI with entire translated cycle \(\Rightarrow h_1=0\).
+At total multiplicity five, \(ab=20\) and the plane and quadric exclusions
+force \((a,b)=(4,5)\) up to order. The realizable cycles are the diagonal
+translates of \(3[C_+]+2[C_-]\). Over each such full Chow form the scheme
+fiber of the line-resultant morphism on proper CI ideals is a smooth
+\(\mathbf G_m\). Linking out the reduced support recovers both equations.
+The reduced Hilbert closure of this orbit is a \(\mathbf P^1\) whose two
+boundary ideals lose the CI presentation. The pointwise description by
+generic ideals and finite quotients above still applies to the entire
+Hilbert–Chow fiber. In arbitrary degree, parametrizing the generic ideals
+that pass the central tests remains open.
+[Generator-degree exclusions](low_degree_ci_chow_fibers.md#why-these-are-complete-low-degree-classifications) · [Full cycle image](../../results/quartic_quintic_cycle_image.md) · [CI fiber and its Hilbert closure](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
 
 ## Review scope
 

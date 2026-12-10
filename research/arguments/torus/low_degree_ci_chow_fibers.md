@@ -268,10 +268,14 @@ cover without independently changing individual components.
 
 ## Generality, higher degrees and the next distinction
 
-The complete low-degree statements use the characteristic-zero cubic and
-quartic classifications. Formula (LC9) follows by coefficient elimination
-on the displayed invariant source; it does not prove universal first-moment
-vanishing outside the classified sources.
+The cubic and quartic classifications above give the complete geometric
+fibers for \(m\le4\). Formula (LC9) computes ramification on the displayed
+invariant source. At \(m=5\) the same generator-degree exclusions leave
+only \((4,5)\). The entire cycle is a diagonal translate of
+\(3[C_+]+2[C_-]\), with a nonzero first moment. Each such full cycle has
+a smooth \(\mathbf G_m\) of proper CI ideals, computed by residual linkage
+and the full Chow differential. [Cycle classification](../../results/quartic_quintic_cycle_image.md)
+· [Fixed full-Chow fiber](../../results/quartic_quintic_ideal_fiber.md)
 
 A useful all-degree comparison is a spectrum supported at one mark, with
 \(r\) distinct full support quartics on its common quadric \(Q\).
@@ -289,18 +293,15 @@ exclude that pair of supports even though equality in (LC10) holds.
 A singleton in this degree remains open, as do sufficiently thick
 higher-degree lifts.
 
-The calculations distinguish three questions: recognizing a given lift
-by central length and socle; eliminating the lift parameters to describe
-all actual schemes; and determining the infinitesimal structure of that
-source-to-spectrum map. The explicit low-degree families answer the
-second question here, while (LC9) shows that the third contains information
-even when every full cycle determines a unique CI scheme. For higher
-degrees, the known full cofactor/norm incidence and the central-algebra
-test are exact formulations, but a comparable elimination is still open.
-An investigation of their variation in a meaningful actual source family
-would address that gap more directly than enumerating abstract local
-Artin algebras. None of these classifications makes full realization
-classification a prerequisite for UM1's necessary implication.
+The central length and socle recognize a specified lift. Describing a
+fiber requires finding all the lifts that pass, and computing its scheme
+structure also requires control of infinitesimal directions. Formula (LC9)
+exhibits source ramification even when the full cycle determines a unique
+CI. In type \((4,5)\), the pullback of the CI space over the reduced
+realized Chow orbit has smooth two-dimensional torus fibers over its
+spectra. Beyond the classified loci, determining which embedded
+families satisfy the central test and computing their scheme fibers
+remain open. [Both forgetful maps in type \((4,5)\)](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
 
 ## Review scope
 

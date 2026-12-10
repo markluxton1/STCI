@@ -41,10 +41,10 @@ The table compares all ten frameworks. The source/residue statements retain the 
 | [F-0004 Arithmetic](../../frameworks/arithmetic-supported-lifts/index.md) | Integral first jets constrain non-eigen unramified sources; conductor-group depth, polarized descent and strong-root precision remain distinct. |
 | [F-0005 Carrier normalization](../../frameworks/carrier-normalization/index.md) | Exact downstairs mate monoids persist; ordinary source-derived norm relations exist for all actual pairs, and their boundary trace is the same source residue; fixed-carrier Hodge/APic criteria remain independent. |
 | [F-0006 Global realization](../../frameworks/global-equation-realization/index.md) | Complete fixed-Chow lower pencils force the higher generator to be a power on the fiber. At the critical all-double degree a wider complete family can also force a square at an integral carrier. The full realization locus has other sources, including ones without a complete orbit. |
-| [F-0007 Residual construction](../../frameworks/residual-construction/index.md) | The successful use of liaison is a two-link comparison retaining the marked Rao module and a fixed divisor on the auxiliary residual. The older once-link specialization and the cofactor interpolation concern different residuals and keep their own extension requirements. |
+| [F-0007 Residual construction](../../frameworks/residual-construction/index.md) | Linking the reduced support of a \((4,5)\) source recovers its quartic system from a line bundle on the heavier component. The return link determines the ideal. In the simple/double balance theorem a different auxiliary link retains the marked Rao module and a fixed divisor. |
 | [F-0008 Spectral roots](../../frameworks/spectral-roots/index.md) | Full-root Picard torsion includes conductor gluing and still needs ambient source lifts; elliptic contact strata separate these conditions and saturation. |
-| [F-0009 Local cohomology](../../frameworks/local-cohomology/index.md) | The marked Tor module is the socle of the finite reduced-support Rao module. The new linkage computes enough of two degrees of that socle. The bounded quartic-ancestor pair whose residual leaves the translated locus tests a different ambient source condition. |
-| [F-0010 Chow realization](../../frameworks/chow-realization/index.md) | The full-Chow fiber is described pointwise by embedded generic ideals and finite quotients. The spectral projection forgets the longitudinal position and has scheme fibers with collision nilpotents. The central length and socle test recognizes a specified CI lift. The generic image of the actual CI locus in arbitrary degree remains open. |
+| [F-0009 Local cohomology](../../frameworks/local-cohomology/index.md) | The marked Tor comparison uses the reduced-support Rao socle. For the separate quartic ancestor problem, invariant pencils can have a translated \((3,1)\) cycle, but their first-normal direction is excluded for a common ancestor of the two fixed targets. Its degree-four residual would leave the translated locus. |
+| [F-0010 Chow realization](../../frameworks/chow-realization/index.md) | Generic ideals and finite quotients describe all embedded lifts pointwise. In \((4,5)\) the proper-CI scheme fiber over each realized full cycle is a smooth torus of dimension one in characteristic zero. The general degree-specific image remains open. |
 
 ## III. Relevant literature, strongest applicable statements and non-implications
 
@@ -466,8 +466,14 @@ recognizes a specified pure lift as a homogeneous CI. It can identify
 actual sources for testing a proposed mechanism, but the criterion gives
 no additional constraint on their moment. The spectral polynomial already
 fixes \(h_1\), so comparisons within a fixed spectral fiber only test what
-source data the proposed mechanism retains. The quartic–quintic counterexample passes the recognition criterion
-and realizes a spectral fiber over a nonzero first coefficient.
+source data the proposed mechanism retains. In characteristic zero every
+realized \((4,5)\) spectrum is \(3[q]+2[-q]\) with \(q\ne0\), hence has
+\(M_1=q\). Over the reduced orbit of these full cycles the proper-CI
+family is \(\mathbf G_m^3\). Forgetting the ideal leaves two parameters
+for the paired Chow factors. Keeping only the spectrum leaves \(q\).
+Thus a fixed full cycle has a smooth one-dimensional CI fiber, while
+a fixed spectrum has a two-dimensional CI fiber within this family.
+[Cycle image](../../results/quartic_quintic_cycle_image.md) · [Both forgetful maps](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
 
 The [finite correspondence to the intermediate carrier](quadric_residual_cartier_geometry.md#retaining-both-actual-equations-in-the-comparison)
 adds an actual-source model for comparing balance with cusp descent. The
@@ -521,7 +527,14 @@ on the displayed integral quartic the residual
 \(C_+\). Restriction of any entire translated mate to \(K_-\) gives
 \(4b=10s\), with \(s\) the multiplicity at \(C_-\). The only mates on
 this carrier are therefore scalar powers of the quintic modulo the
-quartic, by codimension-one extension and projectivity.
+quartic, by codimension-one extension and projectivity. Every entire
+translated \((4,5)\) ideal in characteristic zero is a diagonal
+translate of this ideal. On **each realizing quartic** the entire mates
+therefore have degrees \(5j\) and are quintic powers modulo the quartic,
+up to scalar. On **each quintic generator**, including every linear
+shear by the quartic, the corresponding mates have degrees \(4j\) and
+are quartic powers modulo that quintic, up to scalar, for \(j\ge1\).
+[Ideal classification](../../results/quartic_quintic_ideal_fiber.md) · [Mates on a quintic generator](quintic_mate_family.md#varying-the-quintic-generator-of-the-same-complete-intersection)
 [Three supports](quartic_three_support_vanishing.md)
 · [Two-support reduction](two_support_quartic_source_reduction.md)
 · [Conic exclusion](two_support_residual_conics.md)
@@ -607,7 +620,14 @@ under their completeness and pencil hypotheses. The quintic support
 cap excludes the simple/double locus at smaller degree five, and the
 exact parity family gives its own fixed-Chow incidence bound. These
 source results do not characterize the general degree-specific
-realization image or embedded lifts across collisions.
+realization image or embedded lifts across collisions. In the classified
+\((4,5)\) fiber a quotient of the conormal of the **reduced union** gives
+\(\mathcal O_{\mathbf P^1}(-11)\) on the heavier branch. Its kernel and
+the return link recover both equations up to generator changes. In
+characteristic zero the closure of this fixed-cycle CI orbit in the
+Hilbert scheme is a reduced \(\mathbf P^1\) with two distinct non-CI
+ends. The description of the whole Hilbert–Chow fiber remains pointwise.
+[Reconstruction](../../results/quartic_quintic_ideal_fiber.md#the-extra-layer-of-the-link) · [Closure of the orbit](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
 [Actual linked limits](elliptic_line_residual_specialization.md)
 · [Canonical colon](spectral_subcycle_linkage.md#the-embedded-cusp-point-changes-the-special-residual)
 · [Cofactor comparison](whole_cycle_cofactor_transfer.md)
@@ -635,8 +655,25 @@ question. Its two generic support curves coincide in characteristic
 two, producing a flat special fiber with cycle \(5[C_0]\). The
 characteristic-zero fiber keeps both supports. The odd special
 multiplicity also distinguishes this example from the balanced
-quartic–quartic collisions.
+quartic–quartic collisions. In characteristic three the two supports
+stay distinct. Two infinitesimal shears give the fixed-cycle CI fiber
+tangent dimension at least three over its one-dimensional reduction.
+[Characteristic-three calculation](../../results/quartic_quintic_ideal_fiber.md#the-tangent-space-to-the-chow-fiber)
 [Integral equations and special fiber](../../results/quartic_quintic_nonzero_first_moment.md#arithmetic-specialization)
+
+The comparison across the ten frameworks changes the interpretation of
+degree product twenty. Both the cycle image and the proper ideals over it
+are classified. This closes the fixed-cycle reconstruction question and
+determines the mates on every generator in that family. The mixed-quintic
+question still concerns a first mate in higher degree. For sole support,
+the sextic one-mark theorem makes realization by the same two sextics
+the more direct test. The formal normal, arithmetic, inverse-support and
+ancestor results retain their separate hypotheses. The scope of this
+pass was their current statements and consequential proof dependencies,
+with independent checks of the corrected ancestor and symmetry arguments.
+The comparison yields no transfer from the two-support classification
+to the existence of a singleton.
+[Current choice and competing questions](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
 
 ### Disposition of the six perspectives
 

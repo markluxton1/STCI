@@ -34,7 +34,8 @@ The [ruling-ratio slices](../../arguments/local-cohomology/direction_and_apolari
 [normalized parity certificate](../../arguments/local-cohomology/contact_parity_and_mf6.md#a-corrected-polynomial-dual-exclusion-for-the-normalized-parity-family)
 and [complete rational endpoint certificates](../../arguments/local-cohomology/degree_fifteen_obstruction.md#complete-rational-endpoint-ancestor-exclusions)
 retain their separate exact proofs and provide controls.
-Non-quasi-cyclicity of the full module needs an argument beyond this fixed
-degree. The quartic-mate theorem concerns sole support, whereas the ancestor
-[generic length calculation](../../arguments/local-cohomology/direction_and_apolarity.md#2026-10-05-localcoh-generic-length)
-gives a degree-four residual cycle for any such pair.
+Any such pair has a degree-four residual cycle and its pencil contains
+no intrinsic-torus eigenquartic. A translated residual would force a
+weight-four generator. Non-quasi-cyclicity of the full module still
+requires an argument across multiplier degrees.
+[Residual degree and the endpoint test](../../arguments/local-cohomology/direction_and_apolarity.md#why-a-translated-quartic-cannot-be-the-ancestor-residual)

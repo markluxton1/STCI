@@ -365,11 +365,15 @@ at the distinguished cut.
 The [full-support compatibility test](../../arguments/torus/full_translated_support_compatibility.md)
 uses a Jacobian-weighted squarefree spectral equation and the full
 spectral--Jacobian identity, with exact finite coefficient conditions
-depending on the degrees and number of distinct marks. It identifies the
-remaining actual-source radical-containment question. Its full-support
-degree-eight control also shows that higher-multiplicity Tor classes,
-even with the correct degrees and signs, do not determine the marked
-first-jet residue.
+depending on the degrees and number of allowed marks. The two-mark
+\((4,5)\) pair satisfies these conditions with residue \(\Theta=2\), so
+the residue lies outside the radical of their coefficient ideal on that
+chart. For one allowed mark \(q\ne0\), the same equations give
+\(\Theta=qab/2\) on the incidence. Proving vanishing there would require
+proving emptiness. The full-support degree-eight control shows that even
+the required degrees and signs of higher-multiplicity Tor classes leave
+the marked first-jet residue undetermined.
+[Exact source incidence and residue](../../arguments/torus/full_translated_support_compatibility.md#the-exact-source-incidence-and-the-nonzero-residue)
 
 Its [complete remainder model](../../arguments/torus/full_translated_support_compatibility.md#removing-cofactors-without-discarding-compatibility)
 removes auxiliary cofactors by a locally trivial affine bundle. The

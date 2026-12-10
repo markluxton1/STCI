@@ -122,16 +122,15 @@ In type \((4,5)\), Section 1 then excludes those sources directly.
 The [quartic carrier reduction](two_support_quartic_source_reduction.md)
 gives the possible two-support carrier forms. Restricting the quintic
 to the residual conics excludes the entire exact one-character case.
-The only remaining paired support has common \(U,h\) and opposite
-spectral marks. Both admissible multiplicity patterns have nonzero
-first moment. On a used quadric of the two-character carrier, the
-residual quartic must meet an endpoint or have singular carrier contact
-on the heavier component. The retained exceptional quartic pencils on
-this same support admit only mate degrees divisible by four. Existence
-on these carriers is established by R-0089 for partition \((3,2)\).
-The retained-pencil restriction applies to that particular family,
-not to every quartic carrier through this paired support.
-[Residual sections](two_support_residual_conics.md) · [Retained pencils](quartic_exceptional_carrier_geometry.md#all-mate-degrees-on-a-retained-exceptional-carrier)
+The surviving pair of supports has common \(U,h\) and opposite spectral
+marks. On a used quadric of a two-character carrier, the residual
+quartic must meet an endpoint or have singular carrier contact on the
+heavier component. Every realizing \((4,5)\) quartic has five singular
+torus contacts on its heavier curve. Its entire translated mates have
+degrees \(5j\) and weights \((3j,2j)\). The retained exceptional quartic
+pencils through the same two curves have degrees \(4j\) for their mates
+and weights \((2j,2j)\), with \(j\ge1\) in each family.
+[Residual sections](two_support_residual_conics.md) · [Realizing quartics and their contacts](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber) · [The two mate systems](two_support_overlap_quadric_residual.md#all-mate-degrees-on-the-explicit-fixed-quartic)
 
 ## 4. Recovering the paired arrangement from the spectrum
 
@@ -228,14 +227,15 @@ Let \(P(c)\) denote the smooth point of the spectral cusp with additive
 coordinate \(c\), and let \(O=P(0)\). The reduced spectral pair has
 \([P(c)+P(-c)-2O]=0\) in the additive Picard group. Equivalently the
 line through the opposite pair also passes through \(O\) in the plane
-cubic model. The actual weighted class is
+cubic model. The weighted divisor of either profile has class
 \[
  [rP(c)+sP(-c)-5O]=(r-s)c,
 \]
-with the additive coordinate chosen so that \([P(c)-O]\) maps to
-\(c\). For profile \((3,2)\) this class is \(c\), and for \((4,1)\)
-it is \(3c\). On each profile the class recovers the spectrum because
-the mark of larger multiplicity is recovered and the other is its
-opposite. The first coefficient alone across both profiles loses the
-profile, and the paired arrangement over a fixed spectrum still has the
-free scale above. [The spectral Abel class](spectral_cusp_pole_and_addition.md#the-marked-slope-line-and-its-divisor-class)
+with the additive coordinate chosen so that \([P(c)-O]\) maps to \(c\).
+On the formal \((4,1)\) profile this would give \(3c\). On the actual
+characteristic-zero locus only \((3,2)\) occurs, so \(M_1=-h_1/h_0=c\)
+recovers the heavier mark and the full spectrum \(3[c]+2[-c]\).
+The full Chow cycle still depends on the common scale \(w/v\), and its
+proper CI ideals on a further parameter \(\lambda\in k^\times\).
+[Spectral Abel class](spectral_cusp_pole_and_addition.md#the-marked-slope-line-and-its-divisor-class)
+· [The two forgetful maps](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)

@@ -37,8 +37,15 @@ not a theorem identifying all defect modules. The
 [elliptic contact/source comparison](../../arguments/carriers/elliptic_contact_and_spectral_comparison.md)
 and the carrier/graph and attachment mechanisms below remain independent
 source comparisons. Universal first-moment vanishing fails for two support
-components. Whether a pair can have the fixed quartic as its sole support
-remains open. The
+components. In characteristic zero, linking their reduced union inside a
+translated \((4,5)\) CI recovers the ideal from a line bundle quotient on
+the heavier component. The fixed full cycle leaves one parameter for the
+ideal. For the separate quartic common-ancestor problem, a translated
+\((3,1)\) pencil does exist, but its torus eigenquartic violates the
+normal-direction requirement of the two targets. Whether a pair can have
+the fixed quartic as its sole support remains open.
+[Recovery by linkage](../../results/quartic_quintic_ideal_fiber.md)
+· [The ancestor argument](../../arguments/local-cohomology/direction_and_apolarity.md#why-a-translated-quartic-cannot-be-the-ancestor-residual). The
 [strategic reassessment](knowledge-gain-priorities.md#current-choice-and-reassessment)
 records the implications for these routes.
 
@@ -94,8 +101,8 @@ The [normalized Hodge/APic criterion](../../arguments/carriers/fixed_carrier_des
 
 In this audit, \(C=C_0\) denotes the fixed quartic and \(\pi\) denotes sectional genus; neither is a new varying curve or parameter.
 
-* **Quartics are completely excluded:** every integral quartic through the fixed C₀ over algebraically closed characteristic zero, every positive mate degree, all normalization/conductor types. R-0001. The narrower (4,4) contact proof is not the all-degree proof.
-* **Quintics are only partially excluded:** all nonnormal quintics with Gorenstein normalization; all quintics with toric normalization; and normal globally ADE quintics for mate degree 8. Normal non-ADE quintics, other mate degrees outside the ADE(5,8) statement, and nonnormal non-toric non-Gorenstein normalizations are not closed by those results.
+* No integral quartic over an algebraically closed field of characteristic zero has a mate of any positive degree cutting out the fixed \(C_0\) as sole support. [All-degree quartic-carrier theorem](../../results/quartic_carrier_exclusion.md)
+* For sole support on a quintic, the exclusions cover all nonnormal quintics with Gorenstein normalization, all quintics with toric normalization, and normal globally ADE quintics for mate degree eight. The other normal and nonnormal cases retain the qualifications in the table below.
 * The fixed-residual bridge explains an ordinary source open and now many boundary residual configurations. It does not replace the quartic exceptional assembly or quintic conductor/source classification. Repeated residual components, intersections on C and tangencies alone are no longer valid reasons to dismiss the strengthened bridge. A real failure must identify its normal-root, local normalization/intersection, complete divisor, or actual-source hypothesis.
 
 Paths in the tables identify the canonical proof owners; the statements below summarize those owners, not new proofs.

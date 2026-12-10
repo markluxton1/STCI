@@ -225,14 +225,17 @@ have to account for the special fiber multiplicities.
   invariant scopes and is not sufficient for arbitrary
   embedded CI realization. Relative Picard-zero incidence
   explains why it is only the first of the descent equations.
-* A positive strategy would construct a map from an actual
-  two-equation source to a marked relative Picard-zero
-  incidence, with the correct weighted divisor and a genuine
-  descended mate section. The crossed-carrier strategy would
-  instead control the branch distribution and residual
-  multiplicities of the same equations. Keep both as
-  possible routes; no reason has been established to discard
-  either or rank them definitively.
+* A map preserving the weighted divisor to a marked Picard-zero
+  incidence needs a source on which that class vanishes. For every
+  entire translated \((4,5)\) CI in characteristic zero the reduced
+  marks \([q]+[-q]\) have zero class, while the actual divisor
+  \(3[q]+2[-q]\) has class \(q\ne0\). Varying either the paired
+  scale or the realizing ideal preserves that class. The invariant
+  mate chart has its own conductor descent. The crossed-carrier
+  question concerns the branch distribution and residual
+  multiplicities of the two equations.
+  [Picard-zero chart](relative-conductor-realization-audit.md#8-strategic-consequence)
+  · [The actual family over the spectrum](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
 
 ## December 2 continuation
 

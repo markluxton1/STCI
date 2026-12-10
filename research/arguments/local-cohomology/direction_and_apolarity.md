@@ -950,6 +950,35 @@ degree twelve to its fundamental cycle. The remaining effective cycle has
 degree exactly four. This is a cycle statement; it does not assert that the
 residual curve is integral, reduced, smooth, or disjoint from \(C_0\).
 
+### Why a translated quartic cannot be the ancestor residual
+
+The pencil of a quartic common ancestor for the two fixed targets contains
+no eigenquartic for the intrinsic torus. On \(x=1\), the coordinates
+\(t=y,\ V=z-t^3,\ U=w-t^4-\tfrac32tV\) have weights \(1,3,4\).
+Thus a quartic of weight \(j\) has first normal form
+\(a t^{j-4}U+b t^{j-3}V\), with a term absent if its exponent is negative.
+Each pencil symbol is a multiple over \(k(t)\) of \(rU-pV\), with both
+\(p(0)\) and \(r(0)\) nonzero. A single nonzero term would force \(p\)
+or \(r\) to vanish identically. Two nonzero terms give
+\(p/r=-(b/a)t\), which vanishes at zero.
+[Direction and endpoint conditions](../../results/quartic_ancestor_direction_reduction.md#statement)
+
+A nonzero quartic in the kernel of the first-symbol map is a scalar
+multiple of \(q^2\). If \(q^2\) lay in the pencil, take a complementary
+member \(T\) and let \(R\) be the local ring of \(\mathbf P^3\) at the
+generic point of \(C_0\). Properness makes \(q\) regular modulo \(T\).
+Multiplication by \(q\) therefore gives
+\(\ell(R/(q^2,T))=2\ell(R/(q,T))\), contradicting the generic length
+three proved above. [Quartic symbol kernel](#1-the-image-with-the-frame-fixed-explicitly)
+
+A translated residual would give an entire translated cycle of type
+\((3,1)\). Such pencils exist. They are all invariant because the
+only noninvariant translated quartic pencils have type \((2,2)\).
+In particular every translated \((3,1)\) pencil contains a weight-four
+generator, which the ancestor pencil excludes.
+[Quartic-pencil classification](../torus/quartic_chow_pencils.md#classification)
+· [Invariant triple-root examples](../equations/chow_polytope_rigidity.md#quartics-including-invariant-collision-lifts)
+
 ### A further exclusion inside the constant-direction stratum
 
 Write the proportional quartic first symbols in the balanced normal frame as

@@ -377,16 +377,14 @@ Its fixed Hilbert limits cease to be proper CIs. Properness of the full
 Hilbert--Chow fiber therefore cannot be used to assert an invariant CI
 lift. The actual image must also remain distinct from its closure.
 
-This organizes the central geometric question: which cycle relations
-are forced by the presence of a homogeneous CI in a fixed-cycle fiber,
-including a CI that is not itself invariant? On the translated interior,
-The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) excludes \(h_1=0\) as a
-universal relation, with the distinguished spectral pencil retained.
-The broader fixed-cycle locus supplies a natural
-boundary setting, not an automatic extension of that spectral formula
-to every curve cycle. The general map geometry above does not prove
-the relation, and studying this restriction does not require classifying
-every general CI image or every embedded thickening.
+Which cycle relations follow from the presence of a homogeneous CI in a
+fixed-cycle fiber, including a CI whose ideal moves? On the translated
+interior the [quartic–quintic example](../../results/quartic_quintic_nonzero_first_moment.md)
+has \(h_1\ne0\) for the distinguished spectral pencil. Its
+[characteristic-zero CI fiber](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
+consists of one moving torus orbit, and both Hilbert boundary points
+lose the CI presentation. Extending the spectral formula to other
+fixed cycles requires a spectral projection defined on those cycles.
 
 The orbit identification and the reduced/fixed-ideal distinction were
 independently checked in the November 30 reassessment. The proposed
@@ -394,9 +392,8 @@ research scope is an organizing choice, not a new vanishing theorem.
 
 ## Deforming to an invariant boundary and preserving the coefficient
 
-The degeneration question does not require the original ideal to be
-invariant. Fix a translated cycle \(Z\) and a CI point in the
-Hilbert--Chow fiber with the CI Hilbert polynomial. The longitudinal
+Work in characteristic zero. Fix an entire translated cycle \(Z\) and
+a CI point in its Hilbert--Chow fiber. The longitudinal
 torus orbit remains in this fiber, and its closure in the projective
 Hilbert scheme has invariant limits at zero and infinity. Equivariance
 and continuity keep their fundamental cycle equal to \(Z\).
@@ -425,63 +422,68 @@ and has an embedded endpoint correction of length 128, but its pure hull is the 
 \((4,16)\) CI. Losing the full-limit CI condition does not defeat
 deformation to an invariant ideal.
 
-For a non-ACM pure hull with coordinate algebra \(E\), its free
-section hull \(N=E^{**}_{k[z,w]}\) and finite Rao defect \(N/E\)
-retain a more precise question. The
-[section-parity theorem](chow_section_parity_defect.md#2-opposite-signs-in-the-same-degree)
-says that nonzero moment requires opposite signs among generators of
-\(N\) of the same ordinary degree, with a nonstandard-sign class in
-the head of \(N/E\). These missing sections are different from the
-embedded endpoint points removed from the full limit. Their presence
-alone does not force a nonzero moment: the actual coordinate
-multiplication determines their contribution.
+For either invariant pure hull let \(E\) be its saturated coordinate
+algebra, \(B=k[z,w]\), \(\mathfrak m=(z,w)\), \(N=E^{**}_B\), and
+\(D=N/E\). The sign involution \(\tau(z,x,y,w)=(z,-x,-y,w)\) fixes
+\(B\). A nonzero moment requires opposite \(\tau\)-signs among free
+\(B\)-generators of \(N\) in the same ordinary degree \(d\). A class
+of sign \(-(-1)^d\) then survives in the finite Rao head
+\(D/\mathfrak mD\). [Section-parity theorem](chow_section_parity_defect.md#2-opposite-signs-in-the-same-degree)
 
-Thus the remaining issue is whether an actual CI degeneration can
-produce a nonzero contribution through these mixed-sign sections.
+For the normalized \((4,5)\) cycle \(3[C_+]+2[C_-]\), both intrinsic
+limits have \(M_1=3-2=1\). On each section hull, the first-order
+coefficients of multiplication by \(x,y\) exchange the eigenspaces
+of the adjusted involution \((-1)^{\deg}\tau\) on \(N/\mathfrak mN\).
+In the orientation of (SD9) their two cross-pairings satisfy
+\[
+ \langle\alpha_z,\beta_w\rangle-\langle\alpha_w,\beta_z\rangle
+ =2M_1=2.
+\]
+Thus both pure hulls are non-ACM, and an actual CI attains a nonzero
+contribution from these sections at each end. The balanced
+\((20,8)\) example also has a nonstandard-sign Rao-head class at both
+ends, where the two cross-pairings are equal. The sign in the head
+alone therefore cannot decide equality.
+[Actual unbalanced cycle](../../results/quartic_quintic_nonzero_first_moment.md#statement)
+· [First-order pairing](chow_section_parity_defect.md#5-only-the-first-order-pairing-needs-to-vanish)
+· [Balanced example](intrinsic_limits_linked_rao_defects.md#linked-rao-modules-and-fixed-chow-variation)
+
 The [source-specialization sequences](../normal-geometry/source_specialization_and_linkage.md#sections-after-the-pure-hull-correction)
-already locate the defect in the actual family's parameter torsion,
-after the endpoint correction and with the parameter character retained.
-The [head comparison](../normal-geometry/source_specialization_and_linkage.md#the-section-defect-head-survives-endpoint-removal)
-sharpens this: removing endpoints leaves the Rao \(B\)-head unchanged;
-when the full graded special fiber is saturated, this head is exactly
-the character-twisted head of \(H^2_{(z,w)}(A)[t]\). Standard
-parity there suffices, but is not automatic. A
-[free multiplication filtration](chow_section_parity_defect.md#4-a-multiplication-filtration-is-sufficient)
-gives another sufficient condition, even allowing nonstandard signs:
-each quotient needs only one sign in each generator degree. The
-explicit pure non-ACM control demonstrates this weaker criterion but
-is excluded from actual CI boundaries by its Hilbert polynomial.
-The [section-cohomology inequalities](boundary_section_cohomology.md#2-the-whole-section-hull-profile-is-constrained)
-give further necessary restrictions. Neither establishes the needed
-universal vanishing. The
-[actual AS7 test](chow_spectral_directional_filtration.md#a-further-actual-source-test)
-has two ACM hulls. The [selected-block construction](intrinsic_limits_linked_rao_defects.md)
-gives balanced actual sources with two non-ACM hulls, so an argument
-using the opposite limits needs to allow cancellation with a section
-defect at both ends.
+compare the Rao defect with the actual family algebra \(A\), including
+the correction for removing embedded points. Under their hypotheses
+\(H^1_{\mathfrak m}(A/tA)\) and \(D\) have canonically isomorphic
+\(B\)-heads. When the generic
+projection algebra is free and the full graded special fiber is
+saturated, this head is the character-twisted head of
+\(H^2_{\mathfrak m}(A)[t]\). Standard parity in this twisted head
+suffices for vanishing. The
+[section-cohomology inequalities](boundary_section_cohomology.md#2-the-whole-section-hull-profile-is-constrained)
+give further necessary restrictions.
+[Head comparison and parameter character](../normal-geometry/source_specialization_and_linkage.md#the-section-defect-head-survives-endpoint-removal)
 
-The direct attempt to lift the source's Rao filtration to \(N\)
-has a [structural limitation](../normal-geometry/source_specialization_and_linkage.md#why-lifting-the-rao-filtration-cannot-give-a-free-flag):
-every proper preimage has full rank and a nonzero finite quotient,
-so is nonfree; taking its reflexive hull erases the stage. It cannot
-produce the proposed free flag. A different rank-changing flag is
-not excluded, but is stronger than the scalar conclusion. The
-[first-order comparison](chow_section_parity_defect.md#5-only-the-first-order-pairing-needs-to-vanish)
-shows that a parity flag modulo \((z,w)^2\) already suffices;
-UM1 only needs equality of the two cross-pairings in (SD9).
-The actual specialization maps have not been shown to force that equality.
+Every proper preimage of a stage of the Rao filtration in \(N\) has
+full rank and nonzero finite quotient. It is nonfree, and its
+reflexive hull is all of \(N\). [Rao filtration under pullback](../normal-geometry/source_specialization_and_linkage.md#why-lifting-the-rao-filtration-cannot-give-a-free-flag)
 
-There is a constructive replacement for demanding an ACM hull:
-the [flat transform of the actual full degeneration](chow_hilbert_source_geometry.md#5-a-flat-transform-retaining-the-actual-degeneration)
+A filtration by graded free direct
+summands stable under \(x,y,\tau\), with a single \(\tau\)-sign per
+generator degree in each quotient, suffices for vanishing even over
+\(B/\mathfrak m^2\). The pure non-ACM example (SD5) has such a
+filtration over \(B\), although its Hilbert polynomial excludes it as a
+CI boundary. The [AS7 degeneration](chow_spectral_directional_filtration.md#a-further-actual-source-test)
+has two ACM hulls. The nonzero difference above rules out such a
+filtration at either limit of the normalized \((4,5)\) fiber.
+[Multiplication-stable filtration](chow_section_parity_defect.md#4-a-multiplication-filtration-is-sufficient)
+· [First-order criterion](chow_section_parity_defect.md#5-only-the-first-order-pairing-needs-to-vanish)
+
+The [flat transform of the actual full degeneration](chow_hilbert_source_geometry.md#5-a-flat-transform-retaining-the-actual-degeneration)
 on a proper modified base is finite flat and still cyclic under the
 original \(x,y\). It is the pullback of the actual Rees algebra
 modulo parameter torsion. Its Hilbert-scheme two-form remains
 \(2M_1\rho_B^*(dz\wedge dw)\), including the parameter direction.
-Neither regularity nor exceptional vanishing makes that scalar zero.
-Thus the missing step is a constraint from the actual two-equation
-source forcing cancellation of the unchanged form. The construction
-retains the source without ACMness; the first-order expression locates
-the same target and does not by itself justify more coefficient expansion.
+For the normalized \((4,5)\) example the coefficient is two even though
+the pullback can vanish along an exceptional divisor. On a hypothetical
+sole-support CI of cycle \(m[C_+]\) the coefficient would be \(2m\).
 
 The subsequent [marked-duality test](chow_flat_transform_marked_duality.md)
 extracts a regular inverse-duality map from the actual ordered equations,
@@ -490,5 +492,5 @@ that this map can degenerate even where the flat transform is itself CI:
 its marked residue develops a pole and its marked Jacobian has exactly
 the compensating zero. Requiring an additional numerator order, or
 vanishing of the whole weighted residue functional, fails on that actual
-balanced family. This closes those stronger mechanisms while retaining
-the scalar target; it does not add a universal vanishing class.
+balanced family. These observations describe the marked presentation
+even when the scalar at the unit vanishes.

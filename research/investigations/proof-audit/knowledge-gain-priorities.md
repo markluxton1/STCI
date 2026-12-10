@@ -141,10 +141,17 @@ the possible first mate degrees are \(8,12,\ldots\).
 **Where to take the comparison.** [R-0118](../../results/quartic_quintic_cycle_image.md)
 identifies the entire quartic–quintic cycle image with the
 realized \((3,2)\) orbit. [R-0147](../../results/quartic_quintic_ideal_fiber.md)
-recovers every realizing quartic and quintic up to the torus action
-and generator changes. The link works because the surplus over the
-reduced pair is a line bundle on the heavier branch. In characteristic
-different from two, endpoint contact confines
+recovers every realizing ideal up to the torus action. Its all-degree
+mate systems now follow for every choice of either generator. Other
+special mixed quintics could still have a first mate in degree at
+least eight, but endpoint contact already excludes a singleton on
+these carriers. To test singleton realization, the \((6,6)\) one-mark
+locus gives a more direct question. There the equations force one
+support, and the residual gcd must have degree at least ten. It remains
+to realize an admissible profile with the same two global sextics.
+[One-mark theorem](../../results/sextic_single_spectral_quadric.md) · [Gcd bound](../../results/singleton_sextic_residual_gcd_ten.md)
+
+In characteristic different from two, endpoint contact confines
 quintics through the two marked curves admitting a singleton mate to
 four codimension-five linear subspaces. The generic plane restriction
 gives a further singleton test through divisor classes and the

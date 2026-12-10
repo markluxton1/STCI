@@ -79,8 +79,8 @@ question is still whether such an actual full-support lift can exist.
 
 ## 5. A flat transform retaining the actual degeneration
 
-Start with the given proper homogeneous pair \((F,G)\), whose entire
-cycle is translated. For the intrinsic weights \((0,1,3,4)\), let
+In characteristic zero, start with a proper homogeneous pair \((F,G)\)
+whose entire cycle is translated. For the intrinsic weights \((0,1,3,4)\), let
 \(F_t=t^{-\nu(F)}F(z,tx,t^3y,t^4w)\), and similarly for \(G_t\),
 where \(\nu\) is the minimum weight. Retain the **full** ideal
 \[
@@ -148,16 +148,17 @@ also insufficient. Already on the blowup chart \(w=hz\),
 \[
                 2M_1\,dz\wedge dw=2M_1z\,dz\wedge dh.
 \]
-The exceptional vanishing occurs for every scalar. An additional
-order would force zero, but stating that order is only another form
-of the desired conclusion unless an actual-source argument supplies it.
+The exceptional vanishing occurs for every scalar. For the
+[quartic–quintic CI](../../results/quartic_quintic_nonzero_first_moment.md#statement)
+with cycle \(3[C_+]+2[C_-]\), (HF8) has coefficient \(2M_1=2\).
+The trace two-form is nonzero on the dense open of its flat transform.
+On the displayed blowup chart of the projection plane, the base
+two-form for this source pulls back to \(2z\,dz\wedge dh\).
 
-This construction preserves cyclicity and full degeneration data while
-allowing a modified base. It supplies no automatic isotropy, and the
-central-CI converse over the original homogeneous affine plane cannot
-be reapplied over \(W\). The remaining issue is an additional
-constraint from the actual two-equation origin that kills (HF8), not
-restoration of ACMness or CI structure on the naive boundary.
+The construction preserves cyclicity and the full degeneration data on
+the modified base. The central-CI converse requires the original
+homogeneous affine plane. A sole-support pair with cycle \(m[C]\) would
+give coefficient \(2m\) in (HF8). Existence of that pair remains open.
 Independent review on November 30 reconstructed the graph, flat-transform
 quotient, total-form identity and central-component interpretation.
 

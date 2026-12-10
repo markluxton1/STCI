@@ -117,7 +117,11 @@ connects these lifts to actual equations, separating failure of ACMness
 from failure of two-generation. The [complete low-degree CI fibers](arguments/torus/low_degree_ci_chow_fibers.md)
 include a distinct ramification phenomenon: the invariant quartic source
 has a double-cover branch even over simple-root spectra, and simultaneous
-coordinate reversal exchanges its generic sheets.
+coordinate reversal exchanges its generic sheets. For degree product twenty
+the [quartic–quintic family](results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
+over the reduced realized Chow orbit is \(\mathbf G_m^3\) in characteristic
+zero. Forgetting the ideal removes one parameter. Forgetting the common
+scale of the paired factors removes another and leaves the heavier spectral mark.
 
 The [literature discovery synthesis](literature/chow_realization_connections.md) connects character-layer compactifications, multigraded reconstruction, actual CI parameter spaces and limiting sectional discriminants. The [equal-degree Chow morphism](arguments/torus/chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) is affine on the proper-pencil locus. A nonconstant complete fixed-Chow curve must leave that locus. For a nonconstant complete fixed-Chow curve in unequal degrees, the mates vanish on the base of the lower equations. When those equations span a pencil, this forces \(b=ka\) and every ideal is \((F,H^k)\) for an independent pencil member \(H\). A nonconstant complete all-double family in type \((a,2a-2)\), \(a\ge5\), forces \((F,T^2)\) at each integral lower member, with \((F,T)\) cutting out the reduced support. [Moving pencils and square extraction](arguments/torus/chow_source_parameter_geometry.md#what-a-complete-moving-pencil-forces-on-every-mate)
 

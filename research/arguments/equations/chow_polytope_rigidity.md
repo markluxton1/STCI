@@ -372,8 +372,15 @@ illustrate information lost by the Chow map. An
 recognizes single support after Chow matching in arbitrary degree;
 its numerical value is governed by classical discriminant/index
 theory and does not recover every embedded Hilbert lift.
-An equation-side criterion for matching outside the quartic pencils,
-and an obstruction to single support for unrestricted pairs, remain open.
+
+In characteristic zero the actual ideals are also classified in type
+\((4,5)\). Every proper pair with \(P_Z=5P_C\) comes from the explicit
+opposite \((3,2)\) pair by diagonal coordinate change, rescaling and
+adding a linear multiple of the quartic to the quintic. Conversely all
+these presentations have \(P_Z=5P_C\). A structural description of
+the actual source in arbitrary bidegree and the single-support question
+remain open. [Cycle image](../../results/quartic_quintic_cycle_image.md)
+· [Recovery of the generators](../../results/quartic_quintic_ideal_fiber.md#recovering-the-two-generators)
 
 ## Eigenpairs and transverse finite quotients
 

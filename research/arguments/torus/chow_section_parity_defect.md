@@ -98,10 +98,10 @@ and \(h,y\), each contribute \(dz\wedge dw\). Thus (SD1) is
 
 Consequently a hypothetical characteristic-zero sole-supported CI must
 have this kind of parity defect in **both** invariant pure hulls.
-The [selected-block actual CI family](intrinsic_limits_linked_rao_defects.md) acquires this defect in both opposite intrinsic pure hulls at zero moment.
-The consequential next question concerns the constraints imposed on
-(SD2–SD3) by the original two equations and their degeneration; arbitrary
-free replacement discards exactly that information.
+The [selected-block actual CI family](intrinsic_limits_linked_rao_defects.md#linked-rao-modules-and-fixed-chow-variation)
+acquires a nonstandard-sign Rao-head class in both opposite intrinsic pure
+hulls at zero moment. The scalar also depends on the actual coordinate
+multiplication on \(N\), as (SD9) computes below.
 
 ## 4. A multiplication filtration is sufficient
 
@@ -133,10 +133,11 @@ gives the conclusion. \(\square\)
 This criterion retains multiplication. A flag in \(N/\mathfrak mN\),
 a rational triangularization, or a filtration with nonfree quotients
 does not suffice. Opposite signs in the same degree may occur in
-different layers. Neither (SS1)--(SS4) nor generic CI self-duality has
-been shown to construct (SD4) for every actual CI limit. The
+different layers. For an actual degeneration, the
 [specialization head comparison](../normal-geometry/source_specialization_and_linkage.md#the-section-defect-head-survives-endpoint-removal)
-gives a different sufficient test directly on actual-family torsion.
+gives a sufficient test on the character-twisted torsion head when
+the full graded special fiber is saturated and the generic projection
+algebra is free.
 
 The filtration criterion was independently reconstructed on November 30,
 including its integral freeness and operator-stability requirements.
@@ -192,8 +193,10 @@ every degree-64 CI has polynomial \(64n-\kappa\) with
 \(\kappa=32(a+b-4)\ge384\). A finite embedded correction to
 this pure curve would require length \(352-\kappa<0\).
 It therefore establishes the scope of the weaker multiplication
-criterion, without answering whether arbitrary actual CI limits admit
-such a filtration. The conormal presentation, purity, double dual,
+criterion. For the actual [quartic–quintic CI](../../results/quartic_quintic_nonzero_first_moment.md#statement),
+both full intrinsic limits retain the normalized moment \(M_1=1\).
+Consequently neither pure hull's section algebra admits (SD4).
+The conormal presentation, purity, double dual,
 signs, defect length and CI-boundary exclusion were independently
 reconstructed on November 30.
 
@@ -276,13 +279,16 @@ and intrinsic weight four. The single-quartic control has nonzero
 cross-pairing difference; (SD5) has a free flag and zero difference.
 Neither is an actual CI-boundary counterexample.
 
-This refines the proof boundary rather than adding a vanishing
-condition on actual sources. Equation (SD9) is the existing
-first-moment detector expressed on a possibly noncyclic invariant
-section hull. No actual-source homotopy forcing its cancellation
-has been established. Expanding this expression alone is not a
-new continuation; a further step needs additional compatibility
-from the given source and its full degeneration.
+In characteristic zero the intrinsic torus preserves the actual normalized
+\((4,5)\) cycle \(3[C_+]+2[C_-]\). On each opposite pure
+hull (SD9) therefore gives
+\(\langle\alpha_z,\beta_w\rangle-\langle\alpha_w,\beta_z\rangle=2\).
+The two-equation origin permits unequal cross-pairings even on the
+actual limiting section algebras. The balanced \((20,8)\) example
+above has equal cross-pairings at each end despite its nonstandard
+Rao-head classes. These evaluations determine the difference of the
+pairings. They leave their individual values undetermined.
+[The two intrinsic limits](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
 
 Independent review on November 30 reconstructed the complex, its grading,
 the trace pairing and signs, and the equivariant first-order graph criterion.

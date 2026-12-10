@@ -48,16 +48,17 @@ proper pairs. The formulations are related without being equivalent.
 
 ### The quartic ancestor remainder leaves translated-cycle incidence
 
-A proper positive answer in the bounded quartic common-ancestor source
-has marked generic length three and residual degree four, by its
-[owning source calculation](../../arguments/local-cohomology/direction_and_apolarity.md).
-That residual cannot be a translated quartic: otherwise the entire
-\((4,4)\) cycle would have partition \((3,1)\), excluded by the
-[quartic-pencil classification](../../results/quartic_chow_pencil_classification.md).
-Thus the new full-translated-cycle moment and sign-source theorems do not
-directly test this remainder. Its relative-extension and multiplication
-tensor question retains independent content; this is a coverage separation,
-not a new vanishing theorem for the ancestor module.
+A quartic ancestor for the two fixed targets forces marked generic length
+three and residual degree four. An intrinsic-torus eigenquartic with
+nonzero first symbol would violate the ancestor's endpoint direction
+condition, and the zero-symbol case \(q^2\) would give even generic
+length. This excludes every intrinsic eigenquartic from the pencil.
+Translated \((3,1)\) pencils exist, and each contains a weight-four
+generator. Any surviving quartic ancestor
+therefore has residual support outside the translated family. The two
+lower multiplication equations on the interior direction locus remain
+open. [Generic length](../../arguments/local-cohomology/direction_and_apolarity.md#2026-10-05-localcoh-generic-length)
+· [Eigenquartics and the ancestor direction](../../arguments/local-cohomology/direction_and_apolarity.md#why-a-translated-quartic-cannot-be-the-ancestor-residual)
 
 ## Bridges
 

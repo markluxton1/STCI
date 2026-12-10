@@ -303,9 +303,9 @@ is not constant.
 The sole remaining multiple-support locus is \(B(u)\cap B(uq^2)\)
 (now defined on \(A_4\)). There are exactly two support points,
 \((u,q)=(\lambda,r),(\lambda,-r)\). The balanced distribution
-\((2,2)\) satisfies \(M_1=0\) automatically; we do not claim
-it admits an invariant lift or even a proper realization at
-these specified support points.
+\((2,2)\) satisfies \(M_1=0\) automatically. Section 10 realizes
+every such full cycle by an exceptional pencil and excludes it from the
+closure of invariant quartic-pencil cycles.
 
 For the unbalanced distribution \((3,1)\), link the reduced union
 \(X=C_+\cup C_-\) in the actual CI of type (4,4).
@@ -330,8 +330,7 @@ This proves the desired moment vanishing for every multiple-support
 quartic–quartic realization and separates their full Chow closure
 from the interior power locus. Away from the exceptional opposite
 two-support locus the proof actually gives an invariant lift of
-the same cycle. No assertion of invariant lifts throughout that
-exceptional locus is made. The invariant locus itself is classified in
+the same cycle. The invariant locus itself is classified in
 [the quartic root-polynomial description](../equations/chow_polytope_rigidity.md#quartics-including-invariant-collision-lifts).
 
 ## 6. Boundaries and next decision
@@ -341,15 +340,12 @@ nonplanarity, the unique quadric, and the common-quadric ruling-class
 argument respectively. For (3,4) the above moment proof is
 unrestricted. For (4,4) it covers every cycle except the small diagonal;
 [R-0022](../../results/quartic_44_filtered_exclusion.md) independently
-excludes that diagonal, so the full moment inclusion follows using
-the existing exclusion. A new direct moment proof on the fourth-power
-locus remains missing. In higher degrees the moment separator is
-already available; the problem is coverage by invariant degeneration,
-linkage or other cycle-level mechanisms. Do not infer that the
-existence of a cycle-preserving flat Hilbert limit guarantees a proper
-CI at the limit. The desired generalization is an unrestricted moment
-identity, not an enumeration of normal algebra types or a new numerical
-bound. The scoped correctness review above covers these proof routes; no unrestricted all-degree theorem is claimed.
+excludes that diagonal, completing the \((4,4)\) inclusion. The
+[characteristic-zero \((4,5)\) cycle image](../../results/quartic_quintic_cycle_image.md)
+consists entirely of cycles with weights \(3,2\) at marks \(q,-q\),
+where \(q\ne0\). Every such cycle has \(M_1=q\). Invariant degeneration
+and linkage still explain balance on the source loci satisfying their
+hypotheses. The unrestricted sole-support question remains open.
 
 
 ## 7. Beyond coprime initials: basic double linkage and ACM full limits
@@ -512,16 +508,15 @@ without a prescribed numerator or CI-cycle decomposition. Thus in
 characteristic zero both invariant pure hulls of a hypothetical
 sole-supported CI must be non-ACM. The decomposition question retains its
 independent structural meaning but is no longer needed for this vanishing.
-The full non-ACM limit has a longer free resolution,
-whose alternating Hilbert numerator does not give the matrix above.
-The next question is whether the non-ACM boundary can always
-be reduced, at the cycle level, to moment-zero pieces,
-or whether genuinely non-ACM invariant pure-hull cores escape this
-mechanism. Do not assume such a reduction. In particular a
-degree-independent bound on the number of missing line layers
-is not supplied by this argument. The existing non-ACM controls
-and the [homogeneous ACM-thickening question](../../frameworks/global-equation-realization/projection_and_liaison.md)
-must guide that next investigation.
+For either intrinsic limit of the [classified \((4,5)\) ideal
+family](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber),
+the pure hull retains the cycle with weights \(3,2\) at \(q,-q\).
+It is therefore non-ACM in characteristic zero. Additivity of \(M_1\)
+rules out even a signed sum of translated cycles of moment zero for
+this boundary cycle. The [selected-block family](intrinsic_limits_linked_rao_defects.md)
+also has two non-ACM pure hulls, this time at zero moment. Section 8
+gives sufficient hypotheses on a signed decomposition that account
+for balance when they hold.
 
 
 ## 8. Signed cycle decompositions for non-ACM limits
@@ -616,11 +611,10 @@ characteristic-zero additive-polynomial calculation (Milne,
 gives \(h(u,q)=q\,B'(uq^2)\). Thus \(h/q\) is both in
 \(k[u^{\pm1}]\) and \(k[(uq^2)^{\pm1}]\), whose intersection is \(k\)
 by distinct Laurent characters. Conversely \(q\) vanishes on both
-families as a summed moment. This identifies the unique candidate
-among degree-independent **regular additive** functions on the
-arrangement monoid. It makes no assertion about nonlinear functions,
-arbitrary nonregular additive maps, or higher-degree Chow equations.
-The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) has nonzero value of this additive invariant.
+families as a summed moment. Its value on the [quartic–quintic
+pair](../../results/quartic_quintic_nonzero_first_moment.md) is \(1\).
+Thus the only degree-independent regular additive \(M_h\) of the
+displayed form vanishing on every actual translated CI is zero.
 
 
 ## 10. Density of reduced arrangements fails already for (4,4)
@@ -734,18 +728,14 @@ remove the small diagonal, not to establish the new exceptional
 component or its lack of reduced density. Both components lie in
 \(V(M_1)\).
 
-The original density proposal must consequently allow more than
-sums of reduced full-support CI arrangements. The new component is
+The exceptional \((4,4)\) cycle is
 twice the full-support part of the invariant (3,3) cycle in Section 8,
-after deleting \(L_{03}\). That is already compatible with the
-boundary-discarding, zero-moment monoid from Section 8. It gives
-a concrete reason to enlarge the known closure to such cycles,
-rather than assume all repeated CI cycles are smoothable through
-reduced Chow-matched CIs. No density theorem for that enlarged
-monoid is proved. Nor does the example refute density in the
-closure of all currently moment-covered realizations (it is itself
-covered). The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) lies outside the closure of balanced
-realizations in the translated interior.
+after deleting \(L_{03}\). It therefore belongs to the zero-moment
+monoid described there. In each degree the closure of that monoid
+inside the translated cycle space still lies in \(V(M_1)\).
+Every [actual \((4,5)\) cycle](../../results/quartic_quintic_cycle_image.md)
+lies outside this closure. Density questions for this enlargement can
+concern the balanced locus only.
 
 
 ## 11. The two extreme mixed coefficients of the quadric-spectrum equation
@@ -863,17 +853,12 @@ empty. The simultaneous vanishing for \(m=3,6\) is a
 **degree-specific conductor/semigroup phenomenon**, not a symmetry
 of the general quadric pencil.
 
-**Consequence for the universal obstruction.** It is legitimate to
-compare both ends as the trace and reciprocal trace, or as the
-first polar coefficients at the reducible pencil members. It is not
-legitimate to infer the vanishing of the reciprocal trace from \(M_1=0\),
-nor to argue by an involution exchanging the pencil ends.
-A more plausible global argument must explain why the *particular*
-trace \(\operatorname{Tr}(A/B)\), but not its reciprocal, has a
-missing coefficient for all actual Chow-matched CIs. The
-low-fiber-layer trace formula in
-[fixed surfaces and endpoint algebras](fixed_surface_and_endpoint_algebras.md#7-the-first-trace-depends-only-on-two-lower-fiber-degree-layers)
-provides an exact test of this proposed one-sided mechanism.
+The two ends read the trace and reciprocal trace. The preceding
+quartic family shows that the reciprocal trace can vary at zero first
+moment. On the characteristic-zero \((4,5)\) orbit with weights
+\(3,2\) at \(q,-q\), the weighted sums at the two ends are \(q\)
+and \(q^{-1}\), both nonzero. The two charts below show exactly where
+these sums occur in the line resultant.
 
 
 ### 11.1 Opposite Chow charts pair the coefficients exactly
@@ -976,15 +961,13 @@ projection of the curve. This obstructs copying the first trace
 proof verbatim for the reciprocal operator. The \(z^{3m}\) factor
 is the Chow manifestation of the endpoint defect.
 
-A bounded next test is therefore one-sided: study whether the **actual
-resultant image of a complete-intersection pair**, when constrained to
-\(R^+(s,t)=K P(st)\) with \(\deg P=m=ab/4\), necessarily has
-\([st]R^+=0\). The reciprocal chart imposes no independent equation;
-it only repackages the same resultants. Existing §7 of
-[fixed surfaces and endpoint algebras](fixed_surface_and_endpoint_algebras.md#7-the-first-trace-depends-only-on-two-lower-fiber-degree-layers)
-gives an exact low-layer formula for that coefficient, and its
-§8 gives a residual-curve control showing that weaker endpoint
-conditions do not suffice.
+For the [actual quartic–quintic pair](../../results/quartic_quintic_nonzero_first_moment.md)
+one has \(R^+(s,t)/R^+(0,0)=(1-st)^3(1+st)^2\). Its \(st\)
+coefficient is \(-1\), even though the entire cycle is translated
+and the polynomial in \(st\) has degree \(m=5\). The reciprocal
+chart reads the same resultant. The [low-layer trace
+formula](fixed_surface_and_endpoint_algebras.md#7-the-first-trace-depends-only-on-two-lower-fiber-degree-layers)
+computes the marked coefficient on the actual pair.
 
 
 ### 11.2 The degree-six coincidence is actually realized
@@ -1132,14 +1115,9 @@ Two qualifications clarify the meaning of the comparison:
    separate no-flat-sole-support-lift result for the intrinsic
    characteristic-two triple structure.
 
-**Implication for the unrestricted moment program.** This
-example cannot establish a general vanishing of the reciprocal
-moment, since it has an exceptional binomial symmetry; nor can
-moment vanishing in characteristic two exclude the deepest diagonal
-when its multiplicity is divisible by the characteristic.
-It does show that \(H_Z\) is a natural integral spectral object
-whose same coefficient vector can encode either split eigenvalues
-or a nilpotent thickening after reduction.
+The [integral quartic–quintic pair](../../results/quartic_quintic_nonzero_first_moment.md#arithmetic-specialization)
+has an odd-weight collision. Its two characteristic-zero marks coalesce
+to \(5[1]\) in characteristic two, where the first moment equals \(1\).
 
 
 ## 13. Complete quadric-spectrum projections in degrees (3,4) and (4,4)
@@ -1272,12 +1250,17 @@ quadric spectrum and its discriminant alone cannot detect all
 CI restrictions, even though they classify the possible
 numbers of distinct q-roots at (3,4) and (4,4).
 
-**Higher degrees are different.** Fixing the quartic carrier of
-[fixed-carrier arrangements](fixed_carrier_chow_arrangements.md)
-imposes gaps \(e_1=e_2=e_5=0\) when the indices occur; varying the
-(4,4) carrier above removes the extra \(e_2\) obstruction via
-the quadratic equation for \(\beta\). No corresponding
-surjectivity theorem is claimed for general \(m\) or general
-bidegree (a,b). Investigate whether the available carrier
-parameters suffice to eliminate higher missing-coefficient
-conditions before adding general low-degree casework.
+On the [fixed quartic carrier](fixed_carrier_chow_arrangements.md),
+the gaps impose \(e_1=e_2=e_5=0\) when the indices occur. Varying
+the \((4,4)\) carrier removes the \(e_2\) restriction via the
+quadratic equation for \(\beta\). In characteristic zero, for
+\((4,b)\) with \(b\ge6\), the [quartic spectral inverse
+theorem](../../results/quartic_spectral_inverse.md) eliminates the
+carrier parameter for invariant ideals in every profile. On the
+nonzero-constant-term open, a spectrum occurs precisely when \(c_1=0\)
+and the two conductor polynomials have a common root. Each such root
+gives the paired marks up to common scale and ambient reversal.
+The same description gives the cycle image of arbitrary proper pairs
+with at least three distinct spectral marks, via a proper invariant
+limit of the same cycle. Two-mark noninvariant sources require their
+own realization analysis.

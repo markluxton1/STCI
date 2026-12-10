@@ -94,11 +94,18 @@ layer from every component is different again. Its
 [speciality identity](../../arguments/torus/chow_moment_residual_speciality.md#1-a-low-degree-symmetry-criterion-from-linkage)
 \(h^1(\mathcal O_R(b-4))=\dim(I_{Z_{\mathrm{red}}})_a-\dim(F,G)_a\)
 is exactly the gap in the lowest equation source. The filtration and
-conductor bounds can constrain that gap; the cohomology dimension at
-this twist is not an additional independent invariant. None of these
-comparisons proves universal positivity or complete absorption, and
-the carrier, marked-graph and actual deformation constructions below
-remain separate geometric questions.
+conductor bounds can constrain that gap.
+
+The characteristic-zero \((4,5)\) intersection with cycle
+\(3[C_+]+2[C_-]\) distinguishes the three residuals. Removing the full
+\(C_+\)-primary component leaves cycle \(2[C_-]\). Linking the reduced
+\(C_+\) once leaves \(2[C_+]+2[C_-]\). Linking \(Y=C_+\cup C_-\)
+leaves a curve \(R\) of cycle \(2[C_+]+[C_-]\). The kernel of
+\(\mathcal O_R\to\mathcal O_Y\) is \(\mathcal O_{\mathbf P^1}(-11)\)
+on \(C_+\). Its quotient map from \(\mathcal I_Y\) and the return
+colon determine both CI generators up to changes of presentation.
+The genuine residual degree stays eight throughout this fixed-cycle
+family. [Reconstruction proof](../../results/quartic_quintic_ideal_fiber.md#the-extra-layer-of-the-link)
 
 ### The normalized carrier refines the graph capacity
 

@@ -14,8 +14,9 @@ Retain the homogeneous paired Chow factors and spectral polynomial
  H(A,B)=\prod_i(v_iA-u_iB)^{n_i}
        =h_0A^m+h_1A^{m-1}B+\cdots .
 \]
-The necessary implication sought is actual CI with this entire cycle
-\(\Longrightarrow h_1=0\). On the spectral interior put
+The original question asked whether the two endpoint systems force
+\(h_1=0\). The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md)
+has \(h_1\ne0\). On the spectral interior put
 \(q_i=u_i/v_i\); the local frame gives
 \(M_1=\sum_i n_iq_i=-h_1/h_0\).
 
@@ -293,16 +294,11 @@ does not identify a missing coefficient in the recovered equations.
 The [opposite-chain saturation equivalence](spectral_interpolation_and_polar_saturation.md)
 likewise supplies no independent second relation.
 
-This pass yields an exact limit and a conditional extension, not universal
-moment vanishing: the rank determinant is a product with a cyclicity
-factor; an actual family exhibits its extra rank loss; and a uniform
-finite-flat source map would transfer the reduced missing-coefficient
-mechanism without requiring cyclicity. What remains missing is an
-actual-source theorem providing the indicated depressed relation with
-the required multiplicity control for presently uncovered repeated
-realizations, or independent trace cancellation on source-derived
-subquotients. Uniform finite flatness is a sufficient structural route,
-not a proposed prerequisite for UM1.
+The determinant contains a cyclicity factor, and an actual family exhibits
+the resulting rank loss. On a specified repeated-source locus, a depressed
+relation with proportional root lengths would transfer balance. A finite-flat
+source map suffices for that transfer. The nonzero moment in type \((4,5)\)
+rules out such a relation on the full actual image.
 For the divisor-transfer route, a probe first needs \(P\) constructed
 from the actual opposite source systems independently of \(H\); one can then
 check proportional actual root lengths. An algebra map and uniform flatness,

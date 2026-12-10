@@ -62,10 +62,16 @@ For a normal Du Val sextic, the surviving
 must be satisfied simultaneously. Those tests do not
 exclude arbitrary higher-singularity carriers or solve STCI.
 
-The next geometry concerns higher-degree repeated-cycle lifts and the
-boundary of their moment-constrained loci. A parameter escaping the
-torus can leave the fixed-polytope fiber, so its compactification must
-retain the full projective limiting cycle.
+In type \((4,5)\) the characteristic-zero translated image consists of the
+diagonal orbit of \(3[C_{1,1}]+2[C_{1,-1}]\). Linking the reduced pair
+recovers the two equations and gives one smooth \(\mathbf G_m\) of proper
+CI ideals over each such full cycle. Its two intrinsic Hilbert limits
+still have that cycle and lie outside the proper-CI locus. Varying the
+paired Chow factors can take the projective limiting cycle outside their
+orbit. Beyond the classified cases,
+realization of repeated cycles and their projective limits remains open.
+[Cycle image](../../results/quartic_quintic_cycle_image.md) ·
+[Embedded orbit and its closure](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
 
 The [clean common-quadric boundary](../../arguments/equations/common_quadric_chow_boundary.md)
 supplies the full special scheme in every degree \(a,b\ge3\) whenever

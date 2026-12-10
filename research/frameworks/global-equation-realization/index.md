@@ -213,33 +213,25 @@ two quartic generators. **For this fixed union**, however,
 [linkage and canonical-module rigidity](../../arguments/torus/quartic_chow_pencils.md#proof-route)
 combine the actual equation space with the canonical
 module relations and a residual-line restriction
-to prove that all proper quartic pencils are the
-exceptional \(\lambda\)-family. This completes the
-previously unresolved geometric uniqueness step,
-not a general-degree STCI theorem. A
-[fixed-carrier multiplicity lattice](../../arguments/torus/fixed_surface_restriction_lifts.md#symmetry-and-the-multiplicity-lattice)
-can turn existing mates into new mates, but a corrected sextic
-involution bound excludes \((5,4)\) and every remaining unequal
-two-support partition on ordinary nodal sextic carriers.
-Read backwards, the same fixed-carrier
-lattice theorem
-[turns the quartic all-mate exclusion into
-rank-one multiplicity rigidity](../../arguments/torus/fixed_surface_restriction_lifts.md#reverse-application-single-curve-exclusions-constrain-multi-curve-chow-cycles)
-for any two projective translates
-on an integral quartic carrier.
-Prime cyclic orbits of translates
-are forced to have **equal**
-multiplicities in every supported
-mate cycle. The generic normal
-order-one hypothesis needed by
-the rational-product theorem is
-automatic on such an integral
-quartic by restriction to each
-translate's unique quadric.
-This connects individual STCI
-exclusions to Chow **multi-support**
-realization without asserting that
-such a carrier exists.
+to prove that all proper quartic pencils on this union are the
+exceptional \(\lambda\)-family.
+
+In characteristic zero, the mate vectors supported on two projective
+translates on a fixed integral quartic span a lattice of rank at most one.
+Restriction to each translate's unique quadric gives generic normal order
+one, so two independent vectors would produce a forbidden singleton mate
+on that carrier. If a cyclic group of prime order preserves the carrier
+and acts transitively on the supported translates, all their weights are
+equal. In the \((4,5)\) example, \(w\mapsto-w\) exchanges the two curves
+and changes the quartic carrier, allowing the weights \(3,2\).
+[Fixed-carrier lattice](../../arguments/torus/fixed_surface_restriction_lifts.md#reverse-application-single-curve-exclusions-constrain-multi-curve-chow-cycles)
+· [Quartic generators](../../results/quartic_quintic_ideal_fiber.md#statement)
+
+For a proper \((6,6)\) pair on the same opposite translates with a
+carrier preserved by \(w\mapsto-w\), the involution–Bézout bound excludes
+\((5,4)\) and its reversal. If this carrier has only ordinary nodes,
+the nodal obstruction excludes the remaining unequal partitions.
+[Sextic bounds](../../arguments/torus/fixed_surface_restriction_lifts.md#involution--bezout-bound-and-the-remaining-sextic-locus)
 
 Conditional ADE classes and an exceptional-lattice budget refine
 the geometry; none covers arbitrary higher-degree equations.
@@ -533,8 +525,15 @@ The [H16 cycle parameterization](../../arguments/equations/chow_polytope_rigidit
 [R-0079](../../results/quartic_chow_pencil_classification.md) gives
 actual defining equations for every geometric pencil in the
 \((4,4)\) Chow-polytope fiber **in characteristic zero**.
-The characteristic-two specialization is a separate construction,
-not an extension of this uniqueness theorem. In every degree the
+The characteristic-two specialization gives a separate construction.
+In type \((4,5)\), every characteristic-zero proper CI ideal with an
+entire translated cycle is a diagonal translate of the explicit ideal.
+Fixing the full cycle leaves a smooth \(\mathbf G_m\) of ideals.
+Each has a unique quartic line \(kF\) and a unique quintic line in
+\(S_5/FS_1\). [Cycle image](../../results/quartic_quintic_cycle_image.md)
+· [Ideal fiber](../../results/quartic_quintic_ideal_fiber.md)
+
+In every degree the
 [trace tower](../../arguments/torus/chow_trace_cone_jets.md#a-sole-support-test-at-an-arbitrary-disjoint-line)
 excludes sole support if just one actual generator has a cone jet
 through degree four along a disjoint line. The coverage question is

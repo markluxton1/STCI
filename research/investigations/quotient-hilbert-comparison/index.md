@@ -220,15 +220,18 @@ and full endpoint-contact conditions, while inducing the required actual
 section-algebra presentation.
 [Proper-pencil criterion](../../arguments/torus_hilbert_boundary.md#complete-intersection-polynomial-and-a-proper-pencil).
 
-One bounded alternative is to construct or exclude an actual
-full-translated-cycle CI boundary with nonzero pure section defect \(D\),
-including moment-zero cases. The known exceptional quartic limits have
-ACM pure hulls, while the \((16,16)\) equation-layer control has a CI pure
-hull, despite their nonzero \(T\). Noninvariance of actual CIs and the
-appearance of endpoint corrections are already realized; the proposed
-test concerns section-hull data and its compatible source. It sits beside
-the interpolation and actual-family source problems, without claiming
-priority over a carrier-based section lift or modulus-compatible relation.
+Both intrinsic limits of an actual translated CI can have nonzero pure
+section defect \(D\) in characteristic zero. The normalized \((4,5)\)
+source has \(M_1=1\), which forces a nonstandard-parity class in each
+pure hull. At zero moment, a \((20,8)\) CI has the same non-ACM pure hull
+at both ends, with Rao classes in degrees five and thirty-nine, while
+the full endpoint correction lengths change from \((70,1064)\) to
+\((1096,38)\). The exceptional quartic limits and the \((16,16)\)
+equation-layer control instead have ACM pure hulls and nonzero endpoint
+correction \(T\). Thus the existence of \(D\) or \(T\) alone cannot
+decide which marked multiplications and endpoint maps two equations induce.
+[Sign and section defect](../../results/chow_acm_parity_vanishing.md#statement) ·
+[Balanced source and its two limits](../../arguments/torus/intrinsic_limits_linked_rao_defects.md#linked-rao-modules-and-fixed-chow-variation)
 
 ### What the presentation theorems already give
 

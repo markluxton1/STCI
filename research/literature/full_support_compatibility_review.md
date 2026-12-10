@@ -1,6 +1,6 @@
 # Literature and repository review: full support and marked jets
 
-**Scope, November 30, 2026.** The target is the necessary implication
+**Scope, November 30, 2026.** The proposed implication was
 actual homogeneous CI with entire translated cycle \(\Rightarrow M_1=0\),
 equivalently vanishing of its actual first-jet class \([ps-qr]\).
 This review examines two routes: complete cofactor compatibility and
