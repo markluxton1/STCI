@@ -1,0 +1,35 @@
+# Claim and source map
+
+These entries map the December 10 archive's P-numbered statements to the notes carrying their arguments. The right column gives the scope needed to use each statement. The current repository's extension or counterexample is linked where it changes how to read an archive claim.
+
+| Archive claims | Argument in this vault | Scope or correction |
+| --- | --- | --- |
+| P-001 | [Space-curve STCI problem and literature](Space-curve%20STCI%20problem%20and%20literature.md) | The broad integral-curve question and the current repository's fixed $C_0$ problem have different scope. |
+| P-002, P-003, P-004, P-005, P-011 | [Geometry and low-degree carriers of a rational quartic](Geometry%20and%20low-degree%20carriers%20of%20a%20rational%20quartic.md) | Unique smooth quadric, three equations, exclusion of a quadric or everywhere-smooth carrier, and the first possible degree of a thick nonquadric carrier. |
+| P-006 | [First Normal Factors on the Blowup](First%20Normal%20Factors%20on%20the%20Blowup.md) | First normal factor under the stated degree and genus condition. [Socle Layers and Euler Characteristic](Socle%20Layers%20and%20Euler%20Characteristic.md) compares the nef inequality and higher layers. |
+| P-007, P-013 | [Affine Charts and Fixed-Degree STCI](Affine%20Charts%20and%20Fixed-Degree%20STCI.md) | Criterion at infinity and fixed-degree constructibility. Individual positive-characteristic examples provide weaker arithmetic information than infinitely many fibers of one bounded type. |
+| P-008, P-028 | [Explicit positive-characteristic pairs for the monomial quartic](Explicit%20positive-characteristic%20pairs%20for%20the%20monomial%20quartic.md) | Explicit pairs, boundary checks, and the smaller $(4,p)$ family. |
+| P-009 | [The monomial quartic and its normal bundle](The%20monomial%20quartic%20and%20its%20normal%20bundle.md) | Balanced away from characteristic two, with the characteristic-two jump computed in charts. |
+| P-010 | [Primitive Triples and Quadratic Normal Transitions](Primitive%20Triples%20and%20Quadratic%20Normal%20Transitions.md) | Primitive triple obstruction in characteristic zero. The quadratic transition owner also gives an intrinsic line-lift criterion. |
+| P-012, P-014 | [Cuspidal projection in positive characteristic](Cuspidal%20projection%20in%20positive%20characteristic.md) | Published binomial construction and exact mate degrees for the specified carriers. |
+| P-015, P-032 | [Cartier Compression and Conductor Descent](Cartier%20Compression%20and%20Conductor%20Descent.md) | Actual Cartier index, normalization, and descent of the canonical section. The current normal-carrier Hodge test and low-index exclusions have additional scope. |
+| P-016, P-025, P-038, P-040 | [Quasiprimitive Multiplicity Five on the Rational Quartic](Quasiprimitive%20Multiplicity%20Five%20on%20the%20Rational%20Quartic.md) | Two numerical types, the $A=2D$ Fitting correction, and independent $(4,5)$ exclusion for $C_0$. R-0001 excludes every quartic carrier for this fixed curve. |
+| P-017, P-018, P-022 | [The thick sextic space and its first normal image](The%20thick%20sextic%20space%20and%20its%20first%20normal%20image.md) | The sextic vector space and exceptional image, the two-thick-carrier exclusion, and split exceptional directions. |
+| P-019, P-020, P-023, P-027, P-030, P-041 | [Split sextic residual roots and torsion](Split%20sextic%20residual%20roots%20and%20torsion.md) | Distinct normalization assumptions, surviving split weights, and the residual square restriction. A torsion condition persists under taking multiples of the mate. |
+| P-021, P-031 $(4,6)$ | [Mixed quartic and thick sextic carriers](Mixed%20quartic%20and%20thick%20sextic%20carriers.md) | The normalization step uses the regular-ratio branch. Poles require separate divisor data. These fixed-curve types are historical after R-0001. |
+| P-024 | [Local cohomology and quasi-cyclicity](Local%20cohomology%20and%20quasi-cyclicity.md), [All-stage obstruction through degree three](All-stage%20obstruction%20through%20degree%20three.md) | Defines the two targets and excludes constant and linear common-ancestor multipliers. The tempting ideal-intersection shortcut has a counterexample. |
+| P-026, P-031 $(4,5)$ | [Quartic and Quintic Jets and Pole Divisors](Quartic%20and%20Quintic%20Jets%20and%20Pole%20Divisors.md) | Exact regular-ratio calculation and finite nonregular strata. The latter were revised by P-038, while the local counterexample limits transfer to the regular branch. |
+| P-029 | [Complement Morphisms and the Rees Graph](Complement%20Morphisms%20and%20the%20Rees%20Graph.md) | Two sections on the complement and the graph of a regular pair. |
+| P-033, P-036 | [Chow Resultants and Schubert Pencils](Chow%20Resultants%20and%20Schubert%20Pencils.md) | The full universal-line resultant characterizes the cycle. The test on a Schubert pencil gives scoped exclusions. |
+| P-034, P-035 | [K-Theory and Gorenstein Thickenings](K-Theory%20and%20Gorenstein%20Thickenings.md) | The $K$-class condition recovers divisibility. Codimension-two graded Gorenstein provides the two-equation formulation. |
+| P-037 | [All-stage obstruction through degree three](All-stage%20obstruction%20through%20degree%20three.md) | Uniform in direct-limit stage for multipliers of bounded degree. |
+| P-039 | [Degree-four conormal rank one](Degree-four%20conormal%20rank%20one.md) | The residual rank-one locus contains coprime pairs with a nonconstant ratio. The pinned quartic tensor reduction constrains a smaller search locus. |
+| P-042 | [The seven multiplicity-six types](The%20seven%20multiplicity-six%20types.md) | Necessary quasiprimitive types in the historical $(4,6)$ problem. Their shapes do not assert realizability. |
+| P-043 | [Sparse coefficient certificate](Sparse%20coefficient%20certificate.md) | All stages for the explicit P-039 family. The rest of the quartic incidence and degree-uniform persistence are separate. |
+
+The later STCI record also organizes the arguments by what an actual pair determines. See [Full Initial Ideals and Actual Generators](Full%20Initial%20Ideals%20and%20Actual%20Generators.md) for R-0030, R-0065 and R-0093, [Socle Layers and Euler Characteristic](Socle%20Layers%20and%20Euler%20Characteristic.md) for R-0032 and R-0094, and [Quartic–Quintic Pairs and Translate Weights](Quartic%E2%80%93Quintic%20Pairs%20and%20Translate%20Weights.md) for R-0089 and R-0118. [Open questions and proof boundaries](Open%20questions%20and%20proof%20boundaries.md) connects these to the current research gaps.
+
+## Sources
+
+- Checkpoint · `Extraction continuation/Math Automation - Research record - Problem and claim ledger.md`.
+- Current proof navigation and scopes. [STCI index](https://github.com/markluxton1/STCI/blob/e35c79833eae0bc40fcfb452c5f44910fec4ccc8/research/INDEX.md) · [Open mathematics](https://github.com/markluxton1/STCI/blob/e35c79833eae0bc40fcfb452c5f44910fec4ccc8/research/investigations/proof-audit/open-items.md)

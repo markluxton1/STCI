@@ -27,6 +27,7 @@ translated mate, and they give opposite ratios.
 
 - [Mathematical introduction and proof routes](research/INDEX.md)
 - [Current open mathematics: start here](research/investigations/proof-audit/open-items.md)
+- [STCI Obsidian vault and reading routes](obsidian/Start%20here.md)
 - [Mathematical approaches and interfaces](research/MAP.md)
 - [Results and proof catalog](research/CATALOG.md)
 - [Literature and established theorems](research/literature/README.md)
