@@ -14,6 +14,8 @@ The central question is whether \(R=0\) can occur in characteristic zero. This n
 
 A quartic and a quintic can cut out exactly two translates in characteristic zero. One occurs with multiplicity three and the other with multiplicity two, at spectral marks \(1\) and \(-1\). Their first moment is \(1\), which disproves universal first-moment vanishing for translated intersections. The same integer equations specialize in characteristic two to a complete intersection supported solely on \(C\), with multiplicity five. [Equations and proof](research/results/quartic_quintic_nonzero_first_moment.md)
 
+In that bidegree every entire translated CI ideal in characteristic zero is a diagonal translate of the explicit one. Fixing its full Chow form leaves a smooth one-parameter family of ideals. [Classification and Hilbert limits](research/results/quartic_quintic_ideal_fiber.md)
+
 The [current research direction](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
 asks which arrangements two equations realize and what their spectral marks
 recover. Outside characteristic two, every entire translated mate on a

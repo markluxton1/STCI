@@ -137,7 +137,7 @@ general fixed-point theorem on these open fibers is available.
 
 ### Source parameter space and equal-degree Chow fibers
 
-The [independently reviewed resultant argument](chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) proves that the Chow morphism from the equal-degree proper-pencil locus is affine. A nonconstant complete fixed-Chow curve must leave that locus. In particular, a nonconstant intrinsic-torus orbit at fixed Chow cannot have both limiting pencils proper. The general fixed-point question in proper Chow fibers remains open.
+The [resultant argument](chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) proves that the Chow morphism from the equal-degree proper-pencil locus is affine. A nonconstant complete fixed-Chow curve must leave that locus. In particular, a nonconstant intrinsic-torus orbit at fixed Chow cannot have both limiting pencils proper. The [exceptional quartic fiber](quartic_hilbert_chow_limits.md#chow-closure-and-full-opposite-limits) and the [quartic–quintic fiber](../../results/quartic_quintic_ideal_fiber.md) contain no intrinsic-torus-fixed CI. Classifying the fibers that do contain one remains open.
 Universal embedded smoothing from reduced translated arrangements in
 the fixed ambient space is [false](actual_ci_chow_deformation_geometry.md#embedded-smoothing-from-reduced-translated-arrangements-is-closed):
 their closed sign fixed locus misses non-invariant sources, even when

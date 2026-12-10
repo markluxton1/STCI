@@ -124,7 +124,8 @@ provides the equation and cycle interfaces used below.
   reduces the possible profiles to \((4,1)\) and \((3,2)\).
   The latter occurs by [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md).
   [R-0118](../../results/quartic_quintic_cycle_image.md) excludes
-  the first profile and gives the exact cycle image.
+  the first profile and gives the exact cycle image. Reversing the link
+  on the realized profile recovers the [one-parameter family of CI ideals](../../results/quartic_quintic_ideal_fiber.md).
 - [Actual sign symmetry and ACMness](../../results/chow_acm_parity_vanishing.md)
   force \(M_1=0\), without a CI presentation or fixed Hilbert numerator,
   in characteristic different from two. Thus both invariant pure hulls

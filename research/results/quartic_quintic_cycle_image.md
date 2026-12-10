@@ -29,8 +29,8 @@ See the [complete argument](../../research/arguments/torus/quartic_quintic_cycle
 
 ## Limitations
 
-This classifies cycles, not realizing ideals. The proof additionally uses the partition and carrier reductions, algebraic liaison and ordinary normal-layer genus identity linked in the Argument.
+The proof uses the partition and carrier reductions, algebraic liaison and the ordinary normal-layer genus identity. For the realizing ideals, a second application of linkage recovers the two generators and gives a [smooth one-dimensional fixed-cycle fiber](quartic_quintic_ideal_fiber.md).
 
 ## Review
 
-The #205 reconstruction and the #214 connections review checked the partition reduction, residual genus and conormal rigidity, the marked A7 computation and Cartier parity. The conclusion is the exact characteristic-zero cycle image; realizing ideals remain open. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.
+The #205 reconstruction and the #214 connections review checked the partition reduction, residual genus and conormal rigidity, the marked A7 computation and Cartier parity. Their conclusion is the exact characteristic-zero cycle image. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence.

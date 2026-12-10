@@ -17,8 +17,11 @@ Every quintic generator \(G+LF\) of the known pair has only the
 [Endpoint contact proof](../../arguments/torus/quintic_endpoint_contact.md)
 The earlier partition bound also allowed \((4,1)\).
 [R-0118](../../results/quartic_quintic_cycle_image.md) excludes
-that orbit on all carriers. The realizing ideals over the \((3,2)\)
-orbit remain unclassified.
+that orbit on all carriers in characteristic zero. There the [fixed full-Chow
+fiber](../../results/quartic_quintic_ideal_fiber.md) of proper \((4,5)\) CI ideals is a smooth
+\(\mathbf G_m\). Its two Hilbert boundary points lose the CI presentation.
+The first possible mate on the remaining special mixed quintics with
+\(L\ne0\) has degree at least eight. [Exact quartic-mate locus](../../arguments/torus/quintic_mate_family.md#quartic-mates-in-the-mixed-family)
 
 For a proper characteristic-zero \((6,6)\) CI with an entire translated
 cycle, [one spectral mark forces a single supporting quartic](../../results/sextic_single_spectral_quadric.md).

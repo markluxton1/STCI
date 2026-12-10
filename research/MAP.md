@@ -187,7 +187,10 @@ weights. The \((3,2)\) example has five singular contacts on its heavier
 component. The simple-contact calculation excludes \((4,1)\) when all ten
 torus contacts are simple. [R-0118](results/quartic_quintic_cycle_image.md)
 excludes the remaining boundary and identifies the exact cycle image
-with the realized \((3,2)\) orbit.
+with the realized \((3,2)\) orbit. Over each full cycle in that orbit
+the [embedded CI fiber](results/quartic_quintic_ideal_fiber.md) is a
+smooth \(\mathbf G_m\). Linking the reduced support retains a single
+line bundle on the heavier component, which determines the quartic system.
 [Residual sections](arguments/torus/two_support_residual_conics.md) and [two-character contact calculation](arguments/torus/two_support_overlap_quadric_residual.md)
 The [general cofactor/spectral theorem](results/whole_cycle_cofactor_and_spectral_comparison.md)
 supplies generic cofactor divisibility, fixed-mate uniqueness and the

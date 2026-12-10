@@ -165,4 +165,5 @@ review of PRs #198 and #199. The earlier
 leave \((3,2)\) and \((4,1)\) on the two-character locus. The
 simple-contact argument there excludes \((4,1)\) when the
 heavier contact divisor avoids the endpoints and has ten simple
-points. The other \((4,1)\) cases remain open.
+points. The [full cycle classification](../../results/quartic_quintic_cycle_image.md)
+excludes the remaining \((4,1)\) cases.

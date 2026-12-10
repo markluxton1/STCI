@@ -265,7 +265,8 @@ coordinate change, for every quintic generator on the characteristic-zero
 simple-contact \((3,2)\) overlap where the heavy residual misses the
 endpoints and has ten simple contacts. There the quartic is forced to
 be the displayed \(F\), and the fixed-quartic classification determines
-its degree-five mate modulo \(F\).
+its degree-five mate modulo \(F\). The [residual-link proof](quartic_quintic_ideal_fiber.md)
+removes the contact hypotheses and identifies the full characteristic-zero CI fiber.
 [Simple-contact carrier characterization](../arguments/torus/two_support_overlap_quadric_residual.md#quintic-mates-with-simple-contact)
 
 ## Consequences

@@ -282,8 +282,11 @@ to UM1 on the two-character carrier. The
 [simple-contact comparison](two_support_overlap_quadric_residual.md#quintic-mates-with-simple-contact)
 characterizes the carrier of every \((3,2)\) source whose heavy
 contact divisor has ten simple points away from the endpoints. It
-excludes the \((4,1)\) profile under those hypotheses, leaving it open
-with endpoint or nonsimple contact. These profiles require the
+excludes the \((4,1)\) profile under those hypotheses. The
+[cycle theorem](../../results/quartic_quintic_cycle_image.md) excludes it
+on every carrier, and the [ideal classification](../../results/quartic_quintic_ideal_fiber.md)
+shows that every actual \((3,2)\) source has the ten simple contacts
+in characteristic zero. The cofactor tests for these profiles require the
 orders in (TS5). Their higher nilpotence prevents automatic use of the
 [square-zero Rao-socle descent](marked_pairing_rao_socle.md).
 The [higher-nilpotent pairing owner](higher_nilpotent_marked_pairing.md)

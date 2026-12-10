@@ -11,9 +11,10 @@ Over an algebraically closed field of characteristic zero, the entire cycle
 of any proper homogeneous \((4,5)\) complete intersection supported on
 translates \(C_{U,V}=[s^4:s^3t:Ust^3:Vt^4]\), \(UV\ne0\), is in the
 ambient diagonal orbit of \(3[C_{1,1}]+2[C_{1,-1}]\).
-Every member of that orbit is realized. This classifies cycles, not
-the realizing ideals. The characteristic-two collision is outside the
-statement.
+Every member of that orbit is realized. The [fixed-cycle ideal
+fiber](../../results/quartic_quintic_ideal_fiber.md) uses the same link
+with a different residual on the realized orbit. The characteristic-two
+collision is outside the statement.
 
 ## Reduction by liaison
 
@@ -153,5 +154,6 @@ standalone restriction on all carriers: it is a parity condition on
 the unique carrier remaining after this global rigidity argument.
 On that carrier any local Cartier combination of the two marked
 branches has even total coefficient. The proof does not extend this
-parity to arbitrary quartic carriers, and does not classify the
-embedded ideals over the realized cycle.
+parity to arbitrary quartic carriers. For the realized cycle the link
+instead retains one extra layer on the heavier branch, from which both
+ambient equations can be recovered.

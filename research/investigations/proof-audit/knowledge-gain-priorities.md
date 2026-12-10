@@ -95,7 +95,8 @@ multiplicities, or both.
   mark and hence the spectrum, leaving one common scale in the full cycle.
   The earlier partition bound also allowed \((4,1)\), and
   [R-0118](../../results/quartic_quintic_cycle_image.md) excludes
-  it. [Actual orbits
+  it. The [fixed full-cycle fiber](../../results/quartic_quintic_ideal_fiber.md)
+  of CI ideals is a smooth \(\mathbf G_m\) in characteristic zero. [Actual orbits
   and their closures](../../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum)
   The [ordinary quadric-pencil fibers](../../arguments/torus/two_support_overlap_quadric_residual.md#the-graph-fibers-distinguish-the-two-marks)
   distinguish the heavier mark of the explicit pair by punctual
@@ -130,15 +131,20 @@ A second weight direction would give a mate supported on one quartic.
 Its restriction to the other quartic would require more vanishing at
 the two shared endpoints than its degree allows. Two blowups give this
 bound on the larger family \(G_\kappa+LF\), so each carrier admitting
-an entire translated mate has a unique weight ray. Existence on special
-mixed parameters remains open.
+an entire translated mate has a unique weight ray. In characteristic zero
+a quartic mate occurs precisely for \(\kappa=1\) with arbitrary \(L\),
+or \((\kappa,L)=(-1,0)\). On the remaining special members with \(L\ne0\),
+the possible first mate degrees are \(8,12,\ldots\).
 [Endpoint contact proof](../../arguments/torus/quintic_endpoint_contact.md)
-· [Mixed family](../../arguments/torus/quintic_mate_family.md#varying-both-parameters)
+· [Quartic mates in the mixed family](../../arguments/torus/quintic_mate_family.md#quartic-mates-in-the-mixed-family)
 
 **Where to take the comparison.** [R-0118](../../results/quartic_quintic_cycle_image.md)
 identifies the entire quartic–quintic cycle image with the
-realized \((3,2)\) orbit. The realizing carriers and ideals are still
-open. In characteristic different from two, endpoint contact confines
+realized \((3,2)\) orbit. [R-0147](../../results/quartic_quintic_ideal_fiber.md)
+recovers every realizing quartic and quintic up to the torus action
+and generator changes. The link works because the surplus over the
+reduced pair is a line bundle on the heavier branch. In characteristic
+different from two, endpoint contact confines
 quintics through the two marked curves admitting a singleton mate to
 four codimension-five linear subspaces. The generic plane restriction
 gives a further singleton test through divisor classes and the
@@ -153,8 +159,9 @@ exceptional \((4,4)\) carriers have only balanced mates, in degrees
 divisible by four. On the overlap the residual quartics on the spectral
 quadrics give a contact bound, including the exclusion of endpoint-free
 residuals with smooth contacts on the heavier support. The explicit
-\((3,2)\) example realizes its whole arrangement orbit. The exact classification excludes \((4,1)\) on all carriers. The carriers and
-embedded ideals over the realized orbit remain unclassified.
+\((3,2)\) example realizes its whole arrangement orbit. Every realizing
+quartic in characteristic zero has the five singular torus contacts
+of the explicit quartic on its heavier branch.
 [Partition coverage](../../arguments/torus/chow_quintic_mate_partitions.md#3-the-characteristic-zero-frontier) · [Residual conics](../../arguments/torus/two_support_residual_conics.md) · [Overlap residual quartics](../../arguments/torus/two_support_overlap_quadric_residual.md)
 
 ## Retained research problems

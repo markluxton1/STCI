@@ -150,13 +150,12 @@ rules out that alternative.
 
 The residual quartic boundary supplies the earlier contact restrictions
 on \((4,1)\). [R-0118](../../results/quartic_quintic_cycle_image.md)
-extends the exclusion to the entire boundary. The \((3,2)\) witness
-also has positive residual speciality.
-If \(Y\) is its reduced support and \(R\) its once-link, the two cubic
-spaces \(H_US_1,H_hS_1\) in \((I_Y)_4\) already span an
-eight-dimensional subspace, since the cubics are coprime. The
-actual quartic equation space has dimension one. Thus the residual
-criterion gives \(h^1(\mathcal O_R(1))\ge7\).
+extends the exclusion to the entire boundary. Every \((3,2)\) source
+has residual speciality \(h^1(\mathcal O_R(1))=8\). Indeed the
+[resolution of the reduced support](../../results/quartic_quintic_ideal_fiber.md#the-extra-layer-of-the-link)
+gives \(\dim(I_Y)_4=9\), and the actual CI has one quartic generator.
+The [linkage identity](chow_moment_residual_speciality.md#1-a-low-degree-symmetry-criterion-from-linkage)
+gives their difference.
 The [degree-independent cubic continuation](chow_realization_moment_separation.md#multiple-supports-in-every-mate-degree)
 also proves balance for every \((3,b)\) source with at least two supports.
 For sources with every multiplicity at most two, the

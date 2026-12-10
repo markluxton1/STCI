@@ -433,8 +433,11 @@ at most \(e\), including excess at most four for \(b\ge9\). The
 retains its separate hypotheses. The known symmetric-power base and degree-specific spectral images do not determine
 the remaining source incidence. The [equal-degree Chow morphism](chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers)
 is affine on the proper-pencil locus. A nonconstant map from a connected
-reduced complete curve at fixed Chow must leave that locus. The general
-fixed-point question in proper Chow fibers remains open. Universal
+reduced complete curve at fixed Chow must leave that locus. The
+[exceptional \((4,4)\) example](chow_source_parameter_geometry.md#the-equivariant-restriction-is-the-relevant-intermediate-generality)
+and the [classified \((4,5)\) fiber](../../results/quartic_quintic_ideal_fiber.md)
+have no intrinsic-torus-fixed proper CI in the indicated fibers. Which
+other fibers contain a fixed CI remains open. Universal
 embedded smoothing from reduced translates in the fixed ambient space
 is [false](actual_ci_chow_deformation_geometry.md#embedded-smoothing-from-reduced-translated-arrangements-is-closed),
 although the sheared \((8,8)\) sources share a cycle with an explicit

@@ -285,7 +285,7 @@ scheme at a point where the conjugate carrier is singular.
 
 The [simple-contact comparison](two_support_overlap_quadric_residual.md#quintic-mates-with-simple-contact)
 excludes the \((4,1)\) profile on the stated open with ten simple
-contact points away from the endpoints. Endpoint or nonsimple contact
-remains open for that profile. The generic nilpotence orders describe
+contact points away from the endpoints. [R-0118](../../results/quartic_quintic_cycle_image.md)
+excludes that profile with arbitrary contact. The generic nilpotence orders describe
 the local layers; flatness, saturation, and specialization of higher
 power quotients require separate conditions.

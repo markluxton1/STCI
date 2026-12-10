@@ -93,6 +93,7 @@ mathematical rank.
 - [STCI-R-0088 — Whole-cycle cofactors, critical products and spectral annihilator maps](whole_cycle_cofactor_and_spectral_comparison.md).
 
 - [STCI-R-0089 — An actual quartic–quintic intersection with first spectral moment one](quartic_quintic_nonzero_first_moment.md).
+- [STCI-R-0147 — The embedded quartic–quintic ideals over the opposite weighted pair](quartic_quintic_ideal_fiber.md).
 
 - [STCI-R-0090 — Inverting the spectral map for translated quartic intersections](quartic_spectral_inverse.md).
 

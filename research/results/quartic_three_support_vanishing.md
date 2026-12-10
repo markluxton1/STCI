@@ -65,7 +65,8 @@ For arbitrary multiplicities, the remaining quartic-generator candidates
 have exactly two distinct supports and distinct spectral marks: the
 one-support case is excluded by R-0001. The \((4,5)\) profile \((3,2)\)
 is realized by [R-0089](quartic_quintic_nonzero_first_moment.md).
-The other possible profile \((4,1)\) remains open on varying carriers.
+The [cycle classification](quartic_quintic_cycle_image.md) excludes
+\((4,1)\) on every carrier in characteristic zero.
 
 ### Two-support reduction
 
@@ -99,9 +100,10 @@ Their degrees, their common tangent directions and the proper plane cuts
 of the CI exhaust the possible positions of \(L\).
 Every remaining source has common \(U,h\) and opposite spectral marks.
 After one diagonal change of coordinates its support is \(C_{1,1}\cup C_{1,-1}\).
-Its multiplicities are \((4,1)\) or \((3,2)\), up to interchange.
-Either choice gives \(M_1=(n_1-n_2)q_1\ne0\).
-[R-0089](quartic_quintic_nonzero_first_moment.md) realizes \((3,2)\).
+This reduction leaves multiplicities \((4,1)\) or \((3,2)\), up to
+interchange. Both candidates give \(M_1=(n_1-n_2)q_1\ne0\).
+Only \((3,2)\) occurs, with the [entire ideal fiber](quartic_quintic_ideal_fiber.md)
+obtained by transporting R-0089.
 
 On the two-character carrier each used quadric cuts the known translate
 and a residual curve of class \((3,1)\). At the heavier translate,
@@ -115,10 +117,9 @@ and [two-character contact proof](../arguments/torus/two_support_overlap_quadric
 
 This preservation of the full cycle also gives the [exact spectral and
 paired images](quartic_spectral_inverse.md) for mate degrees at least six
-with three or more distinct marks. In degree five the [two possible
-orbits](../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum)
-have disjoint interior spectral image from the one-mark diagonal, including
-after closure.
+with three or more distinct marks. In degree five the [spectral closure
+of the realized orbit](../arguments/torus/chow_quintic_mate_partitions.md#projective-closures-and-the-spectral-diagonal)
+misses the interior one-mark diagonal.
 
 ## Limitations
 

@@ -10,6 +10,10 @@ relations:
     from: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091]
     to: [STCI-F-0010]
     at: "#scope"
+  - kind: uses
+    from: [STCI-R-0118, STCI-R-0147]
+    to: [STCI-F-0010]
+    at: "#current-question-and-coordinate-hierarchy"
 ---
 # Chow cycles and realization by two homogeneous equations
 
@@ -42,7 +46,7 @@ defines the balanced locus, with \(M_1=-h_1/h_0\) on the translated
 interior. [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
 refutes UM1 in characteristic zero. Its proper \((4,5)\) pair has entire
 cycle \(3[C_+]+2[C_-]\) at spectral marks \(+1,-1\), so \(M_1=1\) and
-\(h_1\ne0\). The [complete (4,5) cycle classification](../../results/quartic_quintic_cycle_image.md) excludes the residual \((4,1)\) candidate by liaison, balanced conormal rigidity and marked Cartier parity. The actual characteristic-zero image is exactly the diagonal orbit of the realized \((3,2)\) cycle; this is stronger than the earlier two-orbit bound. The fixed-quartic single-support assertion remains open.
+\(h_1\ne0\). The [complete (4,5) cycle classification](../../results/quartic_quintic_cycle_image.md) excludes the residual \((4,1)\) candidate by liaison, balanced conormal rigidity and marked Cartier parity. The actual characteristic-zero image is the diagonal orbit of the \((3,2)\) cycle. Its [proper-CI fiber and both forgetful maps](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber) have an explicit description. One nonzero parameter moves the ideal over a fixed full Chow form, and a second moves its paired Chow factors over a fixed spectrum. Whether the fixed curve \(C_0\) is a set-theoretic complete intersection in unrestricted degrees remains open.
 Keep the homogeneous factors and all six Plücker coordinates in the
 [homogeneous invariant ring and classical quartic](../../arguments/torus/chow_section_spectral_geometry.md#homogeneous-intrinsic-invariants-and-the-classical-chow-factor).
 

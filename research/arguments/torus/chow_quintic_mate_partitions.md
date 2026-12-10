@@ -161,11 +161,8 @@ All paired arrangements of profile \((3,2)\) occur. The simultaneous
 ambient diagonal action on the example of R-0089 takes its pair of
 factors \([1:1:1],[1:1:-1]\) to any prescribed interior pair of the
 displayed form, carrying both equations and their multiplicities along.
-The same transitivity shows that the \((4,1)\) arrangement image is
-either the entire orbit or empty, according to whether one such pair
-exists. R-0118 excludes that orbit. Neither the older bound nor the
-exact classification specifies uniqueness for the realizing equations. [Explicit
-pair and cycle calculation](../../results/quartic_quintic_nonzero_first_moment.md#proof)
+R-0118 excludes the \((4,1)\) orbit. [Explicit pair and cycle
+calculation](../../results/quartic_quintic_nonzero_first_moment.md#proof)
 
 Within the realized \((3,2)\) arrangement, the intrinsic torus action
 \((z,x,y,w)\mapsto(z,\rho x,\rho^3y,\rho^4w)\) preserves both supported
@@ -174,9 +171,12 @@ same weighted cycle. The three terms in the quartic have weights
 \(3,8,13\), and the quintic has weights \(5,10,15\). Equality of two
 such ideals forces the one-dimensional quartic-generator spaces to
 agree, so the ratio of their parameters has fifth power one. For such
-a ratio both generators agree up to scalar. Thus the fixed arrangement
-contains a one-parameter orbit of distinct embedded ideals in the
-marked ambient space.
+a ratio both generators agree up to scalar. This orbit exhausts the
+fixed arrangement's proper-CI ideal fiber. Linking out the reduced
+support recovers the quartic and then the quintic modulo that quartic.
+In characteristic zero the fiber is a smooth \(\mathbf G_m\), and the
+pullback over the reduced two-dimensional Chow orbit is its product
+with that orbit. [Fixed-cycle fiber and both forgetful maps](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
 
 For the fixed quintic in R-0089, the Picard group of a residual plane
 cubic gives the weight ratio \(3:2\) and determines the mate system in

@@ -431,7 +431,8 @@ pencil section.
 The joint review of PRs #198 and #199 independently reconstructed the
 residual class, contact counts, first symbols, and quadratic-rank
 calculation, and checked the fixed-carrier section argument. The
-simple-contact result covers the locus with ten simple torus contacts.
-[R-0118](../../results/quartic_quintic_cycle_image.md) extends
-the \((4,1)\) exclusion to endpoint and nonsimple contact on varying
-quartic carriers.
+simple-contact result uses the ten distinct torus contacts. [R-0118](../../results/quartic_quintic_cycle_image.md)
+excludes \((4,1)\) on every quartic carrier. Conversely, [R-0147](../../results/quartic_quintic_ideal_fiber.md)
+shows that every actual \((3,2)\) pair in characteristic zero is a
+transport of the explicit ideal. Thus the contact calculation and the
+two intrinsic Hilbert limits above apply to its entire fixed-cycle CI fiber.

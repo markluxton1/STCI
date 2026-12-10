@@ -15,6 +15,11 @@ some are bounded exploratory models rather than certificate checkers.
 
 ## Mathematical entry points
 
+For the [quartic–quintic Chow fiber](../results/quartic_quintic_ideal_fiber.md#the-tangent-space-to-the-chow-fiber),
+run `python3 research/computations/verify_quartic_quintic_chow_fiber.py`.
+The specified projective differential minor is \(326\bmod1013\).
+This certifies rank at least 84 over the rationals in the 85-dimensional CI space.
+
 For the [quartic–quintic counterexample](../results/quartic_quintic_nonzero_first_moment.md),
 run `sh research/results/quartic_quintic_nonzero_first_moment.support/check.sh` with Singular.
 It computes the homogeneous primary decomposition over \(\mathbb Q\) and

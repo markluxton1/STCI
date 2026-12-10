@@ -176,5 +176,35 @@ In the larger parameter space, the two integral fibers at
 \((\kappa,L)=(1,0),(-1,0)\) exclude every fixed weight vector on at
 least one of them. The fixed-cycle loci are therefore proper closed
 subsets of the integral-carrier open, and the geometric generic member
-has no entire translated mate in any degree. The classification of
-existence on all special mixed parameters remains open.
+has no entire translated mate in any degree. In characteristic zero the
+degree-four locus is determined below. Higher primitive mate degrees on
+the remaining special mixed members are open.
+
+## Quartic mates in the mixed family
+
+In characteristic zero, \(G_\kappa+LF\) has a quartic mate with entire
+translated cycle exactly when \(\kappa=1\) (arbitrary \(L\)) or when
+\((\kappa,L)=(-1,0)\). Both loci already have mates in all degrees \(4j\).
+
+Indeed the only translates on the mixed carrier are the two marked
+curves, by the weight calculation above. The [cycle classification](../../results/quartic_quintic_cycle_image.md)
+forces weights \(3,2\) in one order. By the [embedded fiber](../../results/quartic_quintic_ideal_fiber.md),
+write the ideal as \((F_\lambda^\varepsilon,G_\lambda^\varepsilon)\),
+where \(\varepsilon=1\) keeps the heavier curve at \(C_+\) and
+\(\varepsilon=-1\) substitutes \(-w\) for \(w\) in those generators.
+Consequently \(G_\kappa+LF=cG_\lambda^\varepsilon+L'F_\lambda^\varepsilon\)
+for \(c\ne0\) and \(L'\) linear. Both quintics \(G_\kappa,G_\lambda^\varepsilon\)
+have weights divisible by five. A linear multiple of either quartic has
+weights in the four other residue classes. Thus \(G_\kappa=cG_\lambda^\varepsilon\).
+Comparing the coefficients of \(x^2H_U,\ y^2H_h,\ zxH_h,\ ywH_U\)
+gives \(c\lambda=1,\ c/\lambda=1,\ c=1,\ \kappa=c\varepsilon\).
+These products are independent since the coprime cubics \(H_U,H_h\)
+have no syzygy with quadratic coefficients.
+
+It follows that \(\lambda=1,\ \kappa=\varepsilon\) and
+\(LF=L'F_1^\varepsilon\). For \(\varepsilon=-1\) the two quartics are
+distinct and integral, so \(L=L'=0\). For \(\varepsilon=1\) the displayed
+pair works for every \(L\). At any other mixed parameter with \(L\ne0\),
+a first entire translated mate would have degree at least eight, since
+its degree is divisible by four by Bézout. For \(L=0,\ \kappa\ne\pm1\)
+the twisted-cubic proof above already excludes every degree.
