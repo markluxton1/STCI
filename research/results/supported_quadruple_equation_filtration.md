@@ -68,6 +68,6 @@ The image of \(T\) is \((X,Y)\overline H\).
 This is a local example along a marked line. The coexistence of torsion
 in \(Q\) and sole reduced support is compatible with vanishing of
 \(\Delta\). See the
-[open sole-support question](../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support).
+[sharp sole-support bound and fixed-quartic question](../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support).
 
 Torsion in both comparison modules survives while the defect vanishes.

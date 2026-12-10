@@ -408,8 +408,4 @@ retains the actual coefficient modules and the filtration induced
 on \(J/IJ\). The recursive family realizes a single page of incoming
 cancellations with arbitrary prescribed positive page and unbounded rank.
 
-The [extended Rees torsion comparison](normal-geometry/rees_equation_persistence.md#evidence-scope-and-the-remaining-geometric-bridge)
-still needs a general identification of its \(u\)-power filtration
-with the incoming differential filtration. The
-[punctual relative-defect question under sole support](../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support)
-also remains open.
+The [extended Rees comparison](../results/normal_koszul_rees_torsion_filtration.md) identifies these incoming images through each page with the image of the classes killed by the corresponding power of \(u\). For finite-free sole-support pairs with zero generic defect, the [small-length theorem](../results/small_length_relative_equation_defect.md) gives vanishing through length eight. In length nine, only \(d_1:E_1^{2,4}\to Q_5\) in the generically curvilinear case can contribute. The [two cubic cones](../results/minimal_punctual_equation_defect.md) exhibit its actual source and target.

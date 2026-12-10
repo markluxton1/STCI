@@ -47,7 +47,7 @@ has a nonzero kernel. If \(B\ge\lfloor r/2\rfloor\), a kernel exists by dimensio
 
 The [one-step package](../../arguments/torus/toric_torsion_and_endpoint_contacts.md#boundary-one-step-obstruction-and-endpoint-geometry) is more restrictive: it fixes an embedded lower thickening, its equation module and permissible socle boundary. One must establish that the geometric boundary actually induces the proposed modification of the **correct obstruction bundle**, rather than applying an arbitrary twist to an unrelated cohomology class. In general a nonzero linear kernel need not meet the proper decomposable locus. On the fully Gorenstein-admissible \(C_0\) locus in the preceding degree range, the determinant is already zero, and the remaining actual-source test is the fixed-surface criterion.
 
-The [Delta-embedding package](../../arguments/normal-geometry/rees_equation_persistence.md#the-equation-filtration-conormal-torsion-and-specialization) addresses a different local comparison defect. It is not interchangeable with the repair divisor, with the saturated first-relation defect or with a residual projective curve. See the [open sole-support question](open_normal_geometry.md#punctual-relative-defect-under-sole-support).
+The [Delta-embedding package](../../arguments/normal-geometry/rees_equation_persistence.md#the-equation-filtration-conormal-torsion-and-specialization) addresses a different local comparison defect. It is not interchangeable with the repair divisor, with the saturated first-relation defect or with a residual projective curve. See the [sharp sole-support bound and fixed-quartic question](open_normal_geometry.md#punctual-relative-defect-under-sole-support).
 
 
 ## 3.13 Characteristic is part of the mechanism

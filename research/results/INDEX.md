@@ -103,3 +103,11 @@ mathematical rank.
 - [STCI-R-0139 — Finite exceptional support](finite_exceptional_support_test.md).
 - [STCI-R-0140 — Sharp reduced quadric-label collision](isolated_shared_quadric_collision.md).
 - [STCI-R-0141 — Mixed sextic marked ruling and singular point](sextic_mixed_triple_quadric_ruling.md).
+
+## Relative normal equations
+
+- [STCI-R-0142 — Low-degree normal socle over a DVR](low_weight_relative_normal_socle.md).
+- [STCI-R-0143 — High-weight equations in a curvilinear multiple curve](curvilinear_equations_in_high_weights.md).
+- [STCI-R-0144 — Relative equation defects through length eight and the remaining map at nine](small_length_relative_equation_defect.md).
+- [STCI-R-0145 — Normal Koszul pages and deformation torsion](normal_koszul_rees_torsion_filtration.md).
+- [STCI-R-0146 — A punctual equation defect at the minimum length nine](minimal_punctual_equation_defect.md).

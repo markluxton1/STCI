@@ -150,6 +150,11 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0139](results/finite_exceptional_support_test.md) | A finite exceptional-thickening test for sole support | degree exhaustion and Artinian nilpotence: accepted | [scope](results/finite_exceptional_support_test.md#scope) |
 | [STCI-R-0140](results/isolated_shared_quadric_collision.md) | A sharp reduced translated CI with a collision of quadric labels | explicit sextic-octic family and invariant lower bound: accepted | [scope](results/isolated_shared_quadric_collision.md#scope) |
 | [STCI-R-0141](results/sextic_mixed_triple_quadric_ruling.md) | Marked ruling and singular point for the mixed sextic triple | normal coefficient and restriction to the ruling: accepted | [scope](results/sextic_mixed_triple_quadric_ruling.md#scope) |
+| [STCI-R-0142](results/low_weight_relative_normal_socle.md) | Low-degree normal socle and relative equation cancellations over a DVR | two multiples in the first normal relation: accepted | [scope](results/low_weight_relative_normal_socle.md#scope) |
+| [STCI-R-0143](results/curvilinear_equations_in_high_weights.md) | High-weight equation comparison in a curvilinear multiple curve | reduction by a tangent parameter and the last ordinary layer: accepted | [scope](results/curvilinear_equations_in_high_weights.md#scope) |
+| [STCI-R-0144](results/small_length_relative_equation_defect.md) | Vanishing of the relative equation defect through transverse length eight | low-degree socles and lifting the high-weight equations: accepted | [scope](results/small_length_relative_equation_defect.md#scope) |
+| [STCI-R-0145](results/normal_koszul_rees_torsion_filtration.md) | Normal Koszul pages and torsion in the deformed equation module | exact couple of the extended Rees normal Koszul complex: accepted | [scope](results/normal_koszul_rees_torsion_filtration.md#scope) |
+| [STCI-R-0146](results/minimal_punctual_equation_defect.md) | A sole-supported length-nine complete intersection with a punctual equation defect | two cubics, a truncated parameter and the weight-five differential: accepted | [scope](results/minimal_punctual_equation_defect.md#scope) |
 
 ## Arguments
 
@@ -380,6 +385,11 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0139: degree exhaustion and Artinian nilpotence; joint premises []; proof `research/arguments/normal-geometry/exceptional_jet_and_flag_comparison.md#finite-exceptional-support-test`; review accepted, reconstructed at `#review`.
 - STCI-R-0140: explicit sextic-octic family and invariant lower bound; joint premises []; proof `research/arguments/torus/translated_quadric_collision_controls.md#3-two-exact-sexticoctic-controls`; review accepted, reconstructed at `#review`.
 - STCI-R-0141: normal coefficient and restriction to the ruling; joint premises [STCI-R-0094]; proof `research/arguments/carriers/sextic_exceptional_order_histories.md#3-a-repeated-ruling-and-a-forced-singular-point-in-the-surviving-mixed-case`; review accepted, reconstructed at `#review`.
+- STCI-R-0142: two multiples in the first normal relation; joint premises [STCI-R-0065]; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0143: reduction by a tangent parameter and the last ordinary layer; joint premises [STCI-R-0030]; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0144: low-degree socles and lifting the high-weight equations; joint premises [STCI-R-0030, STCI-R-0065, STCI-R-0142, STCI-R-0143]; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0145: exact couple of the extended Rees normal Koszul complex; joint premises [STCI-R-0030, STCI-R-0065]; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0146: two cubics, a truncated parameter and the weight-five differential; joint premises [STCI-R-0030, STCI-R-0065, STCI-R-0144]; proof `#proof`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -458,7 +468,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0027: no declared backlinks.
 - STCI-R-0028: no declared backlinks.
 - STCI-R-0029: no declared backlinks.
-- STCI-R-0030: premise of STCI-R-0031 (two-chart fourth-order lifts and filtered comparison); premise of STCI-R-0060 (length-five algebra and explicit cancellation); premise of STCI-R-0063 (two normal cones and the two lowest equation degrees); premise of STCI-R-0064 (finite free algebra and full equation filtration); premise of STCI-R-0065 (shifted normal Koszul filtration and comparison on representatives); premise of STCI-R-0066 (full initial ideal, strict shifted resolution, and integral perturbation); premise of STCI-R-0067 (entrywise Koszul identities and the sharp DVR family); premise of STCI-R-0068 (filtered syzygy lifting and actual fiber calculation); premise of STCI-R-0069 (free supported algebra and full equation filtration).
+- STCI-R-0030: premise of STCI-R-0031 (two-chart fourth-order lifts and filtered comparison); premise of STCI-R-0060 (length-five algebra and explicit cancellation); premise of STCI-R-0063 (two normal cones and the two lowest equation degrees); premise of STCI-R-0064 (finite free algebra and full equation filtration); premise of STCI-R-0065 (shifted normal Koszul filtration and comparison on representatives); premise of STCI-R-0066 (full initial ideal, strict shifted resolution, and integral perturbation); premise of STCI-R-0067 (entrywise Koszul identities and the sharp DVR family); premise of STCI-R-0068 (filtered syzygy lifting and actual fiber calculation); premise of STCI-R-0069 (free supported algebra and full equation filtration); premise of STCI-R-0143 (reduction by a tangent parameter and the last ordinary layer); premise of STCI-R-0144 (low-degree socles and lifting the high-weight equations); premise of STCI-R-0145 (exact couple of the extended Rees normal Koszul complex); premise of STCI-R-0146 (two cubics, a truncated parameter and the weight-five differential).
 - STCI-R-0031: no declared backlinks.
 - STCI-R-0032: premise of STCI-R-0033 (quadratic relation lifting and factor extraction); recorded reference from STCI-R-0033 (dependencies group [STCI-R-0032]).
 - STCI-R-0033: no declared backlinks.
@@ -493,7 +503,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0062: premise of STCI-R-0063 (two normal cones and the two lowest equation degrees).
 - STCI-R-0063: no declared backlinks.
 - STCI-R-0064: no declared backlinks.
-- STCI-R-0065: premise of STCI-R-0066 (full initial ideal, strict shifted resolution, and integral perturbation); premise of STCI-R-0068 (filtered syzygy lifting and actual fiber calculation).
+- STCI-R-0065: premise of STCI-R-0066 (full initial ideal, strict shifted resolution, and integral perturbation); premise of STCI-R-0068 (filtered syzygy lifting and actual fiber calculation); premise of STCI-R-0142 (two multiples in the first normal relation); premise of STCI-R-0144 (low-degree socles and lifting the high-weight equations); premise of STCI-R-0145 (exact couple of the extended Rees normal Koszul complex); premise of STCI-R-0146 (two cubics, a truncated parameter and the weight-five differential).
 - STCI-R-0066: no declared backlinks.
 - STCI-R-0067: no declared backlinks.
 - STCI-R-0068: no declared backlinks.
@@ -570,3 +580,8 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0139: no declared backlinks.
 - STCI-R-0140: no declared backlinks.
 - STCI-R-0141: no declared backlinks.
+- STCI-R-0142: premise of STCI-R-0144 (low-degree socles and lifting the high-weight equations).
+- STCI-R-0143: premise of STCI-R-0144 (low-degree socles and lifting the high-weight equations).
+- STCI-R-0144: premise of STCI-R-0146 (two cubics, a truncated parameter and the weight-five differential).
+- STCI-R-0145: no declared backlinks.
+- STCI-R-0146: no declared backlinks.

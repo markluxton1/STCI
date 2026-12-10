@@ -508,8 +508,8 @@ Hence (6) is NOT a bound on all raw initial-equation torsion unless
 Delta=0. Higher spectral cancellations must be retained. See the
 [normal Koszul comparison](../results/normal_koszul_comparison_defect.md)
 for the spectral argument and the
-[open sole-support question](../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support)
-for the remaining existence problem.
+[sole-support example](../results/minimal_punctual_equation_defect.md)
+for a nonzero punctual defect at the least possible transverse length.
 
 ### 7. What has been gained and what remains
 

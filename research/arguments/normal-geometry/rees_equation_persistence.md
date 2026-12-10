@@ -108,7 +108,7 @@ locates the statements, proofs, and scoped reviews of the entry-ideal
 annihilator and cubic sharpness (R-0067), the characteristic-zero punctual
 family with actual residual support (R-0068), and the supported quadruple
 whose torsion survives in \(G\) (R-0069). See the
-[open sole-support question](../../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support).
+[sharp sole-support bound and fixed-quartic question](../../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support).
 
 <a id="delta-rees-specialization-proposal"></a>
 <a id="delta-rees-specialization-review"></a>
@@ -324,7 +324,7 @@ with weights \(a,2,b+1\), respectively. Thus
 \]
 For fixed \(b\), varying \(a\in\{2,\ldots,b-1\}\) leaves this graded defect unchanged but changes the parameter-torsion exponent \(b-a\). The full equation module also records the surviving weights \(a,2\); the claim of unchanged data concerns \(\Delta\), not all filtered invariants.
 
-This duration matches the normal-Koszul cancellation weight gap: the relation \(YF-X^{a-1}G\) has source weight \(a+1\), the killed equation has weight \(b+1\), and their gap is \(b-a\). Here the explicit calculation establishes the match; no general classification of all relative torsion modules by spectral-sequence pages is claimed.
+This duration matches the normal-Koszul cancellation weight gap: the relation \(YF-X^{a-1}G\) has source weight \(a+1\), the killed equation has weight \(b+1\), and their gap is \(b-a\). The [general page formula](../../results/normal_koszul_rees_torsion_filtration.md) recovers the same duration from the incoming filtration.
 
 If integral algebraic carriers are desired, the same local ideal is realized by
 \[
@@ -341,7 +341,7 @@ The geometric meaning is now precise: \(\Delta\) detects the failure of the cono
 
 Promising questions are therefore intrinsic and separate:
 
-1. Determine the \(u\)-power filtration of \(\mathscr E\) as sheaves on \(C\), and its precise relation to the incoming normal-Koszul differential filtration already identified in the predecessor. Over a transverse field one has elementary-divisor blocks; over \(\mathcal O_C[u]\) there need not be a compatible splitting.
+1. The [page formula](../../results/normal_koszul_rees_torsion_filtration.md) identifies the \(u\)-power layers as sheaves on \(C\). What additional extension data recovers \(\mathscr E\) from its layers over \(\mathcal O_C[u]\)?
 2. Study curve-parameter base change of the exact sequence (8). Formation of \(\Delta\) can fail to commute with specialization on \(C\); this should be expressed using explicit Tor terms rather than inferred from deformation-parameter flatness.
 3. Compare the distinct modules \(\mathscr V\) and \(\mathscr E\) while preserving the carrier source lines and all conormal maps. The smooth-carrier example proves that one cannot replace either invariant by the other.
 4. Investigate local freeness of \(\mathscr N\) over \(\mathcal O_C[u]\), which is stronger than \(\Delta=0\), and identify the additional saturation conditions on the filtered equation bundle that it requires.
@@ -499,7 +499,7 @@ normal cone and of the defect itself.
 
 The normal-Koszul edge filtration, generic count, punctual torsion family and recursive cancellation family were independently reconstructed in the inherited source state. The annihilator and full Rees-persistence arguments received separate reconstructions, including the exact entry ideal, all syzygies and the distinction between k[u]-flatness and O_C[u]-flatness. The supported quadruple's full initials were checked against its displayed free base-module basis; sampled Rees computations are supplemental rather than the arbitrary-parameter proof. Exact implementations remain in the [conormal-annihilator checker](../../computations/verify_delta_conormal_annihilator_2026_10_24.m2), [Rees equation-module checker](../../computations/verify_delta_rees_equation_module_2026_10_24.m2), [singular identity checker](../../computations/verify_delta_singular_identities_2026_10_24.py), and [singular-family checker](../../computations/verify_delta_singular_families_2026_10_24.m2).
 
-There is no established general sheaf-level identification between the u-power filtration of the persistence module and each page of the incoming normal-Koszul differential filtration. The [extended Rees duration family](#6-the-torsion-duration-refines-delta-an-exact-family) proves its own page/duration match. Over O_C[u] the persistence module need not split into compatible elementary blocks. Nor does local realization supply actual homogeneous equation source lines on P3. The [punctual relative-defect question under sole support](../../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support) remains open.
+[R-0145](../../results/normal_koszul_rees_torsion_filtration.md) identifies the incoming page filtration with torsion killed by successive powers of \(u\), including the weight shifts. A splitting over \(\mathcal O_C[u]\) and realization by global homogeneous equations require separate input. For the [punctual relative-defect question under sole support](../../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support), the [cubic example](../../results/minimal_punctual_equation_defect.md) realizes the unique possible incoming differential at the sharp minimum of nine.
 
 ### Characteristic reach
 

@@ -85,8 +85,7 @@ needs the full filtration and compatible chart lifts. The relative
 [normal Koszul construction](normal_koszul_comparison_defect.md)
 has its own proof and indexing.
 
-The [punctual relative-defect question under sole support](../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support)
-remains open. The
+For finite-free sole-support pairs in the split formal model with \(\Delta_\eta=0\), [R-0144](small_length_relative_equation_defect.md) gives \(\Delta=0\) through length eight. The [rank-nine cubic pair](minimal_punctual_equation_defect.md) attains that minimum with sole support and zero defect on both actual fibers. The
 [degree-four counterexample](initial_equation_cancellation_counterexample.md)
 has nonzero generic defect after adjoining a curve parameter. The
 [supported length-five specialization](supported_length_five_defect_specialization.md)

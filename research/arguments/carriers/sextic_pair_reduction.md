@@ -74,6 +74,8 @@ has a nonempty finite nonprimitive locus, although its generic transverse
 algebra is curvilinear. The number of its distinct points is at most
 \(\deg T\) in the corresponding row.
 
+For the relative comparison of normal equations, the [length-nine restriction](../../results/small_length_relative_equation_defect.md#transverse-specialization-and-projective-scope) leaves only \(d_1:E_1^{2,4}\to Q_5\), supported on \(D_2=A\). At a point where \(A=0\) the quadratic coefficient of a normal parameter transverse to \(L\) is regular. Subtracting that multiple of the square of a generator of \(L\) lifts the parameter to generic order three. Thus the relative equation defect vanishes there, including everywhere in the characteristic-zero general-ADE-carrier case. The ordinary-layer torsion can still have divisor \(9T\).
+
 This uses the characteristic-free Frobenius-functional and lattice proofs;
 it does not divide by nine or assume the ordinary layers are locally free.
 Independent reconstruction checked the all-pair order reduction, the

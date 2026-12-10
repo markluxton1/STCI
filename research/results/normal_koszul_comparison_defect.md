@@ -109,6 +109,6 @@ attains the transverse lower bound. The
 [punctual family with residual support](punctual_comparison_defect_family.md)
 has degree-three defect over a curve. The comparison concerns local
 equations. See the
-[open sole-support question](../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support).
+[sharp sole-support bound and fixed-quartic question](../frameworks/formal-normal-geometry/open_normal_geometry.md#punctual-relative-defect-under-sole-support).
 
-The incoming images form a filtration, not a canonical direct-sum decomposition.
+The [extended Rees page formula](normal_koszul_rees_torsion_filtration.md) identifies the cumulative images and successive \(u\)-power layers, preserving their coefficient modules and weight shifts.

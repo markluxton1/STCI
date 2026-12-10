@@ -99,4 +99,4 @@ family lies outside the [sole-support question](../frameworks/formal-normal-geom
 The marked line calculation concerns local equations in characteristic zero.
 It gives no global equations for the fixed quartic.
 
-This family has residual generic support.
+The [page and torsion calculation](normal_koszul_rees_torsion_filtration.md#a-punctual-family-and-its-actual-slice) gives the complete \(u\)-torsion module and identifies the different incoming page on the actual closed slice.

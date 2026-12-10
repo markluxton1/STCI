@@ -472,6 +472,12 @@ not contradict the embedded osculating obstruction.
   structural inputs to P-016; none of these sources eliminates the two
   rational-quartic \((4,5)\) types by itself.
 
+Manolache's 1994 Theorem 3.3 classifies the local embedded lci models through multiplicity six over an algebraically closed field of characteristic different from two and three, on smooth support of codimension at least two. In §4.3, p. 189, exchanging \(x,y\) and taking \(\alpha=-t,\ \beta=0\) gives the [supported length-five equations](../results/supported_length_five_defect_specialization.md). The [ordinary normal-equation comparison](../results/small_length_relative_equation_defect.md) for these families works in every characteristic. [Published paper](https://doi.org/10.1002/mana.19941670108) · [Author's text](https://www.academia.edu/3408078/Multiple_Structures_on_Smooth_Support)
+
+### Plane cubic pencils with a single base point
+
+Kollár's Example 46, equation (46.1), and Moschetti–Pirola–Stoppino's Example 5.4 for \(b=0\) give the precise cubic pencil used in [R-0146](../results/minimal_punctual_equation_defect.md#projective-realization-and-the-plane-pencil). Kollár derives it from the two branch contacts at a node. Moschetti–Pirola–Stoppino classify the pencil over \(\mathbb C\) with one base point, smooth general member and all members irreducible. R-0146 computes the relative equation defect along the marked axis of its cone in any characteristic. [Kollár, Example 46](https://arxiv.org/pdf/2407.08051#page=17) · [Moschetti–Pirola–Stoppino, Example 5.4 and Proposition 6.1](https://arxiv.org/pdf/2407.04569#page=9)
+
 ### Ellia
 
 Philippe Ellia, “Complete intersections primitive structures on space curves,”

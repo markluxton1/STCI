@@ -70,8 +70,7 @@ already gives \(\Delta=0\). Thus a separate nonzero punctual
 \(\Delta\) is not an additional gate in the saturated-root sector
 where R-0010 gives normal flatness. Its actual homogeneous symbol image,
 higher embedded obstructions and global generator extension remain
-substantive constraints. Outside that locus the relative defect and the
-defect of an actual transverse slice require separate calculations.
+substantive constraints. Away from normal flatness the [small-length theorem](../../results/small_length_relative_equation_defect.md) still gives relative vanishing through length eight in its finite-free sole-support scope. The actual transverse slice can acquire a defect.
 
 This document supplies the mechanism view; the linked current proof owners contain the actual arguments and their scope.
 
