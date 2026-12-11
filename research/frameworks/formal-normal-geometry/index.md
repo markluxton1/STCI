@@ -15,7 +15,7 @@ relations:
     to: [STCI-F-0003]
     at: "#classical-primitive-exclusion-and-the-fixed-nonprimitive-defect"
   - kind: uses
-    from: [STCI-R-0149]
+    from: [STCI-R-0150]
     to: [STCI-F-0003]
     at: "#fixed-setup"
 ---

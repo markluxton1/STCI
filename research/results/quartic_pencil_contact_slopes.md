@@ -1,5 +1,5 @@
 ---
-id: STCI-R-0149
+id: STCI-R-0150
 type: result
 title: Maximum transverse contact in a quartic pencil with fixed first normal equation
 scope: "#scope"

@@ -301,7 +301,7 @@ systems, as the two opposite realizations in the pencil show.
 On the displayed quartic, \(G^j\) also spans the entire degree-\(5j\)
 system of contact at least \(3j\) on \(C_+\) modulo the carrier, allowing
 arbitrary residual curves. Higher normal terms of the quartic can remove
-this space. [Maximum contact on the deformed carriers, R-0149](quartic_pencil_contact_slopes.md).
+this space. [Maximum contact on the deformed carriers, R-0150](quartic_pencil_contact_slopes.md).
 
 In characteristic zero the exhibited cycle has two support components.
 [R-0118](quartic_quintic_cycle_image.md) excludes the remaining
