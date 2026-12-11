@@ -441,6 +441,9 @@ its leading possible variation on translated arcs is the quadratic residue
 of their first-layer variations. The [endpoint determinant factorization](../../arguments/torus/opposite_endpoint_moment_compatibility.md)
 separates the moment from a cyclicity factor. Missing-coefficient evaluation
 has ranks twelve and fifteen in that family, despite the fixed cycle.
+The [quartic–quintic control](../../arguments/torus/opposite_endpoint_moment_compatibility.md#the-quarticquintic-counterexample-has-full-evaluation-rank)
+has full evaluation rank five at both generic endpoints. The larger
+vanishing locus of \(D_1=M_1D_0\) still does not contain the actual CI image.
 The degree-\((8,8)\) [reduced Chow specialization](../../arguments/torus/actual_ci_chow_deformation_geometry.md#a-reduced-chow-approach-need-not-lift-through-the-embedded-source)
 reaches that Chow point through the unsheared source. The non-invariant
 embedded source cannot be a Hilbert limit of reduced translated
@@ -616,15 +619,27 @@ give flat re-formed reduced unions on constant-polynomial strata and
 section spaces for prescribed individual vanishing orders. The
 [two endpoint evaluation filtrations](../../arguments/torus/arrangement_endpoint_delta.md#the-exact-two-endpoint-rank-formula)
 compute the gluing lengths by finite rank tests on distinct markings. In the
-[reduced quartic case](../../arguments/torus/arrangement_endpoint_delta.md#the-reduced-44-locus-as-two-affine-line-incidence-conditions),
+[reduced quartic case](../../arguments/torus/arrangement_strata_and_orders.md#2-intrinsic-endpoint-planarity-and-the-four-component-threshold),
 nonvertical collinearity in both endpoint planes gives gluing lengths
-\((18,18)\). Actual \((4,4)\) realization further requires both lines to
-avoid the toric vertex \([1:0:0]\) in their respective planes. A reduced CI
+\((18,18)\). For four distinct interior marks, collinearity in both planes
+and absence of a common quadric characterize the reduced \((4,4)\) CI.
+In the affine line equations this is the condition that both lines avoid
+their toric vertex \([1:0:0]\). A reduced CI
 arrangement with at least five components must be nonplanar at an endpoint,
 so the [dual-planar Rees
 models](../../arguments/torus/relative_arrangement_blowup_family.md#8-a-higher-m-planar-locus-and-a-rigidity-threshold)
 do not cover those arrangements. General Rees specialization, flat
 collision lifts and joint intersection lengths require additional arguments.
+
+For a specified pure embedded lift, the [filtered endpoint section test](../../arguments/torus/endpoint_plane_section_ci_test.md#the-finite-algebra-and-the-test)
+recognizes global homogeneous CI using the whole length-\(4m\) cut and
+the Euler characteristic of the curve. The moving-plane [joint liaison
+comparison](../../arguments/torus/chow_endpoint_plane_filtrations.md#7-simultaneous-blowup-one-liaison-problem-for-both-endpoints)
+instead measures equation-recovery ambiguity for an actual pair using
+the length-\(3m\) endpoint pieces in the two pencils. The filtered test
+is pointwise on embedded lifts. The uniform problem is to constrain those
+schemes and their compatibility with one pair of global equations over a
+prescribed weighted arrangement.
 
 **Actual image and single support.** The \((4,5)\) witness lies outside
 the balanced locus. The single-support points still require a separate

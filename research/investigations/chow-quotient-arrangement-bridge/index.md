@@ -55,6 +55,14 @@ the mark \(+1\) and two of \(-1\). The sign-invariant and other
 restricted vanishing results remain useful for comparing realization
 strata. A sole-supported complete intersection remains open.
 
+The [paired endpoint line criterion](../../arguments/torus/arrangement_strata_and_orders.md#2-intrinsic-endpoint-planarity-and-the-four-component-threshold)
+explains the missing coefficient for four distinct translates in a reduced
+\((4,4)\) CI. For the repeated R-0089 cycle, the [generic endpoint evaluation](../../arguments/torus/opposite_endpoint_moment_compatibility.md#the-quarticquintic-counterexample-has-full-evaluation-rank)
+has full rank at both ends even after allowing rank loss from noncyclicity.
+The [filtered plane-section criterion](../../arguments/torus/endpoint_plane_section_ci_test.md#the-finite-algebra-and-the-test)
+addresses recognition on a specified embedded lift. Uniform compatibility of
+the actual cuts over a weighted configuration remains a source question.
+
 The November 23 source reassessment identifies a concrete source question. Actual
 sign symmetry yields stronger carrier and source-plane exclusions, but
 sign-breaking repeated CI controls already exist. The direct conjugate-pair

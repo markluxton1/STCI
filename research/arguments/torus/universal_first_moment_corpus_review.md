@@ -229,7 +229,9 @@ is \(M_1\) times the cyclicity determinant. The actual fixed-cycle family
 has evaluation ranks twelve and fifteen, so this identifies the source
 of extra rank loss in the old endpoint-slope comparison. Replacing the
 characteristic polynomial by the minimal polynomial instead loses the
-generic lengths. Proportional root lengths transfer balance from an
+generic lengths in general. The [quartic–quintic counterexample](opposite_endpoint_moment_compatibility.md#the-quarticquintic-counterexample-has-full-evaluation-rank)
+has full evaluation rank at both generic endpoints, so even the determinant
+that permits extra vanishing fails as a universal CI condition. Proportional root lengths transfer balance from an
 independently depressed polynomial; uniform finite flatness is sufficient
 but unnecessarily strong for the numerical implication. Neither the
 joint-recovery liaison map nor opposite-chain equivalence constructs that

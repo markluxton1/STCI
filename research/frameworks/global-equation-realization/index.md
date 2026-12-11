@@ -158,7 +158,9 @@ whole-cycle incidence, not on unrestricted source tangents. The
 [endpoint factorization](../../arguments/torus/opposite_endpoint_moment_compatibility.md)
 likewise shows why missing-coefficient rank loss alone does not recover
 weighted balance when the spectral element fails to generate the actual
-algebra. Neither calculation replaces full translated-support conditions.
+algebra. The [quartic–quintic pair](../../arguments/torus/opposite_endpoint_moment_compatibility.md#the-quarticquintic-counterexample-has-full-evaluation-rank)
+is cyclic and has full evaluation rank at both ends, so even an actual
+entire-translated CI need not have rank loss.
 
 ### Sign projection and marked norm descent
 

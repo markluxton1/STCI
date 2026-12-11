@@ -109,8 +109,10 @@ stay fixed. Thus the endpoint cyclicity hypothesis is genuine embedded
 source data even when the entire paired Chow cycle has been recovered.
 
 The [missing-coefficient determinant](../../arguments/torus/opposite_endpoint_moment_compatibility.md)
-is exactly the moment times a cyclicity determinant. Its rank changes from
-twelve to fifteen in this actual fixed-cycle family. The minimal polynomial
+is exactly the moment times a cyclicity determinant. It vanishes throughout
+this balanced family, while the evaluation rank changes from twelve to
+fifteen. The [quartic–quintic control](../../arguments/torus/opposite_endpoint_moment_compatibility.md#the-quarticquintic-counterexample-has-full-evaluation-rank)
+has full evaluation rank five at both ends. The minimal polynomial
 records the scheme image of the spectral function, while the characteristic
 divisor retains all generic lengths; replacing the latter by the former
 can lose the weights in the first moment. A depressed source divisor with

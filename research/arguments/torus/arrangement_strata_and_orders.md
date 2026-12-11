@@ -95,7 +95,21 @@ remain those in the [relative construction](relative_arrangement_blowup_family.m
 Call an endpoint germ **planar** when the reduced union is contained
 in a smooth formal surface in the completed ambient threefold.
 
-By [R-0105](../../results/translated_arrangement_endpoint_planarity.md), planarity at \(p_0\) is equivalent to all \(u_i\) being constant or all \(v_i=A+Bu_i\) for fixed scalars \(A,B\). At \(p_\infty\) the same alternatives apply to \((\alpha_i,\beta_i)\). This criterion uses the first two relevant normal coefficients of a smooth formal equation and has no characteristic restriction.
+In homogeneous Chow coordinates, the two point configurations of the
+same translated curves are
+\[
+ P_i=[w_i:u_i:v_i],\qquad
+ P_i^\vee=[u_i^4:w_i u_i v_i^2:w_i v_i^3].
+\]
+Here \(w_i u_i v_i\ne0\), and the [opposite coordinate map](chow_endpoint_coordinate_geometry.md#the-two-longitudinal-pencils-and-their-endpoint-multiplication-pencils)
+preserves the quadric mark \([u_i:v_i]\). The interior fiber over that
+mark retains the one parameter specifying the curve within its quadric.
+By [R-0105](../../results/translated_arrangement_endpoint_planarity.md),
+planarity at each endpoint is equivalent to collinearity in its plane.
+In the normalized charts \(w_i=1\) and \(P_i^\vee=[1:\alpha_i:\beta_i]\),
+these are the vertical and affine line alternatives used below. This
+criterion uses the first two relevant normal coefficients of a smooth
+formal equation and holds in every characteristic.
 
 **Proposition.** If \(m\ge5\) and both endpoint germs are planar,
 then \(v_i=Bu_i\) for one \(B\ne0\). Thus all components lie on
@@ -137,9 +151,11 @@ union has class \((m,3m)\), up to swapping rulings. These cannot
 agree for \(m>0\); see the [fixed-quadric comparison](fixed_carrier_chow_arrangements.md#comparison-with-the-fixed-smooth-quadric).
 \(\square\)
 
-**Corollary (four components).**
-For \(m=4\), the reduced union is a \((4,4)\) CI if and only if
-both endpoint germs are planar and there is no common quadric.
+**Corollary (four components).** Over an algebraically closed field of
+any characteristic, the reduced union of four distinct interior translates
+is a scheme-theoretic \((4,4)\) CI if and only if the \(P_i\) are collinear,
+the \(P_i^\vee\) are collinear, and the four quadric marks \([u_i:v_i]\)
+are not all equal. The last condition excludes a common quadric.
 
 **Proof.** For sufficiency, the vertical and mixed cases above cannot
 contain four points, so both relations are affine. If \(P=0\), the

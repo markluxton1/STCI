@@ -1,7 +1,8 @@
 # Opposite endpoint compatibility and the cyclicity factor
 
-**Status (November 30, 2026).** Independently reviewed bounded investigation;
-the precise review scope is recorded below. Characteristic zero. This account isolates
+**Status.** Independently reviewed bounded investigation;
+the precise review scope is recorded below. Characteristic zero unless
+stated otherwise. This account isolates
 what the missing-coefficient endpoint mechanism can detect on actual repeated
 algebras; it does not establish a new unconditional class of UM1.
 
@@ -106,6 +107,51 @@ Geometrically the minimal polynomial cuts out the scheme image of
 \(\operatorname{Spec}E\to\mathbf A^1_q\); the characteristic polynomial
 records the pushforward of its fundamental zero-cycle. These are different
 objects even when they have the same reduced support.
+
+### The quartic–quintic counterexample has full evaluation rank
+
+For the explicit [quartic–quintic pair R-0089](../../results/quartic_quintic_nonzero_first_moment.md#statement)
+over an algebraically closed field of characteristic different from two,
+let \(K=k((r))\) be the fraction field of either completed longitudinal
+parameter ring. Then its actual generic endpoint algebra is
+\[
+ E=K[q]\simeq K[T]/\bigl((T-1)^3(T+1)^2\bigr),\qquad T\longmapsto q.
+\]
+In particular the missing-coefficient evaluation has rank five.
+
+In characteristic zero this also follows from the [smaller-degree full-block result](minimal_spectral_annihilator_layers.md#a-single-full-block-on-each-used-quadric-in-smaller-degree-at-most-five).
+The equations give a direct verification of the generating parameter in
+every characteristic different from two.
+In the coordinates \([z:x:y:w]\) of [the generic-length proof](../../results/quartic_quintic_nonzero_first_moment.md#proof),
+write \(D=Q_+Q_-\), \(a_0=xz-y^2\) and \(b_0=z^2-xw\). The identities
+\(xD=z^2H_h-y^2H_U\) and \(xF=a_0H_U+b_0H_h\) give, after canceling
+the unit \(x\) at the generic point of either supported branch on \(F=0\),
+\[
+ a_0D=(z^3-wy^2)H_h,
+ \qquad D=(zw)^2(q-1)(q+1).
+\]
+Indeed \(a_0z^2+b_0y^2=x(z^3-wy^2)\). In the chart \(z=1\) on \(C_\sigma\) with
+\(\sigma=\pm1\), the values of \(a_0,z^3-wy^2,zw\) are
+\(r(1-r^5),1-\sigma r^{10},\sigma r^4\), respectively, for \(r=x/z\).
+All are nonzero in \(k(r)\), and \(q+\sigma=2\sigma\) in the residue
+field. Thus \(q-\sigma\) is a unit times the carrier uniformizer \(H_h\)
+in the generic DVR. Modulo the quintic it generates the maximal ideal
+of the block of length three at \(C_+\) and length two at \(C_-\).
+
+The longitudinal parameter has degree one on each reduced branch, so
+the residue field of each block over the generic longitudinal line is
+\(k(r)\). The powers of \(q-\sigma\) up to its block length minus one
+give a basis. The [completed endpoint comparison](chow_endpoint_coordinate_geometry.md#the-two-longitudinal-pencils-and-their-endpoint-multiplication-pencils)
+identifies the generic completion with the base change to \(k((r))\):
+the ambient coordinates span the finite special fiber by their monomials,
+so the map from the base-changed generic algebra is surjective by Nakayama,
+and both algebras have dimension five. Base change preserves the power
+bases and the Chinese remainder theorem gives the displayed presentation.
+Reversal \([z:x:y:w]\mapsto[w:y:x:z]\) preserves \(F,q\), negates \(G\), and
+exchanges the two longitudinal coordinates, so the same calculation
+holds at the opposite endpoint. Since \(M_1=3-2=1\), (EC1) gives
+\(D_1=D_0\ne0\) at both ends. Thus even the test allowing extra vanishing
+from noncyclicity fails on an actual proper CI.
 
 ## 3. An actual fixed-cycle family crosses the cyclicity boundary
 
@@ -295,7 +341,9 @@ The [opposite-chain saturation equivalence](spectral_interpolation_and_polar_sat
 likewise supplies no independent second relation.
 
 The determinant contains a cyclicity factor, and an actual family exhibits
-the resulting rank loss. On a specified repeated-source locus, a depressed
+the resulting rank loss. The quartic–quintic example has full rank at both
+ends, so rank loss itself fails as a condition on the actual CI image.
+On a specified repeated-source locus, a depressed
 relation with proportional root lengths would transfer balance. A finite-flat
 source map suffices for that transfer. The nonzero moment in type \((4,5)\)
 rules out such a relation on the full actual image.
@@ -316,6 +364,12 @@ source condition retaining the multiplicities would repeat the same gap, so the
 bounded probe stops here.
 
 ## Independent review scope
+
+Fresh-context correctness review reconstructed the quartic–quintic
+calculation by taking the carrier derivative at fixed \(q\) and by checking
+the uniformizer identity above. It checked the block lengths against
+R-0089, the passage to the completed longitudinal fields and the reversal.
+The nonzero determinant is a statement on those generic algebras.
 
 Independent correctness review reconstructed the Cayley--Hamilton
 factorization, the complete rank statement, the actual-family comparison

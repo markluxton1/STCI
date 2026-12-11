@@ -70,6 +70,20 @@ The spectral quotient $\operatorname{Sym}^m(\mathbb P^1)\simeq\mathbb P^m$ param
 
 The passage from equations to a Chow cycle forgets the nilpotent and endpoint gluing schemes. [Chow Resultants and Schubert Pencils](Chow%20Resultants%20and%20Schubert%20Pencils.md) gives the cycle certificate for a specified proper pair of equations. [Quartic–Quintic Pairs and Translate Weights](Quartic%E2%80%93Quintic%20Pairs%20and%20Translate%20Weights.md) compares actual equation classes over a fixed arrangement, and [Endpoint Residues and Pair-Dependent Trace](Endpoint%20Residues%20and%20Pair-Dependent%20Trace.md) explains what the moment coefficient means for the weighted differential.
 
+## Point incidence and actual endpoint schemes
+
+For four distinct interior translates over an algebraically closed field, the reduced union is a scheme-theoretic $(4,4)$ CI exactly when the $P_i=[w_i:u_i:v_i]$ are collinear, the $P_i^\vee=[u_i^4:w_i u_i v_i^2:w_i v_i^3]$ are collinear, and the curves have no common quadric. Both configurations retain the parameter within each quadric. Eliminating it between the two line equations gives a binary quartic in the quadric marks with missing first coefficient, so $M_1=0$ on this locus. [Four-curve criterion and defining equations](../research/arguments/torus/arrangement_strata_and_orders.md#2-intrinsic-endpoint-planarity-and-the-four-component-threshold) · [Spectral elimination](../research/arguments/torus/marked_chow_endpoint_incidence.md#3-four-markings-same-ranks-different-realization)
+
+In a repeated arrangement the cycle weights give generic lengths. The actual multiplication and endpoint attachments can vary at fixed full cycle. In an interior moving plane, an actual $(a,b)$ CI cuts a length-$3m$ endpoint scheme and a length-$m$ residual scheme. Their liaison deficiency measures the dimension of the extra forms through the endpoint scheme modulo the forms through the whole plane cut. The two plane families come from the same two global equations. [Fixed-cycle multiplication comparison](../research/arguments/torus/residue_cycle_and_scheme.md#endpoint-slope-cyclicity-can-change-in-the-same-fixed-cycle-family) · [Plane liaison](../research/arguments/torus/chow_endpoint_coordinate_geometry.md#endpoint-recovery-by-plane-liaison)
+
+For a specified pure lift $X$ of that support, use the whole endpoint cut $X\cap V(x_3)$ of length $4m$. Let $C$ be its algebra with the filtration $F_dC$ by ambient plane degree and put $g_d=\dim_k(F_dC/F_{d-1}C)$. The global homogeneous CI criterion is
+
+$$
+\chi(\mathcal O_X)=\sum_d(1-d)g_d,\qquad \dim_k\operatorname{Soc}(\operatorname{gr}_F C)=1.
+$$
+
+The Euler equality detects arithmetical Cohen–Macaulayness. With that equality, the graded socle tests generation by two equations. A test on one lift can rule out that lift. Ruling out a repeated weighted arrangement requires control of every possible lift. [Filtered endpoint CI criterion](../research/arguments/torus/endpoint_plane_section_ci_test.md#the-finite-algebra-and-the-test)
+
 ## Sources
 
 - `Mathematical Research Notes/Chow Forms and Cross-Ratio Geometry.md`, §§1–5. Companion Page, source blocks 1–67

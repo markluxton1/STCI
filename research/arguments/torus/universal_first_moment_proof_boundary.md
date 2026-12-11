@@ -258,7 +258,9 @@ residue, whose restriction to the exact translated incidence remains open.
 The [endpoint determinant refinement](opposite_endpoint_moment_compatibility.md)
 factors the missing-coefficient test as \(D_1=M_1D_0\), with \(D_0\)
 the cyclicity determinant. Noncyclic algebras therefore give automatic rank
-loss. Balance transfers from an independently derived depressed divisor
+loss. The [quartic–quintic calculation](opposite_endpoint_moment_compatibility.md#the-quarticquintic-counterexample-has-full-evaluation-rank)
+gives \(D_1=D_0\ne0\) at both generic endpoints, so rank loss itself fails
+as a necessary CI condition. Balance transfers from an independently derived depressed divisor
 with proportional actual root lengths. The quartic–quintic spectrum
 precludes such a transfer to a depressed divisor on all sources.
 
