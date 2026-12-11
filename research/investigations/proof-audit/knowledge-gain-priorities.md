@@ -21,6 +21,15 @@ for \(j\ge1\). On the displayed quartic these powers, up to scalar and
 addition of a multiple of the carrier, are all the entire translated
 mates. [Fixed-carrier classification](../../results/quartic_quintic_nonzero_first_moment.md#all-mate-degrees-on-this-quartic) · [Spectral degree tests](../../arguments/torus/spectral_closure_degree_tests.md#the-quarticquintic-counterexample-also-defeats-spectral-inclusion)
 
+Allowing arbitrary residual curves on the displayed quartic still gives
+exact maximum \(\lfloor3b/5\rfloor\) in mate degree \(b\). A quartic with
+the identical first normal equation and quadric restriction can have a
+strictly smaller contact bound. [Carrier pencil and five singularities](../../results/quartic_pencil_contact_slopes.md).
+For the singleton question, one smooth surface model along the whole
+curve is excluded, including a smooth formal surface in the given ambient
+completion. Locally primitive and singular surface neighborhoods remain
+relevant to the actual source question. [Smooth surface obstruction](../../results/smooth_surface_model_obstruction.md).
+
 The original question remains open. Is the fixed quartic
 \(C=[s^4:s^3t:st^3:t^4]\) a set-theoretic complete intersection in
 characteristic zero? A proper pair of degrees \(a,b\) containing \(C\)

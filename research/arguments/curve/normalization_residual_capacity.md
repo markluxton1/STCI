@@ -563,6 +563,20 @@ For every \(b\ge2\), the bounds are attained by \(q^{b/2}\) for even degree and 
 
 with a negative-degree \(H\) understood as zero. Conversely (W9) restricts to the quadric power, which attains the bound. No general odd-degree equality classification beyond the previously stated low-degree window is asserted. The existing low odd-degree actual-source argument can be applied under its separate bound \(r\le m\); negativity alone does not extend that window.
 
+### Every carrier smooth along its entire quadric section
+
+Let \(X=V(F)\) have degree \(a\ge3\), contain the fixed characteristic-zero quartic, and be smooth at every point of \(X\cap Q\). For **every** mate degree \(b\ge2\), the largest generic intersection multiplicity along \(C\) of a proper containing form is \(\lfloor b/2\rfloor\). For even \(b=2r\), every maximizer is \(cq^r\) modulo \(F\), with \(c\ne0\).
+
+Smoothness along \(C\) forces \(X\) to be integral. One factor of \(F\) contains \(C\), and every further positive-degree factor meets \(C\), producing a singularity there. The singular locus is finite since every projective curve meets \(Q\), so the hypersurface is normal. Every component \(B\) of the quadric cut has multiplicity one. A repeated component would make the tangent planes of \(X\) and \(Q\) coincide generically on \(B\), hence everywhere on its reduction. The two Gauss maps pull the hyperplane bundle back to line bundles of different degrees, \((a-1)\deg B\) and \(\deg B\).
+
+Thus \(\operatorname{div}_X(q)=C+\sum_i T_i\), with every weight one and total residual bidegree \((a-1,a-3)\) on \(Q\). Write \([T_i]=(\alpha_i,\beta_i)\). Each \(T_i\) is Cartier on \(X\). Its arithmetic genus on \(Q\) is \((\alpha_i-1)(\beta_i-1)\), so adjunction on \(X\) gives
+\[
+ T_i^2=2\alpha_i\beta_i-(a-2)(\alpha_i+\beta_i).
+\]
+Distinct components have the same scheme intersection on either surface, given by the sum of their ambient ideals. This gives (W4) and \(C\cdot T_i=3\alpha_i+\beta_i\), including tangencies. The matrix is therefore (W6) with \(m=1\) and \(d_i=1\). Its negative definiteness follows from (W7). Now (W8) and (W9) apply. The forms \(q^r\) and \(q^r\ell\), with \(\ell\) a nonzero linear form, attain the bound in degrees \(2r\) and \(2r+1\).
+
+On a smooth cubic the residual consists of two skew lines. Their forced multiplicities also determine the moving residual systems and the odd-degree maximizers. With smoothness assumed only along \(C\), ambient restriction gives the sharp bound for \(2\le b\le2a-2\). [Smooth cubic residual systems](../carriers/smooth_cubic_diagonal_sections.md#actual-contact-and-the-fixed-trisecants). [Ambient restriction theorem](../normal-geometry/smooth_carrier_equation_sections.md#contact-sections-when-the-mate-has-degree-at-most-the-carrier-degree).
+
 ### What this says already in carrier degrees four and five
 
 For \(a=4\) or \(5\), the range \(a\ge3m\), \(m\ge1\), forces \(m=1\). The fixed quadric residual classes are respectively \((3,1)\) and \((4,2)\). Every effective fixed divisor of that class with no component \(C\) is allowed in the lifting construction above, including reduced configurations with opposite-ruling components and nonreduced configurations. A nonempty open of its actual affine lifting space has the verified hypotheses.
@@ -577,10 +591,10 @@ On these carriers,
  \end{array}
 \]
 
-All bounds are sharp in these families, and every even maximizer is the quadric power modulo the carrier. This supplies a geometric residual-capacity statement; in degree four it does not supersede the stronger already-known exclusion of arbitrary quartic carriers. In degree five it concerns the specified nonempty lifting opens, not every quintic carrier.
+All bounds are sharp in these families, and every even maximizer is the quadric power modulo the carrier. The [quartic carrier exclusion](../../results/quartic_carrier_exclusion.md) covers arbitrary quartic carriers. In degree five the capacity calculation applies on the specified lifting opens and on every quintic smooth along its quadric section.
 
 ### Scope and boundary of the extension
 
 The extension removes the componentwise ruling-imbalance criterion and the reduced/disjoint residual restrictions. Total imbalance \(A-B=2m\), together with actual local identifications, controls the full weighted matrix. Repeated residuals may introduce normal singularities; their verified \(\mathbf Q\)-Cartier structure is the correct replacement for regularity along their entire support.
 
-It does **not** infer these hypotheses from a bidegree alone on an arbitrary carrier. Outside the constructed open, the normal root may split or fail to be simple in the quadric direction; the carrier may fail to be normal off \(C\); the strict residuals may not be \(\mathbf Q\)-Cartier; or normalization may change intersections and inverse support. In such cases (W2), (W4), or the capacity weights can fail, and this proof gives no conclusion. Failure of a sufficient condition marks an exceptional lift for this proof; it is not automatically an obstruction to existence, nor evidence of an STCI. No exceptional cases are analyzed here. The characteristic-zero construction and the single inverse prime remain explicit hypotheses; no positive-characteristic or unrestricted STCI conclusion is asserted.
+For other lifts, the normal root may split or fail to be simple in the quadric direction. The carrier may fail to be normal off \(C\), the strict residuals may fail to be \(\mathbf Q\)-Cartier, or normalization may change intersections and inverse support. Applying the bound there requires verifying (W2), (W4) and the capacity weights on the actual carrier. The characteristic-zero construction and the single inverse prime retain their stated scope.

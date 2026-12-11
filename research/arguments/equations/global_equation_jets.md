@@ -1217,6 +1217,8 @@ because the kernel is exactly \(V_{d,r+1}\). At the first degrees without a forc
 | \(d=3r+1\) | \(5r^2+8r+4\) | \(5(r+1)^2\) | \(2r+1\) |
 | \(d\ge3r+2\) | \((r+1)(4d-7r+1)\) | same | 0 |
 
+At the two boundary degrees, the [cubic graph and its derivative](../normal-geometry/diagonal_and_transverse_contact.md#which-first-normal-symbols-are-actual-equations) identify the actual subspaces of global symbols. In degree \(3r\), the coefficient on the graph and the corrected next coefficient have respectively \(4r\) and \(2r-1\) missing directions.
+
 The last row follows from \(H^1(\mathcal I^{r+1}(d))=0\). It is a surjectivity statement for the first nonzero normal symbol, and does not say that an arbitrary compatible tower of higher symbols comes from a pair of the required fixed degrees.
 
 The small exact examples are useful controls:

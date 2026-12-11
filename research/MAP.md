@@ -28,6 +28,15 @@ For scoped retrieval of this account, choose the relevant topic: [Chow cycle and
 
 ## Current mathematical interfaces
 
+The diagonal, the formal neighborhoods on the two surfaces, and the
+ambient equation spaces meet in the calculation of
+[transverse contact along the quartic](arguments/normal-geometry/diagonal_and_transverse_contact.md).
+A sole-support complete intersection would recover the four coordinate
+sections intrinsically. Every abstract primitive extension by one
+layer would lose at least one of them, and every embedded locally
+Gorenstein extension of that length is excluded.
+[Statement and hypotheses](results/smooth_surface_model_obstruction.md).
+
 ### Carriers, divisor classes, and normal replacement
 
 The [carrier-degree account](frameworks/carrier-normalization/degree_exclusions.md)

@@ -19,6 +19,15 @@ For the fixed embedded quartic \(C_0=[s^4:s^3t:st^3:t^4]\subset\mathbf P^3\), or
 
 For a proper pair of degrees \((a,b)\), the cycle identity \(ab=4m_{C_0}+\deg R\) makes \(m_{C_0}=ab/4\) equivalent to sole support. This is an exact existence reformulation, not an independent multiplicity bound. A viable obstruction must supply a structural restriction on **arbitrary actual pairs**, beyond the classical intersection formula or a change of parameter space.
 
+On a carrier smooth along all of the curve, the restriction of actual
+ambient ideal powers computes the mate sections whenever the mate degree
+is no larger than the carrier degree, and also in high enough contact
+order for larger degrees. For a carrier of degree \(a\ge3\) the half-degree
+maximum is sharp for \(2\le b\le2a-2\), and for every \(b\ge2\) if the carrier is smooth
+along its full quadric section. [Section isomorphism and a missing
+quintic multiplier](../../arguments/normal-geometry/smooth_carrier_equation_sections.md) ·
+[All-degree quadric-section bound](../../arguments/curve/normalization_residual_capacity.md#every-carrier-smooth-along-its-entire-quadric-section).
+
 The fundamental object is the labelled map
 \(\mathcal O_{\mathbf P^3}(-a)\oplus\mathcal O_{\mathbf P^3}(-b)\to I_{C_0}\)
 whose components are the equations. Its image must define a proper complete intersection and have no residual support if the goal is STCI. The [Sylvester Hom identity](../../arguments/equations/chow_bundle_maps.md#the-prescribed-sylvester-bundles-already-retain-the-equations) recovers forms directly from a map of the prescribed bundles; the required nonzero Chow-power determinant is still an existence condition. The [complement calculation](../../arguments/equations/complement_section_obstructions.md) distinguishes the checked continuous and primary algebraic conditions from actual homogeneous section realization. The [Chow/bundle and complement criteria](../../arguments/equations/global_equations_and_constructions.md#geometric-orientation-the-locus-of-globally-presented-multiple-curves) are equivalent formulations or necessary shadows only when their stated hypotheses hold; a cycle identity or a section on the complement does not by itself provide homogeneous lifts with the required base locus.

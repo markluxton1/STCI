@@ -116,6 +116,17 @@ or length-nine structures. A non-lci truncation remains possible.
 
 ### Relation to actual homogeneous sources
 
+If the shorter scheme is itself a sole-support complete intersection in
+the fixed characteristic-zero embedding, the restricted equation bundle
+is the sum of the two prescribed negative twists. Its next primitive
+power cannot map isomorphically to a quotient line. In fact the minimum
+degree of the next defect on an everywhere primitive intersection is
+\(4\min(a,b)+e-14\), where the primitive conormal has degree \(-e\).
+A local socle argument also shows that two nested lci curves in a
+smooth threefold, both supported on the same smooth curve and differing
+by one in generic length, must be primitive at every point.
+[Actual degrees, equality and local proof](complete_intersection_next_layer.md).
+
 EX2 uses the actual ideal of the shorter embedded scheme, not just
 its numerical type. The first part is local and cannot be changed
 by choosing a different retraction. The second is the class in

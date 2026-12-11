@@ -16,6 +16,17 @@ The selected universal first-moment question has a negative answer. An actual qu
 In characteristic different from two, the entire translated mates of every quintic generator \(G+LF\) are powers of \(F\) up to scalar and a carrier multiple. [Endpoint contact proof](arguments/torus/quintic_endpoint_contact.md)
 In characteristic zero every proper \((4,5)\) ideal over the fixed full \((3,2)\) cycle lies on one smooth \(\mathbf G_m\), with both equations recovered by residual linkage. [Ideal fiber and forgetful maps](results/quartic_quintic_ideal_fiber.md)
 
+A hypothetical sole-support intersection determines its four-coordinate
+embedding from its dualizing bundle. It cannot be enlarged by one in
+generic length within another locally Gorenstein curve supported on the
+quartic in the given \(\mathbf P^3\). Its abstract scheme cannot lie in a
+smooth projective surface, and its given embedding admits no single smooth
+formal surface along the whole curve. The [surface obstruction](results/smooth_surface_model_obstruction.md)
+and [diagonal and ambient section calculations](arguments/normal-geometry/diagonal_and_transverse_contact.md)
+relate these conclusions to the actual equations. On a quartic pencil
+with fixed first normal equation, the [maximum contact](results/quartic_pencil_contact_slopes.md)
+changes with the singularities at five points.
+
 For current decisions and the remaining single-support question, see the [open mathematics](investigations/proof-audit/open-items.md) and [strategic reassessment](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment). For the geometric comparison, see [what passes between the actual pair, its limits and its Chow images](arguments/torus/actual_pair_to_chow_transfers.md) and [how this affects the proof routes](arguments/torus/problem_framing_and_proof_routes.md). The [framework map](MAP.md) locates the individual approaches.
 For the embedding itself, see the [fixed curve geometry](arguments/curve/fixed_quartic_geometry.md)
 and [special plane and line sections](arguments/curve/special_plane_and_line_sections.md).

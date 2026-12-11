@@ -12,6 +12,14 @@ settles the universal translated-cycle first-moment question negatively.
 
 ## Strategic decisions
 
+For any sole-support pair, its abstract scheme cannot embed into a smooth
+projective surface, and there is no single smooth formal surface through
+it in the given ambient completion. The surviving local primitive degree
+types and singular surface cases still require actual equations. A hypothetical
+intersection cannot be recovered as a truncation inside a locally Gorenstein
+curve in the given \(\mathbf P^3\) supported on \(C\) with one more unit of generic length.
+[R-0148](../../results/smooth_surface_model_obstruction.md).
+
 Every quintic generator \(G+LF\) of the known pair has only the
 \((3,2)\) weight ray in characteristic different from two.
 [Endpoint contact proof](../../arguments/torus/quintic_endpoint_contact.md)

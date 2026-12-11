@@ -37,6 +37,20 @@ For \(d\ge j-1\) the bundle is \(\mathcal O_C(4d-3j+3)^j\).
 Here the module structure on principal parts is that of the first
 projection. [Maakestad, Theorems 5.2–5.3](https://arxiv.org/pdf/math/0402279).
 
+For example, take \(d=3\). The four graded pieces on \(4C\subset Q\)
+have degrees \(12,6,0,-6\), giving 21 sections if counted separately.
+The actual bundle on the first ruling is \(\mathcal O_C(3)^4\), with
+16 sections. All 21 sections exist on \(3C\). The boundary map for the
+fourth layer surjects onto \(H^1(\mathcal O_C(-6))\), removing five.
+This loss is a consequence of the actual gluing at the next order.
+
+For a proper mate to \(Q\) in degree \(d\), vanishing to order \(j\)
+leaves a biform of degree \((d-3j,d-j)\). Consequently the maximum
+is \(\lfloor d/3\rfloor\), achieved by lifting any residual biform
+of that degree whose restriction to the graph is nonzero. This falls
+short of the Bézout value \(d/2\). At \(d=3j\) its leading divisor
+is a sum of full fibers of the cubic map.
+
 The map in the other direction, \(\beta(u,v)=(u,f(v))\) from
 \(C\times C\) to \(Q\), identifies \(\Delta\) with \(C\) on reduction.
 On affine charts the graph equation pulls back to
@@ -47,10 +61,11 @@ coefficient \(B\) has diagonal leading divisor
 The contribution at the two endpoints comes from \(df\). It occurs
 even when the residual divisor on \(Q\) misses both points.
 
-By contrast, a [smooth cubic containing the quartic](../carriers/smooth_cubic_diagonal_sections.md)
-identifies an actual open neighborhood of \(C\) with one of \(\Delta\),
+A smooth cubic containing the quartic identifies an actual open neighborhood
+of \(C\) with one of \(\Delta\),
 with hyperplane bundle \(\mathcal O(2,2)\) there. Its five contracted lines
 determine exactly which formal sections come from homogeneous equations.
+[Cubic diagonal model](../carriers/smooth_cubic_diagonal_sections.md).
 
 ## Which first normal symbols are actual equations?
 
@@ -111,8 +126,9 @@ Adjunction on the two ambient spaces gives, for \(n=a+b-4\),
 \[
  L^n=\mathcal O(m-2,m-2)|_{m\Delta},\qquad 4n=2(m-2).
 \]
-The known [degree exclusion](../../results/quartic_carrier_exclusion.md)
-gives \(a,b\ge5\), so \(n>0\) and \(m\ge3\).
+Both degrees are at least two since \(C\) is nonplanar. If \(a=b=2\),
+both equations are multiples of the unique quadric. Properness therefore
+gives \(n>0\) and the degree equality implies \(m\ge3\).
 The Picard group of \(m\Delta\) is torsion-free in characteristic zero.
 Indeed each successive restriction has kernel
 \(H^1(\Delta,\mathcal O(-2j))\), since the only units at the preceding
@@ -124,6 +140,9 @@ A nondegenerate projective complete intersection of these degrees has
 exactly four linear sections by its Koszul resolution. This rules out
 the stated isomorphism in every degree. It leaves other primitive curves
 with the same graded layers to be tested with their actual extensions.
+The [smooth-surface obstruction](../../results/smooth_surface_model_obstruction.md)
+covers every smooth projective surface model and every single smooth
+formal surface embedded along the whole curve.
 
 ## The common embedded neighborhood of two surfaces
 
@@ -146,8 +165,9 @@ already recovered on \(V(I^{d+1})\).
 [Filtered gluing and the finite bound](../equations/global_equation_jets.md#an-explicit-family-bound-from-a-quadric-flag).
 On a carrier smooth along \(C\), the
 [restriction theorem for two equations](smooth_carrier_equation_sections.md)
-turns these sources into exact contact spaces for a mate of no larger degree.
-At common singular points, higher surface terms can change the answer in
-every mate degree divisible by five. The
+turns these sources into exact contact spaces for a mate of no larger degree
+and at sufficiently high order in a larger degree.
+At five points where a quartic carrier is singular, changing its quadratic
+terms changes the available contact in every mate degree divisible by five. The
 [quartic-pencil calculation](../carriers/quartic_pencil_contact_slopes.md)
 compares actual homogeneous mates including arbitrary residual curves.

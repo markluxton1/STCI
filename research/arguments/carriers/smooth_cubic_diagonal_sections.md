@@ -124,14 +124,15 @@ moving parts, using \(J^2=H\cdot J=5\), give
  \end{cases}
 \]
 
-For a proper pair of positive degree \((3,b)\), the largest possible
-multiplicity is \(\lfloor b/2\rfloor\), short of the sole-support
+For \(b\ge2\), among proper degree-\(b\) mates containing \(C\) the
+largest possible multiplicity is \(\lfloor b/2\rfloor\), short of the sole-support
 value \(3b/4\). The residual systems attain each allowed multiplicity
 by choosing a moving section whose divisor omits \(C\). At \(b=2k\)
 the extremal restriction is a nonzero scalar multiple of \(q^k|_S\).
 At \(b=2k+1\), \(k\ge1\), it is \(q^{k-1}G_3|_S\), with \(G_3\)
 any cubic through \(C\) whose restriction to \(S\) is nonzero.
 These descriptions are modulo the equation \(F\) of \(S\).
+A linear mate has order zero since \(C\) spans \(\mathbf P^3\).
 The smooth-cubic formula makes explicit the fixed divisor responsible
 for equality in the general smooth-carrier estimate.
 [Smooth-carrier residual bound](normalization_residual_capacity.md#4-a-uniform-residual-floor-when-a-carrier-is-smooth-along-c)
