@@ -35,7 +35,9 @@ the line spanned by \(G^j\) modulo \(F\). On every \(S_\lambda\)
 with \(\lambda\ne0\) one has \(15m+n\le8b\). At \((b,m)=(5j,3j)\)
 the space of sections of at least that order therefore has dimension zero.
 Powers of \(q\) give order \(\lfloor b/2\rfloor\) with a linear factor
-in odd degree. [Proof and full section division on the central member](../arguments/carriers/quartic_pencil_contact_slopes.md).
+in odd degree. On every noncentral member the maximum is 16 at \(b=31\).
+Its limiting ratio to \(b\) exists and lies in
+\([8-2\sqrt{14},8/15]\). [Contact bounds and the actual degree-31 sections](../arguments/carriers/quartic_pencil_contact_slopes.md).
 
 ## Review
 
@@ -45,11 +47,14 @@ central singularities, and the two endpoint lengths on the opposite quartic.
 They reconstructed the central section division and the independent
 numerical intersections on the resolved nodes. In particular, the
 noncentral inequality allows the residual divisor to contain \(D\).
+The Cartier double \(2C\) and its self-intersection give the
+noncentral section lower bound by Riemann–Roch. This argument permits
+other isolated singularities away from the quadric.
 The earlier classification in R-0089 required the full cycle to consist
 of translates. The maximum here ranges over every mate of the given degree.
 
 ## Limitations
 
-The exact maximum between \(\lfloor b/2\rfloor\) and
-\(\lfloor8b/15\rfloor\) on the noncentral members is open whenever
-the two bounds differ. These comparisons concern this particular pencil.
+The exact maximum for arbitrary mate degree and the value of the
+limiting ratio on the noncentral members remain open. These
+comparisons concern this particular pencil.

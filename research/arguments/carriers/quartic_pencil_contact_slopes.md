@@ -27,6 +27,8 @@ on \(C,D\), respectively, then
 Thus \(W_\lambda(b,m)=0\) for \(8b/15<m\le3b/5\), while the central
 member has actual sections throughout this range. In particular the
 dimension at \((5j,3j)\) drops from one to zero for every \(j\ge1\).
+On each noncentral member the exact maximum is 16 when \(b=31\).
+Its limiting ratio to the mate degree lies in \([8-2\sqrt{14},8/15]\).
 
 ## The five singularities on the quadric
 
@@ -124,5 +126,42 @@ every other strict transform is nonnegative, so \(D\) is nef. Intersect
 the effective remainder \(bH-mC-nD\) of a section with \(D\). This gives
 \(4b-(15m+n)/2\ge0\), as claimed. The powers of \(q\), with a linear
 factor in odd degree, still realize order \(\lfloor b/2\rfloor\) on each
-member. The upper bound leaves the optimal intermediate orders on the
-noncentral members open.
+member.
+
+## Sections furnished by the doubled curve on a noncentral member
+
+Write \(S=X_\lambda\) with \(\lambda\ne0\). The five nodes are the only
+singular points on \(C\), and \(2C\) is Cartier. Indeed the local divisor
+class group of a completed ordinary double point is killed by two, by
+pullback and norm from its factorial double cover \(k[[u,v]]\). Local
+freeness descends from completion. Since \(C=2H-D\), the calculation
+above gives \(C^2=1/2\).
+
+For even \(0\le m<b\) put \(T=bH-mC\). On this Gorenstein quartic,
+\(K_S=0\) and \(\chi(\mathcal O_S)=2\). For every Cartier divisor \(T\)
+one has \(\chi(\mathcal O_S(T))=2+T^2/2\). To see the formula in the
+presence of other singularities, take \(j\) large so that \(T+jH\) has
+a smooth member avoiding the finite singular set. Its divisor sequence
+and adjunction give the formula for \(T+jH\). Subtract a smooth plane
+section at each step. Riemann–Roch on this genus-three curve gives the
+same difference of Euler characteristics as the difference of the squares.
+Serre duality gives \(h^2(T)=0\) because \(H\cdot T=4(b-m)>0\). Thus
+\[
+ h^0(S,\mathcal O_S(T))\ \ge\ 2+\tfrac12
+ \bigl(4b^2-8bm+\tfrac12m^2\bigr).
+\]
+Every section gives a degree-\(b\) form of order at least \(m\), by
+the hypersurface restriction sequence. In degree 31, choosing \(m=16\)
+gives at least four linearly independent such sections modulo the
+carrier. The bound \(15m\le 8b\) excludes order 17.
+
+Write \(\mu_\lambda(b)\) for the maximum. Taking
+\(m=2\lfloor(4-\sqrt{14})b\rfloor\) gives \(T^2\ge0\) for every
+\(b\ge1\). Multiplying maximizing sections on the integral carrier
+makes \(\mu_\lambda\) superadditive. Hence its limiting ratio exists and
+\[
+ 8-2\sqrt{14}\ \le\ \lim_{b\to\infty}\frac{\mu_\lambda(b)}b
+ \ \le\ \frac8{15}.
+\]
+Determining the exact maximum for arbitrary \(b\) on a noncentral
+member remains open.
