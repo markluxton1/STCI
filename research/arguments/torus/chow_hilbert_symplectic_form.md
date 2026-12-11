@@ -46,9 +46,9 @@ For the entire translated cycle that bridge proves, including nilpotents,
 \[
                     f^*\omega_H=2M_1\,dz\wedge dw.             \tag{HF2}
 \]
-Thus UM1 is equivalently isotropy of this particular projection-family
-map. Nonzero \(M_1\) would make its differential symplectic, including
-at the central binary-Gorenstein point.
+Thus isotropy of this projection-family map is equivalent to balance.
+When \(M_1\ne0\) its differential is symplectic on the source plane,
+including at the central binary-Gorenstein point.
 
 ### A central binary CI gives the global two-equation source
 
@@ -152,21 +152,26 @@ absent from (HF3). Repeated schemes need not have invariant ideals.
 Equivariant Hilbert/quiver constructions therefore require an additional
 lift, as in the existing distinction between invariant cycles and ideals.
 
-A useful remaining question is whether a homogeneous finite-flat cyclic
-Hilbert lift of this full quartet-cycle map, with central Gorenstein fiber,
-can have nonzero pulled-back form. The converse above makes it an actual
-global CI already. This is unproved. Dropping
-the quartet condition is explicitly disproved by (HF3).
+The normalized quartic–quintic pair gives a homogeneous finite-flat cyclic
+Hilbert lift of this full quartet-cycle map with nonzero pulled-back form.
+On \(z=w=0\) its equations are \(x^2y^2,y^5-x^5\), a binary complete
+intersection of length twenty. The projection in §1 is finite flat of
+rank twenty. Its two distinct supported curves have weights three and
+two at marks \(1,-1\), so (HF2) gives \(2\,dz\wedge dw\). For the
+whole characteristic-zero translated \((4,5)\) family, writing \(q\)
+for the heavier mark gives coefficient \(2q\). A lift for a cycle
+supported on just the fixed quartic remains open.
+[Central equations and residue](../../results/quartic_quintic_nonzero_first_moment.md#independent-binary-residue-check)
+· [Translated family](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
 
 The [surface-cover comparison](hilbert_cycle_surface_cover.md) gives a
-necessary geometric property of a hypothetical nonzero-moment lift: it
+geometric consequence of a nonzero moment. The lift
 separates the entire finite deck group of the monomial cycle map, and its
 source is an open chart of the normalized Hilbert-image surface. The
 proper surface is birational over the cycle surface's finite normalization
 in \(k(z,w)\), rather than necessarily over the cycle surface itself.
 An explicit toric cover permits the source chart and boundary degeneracy
-of the form. Properness and the symplectic immersion on the source alone
-therefore do not resolve the missing global implication.
+of the form.
 
 The [Hilbert-image and flat-transform comparison](chow_hilbert_source_geometry.md)
 treats the projective boundary and the actual equivariant degeneration.

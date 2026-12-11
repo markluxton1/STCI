@@ -511,8 +511,11 @@ finite-free trace or proper invariant degeneration.
    for vanishing, as in the exceptional quartic and the full
    \((8,8)\) degeneration with length-128 embedded correction.
    The [specialization head comparison and free multiplication criterion](chow_source_parameter_geometry.md#deforming-to-an-invariant-boundary-and-preserving-the-coefficient)
-   give sufficient tests beyond ACMness. Their required torsion parity
-   or filtration is not known for every actual CI limit. In fact the
+   give sufficient tests beyond ACMness. The torsion-head identification
+   uses a saturated full graded special fiber and a free generic projection
+   algebra. Neither intrinsic limit of the normalized \((4,5)\) example
+   admits the sufficient multiplication filtration, since its moment is one.
+   The
    [direct Rao-filtration lift](../normal-geometry/source_specialization_and_linkage.md#why-lifting-the-rao-filtration-cannot-give-a-free-flag)
    cannot give a nontrivial free flag. Balance requires scalar
    cancellation of the first-order pairing, and that cancellation

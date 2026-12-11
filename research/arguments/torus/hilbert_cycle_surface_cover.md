@@ -1,4 +1,4 @@
-# The surface traced by a hypothetical nonzero-moment Hilbert lift
+# The surface traced by a nonzero-moment Hilbert lift
 
 **Independent proof review (November 30, 2026).** Checked the monomial
 field extension, deck separation, normalization and Stein factorization,
@@ -60,7 +60,7 @@ this derivative is the identity. Galois correspondence therefore gives
 \[
                          \boxed{K_\phi=K.}            \tag{C1}
 \]
-In particular a hypothetical nonzero-moment lift separates the involution
+In particular every nonzero-moment lift separates the involution
 \((z,w)\mapsto(-z,-w)\), which fixes every quartet cycle coordinate.
 One cannot replace its actual Hilbert image by the cycle surface.
 
@@ -75,8 +75,8 @@ factorization through the normalization is an open immersion by
 Thus the original \(\mathbf A^2\) is an open chart of
 this proper birational surface over the finite cover \(S'\).
 
-This is a constraint on any hypothetical nonzero-moment lift, not a
-construction of one. Repeated cycles allow choices in punctual Hilbert
+This applies to the [quartic–quintic Hilbert lift](chow_hilbert_symplectic_form.md#3-the-additional-full-support-condition).
+Repeated cycles allow choices in punctual Hilbert
 fibers that the cycle map does not record. Reduced cycles have no such
 choices over their generic distinct-point locus.
 
@@ -143,10 +143,9 @@ separation of that deck group. Proper Hilbert--Chow and the regular
 ambient symplectic form do not imply nondegeneracy of their restriction
 on the added surface boundary.
 
-The finite-cover description therefore completes this bounded probe.
-It does not prove or disprove the necessary CI implication. Together
-with the [spectral Hamiltonian calculation](spectral_hamiltonian_source_compatibility.md),
-it identifies two specific unsupported steps to avoid: cancelling a
-nilpotent spectral derivative, and replacing the actual image surface by
-a symplectic resolution of its cycle image. Neither supplies the missing
-vanishing of the endpoint socle coefficient.
+In the normalized quartic–quintic example the central binary residue
+\(2M_1\) equals two, and the associated lift separates the deck group by (C1). The case
+of a cycle \(m[C_0]\) still requires the existence of a homogeneous lift
+with central Gorenstein fiber. The cycle cover and its ramification are
+already determined in that case. [Actual source and pullback](chow_hilbert_symplectic_form.md#3-the-additional-full-support-condition)
+· [Sole-support cycle surface and its cover](chow_hilbert_source_geometry.md)

@@ -628,6 +628,15 @@ characteristic zero the closure of this fixed-cycle CI orbit in the
 Hilbert scheme is a reduced \(\mathbf P^1\) with two distinct non-CI
 ends. The description of the whole Hilbert–Chow fiber remains pointwise.
 [Reconstruction](../../results/quartic_quintic_ideal_fiber.md#the-extra-layer-of-the-link) · [Closure of the orbit](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
+
+Projection of the normalized pair gives a rank-twenty finite-flat cyclic
+family in the Hilbert scheme of points of the plane. Its central fiber is
+a binary complete intersection and its pulled-back symplectic form is
+\(2\,dz\wedge dw\). This supplies a lift with nonzero form and two
+supporting quartics. Existence for a cycle supported solely on the
+fixed quartic remains open.
+[The actual Hilbert lift](chow_hilbert_symplectic_form.md#3-the-additional-full-support-condition)
+
 [Actual linked limits](elliptic_line_residual_specialization.md)
 · [Canonical colon](spectral_subcycle_linkage.md#the-embedded-cusp-point-changes-the-special-residual)
 · [Cofactor comparison](whole_cycle_cofactor_transfer.md)

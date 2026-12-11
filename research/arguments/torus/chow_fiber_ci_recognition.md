@@ -2,10 +2,11 @@
 
 This note gives constructive necessary and sufficient tests for a **specified
 embedded scheme** in the [full-Chow](full_chow_scheme_fibers.md) or
-[spectral](spectral_chow_fibers.md) fiber. It also separates those tests from
-an explicit parametrization of every successful lift. The latter is obtained
-in total translated multiplicity at most four in the
-[low-degree companion](low_degree_ci_chow_fibers.md).
+[spectral](spectral_chow_fibers.md) fiber. In characteristic zero the
+successful lifts are classified through total translated multiplicity five.
+At multiplicity five the only generator degrees are \((4,5)\), and each
+realized full cycle has a smooth one-parameter torus of proper CI ideals.
+[Low-degree families](low_degree_ci_chow_fibers.md) · [Multiplicity-five fiber](../../results/quartic_quintic_ideal_fiber.md)
 
 Work over an algebraically closed field. The recognition arguments are
 characteristic-independent. The translated quartics are
@@ -212,12 +213,11 @@ shows why reduced-support Tor classes lose the marked determinant at
 higher multiplicity. The counterexample belongs to the actual-source
 incidence with these equations and has a nonzero pairing.
 
-This connects the fiber recognition theorem to the
-[existing UM1 proof boundary](universal_first_moment_proof_boundary.md#target-and-proved-coverage).
-It does not enlarge the proved vanishing classes. The
-[Hilbert-scheme formulation](chow_hilbert_source_geometry.md#4-why-a-hypothetical-lift-need-not-be-a-symplectic-resolution)
-also identifies why projective descent or a symplectic-resolution argument
-does not automatically close the gap.
+For the normalized quartic–quintic pair, the associated finite-flat
+Hilbert family has the same nonzero pairing. The Hilbert-image cover
+over a sole-support cycle is known conditionally on existence of such
+a lift. [The realized two-support family](chow_hilbert_symplectic_form.md#3-the-additional-full-support-condition)
+· [Sole-support cycle cover](chow_hilbert_source_geometry.md#4-why-a-hypothetical-lift-need-not-be-a-symplectic-resolution)
 
 ## A finite equation-space alternative
 
@@ -279,7 +279,7 @@ families is a concrete alternative to classifying abstract generic Artin
 algebras, which alone cannot decide either test. The existing full Chow
 cofactor/norm incidence remains an exact complementary formulation when
 the equations, rather than the generic ideals, are the starting data.
-Neither formulation proves the universal CI-image implication \(h_1=0\).
+Both formulations accept the quartic–quintic pair with \(h_1/h_0=-1\).
 
 ## Review scope
 

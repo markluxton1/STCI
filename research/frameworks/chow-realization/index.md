@@ -197,7 +197,9 @@ For a specified pure lift, the
 [central-length and socle test](../../arguments/torus/chow_fiber_ci_recognition.md)
 decides that condition and constructs its equations: the graded Artin
 reduction at the fixed disjoint line must have length \(4m\) and socle
-dimension one. R-0089 satisfies both tests with \(h_1\ne0\).
+dimension one. R-0089 satisfies both tests with \(h_1\ne0\). Its
+rank-twenty Hilbert family pulls the symplectic form back to
+\(2\,dz\wedge dw\). [The two-support lift](../../arguments/torus/chow_hilbert_symplectic_form.md#3-the-additional-full-support-condition)
 The [Hilbert-image comparison](../../arguments/torus/chow_hilbert_source_geometry.md#4-why-a-hypothetical-lift-need-not-be-a-symplectic-resolution)
 separates a nonzero-moment lift from a birational symplectic resolution.
 The [explicit CI fibers for \(m\le4\)](../../arguments/torus/low_degree_ci_chow_fibers.md)
