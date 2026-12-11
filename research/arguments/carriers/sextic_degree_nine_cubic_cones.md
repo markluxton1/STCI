@@ -25,7 +25,10 @@ The negative Milnor index is six: on this resolution the exceptional
 elliptic curve has square \(-3\), local \(p_g=1\) by formal functions
 and conormal positivity, and its link has \(b_1=2\). Thus the
 ordinary triple has the same \((s_P,T_P,\mu_-)\) as marked \(E_6\).
-No equality of earlier normal layers is asserted.
+At a common triple point of the pair, tangent-line contact distinguishes the
+earlier saturated layers. Contact two gives \((D_{2,P},D_{3,P})=(1,1)\),
+and a flex gives \((0,2)\). Both have the socle cost computed above.
+[Tangent-pencil comparison](../../results/triple_point_tangent_pencil_defect.md#cartier-index-and-saturated-layers)
 
 If \(\deg E=9\) there are nine moving \(A_8\)'s, leaving at most
 thirteen fixed negative directions. Assume all fixed singularities

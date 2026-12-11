@@ -145,6 +145,11 @@ If the tangent line of the smooth plane cubic \(D\) cuts
 This is a necessary and sufficient local test at such a point,
 not existence of an ambient mate or a global divisor condition.
 
+At a common triple point of an actual sole-supported sextic pair, the
+same Picard class determines whether the local Cartier index on this
+carrier is three or nine. The two cases have different earlier saturated
+layers and different relative equation defects. [Tangent-line calculation](../../results/triple_point_tangent_pencil_defect.md#cartier-index-and-saturated-layers)
+
 For a sole-support \((5,8)\) pair on a quintic carrier, an
 ordinary non-Du-Val point on the support would have \(3\le r\le5\)
 and \(r\mid10\). Thus \(r=5\), making the quintic a cone over a

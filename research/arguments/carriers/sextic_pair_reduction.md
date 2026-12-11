@@ -76,6 +76,8 @@ algebra is curvilinear. The number of its distinct points is at most
 
 For the relative comparison of normal equations, the [length-nine restriction](../../results/small_length_relative_equation_defect.md#transverse-specialization-and-projective-scope) leaves only \(d_1:E_1^{2,4}\to Q_5\), supported on \(D_2=A\). At a point where \(A=0\) the quadratic coefficient of a normal parameter transverse to \(L\) is regular. Subtracting that multiple of the square of a generator of \(L\) lifts the parameter to generic order three. Thus the relative equation defect vanishes there, including everywhere in the characteristic-zero general-ADE-carrier case. The ordinary-layer torsion can still have divisor \(9T\).
 
+In characteristic zero, at a common triple point where a tangent cubic is smooth in the direction of \(C_0\), contact two gives \((A_p,B_p,T_p)=(1,1,2)\) and a relative equation defect of length one. A flex gives \((0,2,2)\) and zero defect. Each uses two units of \(T\), so the three rows allow at most one, three or five such points in total, respectively. As \(\deg T\) is odd in every row, some nonprimitive point lies outside this tangent-pencil criterion. [Tangent-pencil proof and local Cartier indices](../../results/triple_point_tangent_pencil_defect.md#cartier-index-and-saturated-layers)
+
 This uses the characteristic-free Frobenius-functional and lattice proofs;
 it does not divide by nine or assume the ordinary layers are locally free.
 Independent reconstruction checked the all-pair order reduction, the

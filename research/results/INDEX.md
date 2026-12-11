@@ -117,3 +117,4 @@ mathematical rank.
 - [STCI-R-0144 — Relative equation defects through length eight and the remaining map at nine](small_length_relative_equation_defect.md).
 - [STCI-R-0145 — Normal Koszul pages and deformation torsion](normal_koszul_rees_torsion_filtration.md).
 - [STCI-R-0146 — A punctual equation defect at the minimum length nine](minimal_punctual_equation_defect.md).
+- [STCI-R-0149 — Tangent-line contact detects the defect at a common triple point](triple_point_tangent_pencil_defect.md).
