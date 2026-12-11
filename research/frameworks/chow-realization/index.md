@@ -442,8 +442,8 @@ of their first-layer variations. The [endpoint determinant factorization](../../
 separates the moment from a cyclicity factor. Missing-coefficient evaluation
 has ranks twelve and fifteen in that family, despite the fixed cycle.
 The [quartic–quintic control](../../arguments/torus/opposite_endpoint_moment_compatibility.md#the-quarticquintic-counterexample-has-full-evaluation-rank)
-has full evaluation rank five at both generic endpoints. The larger
-vanishing locus of \(D_1=M_1D_0\) still does not contain the actual CI image.
+has full evaluation rank five at both generic endpoints. Thus
+\(D_1=M_1D_0\) can be nonzero on an actual CI's endpoint algebra.
 The degree-\((8,8)\) [reduced Chow specialization](../../arguments/torus/actual_ci_chow_deformation_geometry.md#a-reduced-chow-approach-need-not-lift-through-the-embedded-source)
 reaches that Chow point through the unsheared source. The non-invariant
 embedded source cannot be a Hilbert limit of reduced translated

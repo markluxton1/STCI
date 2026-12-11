@@ -141,11 +141,15 @@ of the block of length three at \(C_+\) and length two at \(C_-\).
 The longitudinal parameter has degree one on each reduced branch, so
 the residue field of each block over the generic longitudinal line is
 \(k(r)\). The powers of \(q-\sigma\) up to its block length minus one
-give a basis. The [completed endpoint comparison](chow_endpoint_coordinate_geometry.md#the-two-longitudinal-pencils-and-their-endpoint-multiplication-pencils)
-identifies the generic completion with the base change to \(k((r))\):
-the ambient coordinates span the finite special fiber by their monomials,
-so the map from the base-changed generic algebra is surjective by Nakayama,
-and both algebras have dimension five. Base change preserves the power
+give a basis. At \(p_0\), \(r\) is regular on the pure CI and has order
+one along both reduced branches. The completed local ring is finite over
+\(k[[r]]\) because its quotient by \(r\) has finite length. It is free of
+rank five by regularity of \(r\) and multiplicity associativity, giving
+the [completed endpoint comparison](chow_endpoint_coordinate_geometry.md#the-two-longitudinal-pencils-and-their-endpoint-multiplication-pencils)
+here in every characteristic different from two. The ambient monomials
+span modulo \(r\), hence generate by Nakayama. The map from the
+base-changed generic algebra is therefore surjective, and both algebras
+have dimension five. Base change preserves the power
 bases and the Chinese remainder theorem gives the displayed presentation.
 Reversal \([z:x:y:w]\mapsto[w:y:x:z]\) preserves \(F,q\), negates \(G\), and
 exchanges the two longitudinal coordinates, so the same calculation
@@ -342,7 +346,7 @@ likewise supplies no independent second relation.
 
 The determinant contains a cyclicity factor, and an actual family exhibits
 the resulting rank loss. The quartic–quintic example has full rank at both
-ends, so rank loss itself fails as a condition on the actual CI image.
+ends, so rank loss itself fails as a condition on actual CI endpoint algebras.
 On a specified repeated-source locus, a depressed
 relation with proportional root lengths would transfer balance. A finite-flat
 source map suffices for that transfer. The nonzero moment in type \((4,5)\)
