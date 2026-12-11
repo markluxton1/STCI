@@ -312,7 +312,7 @@ first saturated relation, the next quotient relation, and the remaining
 global source condition. [Normal filtration boundaries](normal_filtration_boundaries.md)
 explains why taking the full initial ideal and identifying the associated
 graded equation module are separate operations. The
-[small-length theorem](../../results/small_length_relative_equation_defect.md) gives relative vanishing through length eight for finite-free sole-support pairs with zero generic defect. A [classical cubic pencil](../../results/minimal_punctual_equation_defect.md) attains the minimum nine on a line. The [open comparisons](open_normal_geometry.md) record the transfer to the fixed quartic and the extension and base-change questions beyond the [Rees page formula](../../results/normal_koszul_rees_torsion_filtration.md).
+[small-length theorem](../../results/small_length_relative_equation_defect.md) gives relative vanishing through length eight for finite-free sole-support pairs with zero generic defect. A [classical cubic pencil](../../results/minimal_punctual_equation_defect.md) attains the minimum nine on a line. At common triple points the [tangent-line test](../../results/triple_point_tangent_pencil_defect.md) computes the defect whenever a tangent cubic is smooth in the marked direction. The [open comparisons](open_normal_geometry.md) record the global realization question and the extension and base-change questions beyond the [Rees page formula](../../results/normal_koszul_rees_torsion_filtration.md).
 The [arithmetic framework](../arithmetic-supported-lifts/index.md) gives a
 flat projective family where normal associated-graded base change fails.
 The [residual construction framework](../residual-construction/index.md)

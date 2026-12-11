@@ -476,6 +476,8 @@ Manolache's 1994 Theorem 3.3 classifies the local embedded lci models through mu
 
 ### Plane cubic pencils with a single base point
 
+For a complex plane cubic pencil with one base point and smooth general member, the base point is either a flex or has exact order nine for a flex origin. The flex pencil contains the triple tangent line. This classical distinction determines the two cases of the [length-nine equation defect at a common triple point](../results/triple_point_tangent_pencil_defect.md). The local proof needs smoothness of a tangent cubic just at the marked direction and applies in arbitrary characteristic. [Duistermaat, §4.5](https://doi.org/10.1007/978-0-387-72923-7_4) · [Moschetti–Pirola–Stoppino, Propositions 3.2–3.3](https://arxiv.org/pdf/2407.04569#page=5)
+
 Kollár's Example 46, equation (46.1), and Moschetti–Pirola–Stoppino's Example 5.4 for \(b=0\) give the precise cubic pencil used in [R-0146](../results/minimal_punctual_equation_defect.md#projective-realization-and-the-plane-pencil). Kollár derives it from the two branch contacts at a node. Moschetti–Pirola–Stoppino classify the pencil over \(\mathbb C\) with one base point, smooth general member and all members irreducible. R-0146 computes the relative equation defect along the marked axis of its cone in any characteristic. [Kollár, Example 46](https://arxiv.org/pdf/2407.08051#page=17) · [Moschetti–Pirola–Stoppino, Example 5.4 and Proposition 6.1](https://arxiv.org/pdf/2407.04569#page=9)
 
 ### Ellia

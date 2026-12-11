@@ -156,6 +156,7 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0145](results/normal_koszul_rees_torsion_filtration.md) | Normal Koszul pages and torsion in the deformed equation module | exact couple of the extended Rees normal Koszul complex: accepted | [scope](results/normal_koszul_rees_torsion_filtration.md#scope) |
 | [STCI-R-0146](results/minimal_punctual_equation_defect.md) | A sole-supported length-nine complete intersection with a punctual equation defect | two cubics, a truncated parameter and the weight-five differential: accepted | [scope](results/minimal_punctual_equation_defect.md#scope) |
 | [STCI-R-0147](results/quartic_quintic_ideal_fiber.md) | The embedded quartic–quintic ideals over the opposite weighted pair | link the reduced pair and recover the two generators: accepted; scheme fiber by the full Chow differential: accepted; transport over the reduced translated Chow orbit: accepted | [scope](results/quartic_quintic_ideal_fiber.md#scope) |
+| [STCI-R-0149](results/triple_point_tangent_pencil_defect.md) | The tangent cubic pencil detects the equation defect at a common triple point | tangent contact and the fifth power of a normal parameter: accepted; local Cartier index and saturated layers on the sextic pair: accepted | [scope](results/triple_point_tangent_pencil_defect.md#scope) |
 
 ## Arguments
 
@@ -394,6 +395,8 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0147: link the reduced pair and recover the two generators; joint premises [STCI-R-0089]; proof `#the-extra-layer-of-the-link`; review accepted, reconstructed at `#review`.
 - STCI-R-0147: scheme fiber by the full Chow differential; joint premises [STCI-R-0089]; proof `#the-tangent-space-to-the-chow-fiber`; review accepted, reconstructed at `#review`.
 - STCI-R-0147: transport over the reduced translated Chow orbit; joint premises [STCI-R-0089, STCI-R-0118]; proof `#geometry-of-the-fiber`; review accepted, reconstructed at `#review`.
+- STCI-R-0149: tangent contact and the fifth power of a normal parameter; joint premises [STCI-R-0144]; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0149: local Cartier index and saturated layers on the sextic pair; joint premises [STCI-R-0034, STCI-R-0126, STCI-R-0144]; proof `#cartier-index-and-saturated-layers`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -478,7 +481,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0031: no declared backlinks.
 - STCI-R-0032: premise of STCI-R-0033 (quadratic relation lifting and factor extraction); recorded reference from STCI-R-0033 (dependencies group [STCI-R-0032]).
 - STCI-R-0033: no declared backlinks.
-- STCI-R-0034: premise of STCI-R-0035 (index bound and primitive symbolic triple contradiction); premise of STCI-R-0129 (adjunction residue and actual power–socle identity); recorded reference from STCI-R-0035 (dependencies group [STCI-R-0034, STCI-R-0001]).
+- STCI-R-0034: premise of STCI-R-0035 (index bound and primitive symbolic triple contradiction); premise of STCI-R-0129 (adjunction residue and actual power–socle identity); premise of STCI-R-0149 (local Cartier index and saturated layers on the sextic pair); recorded reference from STCI-R-0035 (dependencies group [STCI-R-0034, STCI-R-0001]).
 - STCI-R-0035: no declared backlinks.
 - STCI-R-0036: no declared backlinks.
 - STCI-R-0037: premise of STCI-R-0116 (homogeneous bracket, saturation and constant-orbit localization); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
@@ -570,7 +573,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0123: premise of STCI-R-0126 (exceptional intersections and formal Picard comparison).
 - STCI-R-0124: premise of STCI-R-0130 (global fixed budget and joint local classification).
 - STCI-R-0125: premise of STCI-R-0130 (global fixed budget and joint local classification).
-- STCI-R-0126: premise of STCI-R-0130 (global fixed budget and joint local classification); premise of STCI-R-0138 (point blowup and numerical pullback).
+- STCI-R-0126: premise of STCI-R-0130 (global fixed budget and joint local classification); premise of STCI-R-0138 (point blowup and numerical pullback); premise of STCI-R-0149 (local Cartier index and saturated layers on the sextic pair).
 - STCI-R-0127: premise of STCI-R-0130 (global fixed budget and joint local classification).
 - STCI-R-0128: premise of STCI-R-0130 (global fixed budget and joint local classification).
 - STCI-R-0129: no declared backlinks.
@@ -588,7 +591,8 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0141: no declared backlinks.
 - STCI-R-0142: premise of STCI-R-0144 (low-degree socles and lifting the high-weight equations).
 - STCI-R-0143: premise of STCI-R-0144 (low-degree socles and lifting the high-weight equations).
-- STCI-R-0144: premise of STCI-R-0146 (two cubics, a truncated parameter and the weight-five differential).
+- STCI-R-0144: premise of STCI-R-0146 (two cubics, a truncated parameter and the weight-five differential); premise of STCI-R-0149 (local Cartier index and saturated layers on the sextic pair); premise of STCI-R-0149 (tangent contact and the fifth power of a normal parameter).
 - STCI-R-0145: no declared backlinks.
 - STCI-R-0146: no declared backlinks.
 - STCI-R-0147: uses: [STCI-R-0089, STCI-R-0147] → [STCI-F-0005] (owner STCI-F-0005); uses: [STCI-R-0118, STCI-R-0147] → [STCI-F-0010] (owner STCI-F-0010).
+- STCI-R-0149: no declared backlinks.

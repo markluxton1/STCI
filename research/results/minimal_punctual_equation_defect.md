@@ -66,7 +66,7 @@ This recovers the classical cubic with branch contacts eight and one at the node
 
 ## Limitations
 
-The projective support is a line. Transferring the length-nine class to a pair of sextics through the fixed rational quartic would require actual global equations on that quartic. The [sextic comparison](small_length_relative_equation_defect.md#transverse-specialization-and-projective-scope) gives necessary restrictions on that transfer.
+The projective support is a line. The [tangent-pencil criterion](triple_point_tangent_pencil_defect.md) explains the defect at its vertex by ordinary tangent contact and applies to nonhomogeneous local equations at common triple points. Realization by global sextics supported on the fixed quartic remains open. [Sextic comparison](small_length_relative_equation_defect.md#transverse-specialization-and-projective-scope)
 
 ## Review
 

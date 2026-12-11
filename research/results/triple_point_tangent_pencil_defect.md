@@ -1,0 +1,95 @@
+---
+id: STCI-R-0149
+type: result
+title: The tangent cubic pencil detects the equation defect at a common triple point
+scope: "#scope"
+statement: "#statement"
+proofs:
+  - name: tangent contact and the fifth power of a normal parameter
+    at: "#proof"
+    using: [STCI-R-0144]
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
+  - name: local Cartier index and saturated layers on the sextic pair
+    at: "#cartier-index-and-saturated-layers"
+    using: [STCI-R-0034, STCI-R-0126, STCI-R-0144]
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
+---
+# A tangent-line test for the length-nine equation defect
+
+At a common triple point, the lowest-degree parts of two surface equations cut a pencil of cubics on the plane of tangent directions. The support curve singles out a point of that plane. When a pencil member is smooth there, its tangent line detects whether a minimal normal equation disappears in the filtered module of the original equations.
+
+## Scope
+
+Let \(k\) be a field, \(B=k[[t]]\), \(R=B[[x,y]]\), \(I=(x,y)\) and \(\mathfrak m=(t,x,y)\). Let \(f,g\in I\cap\mathfrak m^3\) be a regular sequence such that \(J=(f,g)\) has radical \(I\) and \(M=R/J\) is finite free of rank nine over \(B\). The direction of the marked curve is \(P=[1:0:0]\) in the projectivized ambient tangent space \(\mathbf P^2_{[T:X:Y]}\).
+
+Use ordinary powers of \(I\) to form \(S=\operatorname{gr}_I R=B[X,Y]\), \(H=\operatorname{in}_I J\) and
+\[
+ \Delta=\operatorname{in}_I(IJ)/(S_+H).
+\]
+Thus \(\Delta\) is the kernel from minimal normal equations \(H/S_+H\) to the associated graded of the actual equation module \(J/IJ\). A weight refers to this normal grading, in which \(t\) has weight zero.
+
+## Statement
+
+The degree-three parts \(f_3,g_3\) at \(\mathfrak m\) cut a plane complete intersection of length nine supported at \(P\). Suppose one cubic in their pencil is smooth at \(P\). Let \(e\) be its intersection multiplicity there with its tangent line. This number is the same for every member smooth at \(P\). For the original pair,
+
+| Tangent contact at \(P\) | Multiplicity of the divisor \(D_2\) | Relative equation defect |
+| --- | --- | --- |
+| \(e=2\) | \(1\) | \(\Delta_5\simeq B/(t)\), all other weights zero |
+| \(e=3\) (a flex) | \(0\) | \(\Delta=0\) |
+
+To define the saturated layers, put \(K=k((t))\), \(P_i=M\cap (I M_K)^i\), \(E_i=P_i/P_{i+1}\), and \(L=E_1\). The divisor \(D_i\) records the zeros of \(L^{\otimes i}\to E_i\). The conclusion allows arbitrary higher terms of \(f,g\) satisfying the hypotheses. Both actual transverse fibers have zero comparison defect. The generic fiber is curvilinear, and the closed fiber has two coprime cubic initial forms.
+
+## Proof
+
+**The plane base scheme.** The cut by \(t=0\) has length nine. The orders of both plane equations are at least three. The plane intersection multiplicity is at least their product, with equality precisely for coprime lowest forms. Thus both orders are three and the restrictions of \(f_3,g_3\) to \(T=0\) are coprime. The two ternary cubics are consequently a regular sequence and generate \(\operatorname{in}_{\mathfrak m}J\) by the regular-initial-forms criterion. Powers of \(x,y\) lie in \(J\), so the projective base scheme \(W\) is supported at \(P\). Its degree is nine. [Fulton, *Algebraic Curves*, §3.3, property (5)](https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/fulton-curves.pdf#page=47) · [Valabrega–Valla, Proposition 2.1](https://doi.org/10.1017/S0027763000018225)
+
+On a member smooth at \(P\), \(W\) is the divisor \(9P\), with algebra \(k[z]/(z^9)\). It therefore determines the member's tangent and its contact through order three. Over an algebraic closure every component of a member meets an independent cubic, hence passes through \(P\). Smoothness at \(P\) forces that member to be geometrically integral. Its tangent line consequently has contact exactly two or three.
+
+Equivalently, one can test the pencil itself. For the tangent line \(\ell=0\), its cube \(\ell^3\) vanishes on \(W\) exactly when \(3e\ge9\). The homogeneous complete-intersection ideal of \(W\) is saturated, and its degree-three part is the pencil. Thus the flex case is exactly the case where the triple tangent line is a pencil member.
+
+**The quadratic coefficient.** Take a pencil generator \(f\) whose cubic is smooth at \(P\). Its coefficients of \(x,y\) are divisible by \(t^2\), and after division at least one is a unit. A \(B\)-linear normal change of frame writes
+\[
+ f=t^2 x+a(t)y^2 \pmod{(x^2,xy,y^3)},\qquad a(t)\in tB .
+\]
+In the plane \(T=1\) the tangent is \(X=0\). The coefficient of \(Y^2\) in \(f_3(1,0,Y)\) is \((a/t)(0)\). It is nonzero exactly at contact two.
+
+Over \(K=k((t))\), the first equation is smooth along the mark, so \(M_K=K[y]/(y^9)\). In this algebra \(x=\beta y^2+O(y^3)\) with \(\beta=-a/t^2\). The saturated first layer is generated by \(y\), since \(x\) has generic order at least two. In units of \(y^2\), the second-layer lattice is \(B+B\beta\), generated by the classes of \(y^2\) and \(x\). Its excess over \(B\) has length one at contact two and zero at a flex. By the [length-nine comparison](small_length_relative_equation_defect.md#the-remaining-map-at-length-nine), only \(\Delta_5\) can occur, as the image of \(d_1\), and its length is at most this excess. This proves the flex assertion.
+
+**Why the bound is attained at contact two.** Generically \(x\in J_K+I_K^2\) and \(I_K^9\subset J_K\), where the subscript denotes inversion of \(t\). Expanding a fifth power gives \(x^5\in I_KJ_K+I_K^{10}=I_KJ_K\). This membership descends to \(IJ\). Indeed \(J/IJ\) is free of rank two over \(B\), since the Koszul relation has both entries in \(I\), and \(R/J\) is \(B\)-free by hypothesis. Their extension \(R/IJ\) is torsion-free.
+
+It remains to show that \(X^5\) is minimal as a normal equation. Any \(h\in J\cap I^4\) with a nonzero quartic normal symbol modulo \(t\) would have that same binary quartic as its \(\mathfrak m\)-initial form. It would belong to \((f_3,g_3)\) and vanish on \(W\). On \(W\) in the chart \(T=1\), take \(Y=z\). Ordinary tangency gives \(X=c z^2+O(z^3)\), \(c\ne0\). The five monomials \(X^iY^{4-i}\), \(0\le i\le4\), have distinct orders \(4,5,6,7,8\) in \(k[z]/(z^9)\). No nonzero binary quartic vanishes. Thus \(H_4\subset tS_4\), so \(X^5\) survives modulo \((S_+H)_5=S_1H_4\). Its representative \(x^5\in IJ\) gives a nonzero element of \(\Delta_5\). The length-one upper bound proves the assertion.
+
+## The classical pencil
+
+Over \(\mathbf C\), for a one-base-point pencil with smooth general member \(E\), the other cubic cuts \(9P\) on \(E\). The line bundle \(\mathcal O_E(1)(-3P)\) has cube trivial. It is trivial exactly at a flex, when the pencil contains the triple tangent line. In the other case \(P\) has exact order nine for a flex origin. The classical classification supplies this dichotomy. The calculation above identifies its two cases with the defects of the cones and of actual germs having those tangent pencils. [Duistermaat, §4.5, Lemmas 4.5.1 and 4.5.3](https://doi.org/10.1007/978-0-387-72923-7_4) · [Moschetti–Pirola–Stoppino, Propositions 3.2–3.3](https://arxiv.org/pdf/2407.04569#page=5)
+
+## Cartier index and saturated layers
+
+Suppose two sextics have sole support on the fixed smooth quartic \(C_0=[s^4:s^3t:st^3:t^4]\) over an algebraically closed field of characteristic zero. Bézout gives generic length nine. At a common triple point \(p\), the completed intersection is finite over a parameter ring of \(C_0\) and Cohen–Macaulay, hence free of rank nine. Suppose a tangent cubic is smooth at \(P=[T_pC_0]\). The general tangent cubic is smooth by Bertini away from the only base point and by hypothesis at \(P\). The corresponding carrier has an isolated ordinary triple point, hence a normal germ at \(p\).
+
+For any member of this sextic pencil normal at \(p\) with tangent cubic \(E\) smooth at \(P\), put \(\mathcal L=\mathcal O_E(1)(-3P)\). Restricting an independent tangent cubic to \(E\) gives \(\mathcal L^3=\mathcal O_E\). The [exceptional Picard criterion](reduced_tangent_cone_cartier_correction.md) says \(nC_0\) is locally Cartier precisely when \(n=3j\) and \(\mathcal L^j=\mathcal O_E\). All sections of \(\mathcal O_E(1)\) come from plane lines, so \(\mathcal L\) is trivial exactly at a flex. This computes the least positive Cartier multiple, also for a nodal or cuspidal integral tangent cubic smooth at the mark. In the cuspidal case \(\operatorname{Pic}^0(E)=\mathbf G_a\) has no nonzero three-torsion in characteristic zero, so only the flex row occurs. [Integral cubic criterion](../arguments/carriers/ordinary_point_cartier_picard_test.md#picard-criterion-for-singular-integral-tangent-cubics)
+
+| Contact | Local Cartier index on this carrier | \((D_{2,p},D_{3,p},D_{4,p})\) | \(\operatorname{length}_p\Delta_5\) |
+| --- | ---: | --- | ---: |
+| Two | 9 | \((1,1,2)\) | 1 |
+| Three | 3 | \((0,2,2)\) | 0 |
+
+Here \(D_{i,p}\) is the multiplicity at \(p\) of the saturated multiplication divisor \(D_i\). The earlier [socle calculation](../arguments/carriers/sextic_degree_nine_cubic_cones.md#ordinary-triple-points-cannot-account-for-the-degree-nine-sextic-row) gives \(D_{4,p}=2\) in both rows. On the blowup of a general carrier, take \(u=0\) for the exceptional cubic and \(v=0\) for the strict transform of the mark. Choose a normal parameter whose linear form cuts the cubic transversely at \(P\). Its pullback is \(uv\) up to a unit, and the mate cutting \(9C_0\) pulls back to \(u^3v^9\) up to a unit. Their quotient, with the normal parameter raised to the ninth power, has order six on the strict mark. The first normal symbol has order two, so the power–socle identity gives \(D_{8,p}=6-2=4=2D_{4,p}\). This local calculation applies independently of the degree of the global residual gcd.
+
+At contact two \(D_{2,p}=1\). The [profile inequalities](../arguments/carriers/sextic_pair_reduction.md#the-complete-necessary-divisor-profile) \(D_2\le D_3\) and \(D_2+2D_3\le2D_4\) force \(D_{3,p}=1\). At a flex the coefficient \(\beta\) in the proof is regular. Write \(x'=x-\beta y^2\), so its generic order is at least three. The \(y^3\) coefficient in the equation for \(f\) after this change is a unit. Its value at \(t=0\) is the nonzero \(Y^3\) coefficient of \(f_3(1,0,Y)\), since the old \(xy\) coefficient lies in \(tB\). Consequently the \(y^3\) coefficient of \(x'\) in \(M_K\) is a unit times \(t^{-2}\). This gives \(D_{3,p}\ge2\), and \(D_3\le D_4\) gives equality.
+
+The three entries determine all nine local divisor coefficients by the complementary pairings \(D_i+D_{8-i}=2D_4\). Either type contributes eighteen to the sum of the ordinary-layer torsion lengths. Since \(\deg D_4=3,7,11\) for \(L=\mathcal O(-5),\mathcal O(-6),\mathcal O(-7)\), the total number of covered common triple points is at most \(1,3,5\), respectively. Each degree is odd, so at least one further nonprimitive point has odd \(D_{4,p}\). If the count attains its bound, the remaining divisor has degree one, and \(2D_2\le D_4\) forces zero relative defect there. Existence of a global pair, or of either row on one, remains open. [Sextic divisor profile](../arguments/carriers/sextic_pair_reduction.md#the-complete-necessary-divisor-profile)
+
+## Limitations
+
+The smoothness hypothesis has a concrete boundary. Substitute \(t=s^b\), \(b\ge2\), in the [cubic cone example](minimal_punctual_equation_defect.md#statement). For every such \(b\) the tangent ideal is the same binary cubic pair \((X^2Y,Y^3+X^3)\). Every member is singular at \(P\), but the actual relative defect has length \(b\). Thus even the full tangent cone permits different lengths in this case.
+
+## Review
+
+Independent reconstruction checked the two filtrations, the regular sequence defining the full tangent cone, the triple-line test, the bound from the saturated quadratic coefficient, descent of \(x^5\in IJ\), and the five distinct orders on the pencil base. The ramified examples check the need for a member smooth in the marked direction. The projective reconstruction used the local Cartier criterion and the socle pullback on a general carrier, including the residue-field and characteristic hypotheses, the flex cubic coefficient, both divisor profiles and the remaining odd contribution. The proof gives a local criterion and necessary conditions on a hypothetical global pair.
