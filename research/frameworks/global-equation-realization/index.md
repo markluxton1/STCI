@@ -7,6 +7,10 @@ scope: "#scope"
 bridges: "#bridges"
 relations:
   - kind: uses
+    from: [STCI-R-0151]
+    to: [STCI-F-0006]
+    at: "#scope"
+  - kind: uses
     from: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086]
     to: [STCI-F-0006]
     at: "#bridges"
@@ -18,6 +22,24 @@ relations:
 For the fixed embedded quartic \(C_0=[s^4:s^3t:st^3:t^4]\subset\mathbf P^3\), organize what it takes for two *actual homogeneous forms* to have a prescribed supported intersection. The characteristic-zero STCI question remains open in unrestricted degree. A local multiple structure, normal symbol, cycle, Chow equation, complement pencil, or abstract bundle section retains only part of a global pair. The [global equations account](../../arguments/equations/global_equations_and_constructions.md) gives the geometric mechanisms; the [actual equation-jet filtration](../../arguments/equations/global_equation_jets.md) tracks their source maps.
 
 For a proper pair of degrees \((a,b)\), the cycle identity \(ab=4m_{C_0}+\deg R\) makes \(m_{C_0}=ab/4\) equivalent to sole support. This is an exact existence reformulation, not an independent multiplicity bound. A viable obstruction must supply a structural restriction on **arbitrary actual pairs**, beyond the classical intersection formula or a change of parameter space.
+
+On a carrier smooth along all of the curve, the restriction of actual
+ambient ideal powers computes the mate sections whenever the mate degree
+is no larger than the carrier degree, and also in high enough contact
+order for larger degrees. For a carrier of degree \(a\ge3\) the half-degree
+maximum is sharp for \(2\le b\le2a-2\), and for every \(b\ge2\) if the carrier is smooth
+along its full quadric section. [Section isomorphism and a missing
+quintic multiplier](../../arguments/normal-geometry/smooth_carrier_equation_sections.md) ·
+[All-degree quadric-section bound](../../arguments/curve/normalization_residual_capacity.md#every-carrier-smooth-along-its-entire-quadric-section).
+
+For a pure embedded curve \(Y\) supported on \(C_0\) with generic length
+\(ab/4-1\), there is a test using just its equations. In the surviving
+degrees, a proper pair through \(Y\) reaches \(ab/4\) exactly when the
+full degree-\(b\) source fails to span the generic minimal generators of
+its ideal, for \(a\le b\). A proper pair exists precisely when both
+source spaces are nonzero and have no common fixed surface. Both tests apply
+when the preceding thickening is non-Gorenstein.
+[The complete homogeneous source](../../results/penultimate_coordinate_sections.md#testing-a-fixed-predecessor).
 
 The fundamental object is the labelled map
 \(\mathcal O_{\mathbf P^3}(-a)\oplus\mathcal O_{\mathbf P^3}(-b)\to I_{C_0}\)

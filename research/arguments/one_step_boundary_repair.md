@@ -322,9 +322,15 @@ For an arbitrary admissible family of lower thickenings, these maps
 vary on cohomology/rank strata. A theorem that every decomposable
 kernel point is improper excludes the whole family. A proper kernel
 point gives actual existence at the specified degrees. Showing only
-that the generic source has nonzero determinant leaves the special
-kernel locus unresolved. Classifying all admissible lower embeddings
-and computing their actual source maps remain substantive work.
+that a general lower embedding has nonzero determinant leaves the
+exceptional lower embeddings unresolved. For a **fixed** lower curve
+on the rational quartic and \(a,b\ge4\), one proper pair leaving a
+degree-four residual excludes a completion on that lower curve in
+the same bidegree. The rank of the full degree-\(\max(a,b)\) source,
+together with the common-factor test, decides completion for every
+generic transverse algebra. Which lower embeddings pass both tests
+remains open in characteristic zero.
+[Fixed-predecessor proof](../results/penultimate_coordinate_sections.md#testing-a-fixed-predecessor).
 
 The triple case is the intrinsic cubic-contact construction cited above.
 This argument gives its determinant/degree-exhaustion meaning for every

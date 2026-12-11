@@ -28,6 +28,23 @@ For scoped retrieval of this account, choose the relevant topic: [Chow cycle and
 
 ## Current mathematical interfaces
 
+The diagonal, the formal neighborhoods on the two surfaces, and the
+ambient equation spaces meet in the calculation of
+[transverse contact along the quartic](arguments/normal-geometry/diagonal_and_transverse_contact.md).
+A sole-support complete intersection would recover the four coordinate
+sections intrinsically. Every abstract primitive extension by one
+layer would lose at least one of them, and every embedded locally
+Gorenstein extension of that length is excluded.
+[Statement and hypotheses](results/smooth_surface_model_obstruction.md).
+
+In the preceding step all four sections lift. The once-link recovers
+the original equations in their generating degrees. Its common
+singular scheme records where the predecessor has type two. A fixed
+primary part from a pair one unit short cannot be the predecessor in
+any bidegree. A family making this jump has to move that primary part
+and specialize a smooth geometrically rational quartic to \(C\).
+[Incoming section and source theorems](results/penultimate_coordinate_sections.md).
+
 ### Carriers, divisor classes, and normal replacement
 
 The [carrier-degree account](frameworks/carrier-normalization/degree_exclusions.md)

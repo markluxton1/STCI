@@ -105,6 +105,12 @@ mathematical rank.
 - [STCI-R-0140 — Sharp reduced quadric-label collision](isolated_shared_quadric_collision.md).
 - [STCI-R-0141 — Mixed sextic marked ruling and singular point](sextic_mixed_triple_quadric_ruling.md).
 
+## Contact and smooth surface neighborhoods
+
+- [STCI-R-0148 — Smooth surface models of a sole-support intersection](smooth_surface_model_obstruction.md).
+- [STCI-R-0150 — Maximum contact in a quartic pencil](quartic_pencil_contact_slopes.md).
+- [STCI-R-0151 — Coordinate sections and the penultimate embedded curve](penultimate_coordinate_sections.md).
+
 ## Relative normal equations
 
 - [STCI-R-0142 — Low-degree normal socle over a DVR](low_weight_relative_normal_socle.md).

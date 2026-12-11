@@ -79,7 +79,11 @@ linear sections: their twisted layers are
 \(\operatorname{Sym}^jE\otimes\mathcal O(4)=\mathcal O(4-7j)^{j+1}\),
 with no sections for \(j\ge1\). Restriction injects their section spaces
 backwards, and the four ambient sections persist. This concerns ordinary
-neighborhoods, not arbitrary multiple-curve normal layers.
+neighborhoods. On a smooth cubic through \(C\), the same missing
+section lifts formally to every order. Inside a hypothetical sole-support
+complete intersection it is lost at exactly one transition in the
+images on the reduction. [Cubic diagonal model](../carriers/smooth_cubic_diagonal_sections.md) ·
+[Test inside the complete intersection](../../results/smooth_surface_model_obstruction.md#the-four-coordinate-linear-series).
 
 ### Persistence through full limits and their pure hulls
 

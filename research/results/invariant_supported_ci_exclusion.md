@@ -65,6 +65,13 @@ No new computation is needed for this corollary.
 
 ## Limitations
 
+In characteristic zero this exclusion also gives finiteness of the
+abstract automorphism group of every hypothetical sole-support complete
+intersection on the fixed quartic. The additional input recovers its
+four-coordinate embedding intrinsically and identifies the connected
+stabilizer of the quartic with this torus.
+[Intrinsic polarization and proof](smooth_surface_model_obstruction.md#the-four-coordinate-linear-series).
+
 No arbitrary supported pair is made invariant by this argument.
 Invariant reduced support alone gives no eigenform generators.
 A full torus-fixed limit of a supported CI can have additional minimal

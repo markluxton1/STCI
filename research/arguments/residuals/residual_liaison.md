@@ -501,3 +501,108 @@ any characteristic; it must not be confused with the genuine residual at a
 ## Supported operations and generic algebra
 
 The [supported basic-link account](../linkage/supported_linkage_operations.md) constructs actual ACM thickenings on the quadratic cover and identifies their generic and descended-equation failure gates. Its uniform local Hilbert-Burch lemma applies to any specified germ of the form described there, not just a power of one source section. Rao dimensions repeat the conductor-boundary inequality rather than provide an independent budget. These supported operations are different from the once-linked deformation problem treated above; no finite chain or arbitrary linkage classification follows.
+
+## Recovering a pair from a degree-four link
+
+Over an algebraically closed field of characteristic zero, fix \(5\le a\le b\)
+with \(4\mid ab\). Let \(T\) be a pure curve supported on the fixed quartic
+\(C\), of generic length \(ab/4-1\). Suppose a proper pair \(W=V(F_a,G_b)\)
+contains \(T\), and let \(D=W:T\). Linkage gives a locally Cohen–Macaulay
+quartic \(D\) and \([W]=[T]+[D]\). If \(D\) contains \(C\) generically,
+degree forces \([D]=[C]\) and purity kills the punctual kernel of
+\(\mathcal O_D\to\mathcal O_C\). Then \(D=C\) and \(T=W:C\).
+Otherwise \(D\) is the genuine residual of degree four and \(T\) is the
+full \(C\)-primary part of \(W\).
+
+The embedded \(T\) determines the proper ideal \((F,G)\) uniquely except
+when \(a=5\) and \(D\) is planar. Indeed, liaison as in (1), Koszul
+vanishing and duality on \(D\) give
+\[
+ (I_T)_n/(I_W)_n\simeq H^1(D,\mathcal O_D(a+b-4-n))^\vee.
+\]
+For a locally Cohen–Macaulay quartic the largest twist with nonzero
+\(H^1(\mathcal O_D(t))\) is at most \(2-s(D)\), where \(s(D)\) is the
+least degree of a surface containing \(D\). For a plane quartic,
+adjunction gives \(\omega_D=\mathcal O_D(1)\) and \(h^1(\mathcal O_D(1))=1\).
+These bounds include reducible and nonreduced curves.
+[Miró-Roig and Nollet, Propositions 1.2(d) and 1.4(a)](https://faculty.tcu.edu/snollet/research/bounds.pdf#page=3).
+
+Thus \((I_T)_n=(I_W)_n\) through degree \(b\) if \(a\ge6\) or \(D\) is
+nonplanar. These pieces generate \(I_W\), and any proper pair of the same
+degrees through \(T\) gives that ideal. In particular the two alternatives
+\(D=C\) and \(C\not\subset D\) cannot occur for the same \(T\).
+The genus formula from liaison gives
+\[
+ p_a(T)=\tfrac12(a+b-4)(ab-8)+p_a(D).
+\]
+The planar exception therefore raises \(p_a(T)\) by three above the genus
+of the once-link of \(C\) in these degrees.
+
+In the exception \(4\mid b\) and \(b\ge8\). The quintic \(F\) is unique
+up to scalar and \((I_T)_b/F S_{b-5}\) has dimension two. The resulting
+pencil of mates moves the residual quartic through distinct planes.
+Write \(I_D=(\ell,p)\), with \(\deg\ell=1,\deg p=4\), and
+\[
+ F=\ell U+pV,\qquad G=\ell W_1+pZ,\qquad \Delta=UZ-VW_1.
+\]
+The complete-intersection colon formula gives \(I_T=(F,G,\Delta)\), so
+all mates modulo \(F\) are \(G'=\alpha G+\beta\Delta\) for
+\([\alpha:\beta]\in\mathbf P^1\), up to scale. A plane factor of \(F\)
+would contribute its degree-\(b\) section by \(G\) to the residual cycle
+since \(C\) is nonplanar. Its degree exceeds four, so \(F\) has no plane
+factor and \(\ell,V\) are independent.
+The identity \(\ell G'=(\alpha\ell-\beta V)G+\beta ZF\) forces any common
+factor of \(F,G'\) to divide the linear form \(\alpha\ell-\beta V\).
+Every member is therefore proper.
+
+Its residual to \(T\) has ideal
+\[
+ (\ell',p')=(\alpha\ell-\beta V,\ \alpha p+\beta U).
+\]
+Both \(F\) and \(G'=\ell' W_1+p'Z\) belong to this ideal, so properness
+makes \((\ell',p')\) a regular sequence. For \(\alpha\ne0\), express
+\(F=(\ell' U+p'V)/\alpha\). The coefficient determinant is
+\(\Delta/\alpha\), giving the return link \((F,G',\Delta)=I_T\).
+At \(\alpha=0\), the expression \(F=(-p\ell'+\ell p')/\beta\) gives
+determinant \(-G/\beta\) and the same return link. The planes
+\(V(\ell')\) form the pencil through the line \(V(\ell,V)\).
+This description assumes an actual initial pair with planar residual.
+
+### Specializing the last residual quartic
+
+Let \(\mathcal W\subset\mathbf P^3_R\) be a flat family of proper
+degree-\((a,b)\) complete intersections over a DVR \(R\) over \(k\), all
+containing \(C_R\). Suppose its generic fiber has multiplicity \(ab/4-1\)
+along \(C_\eta\) and its special fiber \(X\) has sole support \(C_0\),
+the special fiber of \(C_R\). Let \(T_\eta\) be the full \(C_\eta\)-primary
+part and \(D_\eta=\mathcal W_\eta:T_\eta\) the residual quartic. Then
+\(D_\eta\) is a smooth geometrically rational quartic. Its flat closure
+\(\mathcal D\) has special fiber \(C_0\) as a scheme, and the flat closure
+of \(T_\eta\) has special fiber \(X:C_0\).
+
+To see the restriction on the generic fiber, extend the valuation to a
+finite field of definition of the components of its geometric residual
+cycle. The projective closure of each reduced component is flat over the
+extended DVR by torsion-freeness. Its special cycle is a positive
+multiple of \([C_0]\) since it lies in the special intersection.
+Consequently each component degree is divisible by four. The total
+degree four leaves a single geometric component of multiplicity one.
+The residual is geometrically locally Cohen–Macaulay, so generic
+reducedness implies geometric integrality and \(p_a(D_\eta)\ge0\).
+
+Over the original DVR the schematic closure \(\mathcal D\) is flat by the
+same argument. Its special fiber has cycle \([C_0]\). The kernel of the
+reduction map \(\mathcal O_{\mathcal D_0}\to\mathcal O_{C_0}\) has finite
+length. Constancy of the Hilbert polynomial makes its dimension over the
+residue field \(-p_a(D_\eta)\), so it vanishes. The smooth special fiber and flatness
+give smoothness along that fiber. Properness then gives smoothness over
+the trait. Relative linkage in §2.1 applies to the smooth moving mark
+\(\mathcal D\): its relative dualizing line and the evaluation in (2a)
+commute with base change. Thus \(\mathcal W:\mathcal D\) is flat with
+generic fiber \(T_\eta\) and special fiber \(X:C_0\), as asserted.
+
+The [marked deformation argument](marked_deformation_and_absorption.md#7-partial-absorption-and-the-missing-passage-to-sole-support)
+constructs families retaining residual components after a multiplicity
+increase. Here the entire residual degree specializes onto \(C_0\).
+The special full primary part is \(X\) itself. The limit \(X:C_0\)
+records the lower curve of degree \(ab-4\) retained through this jump.

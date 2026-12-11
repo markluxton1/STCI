@@ -60,6 +60,12 @@ The remaining assertions follow. Intersection degrees of Cartier line
 bundles and effective curves are well-defined on the possibly singular
 projective \(S\); smoothness away from \(C\) is not required. ∎
 
+For \(a\ge3\) and \(2\le b\le2a-2\), restriction of ideal powers gives
+the sharp bound \(m\le\lfloor b/2\rfloor\) with only the smoothness along
+\(C\) assumed here. It holds for all \(b\ge2\) under smoothness along the
+entire quadric cut. [Ambient restriction](../normal-geometry/smooth_carrier_equation_sections.md#sharp-range-of-generic-contact) ·
+[Residual intersection matrix](../curve/normalization_residual_capacity.md#every-carrier-smooth-along-its-entire-quadric-section).
+
 The constant \(1/3\) is sharp as a uniform bound. On the unique smooth
 quadric \(Q\), put \(A=x_0^2x_2-x_1^3\). Its divisor on \(Q\) is \(C+2\ell\)
 for a ruling line \(\ell\): in Segre coordinates

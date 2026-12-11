@@ -495,7 +495,7 @@ Products of d general planes on each side yield \(d^2\) lines with \(d^2(d-1)\) 
 
 The most useful classification data therefore consist of component degrees and multiplicities, normalization genera, incidence and branch contacts, componentwise conductor divisors in the reduced case, and nilpotent filtrations in the nonreduced case. Numerical conditions are necessary; an actual pair of global forms remains an additional realization requirement.
 
-For the fixed quartic, the new smooth-carrier dichotomy isolates a precise difficult stratum: multiplicity at least three requires that every pencil member be singular somewhere on C. It does not assert a common singular point for all members, and does not classify that stratum. In higher degrees, studying \(H^0(\mathcal I_C^2(d))\) on a smooth carrier is a concrete continuation of the same question. No unrestricted STCI conclusion or new record is claimed.
+For the fixed quartic, the new smooth-carrier dichotomy isolates a precise difficult stratum: multiplicity at least three requires that every pencil member be singular somewhere on C. It does not assert a common singular point for all members, and does not classify that stratum. In every equal degree \(d\ge3\), the [smooth-carrier restriction theorem](smooth_carrier_equation_sections.md#sharp-range-of-generic-contact) identifies the actual order-\(m\) sections for \(m\ge2\), giving the sharp maximum \(\lfloor d/2\rfloor\) and classifying its extremizers. No unrestricted STCI conclusion or new record is claimed.
 
 ## 9. Evidence and review boundary
 

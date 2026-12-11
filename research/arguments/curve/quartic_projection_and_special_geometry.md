@@ -754,6 +754,13 @@ $J^2=1$, and $JD_aJ=a^4D_{a^{-1}}$ as matrices. These are all ambient
 automorphisms. The torus has weights $0,1,3,4$ because it is the inherited
 quartic representation with its weight-two line omitted.
 
+For a hypothetical characteristic-zero complete intersection supported
+solely on this curve, every abstract automorphism preserves its
+hyperplane bundle. The complete four-section series identifies that
+automorphism group with the stabilizer of its embedded ideal in the
+group above. This subgroup is finite and acts faithfully on the
+reduction. [Intrinsic polarization and proof](../../results/smooth_surface_model_obstruction.md#the-four-coordinate-linear-series).
+
 The two distinguished points have several equivalent intrinsic
 descriptions: the torus fixed points on $C$; the hyperosculating points;
 the points whose second-osculating planes upstairs contain $z$; and the

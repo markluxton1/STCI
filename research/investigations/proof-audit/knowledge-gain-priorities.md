@@ -21,6 +21,15 @@ for \(j\ge1\). On the displayed quartic these powers, up to scalar and
 addition of a multiple of the carrier, are all the entire translated
 mates. [Fixed-carrier classification](../../results/quartic_quintic_nonzero_first_moment.md#all-mate-degrees-on-this-quartic) · [Spectral degree tests](../../arguments/torus/spectral_closure_degree_tests.md#the-quarticquintic-counterexample-also-defeats-spectral-inclusion)
 
+Allowing arbitrary residual curves on the displayed quartic still gives
+exact maximum \(\lfloor3b/5\rfloor\) in mate degree \(b\). A quartic with
+the identical first normal equation and quadric restriction can have a
+strictly smaller contact bound. [Carrier pencil and five singularities](../../results/quartic_pencil_contact_slopes.md).
+For the singleton question, one smooth surface model along the whole
+curve is excluded, including a smooth formal surface in the given ambient
+completion. Locally primitive and singular surface neighborhoods remain
+relevant to the actual source question. [Smooth surface obstruction](../../results/smooth_surface_model_obstruction.md).
+
 The original question remains open. Is the fixed quartic
 \(C=[s^4:s^3t:st^3:t^4]\) a set-theoretic complete intersection in
 characteristic zero? A proper pair of degrees \(a,b\) containing \(C\)
@@ -258,6 +267,14 @@ degree. A construction reaching sole support would require deforming
 the actual equation pair while maintaining marked lifting and
 properness and tracking the full residual cycle. A nonzero obstruction
 space does not determine the lift. [Quartic partial collision](../../arguments/torus/fixed_carrier_chow_arrangements.md#an-actual-partial-collision-in-characteristic-zero) · [Sextic absorption](../../results/sextic_residual_absorption.md) · [Marked deformation](../../arguments/residuals/marked_deformation_and_absorption.md#7-partial-absorption-and-the-missing-passage-to-sole-support)
+
+For the last unit at a fixed bidegree, the primary component of a pair
+with residual degree four cannot be reused as the endpoint's predecessor.
+In a family over a discrete valuation ring the generic residual must
+be a smooth geometrically rational quartic with special fiber exactly
+\(C_0\). Existence of such an actual family remains open.
+[Fixed predecessor](../../results/penultimate_coordinate_sections.md) ·
+[Specialization of the last quartic](../../arguments/residuals/residual_liaison.md#specializing-the-last-residual-quartic).
 
 ### KG04. Residual capacity outside the ordinary open
 

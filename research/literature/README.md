@@ -521,7 +521,32 @@ The [all-degree normal replacement theorem](../arguments/carriers/normal_carrier
 
 The complete quartic exclusion removes \((4,7)\) from the ten eligible primitive pairs. Thus **outside the remaining nine pairs**, a hypothetical CI has a common singular point on \(C_0\). In the generically curvilinear branch this means a nonempty finite nonprimitive locus; if both generators have higher generic order then nonprimitivity is already generic. No primitive existence is claimed within the nine pairs, and the unrestricted common-singular assertion remains open.
 
+**Local and global smooth surface models.** Ellia's primitive hypothesis
+allows the smooth surface to vary from point to point. Drézet's abstract
+extensions likewise do not prescribe a lift in the fixed ambient space.
+For the [global surface obstruction](../results/smooth_surface_model_obstruction.md),
+the positive rational curve contracts to a hyperplane section on a
+minimal-degree surface. Its induced additive action conflicts with the
+four-coordinate series picked out by adjunction. The formal branch proof
+uses Bost's geometric theorem in the actual ambient completion.
+[Bayer–Eisenbud, §7](https://www.math.columbia.edu/~bayer/papers/Ribbons_BE95.pdf) ·
+[Del Pezzo–Bertini classification](https://eisenbud.github.io/papers/pdfs/2006-002.pdf#page=2) ·
+[Bost, Theorem 3.5](https://www.numdam.org/article/PMIHES_2001__93__161_0.pdf#page=27).
+
+For the [quadric graph comparison](../arguments/normal-geometry/diagonal_and_transverse_contact.md#transporting-contact-along-the-curve),
+the principal-parts splitting uses the left module on the first projection.
+[Maakestad, Theorems 5.2–5.3](https://arxiv.org/pdf/math/0402279).
+
 ### Franco--Kleiman--Lascu
+
+The [penultimate equation module](../arguments/normal-geometry/penultimate_equation_bundle.md)
+uses Propositions 2.1 and 2.3 on linkage, including links with common
+components. For a near-endpoint pair, the speciality bound for a
+locally Cohen–Macaulay residual quartic isolates a planar quintic-carrier
+exception to equation recovery.
+[Franco–Kleiman–Lascu](https://arxiv.org/pdf/math/0003075#page=3) ·
+[Miró-Roig–Nollet, Propositions 1.2(d) and 1.4(a)](https://faculty.tcu.edu/snollet/research/bounds.pdf#page=3) ·
+[Degree-four link proof](../arguments/residuals/residual_liaison.md#recovering-a-pair-from-a-degree-four-link).
 
 Daniele Franco, Steven Kleiman, and Alexandru Lascu, “Gherardelli linkage and
 complete intersections,” *Michigan Mathematical Journal* 48 (2000), 271--279.

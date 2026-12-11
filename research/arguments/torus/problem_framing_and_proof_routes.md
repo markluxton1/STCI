@@ -75,6 +75,12 @@ mate-bearing locus to be studied. [The Cartier and polarization proofs](../carri
 [thick-base theorem](https://doi.org/10.1017/nmj.2026.10139),
 [reduced-base theorem](https://arxiv.org/abs/0806.1243)
 
+For a sole-support intersection on the fixed quartic, such an auxiliary
+carrier must be singular somewhere on the curve. In fact the whole
+multiple scheme cannot embed into any smooth quasi-projective surface, or
+into a single smooth surface in its original ambient formal neighborhood.
+[Intrinsic polarization and surface models](../../results/smooth_surface_model_obstruction.md).
+
 **Full-cycle balance needs a relation between different sections.** The
 available residue, norm, Chow and cusp comparisons agree on the scalar
 to be tested. Already on the one-mark stratum the actual-pair Jacobian
