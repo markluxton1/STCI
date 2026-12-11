@@ -12,6 +12,12 @@ applicable literature first. Choose questions and methods for what they explain;
 distinguish discovery, justification and significance. Preserve the user's
 objective, exercise independent judgment, and change direction when warranted.
 
+**Degenerations are diagnostic tools.** Do not require a limiting scheme to
+remain a CI when the objective is to extract information about the source.
+Study conserved quantities, changes, correction terms and endpoint
+interpolation using the [degeneration guidance](research/guidance/judgment.md#degenerations-as-diagnostic-tools).
+Carry this objective into delegated research and review.
+
 ## Current research direction
 
 The problem is open. The
