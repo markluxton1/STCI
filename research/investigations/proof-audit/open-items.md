@@ -20,6 +20,14 @@ intersection cannot be recovered as a truncation inside a locally Gorenstein
 curve in the given \(\mathbf P^3\) supported on \(C\) with one more unit of generic length.
 [R-0148](../../results/smooth_surface_model_obstruction.md).
 
+In the step into a sole-support pair, all four coordinate sections
+survive. For a fixed penultimate curve the open existence question is
+whether its two homogeneous source spaces admit a coprime pair and
+its full higher-degree source fails to span the generic minimal generators.
+A one-unit jump in a family must move the primary component and
+specialize a smooth geometrically rational residual quartic to \(C\).
+[R-0151](../../results/penultimate_coordinate_sections.md).
+
 Every quintic generator \(G+LF\) of the known pair has only the
 \((3,2)\) weight ray in characteristic different from two.
 [Endpoint contact proof](../../arguments/torus/quintic_endpoint_contact.md)

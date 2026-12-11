@@ -7,6 +7,10 @@ scope: "#scope"
 bridges: "#bridges"
 relations:
   - kind: uses
+    from: [STCI-R-0151]
+    to: [STCI-F-0006]
+    at: "#scope"
+  - kind: uses
     from: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086]
     to: [STCI-F-0006]
     at: "#bridges"
@@ -27,6 +31,15 @@ maximum is sharp for \(2\le b\le2a-2\), and for every \(b\ge2\) if the carrier i
 along its full quadric section. [Section isomorphism and a missing
 quintic multiplier](../../arguments/normal-geometry/smooth_carrier_equation_sections.md) ·
 [All-degree quadric-section bound](../../arguments/curve/normalization_residual_capacity.md#every-carrier-smooth-along-its-entire-quadric-section).
+
+For a pure embedded curve \(Y\) supported on \(C_0\) with generic length
+\(ab/4-1\), there is a test using just its equations. In the surviving
+degrees, a proper pair through \(Y\) reaches \(ab/4\) exactly when the
+full degree-\(b\) source fails to span the generic minimal generators of
+its ideal, for \(a\le b\). A proper pair exists precisely when both
+source spaces are nonzero and have no common fixed surface. Both tests apply
+when the preceding thickening is non-Gorenstein.
+[The complete homogeneous source](../../results/penultimate_coordinate_sections.md#testing-a-fixed-predecessor).
 
 The fundamental object is the labelled map
 \(\mathcal O_{\mathbf P^3}(-a)\oplus\mathcal O_{\mathbf P^3}(-b)\to I_{C_0}\)

@@ -159,6 +159,7 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0148](results/smooth_surface_model_obstruction.md) | A sole-support complete intersection cannot lie in a single smooth surface | adjunction and the automorphisms of the surface neighborhood: accepted; the intrinsic hyperplane series and the absence of a grading action: accepted; the two equation twists obstruct the next locally Gorenstein thickening: accepted; the embedded smooth formal surface obstruction: accepted | [scope](results/smooth_surface_model_obstruction.md#scope) |
 | [STCI-R-0149](results/triple_point_tangent_pencil_defect.md) | The tangent cubic pencil detects the equation defect at a common triple point | tangent contact and the fifth power of a normal parameter: accepted; local Cartier index and saturated layers on the sextic pair: accepted | [scope](results/triple_point_tangent_pencil_defect.md#scope) |
 | [STCI-R-0150](results/quartic_pencil_contact_slopes.md) | Maximum transverse contact in a quartic pencil with fixed first normal equation | the residual quartics and the five singular points: accepted | [scope](results/quartic_pencil_contact_slopes.md#scope) |
+| [STCI-R-0151](results/penultimate_coordinate_sections.md) | The four coordinates and the last layer cut by two surfaces | linkage duality and the four coordinate sections: accepted; the complete degree-b source and its generic rank: accepted; the quotient line of the penultimate equation module: accepted; the least degrees that recover the predecessor as a primary component: accepted | [scope](results/penultimate_coordinate_sections.md#scope) |
 
 ## Arguments
 
@@ -404,6 +405,10 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0149: tangent contact and the fifth power of a normal parameter; joint premises [STCI-R-0144]; proof `#proof`; review accepted, reconstructed at `#review`.
 - STCI-R-0149: local Cartier index and saturated layers on the sextic pair; joint premises [STCI-R-0034, STCI-R-0126, STCI-R-0144]; proof `#cartier-index-and-saturated-layers`; review accepted, reconstructed at `#review`.
 - STCI-R-0150: the residual quartics and the five singular points; joint premises [STCI-R-0089]; proof `research/arguments/carriers/quartic_pencil_contact_slopes.md#high-contact-in-a-pencil-with-a-fixed-first-normal-equation`; review accepted, reconstructed at `#review`.
+- STCI-R-0151: linkage duality and the four coordinate sections; joint premises []; proof `research/arguments/normal-geometry/incoming_coordinate_sections.md#the-boundary-in-every-twist`; review accepted, reconstructed at `#proof-scope`.
+- STCI-R-0151: the complete degree-b source and its generic rank; joint premises []; proof `#testing-a-fixed-predecessor`; review accepted, reconstructed at `#proof-scope`.
+- STCI-R-0151: the quotient line of the penultimate equation module; joint premises []; proof `research/arguments/normal-geometry/penultimate_equation_bundle.md#detecting-the-last-step-on-a-fixed-embedded-curve`; review accepted, reconstructed at `#proof-scope`.
+- STCI-R-0151: the least degrees that recover the predecessor as a primary component; joint premises []; proof `#how-much-degree-it-takes-to-remove-the-last-layer`; review accepted, reconstructed at `#proof-scope`.
 
 ## Research relationships (grouped)
 
@@ -427,8 +432,9 @@ Untyped source passages do not synthesize proof-route reviews.
 - [STCI-R-0077] — uses → [STCI-F-0003]; [explanation owned by STCI-F-0003](frameworks/formal-normal-geometry/index.md#exceptional-geometry-and-components-downstairs).
 - [STCI-R-0089, STCI-R-0147] — uses → [STCI-F-0005]; [explanation owned by STCI-F-0005](frameworks/carrier-normalization/index.md#normalization-and-full-inverse-support).
 - [STCI-R-0118, STCI-R-0147] — uses → [STCI-F-0010]; [explanation owned by STCI-F-0010](frameworks/chow-realization/index.md#current-question-and-coordinate-hierarchy).
-- [STCI-R-0148] — uses → [STCI-F-0003]; [explanation owned by STCI-F-0003](frameworks/formal-normal-geometry/index.md#classical-primitive-exclusion-and-the-fixed-nonprimitive-defect).
+- [STCI-R-0148, STCI-R-0151] — uses → [STCI-F-0003]; [explanation owned by STCI-F-0003](frameworks/formal-normal-geometry/index.md#classical-primitive-exclusion-and-the-fixed-nonprimitive-defect).
 - [STCI-R-0150] — uses → [STCI-F-0003]; [explanation owned by STCI-F-0003](frameworks/formal-normal-geometry/index.md#fixed-setup).
+- [STCI-R-0151] — uses → [STCI-F-0006]; [explanation owned by STCI-F-0006](frameworks/global-equation-realization/index.md#scope).
 
 ## Object backlinks
 
@@ -443,10 +449,10 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-A-0011: no declared backlinks.
 - STCI-F-0001: limits: [STCI-R-0043, STCI-R-0046] → [STCI-F-0001] (owner STCI-F-0001); motivates: [STCI-F-0001, STCI-F-0002, STCI-F-0006] → [STCI-I-0006] (owner STCI-I-0006); motivates: [STCI-F-0001, STCI-F-0002] → [STCI-I-0002] (owner STCI-I-0002); motivates: [STCI-F-0001] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001).
 - STCI-F-0002: limits: [STCI-R-0054] → [STCI-F-0002] (owner STCI-F-0002); motivates: [STCI-F-0001, STCI-F-0002, STCI-F-0006] → [STCI-I-0006] (owner STCI-I-0006); motivates: [STCI-F-0001, STCI-F-0002] → [STCI-I-0002] (owner STCI-I-0002); uses: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] → [STCI-F-0002] (owner STCI-F-0002).
-- STCI-F-0003: motivates: [STCI-F-0003, STCI-F-0005, STCI-F-0010] → [STCI-I-0008] (owner STCI-I-0008); uses: [STCI-R-0077] → [STCI-F-0003] (owner STCI-F-0003); uses: [STCI-R-0148] → [STCI-F-0003] (owner STCI-F-0003); uses: [STCI-R-0150] → [STCI-F-0003] (owner STCI-F-0003).
+- STCI-F-0003: motivates: [STCI-F-0003, STCI-F-0005, STCI-F-0010] → [STCI-I-0008] (owner STCI-I-0008); uses: [STCI-R-0077] → [STCI-F-0003] (owner STCI-F-0003); uses: [STCI-R-0148, STCI-R-0151] → [STCI-F-0003] (owner STCI-F-0003); uses: [STCI-R-0150] → [STCI-F-0003] (owner STCI-F-0003).
 - STCI-F-0004: no declared backlinks.
 - STCI-F-0005: motivates: [STCI-F-0003, STCI-F-0005, STCI-F-0010] → [STCI-I-0008] (owner STCI-I-0008); motivates: [STCI-F-0005, STCI-F-0006] → [STCI-I-0005] (owner STCI-I-0005); uses: [STCI-R-0075, STCI-R-0076, STCI-R-0114] → [STCI-F-0005] (owner STCI-F-0005); uses: [STCI-R-0089, STCI-R-0147] → [STCI-F-0005] (owner STCI-F-0005).
-- STCI-F-0006: motivates: [STCI-F-0001, STCI-F-0002, STCI-F-0006] → [STCI-I-0006] (owner STCI-I-0006); motivates: [STCI-F-0005, STCI-F-0006] → [STCI-I-0005] (owner STCI-I-0005); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
+- STCI-F-0006: motivates: [STCI-F-0001, STCI-F-0002, STCI-F-0006] → [STCI-I-0006] (owner STCI-I-0006); motivates: [STCI-F-0005, STCI-F-0006] → [STCI-I-0005] (owner STCI-I-0005); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006); uses: [STCI-R-0151] → [STCI-F-0006] (owner STCI-F-0006).
 - STCI-F-0007: uses: [STCI-R-0075, STCI-R-0076, STCI-R-0077] → [STCI-F-0007] (owner STCI-F-0007).
 - STCI-F-0008: no declared backlinks.
 - STCI-F-0009: no declared backlinks.
@@ -604,6 +610,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0145: no declared backlinks.
 - STCI-R-0146: no declared backlinks.
 - STCI-R-0147: uses: [STCI-R-0089, STCI-R-0147] → [STCI-F-0005] (owner STCI-F-0005); uses: [STCI-R-0118, STCI-R-0147] → [STCI-F-0010] (owner STCI-F-0010).
-- STCI-R-0148: uses: [STCI-R-0148] → [STCI-F-0003] (owner STCI-F-0003).
+- STCI-R-0148: uses: [STCI-R-0148, STCI-R-0151] → [STCI-F-0003] (owner STCI-F-0003).
 - STCI-R-0149: no declared backlinks.
 - STCI-R-0150: uses: [STCI-R-0150] → [STCI-F-0003] (owner STCI-F-0003).
+- STCI-R-0151: uses: [STCI-R-0148, STCI-R-0151] → [STCI-F-0003] (owner STCI-F-0003); uses: [STCI-R-0151] → [STCI-F-0006] (owner STCI-F-0006).

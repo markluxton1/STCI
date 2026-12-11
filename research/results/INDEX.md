@@ -109,6 +109,7 @@ mathematical rank.
 
 - [STCI-R-0148 — Smooth surface models of a sole-support intersection](smooth_surface_model_obstruction.md).
 - [STCI-R-0150 — Maximum contact in a quartic pencil](quartic_pencil_contact_slopes.md).
+- [STCI-R-0151 — Coordinate sections and the penultimate embedded curve](penultimate_coordinate_sections.md).
 
 ## Relative normal equations
 

@@ -14,6 +14,9 @@ primitive, pure enlargements that are generically curvilinear do exist.
 Their failure of primitivity has a sharp minimum degree, computed below
 from the two homogeneous generators of this same \(X\).
 
+The incoming step \(m-1\to m\) has a different section map.
+[Coordinate sections, non-Gorenstein predecessors and actual source tests](../../results/penultimate_coordinate_sections.md).
+
 ## The conormal of a primitive complete intersection
 
 Suppose first that \(X\) is primitive, meaning that a smooth surface

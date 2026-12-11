@@ -178,6 +178,10 @@ in that open part would be closed in the smooth projective surface.
 
 ## The next layer
 
+For the preceding step \(m-1\to m\), all four sections lift on an
+actual endpoint, even when both surfaces are singular at the same
+point. [The penultimate curve](penultimate_coordinate_sections.md).
+
 There is a finite obstruction in the given embedding. If \(X\) is
 locally primitive, its nilpotent conormal is
 \(J/J^2=\mathcal O_C(-e)\), in degree-on-the-line notation, with

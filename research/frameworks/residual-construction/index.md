@@ -185,6 +185,14 @@ quotient, its common embedded structure, and the actual pair of equations.
 A local length increase or a smoothing of the residual abstract curve
 need not give this transfer.
 
+At a final jump by one unit, the full primary component must change.
+In a family of proper pairs of fixed bidegree over a discrete valuation
+ring, the generic residual is then a smooth geometrically rational
+quartic specializing scheme-theoretically to the marked \(C_0\).
+Linking its flat closure gives the family of predecessors. Existence of
+the requisite pair of homogeneous equations throughout such a family is open.
+[Specialization proof](../../arguments/residuals/residual_liaison.md#specializing-the-last-residual-quartic).
+
 The [fixed-toric-quartic collision](../../arguments/torus/fixed_carrier_chow_arrangements.md#an-actual-partial-collision-in-characteristic-zero)
 is another actual flat proper-pair control: marked multiplicity rises from one
 to two while residual degree falls from twelve to eight. The three-support

@@ -890,6 +890,15 @@ requires the actual full-conductor conditions. The full attachment
 module, including its non-lci torsion and normal nilpotent gluing, must be
 tracked fiberwise rather than assumed flat across primary jumps.
 
+For a last jump from \(ab/4-1\) to \(ab/4\) in a proper family over a
+discrete valuation ring, the generic quartic residual must be smooth
+and geometrically rational. Its flat closure has special fiber precisely
+\(C_0\). Relative linkage then gives a flat family from the generic
+primary component to the special once-link. A fixed embedded primary
+component cannot make this jump.
+[Last-residual proof](residual_liaison.md#specializing-the-last-residual-quartic) ·
+[Fixed-predecessor theorem](../../results/penultimate_coordinate_sections.md).
+
 These are concrete open interfaces. The existence of partial absorption,
 vanishing of selected tangent classes, nonvanishing of an obstruction
 **space**, and separate finite characteristic-\(p\) repairs decide none

@@ -539,6 +539,15 @@ the principal-parts splitting uses the left module on the first projection.
 
 ### Franco--Kleiman--Lascu
 
+The [penultimate equation module](../arguments/normal-geometry/penultimate_equation_bundle.md)
+uses Propositions 2.1 and 2.3 on linkage, including links with common
+components. For a near-endpoint pair, the speciality bound for a
+locally Cohen–Macaulay residual quartic isolates a planar quintic-carrier
+exception to equation recovery.
+[Franco–Kleiman–Lascu](https://arxiv.org/pdf/math/0003075#page=3) ·
+[Miró-Roig–Nollet, Propositions 1.2(d) and 1.4(a)](https://faculty.tcu.edu/snollet/research/bounds.pdf#page=3) ·
+[Degree-four link proof](../arguments/residuals/residual_liaison.md#recovering-a-pair-from-a-degree-four-link).
+
 Daniele Franco, Steven Kleiman, and Alexandru Lascu, “Gherardelli linkage and
 complete intersections,” *Michigan Mathematical Journal* 48 (2000), 271--279.
 

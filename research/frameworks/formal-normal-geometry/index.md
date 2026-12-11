@@ -11,7 +11,7 @@ relations:
     to: [STCI-F-0003]
     at: "#exceptional-geometry-and-components-downstairs"
   - kind: uses
-    from: [STCI-R-0148]
+    from: [STCI-R-0148, STCI-R-0151]
     to: [STCI-F-0003]
     at: "#classical-primitive-exclusion-and-the-fixed-nonprimitive-defect"
   - kind: uses
@@ -248,6 +248,12 @@ exists in this \(\mathbf P^3\). On an abstract primitive extension
 every lift of the hyperplane bundle has at most three sections.
 Whether the two defining surfaces must share a singular point in the
 nine remaining primitive types is open.
+
+At the incoming step the four coordinate sections lift even across a
+common singular point. There the predecessor has Cohen–Macaulay type
+two. The restricted equation module recovers the common zero scheme
+and the unique quotient line under the actual proper-pair hypothesis.
+[Incoming section and equation module theorems](../../results/penultimate_coordinate_sections.md).
 
 For every generically curvilinear actual sole-support pair, the [unified first-symbol and defect analysis](../../arguments/carriers/normal_carrier_divisor_geometry.md#the-global-moving-root-theorem-the-larger-normal-carrier-has-index-m) decomposes the general larger carrier's first-symbol divisor into the fixed common gcd \(B_{\rm np}\) and disjoint reduced moving zeros. There may be no moving zeros. Each moving zero has local Cartier index \(m\), but zero top defect. Even without any moving zeros, the actual top defect has support exactly \(B_{\rm np}\), by the pointwise Frobenius and monomial-lattice equalities. This connects the normal-carrier index theorem to the full saturated filtration of the same CI. The [uniform reduced-gcd test](../../arguments/carriers/normal_carrier_divisor_geometry.md#reduced-common-first-normal-divisor-a-uniform-marked-ade-and-rank-test) gives actual filtration coefficients \(\lfloor i/r_P\rfloor\) at a simple fixed point; it is not an identification of arbitrary nonreduced defects by their lengths. In particular, the all-degree congruence for \(m\) with prime factors \(1\bmod4\) shows why even very high index strata can require multiple common roots. The combined scoped correctness review of November 23, 2026 reconstructed MV7's defect-support argument and RG1's local filtration, ADE rank and congruence deductions at the linked proof owner, retaining the stated sole-support and reduced-gcd hypotheses and the inherited local power–socle and primitive-triple inputs.
 

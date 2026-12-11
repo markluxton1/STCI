@@ -268,6 +268,14 @@ the actual equation pair while maintaining marked lifting and
 properness and tracking the full residual cycle. A nonzero obstruction
 space does not determine the lift. [Quartic partial collision](../../arguments/torus/fixed_carrier_chow_arrangements.md#an-actual-partial-collision-in-characteristic-zero) · [Sextic absorption](../../results/sextic_residual_absorption.md) · [Marked deformation](../../arguments/residuals/marked_deformation_and_absorption.md#7-partial-absorption-and-the-missing-passage-to-sole-support)
 
+For the last unit at a fixed bidegree, the primary component of a pair
+with residual degree four cannot be reused as the endpoint's predecessor.
+In a family over a discrete valuation ring the generic residual must
+be a smooth geometrically rational quartic with special fiber exactly
+\(C_0\). Existence of such an actual family remains open.
+[Fixed predecessor](../../results/penultimate_coordinate_sections.md) ·
+[Specialization of the last quartic](../../arguments/residuals/residual_liaison.md#specializing-the-last-residual-quartic).
+
 ### KG04. Residual capacity outside the ordinary open
 
 The weighted negative-curve argument gives the sharp half-contact

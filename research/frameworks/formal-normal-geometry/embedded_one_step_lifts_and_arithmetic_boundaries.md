@@ -26,6 +26,16 @@ admissibility conditions; it supplies no extra obstruction on the fully
 admissible locus. The remaining issue is to construct admissible embedded
 flags and determine their actual homogeneous sources and fixed surfaces.
 
+For a single penultimate \(Y\) on \(C_0\) one can also decide the
+actual-pair question without first constructing a Gorenstein completion.
+Assume \(4\le a\le b\) and \(4\mid ab\). If the two source spaces admit
+a coprime pair, all their proper pairs finish the last step or all leave
+a residual quartic. The alternatives are distinguished by whether the
+full degree-\(b\) space spans the generic minimal generators of
+\(\mathcal I_Y\). This includes non-Gorenstein lower schemes. The
+exceptional locus across *different* embedded \(Y\)'s remains open.
+[Rank and equation-module tests](../../results/penultimate_coordinate_sections.md#testing-a-fixed-predecessor).
+
 Next: [carrier normalization and conductor](../carrier-normalization/carrier_descent.md), which imposes a different global descent condition.
 
 

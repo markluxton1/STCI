@@ -27,6 +27,11 @@ relate these conclusions to the actual equations. On a quartic pencil
 with fixed first normal equation, the [maximum contact](results/quartic_pencil_contact_slopes.md)
 changes with the singularities at five points.
 
+In the incoming step from \(ab/4-1\) to \(ab/4\), the four coordinate
+sections all survive. The [penultimate-layer theorem](results/penultimate_coordinate_sections.md)
+tests a fixed predecessor against the actual homogeneous source, including
+where both surfaces are singular and the predecessor has type two.
+
 For current decisions and the remaining single-support question, see the [open mathematics](investigations/proof-audit/open-items.md) and [strategic reassessment](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment). For the geometric comparison, see [what passes between the actual pair, its limits and its Chow images](arguments/torus/actual_pair_to_chow_transfers.md) and [how this affects the proof routes](arguments/torus/problem_framing_and_proof_routes.md). The [framework map](MAP.md) locates the individual approaches.
 For the embedding itself, see the [fixed curve geometry](arguments/curve/fixed_quartic_geometry.md)
 and [special plane and line sections](arguments/curve/special_plane_and_line_sections.md).
