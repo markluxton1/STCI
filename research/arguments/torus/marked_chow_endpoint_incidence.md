@@ -70,21 +70,27 @@ The complete list of possible jump orders for four distinct points at one endpoi
 \]
 Indeed constant \(u\) gives the last row by Vandermonde, and affine dependence \(v=A+Bu\) with nonconstant \(u\) gives the preceding row. Otherwise \(1,u,v\) are independent. If adjoining all three of \(u^2,uv,v^2\) failed to reach rank four, their evaluations would lie in the span of \(1,u,v\), making it a unital subalgebra stable under multiplication by both \(u\) and \(v\). Those two functions generate all functions on the four distinct points, a contradiction. The jump occurs at weight six for general points. For two distinct \(u\)-values with two points over each, \(u^2\) depends on \(1,u\) and \(uv\) supplies independent slopes on the two fibers, giving weight seven. For three distinct points in one \(u\)-fiber and a fourth in another, both \(u^2\) and \(uv\) lie in the span of \(1,u,v\), and \(v^2\) is independent by Vandermonde on the triple, giving weight eight. The rank list holds in any characteristic. The common-quadric example below has nonzero moment whenever \(4\ne0\) in the field.
 
+The [intrinsic four-curve criterion](arrangement_strata_and_orders.md#2-intrinsic-endpoint-planarity-and-the-four-component-threshold)
+uses both endpoint collinearities and excludes a common quadric.
 For a reduced \((4,4)\) CI the Hilbert polynomial \(16d-32\) requires sum 36, forcing the pair \((18,18)\). Thus both endpoint planes have nonvertical collinearity. Write
 \[
 v=A+Bu,\qquad\beta=C+D\alpha.
 \]
 The [existing reduced line criterion](arrangement_endpoint_delta.md#the-reduced-44-locus-as-two-affine-line-incidence-conditions) states that actual reduced CI realization additionally requires \(AC\ne0\), and is sufficient under that condition. Its necessity uses invariant lifting and boundary avoidance, not just the delta sum. This distinction is crucial.
 
-When \(AC\ne0\) the two lines in the endpoint planes give
+When \(AC\ne0\), the two lines in homogeneous paired coordinates are
 \[
-\eta(1-Bq)=Aq^2,\qquad 1-Dq=Cq^2\eta,
+v=Aw+Bu,\qquad wv^3=Cu^4+D wuv^2.
 \]
-and hence the four markings satisfy
+Eliminate \(w\) and write the quadric mark as \([Q:S]=[u:v]\). Then the
+four markings satisfy
 \[
-ACq^4-BDq^2+(B+D)q-1=0.
+ACQ^4-BDQ^2S^2+(B+D)QS^3-S^4=0.
 \]
-The values \(q_i\) are distinct because \(u=Aq/(1-Bq)\) uniquely reconstructs the point. The missing cubic coefficient gives the moment.
+The four quadric marks are distinct since \([w:u:v]=[S-BQ:AQ:AS]\)
+reconstructs each paired mark. The equation therefore defines their binary
+spectral divisor. Its missing \(Q^3S\) coefficient gives \(M_1=0\) on
+the chart \(q=Q/S\).
 
 If \(A=0\) then \(B\ne0\), \(q=1/B\) is constant, and \(\beta=B\alpha\), so \(C=0,D=B\) (the opposite coordinates are distinct). Conversely \(C=0\) implies the same common-quadric case by reversing endpoints. Both endpoint defects remain 18, but \(M_1=4/B\ne0\). Such a reduced arrangement is not a \((4,4)\) CI: all four quartics are on the same smooth quadric, with total class \((4,12)\) up to ruling exchange, which cannot be contained in a nonzero \((4,4)\) divisor cut by a quartic. Thus every quartic containing the arrangement contains the quadric, violating proper intersection for any two. The distinction between the two strata is an incidence with a **toric vertex** in the endpoint plane: a joining line through \([1:0:0]\) has zero intercept. Equal ranks and equal arithmetic genus alone cannot see it.
 

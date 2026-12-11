@@ -20,7 +20,9 @@ F_d C=\operatorname{span}_k\{r^i(rY)^j:i+j\le d\},\qquad
 g_d=\dim_k(F_d C/F_{d-1}C),
 \]
 where \(F_{-1}C=0\). This is the length-\(D\) algebra of the actual plane
-section, with its filtration by plane degree. Starting with the constants,
+section, with its filtration by plane degree. In the [moving-plane liaison](chow_endpoint_coordinate_geometry.md#endpoint-recovery-by-plane-liaison)
+setting the length-\(3m\) scheme is one summand of a different plane
+section. The test here uses the whole length-\(4m\) section. Starting with the constants,
 iterate \(F_{d+1}=F_d+rF_d+(rY)F_d\) until the span fills \(C\). On
 \(\operatorname{gr}_F C\), compute the
 common kernel of multiplication by the degree-one classes of \(r\) and
@@ -59,6 +61,8 @@ saturated plane section coordinate ring \(R_E\). Its Hilbert function is
 whole support of \(E\). Multiplication by \(z\) on \(R_E\) is regular and
 acts by inclusion \(F_{d-1}C\subset F_d C\). Consequently
 \(R_E/zR_E=\operatorname{gr}_F C\) as graded algebras.
+This is the degree-filtration description of projective closure and its
+Artin reduction in [Kreuzer–Long–Robbiano, Remark 2.4](https://doi.org/10.1216/jca.2022.14.61).
 
 Sum the degree-by-degree identity
 \[
