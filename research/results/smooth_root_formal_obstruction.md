@@ -58,6 +58,11 @@ For the fixed characteristic-zero C0, this excludes an **infinite compatible for
 
 This does **not** by itself exclude an actual STCI with that initial root. To transfer it to actual intersections requires the actual-CI blowup bridge, including its saturated first relation, joint generation of leading sections, full generic initial regular sequence, a gap of at least two, and a smooth full root. See [bridge proof](../arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#2026-10-15-generalization-inseparable-root-blowup-bridge) and [independent bridge audit](../arguments/spectral/uniform_root_towers_and_inseparable_bridges.md#2026-10-15-generalization-inseparable-root-blowup-bridge-independent-audit).
 
+If the full scheme cut on the exceptional divisor is integral,
+[the local equations themselves](integral_exceptional_cut.md#proof)
+give a Cartier tower through its cycle multiplicity. This alternative
+requires integrality before reduction and the applicable formal hypotheses.
+
 ## Evidence
 
 - [Formal-root theorem and general numerical criterion](../arguments/spectral/finite_root_families_and_smooth_obstructions.md#2026-10-15-generalization-smooth-root-formal-nonexistence)

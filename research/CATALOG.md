@@ -160,6 +160,8 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0149](results/triple_point_tangent_pencil_defect.md) | The tangent cubic pencil detects the equation defect at a common triple point | tangent contact and the fifth power of a normal parameter: accepted; local Cartier index and saturated layers on the sextic pair: accepted | [scope](results/triple_point_tangent_pencil_defect.md#scope) |
 | [STCI-R-0150](results/quartic_pencil_contact_slopes.md) | Maximum transverse contact in a quartic pencil with fixed first normal equation | the residual quartics and the five singular points: accepted | [scope](results/quartic_pencil_contact_slopes.md#scope) |
 | [STCI-R-0151](results/penultimate_coordinate_sections.md) | The four coordinates and the last layer cut by two surfaces | linkage duality and the four coordinate sections: accepted; the complete degree-b source and its generic rank: accepted; the quotient line of the penultimate equation module: accepted; the least degrees that recover the predecessor as a primary component: accepted | [scope](results/penultimate_coordinate_sections.md#scope) |
+| [STCI-R-0152](results/marked_tower_interpolation.md) | Prescribed early traces and the next ruling interpolation condition | two splitting types and actual finite lifts: accepted; the correction space over a fixed earlier lift: accepted | [scope](results/marked_tower_interpolation.md#scope) |
+| [STCI-R-0153](results/integral_exceptional_cut.md) | An integral full exceptional cut forces equal orders | residual symbols and the last layer: accepted | [scope](results/integral_exceptional_cut.md#scope) |
 
 ## Arguments
 
@@ -409,6 +411,9 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0151: the complete degree-b source and its generic rank; joint premises []; proof `#testing-a-fixed-predecessor`; review accepted, reconstructed at `#proof-scope`.
 - STCI-R-0151: the quotient line of the penultimate equation module; joint premises []; proof `research/arguments/normal-geometry/penultimate_equation_bundle.md#detecting-the-last-step-on-a-fixed-embedded-curve`; review accepted, reconstructed at `#proof-scope`.
 - STCI-R-0151: the least degrees that recover the predecessor as a primary component; joint premises []; proof `#how-much-degree-it-takes-to-remove-the-last-layer`; review accepted, reconstructed at `#proof-scope`.
+- STCI-R-0152: two splitting types and actual finite lifts; joint premises []; proof `research/arguments/spectral/marked_tower_traces.md#prescribing-transverse-traces-in-the-exceptional-tower`; review accepted, reconstructed at `#proof-scope`.
+- STCI-R-0152: the correction space over a fixed earlier lift; joint premises []; proof `#fixed-lift-proof`; review accepted, reconstructed at `#proof-scope`.
+- STCI-R-0153: residual symbols and the last layer; joint premises [STCI-R-0077]; proof `#proof`; review accepted, reconstructed at `#proof-scope`.
 
 ## Research relationships (grouped)
 
@@ -539,7 +544,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0074: premise of STCI-R-0079 (endpoint contact, liaison residual genus, and canonical-module rigidity); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
 - STCI-R-0075: uses: [STCI-R-0075, STCI-R-0076, STCI-R-0077] → [STCI-F-0007] (owner STCI-F-0007); uses: [STCI-R-0075, STCI-R-0076, STCI-R-0114] → [STCI-F-0005] (owner STCI-F-0005).
 - STCI-R-0076: uses: [STCI-R-0075, STCI-R-0076, STCI-R-0077] → [STCI-F-0007] (owner STCI-F-0007); uses: [STCI-R-0075, STCI-R-0076, STCI-R-0114] → [STCI-F-0005] (owner STCI-F-0005); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006); uses: [STCI-R-0076] → [STCI-I-0005] (owner STCI-I-0005).
-- STCI-R-0077: uses: [STCI-R-0075, STCI-R-0076, STCI-R-0077] → [STCI-F-0007] (owner STCI-F-0007); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006); uses: [STCI-R-0077] → [STCI-F-0003] (owner STCI-F-0003).
+- STCI-R-0077: premise of STCI-R-0153 (residual symbols and the last layer); uses: [STCI-R-0075, STCI-R-0076, STCI-R-0077] → [STCI-F-0007] (owner STCI-F-0007); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006); uses: [STCI-R-0077] → [STCI-F-0003] (owner STCI-F-0003).
 - STCI-R-0078: uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
 - STCI-R-0079: uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
 - STCI-R-0080: uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
@@ -614,3 +619,5 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0149: no declared backlinks.
 - STCI-R-0150: uses: [STCI-R-0150] → [STCI-F-0003] (owner STCI-F-0003).
 - STCI-R-0151: uses: [STCI-R-0148, STCI-R-0151] → [STCI-F-0003] (owner STCI-F-0003); uses: [STCI-R-0151] → [STCI-F-0006] (owner STCI-F-0006).
+- STCI-R-0152: no declared backlinks.
+- STCI-R-0153: no declared backlinks.

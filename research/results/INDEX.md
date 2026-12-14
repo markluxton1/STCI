@@ -111,6 +111,9 @@ mathematical rank.
 - [STCI-R-0150 — Maximum contact in a quartic pencil](quartic_pencil_contact_slopes.md).
 - [STCI-R-0151 — Coordinate sections and the penultimate embedded curve](penultimate_coordinate_sections.md).
 
+- [STCI-R-0152 — Prescribing early traces and testing the next lift](marked_tower_interpolation.md).
+- [STCI-R-0153 — Equal orders for an integral full exceptional cut](integral_exceptional_cut.md).
+
 ## Relative normal equations
 
 - [STCI-R-0142 — Low-degree normal socle over a DVR](low_weight_relative_normal_socle.md).
