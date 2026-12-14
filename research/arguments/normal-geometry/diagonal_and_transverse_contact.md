@@ -116,6 +116,36 @@ coefficient, and at \(3r+1\) there are \(2r+1\) restrictions.
 For sextics of order two this describes the eight and three missing
 directions inside the [eleven-dimensional symbol defect](../equations/global_equation_jets.md#natural-comparison-with-the-actual-symbol-defect).
 
+## Two restricted symbols and the sextic kernel
+
+For sole support put \(i=a-3r,\ j=b-3s\). The nonnegative
+[direction degree](../../results/connected_normal_directions.md#statement)
+gives
+\[
+ 5rs-5rj-5si-7ij\le0.
+\]
+If \(i,j\le1\) and \(r,s\ge2\), both margins must be one and
+\((r-1)(s-1)\le12/5\). Up to exchange only orders \((2,2),(2,3)\)
+remain, with products 49 and 70, neither divisible by four. Thus for
+degrees at least five one symbol space is unrestricted, since order one
+already has margin at least two.
+
+The excluded double-order sextic row still illustrates the symbol test.
+On the exceptional product take independent direction coordinates \(u,v\).
+Ask for both \(Lu,Lv\) to lift, with \(L\) of type \((10,1)\).
+On the quadric section of type \((1,1)\), their ratio has degree one
+unless \(L\) vanishes there. Yet both restrictions come from the cubic
+ruling by the first row above, so a nonconstant ratio has degree divisible
+by three. Hence \(L=\bar q B\) for a binary nonic \(B\).
+Injectivity of graph restriction on \((0,4)\) forces both lifts to
+contain the quadric. Choose coordinates so \(u,v\) restrict to \(s,t\).
+The residual quartic test asks that \(sB,tB\) come from biforms
+\(A_0,A_1\) of type \((1,3)\). Then \(tA_0-sA_1\) vanishes on the
+graph of type \((3,1)\), hence vanishes identically by bidegree.
+Thus \(A_0=sP,A_1=tP\) for a cubic on the second ruling. Conversely
+every such cubic works by the second row. This explains the four
+kernel dimensions without a determinant.
+
 ## A whole diagonal multiple as a proposed intersection
 
 Even an *abstract* isomorphism between \(m\Delta\) and a complete

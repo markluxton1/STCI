@@ -286,6 +286,8 @@ points. See the [cycle and visibility analysis](../residual-construction/two_sur
 
 The normal cone, strict-transform intersection, and scheme-theoretic total transform should be compared through their defining graded/Rees constructions. Keep track of whether a claimed direction or component is intrinsic to the ideal or depends on the chosen pair of surfaces.
 
+An [integral scheme cut](../../results/integral_exceptional_cut.md) forces equal orders and supplies the tower even at singular points. For smooth cuts, [auxiliary degree and vertical corrections](../../arguments/equations/exceptional_tower_degree.md) separate uniqueness from automatic containment.
+
 ## Valuations and tropical perspective
 
 The function field K is not itself a Laurent-series field. A chosen point of C gives a completion \(k((t))\) after a local parameter choice; in characteristic zero, Puiseux-type extensions can be used in an algebraic closure of that completion. Passing instead to \(\overline K\) is a different operation. State which field and valuation are being used.

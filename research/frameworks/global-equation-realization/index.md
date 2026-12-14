@@ -220,6 +220,8 @@ and terminal support remain conditions on those equations.
 
 ## Available mathematics and controls
 
+The [minimum quotient](../../arguments/normal-geometry/penultimate_equation_bundle.md#recovering-the-degrees-and-testing-the-minimum-quotient) separates local and homogeneous generation. For an exceptional tower, [one-step continuation](../../arguments/equations/quadric_continuation.md) tests the actual correction space on the cubic ruling. The [sextic symbol kernel](../../arguments/normal-geometry/diagonal_and_transverse_contact.md#two-restricted-symbols-and-the-sextic-kernel) concerns an already excluded row.
+
 ### Cycle rigidity and source controls
 
 The [full Chow-polytope rigidity theorem](../../arguments/equations/chow_polytope_rigidity.md) classifies effective one-cycles whose full, unshifted column-weight polytope equals a multiple of that of the fixed quartic, in every characteristic: they are sums of diagonal translates of the quartic. This controls cycle support types only. It neither forces those translates to coincide nor constructs a scheme or a pair with the prescribed Sylvester determinant. The

@@ -52,6 +52,8 @@ to how the equations restrict a fiber of the spectral projection;
 use the marked sum to test which such restrictions survive cusp addition.
 [Feasibility and an explicit residual control](../../arguments/torus/marked_first_moment_feasibility.md) · [Sextic one-mark theorem](../../results/sextic_single_spectral_quadric.md)
 
+For a sextic singleton the [exceptional support must have vertical fibers](../../results/integral_exceptional_cut.md#proof) alongside its section. Their total cycle multiplicity is constrained, but their attachment and compatibility with one pencil remain open.
+
 For the sextic singleton, the
 [first four powers of the fixed quadric](../../arguments/carriers/sextic_pair_reduction.md#the-normal-profile-from-cuts-by-powers-of-the-occupied-quadric)
 recover the full saturated normal divisor profile from the pointwise

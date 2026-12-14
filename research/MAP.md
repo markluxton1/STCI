@@ -274,6 +274,8 @@ paired Chow configuration, even with repeated multiplicities; collisions
 need higher polars or the mixed-residue tower below. This parameter compression does not replace full-chain membership or
 the norm condition by the two first polars.
 
+An [integral full exceptional cut](results/integral_exceptional_cut.md) gives an embedded tower. The [finite interpolation controls](results/marked_tower_interpolation.md) distinguish early tangent freedom from terminal realization. [Auxiliary degree bounds](arguments/equations/exceptional_tower_degree.md) explain why uniqueness of continuation alone does not give a lower-degree equation following the tower.
+
 #### Mixed residues and actual-source deformation
 
 The [Chow framework's source-fiber comparison](frameworks/chow-realization/index.md#mixed-residues-and-fixed-cycle-source-deformation)

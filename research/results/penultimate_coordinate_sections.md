@@ -78,6 +78,9 @@ equation through \(X\) smooth at the generic point of \(C\). When the
 generic endpoint has embedding dimension two, two equations can never
 realize that predecessor as their full \(C\)-primary component.
 
+For degree recovery, the local determinant in rank three and the separate
+[global wedge test](../arguments/normal-geometry/penultimate_equation_bundle.md#recovering-the-degrees-and-testing-the-minimum-quotient), use the minimum quotient of the embedded predecessor.
+
 ## Testing a fixed predecessor
 
 Write \(J=\mathcal I_Y\), \(I=\mathcal I_C\), \(H_d=H^0(P,J(d))\),
