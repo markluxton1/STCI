@@ -423,6 +423,16 @@ equation residue and actual Hilbert extension remain compatible.
 
 ### Spectral-collision coverage and remaining source incidence
 
+The [orbit endpoint comparison](orbit_endpoint_interpolation.md) works
+directly with both equation expansions. The contracted end schemes
+recover generic lengths even for coincident spectral values. Their
+[homogeneous bounds](orbit_resultant_bounds.md) force at least two
+copies elsewhere from the data at either mark of the displayed
+quartic–quintic pair. That numerical test can give zero on a
+[powered and sheared source](orbit_endpoint_examples.md#a-change-of-thickening-with-fixed-cycle).
+Neither a general balanced selection nor the exclusion of a singleton
+follows from the interpolation formula alone.
+
 The [sextic–octic controls](translated_quadric_collision_controls.md#3-two-exact-sexticoctic-controls) give clean quadric-label and tangential ribbon collisions in different actual source families. They add higher-degree realization controls, not a moment theorem or singleton existence.
 
 Spectral collision excess zero is balanced. The

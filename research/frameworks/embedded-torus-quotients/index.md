@@ -200,6 +200,13 @@ The [one-summand control](../../arguments/torus/tropical_thickenings_and_endpoin
 has the CI Hilbert polynomial in arbitrarily high degree and fails the
 splitting bound.
 
+For multiple supports, [orbit endpoint interpolation](../../arguments/torus/orbit_endpoint_interpolation.md#the-interpolation-formula)
+recovers each splitting and the pencil of transverse fiber modules.
+The [summed bound for a surviving homogeneous multiplier](../../arguments/torus/orbit_mark_forcing.md#the-test-at-one-point)
+extends the splitting estimate using the contacts between branches at
+both ends. The secant and tangent statements above retain their original
+single-support hypotheses.
+
 [R-0051](../../results/constant_embedded_orbit_image.md) constructs the finite
 image and its pure Cohen–Macaulay structure.
 [R-0052](../../results/orbit_image_endpoint_polynomial.md) measures its two

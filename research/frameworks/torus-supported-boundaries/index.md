@@ -480,6 +480,7 @@ generation or cycle support can change without providing supported limits.
 - [Torus actions, endpoint frames, and transport](torus_actions_and_endpoint_frames.md)
 - [Weight components and normal filtrations](weight_symbols_and_normal_filtrations.md)
 - [Extreme weights and saturated Hilbert limits](extreme_weights_and_hilbert_limits.md)
+- [Both endpoint divisors and their bounds on actual orbit multiplicities](../../arguments/torus/orbit_resultant_bounds.md)
 - [Generic transverse algebras and endpoint contact](generic_algebras_and_endpoint_contact.md)
 - [Global postulation and residual support](global_postulation_and_residual_support.md)
 - [Sextic filtration and source comparisons](sextic_filtration_and_source_comparisons.md)

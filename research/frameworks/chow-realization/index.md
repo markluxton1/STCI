@@ -33,6 +33,12 @@ whose entire translated cycle has one spectral mark, the
 [ruling pencil and residual norm](../../results/sextic_single_spectral_quadric.md)
 force the reduced support to be a single quartic.
 
+In arbitrary degrees the [orbit endpoint interpolation test](../../arguments/torus/orbit_endpoint_interpolation.md)
+decides which multiplicities in an auxiliary balanced intersection survive
+as an actual subcycle. The [homogeneous constraints](../../arguments/torus/orbit_mark_forcing.md)
+can force support outside a proposed list. Whether every entire translated
+CI with nonzero moment admits some nonempty balanced subcycle remains open.
+
 Use the homogeneous Chow polynomial as the primary coordinate object:
 \[
  [R_Z]=[\prod_i R_{C_i}^{n_i}]\in\mathbf P H^0(\operatorname{Gr}(2,4),\mathcal O(4m)).
