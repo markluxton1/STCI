@@ -269,3 +269,5 @@ absence of boundary components is also used to turn nonmembership
 in the two-generator ideal into a nonzero action at some orbit.
 [Examples and checks](orbit_endpoint_examples.md) exhibit both sorts of
 information loss.
+
+The [longitudinal parameter and one-sided covers](longitudinal_parameter_and_one_sided_covers.md) extract the fields of the moving embedded ideals from this endpoint pencil (not from the pencil kernels themselves), compare the two physical charts by nilpotent transport, and use actual CI socle degrees to test one-sided compression.

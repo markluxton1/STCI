@@ -115,6 +115,8 @@ Chow surface, including repeated and toric boundary factors. The
 place every reduced or invariant translated CI in the first-coefficient hyperplane. The [actual \((4,5)\) spectrum](results/quartic_quintic_nonzero_first_moment.md) lies outside it. For balanced actual cycles the embedded, full Chow and spectral closure questions can still have different answers. In particular, the sheared \((8,8)\) example and the powered exceptional \((4,4n)\) examples give explicit comparisons.
 The [subcycle linkage comparison](arguments/torus/spectral_subcycle_linkage.md) connects those fibers with residual duality. A split lifts within a specified actual CI; strict graphs preserve the colons and the conductor controls transfer of the frame. Flat specialization of the canonical spectral colons can lose a punctual class. For the [Weierstrass line section](arguments/torus/elliptic_line_residual_specialization.md), the actual linked pieces acquire identical defect lengths on each trait, while the two punctual modules can have different coordinate actions.
 
+For the December 22–23 continuation of the quotient and endpoint-parameter arguments, see [common ambient translations of marked configurations](arguments/torus/marked_ambient_quotient_fans.md) (relative lattices, two-label coarse fans) and [longitudinal parameter and one-sided covers](arguments/torus/longitudinal_parameter_and_one_sided_covers.md) (embedded parameter fields and conditional singleton ramification tests). Neither identifies the actual realization locus from the cycle.
+
 The [intermediate quadric carrier](arguments/torus/quadric_residual_cartier_geometry.md)
 gives a finite correspondence from every actual source to a model that
 retains the first cusp gap. Its pure weighted representative is effective
@@ -160,6 +162,15 @@ their multiplication pencil even recovers the homogeneous ideal. The
 [extreme factors and the homogeneous source](arguments/torus/orbit_resultant_bounds.md)
 can force more multiplicity outside the list without first identifying
 the remaining marks. Concentration on one orbit is still open.
+
+The [paired first-point-blowup conductor](arguments/torus/paired_endpoint_conductor_duality.md)
+separates the first endpoint defects from the full transverse modification.
+Its complementary restriction and [joining-line test](arguments/torus/paired_endpoint_conductor_line.md)
+show how joint section deficiencies, not merely the two local lengths,
+can constrain one homogeneous generator after a change of generators.
+The constraint requires an actual CI and does not itself force a
+nonzero deficiency for a singleton.
+
 
 The provisional [cycle-first geometric account](arguments/torus/transverse_coefficient_realization_synthesis.md) compares the paired cycle with moving transverse neighborhoods, conormal maps and the same global equations in complementary product models. The [plane-family criterion](arguments/torus/plane_pencil_equation_bundles.md) distinguishes completion to a full fixed-type plane CI from triviality of the minimal generator bundles. The [marked configuration boundary](arguments/torus/marked_chow_configuration_boundary.md) and [opposite endpoint incidence](arguments/torus/marked_chow_endpoint_incidence.md) distinguish stable extension across collisions from actual embedded CI limits. The explicit nonzero source satisfies the necessary boundary and scalar identities.
 

@@ -258,3 +258,5 @@ Thus the **smallest and largest intrinsic weight coefficients of a global surfac
 ## Marked configurations and boundary geometry (provisional)
 
 The [marked Chow configuration family](marked_chow_configuration_boundary.md) extends this single-orbit dictionary to ordered configurations, the relative Losev–Manin quotient, and the blown-up universal Chow surface with four distinguished character pencils. Its [endpoint incidence companion](marked_chow_endpoint_incidence.md) recovers additional boundary strata from the contraction-induced weighted linear systems and explains the three- and four-marking cuspidal spectral geometry. The global stable extension and nonreduced realization remain open; these accounts do not replace the graph or cycle theorem above.
+
+The [ambient translation quotient of marked configurations](marked_ambient_quotient_fans.md) compares the normalized two-label diagonal quotients of projective space and the evaluation graph with the four-pencil base, distinguishing the ten-ray single-surface refinement from the twelve-ray relative base.

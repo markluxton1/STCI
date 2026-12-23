@@ -185,6 +185,16 @@ provides complementary full-ideal and opposite-limit techniques; neither
 approach excludes studying the other's degenerations. Contact, polarization,
 and conductor constraints meet in [contact and global descent](contact_and_global_descent.md#the-approaches-and-their-exact-reach).
 
+The paired point projections give an intermediate finite modification,
+distinct from the full separated transverse algebra. Its
+[first-blowup conductor duality](../../arguments/torus/paired_endpoint_conductor_duality.md)
+imposes reduction-number bounds and complementary two-endpoint
+restriction. The [joint joining-line test](../../arguments/torus/paired_endpoint_conductor_line.md)
+detects sections requiring both endpoint modifications and constrains
+one homogeneous generator along the endpoint line when the relevant
+truncated conductor rank is positive. These are actual-CI necessities,
+not realization from arbitrary independent endpoint algebras.
+
 ## Available results
 
 The [involutivity and finite endpoint contact theorem R-0116](../../results/involutive_weight_limits_and_endpoint_contact.md) distinguishes the automatic pure-image condition from the remaining full-boundary condition.
@@ -416,6 +426,8 @@ characteristic-two quartic construction gives one single-support
 example. The translated CI incidence in arbitrary bidegree remains open.
 [Quartic pencils](../../results/quartic_chow_pencil_classification.md) ·
 [Quartic–quintic orbit](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
+
+The [longitudinal cover comparison](../../arguments/torus/longitudinal_parameter_and_one_sided_covers.md) extracts the normalized parameter field of embedded ideals, compares the opposite physical coordinate via nilpotent Euler transport, and gives conditional singleton ramification tests. The [marked relative ambient quotient](../../arguments/torus/marked_ambient_quotient_fans.md) treats the distinct cycle/mark configuration problem and its coarse fans.
 
 For a fixed translate, the [common-quadric boundary](../../arguments/equations/common_quadric_chow_boundary.md)
 describes the full special scheme when ambient cofactors are coprime and

@@ -68,7 +68,12 @@ closure in \(\mathbf P^3\). For an arbitrary scheme on this support the
 [inverse and endpoint algebra calculation](endpoint_projection_product_recovery.md)
 identifies the invisible quotients at the two endpoints, gives an exact
 CI test for the recovered curve, and explains how the endpoint rings
-change under the finite modification.
+change under the finite modification. The [paired conductor
+restriction](paired_endpoint_conductor_duality.md#4-compatibility-across-the-two-endpoints)
+uses actual CI adjunction to compare the two local discrepancies in
+complementary degrees; the [joining-line test](paired_endpoint_conductor_line.md#3-what-the-same-equations-must-do)
+can recover orders of a homogeneous generator after one global shear,
+provided the relevant truncated conductor condition holds.
 
 On the two reduced curves \(C_\varepsilon\), the normalization
 parameters of the projected cusps are \((w/y,x/z)=(\varepsilon r,r)\)
