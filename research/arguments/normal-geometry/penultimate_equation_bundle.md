@@ -149,3 +149,49 @@ colength is nine. Thus this type-two slice cannot gain just one unit
 in a transverse complete intersection. At a type-one point of an
 actual predecessor, at least one surface is smooth and the transverse
 slice is curvilinear.
+
+## Recovering the degrees and testing the minimum quotient
+
+For an actual last step,
+\[
+ p_a(Y)=2(m-2)(a+b-4),\qquad ab=4m.
+\]
+Indeed subtract \(\chi(T)=15-4(a+b)\) from
+\(\chi(\mathcal O_Z)=-2m(a+b-4)\). Thus the Hilbert polynomial
+determines the unordered degrees even in a flat family of such predecessors.
+Moreover every map to a line of degree at most \(\deg T\) kills the
+image of \(H\) in (1). Hence the least summand of the torsion-free
+quotient of \(M_Y\) is simple and is \(T\). Its projection recovers
+\(\mathcal I_Z\) as kernel in \(J\). For a candidate with this minimum,
+the kernel \(J'\) always gives a pure extension, since its structure
+sheaf is an extension of \(\mathcal O_Y\) by \(T\).
+
+Consider the rank-three bundle case \(M_Y\simeq H\oplus T\), necessary
+when both first symbols vanish by (1). Put \(U=\ker q\simeq H\).
+Restriction of \(0\to J'\to J\to T\to0\) gives
+\[
+ R=\operatorname{Tor}_1(J,\mathcal O_C)
+ \xrightarrow{\delta_q} E\otimes T\longrightarrow J'/IJ'
+ \longrightarrow U\longrightarrow0 .
+\]
+Restrict a locally free resolution of length one of the perfect
+height-two ideal \(J\). Its determinant is trivial since \(J\) is the
+unit ideal off codimension two. Thus \(R\) has rank two and
+\(\det R=\det M_Y=\det(E\otimes T)\). The determinant of \(\delta_q\)
+is constant on \(C\). The minimal number of generators at a point is
+two plus the fiber corank, by local splitting over \(U\) and Nakayama.
+So one invertible fiber detects the local complete intersection property
+everywhere. In a flat family over a smooth curve with the displayed
+bundles commuting with base change, write the quotient as \(T\otimes N\)
+and \(\det U=\det H\otimes P\), suppressing pullbacks of base lines.
+The same determinant descends to a section of \(N\otimes P^{-1}\).
+Its zero divisor measures failure when the section is generically nonzero.
+
+For global realization take the images of \(H^0(J(a)),H^0(J(b))\)
+in the corresponding twists of \(U\). The test is whether two images
+have nonzero wedge in \(H^0(\det U(a+b))=k\). Necessity follows from
+(1). Sufficiency requires the invertible local determinant above.
+Then the lifts generate \(J'\) along \(C\) by Nakayama. Any common
+surface factor would meet \(C\), contradicting local height two.
+Bézout exhausts the degree, and purity gives equality of ideals.
+Thus a local determinant alone cannot certify homogeneous generation.

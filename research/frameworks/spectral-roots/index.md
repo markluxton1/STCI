@@ -24,6 +24,8 @@ realization and properness.
 - The [actual octic/root comparison](../../arguments/spectral/actual_octic_root_lift_comparison.md) exhibits a proper degree-eight pair with transverse length eight and residual degree 32. This is positive realization with residual support, not a sole-support construction.
 - The sole-support \((6,6)\) problem is a separate lane: spectral torsion arguments tied to a movement-two first relation do not classify those pairs. The [residual-construction framework](../residual-construction/index.md) is relevant where the mechanism constructs or transfers residual support; its conclusions do not collapse the spectral and \((6,6)\) questions.
 
+[Prescribed traces](../../results/marked_tower_interpolation.md) exhibit opposite [tangent splitting types](../../arguments/spectral/ruling_tangent_tests.md) on one direction curve through a finite range. Whether either occurs for a terminal pencil remains open.
+
 ## Bridges
 
 The main gap is between Picard torsion/graded splitting and the image of the actual embedded equation operator. A bridge must pass from a root trivialization through the specified source quotient, match the required higher jets (including multiplier zeros and node gluing when present), and certify that the resulting equations have the intended full intersection. A determinant vanishing or a kernel vector is only the spectral input.
