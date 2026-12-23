@@ -122,6 +122,16 @@ Write \(S_i\) for the \(9\times9\) Sylvester matrix of the restricted forms. All
 \]
 are the differentials of the evaluation ratios divided by their values. They factor through the projective Chow differential. Order the 91 monomial columns first by degree, then by nondecreasing variable-index tuples in the order \(z,x,y,w\), lexicographically. Removing zero-based columns \(31,66,74,81,85,86,87\) gives an \(84\times84\) determinant equal to \(326\bmod 1013\). Because all denominators are units at that prime, the rational determinant is nonzero in characteristic zero. Replay with standard Python using the [exact minor calculation](../computations/verify_quartic_quintic_chow_fiber.py).
 
+An independent [short-graph jet calculation](../computations/verify_quartic_quintic_normal_jets.py),
+recovered in the December 18–23 source audit, checks a \(196\times91\)
+matrix over \(\mathbb F_{1013}\) of rank 84, annihilating the six
+presentation directions and the \(\lambda\)-derivative. It also checks
+the rational first-jet blocks and the heavy second-jet identity. This is
+a finite diagnostic of a different normal-jet system, **not** a substitute
+for the full Chow differential above; the comparison of the two systems
+and the proposed alternative geometric proof have not been independently
+reviewed.
+
 The tangent dimension of the fiber is thus at most one. The family parametrized by \(\lambda\) gives local dimension one and a nonzero tangent in the quartic line. Equivariance transports this computation to every closed point of the fiber. Each such local ring has dimension and embedding dimension one, hence is regular. The fiber is smooth over the algebraically closed field. The parameter is recovered regularly as \(\lambda=[z^3y]F/[x^2y^2]F\) on the quartic-generator line. The two morphisms are inverse on closed points and both schemes are reduced, proving the isomorphism. The same minor also proves smoothness in characteristic 1013.
 
 Characteristic three exhibits the distinction between the two proofs. The coefficient ratio still identifies the **reduction** with \(\mathbf G_m\). Over \(\epsilon^2=0\), the shears

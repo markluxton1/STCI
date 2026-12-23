@@ -10,6 +10,10 @@ settles the universal translated-cycle first-moment question negatively.
 - **Read or change mathematics:** the [framework map](../../MAP.md), [proof routes](../../INDEX.md#find-a-statement-proof-or-open-question) and canonical Argument/Result/Framework owners control all claims.
 - **Improve a proof explanation:** use the [proof-dependency workbench](README.md) only for a current owner and a specific explanatory payoff, not as 44 outstanding tasks.
 
+For retrospective recovery only, the [December 18–23 source-proof comparisons](README.md#december-1823-pilot-remaining-source-proof-comparisons)
+identify supplied chat material that still needs comparison with the
+canonical proofs. They do not change the strategic ordering below.
+
 ## Strategic decisions
 
 For any sole-support pair, its abstract scheme cannot embed into a smooth
