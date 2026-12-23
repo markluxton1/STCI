@@ -430,7 +430,7 @@ example. The translated CI incidence in arbitrary bidegree remains open.
 [Quartic pencils](../../results/quartic_chow_pencil_classification.md) ·
 [Quartic–quintic orbit](../../results/quartic_quintic_ideal_fiber.md#geometry-of-the-fiber)
 
-The [longitudinal cover comparison](../../arguments/torus/longitudinal_parameter_and_one_sided_covers.md) extracts the normalized parameter field of embedded ideals, compares the opposite physical coordinate via nilpotent Euler transport, and gives conditional singleton ramification tests. The [marked relative ambient quotient](../../arguments/torus/marked_ambient_quotient_fans.md) treats the distinct cycle/mark configuration problem and its coarse fans.
+The [longitudinal cover comparison](../../arguments/torus/longitudinal_parameter_and_one_sided_covers.md) extracts the normalized parameter field of embedded ideals, compares the opposite physical coordinate via nilpotent Euler transport, and gives conditional singleton ramification tests. For minimal extra ramification, the [common remainder ideal](../../arguments/torus/longitudinal_recurrence_and_sheet_descent.md) tests descent on every sheet, not just at recurrence and stationarity. [Plane recovery and unit constraints](../../arguments/torus/singleton_degree_reduction_and_plane_units.md) describe the remaining freedom under a large second degree. The [marked relative ambient quotient](../../arguments/torus/marked_ambient_quotient_fans.md) treats the distinct cycle/mark configuration problem and its coarse fans.
 
 For a fixed translate, the [common-quadric boundary](../../arguments/equations/common_quadric_chow_boundary.md)
 describes the full special scheme when ambient cofactors are coprime and

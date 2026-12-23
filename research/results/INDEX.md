@@ -134,3 +134,8 @@ mathematical rank.
 - [STCI-R-0160 — The middle determinant section generates the singleton two-cut discrepancy](singleton_determinant_cut_defect.md).
 - [STCI-R-0161 — Exact weighted Jacobian character criterion](marked_jacobian_character.md).
 - [STCI-R-0162 — Common opposite-plane collision restriction criterion](common_collision_restrictions.md).
+
+## Longitudinal sheet descent and plane recovery
+
+- [STCI-R-0163 — Exact minimal-extra-ramification sheet descent and residual degree bound](minimal_extra_cover_sheet_descent.md).
+- [STCI-R-0164 — Low-degree recovery of a singleton transverse plane equation](singleton_low_degree_plane_recovery.md).
