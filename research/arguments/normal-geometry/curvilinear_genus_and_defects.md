@@ -393,7 +393,7 @@ forms on a ruled surface over \(T\), their relative resultant
 is the pushforward of this finite intersection-length divisor,
 with residue degrees. CF1 is therefore a pointwise resultant
 identity in that setting, not merely the corresponding
-intersection number. The usual resultant/finite intersection
+intersection number. For the first-order occupied quadric in a one-block singleton, the [individual decreases and common-row screen](one_block_quadric_decrease_budgets.md) refine CF2 by constraining adjacent losses and actual scheme powers; [complementary residual linkage](../torus/occupied_quadric_residual_linkage.md) retains the ideals, not just their lengths. The usual resultant/finite intersection
 comparison follows from the divisor of the determinant of
 the Sylvester map, or the standard local intersection
 formula; see Busé–Khalil–Mourrain,

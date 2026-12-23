@@ -139,3 +139,9 @@ mathematical rank.
 
 - [STCI-R-0163 — Exact minimal-extra-ramification sheet descent and residual degree bound](minimal_extra_cover_sheet_descent.md).
 - [STCI-R-0164 — Low-degree recovery of a singleton transverse plane equation](singleton_low_degree_plane_recovery.md).
+
+## Occupied quadric residual filtrations
+
+- [STCI-R-0165 — Occupied quadric residual length identity and strict fixed-width decreases](occupied_quadric_layer_budget.md).
+- [STCI-R-0166 — Common first-normal row budget for one-block quadric residual decreases](one_block_residual_decrease_budget.md).
+- [STCI-R-0167 — Complementary occupied-quadric residual schemes via the torsion linking pairing](occupied_quadric_residual_linkage.md).

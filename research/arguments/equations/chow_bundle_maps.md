@@ -279,5 +279,4 @@ For degree-\((a,b)\) pairs through a smooth \((1,3)\) curve, the
 the full saturated special ideal and its residual source whenever the
 cofactor restrictions are a regular sequence. The
 [local resultant graph](common_quadric_resultant_blowup.md) is the ordinary
-blowup of that center on this open, including higher-order arcs.
-Rank-drop strata and a global graph classification remain open.
+blowup on the clean open and also every stratum with restriction-gcd second degree zero, including higher-order arcs. For other strata the [signed cut and component budgets](common_quadric_higher_cancellation.md) and [simultaneous pole interpolation](common_quadric_pole_interpolation.md) constrain specified limits, without a global graph classification.

@@ -392,3 +392,5 @@ interpretation. After the normal-motion comparison, the same
 condition is \(M_{03}\in(F,G,zw)\). The counterexample violates
 this membership while satisfying whole-pencil reciprocity. The
 established balanced classes retain their scope.
+
+For the distinction between finite unused and occupied members, the [polar-map and residual-layer calculation](occupied_quadric_residual_layers.md) uses these socle responses to test unused doubled cuts, but replaces cancellation at an occupied member by ordinary/pure cut duality. The polar derivative there measures weight on other quadrics; a constant polar map need not mean a singleton.

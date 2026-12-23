@@ -78,7 +78,7 @@ six, six, six even when proper lifts match both numerical cut profiles.
 The [general two-cut screen](../../arguments/carriers/sextic_residual_two_cuts.md)
 gives at most seven tangency allocations over a fixed residual scheme
 and determines the two punctual pieces, with the action of the quadric
-equation between them. A family passes the screen with one point of
+equation between them. The [arbitrary-multiplicity one-block continuation](../../arguments/normal-geometry/one_block_quadric_decrease_budgets.md) bounds successive extra losses and at untangent points constrains multiplication on the actual first residual; the [dual residual ideals](../../arguments/torus/occupied_quadric_residual_linkage.md) must be linked by the same initial finite CI. These are additional screens for the simultaneous profile, not a replacement for the next cubic/slice test or a change to the strategic choice. A family passes the screen with one point of
 multiple common first-normal vanishing. One variant matches the full
 doubled-cut germ at all six simple points with the same pencil. At its
 multiple point the [transverse slice and generic-branch comparison](../../arguments/carriers/sextic_residual_two_cuts.md#the-length-eighteen-point-forbids-a-local-length-nine-completion)

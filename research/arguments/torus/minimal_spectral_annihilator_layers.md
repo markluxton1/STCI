@@ -213,7 +213,7 @@ Consequently
  \boxed{2\ell\ge a+b-\lfloor a/3\rfloor}.              \tag{L16}
 \]
 These bounds distinguish maximum block length, block count and total
-cycle length. Neither (L14) nor (L16) contains a spectral centroid
+cycle length. The [occupied-quadric layer budget](occupied_quadric_residual_layers.md) constrains every strict break of the Jordan partition by ordinary and pure cuts; the [torsion pairing](occupied_quadric_residual_linkage.md) compares the linked residual schemes, including components off this quadric. Neither (L14) nor (L16) contains a spectral centroid
 condition. In the established \((3,4)\) depressed-cubic realizations,
 \(\ell=3,h_q=1\), and (L14) is an equality.
 
