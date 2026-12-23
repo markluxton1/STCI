@@ -173,6 +173,9 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0162](results/common_collision_restrictions.md) | Common opposite-plane restriction criterion on detected collision factors | weighted extraction and joint restrictions: accepted | [scope](results/common_collision_restrictions.md#scope) |
 | [STCI-R-0163](results/minimal_extra_cover_sheet_descent.md) | Exact minimal-extra-ramification sheet descent and residual degree bound | free remainder basis and fixed-factor removal: accepted | [scope](results/minimal_extra_cover_sheet_descent.md#scope) |
 | [STCI-R-0164](results/singleton_low_degree_plane_recovery.md) | Low-degree recovery of a singleton transverse plane equation | factor lift and residual plane Bezout: accepted | [scope](results/singleton_low_degree_plane_recovery.md#scope) |
+| [STCI-R-0165](results/occupied_quadric_layer_budget.md) | Occupied quadric residual length identity and strict fixed-width decreases | ordinary-pure cut duality and determinant on the doubled quadric: accepted | [scope](results/occupied_quadric_layer_budget.md#scope) |
+| [STCI-R-0166](results/one_block_residual_decrease_budget.md) | Common first-normal row budget for one-block quadric residual decreases | saturated rank-one flag and finite auxiliary quotient: accepted | [scope](results/one_block_residual_decrease_budget.md#scope) |
+| [STCI-R-0167](results/occupied_quadric_residual_linkage.md) | Complementary occupied-quadric residual schemes via the torsion linking pairing | self-adjoint normal multiplication on a finite free DVR algebra: accepted | [scope](results/occupied_quadric_residual_linkage.md#scope) |
 
 ## Arguments
 
@@ -436,6 +439,9 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0162: weighted extraction and joint restrictions; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
 - STCI-R-0163: free remainder basis and fixed-factor removal; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
 - STCI-R-0164: factor lift and residual plane Bezout; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0165: ordinary-pure cut duality and determinant on the doubled quadric; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0166: saturated rank-one flag and finite auxiliary quotient; joint premises [STCI-R-0100]; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0167: self-adjoint normal multiplication on a finite free DVR algebra; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -589,7 +595,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0097: premise of STCI-R-0022 (finite-source filtered contact and cubic determinant); premise of STCI-R-0022 (intrinsic contact-extension classification and quadric restriction); premise of STCI-R-0022 (rank-four local algebra and global exceptional-curve bound).
 - STCI-R-0098: premise of STCI-R-0022 (intrinsic contact-extension classification and quadric restriction); premise of STCI-R-0099 (retractions and exact local quadruple ideals).
 - STCI-R-0099: premise of STCI-R-0022 (intrinsic contact-extension classification and quadric restriction).
-- STCI-R-0100: premise of STCI-R-0019 (saturated flag multiplication determinant and residual cycle).
+- STCI-R-0100: premise of STCI-R-0019 (saturated flag multiplication determinant and residual cycle); premise of STCI-R-0166 (saturated rank-one flag and finite auxiliary quotient).
 - STCI-R-0101: premise of STCI-R-0004 (full conductor specialization and torsion cosets).
 - STCI-R-0102: no declared backlinks.
 - STCI-R-0103: premise of STCI-R-0088 (marked row functional and global cofactor extension).
@@ -654,3 +660,6 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0162: no declared backlinks.
 - STCI-R-0163: no declared backlinks.
 - STCI-R-0164: no declared backlinks.
+- STCI-R-0165: no declared backlinks.
+- STCI-R-0166: no declared backlinks.
+- STCI-R-0167: no declared backlinks.

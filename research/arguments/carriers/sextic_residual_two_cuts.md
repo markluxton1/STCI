@@ -349,3 +349,5 @@ constructs a different residual scheme of lengths \(14,14,2\) that
 passes the cubic and slice tests. The [global moving-symbol
 bound](sextic_pencil_ramification.md#retired-lift-example-and-redundant-moving-bound)
 excludes a sole-support lift of that pencil.
+
+The [all-multiplicity one-block residual condition](../normal-geometry/one_block_quadric_decrease_budgets.md) generalizes the first-normal length budget and constrains every consecutive window. At an untangent point its scheme test excludes a length-six first residual with local ideal \((ts,t^2+s^4)\) in multiplicity nine even though the length screen passes. This does not replace the cubic/slice tests above or the same-pencil lift conditions.

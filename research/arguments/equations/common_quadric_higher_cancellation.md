@@ -46,7 +46,7 @@ of these constrained surfaces. We use the classical univariate Poisson
 product (compare [D'Andrea–Sombra](https://arxiv.org/abs/1310.6617)).
 
 For nested regular sequences of the same length, [Kuhn–Mallory–Thatte–
-Wickelgren, *An explicit self-duality*, Proposition
+Wickelgren, *An explicit self-duality*, Lemma
 2.1](https://sites.math.duke.edu/~kgw/papers/stacksproject.pdf)
 identifies the annihilator and its generator as the determinant of the
 change-of-generators matrix, with the smaller quotient its coefficient
@@ -176,6 +176,29 @@ In particular \(q^nI_{\mathscr X}\subset (F,G)\) for the horizontal ideal
 \(I_{\mathscr X}\); setting \(t=0\) and dividing by \(q\) yields
 \(q^NI_{X_0}\subset I_Y\), giving the asserted bound on the
 \(q^N\)-image.
+
+**Retaining horizontal contact.** Write \(j_D\) for the order of the
+image of the horizontal ideal in \(\mathcal O_Q\) along \(D\); equivalently
+it is the generic length of \(X_0\cap Q\) along \(D\), so \(0\le j_D\le r\).
+There is a stronger lower bound
+\[
+                         y\ge Np+r-j_D.                              \tag{2a}
+\]
+In the total CI the nested regular-sequence determinant lemma gives
+\(0:(q,t)=\mathcal O_Q\mathcal D\), with
+\(\mathcal D=B(F-qA)/t-A(G-qB)/t\). Choose an element \(v\) of the
+horizontal ideal restricting to order \(j_D\) on \(Q\).
+Both \(t^Nv,q^Nv\) lie in this annihilator: they vanish on the
+horizontal component, and their products by \(q,t\) vanish on the
+vertical primary component. At the generic point of the latter,
+\(\mathcal D=\kappa_nt^N\) and \(q=-\delta t+O(t^2)\).
+The coefficients of these two elements in the free \(\mathcal O_Q\)
+annihilator are therefore \(v|_Q/\kappa_n\) and
+\((-\delta)^Nv|_Q/\kappa_n\). Their regularity, together with
+\(\operatorname{ord}_D\kappa_n=r-y\) by (1), gives (2a) (use the first
+coefficient when \(p=0\), including \(\delta=0\)).
+This retains information at a component shared by the horizontal
+cycle, notably \(D=C\); when \(r=0\) it is the earlier lower bound.
 
 For a variable \(u\) generating the generic nilpotent ideal of \(M_K\)
 let
@@ -342,4 +365,4 @@ The exact bidegree and cofactor arithmetic is checked in
 the homogeneous examples have direct proofs, not a numerical
 extrapolation.
 
-Fresh-context constructive and critical reviews independently reconstructed the signed cut, the DVR slice determinant and refined disappearance bound, and the homogeneous controls. The order bounds are conditional on the stated cofactor and separation hypotheses.
+Fresh-context constructive and critical reviews independently reconstructed the signed cut, the DVR slice determinant and refined disappearance bound, and the homogeneous controls. The December 23 reconstruction recovered (2a) from the determinant module, keeping horizontal contact in the lower bound. The order bounds are conditional on the stated cofactor and separation hypotheses.

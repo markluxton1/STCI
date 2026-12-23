@@ -305,7 +305,7 @@ equation limit.
 The algebraic cancellation proof below also applies without a torus
 action. Its [common-quadric application](equations/common_quadric_chow_boundary.md)
 determines the full special scheme in every degree on the regular
-cofactor locus; the associated local resultant graph is an ordinary blowup.
+cofactor locus. The [local resultant graph](equations/common_quadric_resultant_blowup.md) is an ordinary blowup there and on the restriction-gcd second-degree-zero locus. At deeper rank drop, [signed residual cuts](equations/common_quadric_higher_cancellation.md) and [pole interpolation](equations/common_quadric_pole_interpolation.md) give constraints without identifying the full graph or special scheme.
 
 A torus limit of a proper degree-\((a,b)\) pair may acquire a
 common initial factor even though its **full** weight-initial ideal

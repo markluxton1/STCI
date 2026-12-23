@@ -382,7 +382,7 @@ The first saturated normal relation, subsequent quotient relations, actual homog
 - [Socle budgets, source modules, and arithmetic comparisons](socle_budgets_and_arithmetic_comparisons.md)
 - [Filtration calculations and exact computational sources](filtration_computational_sources.md)
 
-These developments distinguish successive neighborhoods, the full filtered equation module, fixed ancestor and endpoint restrictions, and actual global realization. [Original section addresses](normal_filtration_boundaries.md) remain available.
+The [one-block occupied-quadric residual losses](../../arguments/normal-geometry/one_block_quadric_decrease_budgets.md) refine the saturated multiplication determinant pointwise: additional losses compete for a single first-normal row gcd, and at an untangent point the local equation of the quartic shifts the actual residual ideals. The [torsion linking pairing](../../arguments/torus/occupied_quadric_residual_linkage.md) allows arbitrary block types and off-quadric components. These developments distinguish successive neighborhoods, the full filtered equation module, fixed ancestor and endpoint restrictions, and actual global realization. [Original section addresses](normal_filtration_boundaries.md) remain available.
 
 ### Actual source coverage on the equality boundary
 

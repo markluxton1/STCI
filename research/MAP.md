@@ -430,7 +430,7 @@ exclude the stated clean strata and the \(h_2=0\) center, including higher
 contact arcs in that scope. For positive-\(h_2\), the [signed higher cut and two slices](arguments/equations/common_quadric_higher_cancellation.md)
 and [marked pole interpolation](arguments/equations/common_quadric_pole_interpolation.md)
 give component disappearance budgets and specific simultaneous-lift obstructions;
-the full graph, zero restrictions and common ambient cofactors remain open.
+the full graph, zero restrictions and common ambient cofactors remain open. The [occupied-quadric residual layer identity](arguments/torus/occupied_quadric_residual_layers.md) instead studies actual pairs with a supported quadric (not an improper limiting pair). Its [one-block drop budget](arguments/normal-geometry/one_block_quadric_decrease_budgets.md) and [residual linkage](arguments/torus/occupied_quadric_residual_linkage.md) constrain the same successive colons by lengths, common first normal rows and actual ideal structure, without settling simultaneous homogeneous realization.
 
 The [quadratic-conductor account](results/moving_quadratic_conductors.md)
 compares global postulation with actual local lattices on one object.

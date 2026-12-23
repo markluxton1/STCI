@@ -35,4 +35,12 @@ for s in range(2, 10):
             y = (l-1)*(e+p)+p*l*(s-1)
             assert y == N*p+(l-1)*e
             assert N*p <= y <= N*p+(N//2)*e
+# Grid: count exceptional nonpole lines and required singular crossings.
+a, b = 8, 24
+l, m, d = a-2, a*b//4, a+b-2
+N = (3*m-d)//l
+assert N*l == 3*m-d and N == 19
+J0 = N//2
+T = (l*J0-(m-d)+J0-2)//(J0-1)
+assert (J0, T, T-2, l*(T-2)) == (9, 5, 3, 18)
 print("Common-quadric numerical controls passed")
