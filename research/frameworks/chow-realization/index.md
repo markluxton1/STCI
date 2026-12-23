@@ -73,6 +73,14 @@ The [common ambient translation quotient of marked configurations](../../argumen
 
 In characteristic zero the [product Chow image is the symmetric power of the single-orbit Chow surface](../../arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power), including repeated and boundary factors. This supplies the cycle base for comparing forgetful maps with the actual CI source. The [general geometric program](../../investigations/proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) connected the moduli spaces, forgetful maps and realization locus in the UM1 investigation. Its examples tested constructions and isolated behavior at particular collisions.
 
+The [actual paired cubic markings](../../arguments/torus/marked_pencil_test_curves.md)
+give fixed-arrangement maps to stable pointed curves and translate contact
+lengths into degrees of cross-ratio maps. The [stable test-curve pullback](../../arguments/torus/stable_marked_test_curve_pullback.md)
+is hübsch over an already hübsch base with a classifying map to the
+genus-zero moduli space; there are explicit framed auxiliary opens.
+This does not establish an intrinsic hübsch compactification of the
+whole actual CI locus or log-smooth deletion of entire translates.
+
 The [geometric synthesis](../../arguments/torus/geometry_of_translated_intersections.md)
 distinguishes the extension of the ambient coordinate algebra from the
 extension of the marked section on the cusp or the endpoint planes.
@@ -227,6 +235,15 @@ nonlinear rank conditions remain essential. The opposite-pair control
 recovers the known \(3+2\) and excludes \(4+1\) despite the same central
 pencil. Its residue vector gives the logarithmic hyperplane, not an
 identification of the log configuration space with embedded ideals.
+
+[R-0161](../../results/marked_jacobian_character.md) recognizes a
+weighted cycle on a proper pair by Jacobian trace components; its
+compression describes log zeros, not nilpotents.
+[R-0162](../../results/common_collision_restrictions.md) tests one common
+mate across detected collision factors and separates same-spectrum
+reduced arrangements, in all bidegrees. [Actual smoothing](../../arguments/torus/actual_collision_smoothing.md)
+removes triple concurrences while retaining a framed chord condition.
+Cut lengths need not equal cycle lengths; singleton log degree is zero.
 
 For one mark, the [exact inverse-system triangles](../../arguments/torus/singleton_weight_availability.md) describe the available longitudinal functionals; the [extreme-weight rank bounds R-0157](../../results/singleton_extremal_loewy_bounds.md) constrain actual realization and strengthen the Loewy budget. The [explicit two-cut discrepancy R-0160](../../results/singleton_determinant_cut_defect.md) identifies the middle determinant section with the degree-one Rao defect through the same perfect pairing. It is automatic at a rank-successful tuple, not an extra singleton obstruction.
 

@@ -160,6 +160,14 @@ The horizontal endpoint residue criterion of the [marked boundary account](marke
 
 The [four-pencil scaffold comparison](four_pencil_scaffold_comparison.md) supplies the generic support comparison, exact local triple-defect lifting criterion, same-label fourfold patterns and mixed-label index-two crossing lattice condition. The independently checked [circuit-defect criterion](four_pencil_circuit_fiber_criterion.md) extends the support comparison across nongeneric valuation-position walls in residue characteristic different from two. The [endpoint interpolation comparison](spectral_resonance_endpoint_interpolation.md) identifies the first spectral coefficient on a fixed cubic carrier, including spectral Cartier collisions.
 
+The [stable pencil test-point curve](stable_marked_test_curve_pullback.md)
+is a third, different forgetful fiber: after removing the auxiliary zero
+anchor, the open curve is \(\mathbf A^1\) minus \(N\) distinct moving
+poles. The relative unit lattice has rank \(N\), with one generator per
+pole. Its stable log-smooth extension over an already hübsch base is
+established in that account. It neither replaces the punctured surface
+kernel of rank \(2+4m\) nor proves log-smooth deletion of entire translates.
+
 ## 6. Reassessment
 
 The scaffold organizes valuation positions and universal expansions; the intrinsic torus records contact depths. The [scaffold comparison](four_pencil_scaffold_comparison.md) and [circuit-defect criterion](four_pencil_circuit_fiber_criterion.md) give a fixed-fiber support description, including nongeneric incidence strata in residue characteristic different from two. The [spectral resonance account](spectral_resonance_endpoint_interpolation.md) proves that even these circuit valuations cannot in general detect the additive first moment for at least three labels, identifies all-subset moments with the resonance arrangement, and realizes its rank discriminants on a fixed cubic carrier, with a spectral Cartier-divisor version through collisions. The generic and nongeneric support comparisons are therefore established resources.

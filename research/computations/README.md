@@ -122,6 +122,23 @@ parameter tuples in the reduction. [Proof of the support requirement](../argumen
 M2 --script research/investigations/stci-equation-search/elliptic_centers.m2
 ```
 
+## Marked character and collision controls
+
+```sh
+python3 research/computations/verify_STCI_characters.py
+python3 research/computations/verify_STCI_collision_moments.py
+python3 research/computations/verify_collision_smoothing.py
+```
+
+These exact rational/algebraic checks verify the explicit weighted
+character example (including Hilbert vectors and plane degrees), the
+two sextic--octic group comparisons, and separation of the twelve marks
+under the displayed smoothing. General claims use the proofs in
+[marked characters](../arguments/torus/marked_character_and_residual_tests.md),
+[framed restrictions](../arguments/torus/framed_collision_restrictions.md),
+and [actual smoothing](../arguments/torus/actual_collision_smoothing.md).
+The checks do not establish unrestricted realization.
+
 ## Historical computation artifacts and current scope
 
 Some proof homes cite exact data or certificates at pinned commits rather

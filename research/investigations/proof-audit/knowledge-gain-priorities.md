@@ -398,6 +398,23 @@ zero. Marked deletion, unmarked subcycle correspondences and collision
 fibers retain different data from actual CI pencils and embedded
 multiplication. [Chow section geometry](../../arguments/torus/chow_section_spectral_geometry.md) · [Marked Chow boundary](../../arguments/torus/marked_chow_configuration_boundary.md) · [Forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md)
 
+**Marked test curves and common equations.** The fixed-pencil
+construction now gives stable test curves, including compactifications
+of explicit auxiliary opens over a hübsch base. The relative residue
+character and the Jacobian-span compression record the cycle, and the
+weighted residual plane test and shared mate restriction give additional
+source-side conditions. The reduced sextic--octic smoothing removes
+large collision groups, so one cannot demand them as a necessary
+realization stratum. A useful continuation would compare source incidence
+or rank constraints at general marks rather than repeat free-moduli
+zero counting. The intrinsic joint boundary and actual CI locus remain
+open; the log geometry does not independently exclude a singleton.
+[Paired marks](../../arguments/torus/marked_pencil_test_curves.md) ·
+[Stable pullback](../../arguments/torus/stable_marked_test_curve_pullback.md) ·
+[Character and residual tests](../../arguments/torus/marked_character_and_residual_tests.md) ·
+[Collision restriction](../../arguments/torus/framed_collision_restrictions.md) ·
+[Actual smoothing](../../arguments/torus/actual_collision_smoothing.md).
+
 **Three closure comparisons.** The balanced non-invariant \((8,8)\)
 sources cannot be smoothed from reduced translates in the fixed ambient
 space, though their Chow cycle has an explicit reduced \((8,8)\) approach.

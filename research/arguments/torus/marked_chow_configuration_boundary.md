@@ -162,4 +162,4 @@ Logarithmic forms on the marked surface such as \(d_{\rm rel}\log(\ell_{ij}/\ell
 - Fulton–MacPherson, [*A Compactification of Configuration Spaces*](https://annals.math.princeton.edu/1994/139-1/p06); Li, [*Wonderful compactification of an arrangement of subvarieties*](https://arxiv.org/abs/math/0611412); De Concini–Procesi toric arrangements. Fogarty, *Algebraic families on an algebraic surface*, Amer. J. Math. 90 (1968), 511–521.
 - Rosenlicht regular differentials and finite duality: the existing [spectral boundary modulus](spectral_boundary_modulus.md) and centered-form comparison give the relevant scope.
 
-The full discriminant and its stable extension remain undetermined by these comparisons.
+The full discriminant and stable extension of the four-pencil **surface** pair remain undetermined. The [fixed-arrangement pencil test curves](marked_pencil_test_curves.md) and [genus-zero stable pullback](stable_marked_test_curve_pullback.md) provide a proved relative log model of a different auxiliary curve over an already hübsch base. They do not resolve the surface pair or the intrinsic equation-incidence boundary.

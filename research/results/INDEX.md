@@ -132,3 +132,5 @@ mathematical rank.
 - [STCI-R-0158 — Paired endpoint log-adjoint compatibility and linked Rao defect](paired_log_adjoint_compatibility.md).
 - [STCI-R-0159 — Comparison determinants and vertical exceptional multiplicity](vertical_layer_multiplicity_bound.md).
 - [STCI-R-0160 — The middle determinant section generates the singleton two-cut discrepancy](singleton_determinant_cut_defect.md).
+- [STCI-R-0161 — Exact weighted Jacobian character criterion](marked_jacobian_character.md).
+- [STCI-R-0162 — Common opposite-plane collision restriction criterion](common_collision_restrictions.md).

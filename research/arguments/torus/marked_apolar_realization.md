@@ -67,7 +67,7 @@ The section lies on \(W\), not on a marked stable rational test curve. It induce
 \[
                    \Omega_\theta=\sum_i r_i\,\frac{dT}{T-\tau_i(S)}.
 \]
-Its residue at infinity is \(-m\); on the stable tree residues on opposite sides of a node are signed sums of the weights (Keel–Tevelev, [Equations for M0,n](https://arxiv.org/abs/math/0507093), Lemma 2.3, residue description). This attaches the actual tested multiplicities to the log hyperplane, rather than declaring every log hyperplane realizable. For a singleton there are only two punctures and no logarithmic zero divisor; the rank test nevertheless retains the transverse algebra. No all-degree nonemptiness/emptiness decision is made.
+Its residue at infinity is \(-m\); on the stable tree residues on opposite sides of a node are signed sums of the weights (Keel–Tevelev, [Equations for M0,n](https://arxiv.org/abs/math/0507093), Lemma 2.3, residue description). This attaches the actual tested multiplicities to the log hyperplane, rather than declaring every log hyperplane realizable. The [equation-first Jacobian decomposition](marked_character_and_residual_tests.md#exact-incidence-on-the-jacobian-span) identifies the actual trace adjoints and their compression, whereas the [stable test curves](marked_pencil_test_curves.md) are defined for free cycles. This does not replace the central rank criterion. For a singleton there are only two punctures and no logarithmic zero divisor; the rank test nevertheless retains the transverse algebra. No all-degree nonemptiness/emptiness decision is made.
 
 ## 2. Finite endpoint interpolation from marked points
 

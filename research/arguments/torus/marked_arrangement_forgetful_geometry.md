@@ -347,3 +347,6 @@ cases share this exclusion. This closure argument does not cover an arbitrary no
 Keep simultaneous translations and label permutations on the arrangement
 model; an ambient \(\operatorname{PGL}_4\) quotient is a separate operation
 and need not preserve the fixed-coordinate slice.
+
+
+The [actual cubic pencil markings](marked_pencil_test_curves.md) now give a canonical stable classifying map for each fixed interior arrangement, and the [test-curve pullback](stable_marked_test_curve_pullback.md) works over an already hübsch base. These are auxiliary curves, not a solution of the all-subsets joint or embedded compactification. Their unmodified logarithmic differential has negative residue at infinity, unlike the centered moving-probe balance section above.

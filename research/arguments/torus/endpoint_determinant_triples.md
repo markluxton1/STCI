@@ -206,3 +206,5 @@ The other row is obtained by replacing $(C_1,D_1)$ with $(-A_1,-B_1)$. A differe
 The symbolic identities involving $B,h,k$ and the affine rows, along with finite cost-table controls, are reproduced by `python3 research/computations/verify_endpoint_determinant_compatibility.py` ([script](../../computations/verify_endpoint_determinant_compatibility.py)). The finite enumeration is not the proof of the all-order monomial identity.
 
 In particular every branch gives the **same** pair of equations on the right of (6), despite having a different matrix $B$. This is a compatibility of the lifted relations. The coefficient rows require the presentation by $F,G$. The abstract three-dimensional spaces or their moment kernels alone do not reconstruct those rows or decide which multiple structures occur.
+
+The [weighted Jacobian character test and compression](marked_character_and_residual_tests.md#exact-incidence-on-the-jacobian-span) recover the same trace components from a proper pair and give the stable test-curve zero spectra. The compression does not replace the higher endpoint determinant compatibility studied here.
