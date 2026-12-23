@@ -149,6 +149,14 @@ change of arithmetic genus. If \(\delta_0,\delta_\infty\) are its lengths
 at the two ends, then \(p_a(P)=p_a(Z)-\delta_0-\delta_\infty\) by the
 finite pushforward exact sequence for the structure sheaves.
 
+For an actual CI, [the first-blowup conductor and complementary
+restriction](paired_endpoint_conductor_duality.md#2-the-exact-local-calculation)
+strengthen the index bound using the maximal-ideal reduction number.
+They distinguish this intermediate algebra from the full transverse
+modification. The [joint line restriction](paired_endpoint_conductor_line.md#2-the-joining-line-gives-an-equation-test)
+uses the two conductor quotients of the same curve to test homogeneous
+orders along the line joining the endpoints.
+
 ## The quartic–quintic example
 
 For the [actual \((4,5)\) CI](../../results/quartic_quintic_nonzero_first_moment.md#statement),

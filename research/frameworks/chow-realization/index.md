@@ -69,6 +69,8 @@ kills the additive class. The pullback
 description gives a balance mechanism on its specified carrier family.
 [Actual-mate restriction](../../arguments/torus/elliptic_line_carrier_restriction.md#restricting-an-actual-mate-to-the-spectral-cusp)
 
+The [common ambient translation quotient of marked configurations](../../arguments/torus/marked_ambient_quotient_fans.md) supplies relative open-torus coordinates and a two-label coarse fan comparison; it does not resolve interior collisions or recover nilpotent multiplication. The [longitudinal cover comparison](../../arguments/torus/longitudinal_parameter_and_one_sided_covers.md) retains embedded transverse ideals and gives necessary ramification and splitting tests for actual singleton sources.
+
 In characteristic zero the [product Chow image is the symmetric power of the single-orbit Chow surface](../../arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power), including repeated and boundary factors. This supplies the cycle base for comparing forgetful maps with the actual CI source. The [general geometric program](../../investigations/proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) connected the moduli spaces, forgetful maps and realization locus in the UM1 investigation. Its examples tested constructions and isolated behavior at particular collisions.
 
 The [geometric synthesis](../../arguments/torus/geometry_of_translated_intersections.md)
@@ -283,6 +285,14 @@ changes the moment. The open geometric question concerns source-imposed
 relations on the marked multiplication of the quotient.
 
 ### Translation graph and projection geometry
+
+For the [product of the two point projections](../../arguments/torus/actual_pair_to_chow_transfers.md#the-product-of-the-two-point-projections),
+the first finite blowup modifies each endpoint but retains the punctured
+embedded source. The [conductor restriction](../../arguments/torus/paired_endpoint_conductor_duality.md#4-compatibility-across-the-two-endpoints)
+and [joint joining-line test](../../arguments/torus/paired_endpoint_conductor_line.md)
+compare sections in complementary degrees and give conditional homogeneous
+order constraints; neither can be read from the Chow cycle alone.
+
 
 The [common translation graph](../../arguments/torus/spectral_translation_projection_graph.md)
 places the marked tangent directions and the exceptional line marking

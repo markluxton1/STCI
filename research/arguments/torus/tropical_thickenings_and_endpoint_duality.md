@@ -298,6 +298,12 @@ Taking degrees in (8) gives only twice (4):
 The duality supplies the whole boundary algebra and compatible subalgebra,
 but not an independent numerical contradiction.
 
+The [first-point-blowup conductor](paired_endpoint_conductor_duality.md#4-compatibility-across-the-two-endpoints)
+applies the same lattice argument to the intermediate paired image.
+Its reduction-number and complementary-jet tests concern that
+modification and its own discrepancy; the remaining length to the full
+transverse modification is determined by subtracting these first defects.
+
 ### Functions, marked actions and tangent data in the gluing diagram
 
 The [ordinary blowup dictionary](separated_longitudinal_cusp_cut.md#an-ordinary-blowup-model-of-the-separated-scheme)
