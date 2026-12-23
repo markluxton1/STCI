@@ -60,6 +60,8 @@ For a proposed moving family in any characteristic-zero bidegree, compare
 its splitting and generic first-order motion with the [bounds imposed by
 two homogeneous equations](results/torus_quotient_movement_bounds.md).
 
+For a normal carrier with fixed order-one quadric section C+R, [symbolic growth](results/fixed_quadric_symbolic_growth.md) and [the residual Jacobian test](results/fixed_quadric_residual_jacobian.md) locate the actual local slope and dense-open all-lift exclusion, respectively.
+
 For actual equation support, the [two-product Jacobian criterion](results/jacobian_radical_support.md)
 gives a compact characteristic-zero exact incidence. The
 [fixed-depth incidence and residual-control theorem](results/fixed_depth_determinant_incidence.md)

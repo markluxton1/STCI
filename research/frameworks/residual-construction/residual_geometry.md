@@ -45,6 +45,8 @@ has a unit determinant but marked attachment length two and full attachment
 length six. This distinguishes a useful correction from a misleading
 conormal-only detector.
 
+For an order-one fixed quadric cut C+R, [R-0168](../../results/fixed_quadric_symbolic_growth.md) identifies the saturated symbolic defects with actual residual scheme lengths, and [R-0169](../../results/fixed_quadric_residual_jacobian.md) excludes all normal lifts over a dense open residual locus in degree a>=5. This auxiliary quadric residual is not the residual cycle of an arbitrary proper pair.
+
 The [normalization capacity account](../../arguments/carriers/normalization_residual_capacity.md)
 explains the common nef mechanism for a carrier smooth along \(C\), normal
 with marked singularities, or nonnormal with a single/multiple divisorial

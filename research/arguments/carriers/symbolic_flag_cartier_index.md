@@ -1,6 +1,6 @@
 # Recovering the downstairs index from the entire symbolic multiplication flag
 
-See the [related proof context](normal_carrier_symbolic_torsion.md).
+See the [related proof context](normal_carrier_symbolic_torsion.md). For a fixed order-one quadric section C+R, [R-0168](../../results/fixed_quadric_symbolic_growth.md) realizes the same saturated defect as the residual scheme length ell_{n,p}=n b_p+d_{n,p}; the resulting Cartier-period slope is the Hodge intersection C.R.
 
 The [actual almost-Cartier power theorem](normal_carrier_symbolic_torsion.md#normality-is-unnecessary-the-actual-almost-cartier-power-theorem) already works on nonnormal
 carriers regular at the generic point of the support. Its top-power

@@ -2,6 +2,8 @@
 
 For an actual proper pair on the fixed quartic, write [Y]=m[C]+R and delta=deg R=ab-4m. This chapter contains reviewed necessary inequalities. Its input is the nef line bundle obtained by principalizing the actual marked ideal. Marked attachment and full attachment belong to [the attachment chapter](../residuals/residual_capacity_and_constructions.md).
 
+The [fixed-section symbolic growth](fixed_quadric_symbolic_growth.md) supplies the exact Hodge gap lambda-(8-16/a) on actual normal Q-Cartier carriers with quadric cut C+R. Its sharp general upper slope is not a lower bound for special lifts. The [generic-residual exclusion](fixed_quadric_residual_jacobian.md) instead gives a positive Hodge gap for every normal lift over a dense open of residuals in degree a>=5. In the complex normal Q-Cartier setting, substituting C^2=8-lambda into (3) below gives the lower residual-degree bound b(a lambda-8a+16)/(4+lambda). It is increasing in lambda, so a valid all-lift lower bound from visible smooth contacts can be used here, but the general maximum cannot.
+
 ## 4. A uniform residual floor when a carrier is smooth along C
 
 **Proposition.** Let \(S=V(F_a)\) now be any **integral** surface smooth at every
