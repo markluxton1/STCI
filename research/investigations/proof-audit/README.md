@@ -87,6 +87,34 @@ the per-source disposition and replay details.
   stage bounds, jump pairing and genus-one excess, not implied just
   by the graph-quadric result. Continue with these before advancing
   to the finite-fiber group.
+
+  **Batch 9b provisional source comparison (2026-12-23; not reviewed).**
+  The three remaining version-0 notes have received a first-pass comparison
+  against the current proof owners. Preserve the following distinct targets
+  for independent reconstruction; none is an accepted new Result.
+
+  - rank-jump: the cubic lifting criterion and its degree-three Tor class;
+    complementary linkage in the exceptional twist; the proposed uniform
+    first-loss bound \(i_*\le m-\lfloor(3a+2b-11)/6\rfloor\), using quadric
+    trace residuals and finite Gorenstein duality. Check the saturation and
+    residual-length steps at nonprimitive points. The low-degree R-0170
+    bound is not replaced.
+  - jump-pairing: the actual Jacobian residue class, its divisibility at
+    the first loss, and the five quartic multiples of the leading dual
+    section in the complementary source. Check the section-hull duality
+    and the shared fifth-section hypothesis for several translates; the
+    weighted moment and unweighted multiplicity are distinct.
+  - genus-one-sections: the two complementary missing sections on an
+    integral \((2,2)\) curve, the two-plane rank test on pure thickenings,
+    and the proposed determinant factorization into ruling torsion and
+    finite excess. Distinguish the full Cartier cut of the CI from its
+    trace on the quadric; no torsion or moment vanishing is deduced.
+
+  The existing source owners and the preliminary literature comparison
+  are identified in the Batch 9b draft PR. Fresh-context proof verification
+  and the other required independent perspectives remain outstanding.
+  Do not promote these candidates or mark this group complete on the
+  basis of the first pass or its arithmetic checks.
 - **Full finite fibers and balanced embedded subcycles.** Compare
   [spectral subcycle linkage](../../arguments/torus/spectral_subcycle_linkage.md)
   and [eigen-cut precision](../../arguments/torus/intrinsic_eigen_cut_precision.md)
