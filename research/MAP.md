@@ -154,6 +154,13 @@ distinguishes the full Hilbert boundary from the cycle. The
 and [relative blowup models](arguments/torus/relative_arrangement_blowup_family.md)
 describe where marked incidence and individual section orders persist.
 
+For a proposed list of orbit marks, [the two endpoint schemes](arguments/torus/orbit_endpoint_interpolation.md)
+recover the actual multiplicities by interpolation. Under entire support
+their multiplication pencil even recovers the homogeneous ideal. The
+[extreme factors and the homogeneous source](arguments/torus/orbit_resultant_bounds.md)
+can force more multiplicity outside the list without first identifying
+the remaining marks. Concentration on one orbit is still open.
+
 The provisional [cycle-first geometric account](arguments/torus/transverse_coefficient_realization_synthesis.md) compares the paired cycle with moving transverse neighborhoods, conormal maps and the same global equations in complementary product models. The [plane-family criterion](arguments/torus/plane_pencil_equation_bundles.md) distinguishes completion to a full fixed-type plane CI from triviality of the minimal generator bundles. The [marked configuration boundary](arguments/torus/marked_chow_configuration_boundary.md) and [opposite endpoint incidence](arguments/torus/marked_chow_endpoint_incidence.md) distinguish stable extension across collisions from actual embedded CI limits. The explicit nonzero source satisfies the necessary boundary and scalar identities.
 
 The [conjugate-pair section hull](results/sign_symmetrized_source_defect.md),
@@ -264,8 +271,8 @@ is a finite exact sole-support system in each bidegree. Explicit actual pairs
 with residual curves pass its two leading tests. The full
 [opposite Chow envelopes](arguments/torus/full_transverse_chow_pullback_envelope.md)
 and [quadric/cubic polarizations](arguments/torus/weighted_chow_quadric_cubic_polarizations.md)
-give exact same-generator incidences. Their norm gate is required to recover
-exact component multiplicities. The [saturation and interpolation theorem](arguments/torus/spectral_interpolation_and_polar_saturation.md)
+give exact same-generator incidences. The Chow coefficient-chain test
+uses the norm to recover exact component multiplicities. The [saturation and interpolation theorem](arguments/torus/spectral_interpolation_and_polar_saturation.md)
 shows that the opposite coefficient chains impose equivalent membership on
 coordinate-saturated ideals, including full-translated-support CIs. A second
 polarization adds boundary coverage, not an independent cofactor obstruction.
