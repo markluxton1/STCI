@@ -346,7 +346,7 @@ Equivalently,
     d >= ceil((4(a+b)-13)/7).
 
 This excludes the constant `(2,6)` Loewy-six equality algebra for a
-`(6,8)` presentation. Such a presentation would now require `d>=7`.
+`(6,8)` presentation. This proof alone required `d>=7`; [R-0157](../../results/singleton_extremal_loewy_bounds.md) now strengthens this to `d>=8`.
 The statement does not exclude the higher-Loewy branch or place a
 uniform upper bound on `d`.
 
@@ -1068,8 +1068,7 @@ it is not a tangent-only cap on horizontal multiplicity.
 
 For the formerly retained thick pair (a,b)=(6,8), the socle theorem had
 d>=6 and equality d=6 forced graded degrees (r,s)=(2,6). That equality
-model is now excluded; every such hypothetical thickening must have
-d>=7 and mu>=7.
+model is now excluded; this proof implies d>=7 and mu>=7. The [extremal inverse-system bound R-0157](../../results/singleton_extremal_loewy_bounds.md) strengthens these to d>=8 and mu>=14.
 
 ### 6. Limits and continuation
 
@@ -1813,7 +1812,7 @@ This applies to the entirely thick and order-one branches. It excludes
 all equality models at once, independently of the degrees of their
 hypersurfaces or the degree of the first relation. For the retained
 entirely thick (a,b)=(6,8) pair, d=6 is excluded and hence d >= 7,
-mu >= 7. Positive-defect models remain unresolved.
+mu >= 7 by this proof. [R-0157](../../results/singleton_extremal_loewy_bounds.md) now gives d >= 8 and mu >= 14. Positive-defect models remain unresolved.
 
 ### 6. New extension beyond equality: the first relation pays a defect
 

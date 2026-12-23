@@ -128,3 +128,7 @@ mathematical rank.
 - [STCI-R-0154 — Pure fixed sextic singleton schemes cannot be complete-intersection limits](pure_fixed_sextic_exclusion.md).
 - [STCI-R-0155 — Marked dualizing-section rank criterion for a prescribed CI cycle](marked_apolar_realization.md).
 - [STCI-R-0156 — Signed common-quadric cut and two-slice component budgets](common_quadric_two_slice_bounds.md).
+- [STCI-R-0157 — Extreme longitudinal weights strengthen the singleton Loewy bound](singleton_extremal_loewy_bounds.md).
+- [STCI-R-0158 — Paired endpoint log-adjoint compatibility and linked Rao defect](paired_log_adjoint_compatibility.md).
+- [STCI-R-0159 — Comparison determinants and vertical exceptional multiplicity](vertical_layer_multiplicity_bound.md).
+- [STCI-R-0160 — The middle determinant section generates the singleton two-cut discrepancy](singleton_determinant_cut_defect.md).

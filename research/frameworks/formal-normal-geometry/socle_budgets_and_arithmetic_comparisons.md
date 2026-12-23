@@ -12,6 +12,8 @@ where n is generic length, d the Loewy index, M the weighted layer-rank sum, L t
 
 The [constant-first-relation obstruction R-0033](../../results/constant_first_relation_lifting.md) requires an actual embedded thickening, a constant first form f, and next initial relation space exactly fV. For a factor direction m of multiplicity nonzero in the field, the quadratic obstruction h_m must vanish. For the fixed characteristic-zero quartic, the inherited nonvanishing of the direction classes excludes the corresponding zero-defect constant-graded-CI equality models. It does not exclude a moving f, an extra next-order relation, or a positive-defect model.
 
+The [extremal inverse-system bound R-0157](../../results/singleton_extremal_loewy_bounds.md) uses the two polynomial endpoint constraints and actual rank to strengthen the fixed-quartic lower Loewy bound beyond R-0032/R-0033. In type \((6,8)\) the last nonzero power is at least eight; the formerly considered indices six and seven are excluded. Higher-index positive-defect models still need realization.
+
 
 ## Interfaces required for a complete comparison
 

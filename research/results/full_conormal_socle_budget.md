@@ -38,3 +38,5 @@ Let C have degree e and genus g, and let Y=V(F_a,G_b) be an actual complete inte
 The actual socle is omega_C tensor O_C(4-a-b). In particular lambda*d>=L. Equality gives globally Gorenstein graded self-duality; identifying a constant algebra requires the additional balanced rational hypothesis.
 
 The [full socle identity and proof](../arguments/normal-geometry/socle_and_loewy_bounds.md#general-socle-identity-and-proof) uses purity, duality, Riemann–Roch and the generic Frobenius inequality. The [equality and torsion consequences](../arguments/normal-geometry/socle_and_loewy_bounds.md#full-conormal-socle-budget-independent-audit-and-general-consequences) include global self-duality and filtered annihilator identities. No general STCI exclusion follows.
+
+For the fixed characteristic-zero rational quartic, the [extremal inverse-system bound R-0157](singleton_extremal_loewy_bounds.md) strengthens the lower Loewy bound to \(3d\ge2(a+b)-6\). It leaves this general identity and its intermediate-layer corrections unchanged.

@@ -192,6 +192,15 @@ cycle-level vanishing criterion.
 
 #### Marked linkage and repeated sources
 
+The [paired determinant and Rao comparison R-0158](results/paired_log_adjoint_compatibility.md)
+uses one common homogeneous quotient to distinguish ambient-lift and
+log-adjoint-lift conditions at all finite endpoint orders. Its extra
+shared mark measurements are reduced-support Rao weight pieces; the
+residual supplies their complementary-degree dual. The [singleton
+two-cut discrepancy R-0160](results/singleton_determinant_cut_defect.md)
+recovers the middle determinant via the apolar pairing despite the
+vanishing balanced singleton log space.
+
 For generically repeated sources, the
 [square-zero marked pairing](arguments/torus/marked_pairing_rao_socle.md)
 joins residual cohomology to signed reduced-support Rao socles and their
@@ -249,6 +258,14 @@ Artinian Jacobian-socle mechanism and supplies a compact exact source
 incidence, without forcing nonvanishing.
 
 #### Source jets and sole-support recognition
+
+The [actual singleton inverse-system bound R-0157](results/singleton_extremal_loewy_bounds.md)
+specializes the fixed-mark apolar criterion to the two exponent-lattice
+triangles. The extreme ranks strengthen the conormal Loewy bound
+(\((6,6)\) needs index at least six; \((6,8)\) at least eight). The
+[vertical layer comparison R-0159](results/vertical_layer_multiplicity_bound.md)
+bounds exceptional-fiber multiplicities relative to common first
+symbol order. Neither is a classification of all higher-index sources.
 
 The [first-jet source condition](arguments/torus/first_jet_source_compatibility.md)
 works in the equations-to-residue direction: at a monomial binary center,
