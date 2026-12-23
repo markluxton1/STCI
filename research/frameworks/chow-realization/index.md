@@ -217,6 +217,17 @@ scaling parameter, the invariant quartic source is a double cover of the
 centered spectral coefficient space, with branches exchanged by coordinate
 reversal. Its ramification is different from spectral-root collision.
 
+The [apolar realization criterion on fixed marks](../../arguments/torus/marked_apolar_realization.md)
+starts earlier than this central-length test. It provides a bounded
+projective space of twisted dualizing sections on a fixed union of fat
+curves, with generic cyclic-rank caps and central catalecticant rank.
+Equality forces the actual global free quotient. For simple and double
+marks the local caps are automatic; for higher multiplicities the
+nonlinear rank conditions remain essential. The opposite-pair control
+recovers the known \(3+2\) and excludes \(4+1\) despite the same central
+pencil. Its residue vector gives the logarithmic hyperplane, not an
+identification of the log configuration space with embedded ideals.
+
 For a reduced cycle, the CI would be reduced by purity, so its invariant
 ideal gives actual weight eigenforms. [Weighted evaluation and the
 coprime-pair gate](../../arguments/equations/chow_polytope_rigidity.md#realization-of-a-reduced-chow-matched-cycle)

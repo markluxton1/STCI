@@ -179,3 +179,5 @@ exclusion. Separate geometric review checked the Cartier-class
 generality and the distinction between an injective and a full source.
 The reduced-center statement received independent correctness review
 under its separate cofactor-containment hypothesis.
+
+For partial progress at positive second gcd degree, see the [signed higher cut and two-slice bounds](common_quadric_higher_cancellation.md) and [full-pole and fixed-jet interpolation](common_quadric_pole_interpolation.md). These impose scoped cycle and lift restrictions without determining the full higher resultant graph.

@@ -596,7 +596,7 @@ identifies the coefficient base ideal as the square of the center ideal,
 and the whole local graph as the ordinary blowup. These center points are
 outside the closure of fixed-degree sole-support pairs, even for arcs with
 higher contact with the center. If \(h_2>0\), the coefficient ideal
-is not that square; its graph and deeper cancellation remain unresolved.
+is not that square; the full higher-order graph remains unresolved.
 Zero restrictions, common ambient cofactors and other global resultant
 strata also remain outside this graph classification.
 The balanced effective quadric subcycle rules out constant sole support
@@ -604,6 +604,8 @@ throughout the broader special-ideal scope, including restriction rank
 drops. For the fixed monomial quartic it also rules out exact
 Chow-polytope membership. This does not decide the closure of varying
 translate arrangements.
+
+The [signed higher cut and two-slice bounds](../../arguments/equations/common_quadric_higher_cancellation.md) now constrain disappearance of individual cofactor components, while the [full-pole and fixed-jet tests](../../arguments/equations/common_quadric_pole_interpolation.md) constrain simultaneous lifts on specified strata. Homogeneous controls show that disappearance itself is possible; these are not a complete graph description.
 
 [H17](../../arguments/torus/boundary_reconstruction_and_defects.md) gives a linear obstruction and torsor for lifting labeled boundary equations through C, a separate torus-support defect, and bounded-degree embedded CI reconstruction. Compatibility of lifts is not sole-support realization; the finite-order counterexample does not apply to all marked filtrations or fixed-degree full formal data.
 

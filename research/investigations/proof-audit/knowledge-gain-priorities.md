@@ -238,7 +238,12 @@ fixed-degree sole-support degeneration, using a balanced effective
 quadric subcycle under its cofactor and first-cancellation hypotheses.
 The squared-center model covers ruling gcd class \((h_1,0)\), including
 higher-contact arcs. The \(h_2>0\) infinitesimal structure, zero cofactor
-restrictions and common ambient factors remain separate cases.
+restrictions and common ambient factors remain separate cases. The
+[signed cut](../../arguments/equations/common_quadric_higher_cancellation.md)
+constrains positive-gcd cancellation at all orders with coprime ambient
+cofactors and nonzero restrictions; in particular it excludes a singleton
+cycle if \(ab/4<a+b-2\). This covers the sextic common-quadric stratum,
+not all full sextic limits.
 [Common-quadric boundary](../../arguments/equations/common_quadric_chow_boundary.md)
 
 Opposite completed ends measure raw parameter torsion. Actual sources
