@@ -198,3 +198,5 @@ The normalization sequence, arithmetic-genus formula and flatness/Hilbert-polyno
 ## Marked-pair interpretation (provisional)
 
 The [endpoint incidence boundary](marked_chow_endpoint_incidence.md) develops the two weighted filtrations as projective maps of the Chow surface and records the complete three- and four-marking rank lists. In the three-marking test, the vertical pencil becomes a cuspidal cubic under the opposite plane map. In the four-marking test, the nonzero-intercept line criterion gives a missing spectral coefficient and the full squarefree balanced spectral hyperplane, whereas the common-quadric line through a toric vertex has identical ranks but no proper quartic realization. These are geometric interpretations of the existing reduced criterion; they do not extend it to repeated cycles.
+
+The [determinant realization](endpoint_determinant_triples.md) uses exactly these filtered evaluation spaces on the full actual CI. The [paired gluing account](endpoint_log_adjoint_gluing.md) separates a simultaneous ambient monomial budget from the intersection of the two evaluated spaces; their difference is a weight piece of the reduced union Rao module.

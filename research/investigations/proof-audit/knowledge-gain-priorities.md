@@ -53,6 +53,15 @@ use the marked sum to test which such restrictions survive cusp addition.
 [Feasibility and an explicit residual control](../../arguments/torus/marked_first_moment_feasibility.md) · [Sextic one-mark theorem](../../results/sextic_single_spectral_quadric.md)
 
 For a sextic singleton the [exceptional support must have vertical fibers](../../results/integral_exceptional_cut.md#proof) alongside its section. Their total cycle multiplicity is constrained, but their attachment and compatibility with one pencil remain open.
+The [vertical comparison R-0159](../../results/vertical_layer_multiplicity_bound.md)
+now bounds each vertical multiplicity relative to common symbol vanishing
+and constrains the next normal coefficients. The [singleton extremal
+rank bound R-0157](../../results/singleton_extremal_loewy_bounds.md)
+gives Loewy index at least six for \((6,6)\) and eight for \((6,8)\).
+The [paired-cut R-0160](../../results/singleton_determinant_cut_defect.md)
+identifies the singleton's unique determinant discrepancy via the same
+apolar pairing. This does not settle the remaining histories or change the
+current strategic selection.
 
 For the sextic singleton, the
 [first four powers of the fixed quadric](../../arguments/carriers/sextic_pair_reduction.md#the-normal-profile-from-cuts-by-powers-of-the-occupied-quadric)

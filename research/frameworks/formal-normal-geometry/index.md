@@ -286,6 +286,8 @@ points. See the [cycle and visibility analysis](../residual-construction/two_sur
 
 The normal cone, strict-transform intersection, and scheme-theoretic total transform should be compared through their defining graded/Rees constructions. Keep track of whether a claimed direction or component is intrinsic to the ideal or depends on the chosen pair of surfaces.
 
+The [vertical comparison R-0159](../../results/vertical_layer_multiplicity_bound.md) uses the next coefficient determinant and the remaining generic horizontal layers to constrain the vertical cycle multiplicities relative to their first coefficient orders. This applies to common-order division and, with the specified changes, to chosen individual strict transforms; it is not a residual-support criterion.
+
 An [integral scheme cut](../../results/integral_exceptional_cut.md) forces equal orders and supplies the tower even at singular points. For smooth cuts, [auxiliary degree and vertical corrections](../../arguments/equations/exceptional_tower_degree.md) separate uniqueness from automatic containment.
 
 ## Valuations and tropical perspective

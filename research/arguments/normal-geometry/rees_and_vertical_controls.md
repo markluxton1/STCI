@@ -658,3 +658,5 @@ The full-lci Rees presentation, finite-normalization dimension argument, Segre f
 
 - [The comparison defect, embedding, and extended Rees geometry](rees_equation_persistence.md)
 - [Saturation, Rees data, and carrier cases](saturation_rees_and_carrier_cases.md)
+
+The [vertical layer multiplicity bound R-0159](../../results/vertical_layer_multiplicity_bound.md) bounds the vertical coefficient by a multiple of the common symbol vanish order \(\alpha\), with a factor given by generic horizontal-layer capacity. Proposition 3 here has \(\alpha=N\), so its unbounded vertical coefficient at fixed generic algebra does not contradict that bound.

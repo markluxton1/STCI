@@ -429,3 +429,4 @@ Its maximal minors generate `J` and `gens(J)*H=0`. Restricting `H` to `k[t]=k[t,
 
 [Full mathematical section](extracted_residual_cycles_and_split_configurations.md).
 
+The [vertical comparison calculation](../normal-geometry/vertical_comparison_layers.md) gives a pointwise coefficient budget for the same top multiplication defect in the generically rank-one/common-order case. It identifies strict excess over the first symbol order by the vanishing of the cancelled quadratic and bounds it by generic horizontal layers.

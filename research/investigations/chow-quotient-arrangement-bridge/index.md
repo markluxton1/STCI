@@ -85,6 +85,8 @@ provides the equation and cycle interfaces used below.
 
 ## Findings
 
+- The [paired higher endpoint comparison R-0158](../../results/paired_log_adjoint_compatibility.md) separates universal simultaneous monomials from evaluations shared by special marks. Their extra shared space is a Rao defect of the reduced union, linked to the residual in complementary degree. On a singleton the degree-d log space is zero, but [R-0160](../../results/singleton_determinant_cut_defect.md) detects its middle determinant in degree d+1 by the actual apolar pairing. These do not characterize the nonlinear rank locus.
+
 - The [two ends of the orbit parameter](../../arguments/torus/orbit_endpoint_interpolation.md)
   test an arbitrary proposed subcycle by finite local interpolation.
   [Extreme-factor bounds](../../arguments/torus/orbit_resultant_bounds.md#forcing-a-contribution-outside-a-proposed-list)

@@ -228,6 +228,8 @@ recovers the known \(3+2\) and excludes \(4+1\) despite the same central
 pencil. Its residue vector gives the logarithmic hyperplane, not an
 identification of the log configuration space with embedded ideals.
 
+For one mark, the [exact inverse-system triangles](../../arguments/torus/singleton_weight_availability.md) describe the available longitudinal functionals; the [extreme-weight rank bounds R-0157](../../results/singleton_extremal_loewy_bounds.md) constrain actual realization and strengthen the Loewy budget. The [explicit two-cut discrepancy R-0160](../../results/singleton_determinant_cut_defect.md) identifies the middle determinant section with the degree-one Rao defect through the same perfect pairing. It is automatic at a rank-successful tuple, not an extra singleton obstruction.
+
 For a reduced cycle, the CI would be reduced by purity, so its invariant
 ideal gives actual weight eigenforms. [Weighted evaluation and the
 coprime-pair gate](../../arguments/equations/chow_polytope_rigidity.md#realization-of-a-reduced-chow-matched-cycle)
@@ -645,8 +647,11 @@ dictionary](../../results/arrangement_strata_and_orders.md)
 give flat re-formed reduced unions on constant-polynomial strata and
 section spaces for prescribed individual vanishing orders. The
 [two endpoint evaluation filtrations](../../arguments/torus/arrangement_endpoint_delta.md#the-exact-two-endpoint-rank-formula)
-compute the gluing lengths by finite rank tests on distinct markings. In the
-[reduced quartic case](../../arguments/torus/arrangement_strata_and_orders.md#2-intrinsic-endpoint-planarity-and-the-four-component-threshold),
+compute the gluing lengths by finite rank tests on distinct markings.
+
+The [actual determinant triple](../../arguments/torus/endpoint_determinant_triples.md) realizes these filtrations by full-scheme divisibility; the [paired endpoint compatibility R-0158](../../results/paired_log_adjoint_compatibility.md) distinguishes a homogeneous common lift from a log-adjoint common lift using a residual Rao module. When multiplicities are at most two, the extra common measurements vanish in the stated high orders. These tests retain the actual equations and do not recover a thickening from its labels alone.
+
+In the [reduced quartic case](../../arguments/torus/arrangement_strata_and_orders.md#2-intrinsic-endpoint-planarity-and-the-four-component-threshold),
 nonvertical collinearity in both endpoint planes gives gluing lengths
 \((18,18)\). For four distinct interior marks, collinearity in both planes
 and absence of a common quadric characterize the reduced \((4,4)\) CI.

@@ -919,37 +919,33 @@ would require further extension/embedding arguments.
 
 ## 8. Explicit remaining equality data and limitations
 
-The smallest thick degree pair surviving the old scalar inequalities is
-`(a,b,p,q)=(6,8,2,2)`. Here `n=12` and the new theorem requires `d>=6`.
-If `d=6`, equality forces a constant graded complete intersection of
-degrees `(r,s)=(2,6)` and no normal-layer torsion or degree defects.
-The alternative factorization `(3,4)` has socle degree five and is
-incompatible with `d=6`.
+The smallest entirely-thick pair in the old scalar screen was
+\((a,b,p,q)=(6,8,2,2)\), \(n=12\). The conormal bound required
+\(d\ge6\); its equality case \(d=6\) would have a constant graded CI
+of degrees \((2,6)\), not \((3,4)\) (socle degree five).
+This conditional rigidity statement remains valid. The subsequent
+[constant-first-relation obstruction R-0033](../../results/constant_first_relation_lifting.md)
+excluded equality for the fixed quartic in characteristic zero.
+The [two-endpoint inverse-system bound R-0157](../../results/singleton_extremal_loewy_bounds.md)
+now also excludes \(d=7\): it gives \(3d\ge2(a+b)-6\), hence
+\(d\ge8\) in type \((6,8)\) and positive defect budget at least
+\(7d+14-4(a+b)\ge14\). Here \(d\) is the Loewy index, called \(r\)
+in R-0157. This is an actual-source necessary condition, without
+assuming a flat limit remains a CI.
 
-This is an exact dichotomy for the full `(6,8)` thickening:
-
-1. a very rigid constant graded `(2,6)` algebra at Loewy index six; or
-2. a higher Loewy index with the defect budget in (C0).
-
-Neither branch is excluded here. At equality the original two quadratic
-symbols can be scalar multiples of the same constant quadratic
-direction; their scalar coefficients can have complementary zero
-divisors. Their cancellation produces the degree-six initial generator.
-One must not assume that a global regular change of the original
-homogeneous generators realizes that cancellation.
-
-The result supplies no uniform bound on `d` or on `a,b`. It introduces
-no tangent-only multiplicity cap, no generic-to-special root comparison,
-and no assumption that the graded algebra is Gorenstein away from the
-equality boundary.
+The socle identity still supplies the full intermediate-layer defect
+budget and generalized equality criterion for other supports. It does
+not bound \(d\) or \(a,b\) uniformly.
 
 ## 9. Continuation targets
 
-The equality boundary requires control of the **actual filtered deformation** or a bound on the global defect \(\Delta\) from homogeneous generation. For \((6,8)\), the graded \((2,6)\) model suggests
-\[
-0\to\mathcal O(-42)\to\mathcal O(-24)\oplus\mathcal O(-32)\to\mathcal O(-14)\to0,
-\]
-but this is a **proposed bridge**, not an established exact sequence for the actual global equation filtration. Larger-degree candidates retain the full nonnegative defect budget and special-point repair costs; no uniform finite classification of generic Hilbert functions is proved.
+For the fixed quartic, do not spend further work on the formerly
+considered constant \((2,6)\) equality model or the \(d=7\) branch in
+type \((6,8)\). The actual higher-Loewy-index quotient must meet the
+full defect budget, homogeneous rank realization, and the normal-layer
+and special-point compatibility tests. The [inverse-system weights](../torus/singleton_extremal_rank_bounds.md)
+supply complementary rank and mixed-derivative constraints; no general
+nonemptiness or uniform finite classification follows.
 
 ## 10. Provenance and standard inputs
 

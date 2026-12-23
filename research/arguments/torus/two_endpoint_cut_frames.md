@@ -167,3 +167,5 @@ Independent review reconstructed the generator matching, the
 higher-cut residue comparison and the local symmetry implication.
 The high-degree pair was checked for the whole weighted cycle,
 actual generic residual indices and absence of a sign eigenline.
+
+The [all-thickness gluing criterion](endpoint_log_adjoint_gluing.md#6-if-the-full-embedded-endpoint-schemes-are-given) uses equality of the homogeneous ideals modulo the common Artin quotient, separates compatible equation frames from sole-support realization, and gives the support-dependent uniqueness threshold.
