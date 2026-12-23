@@ -162,6 +162,9 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0151](results/penultimate_coordinate_sections.md) | The four coordinates and the last layer cut by two surfaces | linkage duality and the four coordinate sections: accepted; the complete degree-b source and its generic rank: accepted; the quotient line of the penultimate equation module: accepted; the least degrees that recover the predecessor as a primary component: accepted | [scope](results/penultimate_coordinate_sections.md#scope) |
 | [STCI-R-0152](results/marked_tower_interpolation.md) | Prescribed early traces and the next ruling interpolation condition | two splitting types and actual finite lifts: accepted; the correction space over a fixed earlier lift: accepted | [scope](results/marked_tower_interpolation.md#scope) |
 | [STCI-R-0153](results/integral_exceptional_cut.md) | An integral full exceptional cut forces equal orders | residual symbols and the last layer: accepted | [scope](results/integral_exceptional_cut.md#scope) |
+| [STCI-R-0154](results/pure_fixed_sextic_exclusion.md) | Pure fixed sextic singleton schemes cannot be complete-intersection limits | two endpoint flags and section cohomology: accepted | [scope](results/pure_fixed_sextic_exclusion.md#scope) |
+| [STCI-R-0155](results/marked_apolar_realization.md) | Marked dualizing-section rank criterion for a prescribed complete-intersection cycle | binary apolarity and transverse rank equality: accepted | [scope](results/marked_apolar_realization.md#scope) |
+| [STCI-R-0156](results/common_quadric_two_slice_bounds.md) | Signed common-quadric cut and two-slice component budgets | signed cycle and vertical-primary slice comparison: accepted | [scope](results/common_quadric_two_slice_bounds.md#scope) |
 
 ## Arguments
 
@@ -196,7 +199,7 @@ Untyped source passages do not synthesize proof-route reviews.
 
 | ID | Title | Review / activity | Scope / format |
 | --- | --- | --- | --- |
-| [STCI-I-0001](investigations/supported-generator-incidence/index.md) | Two-equation incidence on bounded supported attracting families | planned | [scope](investigations/supported-generator-incidence/index.md#scope) |
+| [STCI-I-0001](investigations/supported-generator-incidence/index.md) | Two-equation incidence on bounded supported attracting families | active | [scope](investigations/supported-generator-incidence/index.md#scope) |
 | [STCI-I-0002](investigations/quotient-hilbert-comparison/index.md) | Specialization between moving transverse quotients and full Hilbert limits | inactive | [scope](investigations/quotient-hilbert-comparison/index.md#scope) |
 | [STCI-I-0005](investigations/stci-equation-search/index.md) | Bounded equation search through the elliptic double inverse | complete | [scope](investigations/stci-equation-search/index.md#scope) |
 | [STCI-I-0006](investigations/chow-quotient-arrangement-bridge/index.md) | Chow arrangements, embedded limits, and equation incidence | active | [scope](investigations/chow-quotient-arrangement-bridge/index.md#scope) |
@@ -414,6 +417,9 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0152: two splitting types and actual finite lifts; joint premises []; proof `research/arguments/spectral/marked_tower_traces.md#prescribing-transverse-traces-in-the-exceptional-tower`; review accepted, reconstructed at `#proof-scope`.
 - STCI-R-0152: the correction space over a fixed earlier lift; joint premises []; proof `#fixed-lift-proof`; review accepted, reconstructed at `#proof-scope`.
 - STCI-R-0153: residual symbols and the last layer; joint premises [STCI-R-0077]; proof `#proof`; review accepted, reconstructed at `#proof-scope`.
+- STCI-R-0154: two endpoint flags and section cohomology; joint premises [STCI-R-0037, STCI-R-0070, STCI-R-0115]; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0155: binary apolarity and transverse rank equality; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0156: signed cycle and vertical-primary slice comparison; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -426,7 +432,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - [STCI-F-0005, STCI-F-0006] — motivates → [STCI-I-0005]; [explanation owned by STCI-I-0005](investigations/stci-equation-search/index.md#purpose).
 - [STCI-F-0010] — motivates → [STCI-I-0007]; [explanation owned by STCI-I-0007](investigations/trace-residue-projection-geometry/index.md#purpose).
 - [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] — uses → [STCI-F-0001]; [explanation owned by STCI-F-0001](frameworks/torus-supported-boundaries/index.md#available-results).
-- [STCI-R-0037, STCI-R-0039, STCI-R-0046] — uses → [STCI-I-0001]; [explanation owned by STCI-I-0001](investigations/supported-generator-incidence/index.md#inputs).
+- [STCI-R-0037, STCI-R-0039, STCI-R-0046, STCI-R-0154] — uses → [STCI-I-0001]; [explanation owned by STCI-I-0001](investigations/supported-generator-incidence/index.md#inputs).
 - [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] — uses → [STCI-I-0002]; [explanation owned by STCI-I-0002](investigations/quotient-hilbert-comparison/index.md#inputs).
 - [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] — uses → [STCI-F-0002]; [explanation owned by STCI-F-0002](frameworks/embedded-torus-quotients/index.md#available-results).
 - [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] — uses → [STCI-F-0010]; [explanation owned by STCI-F-0010](frameworks/chow-realization/index.md#scope).
@@ -462,7 +468,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-F-0008: no declared backlinks.
 - STCI-F-0009: no declared backlinks.
 - STCI-F-0010: motivates: [STCI-F-0003, STCI-F-0005, STCI-F-0010] → [STCI-I-0008] (owner STCI-I-0008); motivates: [STCI-F-0010] → [STCI-I-0007] (owner STCI-I-0007); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010); uses: [STCI-R-0118, STCI-R-0147] → [STCI-F-0010] (owner STCI-F-0010).
-- STCI-I-0001: motivates: [STCI-F-0001] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046] → [STCI-I-0001] (owner STCI-I-0001).
+- STCI-I-0001: motivates: [STCI-F-0001] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046, STCI-R-0154] → [STCI-I-0001] (owner STCI-I-0001).
 - STCI-I-0002: motivates: [STCI-F-0001, STCI-F-0002] → [STCI-I-0002] (owner STCI-I-0002); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
 - STCI-I-0005: motivates: [STCI-F-0005, STCI-F-0006] → [STCI-I-0005] (owner STCI-I-0005); uses: [STCI-R-0076] → [STCI-I-0005] (owner STCI-I-0005).
 - STCI-I-0006: motivates: [STCI-F-0001, STCI-F-0002, STCI-F-0006] → [STCI-I-0006] (owner STCI-I-0006).
@@ -504,16 +510,16 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0034: premise of STCI-R-0035 (index bound and primitive symbolic triple contradiction); premise of STCI-R-0129 (adjunction residue and actual power–socle identity); premise of STCI-R-0149 (local Cartier index and saturated layers on the sextic pair); recorded reference from STCI-R-0035 (dependencies group [STCI-R-0034, STCI-R-0001]).
 - STCI-R-0035: no declared backlinks.
 - STCI-R-0036: no declared backlinks.
-- STCI-R-0037: premise of STCI-R-0116 (homogeneous bracket, saturation and constant-orbit localization); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
+- STCI-R-0037: premise of STCI-R-0116 (homogeneous bracket, saturation and constant-orbit localization); premise of STCI-R-0154 (two endpoint flags and section cohomology); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046, STCI-R-0154] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
 - STCI-R-0038: premise of STCI-R-0040 (invariant-generator-lifting-and-trace); premise of STCI-R-0117 (eigenform boundary and binomial realization); premise of STCI-R-0120 (eigenweights and smooth quotient contact).
-- STCI-R-0039: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
+- STCI-R-0039: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046, STCI-R-0154] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
 - STCI-R-0040: premise of STCI-R-0148 (the intrinsic hyperplane series and the absence of a grading action); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001).
 - STCI-R-0041: premise of STCI-R-0045 (prime cancellation and generic lengths).
 - STCI-R-0042: premise of STCI-R-0040 (invariant-generator-lifting-and-trace); premise of STCI-R-0072 (multiplier rank and the splitting of the moving quotient).
 - STCI-R-0043: limits: [STCI-R-0043, STCI-R-0046] → [STCI-F-0001] (owner STCI-F-0001).
 - STCI-R-0044: premise of STCI-R-0045 (prime cancellation and generic lengths); premise of STCI-R-0047 (torus quotient and local boundary multiplicities); premise of STCI-R-0048 (quadric divisors and flat complete-intersection family); premise of STCI-R-0049 (graph divisor specialization on the smooth quadric).
 - STCI-R-0045: premise of STCI-R-0046 (Hilbert-Burch family and colon cycle).
-- STCI-R-0046: limits: [STCI-R-0043, STCI-R-0046] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046] → [STCI-I-0001] (owner STCI-I-0001).
+- STCI-R-0046: limits: [STCI-R-0043, STCI-R-0046] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046, STCI-R-0154] → [STCI-I-0001] (owner STCI-I-0001).
 - STCI-R-0047: premise of STCI-R-0043 (fixed-point incidence and degree exhaustion).
 - STCI-R-0048: no declared backlinks.
 - STCI-R-0049: no declared backlinks.
@@ -537,7 +543,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0067: no declared backlinks.
 - STCI-R-0068: no declared backlinks.
 - STCI-R-0069: no declared backlinks.
-- STCI-R-0070: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
+- STCI-R-0070: premise of STCI-R-0154 (two endpoint flags and section cohomology); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
 - STCI-R-0071: no declared backlinks.
 - STCI-R-0072: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002); uses: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] → [STCI-F-0002] (owner STCI-F-0002).
 - STCI-R-0073: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
@@ -582,7 +588,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0112: no declared backlinks.
 - STCI-R-0113: premise of STCI-R-0035 (index bound and primitive symbolic triple contradiction); superseded by STCI-R-0114.
 - STCI-R-0114: uses: [STCI-R-0075, STCI-R-0076, STCI-R-0114] → [STCI-F-0005] (owner STCI-F-0005).
-- STCI-R-0115: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] → [STCI-F-0002] (owner STCI-F-0002).
+- STCI-R-0115: premise of STCI-R-0154 (two endpoint flags and section cohomology); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] → [STCI-F-0002] (owner STCI-F-0002).
 - STCI-R-0116: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] → [STCI-F-0002] (owner STCI-F-0002).
 - STCI-R-0117: no declared backlinks.
 - STCI-R-0118: premise of STCI-R-0147 (transport over the reduced translated Chow orbit); uses: [STCI-R-0118, STCI-R-0147] → [STCI-F-0010] (owner STCI-F-0010).
@@ -621,3 +627,6 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0151: uses: [STCI-R-0148, STCI-R-0151] → [STCI-F-0003] (owner STCI-F-0003); uses: [STCI-R-0151] → [STCI-F-0006] (owner STCI-F-0006).
 - STCI-R-0152: no declared backlinks.
 - STCI-R-0153: no declared backlinks.
+- STCI-R-0154: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046, STCI-R-0154] → [STCI-I-0001] (owner STCI-I-0001).
+- STCI-R-0155: no declared backlinks.
+- STCI-R-0156: no declared backlinks.

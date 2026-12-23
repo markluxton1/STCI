@@ -144,6 +144,13 @@ In particular a fixed full Chow or spectral fiber allows only finitely
 many CI degree pairs, despite admitting pure curves with unbounded
 Hilbert polynomials. The actual scheme still has to pass (CI1).
 
+The [fixed-mark dualizing-section criterion](marked_apolar_realization.md)
+starts instead from the union of bounded thickenings at the marks, without
+a chosen embedded ideal. Full central binary rank and upper bounds on the
+generic cyclic pairing rank force equality of lengths, graded freeness
+and the two homogeneous generators simultaneously. This describes a
+finite rank locus on geometric points for each prescribed bidegree.
+
 ## Arbitrary multiplicity and the first-moment question
 
 Now assume characteristic zero and retain the **entire** translated-cycle

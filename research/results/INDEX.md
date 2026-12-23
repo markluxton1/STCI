@@ -122,3 +122,9 @@ mathematical rank.
 - [STCI-R-0145 — Normal Koszul pages and deformation torsion](normal_koszul_rees_torsion_filtration.md).
 - [STCI-R-0146 — A punctual equation defect at the minimum length nine](minimal_punctual_equation_defect.md).
 - [STCI-R-0149 — Tangent-line contact detects the defect at a common triple point](triple_point_tangent_pencil_defect.md).
+
+## Supported fixed limits and marked realization
+
+- [STCI-R-0154 — Pure fixed sextic singleton schemes cannot be complete-intersection limits](pure_fixed_sextic_exclusion.md).
+- [STCI-R-0155 — Marked dualizing-section rank criterion for a prescribed CI cycle](marked_apolar_realization.md).
+- [STCI-R-0156 — Signed common-quadric cut and two-slice component budgets](common_quadric_two_slice_bounds.md).

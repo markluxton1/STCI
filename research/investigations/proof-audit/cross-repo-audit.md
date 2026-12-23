@@ -183,7 +183,7 @@ When \(h_2=0\), the resultant base ideal is the square of the center
 ideal and its graph is the ordinary blowup. These centers are outside the
 closure of fixed-degree sole-support pairs, including higher-contact arcs.
 When \(h_2>0\), that square-ideal model fails; graph geometry and
-deeper cancellation remain unresolved there, as at zero restrictions,
+the complete higher-order ideal remain unresolved there, as at zero restrictions,
 common ambient cofactors and other global resultant strata.
 Its balanced effective quadric subcycle excludes constant sole support even
 at restriction rank drops under those cofactor/cancellation hypotheses.
@@ -193,6 +193,8 @@ the [actual-pair coregularity module](../../arguments/local-cohomology/actual_pa
 is \(H_I^1(S/(f,g))(\deg f)\) under the stated assumptions. The
 remaining comparison is from actual filtered equations to this module,
 not direct higher local cohomology of an already supported conductor.
+
+The [signed higher cut and two-slice bounds](../../arguments/equations/common_quadric_higher_cancellation.md) now constrain disappearance of individual cofactor components, while the [full-pole and fixed-jet tests](../../arguments/equations/common_quadric_pole_interpolation.md) constrain simultaneous lifts on specified strata. Homogeneous controls show that disappearance itself is possible; these are not a complete graph description.
 
 These statements retain their actual-source hypotheses. A shared numerical
 budget or related terminology does not supply a missing comparison map.

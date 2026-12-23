@@ -188,3 +188,5 @@ exclusions, Koszul image and exact ruling-dependent cancellation kernel
 on November 20, 2026. The first-order excess-intersection literature provides context;
 the [source comparison](../../literature/README.md#common-factor-degenerations-and-excess-intersection)
 keeps its hypotheses distinct from this direct algebraic proof.
+
+For partial progress at positive second gcd degree, see the [signed higher cut and two-slice bounds](common_quadric_higher_cancellation.md) and [full-pole and fixed-jet interpolation](common_quadric_pole_interpolation.md). These impose scoped cycle and lift restrictions without determining the full higher resultant graph.

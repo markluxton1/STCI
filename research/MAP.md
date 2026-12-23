@@ -140,6 +140,13 @@ over the reduced realized Chow orbit is \(\mathbf G_m^3\) in characteristic
 zero. Forgetting the ideal removes one parameter. Forgetting the common
 scale of the paired factors removes another and leaves the heavier spectral mark.
 
+The [fixed-mark apolar realization locus](arguments/torus/marked_apolar_realization.md)
+connects the central binary duality test to actual embedded ideals before
+choosing a lift: generic local rank caps and a full central catalecticant
+force degree exhaustion and two global generators. The residue vector
+then determines a log hyperplane. Its high-multiplicity nonlinear rank
+conditions are not visible from the Chow form alone.
+
 The [literature discovery synthesis](literature/chow_realization_connections.md) connects character-layer compactifications, multigraded reconstruction, actual CI parameter spaces and limiting sectional discriminants. The [equal-degree Chow morphism](arguments/torus/chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) is affine on the proper-pencil locus. A nonconstant complete fixed-Chow curve must leave that locus. For a nonconstant complete fixed-Chow curve in unequal degrees, the mates vanish on the base of the lower equations. When those equations span a pencil, this forces \(b=ka\) and every ideal is \((F,H^k)\) for an independent pencil member \(H\). A nonconstant complete all-double family in type \((a,2a-2)\), \(a\ge5\), forces \((F,T^2)\) at each integral lower member, with \((F,T)\) cutting out the reduced support. [Moving pencils and square extraction](arguments/torus/chow_source_parameter_geometry.md#what-a-complete-moving-pencil-forces-on-every-mate)
 
 #### Actual translated realization and source comparisons
@@ -379,8 +386,10 @@ and cancellation across three or more marks remain open in this degree.
 The [common-quadric boundary theorem](arguments/equations/common_quadric_chow_boundary.md)
 and [resultant blowup calculation](arguments/equations/common_quadric_resultant_blowup.md)
 exclude the stated clean strata and the \(h_2=0\) center, including higher
-contact arcs in that scope. Positive-\(h_2\) cancellation, zero restrictions
-and common ambient cofactors remain distinct open strata.
+contact arcs in that scope. For positive-\(h_2\), the [signed higher cut and two slices](arguments/equations/common_quadric_higher_cancellation.md)
+and [marked pole interpolation](arguments/equations/common_quadric_pole_interpolation.md)
+give component disappearance budgets and specific simultaneous-lift obstructions;
+the full graph, zero restrictions and common ambient cofactors remain open.
 
 The [quadratic-conductor account](results/moving_quadratic_conductors.md)
 compares global postulation with actual local lattices on one object.
@@ -391,7 +400,11 @@ retains both endpoint corrections, with no general sign inequality.
 
 The [full-limit comparison](investigations/quotient-hilbert-comparison/index.md)
 remains an available mathematical comparison. The [supported-generator incidence test](investigations/supported-generator-incidence/index.md)
-remains planned and unperformed without a declared supported family.
+now excludes the entire pure fixed sextic-polynomial locus and computes
+actual one-sided attracting families there; candidate full sextic limits
+must have finite embedded corrections. See the [paired endpoint weights](arguments/torus/supported_endpoint_weights.md)
+and [actual orbits](arguments/torus/supported_actual_attracting_points.md).
+The corresponding incidence on impure full limits remains open.
 The [contact-boundary map](arguments/torus_hilbert_boundary.md#involutivity-persists-through-the-full-torus-boundary)
 depends on actual embedded endpoint corrections, not just their lengths.
 Pure involutive constant-orbit controls can even have the CI Hilbert polynomial

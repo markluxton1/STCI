@@ -97,6 +97,9 @@ covers one doubled component with simple companions in all degrees and,
 in characteristic zero, one tripled component with simple companions.
 Neither mechanism establishes symmetry or ACMness of an arbitrary limit.
 
+The [pure fixed sextic classification R-0154](../../results/pure_fixed_sextic_exclusion.md) rules out every pure full limit of a hypothetical sextic CI by this first-cohomology comparison. Both full limits must have embedded structure. The [actual-point calculation](../../arguments/torus/supported_actual_attracting_points.md) also separates one-sided supported orbits from their tangent spaces. The impure incidence remains open.
+
+
 The [exceptional-pencil interpretation](../../arguments/torus/quartic_exceptional_carrier_geometry.md#two-sided-contact-and-the-nodal-even-eight-carrier)
 relates two-sided endpoint cubic contact to an explicit even eight
 on a ten-nodal quartic K3 resolution and nontrivial Weil

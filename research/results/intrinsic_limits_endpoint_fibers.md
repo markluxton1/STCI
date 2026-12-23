@@ -96,3 +96,5 @@ The finite-modification indices in this result are not themselves quadratic
 conductor lengths; the additional comparison is required.
 
 The [involutive-boundary theorem R-0116](involutive_weight_limits_and_endpoint_contact.md) separately identifies the finite endpoint conormal map that must vanish for contact. Its vanishing is not implied by the length formula.
+
+The [pure fixed sextic classification R-0154](pure_fixed_sextic_exclusion.md) rules out every pure full limit of a hypothetical sextic CI by this first-cohomology comparison. Both full limits must have embedded structure. The [actual-point calculation](../arguments/torus/supported_actual_attracting_points.md) also separates one-sided supported orbits from their tangent spaces. The impure incidence remains open.

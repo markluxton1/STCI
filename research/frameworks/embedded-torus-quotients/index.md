@@ -175,6 +175,9 @@ two-endpoint interpolation map on the actual embedded algebra. The
 [actual-family specialization account](../../arguments/normal-geometry/source_specialization_and_linkage.md)
 provides canonical cohomological sources for the pure section defect;
 their allowed images under a two-equation presentation remain the issue.
+
+The [pure fixed sextic classification R-0154](../../results/pure_fixed_sextic_exclusion.md) rules out every pure full limit of a hypothetical sextic CI by this first-cohomology comparison. Both full limits must have embedded structure. The [actual-point calculation](../../arguments/torus/supported_actual_attracting_points.md) also separates one-sided supported orbits from their tangent spaces. The impure incidence remains open.
+
 Independently, [symmetrizing the actual ACM source](../../results/sign_symmetrized_source_defect.md)
 identifies its invariant union's section defect with the torsion of
 \(S/(J+\tau J)\), including its equivariant sign twist. This is an
@@ -425,6 +428,9 @@ is known and its kernel has dimension \((h_1+2)h_2\). For \(h_2=0\),
 the resultant ideal is the squared center ideal and the graph is the
 ordinary blowup; these centers are outside the closure of fixed-degree
 sole-support pairs. For \(h_2>0\), the squared-ideal model fails and
-the graph and deeper cancellation remain open. The special-cycle
+the full higher-order graph remains open. The special-cycle
 exclusion from the exact Chow-polytope fibre does not exclude the closure
 of varying translate arrangements or determine moving transverse quotients.
+
+
+The [signed higher cut and two-slice bounds](../../arguments/equations/common_quadric_higher_cancellation.md) now constrain disappearance of individual cofactor components, while the [full-pole and fixed-jet tests](../../arguments/equations/common_quadric_pole_interpolation.md) constrain simultaneous lifts on specified strata. Homogeneous controls show that disappearance itself is possible; these are not a complete graph description.

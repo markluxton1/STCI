@@ -2,7 +2,7 @@
 id: STCI-I-0001
 type: investigation
 title: Two-equation incidence on bounded supported attracting families
-status: planned
+status: active
 scope: "#scope"
 question: "#question"
 findings: "#findings"
@@ -12,7 +12,7 @@ relations:
     to: [STCI-I-0001]
     at: "#purpose"
   - kind: uses
-    from: [STCI-R-0037, STCI-R-0039, STCI-R-0046]
+    from: [STCI-R-0037, STCI-R-0039, STCI-R-0046, STCI-R-0154]
     to: [STCI-I-0001]
     at: "#inputs"
 ---
@@ -27,8 +27,9 @@ Every actual sole-supported \((6,6)\) CI and both limits of its supported
 orbit lie in \(H_9\), by the
 [uniform power containment](../../arguments/torus_hilbert_boundary.md#equationhilbertchow-graph-and-its-top-fiber).
 For a bounded test specify the family inside that incidence, or state the
-different power bound being used. This record supplies no actual supported
-boundary ideal or attracting-family classification. Positive-characteristic
+different power bound being used. The pure fixed sextic-polynomial locus and
+one orientation of its attracting families have now been computed; embedded
+full limits and their simultaneous incidence remain unresolved. Positive-characteristic
 comparisons are separate cases with their characteristic stated.
 
 ## Question
@@ -57,6 +58,7 @@ incidence and the generic length nine forced by this polynomial.
 generation criterion. [R-0046](../../results/sextic_three_generator_full_limit.md)
 is a residual control outside \(H_N\), despite having the same polynomial.
 Its degree-ten generator warns against testing only the sextic piece.
+[R-0154](../../results/pure_fixed_sextic_exclusion.md) eliminates every pure full fixed limit.
 
 ## Method
 
@@ -202,7 +204,13 @@ also applies before a full limit is reconstructed: each embedded endpoint
 algebra determines one two-lattice interpolation map, and its pure image
 must have at least the CI's \(H^1(\mathcal O(d))\) in every twist. In
 particular the exact diagonal length-nine endpoint is excluded, even with
-the required embedded correction of length 63. Retain the finite endpoint
+the required embedded correction of length 63. The
+[pure fixed-point classification](../../arguments/torus/supported_endpoint_weights.md)
+excludes every pure full sextic limit, not only the diagonal: at the
+required polynomial all the pure fixed points have zero first cohomology
+in twist eight. Each full limit of a hypothetical CI must therefore have
+a nonzero finite correction. This does not exclude impure full limits
+with a different pure polynomial. Retain the finite endpoint
 correction \(T\) and its contact conormal map separately from \(D\).
 
 On the moving equation side, the
@@ -306,11 +314,22 @@ unrestricted quartic STCI.
 
 ## Findings
 
-This is an unperformed mathematical investigation. The pilot has reconstructed
-the criteria and controls, not produced a supported invariant boundary of this
-polynomial, an attracting-family classification, or an exhaustive incidence
-calculation. The residual three-generator example is not such a boundary.
-There is no inferred nonemptiness or universal sextic exclusion.
+The [paired endpoint weight calculation](../../arguments/torus/supported_endpoint_weights.md)
+classifies pure fixed singleton schemes of polynomial \(36d-144\)
+and its [actual-point companion](../../arguments/torus/supported_actual_attracting_points.md)
+compares bounded tangent characters with actual one-sided attracting points. Such pure fixed boundary ideals do exist, but none can be a flat
+limit of an actual sextic CI, by first cohomology in twist eight.
+The actual one-sided classification also forces the square of a cubic
+in the moving ideal, making its two-sextic incidence empty. In the
+exceptional noncurvilinear point, an infinitesimal first-jet test has
+positive rank although that coefficient is zero on every actual orbit
+on the classified side. Opposite orientation exchanges the sides.
+These are genuine family exclusions, not an exhaustive incidence
+calculation. The remaining candidate full limits necessarily have
+embedded endpoint structure. Each pure hull has \(D_++D_->153\)
+and embedded length \(D_++D_--153\); finite corrections to the excluded
+hulls cannot repair the first-cohomology defect. No supported CI or
+universal sextic exclusion is inferred.
 
 ## Completion and next decisions
 

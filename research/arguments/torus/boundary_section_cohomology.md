@@ -159,3 +159,5 @@ cohomology profile for diagonal endpoint algebras, in every characteristic.
 Passing that profile still supplies no compatible endpoint correction,
 contact map, or actual homogeneous CI source. Testing more twists of the
 same diagonal model cannot improve this obstruction.
+
+The [pure fixed sextic classification R-0154](../../results/pure_fixed_sextic_exclusion.md) rules out every pure full limit of a hypothetical sextic CI by this first-cohomology comparison. Both full limits must have embedded structure. The [actual-point calculation](supported_actual_attracting_points.md) also separates one-sided supported orbits from their tangent spaces. The impure incidence remains open.

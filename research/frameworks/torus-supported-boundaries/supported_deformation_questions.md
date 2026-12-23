@@ -83,11 +83,13 @@ gcd class \((h_1,h_2)\), the exact normal image and kernel dimension
 the squared center ideal and the graph is the ordinary blowup; this also
 excludes these center points from the closure of fixed-degree sole-support
 pairs, regardless of higher contact. When \(h_2>0\), the square-ideal
-model fails, and its graph and deeper cancellation remain unresolved.
+model fails; the full higher-order graph remains unresolved.
 Zero restrictions, common ambient cofactors and other global strata remain
 outside that graph theorem. For the fixed monomial quartic the special
 cycle is outside the exact Chow-polytope fibre; its appearance in the
 closure of varying translated arrangements remains a separate question.
+
+The [signed higher cut and two-slice bounds](../../arguments/equations/common_quadric_higher_cancellation.md) now constrain disappearance of individual cofactor components, while the [full-pole and fixed-jet tests](../../arguments/equations/common_quadric_pole_interpolation.md) constrain simultaneous lifts on specified strata. Homogeneous controls show that disappearance itself is possible; these are not a complete graph description.
 
 ## Actual arrangements on a fixed toric surface
 
