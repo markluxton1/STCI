@@ -423,6 +423,20 @@ equation residue and actual Hilbert extension remain compatible.
 
 ### Spectral-collision coverage and remaining source incidence
 
+The [marked collision comparison](framed_collision_restrictions.md#7-same-spectrum-different-realizability)
+gives two reduced arrangements with the same spectrum and the same
+ordinary and exceptional \(S=0\) logarithmic differentials.
+Only the original has a homogeneous CI realization: the interchanged
+groups fail the common-mate test in every possible reduced bidegree.
+This is a full paired-cycle distinction, not an exclusion of the
+spectral polynomial. The [actual sextic--octic smoothing](actual_collision_smoothing.md)
+removes triple collision groups of the moving marks on a **reduced**
+CI; it is not a smoothing of a nonreduced embedded or Chow point.
+The [weighted Jacobian character incidence](marked_character_and_residual_tests.md)
+and R-0155 distinguish the prescribed cycle from actual embedded
+realization. None changes the UM1 counterexample or the singleton gap.
+
+
 The [orbit endpoint comparison](orbit_endpoint_interpolation.md) works
 directly with both equation expansions. The contracted end schemes
 recover generic lengths even for coincident spectral values. Their

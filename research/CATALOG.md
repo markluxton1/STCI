@@ -169,6 +169,8 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0158](results/paired_log_adjoint_compatibility.md) | Paired endpoint log-adjoint compatibility and linked Rao defect | shared homogeneous quotient and weighted section comparison: accepted | [scope](results/paired_log_adjoint_compatibility.md#scope) |
 | [STCI-R-0159](results/vertical_layer_multiplicity_bound.md) | Comparison determinants and vertical exceptional multiplicity | generic layer annihilators and exceptional-fiber socle: accepted | [scope](results/vertical_layer_multiplicity_bound.md#scope) |
 | [STCI-R-0160](results/singleton_determinant_cut_defect.md) | The middle determinant section generates the singleton two-cut discrepancy | relative perfect pairing and common-cut congruence: accepted | [scope](results/singleton_determinant_cut_defect.md#scope) |
+| [STCI-R-0161](results/marked_jacobian_character.md) | Exact marked Jacobian character criterion for a proper pair | finite CI duality and trace components: accepted | [scope](results/marked_jacobian_character.md#scope) |
+| [STCI-R-0162](results/common_collision_restrictions.md) | Common opposite-plane restriction criterion on detected collision factors | weighted extraction and joint restrictions: accepted | [scope](results/common_collision_restrictions.md#scope) |
 
 ## Arguments
 
@@ -428,6 +430,8 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0158: shared homogeneous quotient and weighted section comparison; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
 - STCI-R-0159: generic layer annihilators and exceptional-fiber socle; joint premises [STCI-R-0077]; proof `#proof`; review accepted, reconstructed at `#review`.
 - STCI-R-0160: relative perfect pairing and common-cut congruence; joint premises [STCI-R-0155]; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0161: finite CI duality and trace components; joint premises [STCI-R-0081]; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0162: weighted extraction and joint restrictions; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -562,7 +566,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0078: uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
 - STCI-R-0079: uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
 - STCI-R-0080: uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
-- STCI-R-0081: uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
+- STCI-R-0081: premise of STCI-R-0161 (finite CI duality and trace components); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
 - STCI-R-0082: uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
 - STCI-R-0083: premise of STCI-R-0088 (marked row functional and global cofactor extension); premise of STCI-R-0118 (residual genus and A7 Cartier parity); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
 - STCI-R-0084: premise of STCI-R-0072 (multiplier rank and the splitting of the moving quotient); premise of STCI-R-0083 (actual nilpotence and central-root degree constraints); premise of STCI-R-0083 (coupled conormal jet evaluation at the endpoints); premise of STCI-R-0083 (low-degree linkage symmetry and conormal filtration); premise of STCI-R-0083 (paired conormal separation of residual pieces); premise of STCI-R-0083 (paired endpoints for mixed residual multiplicities); premise of STCI-R-0083 (sign linkage and the cyclic pairing at the critical mate degree); premise of STCI-R-0086 (union sequence and the finite free section hull); premise of STCI-R-0087 (quartic weight spaces and irreducible extreme components); premise of STCI-R-0087 (residual conics and quartics on two-support carriers); premise of STCI-R-0087 (two-support common-cubic reduction and marked carrier forms); premise of STCI-R-0118 (residual genus and A7 Cartier parity); premise of STCI-R-0119 (extreme eigenforms and marked D7 line); premise of STCI-R-0157 (two endpoint triangles, extreme ranks and binary Gram complement); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
@@ -642,3 +646,5 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0158: no declared backlinks.
 - STCI-R-0159: no declared backlinks.
 - STCI-R-0160: no declared backlinks.
+- STCI-R-0161: no declared backlinks.
+- STCI-R-0162: no declared backlinks.

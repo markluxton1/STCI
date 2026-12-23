@@ -67,6 +67,14 @@ socle theorem; see Eisenbud--Ulrich,
 The new comparison here combines that accepted identity with the existing
 generic tangent calculation. It does not assume ideal invariance.
 
+For prescribed occurrences and generic multiplicities, the
+[degree-socle Jacobian decomposition](marked_character_and_residual_tests.md#exact-incidence-on-the-jacobian-span)
+refines this allowed-support test: each marked component has a weighted
+trace representative with two joint eigenvalues, whose central scalar
+reads its multiplicity. Existence of those representatives is an exact
+test for a *given proper pair*, not existence of a pair for a free
+weighted configuration.
+
 ## All orders are finite in a fixed bidegree
 
 The two tests in (FS1) have total degrees

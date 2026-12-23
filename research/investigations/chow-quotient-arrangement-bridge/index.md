@@ -299,3 +299,13 @@ are now recorded in the
 That construction is a proposed compactification of arrangements; it does
 not assert a universal flat family of embedded unions or an unrestricted
 complete-intersection locus.
+
+The [fixed-arrangement pencil marks](../../arguments/torus/marked_pencil_test_curves.md)
+and [stable test-point pullback](../../arguments/torus/stable_marked_test_curve_pullback.md)
+settle the auxiliary curve construction in their stated scope. To advance source
+realization, the [common-equation collision tests](../../arguments/torus/framed_collision_restrictions.md)
+and [weighted character incidence](../../arguments/torus/marked_character_and_residual_tests.md)
+must be compared with actual embedded transverse structures. The intrinsic
+boundary with joint variation, rather than auxiliary boundary chosen to
+ensure log ampleness, remains open; deletion of a marked translate is
+not in general a map on the actual CI locus.

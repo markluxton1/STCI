@@ -181,6 +181,19 @@ nonzero deficiency for a singleton.
 
 The provisional [cycle-first geometric account](arguments/torus/transverse_coefficient_realization_synthesis.md) compares the paired cycle with moving transverse neighborhoods, conormal maps and the same global equations in complementary product models. The [plane-family criterion](arguments/torus/plane_pencil_equation_bundles.md) distinguishes completion to a full fixed-type plane CI from triviality of the minimal generator bundles. The [marked configuration boundary](arguments/torus/marked_chow_configuration_boundary.md) and [opposite endpoint incidence](arguments/torus/marked_chow_endpoint_incidence.md) distinguish stable extension across collisions from actual embedded CI limits. The explicit nonzero source satisfies the necessary boundary and scalar identities.
 
+The [actual paired marking pencils](arguments/torus/marked_pencil_test_curves.md)
+construct stable test curves over fixed arrangements, and the
+[relative log canonical pullback](arguments/torus/stable_marked_test_curve_pullback.md)
+supplies auxiliary hübsch bases without imposing a compactification
+of the realization locus. The [Jacobian character test and residual comparison](arguments/torus/marked_character_and_residual_tests.md)
+read the geometric zero sections through actual trace adjoints.
+The [simultaneous collision restrictions](arguments/torus/framed_collision_restrictions.md)
+test a common mate on detected carrier factors rather than isolated
+marked groups. The [actual collision smoothing](arguments/torus/actual_collision_smoothing.md)
+shows that these special factor loci are not necessary for reduced CI
+realization; the surviving chord equation is framed, and simple cut
+lengths do not determine repeated scheme structure.
+
 The [conjugate-pair section hull](results/sign_symmetrized_source_defect.md),
 [actual-family specialization maps](arguments/normal-geometry/source_specialization_and_linkage.md)
 and [integral first-jet product](results/integral_first_jet_lifting.md)
