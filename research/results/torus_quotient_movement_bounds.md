@@ -115,3 +115,5 @@ November 23, 2026 geometry synthesis, using the sign-eigen-carrier exclusion
 and the same actual-CI multiplier bound (2). It needs no classification of
 the endpoint algebras and does not identify a special endpoint secant rank
 with its generic value.
+
+The [one-sided cover continuation](../arguments/torus/longitudinal_parameter_and_one_sided_covers.md#3-one-sided-compression-the-extra-ramification-cost) charges coincidence and ramification divisors against the same actual-CI socle. The [minimal extra-ramification descent](../arguments/torus/longitudinal_recurrence_and_sheet_descent.md) adds a two-row common-ideal test. These are conditional refinements, not converses to the generic movement bounds.

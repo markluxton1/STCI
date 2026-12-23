@@ -171,6 +171,8 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0160](results/singleton_determinant_cut_defect.md) | The middle determinant section generates the singleton two-cut discrepancy | relative perfect pairing and common-cut congruence: accepted | [scope](results/singleton_determinant_cut_defect.md#scope) |
 | [STCI-R-0161](results/marked_jacobian_character.md) | Exact marked Jacobian character criterion for a proper pair | finite CI duality and trace components: accepted | [scope](results/marked_jacobian_character.md#scope) |
 | [STCI-R-0162](results/common_collision_restrictions.md) | Common opposite-plane restriction criterion on detected collision factors | weighted extraction and joint restrictions: accepted | [scope](results/common_collision_restrictions.md#scope) |
+| [STCI-R-0163](results/minimal_extra_cover_sheet_descent.md) | Exact minimal-extra-ramification sheet descent and residual degree bound | free remainder basis and fixed-factor removal: accepted | [scope](results/minimal_extra_cover_sheet_descent.md#scope) |
+| [STCI-R-0164](results/singleton_low_degree_plane_recovery.md) | Low-degree recovery of a singleton transverse plane equation | factor lift and residual plane Bezout: accepted | [scope](results/singleton_low_degree_plane_recovery.md#scope) |
 
 ## Arguments
 
@@ -432,6 +434,8 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0160: relative perfect pairing and common-cut congruence; joint premises [STCI-R-0155]; proof `#proof`; review accepted, reconstructed at `#review`.
 - STCI-R-0161: finite CI duality and trace components; joint premises [STCI-R-0081]; proof `#proof`; review accepted, reconstructed at `#review`.
 - STCI-R-0162: weighted extraction and joint restrictions; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0163: free remainder basis and fixed-factor removal; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0164: factor lift and residual plane Bezout; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -648,3 +652,5 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0160: no declared backlinks.
 - STCI-R-0161: no declared backlinks.
 - STCI-R-0162: no declared backlinks.
+- STCI-R-0163: no declared backlinks.
+- STCI-R-0164: no declared backlinks.
