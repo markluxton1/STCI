@@ -297,7 +297,7 @@ be a smooth geometrically rational quartic with special fiber exactly
 The weighted negative-curve argument gives the sharp half-contact
 bound on actual lifting opens for the specified effective fixed
 quadric residuals, including repeated components, tangencies and
-shared attachments. A distinct positive boundary valuation controls
+shared attachments. For normal carriers with quadric section C+R, a>=5, [the fixed-section growth theorem](../../results/fixed_quadric_symbolic_growth.md) and [weighted Jacobian exclusion](../../results/fixed_quadric_residual_jacobian.md) now exclude all normal lifts over a dense open of R. In this sector the exceptional locus is narrowed to special R and realized weighted index tuples, with exact visible-contact bounds; higher quadric multiplicity and nonnormal lifts are separate. A distinct positive boundary valuation controls
 the fixed sextic loss. The exceptional complement still needs actual
 normalized divisors and local pullback data. The first-blowup
 dictionary and two-branch cluster test distinguish Hodge imbalance

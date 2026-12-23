@@ -415,7 +415,7 @@ Here and below the same notation \(T_i\) denotes the strict curve on \(S\). Its 
  \ge b(a-2m)>0\qquad(b\ge2).
 \]
 
-No linear form contains \(C\). Openness is asserted separately in **each prescribed affine family** \(\mathcal A_T\), with \(T\) fixed; no uniform open in the space of all liftings of a given bidegree is asserted. Exceptional lifts of the same \(T\) are not classified.
+No linear form contains \(C\). Openness is asserted separately in **each prescribed affine family** \(\mathcal A_T\), with \(T\) fixed; no uniform open in the space of all liftings of a given bidegree is asserted. Exceptional lifts of the same \(T\) are not classified in this proposition. In the distinct normal, order-one quadric-section sector with a>=5, [R-0169](../../results/fixed_quadric_residual_jacobian.md) excludes even exceptional normal lifts over a dense open of smooth transverse residuals. Special fixed T, multiple-C sections and nonnormal lifts remain outside that all-lift conclusion; the weighted-open theorem here is not superseded.
 
 **Proof of existence and geometry.** There is an actual degree-\(a\) equation \(F_0\in H^0(\mathcal I_C^m(a))\) whose restriction to \(Q\) is \(f_C^m t_T\). This is the existing lifting argument: the three cubic restrictions divided by \(f_C\) span \(H^0(\mathcal O_Q(2,0))\); their \(m\)-fold products and restrictions of ambient degree-\(a-3m\) forms span \(H^0(\mathcal O_Q(a-m,a-3m))\). The remaining proof establishes the geometric properties and matrix; the corollaries derive the sharp bound and exclusion.
 

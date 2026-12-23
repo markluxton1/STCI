@@ -47,6 +47,8 @@ and specialize a smooth geometrically rational quartic to \(C\).
 
 ### Carriers, divisor classes, and normal replacement
 
+The [fixed order-one quadric section](results/fixed_quadric_symbolic_growth.md) relates saturated defects to the Hodge target on specified normal carriers, and [weighted residual Jacobian exclusion](results/fixed_quadric_residual_jacobian.md) narrows their source locus to special residuals for degree a>=5.
+
 The [carrier-degree account](frameworks/carrier-normalization/degree_exclusions.md)
 separates all-mate exclusions on fixed carriers from pair-specific reductions.
 The arbitrary-mate quartic-carrier theorem remains the independent base case;

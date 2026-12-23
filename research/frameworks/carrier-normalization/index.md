@@ -66,6 +66,8 @@ comparisons have their own hypotheses and controls in
 These statements do not transfer automatically between normal, smooth
 normalization, and singular normalization regimes.
 
+For normal carriers over the complex numbers whose entire quadric section is C+R, [the fixed-section comparison R-0168](../../results/fixed_quadric_symbolic_growth.md) computes the sharp maximal symbolic slope at prescribed first layer and the exact reduced-attachment indices. [R-0169](../../results/fixed_quadric_residual_jacobian.md) excludes every normal lift over a dense open of residuals for a>=5 by a finite weighted Jacobian condition. The exceptional special residuals and their simultaneous index realization, not the generic lift, are the remaining issue in this sector.
+
 In characteristic different from two, on a sign-preserved carrier the
 [one-sign-eigen-generator norm argument](../../arguments/torus/sign_symmetry_and_actual_sources.md)
 puts every entire translated mate vector in the first-moment kernel,

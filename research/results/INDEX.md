@@ -145,3 +145,8 @@ mathematical rank.
 - [STCI-R-0165 — Occupied quadric residual length identity and strict fixed-width decreases](occupied_quadric_layer_budget.md).
 - [STCI-R-0166 — Common first-normal row budget for one-block quadric residual decreases](one_block_residual_decrease_budget.md).
 - [STCI-R-0167 — Complementary occupied-quadric residual schemes via the torsion linking pairing](occupied_quadric_residual_linkage.md).
+
+## Fixed order-one quadric sections
+
+- [STCI-R-0168 — Sharp symbolic growth for fixed quadric section and first layer](fixed_quadric_symbolic_growth.md).
+- [STCI-R-0169 — General fixed quadric residual excludes all normal lifts](fixed_quadric_residual_jacobian.md).

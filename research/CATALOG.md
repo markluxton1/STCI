@@ -176,6 +176,8 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0165](results/occupied_quadric_layer_budget.md) | Occupied quadric residual length identity and strict fixed-width decreases | ordinary-pure cut duality and determinant on the doubled quadric: accepted | [scope](results/occupied_quadric_layer_budget.md#scope) |
 | [STCI-R-0166](results/one_block_residual_decrease_budget.md) | Common first-normal row budget for one-block quadric residual decreases | saturated rank-one flag and finite auxiliary quotient: accepted | [scope](results/one_block_residual_decrease_budget.md#scope) |
 | [STCI-R-0167](results/occupied_quadric_residual_linkage.md) | Complementary occupied-quadric residual schemes via the torsion linking pairing | self-adjoint normal multiplication on a finite free DVR algebra: accepted | [scope](results/occupied_quadric_residual_linkage.md#scope) |
+| [STCI-R-0168](results/fixed_quadric_symbolic_growth.md) | Sharp symbolic growth for fixed quadric section and first layer | symbolic lattices, marked cyclic quotient, and degree-a lift interpolation: accepted | [scope](results/fixed_quadric_symbolic_growth.md#scope) |
+| [STCI-R-0169](results/fixed_quadric_residual_jacobian.md) | General fixed quadric residual excludes all normal lifts | finite index tuples and weighted Jacobian collision: accepted | [scope](results/fixed_quadric_residual_jacobian.md#scope) |
 
 ## Arguments
 
@@ -442,6 +444,8 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0165: ordinary-pure cut duality and determinant on the doubled quadric; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
 - STCI-R-0166: saturated rank-one flag and finite auxiliary quotient; joint premises [STCI-R-0100]; proof `#proof`; review accepted, reconstructed at `#review`.
 - STCI-R-0167: self-adjoint normal multiplication on a finite free DVR algebra; joint premises []; proof `#proof`; review accepted, reconstructed at `#review`.
+- STCI-R-0168: symbolic lattices, marked cyclic quotient, and degree-a lift interpolation; joint premises [STCI-R-0020, STCI-R-0113]; proof `research/arguments/carriers/fixed_quadric_symbolic_growth.md#maximal-slope-with-a-prescribed-first-layer`; review accepted, reconstructed at `#review`.
+- STCI-R-0169: finite index tuples and weighted Jacobian collision; joint premises [STCI-R-0113, STCI-R-0121, STCI-R-0168]; proof `research/arguments/carriers/fixed_quadric_residual_jacobian.md#finite-weighted-divisor-class-test`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -515,7 +519,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0017: no declared backlinks.
 - STCI-R-0018: no declared backlinks.
 - STCI-R-0019: no declared backlinks.
-- STCI-R-0020: premise of STCI-R-0022 (finite-source filtered contact and cubic determinant); premise of STCI-R-0022 (intrinsic contact-extension classification and quadric restriction); premise of STCI-R-0022 (rank-four local algebra and global exceptional-curve bound); premise of STCI-R-0031 (two-chart fourth-order lifts and filtered comparison); premise of STCI-R-0058 (residual restriction through the unique quadric); premise of STCI-R-0071 (finite moments and actual multiplication); premise of STCI-R-0072 (multiplier rank and the splitting of the moving quotient); premise of STCI-R-0077 (quadric restriction, connectedness and the normal bundle of the surviving section); premise of STCI-R-0083 (coupled conormal jet evaluation at the endpoints); premise of STCI-R-0083 (low-degree linkage symmetry and conormal filtration); premise of STCI-R-0083 (paired conormal separation of residual pieces); premise of STCI-R-0083 (paired endpoints for mixed residual multiplicities); premise of STCI-R-0118 (residual genus and A7 Cartier parity); recorded reference from STCI-R-0022 (dependencies group [STCI-R-0001, STCI-R-0020]); recorded reference from STCI-R-0026 (dependencies group [STCI-R-0020]).
+- STCI-R-0020: premise of STCI-R-0022 (finite-source filtered contact and cubic determinant); premise of STCI-R-0022 (intrinsic contact-extension classification and quadric restriction); premise of STCI-R-0022 (rank-four local algebra and global exceptional-curve bound); premise of STCI-R-0031 (two-chart fourth-order lifts and filtered comparison); premise of STCI-R-0058 (residual restriction through the unique quadric); premise of STCI-R-0071 (finite moments and actual multiplication); premise of STCI-R-0072 (multiplier rank and the splitting of the moving quotient); premise of STCI-R-0077 (quadric restriction, connectedness and the normal bundle of the surviving section); premise of STCI-R-0083 (coupled conormal jet evaluation at the endpoints); premise of STCI-R-0083 (low-degree linkage symmetry and conormal filtration); premise of STCI-R-0083 (paired conormal separation of residual pieces); premise of STCI-R-0083 (paired endpoints for mixed residual multiplicities); premise of STCI-R-0118 (residual genus and A7 Cartier parity); premise of STCI-R-0168 (symbolic lattices, marked cyclic quotient, and degree-a lift interpolation); recorded reference from STCI-R-0022 (dependencies group [STCI-R-0001, STCI-R-0020]); recorded reference from STCI-R-0026 (dependencies group [STCI-R-0020]).
 - STCI-R-0021: premise of STCI-R-0023 (exact residual linkage and geometric certification); premise of STCI-R-0029 (relative graph divisor and arithmetic normalization); premise of STCI-R-0057 (filtered elimination and the initial term of a principal ideal); recorded reference from STCI-R-0023 (dependencies group [STCI-R-0021]); recorded reference from STCI-R-0029 (dependencies group [STCI-R-0021]).
 - STCI-R-0022: superseded by STCI-R-0001.
 - STCI-R-0023: premise of STCI-R-0024 (restriction interpolation and formal node smoothing); recorded reference from STCI-R-0024 (dependencies group [STCI-R-0023]).
@@ -608,7 +612,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0110: premise of STCI-R-0003 (divisorial relation and full conductor descent).
 - STCI-R-0111: premise of STCI-R-0011 (doubled-divisor Picard injectivity and component degrees).
 - STCI-R-0112: no declared backlinks.
-- STCI-R-0113: premise of STCI-R-0035 (index bound and primitive symbolic triple contradiction); superseded by STCI-R-0114.
+- STCI-R-0113: premise of STCI-R-0035 (index bound and primitive symbolic triple contradiction); premise of STCI-R-0168 (symbolic lattices, marked cyclic quotient, and degree-a lift interpolation); premise of STCI-R-0169 (finite index tuples and weighted Jacobian collision); superseded by STCI-R-0114.
 - STCI-R-0114: uses: [STCI-R-0075, STCI-R-0076, STCI-R-0114] → [STCI-F-0005] (owner STCI-F-0005).
 - STCI-R-0115: premise of STCI-R-0154 (two endpoint flags and section cohomology); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] → [STCI-F-0002] (owner STCI-F-0002).
 - STCI-R-0116: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0056, STCI-R-0072, STCI-R-0115, STCI-R-0116] → [STCI-F-0002] (owner STCI-F-0002).
@@ -616,7 +620,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0118: premise of STCI-R-0147 (transport over the reduced translated Chow orbit); uses: [STCI-R-0118, STCI-R-0147] → [STCI-F-0010] (owner STCI-F-0010).
 - STCI-R-0119: no declared backlinks.
 - STCI-R-0120: no declared backlinks.
-- STCI-R-0121: premise of STCI-R-0124 (moving A8 budget and ADE surviving row).
+- STCI-R-0121: premise of STCI-R-0124 (moving A8 budget and ADE surviving row); premise of STCI-R-0169 (finite index tuples and weighted Jacobian collision).
 - STCI-R-0122: premise of STCI-R-0124 (moving A8 budget and ADE surviving row).
 - STCI-R-0123: premise of STCI-R-0126 (exceptional intersections and formal Picard comparison).
 - STCI-R-0124: premise of STCI-R-0130 (global fixed budget and joint local classification).
@@ -663,3 +667,5 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0165: no declared backlinks.
 - STCI-R-0166: no declared backlinks.
 - STCI-R-0167: no declared backlinks.
+- STCI-R-0168: premise of STCI-R-0169 (finite index tuples and weighted Jacobian collision).
+- STCI-R-0169: no declared backlinks.

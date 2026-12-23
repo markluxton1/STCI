@@ -49,7 +49,7 @@ three or more marks remain open in this degree. [Marked feasibility](../../argum
 | What do full toric limits and embedded corrections say about the quadratic conductor? | [KG01](knowledge-gain-priorities.md#kg01-projective-limits-on-deep-generic-normal-contact) |
 | Universal first-moment vanishing is false. Which scoped source conditions still force balance? | [KG02](knowledge-gain-priorities.md#kg02-actual-chow-arrangements-collisions-and-full-torus-limits) |
 | Can marked absorption lift to proper ambient equations and terminate at zero residual? | [KG03](knowledge-gain-priorities.md#kg03-globalizing-a-marked-absorption-step) |
-| What controls exceptional carriers outside the proved fixed-residual lifting opens? | [KG04](knowledge-gain-priorities.md#kg04-residual-capacity-outside-the-ordinary-open) |
+| What controls special residuals and their realized index tuples after the [all-normal-lift generic-residual exclusion](../../results/fixed_quadric_residual_jacobian.md), and exceptional carriers beyond its order-one normal scope? | [KG04](knowledge-gain-priorities.md#kg04-residual-capacity-outside-the-ordinary-open) |
 | Can the full elliptic inverse scheme have marked support and admit actual power descent? | [KG05](knowledge-gain-priorities.md#kg05-full-inverse-support-and-descent-for-the-elliptic-family) |
 | What controls the non-toric, non-Gorenstein nonnormal quintic lane? | [KG06](knowledge-gain-priorities.md#kg06-the-nonnormal-quintic-gap) |
 | Which actual sextic pencils survive the moving-symbol bounds and reach transverse length nine? | [KG07](knowledge-gain-priorities.md#kg07-the-genuine-sextic-frontier) |

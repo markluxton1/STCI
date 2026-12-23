@@ -12,6 +12,8 @@ The [Hodge equality and exact index theorem R-0113](../../results/normal_carrier
 
 The [Hodge-index and Picard-saturation proof](../../results/normal_carrier_hodge_and_exact_index.md#hodge-equality) uses Česnavičius–Scholze, Corollary 7.2.3, and Cotner–Zavyalov, Theorem 1.1.8, followed by ambient lifting via the hypersurface sequence. No further global torsion condition remains once equality holds. The [normalized Hodge/almost-Cartier criterion](fixed_carrier_descent_and_cartier_models.md#the-normalized-hodge-matrix-and-downstairs-almost-cartier-indices) treats the separate nonnormal setting.
 
+For the normal order-one quadric section C+R, [R-0168](../../results/fixed_quadric_symbolic_growth.md) expresses the same square through the symbolic residual slope, and [R-0169](../../results/fixed_quadric_residual_jacobian.md) excludes every normal lift over a dense open of residuals for a>=5. Neither replaces the Hodge criterion for an actual special carrier.
+
 ## 2. The intrinsic local divisor is a necessary-and-sufficient mate test
 
 Continue with the normal characteristic-zero hypersurface of Section 1, and assume

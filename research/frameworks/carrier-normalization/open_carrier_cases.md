@@ -1,5 +1,9 @@
 # Open carrier, projection, and conductor cases
 
+## Exceptional fixed quadric residuals
+
+For a>=5, [R-0169](../../results/fixed_quadric_residual_jacobian.md) excludes every normal lift over a dense open of smooth transverse R in quadric cuts C+R. The remaining problem in this normal order-one sector is whether a **special** residual with a permitted weighted divisor class has an actual lift attaining the Hodge target. [R-0168](../../results/fixed_quadric_symbolic_growth.md) excludes some first-layer strata via visible smooth contacts and shows that finite low-order prefixes cannot determine the slope uniformly in degree. Singular residuals, higher quadric multiplicity and nonnormal lifts require separate arguments; no all-degree carrier exclusion follows.
+
 ## Boundary-valuation generalization
 
 The [fixed-sextic all-degree theorem](../../results/ci_fixed_sextic_jet_rigidity.md) proves a positive residual-degree bound on one explicit integral sextic by working on an affine chart of its normalization. The open question is **not** to repeat its degree-by-degree jet calculations on more specimens. It is to identify a geometrically defined class of carriers for which the [conditional boundary criterion](../../results/ci_fixed_sextic_jet_rigidity.md#conditional-interface-for-other-carriers) can be checked uniformly: (i) a globally principal marked preimage and actual factorization \(g=Q^nP\), (ii) boundary valuations with controlled degree-dependent poles, and (iii) no nonzero regular \(P\) with strictly positive order at all selected boundaries. The generic intersection multiplicity and residual-degree inequality must then be established separately.
