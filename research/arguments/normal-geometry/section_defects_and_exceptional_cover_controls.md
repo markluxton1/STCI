@@ -85,6 +85,13 @@ complete intersection it is lost at exactly one transition in the
 images on the reduction. [Cubic diagonal model](../carriers/smooth_cubic_diagonal_sections.md) ·
 [Test inside the complete intersection](../../results/smooth_surface_model_obstruction.md#the-four-coordinate-linear-series).
 
+The [early-stage graph-quadric theorem](../../results/early_fifth_coordinate_loss.md)
+uses the two actual homogeneous equations to forbid the fifth-coordinate
+lift on the pure third truncation of hypothetical (6,6) and (5,8)
+sole-support CIs. It also characterizes the degree-one ribbon directions
+that retain the lift via involutions. The first-neighborhood obstruction
+above remains the argument on the generic embedding-dimension-two branch.
+
 ### Persistence through full limits and their pure hulls
 
 Let \(Y\) have reduced support \(C\) and ideal sheaf

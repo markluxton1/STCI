@@ -81,6 +81,12 @@ realize that predecessor as their full \(C\)-primary component.
 For degree recovery, the local determinant in rank three and the separate
 [global wedge test](../arguments/normal-geometry/penultimate_equation_bundle.md#recovering-the-degrees-and-testing-the-minimum-quotient), use the minimum quotient of the embedded predecessor.
 
+The [early-stage graph test](early_fifth_coordinate_loss.md) concerns
+pure powers of the nilradical rather than the once-link. It forces the
+omitted binary quartic to disappear by the pure third truncation in
+hypothetical (6,6) and (5,8) sole-support pairs. This does not change the
+terminal duality theorem or supply an existence test for such pairs.
+
 ## Testing a fixed predecessor
 
 Write \(J=\mathcal I_Y\), \(I=\mathcal I_C\), \(H_d=H^0(P,J(d))\),
