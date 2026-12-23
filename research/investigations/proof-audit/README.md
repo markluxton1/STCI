@@ -77,13 +77,16 @@ Original names below omit the common `STCI-` prefix; the supplied files
 are recoverable in the Library at version 0. The reconciliation PR carries
 the per-source disposition and replay details.
 
-- **First loss of a fifth coordinate.** Compare
+- **First loss of a fifth coordinate.** The
+  [graph quadrics and third-stage theorem](../../results/early_fifth_coordinate_loss.md)
+  reconciles the full fifth-coordinate.tex note, including the degree-one
+  ribbon criterion and triple control. The separate rank-jump.tex,
+  jump-pairing.tex and genus-one-sections.tex remain for comparison with
   [the penultimate obstruction](../../results/penultimate_coordinate_sections.md)
-  and [endpoint marked pairing](../../arguments/torus/higher_nilpotent_marked_pairing.md)
-  with `fifth-coordinate.tex`, `rank-jump.tex`, `jump-pairing.tex`,
-  `genus-one-sections.tex`: proposed graph-extension tests, stage bounds,
-  jump pairing and genus-one excess. The existing last-step theorem does
-  not certify those earlier-stage calculations.
+  and [endpoint marked pairing](../../arguments/torus/higher_nilpotent_marked_pairing.md):
+  stage bounds, jump pairing and genus-one excess, not implied just
+  by the graph-quadric result. Continue with these before advancing
+  to the finite-fiber group.
 - **Full finite fibers and balanced embedded subcycles.** Compare
   [spectral subcycle linkage](../../arguments/torus/spectral_subcycle_linkage.md)
   and [eigen-cut precision](../../arguments/torus/intrinsic_eigen_cut_precision.md)
