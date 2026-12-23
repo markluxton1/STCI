@@ -63,6 +63,96 @@ proof route, and the subsequent pole and normalization arguments retain their
 own scope.
 No determinant rank computes the decomposable higher-contact incidence.
 
+## December 18–23 pilot: remaining source-proof comparisons
+
+The reconciliation against main `5f38f0627842a309cac0259e8ee0d90f1c1aae9f`
+covered 85 supplied Library files (67 distinct mathematical notes, one
+duplicate side chat, 16 Python programs and one JSON certificate).
+This is a **bounded source audit**, not a claim of exhaustive chat coverage
+or acceptance of the mathematics in the original notes. Existing Result
+statements, proof routes and strategic priorities remain authoritative.
+The following are grouped retrieval targets for a later source-proof
+comparison, not six newly established mechanisms or six strategic tasks.
+Original names below omit the common `STCI-` prefix; the supplied files
+are recoverable in the Library at version 0. The reconciliation PR carries
+the per-source disposition and replay details.
+
+- **First loss of a fifth coordinate.** Compare
+  [the penultimate obstruction](../../results/penultimate_coordinate_sections.md)
+  and [endpoint marked pairing](../../arguments/torus/higher_nilpotent_marked_pairing.md)
+  with `fifth-coordinate.tex`, `rank-jump.tex`, `jump-pairing.tex`,
+  `genus-one-sections.tex`: proposed graph-extension tests, stage bounds,
+  jump pairing and genus-one excess. The existing last-step theorem does
+  not certify those earlier-stage calculations.
+- **Full finite fibers and balanced embedded subcycles.** Compare
+  [spectral subcycle linkage](../../arguments/torus/spectral_subcycle_linkage.md)
+  and [eigen-cut precision](../../arguments/torus/intrinsic_eigen_cut_precision.md)
+  with `common-finite-maps.tex`, `last-power.tex`, `middle-cubic-residues.tex`,
+  `balanced-factors.tex`, `fourth-products.tex`: proposed Fitting and residue
+  tests, equality cases, grouped projectors, last-product maps and negative
+  controls. The original common-finite-maps coordinate ratio contains a
+  typo corrected in middle-cubic-residues; do not import it unchanged.
+- **Actual endpoint geometry and budgets.** Compare
+  [orbit resultant bounds](../../arguments/torus/orbit_resultant_bounds.md),
+  [interpolation](../../arguments/torus/orbit_endpoint_interpolation.md)
+  and [movement bounds](../../results/torus_quotient_movement_bounds.md)
+  with `endpoint-distribution.tex`, `endpoint-separation.tex`,
+  `endpoint-upper-bound.tex`, `tangent-map-from-endpoints.tex`,
+  `root-survival.tex`, `horizontal-ends.md`,
+  `normal-directions-and-the-moving-resultant.md`,
+  `paired-secant-resultants.md`, `pure-powers-and-endpoint-contact.md`,
+  `quadric-endpoints.md` and `normal-map-reconstruction.tex`.
+  Distinguish simultaneous budgets from isolated endpoint bounds,
+  actual full ideals from extreme forms, and graph data from attached
+  vertical components.
+- **Arrangement generation, orbit compactification and source spaces.**
+  Compare [transverse evaluation](../../arguments/torus/transverse_chow_moment_realization.md),
+  [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md)
+  and [ambient quotient fans](../../arguments/torus/marked_ambient_quotient_fans.md)
+  with `arrangement-generators.tex`, `generic-ideal.tex`, `five-marks.tex`,
+  `marked-arrangements.md`, `marked-quotients-and-fans.md`,
+  `orbit-quartics.md`, `orbit-quartics-section9-continuation-2026-12-20.md`,
+  `223-envelopes-pencil-syzygies-2026-12-18.md` and
+  `equation-spaces-and-interpolation-2026-12-20.md`: generation and
+  saturation, symmetric fans, ruled splittings, minimal constant envelope,
+  multiplication and pooled rank-window comparisons. The corrected
+  six-system orbit note supersedes the earlier side-chat account;
+  the equation-space note withdraws its earlier exact shear-splitting
+  tables. Replaying its corrected rank-window certificate does not
+  restore the withdrawn tables.
+- **Endpoint adjoints and logarithmic reconstruction.** Compare
+  [the determinant triples](../../arguments/torus/endpoint_determinant_triples.md),
+  [log-adjoint gluing](../../arguments/torus/endpoint_log_adjoint_gluing.md)
+  and [the stable test-curve pullback](../../arguments/torus/stable_marked_test_curve_pullback.md)
+  with `adjoints-and-endpoint-cuts.md`, `endpoints-by-determinants.md`,
+  `forcing-logarithmic-adjoints.md`, `gluing-the-branch-determinants.md`,
+  `log-normal-determinant.md`, `log-zeros-and-adjoints.md`,
+  `logarithmic-differentials.md`: proposed divided-cut recovery,
+  active-branch filtration, contact counts, higher-pole separators,
+  residue/discriminant sections and whole-pencil identities.
+- **Low-degree alternative proofs and explicit controls.** Compare
+  [R-0147](../../results/quartic_quintic_ideal_fiber.md)
+  and [quartic ancestor direction reduction](../../results/quartic_ancestor_direction_reduction.md)
+  with `R0147-geometric-proof.md`, `normal-determinant-45.md`,
+  `five-contacts.tex`, `fivefold-trace.tex`, `forced-divisor.tex`,
+  `triple-quartics.tex`: relative-linkage tangent proof, conormal
+  determinant, contact recovery, weighted group trace, last-layer
+  products and triple-source gluing. The retained short-graph diagnostic
+  checks its own coefficient system, not the unreviewed geometric
+  comparison or a replacement for the accepted full Chow minor.
+
+All 14 Python programs introduced or changed during Batches 1–7 passed their
+default replays; the additional orbit-weight family mode passed as well.
+Eight original source programs were replayed from temporary copies,
+including the six not already kept as separate executable files in main.
+The corrected equation-space rank-window JSON regenerated byte-for-byte.
+These are bounded arithmetic checks, not validation of the proposed
+proof bridges. In particular, retain the deliberately limited rank-six
+conductor discussion in [its current owner](../../arguments/torus/paired_endpoint_conductor_duality.md);
+the unaccepted broader classification table is not a silently omitted
+established result. Future mathematical promotion requires the normal
+literature comparison, scope and independent review.
+
 # Canonical Results/Arguments: evidence-bearing linear algebra inventory
 
 [Historical section](https://github.com/markluxton1/STCI/blob/08946dd5b3a4eb64299fc69805ac1ea706d89164/research/investigations/proof-audit/README.md#canonical-resultsarguments-evidence-bearing-linear-algebra-inventory). Retrieve for the particular proof or evidence question; its historical classification is superseded wherever the current integration delta or current proof owner says otherwise.

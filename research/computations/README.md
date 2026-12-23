@@ -20,6 +20,14 @@ run `python3 research/computations/verify_quartic_quintic_chow_fiber.py`.
 The specified projective differential minor is \(326\bmod1013\).
 This certifies rank at least 84 over the rationals in the 85-dimensional CI space.
 
+For the short-graph diagnostic of the same pair, run
+[verify_quartic_quintic_normal_jets.py](verify_quartic_quintic_normal_jets.py)
+with standard Python. It reconstructs and checks the \(196\times91\)
+normal-jet matrix over \(\mathbb F_{1013}\), rank 84 and seven independent
+kernel vectors, and checks rational first- and second-jet identities.
+The accepted Result uses the full projective Chow differential instead;
+the short-jet calculation does not establish a comparison theorem.
+
 For the [quartic–quintic counterexample](../results/quartic_quintic_nonzero_first_moment.md),
 run `sh research/results/quartic_quintic_nonzero_first_moment.support/check.sh` with Singular.
 It computes the homogeneous primary decomposition over \(\mathbb Q\) and
