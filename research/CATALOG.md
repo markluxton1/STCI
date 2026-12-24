@@ -180,6 +180,7 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0169](results/fixed_quadric_residual_jacobian.md) | General fixed quadric residual excludes all normal lifts | finite index tuples and weighted Jacobian collision: accepted | [scope](results/fixed_quadric_residual_jacobian.md#scope) |
 | [STCI-R-0170](results/early_fifth_coordinate_loss.md) | Graph quadrics and early loss of the omitted quartic coordinate | quadratic graph relation and plane descent: accepted; saturated degree bounds and early elimination: accepted; ribbon directions and the projected triple control: accepted | [scope](results/early_fifth_coordinate_loss.md#scope) |
 | [STCI-R-0171](results/first_loss_complementary_equations.md) | First loss of the fifth coordinate and complementary equation spaces | endpoint cubic, Tor and complementary linkage: accepted; uniform stage bound by residual interpolation: accepted; relative residue and five leading quartic multiples: accepted | [scope](results/first_loss_complementary_equations.md#scope) |
+| [STCI-R-0172](results/full_fiber_descent_and_projection.md) | Full finite fibers of actual translated-cycle equations and noncyclic projection controls | rectangle finite flat map and selected weight comparison: accepted; Fitting and relative residue full-fiber criterion: accepted; actual noncyclic projection controls: accepted | [scope](results/full_fiber_descent_and_projection.md#scope) |
 
 ## Arguments
 
@@ -454,6 +455,9 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0171: endpoint cubic, Tor and complementary linkage; joint premises [STCI-R-0151]; proof `research/arguments/normal-geometry/first_loss_rank_jump.md#setting-and-exact-tests`; review accepted, reconstructed at `#review`.
 - STCI-R-0171: uniform stage bound by residual interpolation; joint premises [STCI-R-0170, STCI-R-0020]; proof `research/arguments/normal-geometry/first_loss_rank_jump.md#uniform-bound-by-residual-interpolation`; review accepted, reconstructed at `#review`.
 - STCI-R-0171: relative residue and five leading quartic multiples; joint premises []; proof `research/arguments/torus/first_loss_complementary_pairing.md#residue-class-and-divisibility`; review accepted, reconstructed at `#review`.
+- STCI-R-0172: rectangle finite flat map and selected weight comparison; joint premises [STCI-R-0038, STCI-R-0083]; proof `research/arguments/torus/full_finite_fiber_descent.md#scope-and-the-two-opposite-equation-systems`; review accepted, reconstructed at `#review`.
+- STCI-R-0172: Fitting and relative residue full-fiber criterion; joint premises []; proof `research/arguments/torus/full_finite_fiber_descent.md#intrinsic-criterion-for-an-entire-inverse-image`; review accepted, reconstructed at `#review`.
+- STCI-R-0172: actual noncyclic projection controls; joint premises [STCI-R-0147]; proof `research/arguments/torus/last_power_projection_control.md#necessary-spectral-image-test`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -545,7 +549,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0035: no declared backlinks.
 - STCI-R-0036: no declared backlinks.
 - STCI-R-0037: premise of STCI-R-0116 (homogeneous bracket, saturation and constant-orbit localization); premise of STCI-R-0154 (two endpoint flags and section cohomology); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046, STCI-R-0154] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
-- STCI-R-0038: premise of STCI-R-0040 (invariant-generator-lifting-and-trace); premise of STCI-R-0117 (eigenform boundary and binomial realization); premise of STCI-R-0120 (eigenweights and smooth quotient contact).
+- STCI-R-0038: premise of STCI-R-0040 (invariant-generator-lifting-and-trace); premise of STCI-R-0117 (eigenform boundary and binomial realization); premise of STCI-R-0120 (eigenweights and smooth quotient contact); premise of STCI-R-0172 (rectangle finite flat map and selected weight comparison).
 - STCI-R-0039: uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0046, STCI-R-0154] → [STCI-I-0001] (owner STCI-I-0001); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0051, STCI-R-0052, STCI-R-0053, STCI-R-0070, STCI-R-0072, STCI-R-0073] → [STCI-I-0002] (owner STCI-I-0002).
 - STCI-R-0040: premise of STCI-R-0148 (the intrinsic hyperplane series and the absence of a grading action); uses: [STCI-R-0037, STCI-R-0039, STCI-R-0040, STCI-R-0072, STCI-R-0073, STCI-R-0115, STCI-R-0116] → [STCI-F-0001] (owner STCI-F-0001).
 - STCI-R-0041: premise of STCI-R-0045 (prime cancellation and generic lengths).
@@ -590,7 +594,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0080: uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
 - STCI-R-0081: premise of STCI-R-0161 (finite CI duality and trace components); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
 - STCI-R-0082: uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
-- STCI-R-0083: premise of STCI-R-0088 (marked row functional and global cofactor extension); premise of STCI-R-0118 (residual genus and A7 Cartier parity); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
+- STCI-R-0083: premise of STCI-R-0088 (marked row functional and global cofactor extension); premise of STCI-R-0118 (residual genus and A7 Cartier parity); premise of STCI-R-0172 (rectangle finite flat map and selected weight comparison); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
 - STCI-R-0084: premise of STCI-R-0072 (multiplier rank and the splitting of the moving quotient); premise of STCI-R-0083 (actual nilpotence and central-root degree constraints); premise of STCI-R-0083 (coupled conormal jet evaluation at the endpoints); premise of STCI-R-0083 (low-degree linkage symmetry and conormal filtration); premise of STCI-R-0083 (paired conormal separation of residual pieces); premise of STCI-R-0083 (paired endpoints for mixed residual multiplicities); premise of STCI-R-0083 (sign linkage and the cyclic pairing at the critical mate degree); premise of STCI-R-0086 (union sequence and the finite free section hull); premise of STCI-R-0087 (quartic weight spaces and irreducible extreme components); premise of STCI-R-0087 (residual conics and quartics on two-support carriers); premise of STCI-R-0087 (two-support common-cubic reduction and marked carrier forms); premise of STCI-R-0118 (residual genus and A7 Cartier parity); premise of STCI-R-0119 (extreme eigenforms and marked D7 line); premise of STCI-R-0157 (two endpoint triangles, extreme ranks and binary Gram complement); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
 - STCI-R-0085: no declared backlinks.
 - STCI-R-0086: uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
@@ -654,7 +658,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0144: premise of STCI-R-0146 (two cubics, a truncated parameter and the weight-five differential); premise of STCI-R-0149 (local Cartier index and saturated layers on the sextic pair); premise of STCI-R-0149 (tangent contact and the fifth power of a normal parameter).
 - STCI-R-0145: no declared backlinks.
 - STCI-R-0146: no declared backlinks.
-- STCI-R-0147: uses: [STCI-R-0089, STCI-R-0147] → [STCI-F-0005] (owner STCI-F-0005); uses: [STCI-R-0118, STCI-R-0147] → [STCI-F-0010] (owner STCI-F-0010).
+- STCI-R-0147: premise of STCI-R-0172 (actual noncyclic projection controls); uses: [STCI-R-0089, STCI-R-0147] → [STCI-F-0005] (owner STCI-F-0005); uses: [STCI-R-0118, STCI-R-0147] → [STCI-F-0010] (owner STCI-F-0010).
 - STCI-R-0148: uses: [STCI-R-0148, STCI-R-0151] → [STCI-F-0003] (owner STCI-F-0003).
 - STCI-R-0149: no declared backlinks.
 - STCI-R-0150: uses: [STCI-R-0150] → [STCI-F-0003] (owner STCI-F-0003).
@@ -679,3 +683,4 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0169: no declared backlinks.
 - STCI-R-0170: premise of STCI-R-0171 (uniform stage bound by residual interpolation).
 - STCI-R-0171: no declared backlinks.
+- STCI-R-0172: no declared backlinks.

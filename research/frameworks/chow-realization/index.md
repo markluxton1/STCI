@@ -403,6 +403,14 @@ representatives. The [relative formula](../../arguments/torus/spectral_carrier_g
 For R-0089 the pure weighted representative on the intermediate surface
 fails effective Cartierness at the cusp.
 The [subcycle linkage comparison](../../arguments/torus/spectral_subcycle_linkage.md) relates splitting the cycle, actual residual colons, and the conductor test for the linked dualizing frame.
+The [full finite fiber criterion](../../results/full_fiber_descent_and_projection.md)
+instead extracts the maximal complete pullback for a specified map.
+Invariant equations give a finite flat trace-zero rectangle; selected
+mixed weight rows need not recover the actual constant subscheme.
+Actual reduced and mixed controls have no balanced divisor in the
+quadric scheme image although their full cycle balances and their
+natural graph retains a full fiber. This is not an obstruction to
+arbitrary embedded subcycle linkage or a new nonzero-moment theorem.
 The [normal-motion restriction](../../arguments/torus/normal_motion_endpoint_restriction.md)
 and [higher-order attachment](../../arguments/torus/quadric_higher_order_attachment.md)
 retain different parts of the two original equation restrictions.

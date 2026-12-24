@@ -155,3 +155,7 @@ mathematical rank.
 
 - [STCI-R-0170 — Graph quadrics and early loss of the omitted quartic coordinate](early_fifth_coordinate_loss.md).
 - [STCI-R-0171 — First loss of the fifth coordinate and complementary equation spaces](first_loss_complementary_equations.md).
+
+## Specified finite maps
+
+- [STCI-R-0172 — Full finite fibers of actual translated-cycle equations and noncyclic projection controls](full_fiber_descent_and_projection.md).

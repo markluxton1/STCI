@@ -300,3 +300,10 @@ acquire matching embedded lengths five or three at \(p_z\), depending
 on the arc. The flat complement again has a punctual term absent
 from the special colon. Here it arises before taking a canonical
 image, and matching lengths need not give dual punctual modules.
+
+
+A [specified finite map has an exact full-inverse-image test](full_finite_fiber_descent.md#intrinsic-criterion-for-an-entire-inverse-image)
+by Fitting ideals and duality. It is stricter than arbitrary primary
+colength extraction here. The [projection control](last_power_projection_control.md)
+shows that even an actual balanced CI and its natural graph map need
+not retain a balanced divisor in the quadric scheme image.

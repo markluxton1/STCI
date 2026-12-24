@@ -170,7 +170,7 @@ spectral locus from the reduced/invariant \((4,b)\) image closure for
 The comparison concerns balanced spectra and the fixed invariant image.
 The actual quartic–quintic witness gives nonclosure already by its nonzero
 first coefficient. Determining the balanced actual image is a separate
-question.
+question. The [full-fiber descent criterion](full_finite_fiber_descent.md) extracts embedded inverse images for a specified finite map; [noncyclic actual controls](last_power_projection_control.md) separate these from balanced divisors of the projected scheme image. Those controls have zero total moment and do not settle the nonzero-moment balanced-subcycle question.
 
 **Three kinds of source and limit data must remain distinct.** First jets
 at the disjoint projection line compute the scalar \(\Theta\), and

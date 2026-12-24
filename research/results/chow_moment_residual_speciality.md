@@ -271,6 +271,8 @@ socle-to-head images on every actual incidence component. The original
 square-zero descent does not extend to higher nilpotence without the
 additional annihilator or restricted-product condition above.
 
+The [largest constant subscheme criterion](../arguments/torus/full_finite_fiber_descent.md) applies this residual comparison to the pure closure defined by all longitudinal coefficients. Balance of an invariant sub-CI alone does not give balance of the total cycle.
+
 ## Review
 
 A repeated-structure researcher derived the linkage and conormal-filtration
