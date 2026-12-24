@@ -106,6 +106,15 @@ An actual proper containing pair whose generic transverse quotient moves in fewe
 
 The known upper bound \(e\le m(4m-2a-2b+3)\) is compatible with (1) throughout \(b\ge a\ge5\). Indeed its right side is at least \(ab^2/4\), while \(\sum L_j\le4b^2/(7a)\). Realizing the surviving splittings by two homogeneous equations, or proving a conflicting restriction on all of them, remains open.
 
+The [coefficient-ideal upper bound R-0177](positive_summand_upper_bound.md)
+adds the exact least-positive-degree test, plane multiplicity upper rank
+bound and top-degree socle comparison. Its conditional powering/shear
+shows why a uniform upper fraction below one for all degrees would imply
+nonexistence. The [full attachment reconstruction R-0178](tangent_attachment_reconstruction.md)
+recovers the tangent of a generically curvilinear singleton from the actual
+first-order vertical components; the higher algebras remain undetermined.
+Neither proof uses the unverified stronger strict sign-overlap comparison.
+
 ## Review
 
 Independent reconstruction checked (2) both by the socle injection and by Serre duality on \(Z\): multiplication gives a nonzero map \(\mathcal O_X(a+b-d-4)\to\omega_Z\), while the conormal layers give \(H^1(\mathcal O_X(a+b-d-4))=0\) if \(7l<4(a+b-d)-14\). Independent checks also covered generator replacement at \(ja=b\), constancy of the quotient used to separate weights, multiplication of the splitting filtration, and the generic secant and differential ranks. The elementary upper bound on Grassmannian secant ranks is the kernel and span estimate. The lower bounds here use the homogeneous equations and their degrees. [Serre duality on a proper Cohen–Macaulay scheme](https://stacks.math.columbia.edu/tag/0FVZ), [Buch, §3, Lemma 1](https://arxiv.org/pdf/math/0106268#page=3), [Hellus–Hübl, Theorem 1.2 and Remark 1.4](https://arxiv.org/pdf/1312.7661).

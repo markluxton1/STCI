@@ -136,9 +136,18 @@ the per-source disposition and replay details.
   constant coefficient schemes, not the moving transverse algebra.
   The fixed-carrier and characteristic examples retain canonical
   ownership. No further mark is forced on the initial equation.
-  Remaining focused source comparisons: `endpoint-upper-bound.tex` and
-  `tangent-map-from-endpoints.tex` (moving summands and reconstruction
-  from full endpoint attachments), `horizontal-ends.md` (joint cut
+  Batch 11c reconciles `endpoint-upper-bound.tex` and
+  `tangent-map-from-endpoints.tex` in
+  [R-0177](../../results/positive_summand_upper_bound.md) and
+  [R-0178](../../results/tangent_attachment_reconstruction.md): the exact
+  positive-degree threshold, joint plane coefficient-ideal bound, conditional
+  powering, residual-linkage tangent double and negative-section recovery.
+  At most fifteen coefficients of the longer directional jet suffice in the
+  moving-tangent case. The stronger source-cited sign inequality \(2c<m\)
+  remains unverified: *Why an invariant half cannot occur*, p. 10, was not
+  recovered in this bounded pass; the accepted upper bound and powering
+  argument do not require it. Retain R-0072's weaker sign bound.
+  Remaining focused source comparisons: `horizontal-ends.md` (joint cut
   budget, rescaling and fixed-end controls), `pure-powers-and-endpoint-contact.md`
   and `quadric-endpoints.md` (weighted contact, conductor, partitions),
   `normal-directions-and-the-moving-resultant.md` (full paired cycle

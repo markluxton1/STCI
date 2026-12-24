@@ -235,6 +235,7 @@ of the bundle recovered from the pencil (4), or the following bounds.
   parameter line lies in \(X\) by schematic closure from the punctured
   chart. Its constant algebra quotient kills the positive summands.
   The two quotients therefore have the same kernel in the constant source.
+  For a singleton the [joint coefficient-ideal bound](orbit_positive_summand_bound.md) refines this description via an exact least-positive-degree binary syzygy and the plane multiplicity of that ideal.
 * For a proposed singleton, take any stripped nonzero weight component
   of degree \(c_0\) as above, with gap \(g\). For every \(l\ge1\) with
   \(lc_0\le b\), (6) requires
