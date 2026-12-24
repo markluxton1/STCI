@@ -193,3 +193,5 @@ mathematical rank.
 - [STCI-R-0187 — Monogenic transverse graph recovery and the fixed quartic fifth-step test](monogenic_transverse_graph_extension.md).
 
 - [STCI-R-0188 — Five-mark carrier divisibility, opposite conics and saturated ideal recovery](five_mark_carrier_and_saturated_ideal.md).
+
+- [STCI-R-0189 — Single-orbit toric Hilbert resolution and split equation bundles](single_orbit_hilbert_resolution.md).

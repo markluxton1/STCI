@@ -197,6 +197,7 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0186](results/sharp_arrangement_generator_bounds.md) | Sharp generator degrees for general translated quartics and specified logarithmic jets | simultaneous finite open evaluation rank: accepted; sharp first degree by lattice counts: accepted; sharp last degree by overlapping multiplication spaces: accepted; bounded generic minimal generator ranks: accepted; intersection of slope-dependent primary ideals: accepted | [scope](results/sharp_arrangement_generator_bounds.md#scope) |
 | [STCI-R-0187](results/monogenic_transverse_graph_extension.md) | Monogenic transverse graph recovery and the fixed quartic fifth-step test | CRT graph presentation and pure homogeneous contraction: accepted; conditional coefficient extension on a spectral graph: accepted; fourth-layer proper pair and fixed fifth-step obstruction: accepted | [scope](results/monogenic_transverse_graph_extension.md#scope) |
 | [STCI-R-0188](results/five_mark_carrier_and_saturated_ideal.md) | Five-mark carrier divisibility, opposite conics and saturated ideal recovery | quartic weight table as four exact conic spaces: accepted; common graph divisibility and repeated spectral partitions: accepted; residual sixth point for the two tangency cases: accepted; saturated graph and two-pencil generators: accepted | [scope](results/five_mark_carrier_and_saturated_ideal.md#scope) |
+| [STCI-R-0189](results/single_orbit_hilbert_resolution.md) | Single-orbit toric Hilbert resolution and split equation bundles | six Graver systems and ten-ray minimal resolution: accepted; graded boundary ideals and a length-two collision: accepted; ruled divisor classes and exact splitting by characters: accepted; weight-space product comparison and exhaustive fixed-split count: accepted | [scope](results/single_orbit_hilbert_resolution.md#scope) |
 
 ## Arguments
 
@@ -538,6 +539,10 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0188: common graph divisibility and repeated spectral partitions; joint premises []; proof `research/arguments/torus/five_mark_graph_ideals.md#a-common-graph-forces-all-low-degree-equations`; review accepted, reconstructed at `#review`.
 - STCI-R-0188: residual sixth point for the two tangency cases; joint premises []; proof `research/arguments/torus/five_mark_graph_ideals.md#the-residual-sixth-point-of-the-two-conics`; review accepted, reconstructed at `#review`.
 - STCI-R-0188: saturated graph and two-pencil generators; joint premises []; proof `research/arguments/torus/five_mark_graph_ideals.md#exact-saturated-ideals-on-the-graph-and-for-general-marks`; review accepted, reconstructed at `#review`.
+- STCI-R-0189: six Graver systems and ten-ray minimal resolution; joint premises []; proof `research/arguments/torus/single_orbit_hilbert_surface.md#the-six-systems-and-the-hilbert-fan`; review accepted, reconstructed at `#review`.
+- STCI-R-0189: graded boundary ideals and a length-two collision; joint premises []; proof `research/arguments/torus/single_orbit_hilbert_surface.md#the-middle-cubic-detects-what-the-chow-cycle-forgets`; review accepted, reconstructed at `#review`.
+- STCI-R-0189: ruled divisor classes and exact splitting by characters; joint premises []; proof `research/arguments/torus/single_orbit_hilbert_surface.md#quadric-ruling-and-tautological-bundles`; review accepted, reconstructed at `#review`.
+- STCI-R-0189: weight-space product comparison and exhaustive fixed-split count; joint premises []; proof `research/arguments/torus/single_orbit_hilbert_surface.md#two-plane-charts-and-multiplication-of-weight-spaces`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -780,3 +785,4 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0186: no declared backlinks.
 - STCI-R-0187: no declared backlinks.
 - STCI-R-0188: no declared backlinks.
+- STCI-R-0189: no declared backlinks.

@@ -209,8 +209,20 @@ the per-source disposition and replay details.
   pure-contraction and spectral cyclicity owners remain. The reduced
   (4,5) exclusion has a common-carrier proof; neither saturation nor the
   prescribed jet model is a construction of a global singleton CI.
-  Remaining source comparisons: `marked-arrangements.md`, `marked-quotients-and-fans.md`,
-  `orbit-quartics.md`, `orbit-quartics-section9-continuation-2026-12-20.md`,
+  Batch 12b reconciles `marked-arrangements.md`, `marked-quotients-and-fans.md`
+  and the corrected `orbit-quartics.md` §§1–8. The canonical
+  [ambient quotient fans](../../arguments/torus/marked_ambient_quotient_fans.md)
+  already own the two-label 12-ray, crossing lattice and higher-label
+  comparisons (including the original verifier); the
+  [single-orbit Hilbert surface](../../arguments/torus/single_orbit_hilbert_surface.md)
+  identifies the distinct 10-ray graded-ideal resolution, six Graver
+  systems, two middle-cubic limits, ruled splittings and 39 fixed-split
+  atomic bidegrees. The [four-label chain tower](../../arguments/torus/free_mark_chain_tower.md)
+  gives the auxiliary free marking graph and deletion; the optional
+  symmetric marking and common-surface tests are already owned by the
+  [pencil test curves](../../arguments/torus/marked_pencil_test_curves.md).
+  Neither construction identifies arbitrary embedded collision fibers.
+  Remaining source comparisons: `orbit-quartics-section9-continuation-2026-12-20.md`,
   `223-envelopes-pencil-syzygies-2026-12-18.md` and
   `equation-spaces-and-interpolation-2026-12-20.md`: generation and
   saturation, symmetric fans, ruled splittings, minimal constant envelope,
