@@ -189,6 +189,12 @@ The [simultaneous endpoint contact budgets and survival tests](results/endpoint_
 
 The [smooth endpoint and fixed-quartic coefficient tests](results/smooth_endpoint_coefficient_roots.md) force survival of whole translates already on one equation under a joint degree bound and identify restricted test-quartic lengths by coefficient gcds; they do not assert extra marks exist.
 
+The [linked horizontal quadric trace](results/horizontal_quadric_trace_lattices.md)
+recovers the two endpoint ideal lattices inside one constant
+quadric trace, their finite residual extension, and the actual
+homogeneous weight-space normal jet ranks. The extra-boundary
+diagnostic illustrates the remaining full-degree exhaustion gap.
+
 The [horizontal-end rescaling identity](results/horizontal_end_rescaling.md) measures the difference between raw residual contact and projective quadric intersection at each end. Two horizontal ends of an actual singleton must have strict contact excess. A residual-support control fixes the two saturated endpoint fibers while moving interior residual contacts; the full attachments are not claimed fixed.
 
 The [whole-arrangement weighted conductor cutoff](results/weighted_endpoint_conductor_cutoffs.md) bounds individual mark lengths and splitting degrees from both saturated endpoints. A regular weighted initial pair gives an exact local conductor power, and regular pairs at both ends give branchwise splitting symmetry; the fixed-curve total-contact test is not generic in a moving curve/mark family. The [endpoint spectral partition constraints](results/endpoint_spectral_partitions.md) retain a common extreme factor through a degree threshold and force a jump of the quadric section. Equal generic blocks impose local residual-length divisibility on the actual projective CI, not on arbitrary separated endpoint fibers.

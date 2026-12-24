@@ -350,3 +350,5 @@ whole support and also has a powered cubic generator; it is not a
 candidate singleton. Its role is to separate what is encoded by
 fixed extreme/endpoint-fiber data and by local contact counts
 from actual interior jump positions.
+
+The [linked horizontal quadric trace comparison](horizontal_quadric_trace_lattices.md) retains the actual two endpoint ideal lattices and torsion-residual extension, with normal jet ranks from the same coefficient intervals. It does not imply that one extreme must be vertical.

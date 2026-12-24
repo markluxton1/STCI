@@ -419,3 +419,4 @@ these with the two endpoint partitions, or excluding the case
 of a long single block with an interior common zero, follows
 from these arguments.
 
+The [linked horizontal quadric trace comparison](horizontal_quadric_trace_lattices.md) retains the actual two endpoint ideal lattices and torsion-residual extension, with normal jet ranks from the same coefficient intervals. It does not imply that one extreme must be vertical.

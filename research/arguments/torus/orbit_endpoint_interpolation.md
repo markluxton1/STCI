@@ -303,3 +303,5 @@ the tangent of a generically curvilinear singleton by residual linkage.
 The [weighted cutoff and regular-end duality](weighted_endpoint_conductor_cutoffs.md) compare the saturated fiber monomial degrees with the full projective conductor, independently of the positive-rank estimate; they apply to whole arrangements. The [fixed endpoint curve contact test](weighted_endpoint_curve_contact.md) recovers the quartic–quintic multiplicities using the weighted cutoff and primitive normal rows.
 
 For a distinct elimination route rather than endpoint-fiber interpolation, see the [moving orbit resultant](moving_orbit_resultant.md): the pole correction and separated endpoint divisors recover the whole paired cycle, not the complete local primary algebras.
+
+The [linked horizontal quadric trace comparison](horizontal_quadric_trace_lattices.md) retains the actual two endpoint ideal lattices and torsion-residual extension, with normal jet ranks from the same coefficient intervals. It does not imply that one extreme must be vertical.
