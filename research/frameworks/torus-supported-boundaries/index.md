@@ -162,6 +162,11 @@ restriction on a fixed involutive pair, not just independently general
 fibers. Recovering the
 full opposite-endpoint algebras and moving generators remains open.
 The [coefficient-ideal upper bound](../../results/positive_summand_upper_bound.md) now compares the positive rank and top splitting degree with actual joint coefficient colength, plane multiplicity and the two endpoint losses. The [full attachment relation bundle](../../results/tangent_attachment_reconstruction.md) recovers the generically curvilinear tangent as a negative section, and a nonconstant tangent from at most fifteen coefficients of the longer directional jet. These are conditional first-order necessities; the full algebras and higher jets are not thereby reconstructed.
+The [horizontal-end rescaling comparison](../../results/horizontal_end_rescaling.md)
+relates each raw vertical contact and residual cut to the actual local
+intersection on the projective quadric, and gives a strict total contact
+bound for two horizontal ends. It does not decide whether such ends
+can both occur.
 
 [R-0037](../../results/supported_hilbert_full_limits.md) supplies both full torus
 limits in the same supported incidence, retaining the Hilbert polynomial and

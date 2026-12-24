@@ -101,6 +101,11 @@ In the affine chart \(z=1\) the restriction is a weight polynomial
 in \(x,y\) with \(w=xy\); it contains \((y-x^3)^{c_P}\)
 so \(\lambda_P\ge3c_P\). Reversal gives
 \(4d_P-\lambda_P\ge3c_P\). Summing proves the bound.
+The source *STCI-horizontal-ends.md*, §3 gives an alternative
+weight-only comparison by moving the test quadric, taking a degree-three
+plane cover and blowing up its incoming origin; the simultaneous class
+calculation above retains the stronger three-row bound. The alternative
+source argument is not a separate accepted proof route here.
 
 For both horizontal ends write \(W\) for the sum of the two
 weight spans. Restrict the homogenized normalized pair to the
@@ -118,6 +123,10 @@ and \(j_0,j_\infty\) at the ends. The local identity is therefore
  E_0+E_\infty=rW+J+j_0+j_\infty.
 \]
 It uses the two rows themselves, not their separate endpoint fibers.
+The [strict contact and local rescaling refinement](horizontal_end_rescaling.md)
+shows that equality with W is impossible for a singleton with both ends
+horizontal and determines the difference between the raw and projective
+residual intersection lengths at each horizontal end.
 
 ## When the two outer cubics are forced by tangent motion
 
