@@ -155,9 +155,17 @@ the per-source disposition and replay details.
   source's alternative degree-three-cover/blowup proof of the weight-only
   bound (retained there as the source comparison, not a new proof route). Fixed saturated fibers and contact counts in the control
   do not assert fixed higher endpoint jets; the example has additional lines.
-  Remaining focused source comparisons: `pure-powers-and-endpoint-contact.md`
-  and `quadric-endpoints.md` (weighted contact, conductor, partitions),
-  `normal-directions-and-the-moving-resultant.md` (full paired cycle
+  Batch 11e reconciles `pure-powers-and-endpoint-contact.md` and
+  `quadric-endpoints.md` in
+  [R-0180](../../results/weighted_endpoint_conductor_cutoffs.md) and
+  [R-0181](../../results/endpoint_spectral_partitions.md): whole-arrangement
+  weighted conductor cutoff, regular-end symmetry, fixed-curve/cusp and
+  quartic–quintic recovery, fixed-factor threshold, Jordan dominance and
+  jumps, actual projective equal-block Gram divisibility. The fixed-series
+  Wronskian test leaves its special points open. The even-degree radical
+  control has residual support; no generic partition theorem for arbitrary
+  separated endpoint algebras is asserted.
+  Remaining focused source comparisons: `normal-directions-and-the-moving-resultant.md` (full paired cycle
   recovery and direction controls), and `paired-secant-resultants.md`
   with `normal-map-reconstruction.tex` (exceptional cycle comparison and
   contact graph reconstruction). Compare the

@@ -214,6 +214,7 @@ has the CI Hilbert polynomial in arbitrarily high degree and fails the
 splitting bound.
 
 The [upper movement bound](../../results/positive_summand_upper_bound.md) uses the joint coefficient ideal, endpoint interpolation and Gorenstein duality to bound the same splitting above; it also supplies an exact least-positive-degree syzygy test. The [tangent reconstruction](../../results/tangent_attachment_reconstruction.md) identifies the first-order relation bundle from the full vertical components of a curvilinear-generic singleton. It does not infer higher layers or realize arbitrary attachments.
+The [weighted endpoint cutoff R-0180](../../results/weighted_endpoint_conductor_cutoffs.md) extends the degree constraint to whole arrangements and yields exact local conductor powers at regular weighted initial ends and branchwise splitting symmetry when both ends are regular. The [Jordan constraint R-0181](../../results/endpoint_spectral_partitions.md) forces a spectral section of an actual singleton to jump somewhere on the completed orbit. Equal-block residual divisibility pertains to the actual projective algebra.
 
 For multiple supports, [orbit endpoint interpolation](../../arguments/torus/orbit_endpoint_interpolation.md#the-interpolation-formula)
 recovers each splitting and the pencil of transverse fiber modules.

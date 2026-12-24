@@ -598,3 +598,5 @@ length does. A construction must recover two compatible homogeneous
 equations; an obstruction must prove that no allowed moving family has
 such an image, or must force an actual residual curve downstairs.
 None of these implications is established here.
+
+The [whole-arrangement weighted conductor cutoff](weighted_endpoint_conductor_cutoffs.md) uses a simultaneous weighted monomial basis at each end to bound the top splitting degree. A regular weighted initial CI pair yields equality of the local conductor with a parameter power at that end; regularity at both ends yields branchwise degree symmetry. This is a special case with those verified initial hypotheses, not a scalar conductor replacement in general.

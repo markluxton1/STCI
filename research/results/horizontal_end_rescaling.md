@@ -92,7 +92,7 @@ The strict inequality and local index comparison do not rule out
 two horizontal ends. The moving-jump control has extra projective
 lines, and its open-orbit length is not the required entire-cycle
 length. It fixes saturated endpoint fiber ideals, with no claim of fixing full
-completed attachments or all higher jets. The simultaneous bounds and the
+completed attachments or all higher jets. The [endpoint spectral partition theorem](endpoint_spectral_partitions.md) complements this comparison with a necessary spectral-section jump for every actual singleton and local divisibility for equal-block projective residual cuts. The simultaneous bounds and the
 two-cut measurement in R-0175 retain their original scope.
 
 ## Review

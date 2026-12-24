@@ -279,3 +279,5 @@ uses the top splitting degree and plane multiplicity for singleton pairs.
 The [first-order relation bundle](orbit_tangent_attachment_reconstruction.md)
 retains the actual vertical attachments before truncation and reconstructs
 the tangent of a generically curvilinear singleton by residual linkage.
+
+The [weighted cutoff and regular-end duality](weighted_endpoint_conductor_cutoffs.md) compare the saturated fiber monomial degrees with the full projective conductor, independently of the positive-rank estimate; they apply to whole arrangements. The [fixed endpoint curve contact test](weighted_endpoint_curve_contact.md) recovers the quartic–quintic multiplicities using the weighted cutoff and primitive normal rows.
