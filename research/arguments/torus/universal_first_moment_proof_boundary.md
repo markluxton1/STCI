@@ -66,6 +66,7 @@ The [reviewed first-moment theorem](chow_arrangement_moments.md)
 proves balance when the ideal is torus-invariant, when an actual generator
 is an eigenform, or when the specified pair of coordinate congruences
 holds. The whole reduced CI arrangement is invariant, hence covered.
+The [middle-cubic directional equality criterion](../../results/middle_cubic_fibers_and_balanced_detection.md) forces whole-cycle balance when the degree of the middle-character minimal polynomial satisfies 2ℓ=b. Its sufficient two-level test instead yields an embedded balanced fiber and need not balance the entire cycle.
 The [PR #173 cycle-first argument](chow_realization_moment_separation.md)
 gives further \((3,4)\) and \((4,4)\) coverage at the scope of its
 recorded independent reconstruction, retaining the declared inherited inputs. The \((4,4)\) diagonal is separately excluded by R-0022.
@@ -220,6 +221,7 @@ source would give a locally closed affine-plane Hilbert image mapping
 with generic degree two to its cycle surface, with a ramified boundary
 on a proper model, rather than a birational symplectic resolution.
 
+The [generic local colength criterion](../../results/bounded_support_and_generic_colength.md) specifies full paired weighted support for an actual proper pair by truncated rank bounds and degree exhaustion, without asserting existence.
 The [full-support compatibility refinement](full_translated_support_compatibility.md)
 compresses support recognition to \(K_s(xy,zw)M_{12}\in(F,G)\)
 and \(xyM_{12}-2zwM_{03}\in(F,G)\), where \(K_s\) lists allowed

@@ -411,12 +411,15 @@ Actual reduced and mixed controls have no balanced divisor in the
 quadric scheme image although their full cycle balances and their
 natural graph retains a full fiber. This is not an obstruction to
 arbitrary embedded subcycle linkage or a new nonzero-moment theorem.
+The [middle-cubic bound](../../results/middle_cubic_fibers_and_balanced_detection.md) forces balance in the equality case and gives conditional full-fiber tests. Its nonzero-moment control shows that pure-power row selection can fail even after reducing the repeated first row. The grouped residue quotient and additive-compound criterion test prescribed sizes of balanced subcycles in an actual CI without proving their existence in the mixed nonzero-moment sector.
 The [normal-motion restriction](../../arguments/torus/normal_motion_endpoint_restriction.md)
 and [higher-order attachment](../../arguments/torus/quadric_higher_order_attachment.md)
 retain different parts of the two original equation restrictions.
 The image condition recovers zero moment as an equivalence. R-0089
 has nonzero opposite endpoint residues and fails the one-sided lift
 at the distinguished cut.
+
+The [bounded support and generic colength test](../../results/bounded_support_and_generic_colength.md) recovers k distinct marks using degrees through 3k (sharp on a common quadric), and prescribes the weighted cycle by local ranks plus properness and degree exhaustion. The local length test does not split longitudinal coefficients.
 
 The [full-support compatibility test](../../arguments/torus/full_translated_support_compatibility.md)
 uses a Jacobian-weighted squarefree spectral equation and the full

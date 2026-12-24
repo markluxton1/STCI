@@ -188,3 +188,5 @@ This detects loss of a shared fifth section and constrains the actual
 leading equation module, with no generic curvilinearity required.
 It does not supply independent vanishing of the spectral period or
 exclude a singleton CI.
+
+The [grouped residue lift](grouped_residue_balanced_factors.md) extends the class and alternating-product comparison linearly to partial multiplicity vectors, with a separate fifth coordinate for each chosen group. These group quotients do not give a general balanced-subcycle existence statement.

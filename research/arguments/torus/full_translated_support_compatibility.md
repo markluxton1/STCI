@@ -351,3 +351,5 @@ nonreduced support. The primary statement of Theorem 4.4 was checked
 with its actual ordered sequence and its Koszul-cycle, rather than
 free-resolution, scope. The [literature review](../../literature/full_support_compatibility_review.md)
 records the corresponding geometric comparison and recommended use.
+
+The [generic-slice finite colength test](top_products_and_generic_colength.md#exact-finite-local-colength-test) prescribes actual lengths at distinct marks using truncated local ranks and global degree exhaustion for a proper pair. It is complementary to the support-only Jacobian criteria here.

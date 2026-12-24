@@ -159,3 +159,7 @@ mathematical rank.
 ## Specified finite maps
 
 - [STCI-R-0172 — Full finite fibers of actual translated-cycle equations and noncyclic projection controls](full_fiber_descent_and_projection.md).
+
+- [STCI-R-0173 — Middle-cubic directional bounds and detection of balanced embedded groups](middle_cubic_fibers_and_balanced_detection.md).
+
+- [STCI-R-0174 — Sharp reduced mark separation and exact finite generic colength tests](bounded_support_and_generic_colength.md).
