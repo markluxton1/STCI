@@ -367,9 +367,9 @@ supplies the minimum degree assumption for putative STCI pairs.
 Source: December 19 pilot note STCI-fifth-coordinate.tex, version 0,
 pages 1–6 (reconciled against PR #231). No priority claim; the
 literature comparison locates the established filtration and ribbon
-theorems, not the short-stage graph-descent conclusion. The
-rank-jump and genus-one section comparisons are distinct further
-source-review targets.
+theorems, not the short-stage graph-descent conclusion. The distinct [rank-jump and complementary equation tests](first_loss_complementary_equations.md)
+and [genus-one section comparison](../arguments/normal-geometry/genus_one_missing_section.md)
+now reconcile the remaining three December 19 source notes.
 
 ## Limitations
 

@@ -77,16 +77,20 @@ Original names below omit the common `STCI-` prefix; the supplied files
 are recoverable in the Library at version 0. The reconciliation PR carries
 the per-source disposition and replay details.
 
-- **First loss of a fifth coordinate.** The
+- **First loss of a fifth coordinate — reconciled.** The
   [graph quadrics and third-stage theorem](../../results/early_fifth_coordinate_loss.md)
   reconciles the full fifth-coordinate.tex note, including the degree-one
-  ribbon criterion and triple control. The separate rank-jump.tex,
-  jump-pairing.tex and genus-one-sections.tex remain for comparison with
-  [the penultimate obstruction](../../results/penultimate_coordinate_sections.md)
-  and [endpoint marked pairing](../../arguments/torus/higher_nilpotent_marked_pairing.md):
-  stage bounds, jump pairing and genus-one excess, not implied just
-  by the graph-quadric result. Continue with these before advancing
-  to the finite-fiber group.
+  ribbon criterion and triple control. Batch 9b reconciles rank-jump.tex
+  and jump-pairing.tex in [R-0171](../../results/first_loss_complementary_equations.md):
+  cubic/Tor and complementary tests, uniform interpolation bound, actual
+  residue class and five quartic leading multiples, with the shared-section
+  restriction for arrangements and the branchwise negative control.
+  [Genus-one sections](../../arguments/normal-geometry/genus_one_missing_section.md)
+  reconciles genus-one-sections.tex: ruling ratio, full Cartier cut,
+  two-plane rank test and exact residual determinant including singular
+  integral members. The stronger prior finite-colon linkage is reused,
+  not duplicated. These conditional tests do not exclude a new bidegree
+  or imply moment vanishing; continue to the finite-fiber group.
 - **Full finite fibers and balanced embedded subcycles.** Compare
   [spectral subcycle linkage](../../arguments/torus/spectral_subcycle_linkage.md)
   and [eigen-cut precision](../../arguments/torus/intrinsic_eigen_cut_precision.md)

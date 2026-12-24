@@ -289,3 +289,11 @@ contact points away from the endpoints. [R-0118](../../results/quartic_quintic_c
 excludes that profile with arbitrary contact. The generic nilpotence orders describe
 the local layers; flatness, saturation, and specialization of higher
 power quotients require separate conditions.
+
+
+The [first-loss complementary pairing](first_loss_complementary_pairing.md)
+uses the prescribed Jacobian-derived class, not an arbitrary marked
+annihilator, to time divisibility and recover the five leading quartic
+multiples. Its several-translate formulation requires a shared fifth
+section and distinguishes the unweighted multiplicity class from the
+weighted moment; it does not force the marked pairing to vanish.
