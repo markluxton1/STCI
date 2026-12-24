@@ -208,3 +208,91 @@ The symbolic identities involving $B,h,k$ and the affine rows, along with finite
 In particular every branch gives the **same** pair of equations on the right of (6), despite having a different matrix $B$. This is a compatibility of the lifted relations. The coefficient rows require the presentation by $F,G$. The abstract three-dimensional spaces or their moment kernels alone do not reconstruct those rows or decide which multiple structures occur.
 
 The [weighted Jacobian character test and compression](marked_character_and_residual_tests.md#exact-incidence-on-the-jacobian-span) recover the same trace components from a proper pair and give the stable test-curve zero spectra. The compression does not replace the higher endpoint determinant compatibility studied here.
+
+## All pole orders and the simple-label residual attachment
+
+Source: December 18–23 note **STCI-gluing-the-branch-determinants.md**,
+especially its final section. Use the established determinant frames,
+moment test and triple quotients above. These additional consequences
+retain every Laurent threshold and identify the residual attachment to
+a simple label, rather than just the log-adjoint jet measurements.
+
+Write $Y=Z_{\mathrm{red}}$, and let $\Delta_i^+=\Delta_i$ denote
+the plus-frame determinant. There is a difference between adding the individual ideals and taking the residual to the entire reduced union. Put $\mathcal M=\operatorname{Ann}_{\mathcal O_Z}\mathcal I_{Y/Z}$ and let $\nu:\widetilde Y\to Y$ be the normalization. By [closed-immersion duality](https://stacks.math.columbia.edu/tag/0E33)
+for $Y\hookrightarrow Z$ and the individual branches, and
+[finite-morphism duality](https://stacks.math.columbia.edu/tag/0AWZ)
+for the normalization of $Y$, after twisting by $d$ the inclusion is
+$$
+\bigoplus_i\mathcal D_i(d)\ \subseteq\ \mathcal M(d)
+\quad\longleftrightarrow\quad
+\nu_*\omega_{\widetilde Y}\ \subseteq\ \omega_Y.
+$$
+The quotient is supported at the two ends. The right side allows cancellation of principal parts between branches. In degree $j$ a term $t^{-h}D(c)$ in the plus frame becomes $s^{-l}\sum_i c'_i\Delta_i^-$ in the minus frame, where
+$$
+l=4(d-j)+2-h,\qquad c'_i=c_i v_i^{d-j}q_i^{l-1}. \tag{L1}
+$$
+Indeed the degree-$j$ transition multiplies a plus-frame coefficient
+by $W^{-j}$, $W=w/z$, while $\Delta_i^+=q_i^{-1}t^2W^{d}\Delta_i^-$.
+Substituting $W=v_it^4$ and $s=q_i/t$ gives this formula.
+The two moment tests (1) of the frame section above, with thresholds $h,l$, are necessary and sufficient. Explicitly, for each $h\in\mathbb Z$ the coefficient space is
+$$
+\left\{c:\ \sum_i c_i u_i^p v_i^r=0\ (3p+4r<h),\
+\sum_i c'_i (u_i^-)^p(v_i^-)^r=0\ (3p+4r<l),\ p,r\ge0\right\}.
+\tag{L2}
+$$
+Their direct sum describes all of $H^0(\mathcal M(j))$ since the punctured branches are disjoint, the coefficients there are Laurent polynomials and the largest-pole descent in the frame section above applies at either end (distinct $h$ give distinct $l$). Nonpositive thresholds impose no condition; sufficiently positive ones annihilate a separating basis on the finite mark set, so only finitely many thresholds contribute. This part is determined by the reduced arrangement and the twist. A realization by $F,G$ places this whole space inside one graded ring $A$.
+
+For $j=d-1$ one has $h+l=6$. A pair of distinct marks is separated
+by moments of weight at most four, so a nonzero pair coefficient
+tuple can cancel at most four orders at either endpoint.
+Only $(h,l)=(4,2),(3,3),(2,4)$ are possible; after the indicated
+coefficient rescalings the exact conditions are precisely the three
+middle rows of the adjacent-quotient table. Each is supplied by
+a first-triple section divided by $zw$. Thus the corresponding three
+cubic pencils detect *all* degree-$(d-1)$ adjoints supported on a
+specified pair. This does not exhaust larger support subsets, for
+which higher Laurent poles can cancel.
+
+The fixed-factor argument in §4 applies unchanged to any nonzero
+degree-$j$ class supplied by these Laurent tests on a subset $I$:
+every degree-$r$ form through the active reduced union annihilates
+this class. If $j+r<b$ the nonempty surface system has the common
+positive-degree factor $F/\gcd(F,\widehat H)$. The degree condition
+is on the homogeneous class, independent of its decomposition
+into pole terms.
+
+### Simple-label attachment and weighted separators
+
+Suppose $n_i=1$. Then $\Delta_i^+$ restricts to a unit on the punctured $C_i$, hence to a nonzero scalar times $t^{k_i^+}$. Define $k_i^-$ similarly. By the determinant transition,
+$$
+k_i^++k_i^-=4(a+b)-14.
+$$
+If $n_j>1$, the determinant on that branch belongs generically to the socle of a nonfield Artin local ring, so its restriction to the reduced branch is identically zero. In fact $(\Delta_j^\pm)^2=0$ by purity.
+
+At each end let $\sigma_i^\pm$ be the least weighted degree of a polynomial in the two corresponding mark coordinates that vanishes at all other marks and is nonzero at $i$. Give the coordinates weights $3,4$. Let $\rho_i^\pm$ be the same minimum with vanishing required only at repeated marks, with value zero for an empty set. These quantities are computed from the proposed cycle.
+
+For $R=Z:Y$ (residual of the **whole** reduction, not of an active subset), let $b_i^\pm$ be the length of $C_i\cap R$ at that end, taken as zero when empty. Then
+$$
+\boxed{k_i^\pm=\sigma_i^\pm+b_i^\pm,\qquad b_i^\pm\ge \rho_i^\pm.} \tag{L4}
+$$
+
+To prove it, work at the plus end and suppress the sign. Write
+$E=\widehat{\mathcal O}_{Z,p_0}$ and restrict the residual ideal
+$\mathcal M$ of $Z:Y$ in $Z$ to the active simple branch; its image
+in $k[[t]]$ is precisely $(t^{b_i})$. This order is finite since
+that branch is not in the support of the residual. By minimality of $\sigma_i$, evaluation at $i$ is a combination of evaluations at the other marks on all polynomials of weight $<\sigma_i$. Thus the moment test (1) gives $D(c)/t^{\sigma_i}\in E$ for some $c_i=1$. It still annihilates the ideal of $Y$ because $t$ is regular. On $C_i$ its order is $k_i-\sigma_i$, so $b_i\le k_i-\sigma_i$.
+
+Conversely, a separating polynomial of weight $\sigma_i$ gives a germ whose value on $C_i$ is $t^{\sigma_i}$ and whose other values vanish. Replace $U^pV^r$ by $t^{\sigma_i-3p-4r}y^pw^r$ and normalize. Multiply the germ by an element of $\mathcal M$ attaining order $b_i$ on $C_i$. The product annihilates $\mathcal I_{C_i/Z}$: it vanishes
+on all other generic factors since the multiplier vanishes on
+their reductions and $\mathcal M$ is annihilated by the nilradical.
+Purity and the determinant annihilator identity then make it
+a multiple of $\Delta_i$. This proves equality. Finally, that element of $\mathcal M$ vanishes on every repeated reduced branch. Expand its germ in $t,y,w$ and substitute $y=u t^3,\ w=v t^4$ on
+the reduced branches. The coefficient of $t^{b_i}$ is evaluation of
+a polynomial of weight at most $b_i$, nonzero at $i$ and zero at all
+repeated marks. This proves the lower bound.
+
+Accordingly every simple label must satisfy
+$$
+\sigma_i^++\sigma_i^-+\rho_i^++\rho_i^-\ \le\ 4(a+b)-14.
+$$
+There is equality with the two $\sigma$ terms alone if the cycle is reduced. The presence of a repeated label costs at least three additional orders at each end. For an entirely repeated cycle this last test has no simple label to which it can apply. The line bundles and the moment tests still hold, and they alone do not settle singleton realization.

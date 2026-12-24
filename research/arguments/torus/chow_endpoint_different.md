@@ -250,3 +250,5 @@ at the two projection fibers. The [embedded length two](quartic_hilbert_chow_lim
 instead belongs to their flat torus limits. Formula (2) tests an
 already given Chow-matched pair. A global equation bound ruling out
 the single-translate value in arbitrary degrees is still open.
+
+The [active-subset determinant filtration](embedded_jacobian_endpoint_cuts.md#4-where-is-the-extra-dimension-coming-from) refines the full-support different argument to a fixed active subset and specifies the actual torsion module of the embedded Jacobian cut.
