@@ -249,6 +249,15 @@ shows that these special factor loci are not necessary for reduced CI
 realization; the surviving chord equation is framed, and simple cut
 lengths do not determine repeated scheme structure.
 
+The [five-contact last-layer test](results/five_contact_last_layer.md)
+has the additional fixed generic curvilinear direction of the
+quartic–quintic example. It gives a nonzero-shear hidden quintic
+from the actual embedded truncation, not from the cycle alone.
+The [relative-linkage scheme-fiber proof](arguments/torus/quartic_quintic_relative_chow_tangent.md)
+and [cubic-socle geometric-point proof](arguments/torus/cubic_socle_contact_recovery.md)
+give characteristic-zero alternatives to the existing full Chow
+minor and return-link classification.
+
 The [conjugate-pair section hull](results/sign_symmetrized_source_defect.md),
 [actual-family specialization maps](arguments/normal-geometry/source_specialization_and_linkage.md)
 and [integral first-jet product](results/integral_first_jet_lifting.md)

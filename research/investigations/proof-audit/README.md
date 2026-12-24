@@ -261,16 +261,25 @@ the per-source disposition and replay details.
   trace discriminant and critical-value coframe. These are automatic
   for positive marked weights, not an actual CI-locus characterization.
   The seven-source endpoint/logarithmic group is reconciled.
-- **Low-degree alternative proofs and explicit controls.** Compare
-  [R-0147](../../results/quartic_quintic_ideal_fiber.md)
-  and [quartic ancestor direction reduction](../../results/quartic_ancestor_direction_reduction.md)
-  with `R0147-geometric-proof.md`, `normal-determinant-45.md`,
-  `five-contacts.tex`, `fivefold-trace.tex`, `forced-divisor.tex`,
-  `triple-quartics.tex`: relative-linkage tangent proof, conormal
-  determinant, contact recovery, weighted group trace, last-layer
-  products and triple-source gluing. The retained short-graph diagnostic
-  checks its own coefficient system, not the unreviewed geometric
-  comparison or a replacement for the accepted full Chow minor.
+- **Low-degree alternative proofs and explicit controls.** Batch 14a
+  reconciles `R0147-geometric-proof.md`, `normal-determinant-45.md`,
+  `five-contacts.tex`, `forced-divisor.tex`. The two new
+  characteristic-zero routes of [R-0147](../../results/quartic_quintic_ideal_fiber.md)
+  use actual relative linkage and cubic-socle contact recovery.
+  The original full Chow minor and wider-characteristic
+  geometric-point route remain. The short-graph diagnostic checks
+  its own coefficient system, not a general comparison theorem.
+  The [primitive determinant](../../arguments/torus/quartic_quintic_normal_determinant.md)
+  retains exact quotient degrees and socle attachments.
+  [R-0197](../../results/five_contact_last_layer.md) gives the
+  prescribed first-direction last-layer bound and the hidden quintic
+  of the nonzero-shear powered control. A missing proportional-st
+  case in the source contact recovery was repaired by the
+  irreducibility of the quartic. The fixed-cycle origin and
+  residual trace comparison is owned by the
+  [actual source deformation account](../../arguments/torus/actual_ci_chow_deformation_geometry.md#fixed-origin-and-subtraction-of-a-first-residual-trace).
+  Remaining sources: `fivefold-trace.tex`, `triple-quartics.tex`
+  and verification scripts (weighted trace and numerical layers).
 
 All 14 Python programs introduced or changed during Batches 1–7 passed their
 default replays; the additional orbit-weight family mode passed as well.

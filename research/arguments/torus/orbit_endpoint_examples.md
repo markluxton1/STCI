@@ -234,3 +234,5 @@ at \(c=0,1\). The all-\(c\)
 argument and the inference from global degree are the proofs above.
 
 The [full equation-space rank-window test](pooled_equation_gap_certificates.md#the-powered-quartic-quintic-control-for-every-nonzero-shear-parameter) handles every nonzero scalar shear and all homogeneous choices of generators. It does not recover the earlier withdrawn exact splitting tables.
+
+The [hidden quintic recovery](five_contact_last_layer.md#the-length-six-truncation-determines-the-hidden-quintic) uses the actual embedded length-six generic truncation of the nonzero-shear powered pair. This is not recovery from its fixed cycle alone.

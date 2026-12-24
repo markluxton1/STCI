@@ -199,3 +199,5 @@ run `python3 research/computations/verify_stci_equation_spaces.py`
 for the powered quartic–quintic example with nonzero shear. The
 computation checks nonzero monomial minors and the augmented larger
 minor ranks; it does not recover the withdrawn exact splitting tables.
+
+The [geometric Chow tangent proof](../arguments/torus/quartic_quintic_relative_chow_tangent.md) independently proves the characteristic-zero scheme-fiber result using the necessary full-Chow-fixed plane section and dual-number linkage. The short-graph replay remains its own diagnostic, not a general comparison theorem.
