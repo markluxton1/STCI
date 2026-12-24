@@ -71,8 +71,8 @@ duplicate side chat, 16 Python programs and one JSON certificate).
 This is a **bounded source audit**, not a claim of exhaustive chat coverage
 or acceptance of the mathematics in the original notes. Existing Result
 statements, proof routes and strategic priorities remain authoritative.
-The following are grouped retrieval targets for a later source-proof
-comparison, not six newly established mechanisms or six strategic tasks.
+The following records the dispositions of the grouped source-proof
+comparisons. They are not six new mechanisms or six strategic tasks.
 Original names below omit the common `STCI-` prefix; the supplied files
 are recoverable in the Library at version 0. The reconciliation PR carries
 the per-source disposition and replay details.
@@ -90,7 +90,7 @@ the per-source disposition and replay details.
   two-plane rank test and exact residual determinant including singular
   integral members. The stronger prior finite-colon linkage is reused,
   not duplicated. These conditional tests do not exclude a new bidegree
-  or imply moment vanishing; continue to the finite-fiber group.
+  or imply moment vanishing.
 - **Full finite fibers and balanced embedded subcycles — reconciled.** Batch 10a
   reconciles `common-finite-maps.tex` and `last-power.tex` in
   [R-0172](../../results/full_fiber_descent_and_projection.md): specified
@@ -194,7 +194,7 @@ the per-source disposition and replay details.
   Compare [transverse evaluation](../../arguments/torus/transverse_chow_moment_realization.md),
   [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md)
   and [ambient quotient fans](../../arguments/torus/marked_ambient_quotient_fans.md)
-  with the remaining sources below. Batch 12a reconciles
+  with the additional sources below. Batch 12a reconciles
   `arrangement-generators.tex`, `verify_arrangement_generators.py`,
   `generic-ideal.tex`, and `five-marks.tex` in
   [R-0186](../../results/sharp_arrangement_generator_bounds.md),
@@ -278,8 +278,21 @@ the per-source disposition and replay details.
   irreducibility of the quartic. The fixed-cycle origin and
   residual trace comparison is owned by the
   [actual source deformation account](../../arguments/torus/actual_ci_chow_deformation_geometry.md#fixed-origin-and-subtraction-of-a-first-residual-trace).
-  Remaining sources: `fivefold-trace.tex`, `triple-quartics.tex`
-  and verification scripts (weighted trace and numerical layers).
+  Batch 14b reconciles `fivefold-trace.tex`, `triple-quartics.tex`
+  and their original two exact verification scripts.
+  [R-0198](../../results/triple_quartic_interpolation.md) owns generic
+  triple interpolation, the forced two-chart numerical strata, and the
+  exact rank certificate. [R-0199](../../results/fivefold_weighted_trace.md)
+  owns the embedded-double weighted boundary obstruction and arbitrary-degree
+  connecting-map criterion. Both retain the known quartic-carrier exclusion
+  and the distinct terminal/Fitting and common-ancestor owners.
+  The six-source low-degree group is reconciled.
+
+All identified pending source groups in this reconciliation pass now have
+dispositions in the existing proof owners, with the checked limitations
+and withdrawn or unpromoted claims recorded above. This closes the source
+consolidation pass, not the mathematical research questions or a claim
+that every prior conversation has been independently recovered.
 
 All 14 Python programs introduced or changed during Batches 1–7 passed their
 default replays; the additional orbit-weight family mode passed as well.

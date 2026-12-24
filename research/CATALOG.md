@@ -206,6 +206,8 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0195](results/homogeneous_logarithmic_adjoints.md) | Contact-forced adjoints and homogeneous lifts of logarithmic zero tests | smooth endpoint contact and orbit count: accepted; signed saturation and gradient test: accepted; opposite-pair determinant: accepted; occupied-direction normalized lift: accepted; independent plane test: accepted; whole-pencil identity and explicit controls: accepted | [scope](results/homogeneous_logarithmic_adjoints.md#scope) |
 | [STCI-R-0196](results/logarithmic_zero_scheme_duality.md) | Stable logarithmic zero scheme: residue duality and trace discriminant | normal determinant and exact cokernel: accepted; perfect stable residue pairing: accepted; universal log Kodaira-Spencer quotient and trace discriminant: accepted; critical value coframe: accepted; actual equation comparison: accepted | [scope](results/logarithmic_zero_scheme_duality.md#scope) |
 | [STCI-R-0197](results/five_contact_last_layer.md) | Five-contact last-layer bound and recovery of a hidden quintic | last layer of the chosen curvilinear direction: accepted; endpoint separator and opposite partner: accepted; unique hidden quintic from length-six truncation: accepted | [scope](results/five_contact_last_layer.md#scope) |
+| [STCI-R-0198](results/triple_quartic_interpolation.md) | Quartic interpolation through a generic triple and the fivefold numerical layers | generic containing-quartic interpolation: accepted; two-chart forced numerical layers: accepted; classification and exact rank certificate: accepted | [scope](results/triple_quartic_interpolation.md#scope) |
+| [STCI-R-0199](results/fivefold_weighted_trace.md) | Early weighted fivefold obstruction and arbitrary-degree connecting-map test | weighted sequence and duality: accepted; moving direction: accepted; constant mixed section: accepted; arbitrary-degree connecting-map criterion: accepted | [scope](results/fivefold_weighted_trace.md#scope) |
 
 ## Arguments
 
@@ -587,6 +589,13 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0197: last layer of the chosen curvilinear direction; joint premises []; proof `research/arguments/torus/five_contact_last_layer.md#last-nonzero-power-of-the-quadric`; review accepted, reconstructed at `#review`.
 - STCI-R-0197: endpoint separator and opposite partner; joint premises []; proof `research/arguments/torus/five_contact_last_layer.md#endpoint-separators-force-the-opposite-partner`; review accepted, reconstructed at `#review`.
 - STCI-R-0197: unique hidden quintic from length-six truncation; joint premises []; proof `research/arguments/torus/five_contact_last_layer.md#the-length-six-truncation-determines-the-hidden-quintic`; review accepted, reconstructed at `#review`.
+- STCI-R-0198: generic containing-quartic interpolation; joint premises []; proof `research/arguments/residuals/triple_quartic_interpolation.md#all-containing-quartics-by-two-normal-coefficients`; review accepted, reconstructed at `#review`.
+- STCI-R-0198: two-chart forced numerical layers; joint premises []; proof `research/arguments/residuals/triple_quartic_interpolation.md#the-numerical-specialization-and-its-two-chart-gluing`; review accepted, reconstructed at `#review`.
+- STCI-R-0198: classification and exact rank certificate; joint premises []; proof `research/arguments/residuals/triple_quartic_interpolation.md#exact-spaces-of-quartics-under-the-numerical-specialization`; review accepted, reconstructed at `#review`.
+- STCI-R-0199: weighted sequence and duality; joint premises []; proof `research/arguments/residuals/fivefold_weighted_trace.md#intrinsic-sequence-on-ambient-ideals`; review accepted, reconstructed at `#review`.
+- STCI-R-0199: moving direction; joint premises []; proof `research/arguments/residuals/fivefold_weighted_trace.md#moving-direction-three-tests-exact-elimination-cubic`; review accepted, reconstructed at `#review`.
+- STCI-R-0199: constant mixed section; joint premises []; proof `research/arguments/residuals/fivefold_weighted_trace.md#constant-direction-a-mixed-section`; review accepted, reconstructed at `#review`.
+- STCI-R-0199: arbitrary-degree connecting-map criterion; joint premises []; proof `research/arguments/residuals/fivefold_weighted_trace.md#arbitrary-degree-ambient-ideal-criterion`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -838,3 +847,5 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0195: no declared backlinks.
 - STCI-R-0196: no declared backlinks.
 - STCI-R-0197: no declared backlinks.
+- STCI-R-0198: no declared backlinks.
+- STCI-R-0199: no declared backlinks.

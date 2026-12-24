@@ -808,3 +808,12 @@ finite-field scan, or frozen transition coefficient.
 The original Bănică--Forster classification of the relevant structures remains
 the theoretical input. The conclusion excludes the stated multiplicity-five
 type on `C0`; it imposes no bound on other degree pairs.
+
+Two independent companion mechanisms retain the same forced numerical layers:
+[generic triple quartic interpolation](triple_quartic_interpolation.md) gives
+all containing quartics and the exact rank strata of the forced intermediate
+triple, while the [early weighted trace](fivefold_weighted_trace.md) uses
+the embedded double and the unique middle quotient to obstruct the fivefold
+before imposing terminal coefficients. The latter gives a necessary
+arbitrary-degree connecting-map test, not a new unrestricted exclusion.
+The terminal and Fitting calculations here remain separate.

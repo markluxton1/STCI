@@ -211,3 +211,7 @@ mathematical rank.
 - [STCI-R-0196 — Stable logarithmic zero scheme: residue duality and trace discriminant](logarithmic_zero_scheme_duality.md).
 
 - [STCI-R-0197 — Five-contact last-layer bound and recovery of a hidden quintic](five_contact_last_layer.md).
+
+- [STCI-R-0198 — Quartic interpolation through a generic triple and the fivefold numerical layers](triple_quartic_interpolation.md).
+
+- [STCI-R-0199 — Early weighted fivefold obstruction and arbitrary-degree connecting-map test](fivefold_weighted_trace.md).

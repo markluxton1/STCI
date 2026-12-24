@@ -39,3 +39,7 @@ no intrinsic-torus eigenquartic. A translated residual would force a
 weight-four generator. Non-quasi-cyclicity of the full module still
 requires an argument across multiplier degrees.
 [Residual degree and the endpoint test](../../arguments/local-cohomology/direction_and_apolarity.md#why-a-translated-quartic-cannot-be-the-ancestor-residual)
+
+Do not substitute the [embedded-triple interpolation rank strata](../../results/triple_quartic_interpolation.md)
+for the remaining common-ancestor equations: the former classify containing
+quartics under different numerical hypotheses.
