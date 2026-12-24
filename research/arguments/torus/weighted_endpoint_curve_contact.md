@@ -145,3 +145,5 @@ symmetry. The one-end contact test is only generic on a fixed
 curve and linear series except in specified examples such as
 the cusp. These restrictions on actual source pairs do not
 establish a universal nonexistence result.
+
+The [moving resultant quartic–quintic check](moving_orbit_resultant.md#quarticquintic-check) recovers the same two lengths by a different factorization. It does not replace the weighted conductor proof.

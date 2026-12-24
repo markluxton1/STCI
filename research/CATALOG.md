@@ -190,6 +190,8 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0179](results/horizontal_end_rescaling.md) | Strict two-end contact excess and local quadric rescaling identity | strict contact excess from invariant ideal exclusion: accepted; local rescaling via kernel and quotient lattice indices: accepted; moving interior jumps with fixed saturated endpoint fibers: accepted | [scope](results/horizontal_end_rescaling.md#scope) |
 | [STCI-R-0180](results/weighted_endpoint_conductor_cutoffs.md) | Whole-arrangement weighted endpoint cutoffs, regular-end duality and total contact | whole-arrangement weighted conductor cutoff: accepted; mark multiplicity and stable log-zero bounds: accepted; weighted plane interpolation and regular initial pair: accepted; exact local conductor and branchwise splitting symmetry: accepted; total-contact on a fixed endpoint linear series: accepted; cusp missing-coefficient obstruction at every torus point: accepted; two irreducible extremes numerical test: accepted; quartic-quintic multiplicity reconstruction: accepted | [scope](results/weighted_endpoint_conductor_cutoffs.md#scope) |
 | [STCI-R-0181](results/endpoint_spectral_partitions.md) | Fixed extreme factors, endpoint Jordan partitions and quadric residual divisibility | fixed extreme factor through a homogeneous degree cutoff: accepted; endpoint Jordan dominance and horizontal contact: accepted; partition jump and equal-block binary zero test: accepted; local equal-block Gram divisibility: accepted; even-degree control passing radical and quadric tests: accepted | [scope](results/endpoint_spectral_partitions.md#scope) |
+| [STCI-R-0182](results/normal_direction_vertical_cost.md) | Constant normal directions, vertical cycle cost and signed residual contact | balanced and quotient graph degree: accepted; vertical cost from the saturated primary flag and quadratic extension: accepted; signed contact balance: accepted; actual-pair controls: accepted | [scope](results/normal_direction_vertical_cost.md#scope) |
+| [STCI-R-0183](results/moving_orbit_resultant_recovery.md) | Moving orbit resultant and exact recovery of the paired cycle | scalar endpoint divisor and two quotient-blowup graph tests: accepted; pole-corrected moving factorization and length recovery: accepted; Chow extraction, log zeros and endpoint derivatives: accepted; same-scalar different-cycle controls and exact replay: accepted | [scope](results/moving_orbit_resultant_recovery.md#scope) |
 
 ## Arguments
 
@@ -504,6 +506,14 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0181: partition jump and equal-block binary zero test; joint premises [STCI-R-0040]; proof `research/arguments/torus/endpoint_spectral_partitions.md#a-quadric-section-jump-on-the-completed-orbit`; review accepted, reconstructed at `#review`.
 - STCI-R-0181: local equal-block Gram divisibility; joint premises []; proof `research/arguments/torus/endpoint_spectral_partitions.md#local-residual-length-divisibility-for-equal-blocks`; review accepted, reconstructed at `#review`.
 - STCI-R-0181: even-degree control passing radical and quadric tests; joint premises []; proof `research/arguments/torus/endpoint_spectral_partitions.md#a-boundary-control-passing-the-radical-and-quadric-tests`; review accepted, reconstructed at `#review`.
+- STCI-R-0182: balanced and quotient graph degree; joint premises []; proof `research/arguments/torus/normal_direction_contact_cost.md#balanced-versus-quotient-graph-degree`; review accepted, reconstructed at `#review`.
+- STCI-R-0182: vertical cost from the saturated primary flag and quadratic extension; joint premises [STCI-R-0077, STCI-R-0100]; proof `research/arguments/torus/normal_direction_contact_cost.md#a-constant-section-has-a-minimum-vertical-cost`; review accepted, reconstructed at `#review`.
+- STCI-R-0182: signed contact balance; joint premises []; proof `research/arguments/torus/normal_direction_contact_cost.md#signed-contact-balance-in-arbitrary-normal-orders`; review accepted, reconstructed at `#review`.
+- STCI-R-0182: actual-pair controls; joint premises []; proof `research/arguments/torus/normal_direction_contact_cost.md#actual-pair-controls`; review accepted, reconstructed at `#review`.
+- STCI-R-0183: scalar endpoint divisor and two quotient-blowup graph tests; joint premises []; proof `research/arguments/torus/moving_orbit_resultant.md#the-scalar-determinant-its-exceptional-coefficient-and-a-moving-direction-test`; review accepted, reconstructed at `#review`.
+- STCI-R-0183: pole-corrected moving factorization and length recovery; joint premises []; proof `research/arguments/torus/moving_orbit_resultant.md#one-moving-resultant-without-knowing-the-marks`; review accepted, reconstructed at `#review`.
+- STCI-R-0183: Chow extraction, log zeros and endpoint derivatives; joint premises []; proof `research/arguments/torus/moving_orbit_resultant.md#extracting-one-mark-all-marks-and-endpoint-divisors`; review accepted, reconstructed at `#review`.
+- STCI-R-0183: same-scalar different-cycle controls and exact replay; joint premises [STCI-R-0182]; proof `research/arguments/torus/moving_orbit_resultant.md#actual-pair-controls-and-exact-replay`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -634,7 +644,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0074: premise of STCI-R-0079 (endpoint contact, liaison residual genus, and canonical-module rigidity); uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
 - STCI-R-0075: uses: [STCI-R-0075, STCI-R-0076, STCI-R-0077] → [STCI-F-0007] (owner STCI-F-0007); uses: [STCI-R-0075, STCI-R-0076, STCI-R-0114] → [STCI-F-0005] (owner STCI-F-0005).
 - STCI-R-0076: uses: [STCI-R-0075, STCI-R-0076, STCI-R-0077] → [STCI-F-0007] (owner STCI-F-0007); uses: [STCI-R-0075, STCI-R-0076, STCI-R-0114] → [STCI-F-0005] (owner STCI-F-0005); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006); uses: [STCI-R-0076] → [STCI-I-0005] (owner STCI-I-0005).
-- STCI-R-0077: premise of STCI-R-0153 (residual symbols and the last layer); premise of STCI-R-0159 (generic layer annihilators and exceptional-fiber socle); uses: [STCI-R-0075, STCI-R-0076, STCI-R-0077] → [STCI-F-0007] (owner STCI-F-0007); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006); uses: [STCI-R-0077] → [STCI-F-0003] (owner STCI-F-0003).
+- STCI-R-0077: premise of STCI-R-0153 (residual symbols and the last layer); premise of STCI-R-0159 (generic layer annihilators and exceptional-fiber socle); premise of STCI-R-0182 (vertical cost from the saturated primary flag and quadratic extension); uses: [STCI-R-0075, STCI-R-0076, STCI-R-0077] → [STCI-F-0007] (owner STCI-F-0007); uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006); uses: [STCI-R-0077] → [STCI-F-0003] (owner STCI-F-0003).
 - STCI-R-0078: uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
 - STCI-R-0079: uses: [STCI-R-0074, STCI-R-0079, STCI-R-0082, STCI-R-0083, STCI-R-0084, STCI-R-0086, STCI-R-0087, STCI-R-0088, STCI-R-0089, STCI-R-0090, STCI-R-0091] → [STCI-F-0010] (owner STCI-F-0010).
 - STCI-R-0080: uses: [STCI-R-0076, STCI-R-0077, STCI-R-0078, STCI-R-0080, STCI-R-0081, STCI-R-0083, STCI-R-0084, STCI-R-0086] → [STCI-F-0006] (owner STCI-F-0006).
@@ -657,7 +667,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0097: premise of STCI-R-0022 (finite-source filtered contact and cubic determinant); premise of STCI-R-0022 (intrinsic contact-extension classification and quadric restriction); premise of STCI-R-0022 (rank-four local algebra and global exceptional-curve bound).
 - STCI-R-0098: premise of STCI-R-0022 (intrinsic contact-extension classification and quadric restriction); premise of STCI-R-0099 (retractions and exact local quadruple ideals).
 - STCI-R-0099: premise of STCI-R-0022 (intrinsic contact-extension classification and quadric restriction).
-- STCI-R-0100: premise of STCI-R-0019 (saturated flag multiplication determinant and residual cycle); premise of STCI-R-0166 (saturated rank-one flag and finite auxiliary quotient).
+- STCI-R-0100: premise of STCI-R-0019 (saturated flag multiplication determinant and residual cycle); premise of STCI-R-0166 (saturated rank-one flag and finite auxiliary quotient); premise of STCI-R-0182 (vertical cost from the saturated primary flag and quadratic extension).
 - STCI-R-0101: premise of STCI-R-0004 (full conductor specialization and torsion cosets).
 - STCI-R-0102: no declared backlinks.
 - STCI-R-0103: premise of STCI-R-0088 (marked row functional and global cofactor extension).
@@ -739,3 +749,5 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0179: no declared backlinks.
 - STCI-R-0180: no declared backlinks.
 - STCI-R-0181: no declared backlinks.
+- STCI-R-0182: premise of STCI-R-0183 (same-scalar different-cycle controls and exact replay).
+- STCI-R-0183: no declared backlinks.
