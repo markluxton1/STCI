@@ -112,6 +112,11 @@ The tangent budget is conditional, not a new singleton
 exclusion. The cut criterion detects actual generic length for
 a given pair, not realization from extremes or proposed marks.
 No universal fiber-descent assertion follows.
+The [horizontal-end rescaling theorem R-0179](horizontal_end_rescaling.md)
+adds strictness of the two-end balance for an actual singleton and an exact
+per-end comparison with the residual intersection on the projective quadric.
+The moving-jump control fixes saturated endpoint fibers and counts, not necessarily the
+full primary attachments, and has extra projective support.
 
 ## Review
 

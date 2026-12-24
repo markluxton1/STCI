@@ -147,8 +147,15 @@ the per-source disposition and replay details.
   remains unverified: *Why an invariant half cannot occur*, p. 10, was not
   recovered in this bounded pass; the accepted upper bound and powering
   argument do not require it. Retain R-0072's weaker sign bound.
-  Remaining focused source comparisons: `horizontal-ends.md` (joint cut
-  budget, rescaling and fixed-end controls), `pure-powers-and-endpoint-contact.md`
+  Batch 11d reconciles `horizontal-ends.md` in
+  [R-0179](../../results/horizontal_end_rescaling.md): strict two-end
+  contact excess, the exact local rescaling identity and the complementary
+  moving-jump family. Existing R-0175 owns the balance and tangent
+  inequalities, including a stronger per-end upper bound than the
+  source's alternative degree-three-cover/blowup proof of the weight-only
+  bound (retained there as the source comparison, not a new proof route). Fixed saturated fibers and contact counts in the control
+  do not assert fixed higher endpoint jets; the example has additional lines.
+  Remaining focused source comparisons: `pure-powers-and-endpoint-contact.md`
   and `quadric-endpoints.md` (weighted contact, conductor, partitions),
   `normal-directions-and-the-moving-resultant.md` (full paired cycle
   recovery and direction controls), and `paired-secant-resultants.md`

@@ -187,6 +187,8 @@ The [simultaneous endpoint contact budgets and survival tests](results/endpoint_
 
 The [smooth endpoint and fixed-quartic coefficient tests](results/smooth_endpoint_coefficient_roots.md) force survival of whole translates already on one equation under a joint degree bound and identify restricted test-quartic lengths by coefficient gcds; they do not assert extra marks exist.
 
+The [horizontal-end rescaling identity](results/horizontal_end_rescaling.md) measures the difference between raw residual contact and projective quadric intersection at each end. Two horizontal ends of an actual singleton must have strict contact excess. A residual-support control fixes the two saturated endpoint fibers while moving interior residual contacts; the full attachments are not claimed fixed.
+
 The [coefficient-ideal upper bound](results/positive_summand_upper_bound.md) complements the lower movement theorem using actual plane multiplicities and both endpoint attachments. The [tangent reconstruction](results/tangent_attachment_reconstruction.md) identifies a unique negative section of the first-order relation bundle in the generically curvilinear case; fifteen coefficients of the longer directional jet suffice for a nonconstant tangent. These constrain actual singleton pairs conditionally, not their existence.
 
 The [paired first-point-blowup conductor](arguments/torus/paired_endpoint_conductor_duality.md)

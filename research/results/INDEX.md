@@ -173,3 +173,5 @@ mathematical rank.
 - [STCI-R-0177 — Joint coefficient-ideal upper bound on positive summands and conditional powering](positive_summand_upper_bound.md).
 
 - [STCI-R-0178 — Tangent reconstruction and negative section from full vertical attachments](tangent_attachment_reconstruction.md).
+
+- [STCI-R-0179 — Strict two-end contact excess and local quadric rescaling identity](horizontal_end_rescaling.md).
