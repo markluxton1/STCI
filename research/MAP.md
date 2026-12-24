@@ -232,6 +232,16 @@ gives the full two-chart pole tests and exact residual separator on
 a simple label, not merely a scalar zero count or a general
 singleton exclusion.
 
+The [homogeneous logarithmic adjoints](results/homogeneous_logarithmic_adjoints.md)
+give conditional contact and gradient tests, actual opposite-pair
+determinants, the occupied-direction lift and the joint polynomial
+identity on the quadric pencil. The [stable logarithmic zero scheme](results/logarithmic_zero_scheme_duality.md)
+carries a perfect residue pairing and a distinct trace discriminant
+in the square of the universal log canonical line; the simple-zero
+critical-value coframe applies on the universal moduli. The latter
+geometry is automatic for positive weights and is not a CI
+realization criterion.
+
 The [simultaneous collision restrictions](arguments/torus/framed_collision_restrictions.md)
 test a common mate on detected carrier factors rather than isolated
 marked groups. The [actual collision smoothing](arguments/torus/actual_collision_smoothing.md)

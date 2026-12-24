@@ -205,3 +205,7 @@ mathematical rank.
 - [STCI-R-0193 — Embedded Jacobian endpoint cuts and conditional recovery of the CI](embedded_jacobian_endpoint_cuts.md).
 
 - [STCI-R-0194 — Complete Laurent determinant gluing and simple-label residual separators](laurent_determinant_gluing.md).
+
+- [STCI-R-0195 — Contact-forced adjoints and homogeneous lifts of logarithmic zero tests](homogeneous_logarithmic_adjoints.md).
+
+- [STCI-R-0196 — Stable logarithmic zero scheme: residue duality and trace discriminant](logarithmic_zero_scheme_duality.md).

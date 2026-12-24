@@ -185,3 +185,5 @@ intermediate cuts and the Picard obstruction forces strict loss at
 constant width. Independent review reconstructed the duality and
 Picard step. The [exact replay](../../computations/verify_occupied_quadric_residuals.py)
 checks the numerical profiles and normal gradients in the actual control.
+
+The [whole-pencil homogeneous identity](logarithmic_adjoint_lifting.md#whole-pencil-homogeneous-identity-for-the-two-boundary-choices) retains a joint degreewise lift at occupied members without dividing by their zero divisors.

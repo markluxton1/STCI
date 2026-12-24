@@ -147,11 +147,12 @@ $$
 The dimension after reduction modulo $s$ increases by one; the torsion
 length remembers the vanishing order.
 
-For comparison, put $V=k^N$, $U=\ker n$, and take the logarithmic normal quotient $\mathcal N_{\log}=(V\otimes\mathcal O_{\mathcal C})/\mathcal L^{-1}$, where the inclusion dualizes evaluation of the $\alpha_i$.
-They generate $\mathcal L$: on each stable component choose a
-finite flag and a label beyond it, yielding a nonvanishing section
-at ordinary points, and at marked points or nodes use a section
-with nonzero residue. The composition $\mathcal L^{-1}\to V\otimes\mathcal O_{\mathcal C}\xrightarrow{n}\mathcal O_{\mathcal C}$ is $\Omega_n$. Thus $\gamma:U\otimes\mathcal O_{\mathcal C}\to\mathcal N_{\log}$ has cokernel $\mathcal O_D$. Formula (3) places precisely that cokernel, tensored with the fixed socle line, in each endpoint cut. Counting the two ends separately would count the same condition twice.
+By the [universal logarithmic normal quotient](logarithmic_zero_scheme_duality.md#the-normal-determinant-and-its-cokernel),
+the cokernel of the map from the weighted character kernel to the
+logarithmic normal bundle is exactly the structure sheaf of the
+zero divisor. Formula (3) places this cokernel, tensored with the
+fixed socle line, in each endpoint cut. Counting the two ends
+separately would count the same condition twice.
 
 On a stable component place the direction toward infinity at infinity. For each finite flag at position $a$, let $I_a$ consist of labels beyond it. The coordinates $\rho_i$ in the frame $dT$ are $1/(T-a)$ on $I_a$ and zero for labels outside the descendant branches. This follows from opposite node residues. In particular the formula works on an exceptional component in its own coordinate. Positive weights ensure that no mark or node is a log zero.
 

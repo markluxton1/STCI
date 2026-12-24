@@ -700,6 +700,13 @@ determine the CI; abstract torsion does not. The
 recovers every pole order and the residual attachment degree on
 a simple label. It is not a condition on entirely repeated cycles.
 
+The [homogeneous logarithmic adjoint lifts](../../results/homogeneous_logarithmic_adjoints.md)
+retain the actual same two equations at ordinary and exceptional
+net zeros and throughout the quadric pencil, with conditional
+contact/gradient and opposite-pair tests. The [logarithmic zero scheme](../../results/logarithmic_zero_scheme_duality.md)
+owns the stable residue pairing, log Kodaira–Spencer quotient and
+trace discriminant, separate from actual CI incidence.
+
 In the [reduced quartic case](../../arguments/torus/arrangement_strata_and_orders.md#2-intrinsic-endpoint-planarity-and-the-four-component-threshold),
 nonvertical collinearity in both endpoint planes gives gluing lengths
 \((18,18)\). For four distinct interior marks, collinearity in both planes

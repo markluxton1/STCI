@@ -249,10 +249,18 @@ the per-source disposition and replay details.
   weighted simple-label residual attachment. The determinant and
   adjacent triple accounts retain their existing proofs. Neither
   abstract torsion nor the log zero scheme reconstructs the CI.
-  Remaining sources: `forcing-logarithmic-adjoints.md`,
-  `log-normal-determinant.md`, `log-zeros-and-adjoints.md`,
-  `logarithmic-differentials.md`: contact refinements, residue and
-  discriminant sections, and whole-pencil identities.
+  Batch 13b reconciles `forcing-logarithmic-adjoints.md`,
+  `log-normal-determinant.md`, `log-zeros-and-adjoints.md` and
+  `logarithmic-differentials.md`. [R-0195](../../results/homogeneous_logarithmic_adjoints.md)
+  owns the actual contacts and opposite-pair determinant, ordinary
+  and exceptional homogeneous adjoint lift (including the independent
+  plane and whole-pencil identity), and checked polynomial controls.
+  The known slope and compression bounds retain their owners.
+  [R-0196](../../results/logarithmic_zero_scheme_duality.md) owns the
+  universal normal cokernel, perfect stable residue pairing, distinct
+  trace discriminant and critical-value coframe. These are automatic
+  for positive marked weights, not an actual CI-locus characterization.
+  The seven-source endpoint/logarithmic group is reconciled.
 - **Low-degree alternative proofs and explicit controls.** Compare
   [R-0147](../../results/quartic_quintic_ideal_fiber.md)
   and [quartic ancestor direction reduction](../../results/quartic_ancestor_direction_reduction.md)
