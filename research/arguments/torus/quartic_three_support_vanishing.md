@@ -179,3 +179,5 @@ positive-degree mate for this quartic embedding and its projective
 equivalents. Thus a remaining candidate has exactly two distinct paired
 supports, with distinct spectral marks. No such source or nonzero moment
 is asserted to exist, and the argument makes no higher-degree claim.
+
+The [five-mark conic and graph account](five_mark_graph_ideals.md) interprets this same weight table in the two quartic-net planes, proves the low-degree common-graph divisibility test, and retains the sixth-point ambiguity of the two conics.

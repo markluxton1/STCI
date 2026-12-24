@@ -494,3 +494,5 @@ the compensating zero. Requiring an additional numerator order, or
 vanishing of the whole weighted residue functional, fails on that actual
 balanced family. These observations describe the marked presentation
 even when the scalar at the unit vanishes.
+
+For a different proof of the reduced (4,5) exclusion, the [five-mark common-graph argument](five_mark_graph_ideals.md#a-common-graph-forces-all-low-degree-equations) shows all quartic and quintic containing equations have a common factor. It does not cover the arbitrary primary algebras in the actual thickened pair.

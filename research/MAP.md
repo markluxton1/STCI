@@ -208,6 +208,8 @@ nonzero deficiency for a singleton.
 
 The provisional [cycle-first geometric account](arguments/torus/transverse_coefficient_realization_synthesis.md) compares the paired cycle with moving transverse neighborhoods, conormal maps and the same global equations in complementary product models. The [plane-family criterion](arguments/torus/plane_pencil_equation_bundles.md) distinguishes completion to a full fixed-type plane CI from triviality of the minimal generator bundles. The [marked configuration boundary](arguments/torus/marked_chow_configuration_boundary.md) and [opposite endpoint incidence](arguments/torus/marked_chow_endpoint_incidence.md) distinguish stable extension across collisions from actual embedded CI limits. The explicit nonzero source satisfies the necessary boundary and scalar identities.
 
+The [sharp arrangement generator theorem](results/sharp_arrangement_generator_bounds.md) identifies exact first and last degrees for general reduced and specified logarithmic-jet arrangements. The [monogenic graph extension](results/monogenic_transverse_graph_extension.md) requires the actual spectral generator and retains a fixed fourth-layer control with residual line. The [five-mark carrier test](results/five_mark_carrier_and_saturated_ideal.md) gives reduced common-factor and saturated-ideal recovery without claiming arbitrary prescribed thickening or a proper projective CI.
+
 The [actual paired marking pencils](arguments/torus/marked_pencil_test_curves.md)
 construct stable test curves over fixed arrangements, and the
 [relative log canonical pullback](arguments/torus/stable_marked_test_curve_pullback.md)
