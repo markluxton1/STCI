@@ -209,3 +209,5 @@ mathematical rank.
 - [STCI-R-0195 — Contact-forced adjoints and homogeneous lifts of logarithmic zero tests](homogeneous_logarithmic_adjoints.md).
 
 - [STCI-R-0196 — Stable logarithmic zero scheme: residue duality and trace discriminant](logarithmic_zero_scheme_duality.md).
+
+- [STCI-R-0197 — Five-contact last-layer bound and recovery of a hidden quintic](five_contact_last_layer.md).

@@ -401,3 +401,88 @@ support or settling the original STCI question.
 The [powered exceptional comparison](spectral_closure_degree_tests.md#powered-exceptional-cycles-full-nonclosure-and-spectral-closure)
 gives full Chow nonclosure in every type \((4,4n)\), while those
 same spectral polynomials admit reduced CI approaches of that type.
+
+## Fixed origin and subtraction of a first residual trace
+
+For a finite transverse flat block \(B_A\) over a local Artin algebra \(A\) over a field
+of characteristic zero, assume the whole Hilbert–Chow point is fixed
+at \(m[0]\). The fixed-origin section is scheme-theoretic:
+the ambient origin is contained in every such family, not only every
+geometric point. Indeed [Haiman, *t,q-Catalan numbers and the Hilbert
+scheme*, Proposition 2.10, pp. 215–216](https://math.berkeley.edu/~mhaiman/ftp/hilb-qtcat/discrete-math.pdf#page=15)
+proves that the scheme-theoretic punctual fiber \(P_m\) is reduced and
+that the reduced inverse image of \(P_m\) in the universal family is
+\(P_m\times\{0\}\), projecting isomorphically onto \(P_m\).
+Haiman's hypotheses are an algebraically closed field of characteristic
+zero or larger than \(m\). The resulting universal origin section can be
+pulled back before reducing \(A\). In the transverse function-field case
+one can first extend to an algebraic closure and then descend containment
+by faithful flatness.
+
+There is also a direct trace proof valid for this finite flat block.
+Lift a monomial basis including \(1\) from its central algebra. Since the
+cycle is fixed, all positive-degree monomials have zero trace. The trace
+of an ambient function vanishing at the origin is consequently \(m\)
+times the coefficient of \(1\) in its reduction in this basis. That
+coefficient vanishes since \(m\) is invertible. Thus restriction to the
+origin factors through \(B_A\); it is an augmentation
+\(B_A\twoheadrightarrow A\) with kernel \(\mathfrak n_A\).
+This argument uses the characteristic-zero norm/trace equivalence,
+as in sections above, and does not require curvilinearity.
+
+For an actual homogeneous Chow-fixed CI family, restricting the full
+Chow form to admissible general plane sections gives fixed plane Chow
+forms. The local factors of the generic transverse section have distinct
+reduced supports, and the preceding test on each factor shows the
+deformed equations contain the fixed reduced support generically.
+Over dual numbers purity of the fixed curve extends this containment
+through the endpoints. One fixed pencil is used only for necessary
+tests; no sufficiency for the full Chow map is asserted.
+
+If the block is a relative finite complete intersection, its Frobenius
+duality gives a free rank-one
+\(L_A=\operatorname{Ann}_{B_A}(\mathfrak n_A)\), reducing to the central
+socle. In fact an \(A\)-linear perfect pairing \(B_A\simeq B_A^\vee\)
+identifies \(L_A\) with
+\(\operatorname{Hom}_A(B_A/\mathfrak n_A,A)\);
+the dual of the split \(A\)-module quotient embeds as a direct summand.
+Therefore \(B_A/L_A\) is flat of rank \(m-1\).
+Multiplication by an ambient function \(h\) on \(L_A\) is the scalar
+\(h(0)\), so
+\[
+ \operatorname{Tr}_{B_A/L_A}(h)
+    =\operatorname{Tr}_{B_A}(h)-h(0).
+\]
+The first residual is again Chow-fixed as a transverse block.
+For \(m\ge2\) the fixed-origin section exists on it as well. There is no
+automatic iteration of this socle-removal argument: the residual need
+not be Gorenstein. The length-four examples
+\(K[v]/(v^4)\) and \(K[u,v]/(u^2,v^2)\) have residuals respectively
+\(K[v]/(v^3)\) and \(K[u,v]/(u^2,uv,v^2)\), with different nilradical
+multiplication.
+
+For a fixed smooth singleton \(C\), relative flatness, base-change and
+unique recovery of the two degree-labelled equations from the embedded
+once-linked curve were already proved in
+[the residual liaison owner](../residuals/residual_liaison.md#2-the-residual-uniquely-remembers-the-complete-intersection).
+The [penultimate equation bundle](../normal-geometry/penultimate_equation_bundle.md#detecting-the-last-step-on-a-fixed-embedded-curve)
+tests existence of a return link, not just local multiplicity. Do not
+replace these results by new conjectures about residual uniqueness.
+For \(2[Y]+[C]\), with \(Y\) reduced pure locally CM and \(C\) a smooth
+component, the relative line-layer construction over dual numbers
+generalizes the geometric-point construction in [R-0147](../../results/quartic_quintic_ideal_fiber.md#the-extra-layer-of-the-link):
+the first residual has a quotient layer on \(C_A\) of degree
+\(g(C)-1-(a+b-4)\deg C/2\). At the generic points of the reduced branches, the length-three and
+length-two central algebras are curvilinear (being Gorenstein); the fixed-Chow
+coordinate test and purity give the annihilator by \(I_{C,A}\).
+The exact relative proof and quotient tangent interpretation are in
+[the geometric Chow tangent proof](quartic_quintic_relative_chow_tangent.md).
+At larger singleton multiplicities the corresponding nilradical is
+not generally an \(\mathcal O_C\)-module.
+
+**Source.** `STCI-R0147-geometric-proof.md`, generalizations
+sections 1–7. The rectangular-CI differential, ambient trace jets and
+singleton return-link uniqueness already have their canonical proofs
+in this account and the cited owners. Only the fixed-origin section,
+first residual trace and the dual-number line-layer extension are
+additional here.

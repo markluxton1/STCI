@@ -346,3 +346,5 @@ residual twisted cubics on both quadrics, including repeated factors,
 and the torus contact length in characteristic five.
 
 The [two-contact reconstruction control](../arguments/torus/paired_contact_reconstruction.md#the-actual-quarticquintic-control) computes the normal graph on the heavier support and the projected residual resultants directly; it does not apply the sole-support endpoint correction.
+
+For the actual pair, the [primitive normal determinant](../arguments/torus/quartic_quintic_normal_determinant.md) computes its two conormal quotient degrees and exact endpoint attachment orders. The [last-layer comparison](five_contact_last_layer.md) uses the specific first normal relation to recover the hidden quintic of the nonzero shear powered control.

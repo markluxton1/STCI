@@ -26,6 +26,20 @@ proofs:
       state: accepted
       basis: reconstructed
       at: "#review"
+  - name: "relative-linkage geometric tangent proof in characteristic zero"
+    at: "research/arguments/torus/quartic_quintic_relative_chow_tangent.md#setup-and-statement"
+    using: [STCI-R-0089]
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
+  - name: "cubic-socle contact and second-order return, characteristic zero"
+    at: "research/arguments/torus/cubic_socle_contact_recovery.md#recover-the-direction-from-binary-quadratics"
+    using: [STCI-R-0089]
+    review:
+      state: accepted
+      basis: reconstructed
+      at: "#review"
 ---
 # The embedded quartic–quintic ideals over the opposite weighted pair
 
@@ -107,6 +121,15 @@ The two factors \(1-t^5\) and \(t(1+t^5)\) are coprime when the characteristic d
 
 Now \(f\cdot n=0\) forces \(F\) proportional to \(F_1\). With \(f=(1,0,0)\), the same cross product forces \(G\) proportional to \(xB+yE=G_1\) modulo \(F_1S_1\). Taking all pullbacks of this pair gives precisely the displayed family with parameter \(\lambda=r^{-5}\), and every such ideal occurs by R-0089. Distinct parameters give distinct quartic-generator lines since the coefficient of \(D\) is one and that of \(zH\) is \(\lambda\).
 
+The [independent cubic-socle contact proof](../arguments/torus/cubic_socle_contact_recovery.md)
+recovers the five intrinsic contact roots from actual last-layer
+products, then the quartic and quintic from second-order return
+in characteristic zero. This alternative is separate from the
+linkage proof above, which retains its wider characteristic scope.
+The [primitive normal determinant](../arguments/torus/quartic_quintic_normal_determinant.md)
+computes the two quotient degrees and the socle attachment
+orders of the explicit pair.
+
 ## The tangent space to the Chow fiber
 
 In characteristic zero, could this family exhaust the geometric points and still miss infinitesimal directions? The proper-CI parameter space is the open part of the projective bundle of quintic lines in \(S_5/F S_1\) over \(\mathbf P(S_4)\). It is smooth of dimension \(34+51=85\). The \(35+56=91\) raw coefficients give all its tangent directions, with a six-dimensional kernel from rescaling the equations and adding a linear multiple of \(F\) to \(G\). The projective Chow morphism is the resultant of the two binary forms restricted to a variable line. [Source parameter space](../arguments/torus/chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers) · [Line resultant](../arguments/equations/global_equations_and_constructions.md#p-033-the-global-chow-resultant-certificate)
@@ -128,9 +151,12 @@ matrix over \(\mathbb F_{1013}\) of rank 84, annihilating the six
 presentation directions and the \(\lambda\)-derivative. It also checks
 the rational first-jet blocks and the heavy second-jet identity. This is
 a finite diagnostic of a different normal-jet system, **not** a substitute
-for the full Chow differential above; the comparison of the two systems
-and the proposed alternative geometric proof have not been independently
-reviewed.
+for the full Chow differential above. The
+[independent relative-linkage tangent proof](../arguments/torus/quartic_quintic_relative_chow_tangent.md)
+now reconstructs the scheme-fiber tangent from a necessary consequence
+of fixing the full Chow form, actual dual-number linkage, and the
+return syzygy, without identifying arbitrary short-graph jet tests
+with the full Chow differential. It applies in characteristic zero.
 
 The tangent dimension of the fiber is thus at most one. The family parametrized by \(\lambda\) gives local dimension one and a nonzero tangent in the quartic line. Equivariance transports this computation to every closed point of the fiber. Each such local ring has dimension and embedding dimension one, hence is regular. The fiber is smooth over the algebraically closed field. The parameter is recovered regularly as \(\lambda=[z^3y]F/[x^2y^2]F\) on the quartic-generator line. The two morphisms are inverse on closed points and both schemes are reduced, proving the isomorphism. The same minor also proves smoothness in characteristic 1013.
 
@@ -160,3 +186,23 @@ The [mixed quintic family](../arguments/torus/quintic_mate_family.md#quartic-mat
 The residual quotient and its syzygies, the return link, both generator spaces, and the torus normalization were independently reconstructed. Direct mutual colons and Hilbert–Burch identities were also checked in Macaulay2 over the rationals and in characteristics 3, 5, 7 and 11. An independent calculation by deformation and interpolation of univariate resultants reproduced the displayed minor \(326\bmod1013\). Separate checks covered the presentation quotient, tangent-dimension argument, characteristic-three shears, mixed-quintic coefficient comparison, product over the reduced orbit, and the nonzero tangent at each Hilbert boundary point.
 
 The [two-contact normal graph control](../arguments/torus/paired_contact_reconstruction.md#the-actual-quarticquintic-control) computes the same pair’s balanced graph on the heavier branch from quadric and paired-secant cuts, not the full ideal fiber.
+
+The December 18–23 alternative relative-linkage and cubic-socle
+proofs were also subjected to independent creative, constructive,
+correctness, literature, editorial and final integrated critic
+review. Fresh independent verification reconstructed the
+full-Chow-fixed plane section and disjoint trace splitting,
+relative linkage flatness over dual numbers, the conormal
+modification and return syzygy, and the seven raw tangent
+vectors. In the cubic-socle argument the source omitted the
+proportional-st possibility for binary quadratics: the repaired
+proof excludes it using irreducibility of the quartic and
+its homogeneous coefficient relation. Independent symbolic
+checks verified the cross products, Segre factorization,
+coefficient matrix, determinants and second-order return
+identities. The original short-graph script was separately
+replayed (196 by 91, rank 84, seven independent kernel
+directions); that diagnostic remains distinct from a full
+Chow differential comparison. The alternative proofs concern
+characteristic zero, preserving the prior wider-characteristic
+classification and full Chow minor.

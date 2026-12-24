@@ -314,3 +314,5 @@ question one needs a nonempty balanced selection passing the
 simultaneously. Coefficient-scheme lengths alone are insufficient.
 
 The [pooled homogeneous coefficient gap ideals](pooled_equation_gap_certificates.md) extend the coefficient tests to all degree-b equation choices and give an exact uniform powered-family limitation of the fiber-only method; the intermediate ranks remain independent necessary input.
+
+The [five-contact last-layer comparison](five_contact_last_layer.md) sharpens the contact inequality for the specified generic curvilinear direction, including the local separator adjustment and hidden quintic of the nonzero-shear powered control.

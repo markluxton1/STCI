@@ -319,3 +319,5 @@ claim holds also over the branch scheme. The reviewer did not reprove the
 inherited full classifications or assert a scheme-level classification of
 the entire CI incidence. The generality and higher-degree discussion
 preserves those boundaries.
+
+The [relative-linkage tangent proof](quartic_quintic_relative_chow_tangent.md) gives an independent characteristic-zero proof of the full fixed (4,5) Chow tangent; the [cubic-socle contact route](cubic_socle_contact_recovery.md) gives the corresponding alternative geometric-point recovery.
