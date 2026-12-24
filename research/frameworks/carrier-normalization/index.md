@@ -135,8 +135,9 @@ quartic-carrier exclusion holds in every mate degree. In degrees five
 and six there are exclusions in every mate degree on specified families
 and separate results for particular bidegrees, including \((5,8)\) and
 \((6,6)\). A special-projection certificate can give a second proof for
-carriers already covered by a normalization theorem. The general
-quintic and sextic cases remain open. [Carrier-degree and mate-degree coverage](degree_exclusions.md)
+carriers already covered by a normalization theorem. The general sextic case remains open. The general quintic case is not
+independently closed by these repository proofs, although a December 21
+preprint claims its complete exclusion. [Carrier-degree and mate-degree coverage](degree_exclusions.md)
 
 **All-degree normal replacement (independently reconstructed on November 23, 2026 at the scope recorded in the linked proof owner).**
 Over an algebraically closed field of characteristic zero, for any actual sole-supported pair of degrees \(a\le b\), the [normal-replacement theorem](../../arguments/carriers/normal_carrier_divisor_geometry.md#47-unequal-degree-pairs-can-acquire-an-actual-normal-carrier) gives a general normal integral \(K_b\in kG_b+F_aH^0(\mathcal O(b-a))\) defining the same CI with \(F_a\) exactly when the generic transverse embedding dimension is at most one. Equal degrees are included without a degree restriction. All hypothetical \((5,b)\) pairs satisfy the condition, even with a nonnormal quintic. The moving-root analysis gives \(R=m=ab/4\) and minimal mate degree \(a\) whenever the moving first-symbol divisor is nonempty; this is automatic for \(a<b\) with a nonzero smaller symbol, or for an equal-degree pencil with linearly independent symbols. Thus all general \((5,4n)\) replacements have \(R=5n\). These often automatic indices cannot be used alone to exclude the pair. In equal degrees a rank-one symbol pencil has a unique entirely order-at-least-two member and still has normal general members. Both originally thick is the precise case outside the replacement theorem for the fixed CI.
@@ -176,7 +177,12 @@ requires a smooth containing
 surface locally at
 **every** point.
 
-For degree five, [Gorenstein-normalized
+For degree five, the [December 21 preprint](../../literature/quintic_preprint_comparison.md)
+claims all-mate exclusion for every integral quintic. The following
+coverage concerns the repository's independently established proofs, not
+the absence of a broader external claim. Full preprint verification
+remains outstanding.
+[Gorenstein-normalized
 nonnormal quintics](../../arguments/carriers/quintic_gorenstein_normalizations.md)
 and [toric-normalized quintics](../../arguments/carriers/quintic_toric_center_incidence.md)
 are excluded in **every mate degree**.

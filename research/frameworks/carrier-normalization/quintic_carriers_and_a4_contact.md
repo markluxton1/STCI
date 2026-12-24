@@ -1,5 +1,11 @@
 # Quintic carrier support and A4 conductor contact
 
+The [December 21 preprint comparison](../../literature/quintic_preprint_comparison.md)
+records the claimed unrestricted quintic-carrier exclusion. The
+source-specific gaps in this account record independent proof and
+geometric mechanism, not an unaddressed case of that preprint. Compare
+its projection and descent argument before pursuing a further exclusion.
+
 [Carrier Framework](index.md) · [Original section addresses](normalization_conductor_projection.md)
 
 ## Quintic geometry before the final support incidence

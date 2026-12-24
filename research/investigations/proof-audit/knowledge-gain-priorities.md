@@ -30,6 +30,13 @@ curve is excluded, including a smooth formal surface in the given ambient
 completion. Locally primitive and singular surface neighborhoods remain
 relevant to the actual source question. [Smooth surface obstruction](../../results/smooth_surface_model_obstruction.md).
 
+The [December 21 preprint comparison](../../literature/quintic_preprint_comparison.md)
+reports the claimed all-quintic exclusion and compares its section and
+symbolic-defect mechanisms with our fixed-embedding proof. The complete
+external proof remains unverified here; future independent quintic
+exclusion work should first compare that argument. This does not change
+the selected actual-source/translated-cycle question.
+
 The original question remains open. Is the fixed quartic
 \(C=[s^4:s^3t:st^3:t^4]\) a set-theoretic complete intersection in
 characteristic zero? A proper pair of degrees \(a,b\) containing \(C\)
@@ -322,7 +329,12 @@ unresolved. [Support criterion](../../results/elliptic_inverse_support.md) · [I
 
 Toric normalizations and the nonnormal Gorenstein-normalization
 route are excluded. The non-toric, non-Gorenstein nonnormal case
-remains open, with normal quintics a separate case. The moving
+remains outside the repository's independent proofs, with normal quintics
+a separate case. **Comparison gate:** the [December 21 preprint](../../literature/quintic_preprint_comparison.md)
+claims all-quintic exclusion. Before pursuing a further exclusion here,
+reconstruct the corresponding preprint descent argument and identify a
+genuine uncovered mechanism. Retain the questions below as independent
+geometric comparisons, not as cases known to be unaddressed by the paper. The moving
 scalar conductor test cannot exclude an integral quintic. The
 marked Cartier-index defect bounds the sum of direction and
 differential rank-drop degrees by three in the sole-support lane.

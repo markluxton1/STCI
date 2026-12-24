@@ -19,7 +19,10 @@ reductions and scoped exclusions. The distinct finite-chart
 quadratic norm calculation retains its captured-arithmetic status and
 review boundary. Support of an octic, actual full inverse support, and
 nonlinear conductor power descent remain separate conditions; the
-unrestricted quintic and STCI questions are not closed.
+unrestricted quintic question is not closed by these proofs. The
+[December 21 preprint comparison](../../literature/quintic_preprint_comparison.md)
+records the broader external claim and its verification limit. The
+unrestricted STCI question remains open.
 
 Use \(x=r/\delta=T/S\), \(p=\delta/r=S/T\), and \(j=\bar J\).
 The intrinsic A4 point is \(S=0\), while \(x=0\) is target

@@ -103,3 +103,69 @@ different hypotheses, and is not superseded. This is a restriction
 on one normal-carrier sector, not an unrestricted STCI exclusion.
 Source: December 18, 2026 STCI-fixed-residual-growth.tex, final section;
 no priority claim.
+
+## Punctured ruling torsion and balanced correspondences (source comparison)
+
+**December 23 chat, source fragments recovered in the December 24
+follow-up review.** These are retrieval leads, not additional exclusions.
+Write \(A\) for the smooth integral residual of class \((a-1,a-3)\),
+\(U,V\) for its two restricted ruling classes (degrees \(a-3,a-1\)),
+\(H=U+V\), and \(S=U+3V=C|_A\). In additive Picard notation the reported
+degree-zero class is
+\[
+ \eta=(a-1)U-(a-3)V=(2a-3)H-(a-2)S.
+\]
+On \(A^\circ=A\setminus\operatorname{Supp}(S)\), the attachment class
+\(S\) vanishes, and a sole-support degree-\(b\) mate trivializes \(bH\).
+The reported order bound on \(A^\circ\) is therefore a divisor of
+\(b/\gcd(b,2a-3)\). This is not a bound on the torsion order in
+\(\operatorname{Pic}^0(A)\): the kernel of restriction to the punctured
+curve consists of classes of divisors supported on the deleted points.
+Even a degree-zero multiple of \(\eta\) in that kernel need not vanish
+on \(A\). The weighted complete-curve relation above uses actual local
+indices and the specific attachment divisor; it is not a consequence
+of the punctured order bound alone. In particular the collision proof
+above for fixed torsion sections cannot be applied to this punctured
+class without an extension argument. No such argument or general lift
+to \(\operatorname{Aut}(\mathbf P^1)\) was recovered.
+
+A separate balanced comparison in the chat concerns a smooth integral
+curve \(Y\subset\mathbf P^1\times\mathbf P^1\) of type \((r,r)\), \(r\ge2\),
+with ruling bundles \(P,Q\). At the asserted torsion order \(r\), the
+source route was \(P^r\simeq Q^r=L\), \(h^0(Y,L)=2r\), and comparison of
+the two \((r+1)\)-dimensional pullbacks of ruling polynomial sections
+inside \(H^0(Y,L)\). It reports a common degree-\(r\) composite of the
+projections, unique up to an automorphism of its target: the
+intersection of the spaces is to supply its pencil. To use this route,
+one must establish that the intersection is exactly a base-point-free
+pencil, with degree exactly \(r\) on each ruling. A common divisor of
+the sections on a ruling could otherwise lower the degree. The
+fragment did not retain the full proof of existence, uniqueness,
+minimum possible torsion order, or the higher-order case. The
+unbalanced actual residual \(A\) is not a balanced correspondence.
+
+**Literature comparison.** Pakovich, *On intersections of function
+fields*, [arXiv:2603.29609v2](https://arxiv.org/abs/2603.29609),
+[author PDF](https://pakovich.github.io/oi.pdf), §2.2, Lemmas 2.1–2.2,
+studies exactly the common-function-field problem for maps of compact
+Riemann surfaces. Under the hypotheses that the two pullback fields
+generate the whole function field and their intersection has index
+equal to the product of the two map degrees, Lemma 2.2 identifies the
+configuration as a good fiber-product solution. The individual
+degrees in that product are the projection degrees here. The
+generation hypothesis holds for an embedded smooth \((r,r)\) curve;
+the index hypothesis is the minimal common-composite degree condition,
+not a consequence of the torsion premise in the cited lemma.
+Theorem 2.7 gives further classification when one covering is Galois
+of degree at least two; no such hypothesis follows for arbitrary
+ruling projections. Pakovich's introduction also points to Accola,
+*On Castelnuovo–Severi inequality*, Kodai Math. J. 29 (2006),
+299–317, and commuting correspondences. Thus the common-composite
+part should be treated using the existing field-intersection theory
+once its degree hypothesis is established, not as new theory.
+The unresolved step in the recovered route is the passage from
+ruling torsion to that hypothesis, especially for higher torsion
+orders and punctured residuals. The
+[residual inverse geometry](anticanonical_residual_inverse_geometry.md)
+and [quadric ruling argument](quadric_rulings_and_nodal_carriers.md)
+have different hypotheses and do not supply that step.

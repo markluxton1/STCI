@@ -10,6 +10,71 @@ We work on the affine trivialization \(w_i=1\) to calculate a polynomial resulta
 
 The [orbit endpoint interpolation proof](orbit_endpoint_interpolation.md) already identifies the endpoint components in the scalar determinant and finds multiplicities through interpolation on the endpoint schemes. [D’Andrea–Sombra, Theorems 1.1 and 1.4](https://www.maia.ub.edu/~sombra/publications/SparseResultants/SparseResultants.pdf) supply the sparse Poisson and hidden-variable product formulas under nonvanishing of the directional resultants; [D’Andrea–Jeronimo–Sombra, Theorem 3.12](https://arxiv.org/abs/2004.14622) gives an initial-part factorization for the universal sparse resultant. The specialized system here has prescribed positive-dimensional components. We use the elementary DVR determinant and the intersection proof below to retain endpoint boundary divisors and the new pole factor. There is no claim of novelty for the elimination principles or for the [intermediate-plane Chow polynomial](chow_section_spectral_geometry.md#the-intermediate-plane-zero-cycle-chow-form) itself.
 
+## Arbitrary equations before the whole-support hypothesis
+
+The December 24, 00:02–00:19 UTC chat asked which translates a general
+surface contains, and how to separate a common surface factor from an
+intersection supported on an arrangement. The recovered coefficient
+formula uses the same local chart as above. For a form of ordinary degree
+\(d\), write
+\[
+ F(1,t,ut^3,vt^4)=\sum_{w=0}^{4d}t^w P_w(u,v),\qquad
+ P_w=\sum_{i+j+k+l=d,\ j+3k+4l=w}c_{ijkl}u^kv^l.
+\]
+On the dense projective torus a translate is the entire parameter
+fiber over \((u,v)\in(k^*)^2\). Its closure is contained in \(V(F)\)
+exactly when all these coefficients vanish there. This is simply the
+coefficient version of the existing
+[weight-space evaluation](single_orbit_hilbert_surface.md#two-plane-charts-and-multiplication-of-weight-spaces);
+it is not a new bound on generator degrees.
+
+For an arbitrary pair put \(R=k[u^{\pm1},v^{\pm1}]\),
+\(K=\operatorname{Frac}(R)\), \(I=(F|_T,G|_T)\subset R[t^{\pm1}]\)
+and \(J=(P_w,Q_{w'})\subset R\). The notation \(F|_T\) means the
+above dehomogenized Laurent polynomial, not an invariant equation.
+The standard UFD and Gauss-lemma tests distinguish two kinds of common
+divisorial component *on the torus*: a common nonunit irreducible factor
+of all coefficients of both rows is invariant; a nonunit common gcd
+over \(K[t^{\pm1}]\) gives a component dominating the mark torus.
+Neither test includes a shared coordinate-plane factor in projective
+space. Checking \(\gcd(F,G)=1\) in the homogeneous ring includes those
+factors as well.
+
+For \(E=I\cap R\), the classical
+[Closure Theorem (Cox–Little–O'Shea, Ch. 4, §7)](https://www-users.cse.umn.edu/~reiner/REU/REU2018notes/CoxLittleOSheaIVT_Chap4.pdf)
+identifies \(V(E)\) with the closure of the projection of the intersection;
+one applies it to the affine torus using inverse-coordinate equations.
+When the projective pair is proper, its intersection is pure of
+dimension one. Thus a finite \(V(E)\) (possibly empty) means every
+nonempty torus component is a whole parameter fiber: a closed curve in
+a one-dimensional torus is the entire fiber. In that case
+\(\sqrt E=\sqrt J\). Conversely under properness \(V(J)\) must be
+finite (an invariant family over a positive-dimensional base would
+give a surface component), so equality of radicals implies finiteness.
+The chat's reported equivalence must retain properness. Projection
+closure is not in general the projected set, and finite projection is
+not an assertion about lengths or reconstruction of embedded ideals.
+
+One must **separately** check that the projective intersection has no
+curve contained in the coordinate boundary (restrict to each of the four
+coordinate planes). With properness and this check, purity identifies
+the whole support with the closures of the torus fibers. Without it, the
+explicit [quadric–middle-cubic control](single_orbit_hilbert_surface.md#the-six-systems-and-the-hilbert-fan)
+has a single torus mark but two extra boundary lines. This is why the
+whole-support premise used below is not equivalent to the torus
+coefficient test alone.
+
+The reported endpoint resultant necessary condition belongs to the
+binary normalized rows below: in the whole-support case there can be
+no projected height-one component from an interior root, so only
+endpoint divisors supply the scalar resultant. This necessary support
+condition alone says nothing about all isolated projected marks or
+ambient boundary curves. The exact moving formula below supplies
+multiplicity only with the stronger whole-support hypotheses.
+The original chat's full endpoint-resultant formula was not recovered;
+the existing determinant proof is retained rather than inferring
+a more general converse from the excerpt.
+
 ## The scalar determinant, its exceptional coefficient, and a moving direction test
 
 The [fixed toric blowups](chow_quotient_fan_and_blowup_comparison.md) resolving the spectral character leave an interior mark untouched. For a chosen mark its ordinary quotient-plane blowup sees the first normal directions; over the punctured parameter line it agrees with the ambient orbit blowup, but at the ends their frames differ.

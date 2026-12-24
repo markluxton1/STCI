@@ -90,3 +90,39 @@ for c in [0, 1]:
         dims = common_lengths(c, sign)
         print("shear", c, "mark", sign, "coefficient lengths through jet 3", dims)
         assert dims == ([1, 3, 3] if c == 0 and sign == 1 else [1, 1, 1])
+
+# December 24 fixed-subcurve comparison: verify the source identities,
+# not an all-parameter classification of the residual schemes.
+sigma = symbols("sigma")
+D = x**2*y**2-z**2*w**2
+F44, G44 = x*H+D-y*J, y*H+x*J
+F45, G45 = z*H+D-w*J, G_old
+Gpad = (z+w)*G44+(x-y)*F44
+K = y*(z-x)*H+(x-y)*D+x*(w-y)*J
+assert expand(Gpad-G45-K) == 0
+
+def weight_rows(row):
+    return {sum(a*b for a, b in zip(exps, (0, 1, 3, 4)))
+            for exps, c in Poly(row, z, x, y, w).terms() if c}
+
+assert weight_rows(F44) == {4, 8, 12}
+assert weight_rows(F45) == {3, 8, 13}
+assert weight_rows(G45) == {5, 10, 15}
+assert weight_rows(Gpad-G45) == {6, 7, 9, 11, 13, 14}
+
+Fs = (1-sigma)*F44+sigma*F45
+Gs = (1-sigma)*(z+w)*G44+sigma*G45
+def torus_row(row):
+    return expand(row.subs({z: 1, x: r, y: U*r**3, w: V*r**4}))
+
+for sign in [1, -1]:
+    point = {U: 1, V: sign}
+    assert torus_row(Fs).subs(point) == torus_row(Gs).subs(point) == 0
+    normal_jacobian = Matrix([[torus_row(row).diff(q).subs(point)
+                               for q in (U,V)] for row in (Fs,Gs)])
+    frame_jacobian = Matrix([[torus_row(row).diff(q).subs(point)
+                              for q in (U,V)] for row in (H,J)])
+    normal_det = factor(normal_jacobian.det()/frame_jacobian.det())
+    expected = 2*sigma*(1-sigma)*r**5*(r-1)**2 if sign == 1 else 0
+    assert expand(normal_det-expected) == 0
+    print("Fixed-subcurve interpolation normal determinant at", sign, ":", normal_det)

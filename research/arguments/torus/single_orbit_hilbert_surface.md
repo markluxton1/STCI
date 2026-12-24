@@ -334,6 +334,20 @@ In the final row the omitted exponent is the midpoint of the
 exponents of $x^4y^3$ and $z^2x^2yw^2$; the convex hull still agrees
 with the full polygon.
 
+The late December 23 chat also reported a central weight-space gap
+filled by the square of the middle cubic. A literal comparison with
+the basis in (3) distinguishes multiplication maps from their sum.
+At $(6,12)$ the six monomials are
+$x^3y^3,x^4w^2,zx^2y^2w,z^2y^4,z^2xyw^2,z^3w^3$.
+Products from $P_+P_-$ miss $zx^2y^2w,z^3w^3$; $M^2$ products supply
+the first but not the second. The products from $F_q^3$ supply both.
+Thus the entire homogeneous weight space is spanned already by
+$P_+P_-+F_q^3$ (sum of images), despite the atomic single-split
+phenomenon below. The literal basis products were checked by finite
+monomial enumeration. The precise scope of the chat's gap claim was
+not recovered; in particular it cannot be taken as a failure of the
+sum of all lower-system multiplication images at $(6,12)$.
+
 Call an occupied positive bidegree atomic if **no single fixed split**
 into two positive degrees gives surjective multiplication. This is
 the lattice-point (not just convex hull) notion in [Maclagan,

@@ -31,6 +31,32 @@ updated general STCI literature status survey.
 
 ## Current status and general bounds
 
+### Djaljapayan, December 2026: quartic and claimed quintic exclusions
+
+[December 16 preprint, Theorem 1.1](https://arxiv.org/abs/2612.26121)
+excludes quartic or smaller carriers for every smooth rational quartic
+over an algebraically closed field of characteristic zero. The separate
+[December 21 computer-assisted preprint, Theorems 1.1–1.2](https://hexagonmath.org/pdf/2612.05475v1)
+claims that no integral quintic containing such a curve admits a
+hypersurface section supported solely on it, without a mate-degree
+bound. Together with factor reduction, this would force every
+irreducible factor of either defining equation to have degree at least six.
+The characteristic-zero unrestricted question remains open.
+
+The [December 24 comparison](quintic_preprint_comparison.md) compares
+these papers with the fixed-embedding proofs, including the symbolic
+multiplication divisors, all-Du-Val numerical enumeration and conductor
+models. The checked ADE arithmetic reproduces the single survivor
+with \((e_2,e_3)=(2,7)\), precisely row III of the existing fixed
+\((5,8)\) theorem. The paper's Proposition 2.6 asserts the stronger
+cubic-defect restriction needed for arbitrary quartic embeddings.
+The numerical reproduction is not a verification of the complete
+computer-assisted proof. The preprint claim is not used as an accepted
+internal theorem; existing degree-five coverage gaps below and in the
+carrier framework describe independently established repository proofs,
+not a claim that the external result is unknown. The two-translate
+examples are outside both singleton exclusions.
+
 ### Eisenbud--Harris, 2024
 
 David Eisenbud and Joe Harris, *The Practice of Algebraic Curves: A Second

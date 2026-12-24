@@ -5,6 +5,10 @@ Fix an algebraically closed field and the embedding
 characteristic zero is **open**. Any defining pair in characteristic zero
 would have both degrees at least five by the
 [quartic carrier exclusion and factor reduction](results/quartic_carrier_exclusion.md).
+The [December 21 preprint and numerical comparison](literature/quintic_preprint_comparison.md)
+report a stronger bound of six (all quintic carriers and arbitrary mate
+degree); the complete computer-assisted argument has not been independently
+verified in this repository.
 The same curve has a [quartic carrier presentation in every positive characteristic](arguments/arithmetic/positive_characteristic_constructions.md).
 
 A proper degree-\((a,b)\) pair through \(C_0\) gives the cycle

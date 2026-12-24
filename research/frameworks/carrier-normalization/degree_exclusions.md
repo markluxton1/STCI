@@ -125,8 +125,13 @@ conductor or singularities. Factor reduction then excludes
 **every** proper sole-support pair having a degree-\(\le4\)
 irreducible factor.
 
-**Degree five has extensive all-mate exclusions, but is not
-completely closed.** Every quintic is generically regular
+**Degree five has extensive independently established all-mate exclusions.**
+A [December 21 computer-assisted preprint](../../literature/quintic_preprint_comparison.md)
+claims complete exclusion for every smooth rational quartic. Its full proof
+has not been independently verified here; the following table distinguishes
+the repository's own proved sectors and remaining independent proof
+coverage, not an assertion that the published literature has no broader
+claim. Every quintic is generically regular
 along \(C_0\) by restriction to the unique quadric.
 The existing coverage is:
 
@@ -138,7 +143,7 @@ The existing coverage is:
 | **Normal quintic with globally ADE singularities** and an **octic mate** | **Only \((5,8)\)** | [Quasi-étale double-cover, canonical-map and symbolic-triple exclusion](../../arguments/carriers/quintic_octic_ade_cover_and_triple.md); includes repeated first-symbol zeros; higher mate degrees are **not** excluded by this theorem |
 | **Normal quintic with restricted actual local indices** | **All mate degrees under the index hypotheses** | [Normal Hodge-gap and bounded-index theorems](../../arguments/carriers/normal_carrier_divisor_geometry.md); exclude low-index configurations independently of an ADE classification |
 | **Normal quintic or sextic over C with quadric section C+R, R in the dense open of R-0169** | **All mate degrees** | [Fixed residual weighted Jacobian test](../../results/fixed_quadric_residual_jacobian.md); even exceptional normal lifts are excluded in this residual open, not special R or multiple-C cuts. |
-| Other normal quintics, and nonnormal quintics with **non-Gorenstein, non-toric normalization** | **Open in this coverage** | The [unresolved projection, \(h=2\), and normalization loci](quintic_carriers_and_a4_contact.md) retain their exact hypotheses; no complete degree-five carrier exclusion has been established |
+| Other normal quintics, and nonnormal quintics with **non-Gorenstein, non-toric normalization** | **Not independently closed in this coverage** | The [unresolved projection, \(h=2\), and normalization loci](quintic_carriers_and_a4_contact.md) retain their exact hypotheses; the complete external exclusion has not been independently reconstructed |
 
 **Degree six has several large all-mate exclusions plus a
 strong all-\((6,6)\)-pair reduction, but is not completely
@@ -216,7 +221,10 @@ and arbitrary mate degree over algebraically closed characteristic-zero
 fields. R-0001 excludes the integral quartic factors. Therefore **every
 irreducible factor of either defining equation has degree at least five**,
 and in particular \(\deg F,\deg G\ge5\), even for reducible or repeated
-equations. This gives no existence assertion in degree five.
+equations. This gives no existence assertion in degree five. Djaljapayan's
+[December 21 claim](../../literature/quintic_preprint_comparison.md)
+would raise this factor bound to six, with the same support argument;
+it is not assumed in the internal deductions below.
 
 ## 5.3 Divisibility for sole-support pairs
 

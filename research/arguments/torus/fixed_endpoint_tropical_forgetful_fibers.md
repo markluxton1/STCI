@@ -168,6 +168,44 @@ pole. Its stable log-smooth extension over an already hübsch base is
 established in that account. It neither replaces the punctured surface
 kernel of rank \(2+4m\) nor proves log-smooth deletion of entire translates.
 
+### Six-character markings and projected trees
+
+The December 23 evening chat excerpts introduce a candidate open
+$U^+\subset M_{0,9}\times M_{0,8}$ from the
+[six character ratios](marked_ambient_quotient_fans.md#six-character-presentation-of-the-coarse-fan).
+They report a progression $r_k=ty^k$, five fixed base dihedral
+coordinates, and the four equal-product constraints
+$A_{-2}=A_{-1}=A_0=A_1=Y$, with the product expressed as
+$v_{p_k,\infty}v_{p_k,t}$ in the excerpt. They report 28 real
+two-dimensional cells (16 pentagons, ten hexagons and two octagons).
+These are source leads, not a checked description of this open: the
+full two marked label sets, cross-ratio conventions, cell inequalities
+and boundary incidences were not recovered. The user's later preference
+was to use elementary $M_{0,4}$ maps rather than privileging the two
+large moduli targets. [Brown–Dupont, §2](https://doi.org/10.1007/s00220-021-03969-4)
+provides the ambient dihedral relations and noncrossing-boundary rule
+for a specified dihedral order, not the intersections or cell counts
+of an unspecified embedded surface.
+
+The source explicitly warns (19:27 UTC) that naive tropical
+intersection of projected conditions can be too large, reporting a
+six-dimensional collision cone in arity two versus an actual surface
+fan. Later (21:56 UTC) it proposes
+$\operatorname{Trop}(U^+)=L\cap(\operatorname{Trop}M_{0,9}
+\times\operatorname{Trop}M_{0,8})$ for a linear image $L$ of a
+rank-13 intrinsic cocharacter lattice, with
+$\delta_{ij}=ia+\sum_{\zeta^{j-i}=1}c_\zeta$ among the valuations.
+Neither the precise intrinsic units nor proof resolving this tension
+was recovered: retain only the necessary image containment, not an
+equality of fans. The existing [universal stable test-curve
+pullback](stable_marked_test_curve_pullback.md#2-pulling-back-the-test-curve)
+gives a theorem when a regular classifying map to the pointed-curve
+space and a hübsch base are supplied. Its relative unit description
+and universal tropical-curve geometry are the relevant comparison
+for compatible projected trees. They do not establish that arbitrary
+products of projections recover the six-character arrangement or
+the actual embedded equation incidence.
+
 ## 6. Reassessment
 
 The scaffold organizes valuation positions and universal expansions; the intrinsic torus records contact depths. The [scaffold comparison](four_pencil_scaffold_comparison.md) and [circuit-defect criterion](four_pencil_circuit_fiber_criterion.md) give a fixed-fiber support description, including nongeneric incidence strata in residue characteristic different from two. The [spectral resonance account](spectral_resonance_endpoint_interpolation.md) proves that even these circuit valuations cannot in general detect the additive first moment for at least three labels, identifies all-subset moments with the resonance arrangement, and realizes its rank discriminants on a fixed cubic carrier, with a spectral Cartier-divisor version through collisions. The generic and nongeneric support comparisons are therefore established resources.
