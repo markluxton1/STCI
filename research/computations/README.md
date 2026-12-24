@@ -201,3 +201,20 @@ computation checks nonzero monomial minors and the augmented larger
 minor ranks; it does not recover the withdrawn exact splitting tables.
 
 The [geometric Chow tangent proof](../arguments/torus/quartic_quintic_relative_chow_tangent.md) independently proves the characteristic-zero scheme-fiber result using the necessary full-Chow-fixed plane section and dual-number linkage. The short-graph replay remains its own diagnostic, not a general comparison theorem.
+
+### Embedded triple and weighted fivefold controls
+
+Run from the repository root:
+
+```sh
+python research/computations/verify_triple_quartics.py
+python research/computations/verify_fivefold_trace.py
+```
+
+Both original SymPy verifiers replay exact arithmetic. The
+[triple interpolation proof](../arguments/residuals/triple_quartic_interpolation.md)
+uses the rank/nullity and norm certificates on its specified strata.
+The [weighted trace proof](../arguments/residuals/fivefold_weighted_trace.md)
+uses the moving-direction ideal equality, resulting cubic through order
+two and constant-direction mixed residue. These are bounded proof-bearing
+calculations, not arbitrary-degree evidence.

@@ -511,3 +511,9 @@ would give a proper common-ancestor pair generic length three along
 have their own support hypotheses. Non-quasi-cyclicity of the entire
 module quantifies over higher multiplier degrees as well. The
 unrestricted characteristic-zero STCI question remains open.
+
+The [generic triple interpolation](triple_quartic_interpolation.md) concerns
+quartics containing an embedded pure triple, with a separate numerical
+specialization from a hypothetical singleton (4,5) pair. Its rank strata
+do not identify the common-ancestor incidence above or close its remaining
+direction curves.

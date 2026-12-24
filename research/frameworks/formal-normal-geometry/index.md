@@ -414,3 +414,12 @@ common normal roots but not the absence of a contracted marked ruling
 or the off-conic intersection. The next missing input is a bound on
 what the actual source sections can realize there, or a realizing pair.
 This does not cover positive direction degree.
+
+The [weighted ambient-ideal connecting-map test](../../results/fivefold_weighted_trace.md)
+obstructs a hypothetical singleton (4,5) pair already at the embedded
+double, independently of the terminal extension equations. In arbitrary
+degrees it requires failure of surjectivity of the specified top
+connecting map into the weighted graded layer. It is necessary, not a
+sufficient homogeneous realization test. The [triple interpolation](../../results/triple_quartic_interpolation.md)
+classifies the containing-quartic space in the particular forced numerical
+strata without assuming their extension to CI fivefolds.

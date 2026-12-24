@@ -89,6 +89,13 @@ and the entirely-thick branch open.
 
 ### Residual attachment and marked finite transfer
 
+The [embedded triple interpolation](results/triple_quartic_interpolation.md)
+classifies all containing quartics in the quadric-parameter chart and
+the precisely specified fivefold numerical strata. The [early weighted
+connecting map](results/fivefold_weighted_trace.md) supplies an independent
+embedded-double obstruction and an arbitrary-degree necessary top-layer
+test. Neither replaces the established quartic-carrier exclusion.
+
 The [two-blowup dictionary](arguments/residuals/blowup_residual_geometry.md)
 identifies actual homogeneous sources with sections having prescribed conic
 vanishing and compares their residual cycles. Its marked \(V_5\) equation
