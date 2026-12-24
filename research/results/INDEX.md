@@ -179,3 +179,7 @@ mathematical rank.
 - [STCI-R-0180 — Whole-arrangement weighted endpoint cutoffs, regular-end duality and total contact](weighted_endpoint_conductor_cutoffs.md).
 
 - [STCI-R-0181 — Fixed extreme factors, endpoint Jordan partitions and quadric residual divisibility](endpoint_spectral_partitions.md).
+
+- [STCI-R-0182 — Constant normal directions, vertical cycle cost and signed residual contact](normal_direction_vertical_cost.md).
+
+- [STCI-R-0183 — Moving orbit resultant and exact recovery of the paired cycle](moving_orbit_resultant_recovery.md).

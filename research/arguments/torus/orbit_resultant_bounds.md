@@ -259,3 +259,7 @@ way. The right side of (14) can still be zero numerically. The
 unresolved question concerns simultaneous realization of such data.
 
 The [simultaneous contact refinements](orbit_endpoint_budget_refinements.md) apply the same degree and weight rows to a specific quadric cut and a general tangent test line. These are Cartier intersections of the vertical cycle, not the attachment-fiber dimension. They give a conditional curvilinear cubic-forcing criterion and residual-support controls.
+
+## Moving resultant and full cycle recovery
+
+The [quotient exceptional cycle and moving resultant](moving_orbit_resultant.md) retain the endpoint divisor weights and recover each actual mark multiplicity by varying the affine quotient direction before elimination. The scalar resultant can have identical values and first rows at a selected mark for different entire translated cycles; the pole-corrected moving factorization sees the full paired Chow form. This does not supersede the endpoint scheme tests.

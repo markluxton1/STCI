@@ -69,3 +69,5 @@ direction at the closed point is needed.
 ## Limitations
 
 This is the local algebra mechanism in [R-0019](quasiprimitive_residual_cycles.md). The [residual-cycle application](../arguments/residuals/quasiprimitive_residual_cycles.md#residual-intersection-statement) also needs a proper auxiliary intersection, while the [first-normal bound](../arguments/residuals/quasiprimitive_residual_cycles.md#a-uniform-first-normal-bound) uses a primitive horizontal kernel. The local formula itself has no characteristic restriction and does not imply a scheme decomposition. The unsaturated ordinary filtration is not a substitute.
+
+The [constant normal-direction estimate R-0182](normal_direction_vertical_cost.md) applies the saturated flag determinant to a general transverse cut of the primary algebra and compares its torsion to the vertical weight of the full strict intersection.

@@ -165,8 +165,18 @@ the per-source disposition and replay details.
   Wronskian test leaves its special points open. The even-degree radical
   control has residual support; no generic partition theorem for arbitrary
   separated endpoint algebras is asserted.
-  Remaining focused source comparisons: `normal-directions-and-the-moving-resultant.md` (full paired cycle
-  recovery and direction controls), and `paired-secant-resultants.md`
+  Batch 11f reconciles `normal-directions-and-the-moving-resultant.md` and
+  `verify_moving_orbit_resultant.py` in [R-0182](../../results/normal_direction_vertical_cost.md)
+  and [R-0183](../../results/moving_orbit_resultant_recovery.md): balanced/quotient graph
+  degree comparison, constant-direction vertical cost from the primary saturated
+  flag, signed contact balance, quotient exceptional bidegree, and a moving
+  resultant with exact pole correction and full paired Chow recovery. The scalar
+  control fixes the first rows only at the chosen mark; the moving result
+  recovers the cycle, not the primary structure. Existing plane-section and
+  endpoint-scheme reconstructions remain available. The source script is
+  retained and replayed. No singleton exclusion or nonzero-moment direction
+  bound is asserted.
+  Remaining focused source comparisons: `paired-secant-resultants.md`
   with `normal-map-reconstruction.tex` (exceptional cycle comparison and
   contact graph reconstruction). Compare the
   [movement bounds](../../results/torus_quotient_movement_bounds.md)

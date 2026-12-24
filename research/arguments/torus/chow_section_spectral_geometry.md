@@ -381,3 +381,5 @@ quartic–quintic counterexample lies outside even the centered spectral
 hyperplane, and the reduced spectral image in that bidegree is empty.
 Thus the ambient centered extension, full Chow closure and actual
 realization image impose distinct conditions.
+
+The [moving orbit resultant](moving_orbit_resultant.md) is an alternative elimination proof of recovery of this same plane Chow form from the equations. It accounts explicitly for the two endpoint divisors and the correction at the pole of the moving direction.

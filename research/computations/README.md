@@ -188,3 +188,5 @@ entry point for the shared legacy/new-schema engine. Verification status belongs
 with the mathematical statement: distinguish a proof, a saved exact witness,
 a source inspection and an actual rerun. None implies an unrestricted STCI
 answer or an unperformed computation.
+
+For the [moving resultant proof and controls](../arguments/torus/moving_orbit_resultant.md#actual-pair-controls-and-exact-replay), run `python research/computations/verify_moving_orbit_resultant.py` (SymPy, exact rationals). It checks the quartic–quintic moving factorization at four points and its slice line resultant, cubic lifts for mate degrees 4, 8, 12, and the equal-degree scalar formulas at two specializations with distinct log-zero counts. These are bounded replays, not the general factorization proof.

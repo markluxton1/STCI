@@ -347,3 +347,5 @@ The combined integration correctness review of **November 23, 2026** independent
 The earlier supporting checks reconstructed the numerical identities and replayed [the quadratic transition calculation](../computations/generalization_moving_first_relation_operator.py): substituting the stated normal directions reproduces the cocycles, and direct expansion checks the characteristic-three control. Those earlier replays remain supporting evidence; acceptance of the written route is based on the subsequent independent reconstruction above, rather than on the replays alone.
 
 The [vertical layer bound R-0159](vertical_layer_multiplicity_bound.md) refines the component count by comparing the next coefficients of the equations with the actual fiber socle. It keeps the distinction between common-order division and the chosen individual strict transforms.
+
+For an order-one pair carrying a constant balanced normal direction, the [quantitative vertical cost R-0182](normal_direction_vertical_cost.md) relates the quadratic transition above to the actual primary saturated flag even in the presence of residual translates.
