@@ -294,6 +294,101 @@ and withdrawn or unpromoted claims recorded above. This closes the source
 consolidation pass, not the mathematical research questions or a claim
 that every prior conversation has been independently recovered.
 
+
+### December 24 final chat-coverage review
+
+A fresh December 18–24 Library metadata inventory returned 121 items:
+all 85 pilot inputs were present, plus 26 same-basename PDF renderings,
+the R-0147 replacement patch (its three changed paths concern the
+alternative proof and short-jet checker already reconciled in Batch 14a),
+five images and four items from other workstreams. This comparison of
+names and source scope is not a byte comparison of the PDFs or an audit
+of unidentified images. No additional named STCI note or script surfaced.
+
+Separate conversation searches recovered **excerpts**, not full chat
+transcripts, including late December 23 and early December 24 threads
+after the original source selection. The following source comparisons
+remain open. These descriptions preserve the actual questions and
+reported claims as retrieval targets, not independently verified
+mathematical assertions or a new research-priority ranking.
+
+- **Elementary marked geometry (December 23 evening):** the reported
+  dihedral-coordinate model in \(M_{0,9}\times M_{0,8}\), progression
+  \(r_k=ty^k\), equal-product equations and 28 cells (16 pentagons,
+  10 hexagons, two octagons); subsequent preference for elementary
+  maps, the two quartic nets over \(M_{0,4}\), the middle cubic,
+  both endpoint-symmetric fibrations and the proposed universal
+  \(\overline M_{0,6}\) pullbacks. Recover the actual maps, cell
+  incidence, marked-section and fiber hypotheses and compare with
+  [the Hilbert surface and equation bundles](../../arguments/torus/single_orbit_hilbert_surface.md),
+  [the relative marked ambient fan](../../arguments/torus/marked_ambient_quotient_fans.md)
+  and [the auxiliary chain tower](../../arguments/torus/free_mark_chain_tower.md).
+  The existing ten- and twelve-ray models are not proof of the new
+  symmetric marked compactification.
+- **Character arrangement and arbitrary weight spaces (December 23
+  evening):** pairwise character cocycles, six-character zonotope,
+  intrinsic unit lattice, compatible projected trees and toric-arrangement
+  layer tropicalization; relation between elementary maps and the
+  largest blowup, additional units, and the reported central weight-space
+  gap filled by the square of the middle cubic. Compare with
+  [character-incidence boundaries](../../arguments/torus/marked_chow_configuration_boundary.md#4-base-discriminants-incidence-contact-and-collisions)
+  and [weight-space multiplication](../../arguments/torus/single_orbit_hilbert_surface.md#two-plane-charts-and-multiplication-of-weight-spaces).
+  Keep Grassmannian/Chow, actual CI realization, and lower-degree
+  generation as distinct questions; do not infer multiplicative
+  generation from the already reviewed six Graver moves or moment data.
+- **Residual ruling torsion (December 23 afternoon):** the reported
+  smooth \((r,r)\) correspondence with torsion of the two ruling
+  bundles and a common degree-\(r\) composite at order \(r\);
+  higher torsion, punctured-to-complete extension, collisions of the
+  distinguished points and possible lifts to \(\operatorname{Aut}(\mathbf P^1)\).
+  Compare with [residual inverse support](../../arguments/carriers/anticanonical_residual_inverse_geometry.md)
+  and [quadric ruling geometry](../../arguments/carriers/quadric_rulings_and_nodal_carriers.md).
+  The common-composite uniqueness, order bounds and extension over
+  marked points require the exact hypotheses and source proofs.
+- **Common leading-normal divisors and higher-layer movement
+  (December 23):** the reported joint \((H,\Delta,Z)\) reconstruction
+  on \(E\), with \(H\) the common leading-normal divisor,
+  \(\Delta=pD_G-qD_F\), and \(Z\) the strict intersection cycle;
+  the separate claimed obstruction to square-zero motion in the
+  range \(b\ge2a-3\) and rank-one boundary at \(b=2a-4\).
+  Compare with [the signed arbitrary-order balance](../../arguments/torus/normal_direction_contact_cost.md#signed-contact-balance-in-arbitrary-normal-orders)
+  and [higher nilpotent pairing](../../arguments/torus/higher_nilpotent_marked_pairing.md).
+  In addition, the late chat predicted a revised exact top shear
+  splitting (top degree 71, positive degree sum 421) pending actual
+  endpoint-matrix checks. This is not the accepted bounded rank
+  window; [the pooled certificate](../../arguments/torus/pooled_equation_gap_certificates.md#exact-rank-window-certificate)
+  and earlier withdrawal of the exact splitting table remain authoritative.
+- **General surface vanishing and common components (December 24,
+  00:02–00:19 UTC):** weight coefficients on
+  \([1:t:ut^3:vt^4]\), invariant versus non-invariant common factors,
+  elimination-ideal criterion for arrangement-only support and its
+  endpoint-resultant necessary test. The [moving orbit resultant](../../arguments/torus/moving_orbit_resultant.md)
+  and [orbit interpolation](../../arguments/torus/orbit_endpoint_interpolation.md)
+  establish specialized results under whole-support hypotheses. Recover
+  the exact arbitrary-source criterion, including the projective
+  coordinate-boundary components and purity/properness checks; a
+  zero-dimensional torus elimination image alone is not an ambient
+  realization certificate.
+- **Changing the degree of thickening on fixed support (December 24,
+  01:44–05:57 UTC):** the \((4,5)\) to \((4,4)\) comparison,
+  reported same-extreme-weight representative
+  \(\widetilde G_{44}=(z+w)G_{44}+(x-y)F_{44}\) and interpolation
+  \(F_s=L_sH+D-M_sJ\), residual degree-four/eight components, and
+  the explicit warning that removing a residual cycle is not
+  automatically recovery of the desired CI ideal. Recover full
+  equation family, flatness and residual support, and clarify what
+  stays fixed versus jumps. Compare [the actual translated-ideal
+  deformation geometry](../../arguments/torus/actual_ci_chow_deformation_geometry.md)
+  and [the quartic-quintic ideal fiber](../../results/quartic_quintic_ideal_fiber.md).
+  The matroid alone describes a stratum, not the extra embedded layer.
+
+The last six clusters were not fully reconciled by the completed
+85-file pilot. Full-source retrieval and scope comparison precede
+any proof promotion. The saved-note endpoint conductors, longitudinal
+recurrence/stationarity, large-degree plane-unit, common-quadric poles
+and supported-weight threads already have their scoped owners above;
+do not repeat them merely because they reappeared in search.
+
 All 14 Python programs introduced or changed during Batches 1–7 passed their
 default replays; the additional orbit-weight family mode passed as well.
 Eight original source programs were replayed from temporary copies,
