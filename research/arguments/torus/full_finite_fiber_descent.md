@@ -225,6 +225,8 @@ forces the \(c_k\) equal, hence the same selection for every \(k\).
 It descends through \((V,q^p)\), but no degree \(2\le d<p\) trace-zero
 map in the \(q\) coordinate can give a full fiber in this reduced source.
 
+For a sharp middle-cubic degree criterion and a failure of selected pure-power rows even at nonzero total moment, see [middle-cubic full fibers](middle_cubic_bound_and_full_fibers.md). The [grouped residue and additive-compound test](grouped_residue_balanced_factors.md) tests balanced subcycles without assuming they are complete inverse images.
+
 ## Provenance and limit
 
 Version-0 `STCI-common-finite-maps.tex` and pages 5--7 of

@@ -307,3 +307,5 @@ by Fitting ideals and duality. It is stricter than arbitrary primary
 colength extraction here. The [projection control](last_power_projection_control.md)
 shows that even an actual balanced CI and its natural graph map need
 not retain a balanced divisor in the quadric scheme image.
+
+The [grouped residue and additive-compound criterion](grouped_residue_balanced_factors.md) detects admissible balanced vectors of a specified size by actual single-sheet multiplication. An embedded pure linked subcurve need not be itself a CI or a complete fiber of a specified map.

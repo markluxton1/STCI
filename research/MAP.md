@@ -124,6 +124,10 @@ The [subcycle linkage comparison](arguments/torus/spectral_subcycle_linkage.md) 
 
 The [full finite-fiber criterion](arguments/torus/full_finite_fiber_descent.md) extracts the largest embedded inverse image for a specified finite map, by Fitting ideals and relative residue. [Noncyclic projection controls](arguments/torus/last_power_projection_control.md) show that even balanced actual CIs with a full graph fiber can have no balanced divisor in the quadric-line scheme image.
 
+The [middle-cubic directional bound](arguments/torus/middle_cubic_bound_and_full_fibers.md) forces balance at equality and gives full embedded fiber criteria with a nonzero-moment wrong-map control. [Grouped residue classes](arguments/torus/grouped_residue_balanced_factors.md) and additive compounds detect balanced subcycles of specified sizes within an actual CI, not a universal existence theorem.
+
+The [bounded mark recovery and generic local ranks](results/bounded_support_and_generic_colength.md) give separate exact tests for reduced support and actual weighted cycle of a proper pair.
+
 For the December 22–23 continuation of the quotient and endpoint-parameter arguments, see [common ambient translations of marked configurations](arguments/torus/marked_ambient_quotient_fans.md) (relative lattices, two-label coarse fans) and [longitudinal parameter and one-sided covers](arguments/torus/longitudinal_parameter_and_one_sided_covers.md) (embedded parameter fields and conditional singleton ramification tests). The [recurrence and sheet-descent test](arguments/torus/longitudinal_recurrence_and_sheet_descent.md) addresses the minimal extra-ramification cover, and [low-degree plane recovery](arguments/torus/singleton_degree_reduction_and_plane_units.md) separates the determined smaller plane equation from the possible mate units. None identifies the actual realization locus from the cycle or proves a general degree-ratio reduction.
 
 The [intermediate quadric carrier](arguments/torus/quadric_residual_cartier_geometry.md)

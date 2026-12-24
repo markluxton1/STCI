@@ -91,7 +91,7 @@ the per-source disposition and replay details.
   integral members. The stronger prior finite-colon linkage is reused,
   not duplicated. These conditional tests do not exclude a new bidegree
   or imply moment vanishing; continue to the finite-fiber group.
-- **Full finite fibers and balanced embedded subcycles.** Batch 10a
+- **Full finite fibers and balanced embedded subcycles — reconciled.** Batch 10a
   reconciles `common-finite-maps.tex` and `last-power.tex` in
   [R-0172](../../results/full_fiber_descent_and_projection.md): specified
   finite map, Fitting/relative residue extraction, rectangle last direction,
@@ -100,10 +100,21 @@ the per-source disposition and replay details.
   a balanced collection need not be an embedded full fiber. The
   [spectral subcycle linkage](../../arguments/torus/spectral_subcycle_linkage.md)
   and [eigen-cut precision](../../arguments/torus/intrinsic_eigen_cut_precision.md)
-  retain their distinct scope. Remaining: `middle-cubic-residues.tex`,
-  `balanced-factors.tex`, `fourth-products.tex`: directional cubic
-  degree bounds and equality, grouped projectors, product tests and
-  negative controls. No claim of full Batch 10 coverage yet.
+  retain their distinct scope. Batch 10b reconciles
+  `middle-cubic-residues.tex` and `balanced-factors.tex` in
+  [R-0173](../../results/middle_cubic_fibers_and_balanced_detection.md):
+  directional bound and equality, specified full-fiber conditions,
+  prime-weight rigidity, nonzero-moment wrong-map control, grouped
+  projectors and exact balanced subcycle detection by additive
+  compounds. The longitude reversal is corrected to q/t.
+  [R-0174](../../results/bounded_support_and_generic_colength.md)
+  covers `fourth-products.tex`: sharp reduced-support separation and
+  weighted colength ranks with properness and degree exhaustion;
+  the conditional top-product calculation uses the existing socle
+  and curvilinear formulas and the (4,5) singleton is excluded
+  already. The (6,6) eight-mark estimate is superseded by the
+  stronger six-mark bound. No general nonzero-moment subcycle
+  existence or new bidegree exclusion follows.
 - **Actual endpoint geometry and budgets.** Compare
   [orbit resultant bounds](../../arguments/torus/orbit_resultant_bounds.md),
   [interpolation](../../arguments/torus/orbit_endpoint_interpolation.md)

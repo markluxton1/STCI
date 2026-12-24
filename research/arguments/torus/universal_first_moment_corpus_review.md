@@ -172,6 +172,8 @@ The actual quartic–quintic witness gives nonclosure already by its nonzero
 first coefficient. Determining the balanced actual image is a separate
 question. The [full-fiber descent criterion](full_finite_fiber_descent.md) extracts embedded inverse images for a specified finite map; [noncyclic actual controls](last_power_projection_control.md) separate these from balanced divisors of the projected scheme image. Those controls have zero total moment and do not settle the nonzero-moment balanced-subcycle question.
 
+The [middle-cubic equality criterion](middle_cubic_bound_and_full_fibers.md) forces balance in its sharp range, not for every actual pair. An unbounded-degree nonzero-moment control shows failure of a specified pure-power selection. The [grouped pairing and additive-compound detection](grouped_residue_balanced_factors.md) tests exact balanced subcycle existence in a given actual CI without forcing a successful size.
+
 **Three kinds of source and limit data must remain distinct.** First jets
 at the disjoint projection line compute the scalar \(\Theta\), and
 suitable two-jets at every regular binary center pass the specified low

@@ -673,3 +673,5 @@ Do not confuse necessary rank conditions with the
 nonvanishing/properness gate, and do not infer an
 unrestricted higher-degree obstruction from these
 small-degree identities.
+
+The [degree-3k separation and generic colength tests](top_products_and_generic_colength.md) distinguish recovery of k reduced marks from the prescribed weighted lengths in the same actual pair. Properness remains an additional hypothesis in the rank incidence.
