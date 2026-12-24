@@ -1,0 +1,9 @@
+Local target, endpoint split, loss monotonicity, and e=2 comparison verified.
+N = 12 r = 2 discriminant valuation = 16 lower bound = 12
+N = 18 r = 3 discriminant valuation = 39 lower bound = 27
+N = 30 r = 4 discriminant valuation = 84 lower bound = 60
+N = 46 r = 4 discriminant valuation = 116 lower bound = 92
+N = 7 r = 2 discriminant valuation = 9 lower bound = 7
+N = 9 r = 2 discriminant valuation = 11 lower bound = 9
+N = 11 r = 2 discriminant valuation = 13 lower bound = 11
+N = 23 r = 2 discriminant valuation = 25 lower bound = 23
