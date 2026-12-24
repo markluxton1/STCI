@@ -91,14 +91,19 @@ the per-source disposition and replay details.
   integral members. The stronger prior finite-colon linkage is reused,
   not duplicated. These conditional tests do not exclude a new bidegree
   or imply moment vanishing; continue to the finite-fiber group.
-- **Full finite fibers and balanced embedded subcycles.** Compare
+- **Full finite fibers and balanced embedded subcycles.** Batch 10a
+  reconciles `common-finite-maps.tex` and `last-power.tex` in
+  [R-0172](../../results/full_fiber_descent_and_projection.md): specified
+  finite map, Fitting/relative residue extraction, rectangle last direction,
+  and actual reduced/mixed noncyclic controls. The relation
+  \(q^2=1/(UU')\) and the reciprocal binomial factor are corrected;
+  a balanced collection need not be an embedded full fiber. The
   [spectral subcycle linkage](../../arguments/torus/spectral_subcycle_linkage.md)
   and [eigen-cut precision](../../arguments/torus/intrinsic_eigen_cut_precision.md)
-  with `common-finite-maps.tex`, `last-power.tex`, `middle-cubic-residues.tex`,
-  `balanced-factors.tex`, `fourth-products.tex`: proposed Fitting and residue
-  tests, equality cases, grouped projectors, last-product maps and negative
-  controls. The original common-finite-maps coordinate ratio contains a
-  typo corrected in middle-cubic-residues; do not import it unchanged.
+  retain their distinct scope. Remaining: `middle-cubic-residues.tex`,
+  `balanced-factors.tex`, `fourth-products.tex`: directional cubic
+  degree bounds and equality, grouped projectors, product tests and
+  negative controls. No claim of full Batch 10 coverage yet.
 - **Actual endpoint geometry and budgets.** Compare
   [orbit resultant bounds](../../arguments/torus/orbit_resultant_bounds.md),
   [interpolation](../../arguments/torus/orbit_endpoint_interpolation.md)

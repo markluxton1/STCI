@@ -108,3 +108,11 @@ two kinds of boundary class on one actual family.
 
 Independent review checked the monic norm and transverse
 lengths, the symmetric congruence and the sharpness example.
+
+
+Varying both constants of the opposite eigen-polynomials gives a
+[finite flat graph with a trace-zero rectangle](full_finite_fiber_descent.md#scope-and-the-two-opposite-equation-systems).
+The monic spectral norm here does not imply cyclicity in the quadric
+coordinate; [actual noncyclic controls](last_power_projection_control.md)
+give a complete fiber in the graph but lose every balanced divisor in
+the quadric scheme image.
