@@ -644,3 +644,5 @@ passed direct exact coefficient checks. This is a local counterexample to
 an automatic zero-second-defect assertion, not an embedded global sextic
 pair or a realization of a full global divisor profile. A global obstruction
 must use additional embedding or equation information.
+
+The [paired-secant comparison](../torus/paired_secant_resultants.md#the-sextic-eighth-power-and-parity-tests) identifies the actual vertical multiplicity divisor with \(2D_4\) pointwise, and, when the secant residual cut is finite, gives its adjusted length divisor \(8\Theta_K+2D_4\). The zero secant resultant alternative remains open.

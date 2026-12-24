@@ -176,12 +176,20 @@ the per-source disposition and replay details.
   endpoint-scheme reconstructions remain available. The source script is
   retained and replayed. No singleton exclusion or nonzero-moment direction
   bound is asserted.
-  Remaining focused source comparisons: `paired-secant-resultants.md`
-  with `normal-map-reconstruction.tex` (exceptional cycle comparison and
-  contact graph reconstruction). Compare the
-  [movement bounds](../../results/torus_quotient_movement_bounds.md)
-  and existing conormal/residual accounts; these are retrieval
-  targets, not already accepted claims or new strategic priorities.
+  Batch 11g reconciles `paired-secant-resultants.md` and
+  `normal-map-reconstruction.tex` in
+  [R-0184](../../results/paired_secant_resultant_comparison.md) and
+  [R-0185](../../results/paired_contact_graph_reconstruction.md): local finite-flat
+  endpoint correction on the normalized cubic, cancellation of actual vertical
+  multiplicities in the norm comparison, sextic eighth-power and square
+  tests, exact marked Cartier graph reconstruction and projected contact
+  counts. Degree zero must be included in the graph enumeration; disjoint
+  projection counts concern compatible positive-degree data. The actual
+  (4,5) pair is a two-support control; its weight-nine endpoint factors are
+  computed directly, not by the singleton formula. The zero secant resultant
+  case and the global singleton realization problem remain open. Compare
+  the existing [movement bounds](../../results/torus_quotient_movement_bounds.md)
+  and conormal/residual accounts; no new strategic priority is required.
 - **Arrangement generation, orbit compactification and source spaces.**
   Compare [transverse evaluation](../../arguments/torus/transverse_chow_moment_realization.md),
   [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md)

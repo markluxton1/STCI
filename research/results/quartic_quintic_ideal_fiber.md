@@ -158,3 +158,5 @@ The [mixed quintic family](../arguments/torus/quintic_mate_family.md#quartic-mat
 ## Review
 
 The residual quotient and its syzygies, the return link, both generator spaces, and the torus normalization were independently reconstructed. Direct mutual colons and Hilbert–Burch identities were also checked in Macaulay2 over the rationals and in characteristics 3, 5, 7 and 11. An independent calculation by deformation and interpolation of univariate resultants reproduced the displayed minor \(326\bmod1013\). Separate checks covered the presentation quotient, tangent-dimension argument, characteristic-three shears, mixed-quintic coefficient comparison, product over the reduced orbit, and the nonzero tangent at each Hilbert boundary point.
+
+The [two-contact normal graph control](../arguments/torus/paired_contact_reconstruction.md#the-actual-quarticquintic-control) computes the same pair’s balanced graph on the heavier branch from quadric and paired-secant cuts, not the full ideal fiber.

@@ -193,6 +193,8 @@ The [whole-arrangement weighted conductor cutoff](results/weighted_endpoint_cond
 
 The [constant-direction vertical cost](results/normal_direction_vertical_cost.md) constrains actual exceptional fibers using the saturated primary flag; the [moving orbit resultant](results/moving_orbit_resultant_recovery.md) recovers the paired cycle by separating endpoint factors and the pole correction. Equal scalar determinants and first rows at one mark do not determine the whole cycle. Neither result gives a singleton exclusion.
 
+The [paired-secant endpoint comparison](results/paired_secant_resultant_comparison.md) removes all actual vertical weights in the comparison with the quadric residual resultant for singleton support and nonzero residual resultants, with a local correction at the two normalized cubic endpoints. The [two-contact graph reconstruction](results/paired_contact_graph_reconstruction.md) keeps nodal scalar and branch-label ambiguity visible; it enumerates possible graphs, not complete intersections.
+
 The [coefficient-ideal upper bound](results/positive_summand_upper_bound.md) complements the lower movement theorem using actual plane multiplicities and both endpoint attachments. The [tangent reconstruction](results/tangent_attachment_reconstruction.md) identifies a unique negative section of the first-order relation bundle in the generically curvilinear case; fifteen coefficients of the longer directional jet suffice for a nonconstant tangent. These constrain actual singleton pairs conditionally, not their existence.
 
 The [paired first-point-blowup conductor](arguments/torus/paired_endpoint_conductor_duality.md)

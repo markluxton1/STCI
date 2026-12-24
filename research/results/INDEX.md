@@ -183,3 +183,7 @@ mathematical rank.
 - [STCI-R-0182 — Constant normal directions, vertical cycle cost and signed residual contact](normal_direction_vertical_cost.md).
 
 - [STCI-R-0183 — Moving orbit resultant and exact recovery of the paired cycle](moving_orbit_resultant_recovery.md).
+
+- [STCI-R-0184 — Actual paired-secant endpoint correction and the two-resultant power test](paired_secant_resultant_comparison.md).
+
+- [STCI-R-0185 — Reconstructing a normal graph from two marked contact divisors](paired_contact_graph_reconstruction.md).

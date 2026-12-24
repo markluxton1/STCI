@@ -218,6 +218,8 @@ The [weighted endpoint cutoff R-0180](../../results/weighted_endpoint_conductor_
 
 The [normal-direction cost R-0182](../../results/normal_direction_vertical_cost.md) distinguishes ambient balanced and quotient directions and constrains vertical cycle weight for a constant order-one direction. The [moving determinant R-0183](../../results/moving_orbit_resultant_recovery.md) measures the two endpoint divisors and recovers the existing paired Chow cycle with multiplicities; it does not recover the embedded primary structures.
 
+The [normal graph reconstruction R-0185](../../results/paired_contact_graph_reconstruction.md) derives a scalar/coprimality test from the two test-section Cartier divisors. Projection to the secant base forgets signs and common projected divisors; a trace on the entire finite primary summand retains the two lengths. This is one-graph reconstruction, not global equation realization.
+
 For multiple supports, [orbit endpoint interpolation](../../arguments/torus/orbit_endpoint_interpolation.md#the-interpolation-formula)
 recovers each splitting and the pencil of transverse fiber modules.
 The [summed bound for a surviving homogeneous multiplier](../../arguments/torus/orbit_mark_forcing.md#the-test-at-one-point)

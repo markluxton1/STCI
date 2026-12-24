@@ -344,3 +344,5 @@ at the marked generic points, including the first normal coefficient
 on the merged curve in characteristic two. In the separate pencil it checked the
 residual twisted cubics on both quadrics, including repeated factors,
 and the torus contact length in characteristic five.
+
+The [two-contact reconstruction control](../arguments/torus/paired_contact_reconstruction.md#the-actual-quarticquintic-control) computes the normal graph on the heavier support and the projected residual resultants directly; it does not apply the sole-support endpoint correction.
