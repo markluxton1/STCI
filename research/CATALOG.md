@@ -183,6 +183,7 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0172](results/full_fiber_descent_and_projection.md) | Full finite fibers of actual translated-cycle equations and noncyclic projection controls | rectangle finite flat map and selected weight comparison: accepted; Fitting and relative residue full-fiber criterion: accepted; actual noncyclic projection controls: accepted | [scope](results/full_fiber_descent_and_projection.md#scope) |
 | [STCI-R-0173](results/middle_cubic_fibers_and_balanced_detection.md) | Middle-cubic directional bounds and detection of balanced embedded groups | middle-cubic directional bound and equality structure: accepted; complete two-level fibers and prime-component criterion: accepted; unbounded equality and nonzero-moment wrong-map controls: accepted; grouped residue classes and additive-compound detection: accepted | [scope](results/middle_cubic_fibers_and_balanced_detection.md#scope) |
 | [STCI-R-0174](results/bounded_support_and_generic_colength.md) | Sharp reduced mark separation and exact finite generic colength tests | degree 3k reduced support separation: accepted; truncated generic local rank criterion: accepted | [scope](results/bounded_support_and_generic_colength.md#scope) |
+| [STCI-R-0175](results/endpoint_contact_budgets_and_root_survival.md) | Simultaneous endpoint contact budgets and exact detection of surviving roots | specific and general contact budgets from common extreme factors: accepted; saturation and exact two-cut detection of generic length: accepted; same extremes different entire translated cycles and full pencil fibers: accepted | [scope](results/endpoint_contact_budgets_and_root_survival.md#scope) |
 
 ## Arguments
 
@@ -466,6 +467,9 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0173: grouped residue classes and additive-compound detection; joint premises [STCI-R-0171, STCI-R-0089]; proof `research/arguments/torus/grouped_residue_balanced_factors.md#the-actual-branch-contributions`; review accepted, reconstructed at `#review`.
 - STCI-R-0174: degree 3k reduced support separation; joint premises []; proof `research/arguments/torus/top_products_and_generic_colength.md#reduced-support-recovery-in-bounded-degree`; review accepted, reconstructed at `#review`.
 - STCI-R-0174: truncated generic local rank criterion; joint premises []; proof `research/arguments/torus/top_products_and_generic_colength.md#exact-finite-local-colength-test`; review accepted, reconstructed at `#review`.
+- STCI-R-0175: specific and general contact budgets from common extreme factors; joint premises []; proof `research/arguments/torus/orbit_endpoint_budget_refinements.md#what-the-two-budgets-determine-about-a-horizontal-end`; review accepted, reconstructed at `#review`.
+- STCI-R-0175: saturation and exact two-cut detection of generic length; joint premises []; proof `research/arguments/torus/orbit_endpoint_root_survival.md#exact-local-saturation-and-cut-difference-tests`; review accepted, reconstructed at `#review`.
+- STCI-R-0175: same extremes different entire translated cycles and full pencil fibers; joint premises [STCI-R-0172]; proof `research/arguments/torus/orbit_endpoint_root_survival.md#identical-extreme-systems-and-different-actual-translated-cycles`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -691,6 +695,7 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0169: no declared backlinks.
 - STCI-R-0170: premise of STCI-R-0171 (uniform stage bound by residual interpolation).
 - STCI-R-0171: premise of STCI-R-0173 (grouped residue classes and additive-compound detection).
-- STCI-R-0172: premise of STCI-R-0173 (complete two-level fibers and prime-component criterion); premise of STCI-R-0173 (middle-cubic directional bound and equality structure).
+- STCI-R-0172: premise of STCI-R-0173 (complete two-level fibers and prime-component criterion); premise of STCI-R-0173 (middle-cubic directional bound and equality structure); premise of STCI-R-0175 (same extremes different entire translated cycles and full pencil fibers).
 - STCI-R-0173: no declared backlinks.
 - STCI-R-0174: no declared backlinks.
+- STCI-R-0175: no declared backlinks.

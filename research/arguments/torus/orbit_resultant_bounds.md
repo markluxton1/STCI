@@ -257,3 +257,5 @@ homogeneous source spaces. Neither (13) alone nor mere incidence on
 a pair of auxiliary eigenforms bounds the nilpotent structure in this
 way. The right side of (14) can still be zero numerically. The
 unresolved question concerns simultaneous realization of such data.
+
+The [simultaneous contact refinements](orbit_endpoint_budget_refinements.md) apply the same degree and weight rows to a specific quadric cut and a general tangent test line. These are Cartier intersections of the vertical cycle, not the attachment-fiber dimension. They give a conditional curvilinear cubic-forcing criterion and residual-support controls.

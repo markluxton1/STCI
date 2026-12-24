@@ -448,6 +448,7 @@ quartic–quintic pair. That numerical test can give zero on a
 [powered and sheared source](orbit_endpoint_examples.md#a-change-of-thickening-with-fixed-cycle).
 Neither a general balanced selection nor the exclusion of a singleton
 follows from the interpolation formula alone.
+The [simultaneous contact budgets and two-cut test](../../results/endpoint_contact_budgets_and_root_survival.md) recover individual generic lengths from two local cuts of the full raw pair. Identical extreme rows and arbitrarily deep generator-wise raw coefficient agreements can produce different entire translated cycles; the conditional tangent bound does not establish survival of a second mark, and the balanced-pencil examples preserve only specified complete fibers.
 
 The [sextic–octic controls](translated_quadric_collision_controls.md#3-two-exact-sexticoctic-controls) give clean quadric-label and tangential ribbon collisions in different actual source families. They add higher-degree realization controls, not a moment theorem or singleton existence.
 

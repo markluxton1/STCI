@@ -93,3 +93,5 @@ proposed pair of opposite limits remains a separate realization question.
 [Closed incidence and both full limits](../../arguments/torus_hilbert_boundary.md#closed-incidence-and-both-full-limits) ·
 [Moving-ideal generator test](../../arguments/torus_hilbert_boundary.md#the-moving-ideal-generator-test).
 
+
+[Same extreme rows and different entire translated cycles](../../arguments/torus/orbit_endpoint_root_survival.md) give a comparison for the intrinsic torus action on actual whole-support CIs, including arbitrarily long raw leading/trailing coefficient agreements. A polynomial row relation and the saturated local cut detect the different support; full initial ideals are not asserted to agree.

@@ -163,3 +163,7 @@ mathematical rank.
 - [STCI-R-0173 — Middle-cubic directional bounds and detection of balanced embedded groups](middle_cubic_fibers_and_balanced_detection.md).
 
 - [STCI-R-0174 — Sharp reduced mark separation and exact finite generic colength tests](bounded_support_and_generic_colength.md).
+
+## Endpoint contact budgets and surviving marks
+
+- [STCI-R-0175 — Simultaneous endpoint contact budgets and exact detection of surviving roots](endpoint_contact_budgets_and_root_survival.md).
