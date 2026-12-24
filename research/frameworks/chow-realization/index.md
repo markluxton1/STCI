@@ -564,7 +564,12 @@ The [higher-nilpotent pairing](../../arguments/torus/higher_nilpotent_marked_pai
 identifies the annihilator cross-pairing with the Rao socle-to-head map,
 strengthening square-zero tests and isolating the ambient row-transfer
 condition for larger multiplicities. The
-[two-support carrier reduction](../../arguments/torus/two_support_quartic_source_reduction.md)
+[first-loss complementary pairing](../../arguments/torus/first_loss_complementary_pairing.md)
+uses a prescribed Jacobian class and recovers five leading quartic
+multiples on the actual complementary equations. For arrangements
+the shared fifth section requires common \(u_i^2/v_i\); the unweighted
+class tests loss even at zero period. No additional UM1 coverage follows.
+The [two-support carrier reduction](../../arguments/torus/two_support_quartic_source_reduction.md)
 places nonzero-moment two-support quartic sources on three common-cubic
 loci. In \((4,5)\) [residual conics](../../arguments/torus/two_support_residual_conics.md)
 exclude all three exact one-character loci. R-0089 realizes the \((3,2)\)

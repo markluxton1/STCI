@@ -44,6 +44,11 @@ primary part from a pair one unit short cannot be the predecessor in
 any bidegree. A family making this jump has to move that primary part
 and specialize a smooth geometrically rational quartic to \(C\).
 [Incoming section and source theorems](results/penultimate_coordinate_sections.md).
+The [earlier coordinate loss](results/first_loss_complementary_equations.md)
+has an exact cubic/Tor criterion, general stage bound and a five-dimensional
+complementary leading system on the actual equations; the
+[genus-one section probe](arguments/normal-geometry/genus_one_missing_section.md)
+separates ruling torsion from finite excess.
 
 ### Carriers, divisor classes, and normal replacement
 

@@ -87,3 +87,11 @@ Both surfaces are singular all along \(C\), the once-link is generically
 of type two there, and an additional line occurs in the support.
 At a sole-support endpoint the two lengths would be \(ab/4-1,ab/4\).
 Existence of that endpoint in characteristic zero remains open.
+
+
+For earlier intermediate pure curves, the
+[complementary section criterion](first_loss_rank_jump.md#setting-and-exact-tests)
+uses the same exceptional twist and missing coordinate line on the
+appropriate residual. The [uniform stage bound](first_loss_rank_jump.md#uniform-bound-by-residual-interpolation)
+is a separate residual interpolation argument, not a consequence of
+the once-link computation alone.

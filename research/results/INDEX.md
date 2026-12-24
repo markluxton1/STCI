@@ -150,3 +150,8 @@ mathematical rank.
 
 - [STCI-R-0168 — Sharp symbolic growth for fixed quadric section and first layer](fixed_quadric_symbolic_growth.md).
 - [STCI-R-0169 — General fixed quadric residual excludes all normal lifts](fixed_quadric_residual_jacobian.md).
+
+## Fifth-coordinate loss and complementary equations
+
+- [STCI-R-0170 — Graph quadrics and early loss of the omitted quartic coordinate](early_fifth_coordinate_loss.md).
+- [STCI-R-0171 — First loss of the fifth coordinate and complementary equation spaces](first_loss_complementary_equations.md).

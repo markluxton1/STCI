@@ -266,6 +266,15 @@ The double-stage direction determines whether a lift survives; a pure
 nonprimitive triple control
 separates the layer-degree budget from this actual-equation obstruction.
 This is not an exclusion of either whole bidegree.
+The [uniform first-loss bound and complementary equations](../../results/first_loss_complementary_equations.md)
+give the endpoint cubic/Tor test, a generally weaker all-degree stage
+bound, and a degree-one failure whose five quartic multiples occur in
+the actual next complementary equation space. The separate
+[genus-one quadric section](../../arguments/normal-geometry/genus_one_missing_section.md)
+explains the two-plane rank jump and factors the determinant into
+ruling torsion and finite residual excess, even on singular integral
+members. These are tests of the same hypothetical pair, not new
+degree exclusions.
 
 For every generically curvilinear actual sole-support pair, the [unified first-symbol and defect analysis](../../arguments/carriers/normal_carrier_divisor_geometry.md#the-global-moving-root-theorem-the-larger-normal-carrier-has-index-m) decomposes the general larger carrier's first-symbol divisor into the fixed common gcd \(B_{\rm np}\) and disjoint reduced moving zeros. There may be no moving zeros. Each moving zero has local Cartier index \(m\), but zero top defect. Even without any moving zeros, the actual top defect has support exactly \(B_{\rm np}\), by the pointwise Frobenius and monomial-lattice equalities. This connects the normal-carrier index theorem to the full saturated filtration of the same CI. The [uniform reduced-gcd test](../../arguments/carriers/normal_carrier_divisor_geometry.md#reduced-common-first-normal-divisor-a-uniform-marked-ade-and-rank-test) gives actual filtration coefficients \(\lfloor i/r_P\rfloor\) at a simple fixed point; it is not an identification of arbitrary nonreduced defects by their lengths. In particular, the all-degree congruence for \(m\) with prime factors \(1\bmod4\) shows why even very high index strata can require multiple common roots. The combined scoped correctness review of November 23, 2026 reconstructed MV7's defect-support argument and RG1's local filtration, ADE rank and congruence deductions at the linked proof owner, retaining the stated sole-support and reduced-gcd hypotheses and the inherited local power–socle and primitive-triple inputs.
 

@@ -722,6 +722,14 @@ the translated-family reduction it is only a fixed-section test.
 
 ### The Rao defect is a terminal transverse source condition
 
+The [first-loss theorem](../../results/first_loss_complementary_equations.md)
+locates an earlier section failure by a complementary residual test and
+a prescribed Jacobian class. At the first jump, five quartic multiples
+of one leading section are in the actual next equation space, while
+that section is absent in the preceding degree. This is an embedded
+source-space restriction, not a characterization of all sole-support
+pairs.
+
 The
 [all-degree hyperplane-jet calculation](../../arguments/equations/global_equation_jets.md#a-terminal-hyperplane-jet-defect-in-every-degree)
 puts the rational quartic's classical one-dimensional Rao module into the
