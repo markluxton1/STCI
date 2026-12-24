@@ -184,6 +184,7 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0173](results/middle_cubic_fibers_and_balanced_detection.md) | Middle-cubic directional bounds and detection of balanced embedded groups | middle-cubic directional bound and equality structure: accepted; complete two-level fibers and prime-component criterion: accepted; unbounded equality and nonzero-moment wrong-map controls: accepted; grouped residue classes and additive-compound detection: accepted | [scope](results/middle_cubic_fibers_and_balanced_detection.md#scope) |
 | [STCI-R-0174](results/bounded_support_and_generic_colength.md) | Sharp reduced mark separation and exact finite generic colength tests | degree 3k reduced support separation: accepted; truncated generic local rank criterion: accepted | [scope](results/bounded_support_and_generic_colength.md#scope) |
 | [STCI-R-0175](results/endpoint_contact_budgets_and_root_survival.md) | Simultaneous endpoint contact budgets and exact detection of surviving roots | specific and general contact budgets from common extreme factors: accepted; saturation and exact two-cut detection of generic length: accepted; same extremes different entire translated cycles and full pencil fibers: accepted | [scope](results/endpoint_contact_budgets_and_root_survival.md#scope) |
+| [STCI-R-0176](results/smooth_endpoint_coefficient_roots.md) | Smooth endpoint forcing of constant coefficient schemes and fixed-test-line lengths | scheme-level endpoint forcing and opposite coefficient cutoffs: accepted; six primitive weight comparisons: accepted; plane Chow form and finite-coset recognition: accepted; fixed quartic test length and numerical gap bound: accepted | [scope](results/smooth_endpoint_coefficient_roots.md#scope) |
 
 ## Arguments
 
@@ -470,6 +471,10 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0175: specific and general contact budgets from common extreme factors; joint premises []; proof `research/arguments/torus/orbit_endpoint_budget_refinements.md#what-the-two-budgets-determine-about-a-horizontal-end`; review accepted, reconstructed at `#review`.
 - STCI-R-0175: saturation and exact two-cut detection of generic length; joint premises []; proof `research/arguments/torus/orbit_endpoint_root_survival.md#exact-local-saturation-and-cut-difference-tests`; review accepted, reconstructed at `#review`.
 - STCI-R-0175: same extremes different entire translated cycles and full pencil fibers; joint premises [STCI-R-0172]; proof `research/arguments/torus/orbit_endpoint_root_survival.md#identical-extreme-systems-and-different-actual-translated-cycles`; review accepted, reconstructed at `#review`.
+- STCI-R-0176: scheme-level endpoint forcing and opposite coefficient cutoffs; joint premises []; proof `research/arguments/torus/plane_root_survival.md#scheme-theoretic-forcing-from-smooth-endpoints`; review accepted, reconstructed at `#review`.
+- STCI-R-0176: six primitive weight comparisons; joint premises []; proof `research/arguments/torus/plane_root_survival.md#six-primitive-comparisons-in-each-weight`; review accepted, reconstructed at `#review`.
+- STCI-R-0176: plane Chow form and finite-coset recognition; joint premises []; proof `research/arguments/torus/plane_root_survival.md#plane-chow-form-invariant-factors-and-finite-cosets`; review accepted, reconstructed at `#review`.
+- STCI-R-0176: fixed quartic test length and numerical gap bound; joint premises []; proof `research/arguments/torus/plane_root_survival.md#fixed-quartic-test-line-exact-colength-and-three-gaps`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -699,3 +704,4 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0173: no declared backlinks.
 - STCI-R-0174: no declared backlinks.
 - STCI-R-0175: no declared backlinks.
+- STCI-R-0176: no declared backlinks.

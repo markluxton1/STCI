@@ -675,3 +675,5 @@ unrestricted higher-degree obstruction from these
 small-degree identities.
 
 The [degree-3k separation and generic colength tests](top_products_and_generic_colength.md) distinguish recovery of k reduced marks from the prescribed weighted lengths in the same actual pair. Properness remains an additional hypothesis in the rank incidence.
+
+[Six primitive equal-weight comparisons and smooth-endpoint coefficient forcing](plane_root_survival.md) clarify why the quadratic, cubic and quartic systems suffice for conformal monomial comparisons, and give a conditional equality of the constant coefficient schemes using actual equations. They do not generate arbitrary defining ideals or identify moving thickenings.

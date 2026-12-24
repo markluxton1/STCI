@@ -128,8 +128,15 @@ the per-source disposition and replay details.
   [interpolation](../../arguments/torus/orbit_endpoint_interpolation.md)
   and [finite-fiber criterion](../../results/full_fiber_descent_and_projection.md)
   retain their original ownership.
-  Remaining focused source comparisons: `root-survival.tex` (plane
-  restrictions/constant cuts), `endpoint-upper-bound.tex` and
+  Batch 11b reconciles `root-survival.tex` in
+  [R-0176](../../results/smooth_endpoint_coefficient_roots.md):
+  six primitive monomial comparisons, smooth-endpoint forcing and
+  opposite coefficient cutoffs, plane Chow cycle, finite-coset and
+  fixed-test-line colength/gap tests. Scheme equality applies to the
+  constant coefficient schemes, not the moving transverse algebra.
+  The fixed-carrier and characteristic examples retain canonical
+  ownership. No further mark is forced on the initial equation.
+  Remaining focused source comparisons: `endpoint-upper-bound.tex` and
   `tangent-map-from-endpoints.tex` (moving summands and reconstruction
   from full endpoint attachments), `horizontal-ends.md` (joint cut
   budget, rescaling and fixed-end controls), `pure-powers-and-endpoint-contact.md`
