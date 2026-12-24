@@ -169,3 +169,7 @@ mathematical rank.
 - [STCI-R-0175 — Simultaneous endpoint contact budgets and exact detection of surviving roots](endpoint_contact_budgets_and_root_survival.md).
 
 - [STCI-R-0176 — Smooth endpoint forcing of constant coefficient schemes and fixed-test-line lengths](smooth_endpoint_coefficient_roots.md).
+
+- [STCI-R-0177 — Joint coefficient-ideal upper bound on positive summands and conditional powering](positive_summand_upper_bound.md).
+
+- [STCI-R-0178 — Tangent reconstruction and negative section from full vertical attachments](tangent_attachment_reconstruction.md).

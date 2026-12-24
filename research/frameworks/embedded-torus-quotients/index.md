@@ -213,6 +213,8 @@ The [one-summand control](../../arguments/torus/tropical_thickenings_and_endpoin
 has the CI Hilbert polynomial in arbitrarily high degree and fails the
 splitting bound.
 
+The [upper movement bound](../../results/positive_summand_upper_bound.md) uses the joint coefficient ideal, endpoint interpolation and Gorenstein duality to bound the same splitting above; it also supplies an exact least-positive-degree syzygy test. The [tangent reconstruction](../../results/tangent_attachment_reconstruction.md) identifies the first-order relation bundle from the full vertical components of a curvilinear-generic singleton. It does not infer higher layers or realize arbitrary attachments.
+
 For multiple supports, [orbit endpoint interpolation](../../arguments/torus/orbit_endpoint_interpolation.md#the-interpolation-formula)
 recovers each splitting and the pencil of transverse fiber modules.
 The [summed bound for a surviving homogeneous multiplier](../../arguments/torus/orbit_mark_forcing.md#the-test-at-one-point)

@@ -350,3 +350,8 @@ of the raw orbit family. Curvilinearity is used only in the
 moving-tangent statement, not the budget identities or horizontal
 count. No new singleton exclusion or general root-survival
 implication follows.
+
+For generically curvilinear singletons, the [full vertical attachment reconstruction](orbit_tangent_attachment_reconstruction.md)
+uses this kind of contact but retains the primary schemes and their directional
+jets. The unique negative section and its linear recovery need those schemes,
+not merely the two numerical contact budgets.
