@@ -199,3 +199,5 @@ mathematical rank.
 - [STCI-R-0190 — Minimal constant transverse envelope and its necessary source extension](minimal_constant_envelope.md).
 
 - [STCI-R-0191 — Pooled homogeneous coefficient gaps and the uniform powered control](pooled_equation_gap_certificates.md).
+
+- [STCI-R-0192 — Linked horizontal quadric trace and paired endpoint ideal lattices](horizontal_quadric_trace_lattices.md).

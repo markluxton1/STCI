@@ -167,6 +167,13 @@ relates each raw vertical contact and residual cut to the actual local
 intersection on the projective quadric, and gives a strict total contact
 bound for two horizontal ends. It does not decide whether such ends
 can both occur.
+The [linked horizontal quadric trace](../../results/horizontal_quadric_trace_lattices.md)
+lifts the scalar budget to the same trace module with two actual
+endpoint ideal lattices and a residual torsion extension. Its normal
+jet ranks use the actual homogeneous weight spaces; neither the
+module tests nor the two-horizontal-end diagnostic gives an
+unrestricted exclusion (the diagnostic has extra boundary support).
+
 The [whole-arrangement weighted conductor cutoff and regular-end symmetry](../../results/weighted_endpoint_conductor_cutoffs.md) compare the full two saturated fibers to the projective ring. The [endpoint Jordan partitions](../../results/endpoint_spectral_partitions.md) use those fibers to constrain individual extreme factors, require a spectral-section jump, and impose divisibility on projective residual intersections for equal generic blocks. These refine necessary conditions, not arbitrary-degree realization.
 
 [R-0037](../../results/supported_hilbert_full_limits.md) supplies both full torus

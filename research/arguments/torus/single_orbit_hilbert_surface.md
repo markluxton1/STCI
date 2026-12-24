@@ -412,3 +412,5 @@ the middle boundary ideal. The source's §9 asks whether one extreme
 pair necessarily contains the vertical quadric fiber through the
 singleton. Neither the Hilbert surface nor its bundle splitting
 resolves this simultaneous endpoint question.
+
+The [linked horizontal quadric trace comparison](horizontal_quadric_trace_lattices.md) retains the actual two endpoint ideal lattices and torsion-residual extension, with normal jet ranks from the same coefficient intervals. It does not imply that one extreme must be vertical.

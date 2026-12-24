@@ -200,6 +200,7 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0189](results/single_orbit_hilbert_resolution.md) | Single-orbit toric Hilbert resolution and split equation bundles | six Graver systems and ten-ray minimal resolution: accepted; graded boundary ideals and a length-two collision: accepted; ruled divisor classes and exact splitting by characters: accepted; weight-space product comparison and exhaustive fixed-split count: accepted | [scope](results/single_orbit_hilbert_resolution.md#scope) |
 | [STCI-R-0190](results/minimal_constant_envelope.md) | Minimal constant transverse envelope and its necessary source extension | minimal constant envelope and common subscheme: accepted; exact homogeneous eigenform cost: accepted; quartic-quintic envelope from moving directions: accepted; actual Koszul extension and syzygy degree: accepted | [scope](results/minimal_constant_envelope.md#scope) |
 | [STCI-R-0191](results/pooled_equation_gap_certificates.md) | Pooled homogeneous coefficient gaps and the uniform powered control | intrinsic pooled homogeneous coefficient gap ideals: accepted; uniform rank-window checks: accepted; fiber-only obstruction within the stated method: accepted; conditional intermediate-level bounds: accepted | [scope](results/pooled_equation_gap_certificates.md#scope) |
+| [STCI-R-0192](results/horizontal_quadric_trace_lattices.md) | Linked horizontal quadric trace and paired endpoint ideal lattices | excess homology and finite residual: accepted; actual linked u-linear endpoint lattices: accepted; interpolation pencil and kernel comparison: accepted; actual coefficient intervals and normal jet rank: accepted; homogeneous noncurvilinear diagnostic with extra support: accepted | [scope](results/horizontal_quadric_trace_lattices.md#scope) |
 
 ## Arguments
 
@@ -553,6 +554,11 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0191: uniform rank-window checks; joint premises []; proof `research/arguments/torus/pooled_equation_gap_certificates.md#exact-rank-window-certificate`; review accepted, reconstructed at `#review`.
 - STCI-R-0191: fiber-only obstruction within the stated method; joint premises []; proof `research/arguments/torus/pooled_equation_gap_certificates.md#consequences-for-the-fiber-only-estimate`; review accepted, reconstructed at `#review`.
 - STCI-R-0191: conditional intermediate-level bounds; joint premises []; proof `research/arguments/torus/pooled_equation_gap_certificates.md#intermediate-drops-and-the-exact-intrinsic-level-ideals`; review accepted, reconstructed at `#review`.
+- STCI-R-0192: excess homology and finite residual; joint premises []; proof `research/arguments/torus/horizontal_quadric_trace_lattices.md#excess-homology-and-the-finite-residual-on-the-quadric`; review accepted, reconstructed at `#review`.
+- STCI-R-0192: actual linked u-linear endpoint lattices; joint premises []; proof `research/arguments/torus/horizontal_quadric_trace_lattices.md#the-linked-quadric-trace-and-its-endpoint-lattices`; review accepted, reconstructed at `#review`.
+- STCI-R-0192: interpolation pencil and kernel comparison; joint premises []; proof `research/arguments/torus/horizontal_quadric_trace_lattices.md#recover-the-trace-from-the-original-interpolation-pencil`; review accepted, reconstructed at `#review`.
+- STCI-R-0192: actual coefficient intervals and normal jet rank; joint premises []; proof `research/arguments/torus/horizontal_quadric_trace_lattices.md#actual-coefficient-intervals-and-normal-jet-ranks`; review accepted, reconstructed at `#review`.
+- STCI-R-0192: homogeneous noncurvilinear diagnostic with extra support; joint premises []; proof `research/arguments/torus/horizontal_quadric_trace_lattices.md#a-homogeneous-noncurvilinear-diagnostic-with-two-horizontal-ends`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -798,3 +804,4 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0189: no declared backlinks.
 - STCI-R-0190: no declared backlinks.
 - STCI-R-0191: no declared backlinks.
+- STCI-R-0192: no declared backlinks.

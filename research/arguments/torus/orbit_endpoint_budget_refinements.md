@@ -364,3 +364,5 @@ For generically curvilinear singletons, the [full vertical attachment reconstruc
 uses this kind of contact but retains the primary schemes and their directional
 jets. The unique negative section and its linear recovery need those schemes,
 not merely the two numerical contact budgets.
+
+The [linked horizontal quadric trace comparison](horizontal_quadric_trace_lattices.md) retains the actual two endpoint ideal lattices and torsion-residual extension, with normal jet ranks from the same coefficient intervals. It does not imply that one extreme must be vertical.

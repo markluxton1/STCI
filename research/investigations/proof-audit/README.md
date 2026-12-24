@@ -230,8 +230,14 @@ the per-source disposition and replay details.
   owns the pooled coefficient ideals and uniform exact 82-window
   rank certificate. Existing saturation and gap bounds remain their
   earlier owners; the withdrawn exact shear-splitting tables are not
-  restored. Remaining source: `orbit-quartics-section9-continuation-2026-12-20.md`,
-  the horizontal quadric trace and endpoint lattice comparison.
+  restored. Batch 12d reconciles
+  `orbit-quartics-section9-continuation-2026-12-20.md`:
+  [R-0192](../../results/horizontal_quadric_trace_lattices.md)
+  owns the actual joint quadric trace lattices, residual torsion
+  extension and coefficient jet ranks, retaining the earlier scalar
+  and Jordan owners. The two-horizontal-end diagnostic has extra
+  boundary support and is not a singleton CI. The marked-arrangement
+  and orbit equation-space source group is reconciled.
 - **Endpoint adjoints and logarithmic reconstruction.** Compare
   [the determinant triples](../../arguments/torus/endpoint_determinant_triples.md),
   [log-adjoint gluing](../../arguments/torus/endpoint_log_adjoint_gluing.md)
