@@ -217,6 +217,98 @@ retain more information, and a change of generators may change the gaps.
 However, the pooled full-equation test below proves that no homogeneous
 generator choice yields a strict terminal-only bound for nonzero shear.
 
+
+## Changing the multiplicity budget on a retained pair
+
+**December 24 chat-source comparison (05:57 UTC; provisional).** This is a
+different diagnostic from changing the transverse algebra at fixed cycle.
+In the notation above put \(D=QQ_-\). On the reduced union
+\(Y=C_+\cup C_-\), whose ideal is \((H,J,D)\), the two given endpoints are
+\[
+ \begin{aligned}
+ F_{44}&=xH+D-yJ,&G_{44}&=yH+xJ,\\
+ F_{45}&=zH+D-wJ,&G_{45}&=(x^2+yw)H+(y^2+zx)J .
+ \end{aligned}
+\]
+These are not new realizations: the first pencil is (1) at
+\(\lambda=-1\) in the [quartic-pencil classification](quartic_chow_pencils.md#classification)
+(with \(A=-H,B=J\) and the two generators exchanged). The second is
+[R-0089](../../results/quartic_quintic_nonzero_first_moment.md#statement).
+Their entire cycles are respectively \(2[C_+]+2[C_-]\) and
+\(3[C_+]+2[C_-]\), not the same Chow point or Hilbert polynomial.
+
+For the extreme-weight comparison, raise the degree of the second
+quartic by taking the particular quintic representative
+\[
+ \widetilde G_{44}=(z+w)G_{44}+(x-y)F_{44}.
+\]
+Its weight rows \(5,10,15\) agree exactly with those of \(G_{45}\);
+all their differences occur at weights \(6,7,9,11,13,14\). With this
+orientation the difference is
+\[
+ \widetilde G_{44}-G_{45}
+ =y(z-x)H+(x-y)D+x(w-y)J.
+\]
+The first quartic has weights \(4,8,12\), the second \(3,8,13\);
+the quartic extremes do **not** agree. This compares chosen
+presentation rows, not an intrinsic invariant of the ideals.
+
+The chat also considers the distinct interpolation
+\[
+ \begin{gathered}
+ L_\sigma=(1-\sigma)x+\sigma z,\quad
+ M_\sigma=(1-\sigma)y+\sigma w,\qquad
+ F_\sigma=L_\sigma H+D-M_\sigma J,\\
+ G_\sigma=(1-\sigma)(z+w)G_{44}+\sigma G_{45}.
+ \end{gathered}
+\]
+Here the padded quintic is **without** the additive
+\((x-y)F_{44}\) term. The two interpolations should not be identified
+by a change of generators at interior \(\sigma\). Both displayed rows
+vanish along \(Y\); this only retains a prescribed subcurve, not
+the entire reduced support of the intersection.
+
+In the torus chart \([1:r:Ur^3:Vr^4]\), set \(H=r^3h\),
+\(J=r^9j\). Then \(D=r^{-1}J-r^5U^2H\); \((H,J)\) are transverse
+parameters at both generic marks. In this frame the ordered first
+normal rows for the displayed interpolation have determinant
+\[
+ \det(F_\sigma,G_\sigma)|_{C_+}
+   =2\sigma(1-\sigma)r^5(r-1)^2,\qquad
+ \det(F_\sigma,G_\sigma)|_{C_-}=0 .
+\]
+These identities and the weight comparison were checked by direct
+polynomial expansion (see the replay below). They detect transverse
+multiplicity one at \(C_+\) over the generic parameter, and at least
+two at \(C_-\) while the intersection is proper. For the reported
+generic multiplicity two at \(C_-\), the length-two specialization at
+\(\sigma=1\) bounds the generic length above by two: apply upper
+semicontinuity to the quotient modulo the cube of the transverse
+maximal ideal, which has dimension at least three if the original
+local algebra has length at least three. The reported *residual cycle
+budgets* are therefore degree eight generically, degree four at
+\(0\) and zero at \(1\). At \(0\) the proper pencil
+\((F_{44},G_{44})\) stays proper after multiplication of the latter
+by \(z+w\), since \(F_{44}|_{z=w=0}=-x^4+x^2y^2-y^4\ne0\).
+Cartier additivity gives the plane cut \(V(F_{44},z+w)\) in addition
+to the doubled pair. The actual general residual scheme, all
+exceptional parameter values, and its relative flat closure have
+not been recovered from the chat.
+
+The [proper-source open](chow_source_parameter_geometry.md#source-parameter-space-and-equal-degree-chow-fibers)
+provides a fixed-type \((4,5)\) flat family wherever the displayed
+pair is proper (in particular at the two parameter endpoints);
+an unpadded \((4,4)\) CI has a different Hilbert polynomial
+(\(16n-32\) instead of \(20n-50\)). Thus subtracting a residual
+cycle of degree four or eight is not a
+flat degree reduction of the original CI ideal. The comparison only
+documents a proposed route to studying redistribution of the degrees
+of thickening on prescribed components, with the other cycle and
+scheme contributions still to be accounted for. The matroid of a
+configuration, by itself, does not describe the change of embedded
+layer. No general degree-reduction argument or new translated-source
+realization is claimed here.
+
 ## Reproduction
 
 From the repository root with SymPy available, run
@@ -230,7 +322,8 @@ the rationals. It checks (11), the resultant and residual factor, the
 extra torus point, the four boundary gcds, and the interpolation table
 by the ranks of the two truncated endpoint multiplication matrices
 together with binary evaluation. It checks the coefficient quotients
-at \(c=0,1\). The all-\(c\)
+at \(c=0,1\), and the displayed December 24 padded-row weight and
+first-normal determinant identities over the rationals. The all-\(c\)
 argument and the inference from global degree are the proofs above.
 
 The [full equation-space rank-window test](pooled_equation_gap_certificates.md#the-powered-quartic-quintic-control-for-every-nonzero-shear-parameter) handles every nonzero scalar shear and all homogeneous choices of generators. It does not recover the earlier withdrawn exact splitting tables.

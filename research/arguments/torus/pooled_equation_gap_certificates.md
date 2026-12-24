@@ -148,7 +148,11 @@ the zero map. The recorded values are:
 This is a finite symbolic certificate in bidegree \((8,10)\),
 not an arbitrary-degree vanishing theorem. In particular it does
 not restore previously withdrawn exact splitting tables for
-quadratic shears.
+quadratic shears. A December 23 chat predicted a revised exact top
+degree 71 and total positive splitting degree 421. Its actual
+endpoint matrices and checks were not recovered in the December 24
+follow-up review. These numbers are therefore an unverified source
+lead, not a new splitting table; the withdrawal remains in force.
 
 ### Consequences for the fiber-only estimate
 

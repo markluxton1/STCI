@@ -618,7 +618,9 @@ The divisibility used in the exact local length argument comes from the actual m
 
 The [sparse-polynomial certificate](https://github.com/markluxton1/STCI/blob/5484e6f7760cee5f5512c01529856910007151e7/research/validation/2026-10-11-quintic-endpoint-factor-audit/verify_polynomials.py) verifies seven identities: \(q=hK\), both first-normal coefficients, \(W=K|_c=V-rU\), and the cubic residual factor and normalized numerator. The independent contact argument establishes the length exact sequences and projective scaling. These calculations do **not** prove an STCI exclusion.
 
-For \(a\ne0\), the factorization gives an integral genus-one residual, \(Q\)-type \((3,2)\), and exactly seven necessary excess lengths; common roots of \(U,V\) are not excluded. The \(a=0\) boundary, endpoint conductor jets, nonendpoint center, other normalization genera, and normal quintics remain open separately.
+For \(a\ne0\), the factorization gives an integral genus-one residual, \(Q\)-type \((3,2)\), and exactly seven necessary excess lengths; common roots of \(U,V\) are not excluded. The \(a=0\) boundary, endpoint conductor jets, nonendpoint center, other normalization genera, and normal quintics remain outside this particular proof. For the broader
+external quintic claim and its verification limit, see the
+[December 21 preprint comparison](../../literature/quintic_preprint_comparison.md).
 
 ---
 

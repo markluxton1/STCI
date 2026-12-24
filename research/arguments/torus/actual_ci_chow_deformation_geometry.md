@@ -362,6 +362,12 @@ global source fiber is affine or contains complete curves. The
 norm/trace cotangent description explains why forgetting the embedded
 ideal before differentiating cannot compute that image.
 
+The [December 24 changing-multiplicity comparison](orbit_endpoint_examples.md#changing-the-multiplicity-budget-on-a-retained-pair)
+concerns a different family: the reduced pair is a prescribed subcurve
+of a fixed-type \((4,5)\) interpolation with additional residual
+degree. Its source identities do not identify the retained pair with the
+entire cycle, or supply a flat degree-reduction operation on CI ideals.
+
 This derivative in source coefficients is distinct from the derivative in
 \((z,w)\) used by the [Hilbert-scheme symplectic lift](chow_hilbert_symplectic_form.md).
 All members of (D3) have zero first normal layers, so their projection-family

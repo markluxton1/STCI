@@ -16,6 +16,26 @@ Write $\mathbb T_U$ for the intrinsic torus of a very affine variety $U$, with c
 
 The question for the quartic pencils is whether these conclusions survive when the moduli of positions is replaced by our particular parameter space. A restriction to an arbitrary subvariety need not preserve a schön embedding. There is a useful direction in which the construction does work.
 
+The December 23 symmetric-compactification chat proposed the ambient
+fiber product $Y=\bar M_5\times_{\bar M_4}\bar M_5$ and the
+simultaneous two-forgetful map $\bar M_6\to Y$. The degeneration of
+two universals over the same nodal four-pointed curve is an existing
+construction: [Keel, §1](https://www.math.colostate.edu/~renzo/teaching/Moduli16/keel.pdf)
+describes Knudsen's stabilization of the universal-curve self-product
+(adding the diagonal as a section) as well as an alternative blowup
+construction. The two independent probes in the product may coincide;
+$M_{0,6}$ requires six distinct marks, and the stable compactification
+records their collision positions by stabilization. In particular the
+node-times-node local model $xy=s=uv$ of the self-product is not smooth.
+The excerpt reported three such nodes, four divisorial modifications
+and three small resolutions, and also a symmetric toric alternative
+blowing up four coordinate points and four row/column lines in $\mathbf P^3$.
+These latter comparison details and the maps from our two quartic
+nets into the common four-pointed base were not recovered with proofs.
+The abstract universal-curve stabilization is standard; the exact
+STCI graph, its boundary incidences and its equality with a chosen
+quotient blowup remain to be checked.
+
 ## 2. Pulling back the test curve
 
 **Base change claim.** Let $B$ be a smooth irreducible very affine variety with a hübsch compactification $\bar B\subset X_B$ in its intrinsic torus. Let $f:B\to M_r$, $r\ge3$, be a regular classifying map. Then

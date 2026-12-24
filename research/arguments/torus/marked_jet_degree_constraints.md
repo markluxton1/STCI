@@ -160,3 +160,47 @@ the present central-root filter. The new criterion asserts no existence
 of an otherwise uncovered source satisfying it. It does not cover general
 central forms, the complementary degree range, or arbitrary higher
 nilpotence. The [quartic–quintic counterexample](../../results/quartic_quintic_nonzero_first_moment.md) has nonzero moment on a repeated translated cycle.
+
+## Square-zero movement versus square-zero nilradical (source comparison)
+
+**December 23 chat fragments, recovered in the December 24 follow-up
+review.** A separate argument about a movement ideal \(J_1\) reports
+\(J_1^2=0\) iff \(I_Y^2\subseteq I_Z\), with \(Y\) described as the
+intersection of the family. This formulation requires identifying the
+two schemes and the actual ideal \(J_1=I_Y/I_Z\) in their common
+ambient algebra. It must not be read as the whole-nilradical
+hypothesis \(D^2=0\) in ND2–ND6. For the generic transverse slice the
+[accepted positive-coefficient-ideal identification](orbit_positive_summand_bound.md)
+is \(L=JA=(B_{\ge1})_\eta\); the fixed quotient has length \(d=m-P\),
+where \(P\) is the positive-summand count, not a signed polynomial.
+The existing [Gorenstein rank bound](orbit_positive_summand_bound.md#rank-and-multiplicity-bounds)
+contains the square-zero length comparison \(L\subseteq\operatorname{Ann}(L)\),
+hence \(m\le2d\) when \(L^2=0\). The fixed quotient need not be reduced.
+In particular that comparison alone neither implies \(D^2=0\) nor
+supplies a strict half-turn bound on the actual common quotient.
+
+The recovered chat also reports a first-jet determinant
+\(ps-qr=2M_1\) and products of the opposite-parity/half-turn
+rows. In the actual graded algebra the scalar equality is ND1,
+**after** applying the central residue; the mixed row products in
+ND6 follow from square-zero of the relevant marked classes. To
+transfer this argument to movement square-zero one must first
+place the actual marked classes in that square-zero ideal, with a
+proof identifying their first jets. See the
+[higher-nilpotent pairing criterion](higher_nilpotent_marked_pairing.md#4-marked-criteria-and-the-square-zero-strengthening)
+for the established hypotheses, which are not supplied by the
+length comparison.
+
+Another reported route is \(P_{\rm op}^2=UF+VG\) for a degree-\(a\)
+opposite-parity polynomial, with \(\deg V=2a-b\). At \(b=2a-3\)
+this degree is three, and at \(b=2a-4\) it is four; it is not
+automatically excluded by degree. Even when the degree is zero or
+one, a vanishing assertion needs additional information. The
+recovered fragment does not supply the parity and actual-source
+constraints on \(V\), nor the claimed rank-one boundary argument.
+The established result is the
+[simple/double vanishing range \(b\ge2a-2\)](marked_pairing_rao_socle.md#the-square-zero-range-bge2a-2)
+for the whole translated cycle. The proposed extension to
+square-zero motion at \(b\ge2a-3\), and the rank-one boundary
+at \(b=2a-4\), remain unverified. No result for larger normal layers
+is inferred here.

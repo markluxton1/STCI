@@ -81,6 +81,44 @@ Use $(x,y)=(\nu Q,\nu E)$ for differences and the same axes for a single $(q,\et
 
 For any complete surface fan $\Sigma$, the projected product cones are differences $\sigma_2-\sigma_1$. Their boundary rays can only come from $\pm\Sigma(1)$, and taking one cone zero forces each such ray. This proves the surface rows. The two eight-ray fans are incomparable. The common refinement of the *single* Chow fan with $S_8$ has only ten rays: it lacks $(-1,\pm2)$. The twelve-ray base concerns two transverse labels. The [single-orbit multigraded Hilbert surface](single_orbit_hilbert_surface.md#the-six-systems-and-the-hilbert-fan) identifies the ten-ray refinement as the full rank-two toric Hilbert scheme with its six compatible quotient systems. The [four-label chain tower](free_mark_chain_tower.md) uses only common intrinsic longitudinal scaling; its auxiliary curve and deletions differ from this relative ambient quotient. All successive determinants in the last row are one. The involution is reflection in the $x$-axis. Label exchange is central inversion. In particular, the two symmetries are distinct.
 
+### Six-character presentation of the coarse fan
+
+The December 23 chat excerpts (17:56–19:05 UTC) describe a zonotope
+$P_{12}=\sum_{i=1}^6[0,m_i]$, for the exponent vectors of
+$U,V,V/U,V/U^2,V^2/U^3,V^3/U^4$. This is another presentation of
+the **coarse** fan in the table: in the integral $(q,\eta)$ basis
+these characters are $\eta/q,\eta/q^2,q^{-1},\eta^{-1},
+(q\eta)^{-1},(q^2\eta)^{-1}$, whose unsigned kernel rays are exactly
+$\Sigma_{12}(1)$. Changing signs of character exponents just translates
+the zonotope. The normal fan of a sum of segments is the common
+refinement of their normal fans, by the usual normal-cone rule for
+Minkowski sums.
+
+In the source's symmetric local notation put $y=q^{-1}$ and
+$t=\eta^{-1}$; then the same six character directions are $y$ and
+$r_k=ty^k$ for $-2\le k\le2$ (two of the previous characters are
+inverted). Reversal exchanges $r_k$ with $r_{-k}^{-1}$ and fixes $y$.
+The reported progression equations $r_ir_j=r_hr_l$ for $i+j=h+l$
+hold on this torus. With the specified common ratio $y=Y_1/Y_0$,
+write $r_k=R_{k,1}/R_{k,0}$. The four consecutive trilinear equations
+$$Y_0R_{k+1,1}R_{k,0}=Y_1R_{k+1,0}R_{k,1}
+\qquad(-2\le k\le1)$$
+give the relation on the dense torus, not automatically its
+scheme-theoretic graph closure on boundary charts. The two quartic
+net maps are the existing $[1:U:Uy]$ and
+$[1:V^2/U^3:yV^2/U^3]$ from the single-orbit Hilbert account.
+The source's proposed elementary four-point maps and their
+stable fiber-product refinement are a separate
+[marked-curve comparison](stable_marked_test_curve_pullback.md).
+This six-ratio model refines the
+[single-orbit Hilbert fan](single_orbit_hilbert_surface.md#the-six-systems-and-the-hilbert-fan);
+it does not identify that ten-ray Hilbert surface with the twelve-ray
+relative base. For a selected single-orbit graph one may pull back
+its graded-flat universal ideal along the toric refinement; that
+base change does not supply the universal embedded marked or CI family.
+The [stable-tree comparison](fixed_endpoint_tropical_forgetful_fibers.md#six-character-markings-and-projected-trees)
+records the unresolved finer boundary and collision questions.
+
 ### Marking first forces precisely this common refinement for a specific Chow tower
 
 Start with $Y=((\mathbf P^3)^2//_{\rm Ch}D_{\rm diag})^\nu$. Its dense torus is the marked pair quotient. Then form the normalized Chow quotient of $Y$ by the remaining **relative** $H$, which forgets the longitudinal comparison. This second operation produces a base for the marked family. It is not a proposed identification of marked objects.

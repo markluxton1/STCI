@@ -56,10 +56,17 @@ applies to the general normal carrier.
 
 ## Non-toric, non-Gorenstein quintic normalizations
 
+The [December 21 preprint](../../literature/quintic_preprint_comparison.md)
+claims complete exclusion of quintic carriers, including these remaining
+independent-proof sectors. The question below retains its value as a
+comparison of conductor and inverse-support mechanisms, not a claim of
+an unaddressed case in the preprint; check its proof before pursuing a
+duplicate exclusion.
+
 The [toric center proof](../../arguments/carriers/quintic_toric_center_incidence.md)
 excludes all toric normalizations of quintic carriers for the fixed quartic
-in characteristic zero. The case of non-toric, non-Gorenstein
-normalizations remains open.
+in characteristic zero. The repository’s independent inverse-support proof does not yet cover
+non-toric, non-Gorenstein normalizations.
 
 ## Full inverse support in the elliptic construction
 

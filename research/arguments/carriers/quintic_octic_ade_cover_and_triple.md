@@ -405,7 +405,13 @@ globally ADE quintic possibility has therefore been excluded.
 
 The full quintic first-symbol divisor may have repeated zeros: the proof has not assumed reducedness of it or of the common first-symbol divisor. The added force is the cover’s canonical map and the actual location of the symbolic triple’s saturated quadratic defect, rather than an upper bound on ordinary torsion totals. No hypothesis on octic singularities was inserted.
 
-The theorem requires the quintic to be ADE **everywhere**. ADE only along C does not supply the resolution invariants, global cover calculation or canonical-map comparison used here. A normal quintic with a non-ADE singularity, possibly off C, and a nonnormal quintic remain outside this proof. The whole degree pair and unrestricted characteristic-zero STCI remain open; no neighboring degrees or positive-characteristic extension are asserted.
+The theorem requires the quintic to be ADE **everywhere**. ADE only along C does not supply the resolution invariants, global cover calculation or canonical-map comparison used here. A normal quintic with a non-ADE singularity, possibly off C, and a nonnormal quintic remain outside this proof. The whole degree pair is not independently closed by this proof. The
+[December 21 preprint comparison](../../literature/quintic_preprint_comparison.md#the-one-surviving-row)
+records the stronger external claim and the exact matching arithmetic
+row III. Its full computer-assisted argument has not been independently
+verified here. The unrestricted characteristic-zero STCI problem remains
+open; this proof asserts no neighboring degrees or positive-characteristic
+extension.
 
 The [fixed-singularity account](quintic_octic_surface_constraints.md) preserves the invariant family \(G_8+F_5H_3\), its fixed common-singularity locus, the failure of Ellia’s primitive smooth-member hypothesis at that locus, the eight reduced-divisor budgets and the distinct even-node proof. Its actual homogeneous control has cycle \(5C+R\) and residual degree twenty; it neither realizes length ten nor constructs an STCI pair.
 

@@ -106,6 +106,40 @@ The residual here removes the *whole* \(C\)-primary contribution, not one reduce
 \]
 Neither this condition nor the arbitrary-order balance rules out singleton support in all degrees. Higher-order common loci may have several horizontal directions; (1) was not proved for those orders.
 
+### Common leading divisors (late source comparison)
+
+A December 23 chat fragment, recovered in the December 24 follow-up
+review, uses \(p,q\) for the two normal orders (our \(r,s\)) and records
+the leading divisors \(D_F,D_G\) on \(E\). In the base/direction
+convention of this owner the reported classes are
+\[
+ D_F\sim(4a-7r,r),\quad D_G\sim(4b-7s,s),\qquad
+ H_c=\gcd(D_F,D_G),\quad \Delta=rD_G-sD_F .
+\]
+Here \(H_c\) means the common effective divisor (called \(H\) in the
+chat), not the ambient hyperplane pullback used above. In singleton
+support the source's strict intersection cycle \(Z\) has reported
+class
+\[
+ Z\sim(7m+7rs-4(as+br),\,m-rs).
+\]
+The class agrees with the established signed balance (2) for the
+singleton, with \(u_E=7M-A\). For nonsingleton support, the full strict
+intersection is not a curve cycle on \(E\); its contact with the other
+translates must stay in (2).
+
+The source additionally reports a joint reconstruction from
+\((H_c,\Delta,Z)\), with \(Z\ge H_c\) and the same reduced support
+as \(H_c\) in the singleton case. The restrictions and signed
+divisor difference concern leading equations; the strict cycle
+weights concern the entire divided pair, not simply the leading
+common divisor. The cycle class alone does not verify the stated
+local multiplicity inequality or the proposed reconstruction of
+higher normal layers. The full local argument from the source
+was not recovered. Keep these as source leads, distinguishing
+the accepted numerical balance from an unverified reconstruction
+of the cycle or of the actual ideal.
+
 ## Actual-pair controls
 
 ### A pure constant direction with one unit elsewhere

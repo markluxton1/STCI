@@ -10,7 +10,7 @@ The project studies actual pairs of surfaces through \(C\), their intersection c
 \[
 [V(F,G)]=m[C]+R,\qquad ab=4m+\deg R.
 \]
-The central question is whether \(R=0\) can occur in characteristic zero. This numerical reformulation does not itself give an obstruction. Known exclusions force both degrees to be at least five, but do not settle the unrestricted problem.
+The central question is whether \(R=0\) can occur in characteristic zero. This numerical reformulation does not itself give an obstruction. The independently established low-degree exclusion forces both degrees to be at least five. A [December 21 computer-assisted preprint](research/literature/quintic_preprint_comparison.md) claims the stronger bound six for every smooth rational quartic; its full proof has not been independently verified here. Neither settles the unrestricted problem.
 
 A quartic and a quintic can cut out exactly two translates in characteristic zero. One occurs with multiplicity three and the other with multiplicity two, at spectral marks \(1\) and \(-1\). Their first moment is \(1\), which disproves universal first-moment vanishing for translated intersections. The same integer equations specialize in characteristic two to a complete intersection supported solely on \(C\), with multiplicity five. [Equations and proof](research/results/quartic_quintic_nonzero_first_moment.md)
 
