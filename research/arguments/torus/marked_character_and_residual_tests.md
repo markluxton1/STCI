@@ -298,3 +298,5 @@ The [apolar rank criterion](marked_apolar_realization.md) is a cycle-first const
 For the actual whole translated arrangement, the [weighted endpoint cutoff](weighted_endpoint_conductor_cutoffs.md#multiplicity-and-stable-log-zero-cutoffs) bounds each generic multiplicity when the selected coefficient differentials span the cotangent space. Applied to the stable count above, it yields a lower bound on the number of ordinary and exceptional log zeros, without an assumed list of distinct marks.
 
 The [weighted Jacobian endpoint cut](embedded_jacobian_endpoint_cuts.md#3-the-log-normal-determinant-as-a-degeneracy-scheme-in-projective-space) realizes the same log zero divisor as the Fitting scheme of each actual endpoint-plane cut.
+
+The [homogeneous adjoint lifts](logarithmic_adjoint_lifting.md) retain the actual net multiplication, normalized first-order lift and whole-pencil identity, rather than just the compression determinant.

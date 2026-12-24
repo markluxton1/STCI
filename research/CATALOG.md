@@ -203,6 +203,8 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0192](results/horizontal_quadric_trace_lattices.md) | Linked horizontal quadric trace and paired endpoint ideal lattices | excess homology and finite residual: accepted; actual linked u-linear endpoint lattices: accepted; interpolation pencil and kernel comparison: accepted; actual coefficient intervals and normal jet rank: accepted; homogeneous noncurvilinear diagnostic with extra support: accepted | [scope](results/horizontal_quadric_trace_lattices.md#scope) |
 | [STCI-R-0193](results/embedded_jacobian_endpoint_cuts.md) | Embedded Jacobian endpoint cuts and conditional recovery of the CI | weighted endpoint socle and general-slice determinants: accepted; moving Fitting degeneration in both endpoint planes: accepted; active-branch torsion filtration and divided cut: accepted; recovering the original equations from the cut: accepted; uniform divided-cut recovery: accepted | [scope](results/embedded_jacobian_endpoint_cuts.md#scope) |
 | [STCI-R-0194](results/laurent_determinant_gluing.md) | Complete Laurent determinant gluing and simple-label residual separators | complete Laurent threshold moment criterion: accepted; weighted simple-label residual separator: accepted | [scope](results/laurent_determinant_gluing.md#scope) |
+| [STCI-R-0195](results/homogeneous_logarithmic_adjoints.md) | Contact-forced adjoints and homogeneous lifts of logarithmic zero tests | smooth endpoint contact and orbit count: accepted; signed saturation and gradient test: accepted; opposite-pair determinant: accepted; occupied-direction normalized lift: accepted; independent plane test: accepted; whole-pencil identity and explicit controls: accepted | [scope](results/homogeneous_logarithmic_adjoints.md#scope) |
+| [STCI-R-0196](results/logarithmic_zero_scheme_duality.md) | Stable logarithmic zero scheme: residue duality and trace discriminant | normal determinant and exact cokernel: accepted; perfect stable residue pairing: accepted; universal log Kodaira-Spencer quotient and trace discriminant: accepted; critical value coframe: accepted; actual equation comparison: accepted | [scope](results/logarithmic_zero_scheme_duality.md#scope) |
 
 ## Arguments
 
@@ -568,6 +570,17 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0193: uniform divided-cut recovery; joint premises []; proof `research/arguments/torus/embedded_jacobian_endpoint_cuts.md#the-divided-cut-when-the-participating-curves-are-given`; review accepted, reconstructed at `#review`.
 - STCI-R-0194: complete Laurent threshold moment criterion; joint premises []; proof `research/arguments/torus/endpoint_determinant_triples.md#all-pole-orders-and-the-simple-label-residual-attachment`; review accepted, reconstructed at `#review`.
 - STCI-R-0194: weighted simple-label residual separator; joint premises []; proof `research/arguments/torus/endpoint_determinant_triples.md#simple-label-attachment-and-weighted-separators`; review accepted, reconstructed at `#review`.
+- STCI-R-0195: smooth endpoint contact and orbit count; joint premises []; proof `research/arguments/torus/contact_forced_adjoints.md#smoothness-at-both-ends-determines-the-contact-of-any-pair`; review accepted, reconstructed at `#review`.
+- STCI-R-0195: signed saturation and gradient test; joint premises []; proof `research/arguments/torus/contact_forced_adjoints.md#slope-bounds-and-a-gradient-only-sufficient-test`; review accepted, reconstructed at `#review`.
+- STCI-R-0195: opposite-pair determinant; joint premises []; proof `research/arguments/torus/contact_forced_adjoints.md#a-determinant-constructs-an-adjoint-from-the-opposite-pair`; review accepted, reconstructed at `#review`.
+- STCI-R-0195: occupied-direction normalized lift; joint premises []; proof `research/arguments/torus/logarithmic_adjoint_lifting.md#the-occupied-direction-lift`; review accepted, reconstructed at `#review`.
+- STCI-R-0195: independent plane test; joint premises []; proof `research/arguments/torus/logarithmic_adjoint_lifting.md#an-independent-endpoint-plane-degree-test`; review accepted, reconstructed at `#review`.
+- STCI-R-0195: whole-pencil identity and explicit controls; joint premises []; proof `research/arguments/torus/logarithmic_adjoint_lifting.md#whole-pencil-homogeneous-identity-for-the-two-boundary-choices`; review accepted, reconstructed at `#review`.
+- STCI-R-0196: normal determinant and exact cokernel; joint premises []; proof `research/arguments/torus/logarithmic_zero_scheme_duality.md#the-normal-determinant-and-its-cokernel`; review accepted, reconstructed at `#review`.
+- STCI-R-0196: perfect stable residue pairing; joint premises []; proof `research/arguments/torus/logarithmic_zero_scheme_duality.md#the-fixed-pairing-on-sections-at-the-moving-zeros`; review accepted, reconstructed at `#review`.
+- STCI-R-0196: universal log Kodaira-Spencer quotient and trace discriminant; joint premises []; proof `research/arguments/torus/logarithmic_zero_scheme_duality.md#the-trace-algebra-of-the-zeros-and-logarithmic-kodairaspencer`; review accepted, reconstructed at `#review`.
+- STCI-R-0196: critical value coframe; joint premises []; proof `research/arguments/torus/logarithmic_zero_scheme_duality.md#critical-values-compute-the-volume-on-the-simple-zero-locus`; review accepted, reconstructed at `#review`.
+- STCI-R-0196: actual equation comparison; joint premises []; proof `research/arguments/torus/logarithmic_zero_scheme_duality.md#comparison-with-the-two-original-equations`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -816,3 +829,5 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0192: no declared backlinks.
 - STCI-R-0193: no declared backlinks.
 - STCI-R-0194: no declared backlinks.
+- STCI-R-0195: no declared backlinks.
+- STCI-R-0196: no declared backlinks.
