@@ -187,3 +187,9 @@ mathematical rank.
 - [STCI-R-0184 — Actual paired-secant endpoint correction and the two-resultant power test](paired_secant_resultant_comparison.md).
 
 - [STCI-R-0185 — Reconstructing a normal graph from two marked contact divisors](paired_contact_graph_reconstruction.md).
+
+- [STCI-R-0186 — Sharp generator degrees for general translated quartics and specified logarithmic jets](sharp_arrangement_generator_bounds.md).
+
+- [STCI-R-0187 — Monogenic transverse graph recovery and the fixed quartic fifth-step test](monogenic_transverse_graph_extension.md).
+
+- [STCI-R-0188 — Five-mark carrier divisibility, opposite conics and saturated ideal recovery](five_mark_carrier_and_saturated_ideal.md).

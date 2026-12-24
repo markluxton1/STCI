@@ -423,6 +423,8 @@ The [smooth-endpoint forcing criterion](../../results/smooth_endpoint_coefficien
 
 The [bounded support and generic colength test](../../results/bounded_support_and_generic_colength.md) recovers k distinct marks using degrees through 3k (sharp on a common quadric), and prescribes the weighted cycle by local ranks plus properness and degree exhaustion. The local length test does not split longitudinal coefficients.
 
+The [sharp generic generator degrees R-0186](../../results/sharp_arrangement_generator_bounds.md) hold for general reduced arrangements and the specified general common-slope jet model, with the finer table verified through total length nine. [R-0187](../../results/monogenic_transverse_graph_extension.md) gives conditional CRT graph coordinates and the fourth/fifth-layer residual-line control. [R-0188](../../results/five_mark_carrier_and_saturated_ideal.md) separates reduced five-mark common-carrier divisibility and saturated recovery from actual proper CI realization.
+
 The [full-support compatibility test](../../arguments/torus/full_translated_support_compatibility.md)
 uses a Jacobian-weighted squarefree spectral equation and the full
 spectral--Jacobian identity, with exact finite coefficient conditions

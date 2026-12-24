@@ -342,3 +342,5 @@ instead studies the actual appearance of the common quartic divisors
 and their endpoint attachment; it does not continue the transfer.
 
 The [spectral endpoint partition bounds](endpoint_spectral_partitions.md) compare the whole generic and separated-fiber Jordan partitions, not only their largest blocks. Their equal-block divisibility test uses the actual projective residue intersections on Q; it is not a separated endpoint length formula.
+
+The [monogenic transverse graph coordinates](monogenic_transverse_ideal.md) express the full-block case by CRT and a coefficient extension test; this is a coordinate consequence, not a stronger cyclicity theorem.

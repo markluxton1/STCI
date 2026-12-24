@@ -194,8 +194,22 @@ the per-source disposition and replay details.
   Compare [transverse evaluation](../../arguments/torus/transverse_chow_moment_realization.md),
   [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md)
   and [ambient quotient fans](../../arguments/torus/marked_ambient_quotient_fans.md)
-  with `arrangement-generators.tex`, `generic-ideal.tex`, `five-marks.tex`,
-  `marked-arrangements.md`, `marked-quotients-and-fans.md`,
+  with the remaining sources below. Batch 12a reconciles
+  `arrangement-generators.tex`, `verify_arrangement_generators.py`,
+  `generic-ideal.tex`, and `five-marks.tex` in
+  [R-0186](../../results/sharp_arrangement_generator_bounds.md),
+  [R-0187](../../results/monogenic_transverse_graph_extension.md), and
+  [R-0188](../../results/five_mark_carrier_and_saturated_ideal.md): sharp all-m
+  first/last generator degrees for general reduced and specified common-
+  logarithmic jet arrangements, 96-partition verified table only through
+  m=9, CRT graph coordinates and actual fourth-layer/fifth-step control
+  with residual line, five-mark carrier divisibility, opposite conic
+  sixth-root relation and saturated recovery. The previous broader bound
+  3m−2 is superseded for general reduced marks, while the stronger existing
+  pure-contraction and spectral cyclicity owners remain. The reduced
+  (4,5) exclusion has a common-carrier proof; neither saturation nor the
+  prescribed jet model is a construction of a global singleton CI.
+  Remaining source comparisons: `marked-arrangements.md`, `marked-quotients-and-fans.md`,
   `orbit-quartics.md`, `orbit-quartics-section9-continuation-2026-12-20.md`,
   `223-envelopes-pencil-syzygies-2026-12-18.md` and
   `equation-spaces-and-interpolation-2026-12-20.md`: generation and

@@ -677,3 +677,5 @@ small-degree identities.
 The [degree-3k separation and generic colength tests](top_products_and_generic_colength.md) distinguish recovery of k reduced marks from the prescribed weighted lengths in the same actual pair. Properness remains an additional hypothesis in the rank incidence.
 
 [Six primitive equal-weight comparisons and smooth-endpoint coefficient forcing](plane_root_survival.md) clarify why the quadratic, cubic and quartic systems suffice for conformal monomial comparisons, and give a conditional equality of the constant coefficient schemes using actual equations. They do not generate arbitrary defining ideals or identify moving thickenings.
+
+The [sharp arrangement generator bounds](sharp_arrangement_generator_degrees.md) use these degree-weight kernels to give exact first and last generating degrees for general reduced marks and specified common-slope logarithmic jets. Maximal rank extends to higher degrees by overlapping coordinate multiples; the sharper minimal-generator table is bounded to total length nine.
