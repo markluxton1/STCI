@@ -1,18 +1,10 @@
-## Change and current research state
+## What changed
 
-<!-- Describe the understanding after full-suite synthesis: generality,
-implications, connections and gaps; link the updated owners.
-Exploration can yield a supported landscape, examples
-or new questions without a known theorem bridge. If choosing next work, explain
-the actual task against the strongest relevant alternative. Maintenance-only
-work can state scope and priorities are unchanged. See research/MODEL.md. -->
+<!-- For research, explain what we understand now and link the affected
+mathematics. For maintenance, describe the change and its scope. -->
 
-## Validation
+## Evidence and limits
 
-<!-- Distinguish proof acceptance, synthesis coverage/stopping, and any strategic
-endorsement; unassessed priority is not validated by proof review. Summarize
-the six independent perspectives' substantive dispositions and limits for
-substantive research changes; do not add separate reports merely to record their completion.
-Summarize checks and material limits. Final review covers current-state consistency,
-relevant unchanged consumers and compact, retrievable files; stale tasks or
-misleading scope block completion. No historical ledger. -->
+<!-- Summarize relevant checks and limitations. For substantive research,
+include the six perspectives and synthesis conclusions required by
+research/guidance/review.md and research/guidance/synthesis.md. -->

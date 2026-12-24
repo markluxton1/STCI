@@ -1,84 +1,59 @@
 # STCI research
 
-Advance mathematical understanding of the unrestricted STCI problem: is
-the fixed rational quartic \(C=[s^4:s^3t:st^3:t^4]\subset\mathbf P^3\)
-a set-theoretic complete intersection in characteristic zero? Judge progress
-by understanding, not the number of results, computations or reviews.
+Is the fixed rational quartic \(C=[s^4:s^3t:st^3:t^4]\subset\mathbf P^3\)
+a set-theoretic complete intersection in characteristic zero? The unrestricted
+problem is open. Judge progress by what we understand and why it matters.
 
 ## Research judgment
 
-Understand before investigating. Use established mathematics and the strongest
-applicable literature first. Choose questions and methods for what they explain;
-distinguish discovery, justification and significance. Preserve the user's
-objective, exercise independent judgment, and change direction when warranted.
+Check established mathematics and the strongest applicable literature first.
+Prefer the simplest geometric explanation that preserves the phenomenon.
+[Mathematical economy](research/guidance/judgment.md#research-judgment-in-practice)
+applies to discovery as well as proof.
 
-**Degenerations are diagnostic tools.** Do not require a limiting scheme to
-remain a CI when the objective is to extract information about the source.
-Study conserved quantities, changes, correction terms and endpoint
-interpolation using the [degeneration guidance](research/guidance/judgment.md#degenerations-as-diagnostic-tools).
-Carry this objective into delegated research and review.
+**Degenerations are diagnostic tools.** When learning about the source,
+do not require the limit to remain a CI. Carry this distinction through
+delegation and review. See [specialization, corrections and endpoint interpolation](research/guidance/judgment.md#degenerations-as-diagnostic-tools).
 
 ## Current research direction
 
-The problem is open. The
-[strategic queue](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-owns the current research selection, not standing instructions. Treat its
-priorities as revisable judgments, subject to explicit user decisions.
-Consult it to continue existing work or after forming an independent
-assessment when reconsidering direction.
+The [strategic queue](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+records revisable priorities. Consult it when continuing work. For an independent
+reassessment, form a view from the mathematics first, then compare.
 
 ## Research context
 
-**Before directing research**, the lead reads
-[judgment](research/guidance/judgment.md) and
-[delegation](research/guidance/delegation.md).
-Choose [continuation or independent reassessment](research/guidance/delegation.md#starting-a-research-lead)
-according to the assignment. Retrieve current mathematical facts from their
-owners; do not rely on inherited conversation. Apply relevant
-[mathematical conventions](research/guidance/conventions.md).
-Before substantive synthesis, read [synthesis](research/guidance/synthesis.md);
-before review or integration, read [review](research/guidance/review.md)
-and applicable [workflow](research/guidance/workflow.md) and
-[repository policy](research/guidance/repository.md).
-
-Delegated workers read guidance for their responsibility and retrieve actual
-mathematical inputs. Supply the controlling question and constraints, not
-the lead's entire history. Use [lane routes](research/INDEX.md#find-a-statement-proof-or-open-question),
-`python3 scripts/research.py frameworks`, `show ID`, `route LANE --compact`
-and `section ADDRESS`. [MODEL.md](research/MODEL.md) locates policies.
+Before directing research, read [judgment](research/guidance/judgment.md)
+and [delegation](research/guidance/delegation.md). Each researcher reads
+the guidance for their responsibility, checks current statements and proofs
+at their [sources](research/INDEX.md#find-a-statement-proof-or-open-question)
+and applies the relevant [conventions](research/guidance/conventions.md).
+[MODEL.md](research/MODEL.md) indexes the guidance.
 
 ## Mathematical standards
 
 State hypotheses, characteristic, quantifiers and conclusions precisely.
-Distinguish established results, conditional deductions, conjecture and
-speculation; containment, scheme structure and set-theoretic support.
-Do not extrapolate bounded calculations to general claims.
+Distinguish containment, scheme structure and support. Separate proved
+claims from conditional deductions, conjecture and speculation. Do not
+extrapolate bounded calculations to general claims.
 
 ## Research shorthand
 
-**“Do a deep dive”** requires the
-[six independent perspectives](research/guidance/review.md#six-independent-review-perspectives)
-and [iterative synthesis](research/guidance/synthesis.md#extract-implications-and-track-approach-gaps).
-Start independent creative exploration before selecting preferred proposals;
-develop and challenge actual mathematics. Apply to the named subject or,
-if none, reassess the whole research picture. User scope and authority govern.
+**“Do a deep dive”** invokes the [six independent perspectives](research/guidance/review.md#six-independent-review-perspectives)
+and [iterative synthesis](research/guidance/synthesis.md#extract-implications-and-track-approach-gaps)
+on the named subject or, if unspecified, the whole research picture.
 
 ## Delegation and execution
 
-The lead owns mathematical judgment and synthesis. Delegate intellectual
-responsibility where it adds value, not according to a standing hierarchy.
-Challenge the route during discovery. Allocate effort by mathematical demand,
-retire unneeded agents and reuse valid work.
-Require [fresh-context independent verification](research/guidance/review.md#evidence-and-review)
-of consequential proofs and six independent perspectives for substantive
-research PRs.
+The lead directs the mathematics. Before synthesizing or reviewing work,
+read the applicable [synthesis](research/guidance/synthesis.md) and
+[review](research/guidance/review.md) guidance. Consequential proofs
+require fresh independent verification before acceptance. Substantive
+research PRs require all six perspectives.
 
 ## Integration
 
-Use the [contribution workflow](research/guidance/workflow.md#contribution-workflow).
-Integrate mathematics with its owners; finish
-[current-state reconciliation](research/guidance/synthesis.md#claim-propagation-at-integration),
-including unchanged affected consumers. Stale material conclusions or tasks
-block completion. Preserve proof evidence and reusable mathematics, remove
-redundancy, run [checks](research/guidance/repository.md#commands-and-integration),
-and complete authorized [branch and worktree closeout](research/guidance/workflow.md#branch-and-worktree-closeout).
+Before integration, follow the [contribution workflow](research/guidance/workflow.md)
+and [repository policy](research/guidance/repository.md), including
+[reconciliation](research/guidance/synthesis.md#claim-propagation-at-integration),
+checks and authorized closeout.

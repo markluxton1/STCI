@@ -4,66 +4,43 @@
 
 ## Research roles and delegation
 
-The lead is an active mathematician responsible for direction, understanding
-and synthesis. Use strong reasoning (Ultra where supported and appropriate).
-Delegate when independence, complementary insight, specialized capability
-or separability warrants it. No standing hierarchy or fixed topology:
-authorized children may delegate recursively; the parent owns assessment.
+The lead investigates the mathematics, chooses direction and synthesizes findings.
+Delegate for independence, complementary insight, expertise or separable
+work. Combine roles as useful during exploration. For substantive research
+PRs and deep dives, preserve the [six independent assignments](review.md#six-independent-review-perspectives)
+across the work. They need no standing hierarchy or separate research agendas.
 
-Use the [six intellectual perspectives](review.md#six-independent-review-perspectives)
-during discovery as needed. Seek exploration before commitment, development
-when an idea is promising, criticism when its value or scope is doubtful,
-literature when other mathematics may help, and correctness or exposition
-when warranted. Combine ordinary responsibilities; retain the distinct
-independent assignments for substantive research PRs and deep dives.
+Give explorers the question, its motivation, the actual objects, hypotheses
+and evidence. Indicate when to reconsider direction. Leave explorers free
+to choose methods and challenge the framing. Give advocates and critics
+the same proposal, its dependencies and the strongest alternatives.
+Give [proof verifiers](review.md#evidence-and-review) the complete evidence
+without prior verdicts. Specify inputs, output and stopping condition for
+technical tasks.
 
-For open-ended assignments, give the question, purpose, actual objects and
-hypotheses, known inputs, unexplained phenomena, discretion and reassessment
-point. Do not prescribe the technique or answer without need. For technical
-work, specify precise inputs, output and stopping condition.
-
-Match context to responsibility:
-
-| Responsibility | Supply |
-| --- | --- |
-| Independent exploration | Central question, constraints, canonical mathematics and corpus access; withhold preferred new proposals until initial assessment |
-| Development | Motivating geometry, proposal and dependencies |
-| Criticism | Controlling question, actual proposals, alternatives and evidence |
-| Technical work | Precise mathematical inputs |
-| Proof verification | Complete evidence, not earlier acceptance judgments |
-
-Refresh authoritative state before relying on inherited conclusions.
-Use deep reasoning for difficult discovery, strategy and consequential review;
-lighter adequate resources for retrieval and routine edits; scripts for
-deterministic checks. Escalate if needed. More effort, newer models and
-concurrency are not inherently better. Preserve capacity to assess and
-integrate findings. Explicit user routes govern.
-
-Reports return findings, evidence, limits and consequences. The parent
-adjudicates them and decides whether to develop, challenge, redirect or stop.
-Reuse valid work and retire agents whose context no longer helps. No extra
-administrative hierarchy or reporting framework.
+Use strong reasoning for discovery, strategy and consequential review.
+Match resources to the task and preserve capacity for synthesis. Authorized
+agents may delegate further. Each parent assesses the evidence, limitations
+and consequences, reuses sound work and retires agents whose context no
+longer helps.
 
 ## Starting a research lead
 
-Choose the handoff by purpose, not by the fact that an agent was replaced.
+Choose by purpose, even when changing agents. Refresh current mathematical
+sources. Preserve user decisions, constraints, results and counterexamples.
 
-- **Continuation:** Supply the controlling question, current working state,
-  established inputs and relevant earlier decisions; retrieve the current
-  owners and prior strategy. Reassess when new evidence warrants it.
-- **Independent reassessment:** Supply the central question, explicit user
-  constraints, established results, counterexamples and access to the
-  corpus. Initially withhold previous agents' rankings, recommendations,
-  preferred conjectures and interpretations as a starting agenda. Let the
-  lead choose questions and explain its initial mathematical assessment
-  using the relevant canonical statements and proofs. Use maps and
-  Frameworks to locate mathematics, not as a prescribed decomposition.
+- **Continuation.** Recover the question, working state, inputs and previous
+  decisions. Stay with the assigned problem and reconsider the approach
+  when evidence changes.
+- **Independent reassessment.** Give the lead and independent explorers
+  access to the corpus. Let them form their own views from statements,
+  proofs and negative results before sharing earlier rankings,
+  interpretations, preferred conjectures or recommendations. Use the
+  map and Frameworks for navigation. Let the mathematics suggest how to
+  divide the work.
 
-Then compare the independent assessment with the strategic queue, prior
-interpretations and failed routes before substantial reinvestment. Revise
-the assessment in light of actual evidence, and explain consequential
-differences. Never withhold relevant facts, negative results or explicit
-user decisions for independence. Do not reproduce established proofs or
-computations merely to start fresh. If the assignment continues a specified
-question, do not silently replace it with an agenda review. No fixed cadence
-or new handoff artifact is required.
+Before substantial reinvestment, compare that assessment with the
+[strategic queue](../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment),
+earlier interpretations and failed routes. Explain consequential differences
+and revise in light of evidence. Reuse established work. A fresh assessment
+requires no scheduled resets or handoff document.

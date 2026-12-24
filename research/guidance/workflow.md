@@ -4,34 +4,28 @@
 
 ## Contribution workflow
 
-1. **Open:** Use [bounded-work judgment](judgment.md#choosing-bounded-work).
-   Specify curve, characteristic, question, inputs, unknowns, expected
-   understanding, initial inquiry and reassessment. For persistent exploration
-   use an isolated branch and `investigations/<activity>/` for provisional work;
-   small questions need no Investigation.
-2. **Investigate:** Apply [delegation](delegation.md#research-roles-and-delegation)
-   and [literature first](judgment.md#literature-as-mathematical-discovery).
-   Reassess the actual mathematics, not task completion; continue, reframe or
-   stop.
-3. **Review:** Apply [independent review](review.md#evidence-and-review),
-   including six perspectives where required, and
-   [iterative full-suite synthesis](synthesis.md#extract-implications-and-track-approach-gaps).
-4. **Integrate:** Place reviewed statements, proofs, negative findings,
-   counterexamples, evidence and gaps with their canonical owners. Preserve
-   identifiers and proof routes; link rather than duplicate. Retire redundant
-   investigation narrative after transferring unique content.
-5. **Propagate:** Reconcile affected owners, frameworks, navigation, questions
-   and priorities, including conceptual connections. If a new deduction or
-   assumption change arises, return to synthesis and proof review.
-6. **Finish:** Apply [current-state acceptance](synthesis.md#claim-propagation-at-integration)
-   and [retrieval review](repository.md#compact-files-and-agent-retrieval).
-   Resolve material inconsistencies, run relevant checks and complete authorized
-   closeout. Maintenance needs no unrelated synthesis; investigations may end
-   with unresolved questions.
+**Exploration.** Start with the [question and what it could teach](judgment.md#choosing-bounded-work).
+For persistent exploration, use an isolated branch and
+`research/investigations/<activity>/` for provisional work. Small questions
+need no Investigation. Several lines of work can contribute to one account.
+An investigation can end with a clearer question or an informative failure.
 
-One PR may cover all stages. Preserve mathematical evidence and review scope
-when moving content. No scoring, promotion queues, certificates or additional
-administrative records. Frameworks follow mathematics, not agent hierarchy.
+**Research contributions.** Apply [independent review](review.md#evidence-and-review)
+and [iterative synthesis](synthesis.md#extract-implications-and-track-approach-gaps)
+to the contribution as a whole. Verify consequential deductions before
+treating them as established. Integrate findings, including negative
+results, with their owners. Preserve identifiers, distinct proof routes,
+evidence and review scope.
+Transfer unique material before retiring overlapping notes. Complete
+[reconciliation](synthesis.md#claim-propagation-at-integration) and
+[retrieval review](repository.md#compact-files-and-agent-retrieval).
+One PR can cover the work.
+
+**Maintenance.** Check the affected material. Reuse prior mathematical
+review unless the claims, evidence or interpretation change.
+
+Run the [relevant checks](repository.md#commands-and-integration) and
+complete authorized closeout. Use existing records and PRs.
 
 ### Branch and worktree closeout
 
