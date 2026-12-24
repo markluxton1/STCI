@@ -213,7 +213,7 @@ For a general pair these roots are distinct, avoid 0,1 and are distinct from the
 
 ## 4. Three candidate compactifications and an established compactification result
 
-* Ambient: for a smooth projective toric refinement S of the normalized orbit Chow quotient, Hilb^m(S) is a smooth projective compactification of the unordered distinct configurations with a universal finite flat scheme. After extending the finitely many weightwise monomial maps by toric refinement, the line bundles L_(d,w) give tautological evaluation maps S_(d,w) tensor O -> L_(d,w)^[m]. Their rank loci extend the evaluation conditions but may have extra boundary components. Take the closure of the actual coprime locus, not every component of the rank locus. The nested Hilbert scheme S^[m,m+1] is the blow-up of S^[m] x S along its universal length-m scheme (Ellingsrud–Strømme; see [Addington, §3.1](https://content.algebraicgeometry.nl/2016-2/2016-2-011.pdf)). This supplies an add-one-point correspondence, not a canonical deletion of an individual labeling at a collision.
+* Ambient: for a smooth projective toric refinement S of the normalized orbit Chow quotient, Hilb^m(S) is a smooth projective compactification of the unordered distinct configurations with a universal finite flat scheme. The [single-orbit toric Hilbert surface](single_orbit_hilbert_surface.md#quadric-ruling-and-tautological-bundles) is a concrete smooth refinement extending every occupied weightwise monomial map; its tautological quotient line bundles give evaluation maps S_(d,w) tensor O -> L_(d,w)^[m]. Their rank loci extend the evaluation conditions but may have extra boundary components. Take the closure of the actual coprime locus, not every component of the rank locus. The nested Hilbert scheme S^[m,m+1] is the blow-up of S^[m] x S along its universal length-m scheme (Ellingsrud–Strømme; see [Addington, §3.1](https://content.algebraicgeometry.nl/2016-2/2016-2-011.pdf)). This supplies an add-one-point correspondence, not a canonical deletion of an individual labeling at a collision.
 * Ordered: [Fulton–MacPherson](https://annals.math.princeton.edu/1994/139-1/p06) S[m] retains labels and expanded fibers, with marking sections and forgetful morphisms. Compare with a universal marked carrier family and with the Hilbert scheme by closing the graph of the simultaneous data. No claim of a canonical morphism between these compactifications or of preserved flat CI fibers.
 * Carrier-adapted: for a designated weight system, take the universal divisor curve D_F in S over its projective space of sections and the relative Hilbert scheme of length-m subschemes on it; impose the mate evaluation, properness and degree exhaustion on the appropriate open. For smooth carriers, ordered markings are sections of the pulled-back universal curve. This is the closest analog of visible contours; a canonical compactification with stable marked families or correct limiting equation spaces is the unresolved task.
 
@@ -283,7 +283,7 @@ equivariant refinement \(S'\). This gives a projective parameter surface
 with a universal single-curve family
 \(\mathscr C\subset\mathbf P^3\times S'\). It retains the chosen Hilbert
 polynomial \(4d+1\) for individual curves; it does not make the embedded
-unions of varying arrangements flat.
+unions of varying arrangements flat. The [single-orbit multigraded Hilbert surface](single_orbit_hilbert_surface.md) supplies a concrete smooth projective choice of refinement with a flat individual orbit family; this does not identify its multigraded scheme with the entire ordinary Hilbert scheme. The [auxiliary four-label chain tower](free_mark_chain_tower.md) retains free longitudinal marks with common intrinsic scaling and has block-deletion morphisms. Unlike the all-subsets Hilbert model below, the chain tower does not retain every embedded collision direction.
 
 For a finite label set \(J\), take the reduced closure
 \[
@@ -329,9 +329,11 @@ where \(p:\mathscr Z_J\to\mathcal X_J\) is finite flat. On distinct fibers
 its kernel is the space of equations containing the reduced arrangement.
 At collisions it records equations vanishing on this family of curves over
 the finite scheme; it does not parametrize every embedded non-invariant
-thickening. Across the toric boundary, extend monomial-weight evaluation
-maps on a suitable refinement or use the flat single-curve family with
-relative cohomology and base change where applicable. Ranks may jump, so
+thickening. Across the toric boundary, the [single-orbit Hilbert surface](single_orbit_hilbert_surface.md#quadric-ruling-and-tautological-bundles) extends the weight evaluation maps in all occupied degrees.
+Passing to projective embedded union ideals still requires the actual
+flat single-curve family and relative cohomology and base change where
+applicable, rather than identifying these tautological evaluation kernels
+with arbitrary limiting projective ideals. Ranks may jump, so
 use rank strata or graph closures rather than presuming a vector bundle of
 kernels. The reduced complete-intersection locus is the open properness
 part of this incidence; it remains distinct from arbitrary non-invariant

@@ -398,6 +398,8 @@ zero. Marked deletion, unmarked subcycle correspondences and collision
 fibers retain different data from actual CI pencils and embedded
 multiplication. [Chow section geometry](../../arguments/torus/chow_section_spectral_geometry.md) · [Marked Chow boundary](../../arguments/torus/marked_chow_configuration_boundary.md) · [Forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md)
 
+The individual [single-orbit multigraded Hilbert lift](../../arguments/torus/single_orbit_hilbert_surface.md) now resolves all occupied weight evaluations on the ten-ray surface and retains graded flat boundary ideals that the cycle can forget. The [free-mark chain tower](../../arguments/torus/free_mark_chain_tower.md) extends auxiliary relative positions and block deletion, while the all-subsets Hilbert configuration model retains collision schemes of marks. Neither identifies a flat embedded union across collisions or a closure of the actual two-equation incidence. This supplies a concrete individual-equation bundle model for the source-rank comparisons below, not a reranking of the remaining STCI strategies.
+
 **Marked test curves and common equations.** The fixed-pencil
 construction now gives stable test curves, including compactifications
 of explicit auxiliary opens over a hübsch base. The relative residue

@@ -130,6 +130,8 @@ The [bounded mark recovery and generic local ranks](results/bounded_support_and_
 
 For the December 22–23 continuation of the quotient and endpoint-parameter arguments, see [common ambient translations of marked configurations](arguments/torus/marked_ambient_quotient_fans.md) (relative lattices, two-label coarse fans) and [longitudinal parameter and one-sided covers](arguments/torus/longitudinal_parameter_and_one_sided_covers.md) (embedded parameter fields and conditional singleton ramification tests). The [recurrence and sheet-descent test](arguments/torus/longitudinal_recurrence_and_sheet_descent.md) addresses the minimal extra-ramification cover, and [low-degree plane recovery](arguments/torus/singleton_degree_reduction_and_plane_units.md) separates the determined smaller plane equation from the possible mate units. None identifies the actual realization locus from the cycle or proves a general degree-ratio reduction.
 
+The [single-orbit toric Hilbert resolution](arguments/torus/single_orbit_hilbert_surface.md) identifies the ten-ray fan with compatible quotient ideals and gives arbitrary-degree split equation bundles over the quadric pencil. Its middle cubic distinguishes explicit flat ideals over either of two Chow points. The [four-label chain tower](arguments/torus/free_mark_chain_tower.md) compactifies freely marked configurations modulo only common intrinsic scaling and admits block deletion, without claiming a universal embedded CI family.
+
 The [intermediate quadric carrier](arguments/torus/quadric_residual_cartier_geometry.md)
 gives a finite correspondence from every actual source to a model that
 retains the first cusp gap. Its pure weighted representative is effective
