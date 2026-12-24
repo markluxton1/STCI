@@ -21,27 +21,22 @@ For a bounded Hilbert test, declare the power bound and Hilbert polynomial.
 
 ## Question
 
-State the exact task and stopping condition. Extend an existing activity when
-its scope, purpose, and stopping condition fit.
+What remains unexplained? When would it be useful to reconsider the approach?
+Extend an existing investigation when its scope and purpose fit.
 
 ## Purpose
 
-Replace the template Framework ID with the actual motivating Framework or
-Frameworks. Explain what the activity could teach each strategy.
+Identify the motivating Frameworks above and explain what this could teach us.
 
 ## Method
 
-Check prior work and record the geometric approach and necessary calculations.
-Keep exploratory code and useful data here. State commands, source spaces, and
-which cases the calculation covers.
+Check the literature and existing work first. Describe the approach.
+For computational evidence, give the code, necessary data, commands,
+source spaces and coverage.
 
 ## Findings
 
-No work has yet been completed. Record actual findings, including the scope of
-negative tests, any reusable counterexamples, and unresolved dependencies.
-
-## Outputs and next tests
-
-Link produced Results or Arguments and any Framework revision using typed
-relationships. An activity can be complete while its motivating question remains
-open. Do not create an execution-log archive.
+What changed in our understanding? Preserve counterexamples, the limits of
+negative evidence and any unresolved gaps. Link resulting Arguments, Results
+or Framework revisions using the applicable relationships. A sharper question
+can be sufficient reason to conclude.
