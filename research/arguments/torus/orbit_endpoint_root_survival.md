@@ -313,3 +313,5 @@ opposite signs as points in different quartic-pencil fibers.
 For a hypothetical singleton with just two possible marks,
 whether intermediate terms can eliminate the other while
 preserving the entire projective support is still open.
+
+For a specified smooth endpoint carrying an actual equation, the [scheme-theoretic coefficient forcing](plane_root_survival.md) gives a different sufficiently large degree/contact condition ensuring that all of that equation’s constant marks survive in its mate. It cannot establish another mark absent from its own coefficient scheme.

@@ -419,6 +419,8 @@ The image condition recovers zero moment as an equivalence. R-0089
 has nonzero opposite endpoint residues and fails the one-sided lift
 at the distinguished cut.
 
+The [smooth-endpoint forcing criterion](../../results/smooth_endpoint_coefficient_roots.md) conditionally identifies the joint constant coefficient scheme with that of one actual surface. On a fixed quartic test line the gcd of the longitudinal rows recovers restricted local lengths. For a single mark on the fixed line in characteristic zero and degree d at least five, the missing semigroup degrees at the opposite endpoint bound the restricted length by d−3. Neither controls the whole moving algebra without further hypotheses.
+
 The [bounded support and generic colength test](../../results/bounded_support_and_generic_colength.md) recovers k distinct marks using degrees through 3k (sharp on a common quadric), and prescribes the weighted cycle by local ranks plus properness and degree exhaustion. The local length test does not split longitudinal coefficients.
 
 The [full-support compatibility test](../../arguments/torus/full_translated_support_compatibility.md)

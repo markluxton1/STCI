@@ -309,3 +309,5 @@ Cartier budgets do not detect a balanced partition or the
 weighted center. A difference would have to enter through
 strict mutual contact or through another residual cone, not
 through these source columns.
+
+The [smooth-endpoint coefficient scheme test](plane_root_survival.md#scheme-theoretic-forcing-from-smooth-endpoints) uses local factorization and both homogeneous degree budgets to retain whole translates, including infinitesimal constant marks. This is not a new unconditional root existence or singleton theorem.
