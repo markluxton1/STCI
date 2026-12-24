@@ -183,6 +183,8 @@ their multiplication pencil even recovers the homogeneous ideal. The
 can force more multiplicity outside the list without first identifying
 the remaining marks. Concentration on one orbit is still open.
 
+The [simultaneous endpoint contact budgets and survival tests](results/endpoint_contact_budgets_and_root_survival.md) refine the weight/degree comparison by a conditional moving-tangent bound, and recover generic lengths by subtracting two local cuts of the raw orbit family. Identical raw extreme rows can give different entire translated cycles.
+
 The [paired first-point-blowup conductor](arguments/torus/paired_endpoint_conductor_duality.md)
 separates the first endpoint defects from the full transverse modification.
 Its complementary restriction and [joining-line test](arguments/torus/paired_endpoint_conductor_line.md)

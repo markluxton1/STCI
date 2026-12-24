@@ -115,19 +115,32 @@ the per-source disposition and replay details.
   already. The (6,6) eight-mark estimate is superseded by the
   stronger six-mark bound. No general nonzero-moment subcycle
   existence or new bidegree exclusion follows.
-- **Actual endpoint geometry and budgets.** Compare
-  [orbit resultant bounds](../../arguments/torus/orbit_resultant_bounds.md),
+- **Actual endpoint geometry and budgets.** Batch 11a reconciles
+  `endpoint-distribution.tex` and `endpoint-separation.tex` in
+  [R-0175](../../results/endpoint_contact_budgets_and_root_survival.md):
+  compare the same weight and degree rows, horizontal and generic
+  tangent cuts, conditional cubic forcing, raw endpoint saturation
+  and difference of two local cuts. Actual entire translated pairs
+  can share all four extremes while differing in interior roots;
+  no equality of their full initial ideals is asserted. The
+  boundary-transfer controls have extra projective support. The
+  existing [orbit resultant bounds](../../arguments/torus/orbit_resultant_bounds.md),
   [interpolation](../../arguments/torus/orbit_endpoint_interpolation.md)
-  and [movement bounds](../../results/torus_quotient_movement_bounds.md)
-  with `endpoint-distribution.tex`, `endpoint-separation.tex`,
-  `endpoint-upper-bound.tex`, `tangent-map-from-endpoints.tex`,
-  `root-survival.tex`, `horizontal-ends.md`,
-  `normal-directions-and-the-moving-resultant.md`,
-  `paired-secant-resultants.md`, `pure-powers-and-endpoint-contact.md`,
-  `quadric-endpoints.md` and `normal-map-reconstruction.tex`.
-  Distinguish simultaneous budgets from isolated endpoint bounds,
-  actual full ideals from extreme forms, and graph data from attached
-  vertical components.
+  and [finite-fiber criterion](../../results/full_fiber_descent_and_projection.md)
+  retain their original ownership.
+  Remaining focused source comparisons: `root-survival.tex` (plane
+  restrictions/constant cuts), `endpoint-upper-bound.tex` and
+  `tangent-map-from-endpoints.tex` (moving summands and reconstruction
+  from full endpoint attachments), `horizontal-ends.md` (joint cut
+  budget, rescaling and fixed-end controls), `pure-powers-and-endpoint-contact.md`
+  and `quadric-endpoints.md` (weighted contact, conductor, partitions),
+  `normal-directions-and-the-moving-resultant.md` (full paired cycle
+  recovery and direction controls), and `paired-secant-resultants.md`
+  with `normal-map-reconstruction.tex` (exceptional cycle comparison and
+  contact graph reconstruction). Compare the
+  [movement bounds](../../results/torus_quotient_movement_bounds.md)
+  and existing conormal/residual accounts; these are retrieval
+  targets, not already accepted claims or new strategic priorities.
 - **Arrangement generation, orbit compactification and source spaces.**
   Compare [transverse evaluation](../../arguments/torus/transverse_chow_moment_realization.md),
   [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md)

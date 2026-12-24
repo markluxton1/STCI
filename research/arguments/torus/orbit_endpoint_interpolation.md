@@ -271,3 +271,5 @@ in the two-generator ideal into a nonzero action at some orbit.
 information loss.
 
 The [longitudinal parameter and one-sided covers](longitudinal_parameter_and_one_sided_covers.md) extract the fields of the moving embedded ideals from this endpoint pencil (not from the pencil kernels themselves), compare the two physical charts by nilpotent transport, and use actual CI socle degrees to test one-sided compression. For the minimal extra-ramification cover, the [two-row remainder test](longitudinal_recurrence_and_sheet_descent.md) identifies the precise embedded descent condition, including the other sheets at each special target.
+
+The [one-end two-cut test](orbit_endpoint_root_survival.md) recovers the generic length at a prescribed mark from two local intersection lengths in the raw family; it cancels the vertical curve contributions without requiring the full saturated endpoint fibers or the extreme forms alone to specify the algebra.
