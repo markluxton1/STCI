@@ -175,3 +175,5 @@ finite-free norm with its generic multiplicities. The proof allows
 singular sextic carriers and uses the entire translated support at
 the steps excluding a ruling line and confining the residual to the
 heavy quartic.
+
+A complementary [paired-secant test R-0184](paired_secant_resultant_comparison.md) retains the same exceptional cycle and gives an eighth-power and parity comparison of the finite residual resultants. It leaves the identically zero secant resultant alternative open.
