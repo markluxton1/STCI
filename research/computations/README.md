@@ -192,3 +192,10 @@ answer or an unperformed computation.
 For the [moving resultant proof and controls](../arguments/torus/moving_orbit_resultant.md#actual-pair-controls-and-exact-replay), run `python research/computations/verify_moving_orbit_resultant.py` (SymPy, exact rationals). It checks the quartic–quintic moving factorization at four points and its slice line resultant, cubic lifts for mate degrees 4, 8, 12, and the equal-degree scalar formulas at two specializations with distinct log-zero counts. These are bounded replays, not the general factorization proof.
 
 For [sharp arrangement generator degrees and bounded generic counts](../arguments/torus/sharp_arrangement_generator_degrees.md#exact-bounded-minimal-generator-counts), run `python3 research/computations/verify_arrangement_generators.py` (Python 3.8+, standard library). It checks evaluation and coordinate-multiple ranks modulo 1,000,000,007 for all 96 partitions of lengths 1 through 9; the nonzero minors justify generic characteristic-zero rank for the specified model. The all-m generator bounds have a separate written proof.
+
+For the [pooled coefficient gap theorem](../arguments/torus/pooled_equation_gap_certificates.md#exact-rank-window-certificate),
+run `python3 research/computations/verify_stci_equation_spaces.py`
+(SymPy). It regenerates [the 82 exact rank-window certificates](STCI-equation-space-rank-certificates.json)
+for the powered quartic–quintic example with nonzero shear. The
+computation checks nonzero monomial minors and the augmented larger
+minor ranks; it does not recover the withdrawn exact splitting tables.

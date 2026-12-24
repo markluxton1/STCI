@@ -175,6 +175,26 @@ to \(H^0(X,\mathcal O_X)\). Flatness and \(H^1(B_p(-1))=0\) give
 the assertion. Taking the annihilator in \(R\) recovers the actual
 ideal of this slice, including at either limit.
 
+### The full algebra bundle from the pencil
+
+Put \(B=\bigoplus_p B_p\). Write \(E_0=E_{D-2}, E_1=E_{D-1}\) and use \(k\)-linear duals. For basis \(s,t\)
+of binary forms let \(\mu_s,\mu_t:E_0\to E_1\) denote multiplication.
+There is an \(R\)-equivariant evaluation resolution
+\[
+ 0\longrightarrow E_1^\vee\otimes\mathcal O(-1)
+ \xrightarrow{t\mu_s^\vee-s\mu_t^\vee}
+ E_0^\vee\otimes\mathcal O\longrightarrow B\longrightarrow0.
+\]
+This is the projective-line diagonal resolution ([Beilinson,
+1978, §4](https://www.mathnet.ru/eng/faa2009)); it can be checked
+on each summand \(\mathcal O(\beta)\), \(\beta\ge0\) by the exact
+evaluation sequence for binary forms of degree \(\beta\).
+The sheaf annihilator of this recovered module over
+\(R\otimes\mathcal O_{\mathbf P^1}\) is the entire
+embedded ideal on \(T\times\mathbf P^1\), not merely the fiberwise
+support. The corresponding quotient of \(R\otimes\mathcal O\) recovers
+the algebra and the unit.
+
 **Recovery of the homogeneous equations.** The embedded schemes
 \(W_0,W_\infty\) and \(D\) thus determine the whole homogeneous ideal
 when the support is entire. Put \(\beta_*=\max_{p,\nu}\beta_{p\nu}\),

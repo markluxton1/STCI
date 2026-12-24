@@ -222,15 +222,16 @@ the per-source disposition and replay details.
   symmetric marking and common-surface tests are already owned by the
   [pencil test curves](../../arguments/torus/marked_pencil_test_curves.md).
   Neither construction identifies arbitrary embedded collision fibers.
-  Remaining source comparisons: `orbit-quartics-section9-continuation-2026-12-20.md`,
-  `223-envelopes-pencil-syzygies-2026-12-18.md` and
-  `equation-spaces-and-interpolation-2026-12-20.md`: generation and
-  saturation, symmetric fans, ruled splittings, minimal constant envelope,
-  multiplication and pooled rank-window comparisons. The corrected
-  six-system orbit note supersedes the earlier side-chat account;
-  the equation-space note withdraws its earlier exact shear-splitting
-  tables. Replaying its corrected rank-window certificate does not
-  restore the withdrawn tables.
+  Batch 12c reconciles `223-envelopes-pencil-syzygies-2026-12-18.md`,
+  `equation-spaces-and-interpolation-2026-12-20.md` and the corrected
+  verifier/JSON. [R-0190](../../results/minimal_constant_envelope.md)
+  owns the actual minimum envelope, cost, moving tangent control and
+  source extension; [R-0191](../../results/pooled_equation_gap_certificates.md)
+  owns the pooled coefficient ideals and uniform exact 82-window
+  rank certificate. Existing saturation and gap bounds remain their
+  earlier owners; the withdrawn exact shear-splitting tables are not
+  restored. Remaining source: `orbit-quartics-section9-continuation-2026-12-20.md`,
+  the horizontal quadric trace and endpoint lattice comparison.
 - **Endpoint adjoints and logarithmic reconstruction.** Compare
   [the determinant triples](../../arguments/torus/endpoint_determinant_triples.md),
   [log-adjoint gluing](../../arguments/torus/endpoint_log_adjoint_gluing.md)

@@ -312,3 +312,5 @@ at one mark. The estimates do not prove they cannot. For the stronger
 question one needs a nonempty balanced selection passing the
 [truncated tests](orbit_endpoint_interpolation.md#testing-a-proposed-multiplicity-without-computing-the-full-family)
 simultaneously. Coefficient-scheme lengths alone are insufficient.
+
+The [pooled homogeneous coefficient gap ideals](pooled_equation_gap_certificates.md) extend the coefficient tests to all degree-b equation choices and give an exact uniform powered-family limitation of the fiber-only method; the intermediate ranks remain independent necessary input.

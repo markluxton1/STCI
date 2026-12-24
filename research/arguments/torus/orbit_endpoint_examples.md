@@ -214,6 +214,8 @@ requires \(d_+\ge2\), hence \(K_+\ge2(1+\lfloor51/5\rfloor)=22\).
 Both exceed the entire length twenty. This limitation concerns the
 fiber estimate for the displayed rows. The intermediate drops in (10)
 retain more information, and a change of generators may change the gaps.
+However, the pooled full-equation test below proves that no homogeneous
+generator choice yields a strict terminal-only bound for nonzero shear.
 
 ## Reproduction
 
@@ -230,3 +232,5 @@ by the ranks of the two truncated endpoint multiplication matrices
 together with binary evaluation. It checks the coefficient quotients
 at \(c=0,1\). The all-\(c\)
 argument and the inference from global degree are the proofs above.
+
+The [full equation-space rank-window test](pooled_equation_gap_certificates.md#the-powered-quartic-quintic-control-for-every-nonzero-shear-parameter) handles every nonzero scalar shear and all homogeneous choices of generators. It does not recover the earlier withdrawn exact splitting tables.

@@ -774,3 +774,5 @@ the same underlying \(\sigma\). Their
 exact identification does not prove UM1;
 it exposes the unavoidable boundary
 gluing and actual-equation requirement.
+
+The [minimal constant envelope](minimal_constant_envelope.md) uses the actual embedded interpolation pencil rather than only the cycle, and owns the comparison of the common subscheme, moving slice, minimal envelope and canonical fat-point envelope.
