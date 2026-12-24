@@ -340,3 +340,5 @@ parked at that boundary. The
 [moving-quadric specialization](quadric_common_component_specialization.md)
 instead studies the actual appearance of the common quartic divisors
 and their endpoint attachment; it does not continue the transfer.
+
+The [spectral endpoint partition bounds](endpoint_spectral_partitions.md) compare the whole generic and separated-fiber Jordan partitions, not only their largest blocks. Their equal-block divisibility test uses the actual projective residue intersections on Q; it is not a separated endpoint length formula.

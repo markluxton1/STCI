@@ -167,6 +167,7 @@ relates each raw vertical contact and residual cut to the actual local
 intersection on the projective quadric, and gives a strict total contact
 bound for two horizontal ends. It does not decide whether such ends
 can both occur.
+The [whole-arrangement weighted conductor cutoff and regular-end symmetry](../../results/weighted_endpoint_conductor_cutoffs.md) compare the full two saturated fibers to the projective ring. The [endpoint Jordan partitions](../../results/endpoint_spectral_partitions.md) use those fibers to constrain individual extreme factors, require a spectral-section jump, and impose divisibility on projective residual intersections for equal generic blocks. These refine necessary conditions, not arbitrary-degree realization.
 
 [R-0037](../../results/supported_hilbert_full_limits.md) supplies both full torus
 limits in the same supported incidence, retaining the Hilbert polynomial and

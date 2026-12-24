@@ -175,3 +175,7 @@ mathematical rank.
 - [STCI-R-0178 — Tangent reconstruction and negative section from full vertical attachments](tangent_attachment_reconstruction.md).
 
 - [STCI-R-0179 — Strict two-end contact excess and local quadric rescaling identity](horizontal_end_rescaling.md).
+
+- [STCI-R-0180 — Whole-arrangement weighted endpoint cutoffs, regular-end duality and total contact](weighted_endpoint_conductor_cutoffs.md).
+
+- [STCI-R-0181 — Fixed extreme factors, endpoint Jordan partitions and quadric residual divisibility](endpoint_spectral_partitions.md).
