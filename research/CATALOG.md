@@ -201,6 +201,8 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0190](results/minimal_constant_envelope.md) | Minimal constant transverse envelope and its necessary source extension | minimal constant envelope and common subscheme: accepted; exact homogeneous eigenform cost: accepted; quartic-quintic envelope from moving directions: accepted; actual Koszul extension and syzygy degree: accepted | [scope](results/minimal_constant_envelope.md#scope) |
 | [STCI-R-0191](results/pooled_equation_gap_certificates.md) | Pooled homogeneous coefficient gaps and the uniform powered control | intrinsic pooled homogeneous coefficient gap ideals: accepted; uniform rank-window checks: accepted; fiber-only obstruction within the stated method: accepted; conditional intermediate-level bounds: accepted | [scope](results/pooled_equation_gap_certificates.md#scope) |
 | [STCI-R-0192](results/horizontal_quadric_trace_lattices.md) | Linked horizontal quadric trace and paired endpoint ideal lattices | excess homology and finite residual: accepted; actual linked u-linear endpoint lattices: accepted; interpolation pencil and kernel comparison: accepted; actual coefficient intervals and normal jet rank: accepted; homogeneous noncurvilinear diagnostic with extra support: accepted | [scope](results/horizontal_quadric_trace_lattices.md#scope) |
+| [STCI-R-0193](results/embedded_jacobian_endpoint_cuts.md) | Embedded Jacobian endpoint cuts and conditional recovery of the CI | weighted endpoint socle and general-slice determinants: accepted; moving Fitting degeneration in both endpoint planes: accepted; active-branch torsion filtration and divided cut: accepted; recovering the original equations from the cut: accepted; uniform divided-cut recovery: accepted | [scope](results/embedded_jacobian_endpoint_cuts.md#scope) |
+| [STCI-R-0194](results/laurent_determinant_gluing.md) | Complete Laurent determinant gluing and simple-label residual separators | complete Laurent threshold moment criterion: accepted; weighted simple-label residual separator: accepted | [scope](results/laurent_determinant_gluing.md#scope) |
 
 ## Arguments
 
@@ -559,6 +561,13 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0192: interpolation pencil and kernel comparison; joint premises []; proof `research/arguments/torus/horizontal_quadric_trace_lattices.md#recover-the-trace-from-the-original-interpolation-pencil`; review accepted, reconstructed at `#review`.
 - STCI-R-0192: actual coefficient intervals and normal jet rank; joint premises []; proof `research/arguments/torus/horizontal_quadric_trace_lattices.md#actual-coefficient-intervals-and-normal-jet-ranks`; review accepted, reconstructed at `#review`.
 - STCI-R-0192: homogeneous noncurvilinear diagnostic with extra support; joint premises []; proof `research/arguments/torus/horizontal_quadric_trace_lattices.md#a-homogeneous-noncurvilinear-diagnostic-with-two-horizontal-ends`; review accepted, reconstructed at `#review`.
+- STCI-R-0193: weighted endpoint socle and general-slice determinants; joint premises []; proof `research/arguments/torus/embedded_jacobian_endpoint_cuts.md#2-one-fixed-socle-line-controls-the-entire-motion`; review accepted, reconstructed at `#review`.
+- STCI-R-0193: moving Fitting degeneration in both endpoint planes; joint premises []; proof `research/arguments/torus/embedded_jacobian_endpoint_cuts.md#3-the-log-normal-determinant-as-a-degeneracy-scheme-in-projective-space`; review accepted, reconstructed at `#review`.
+- STCI-R-0193: active-branch torsion filtration and divided cut; joint premises []; proof `research/arguments/torus/embedded_jacobian_endpoint_cuts.md#4-where-is-the-extra-dimension-coming-from`; review accepted, reconstructed at `#review`.
+- STCI-R-0193: recovering the original equations from the cut; joint premises []; proof `research/arguments/torus/embedded_jacobian_endpoint_cuts.md#5-how-much-of-the-pair-survives`; review accepted, reconstructed at `#review`.
+- STCI-R-0193: uniform divided-cut recovery; joint premises []; proof `research/arguments/torus/embedded_jacobian_endpoint_cuts.md#the-divided-cut-when-the-participating-curves-are-given`; review accepted, reconstructed at `#review`.
+- STCI-R-0194: complete Laurent threshold moment criterion; joint premises []; proof `research/arguments/torus/endpoint_determinant_triples.md#all-pole-orders-and-the-simple-label-residual-attachment`; review accepted, reconstructed at `#review`.
+- STCI-R-0194: weighted simple-label residual separator; joint premises []; proof `research/arguments/torus/endpoint_determinant_triples.md#simple-label-attachment-and-weighted-separators`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -805,3 +814,5 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0190: no declared backlinks.
 - STCI-R-0191: no declared backlinks.
 - STCI-R-0192: no declared backlinks.
+- STCI-R-0193: no declared backlinks.
+- STCI-R-0194: no declared backlinks.

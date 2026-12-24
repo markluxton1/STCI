@@ -201,3 +201,7 @@ mathematical rank.
 - [STCI-R-0191 — Pooled homogeneous coefficient gaps and the uniform powered control](pooled_equation_gap_certificates.md).
 
 - [STCI-R-0192 — Linked horizontal quadric trace and paired endpoint ideal lattices](horizontal_quadric_trace_lattices.md).
+
+- [STCI-R-0193 — Embedded Jacobian endpoint cuts and conditional recovery of the CI](embedded_jacobian_endpoint_cuts.md).
+
+- [STCI-R-0194 — Complete Laurent determinant gluing and simple-label residual separators](laurent_determinant_gluing.md).

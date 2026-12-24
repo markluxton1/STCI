@@ -224,6 +224,14 @@ construct stable test curves over fixed arrangements, and the
 supplies auxiliary hübsch bases without imposing a compactification
 of the realization locus. The [Jacobian character test and residual comparison](arguments/torus/marked_character_and_residual_tests.md)
 read the geometric zero sections through actual trace adjoints.
+The [embedded Jacobian endpoint cuts](results/embedded_jacobian_endpoint_cuts.md)
+retain the actual fixed socle line, active-branch torsion filtration
+and conditional recovery of the homogeneous CI from its embedded cut.
+The [complete Laurent determinant gluing](results/laurent_determinant_gluing.md)
+gives the full two-chart pole tests and exact residual separator on
+a simple label, not merely a scalar zero count or a general
+singleton exclusion.
+
 The [simultaneous collision restrictions](arguments/torus/framed_collision_restrictions.md)
 test a common mate on detected carrier factors rather than isolated
 marked groups. The [actual collision smoothing](arguments/torus/actual_collision_smoothing.md)

@@ -690,6 +690,16 @@ compute the gluing lengths by finite rank tests on distinct markings.
 
 The [actual determinant triple](../../arguments/torus/endpoint_determinant_triples.md) realizes these filtrations by full-scheme divisibility; the [paired endpoint compatibility R-0158](../../results/paired_log_adjoint_compatibility.md) distinguishes a homogeneous common lift from a log-adjoint common lift using a residual Rao module. When multiplicities are at most two, the extra common measurements vanish in the stated high orders. These tests retain the actual equations and do not recover a thickening from its labels alone.
 
+The [embedded Jacobian endpoint cuts](../../results/embedded_jacobian_endpoint_cuts.md)
+refine the full-support different to an active-branch lattice
+filtration and identify the same moving Fitting scheme at both
+ends. For the stated actual whole-translated CI and nonzero balanced tuple,
+the embedded divided cut, active marked reduced union and twist d
+determine the CI; abstract torsion does not. The
+[Laurent adjoint criterion](../../results/laurent_determinant_gluing.md)
+recovers every pole order and the residual attachment degree on
+a simple label. It is not a condition on entirely repeated cycles.
+
 In the [reduced quartic case](../../arguments/torus/arrangement_strata_and_orders.md#2-intrinsic-endpoint-planarity-and-the-four-component-threshold),
 nonvertical collinearity in both endpoint planes gives gluing lengths
 \((18,18)\). For four distinct interior marks, collinearity in both planes

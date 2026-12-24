@@ -172,3 +172,5 @@ $$
 Indeed the saturated ideal of the union is $(F,G,w^rz^s)$, so the only ambiguity is $w^rz^s$ times a form of degree at most one. The latter must vanish on $Y$, which contains a nondegenerate quartic. The degrees through $b$ generate $I_Z$. Without given support the same argument works for $r+s>b$.
 
 **Conclusion.** The common Artin quotient controls which two individually extendible jets have any homogeneous lift. The residual controls the additional compatibility for a log lift. These tests apply in arbitrary generator degrees with no curvilinearity or eigenform assumption. For a singleton the balanced log space is zero, so one needs information beyond its two restriction maps.
+
+The [full Laurent moment criterion and simple-label separator](endpoint_determinant_triples.md#all-pole-orders-and-the-simple-label-residual-attachment) extend the endpoint divisibility dictionary; the [embedded cut recovery](embedded_jacobian_endpoint_cuts.md#5-how-much-of-the-pair-survives) requires the actual embedded scheme, not its abstract torsion.

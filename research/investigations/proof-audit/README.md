@@ -238,16 +238,21 @@ the per-source disposition and replay details.
   and Jordan owners. The two-horizontal-end diagnostic has extra
   boundary support and is not a singleton CI. The marked-arrangement
   and orbit equation-space source group is reconciled.
-- **Endpoint adjoints and logarithmic reconstruction.** Compare
-  [the determinant triples](../../arguments/torus/endpoint_determinant_triples.md),
-  [log-adjoint gluing](../../arguments/torus/endpoint_log_adjoint_gluing.md)
-  and [the stable test-curve pullback](../../arguments/torus/stable_marked_test_curve_pullback.md)
-  with `adjoints-and-endpoint-cuts.md`, `endpoints-by-determinants.md`,
-  `forcing-logarithmic-adjoints.md`, `gluing-the-branch-determinants.md`,
+- **Endpoint adjoints and logarithmic reconstruction.** Batch 13a
+  reconciles `adjoints-and-endpoint-cuts.md`, `endpoints-by-determinants.md`
+  and `gluing-the-branch-determinants.md`. [R-0193](../../results/embedded_jacobian_endpoint_cuts.md)
+  owns the embedded moving socle/Fitting scheme, active-branch
+  lattice filtration and divided-cut recovery. The established
+  full-support different is retained as its prior owner.
+  [R-0194](../../results/laurent_determinant_gluing.md) owns all
+  Laurent thresholds, pairwise completeness at degree d−1, and
+  weighted simple-label residual attachment. The determinant and
+  adjacent triple accounts retain their existing proofs. Neither
+  abstract torsion nor the log zero scheme reconstructs the CI.
+  Remaining sources: `forcing-logarithmic-adjoints.md`,
   `log-normal-determinant.md`, `log-zeros-and-adjoints.md`,
-  `logarithmic-differentials.md`: proposed divided-cut recovery,
-  active-branch filtration, contact counts, higher-pole separators,
-  residue/discriminant sections and whole-pencil identities.
+  `logarithmic-differentials.md`: contact refinements, residue and
+  discriminant sections, and whole-pencil identities.
 - **Low-degree alternative proofs and explicit controls.** Compare
   [R-0147](../../results/quartic_quintic_ideal_fiber.md)
   and [quartic ancestor direction reduction](../../results/quartic_ancestor_direction_reduction.md)
