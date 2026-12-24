@@ -1,0 +1,132 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[T1]{fontenc}
+\usepackage[paperwidth=180mm,paperheight=250mm,inner=20mm,outer=19mm,top=22mm,bottom=21mm,headheight=23pt,headsep=8mm,footskip=11mm]{geometry}
+\usepackage{xcolor}
+\definecolor{Ink}{HTML}{182F40}
+\definecolor{Sea}{HTML}{066A69}
+\definecolor{Rust}{HTML}{A34726}
+\definecolor{Slate}{HTML}{4B606F}
+\definecolor{Rule}{HTML}{ACC0C5}
+\usepackage{newpxtext}
+\usepackage{mathtools,amsthm,newpxmath}
+\usepackage[scaled=.9]{sourcesans}
+\usepackage{microtype,booktabs,array,enumitem,graphicx,setspace,titlesec,fancyhdr}
+\usepackage{xurl}
+\usepackage[colorlinks=true,allcolors=Sea,linktoc=all,bookmarksnumbered=true,pdfencoding=auto,psdextra]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={Starting again with the rational quartic},pdfauthor={Independent mathematical study},pdfsubject={Set-theoretic complete intersections in projective three-space}}
+\setstretch{1.035}
+\setlength{\parindent}{1em}\setlength{\parskip}{2.2pt plus 0.6pt minus 0.2pt}
+\setlist{itemsep=2pt,parsep=1pt,topsep=4pt,leftmargin=1.7em}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{1}
+\raggedbottom
+\emergencystretch=1.4em
+\widowpenalty=8500\clubpenalty=8500
+\allowdisplaybreaks[2]
+\titleformat{\section}[display]{\color{Ink}\bfseries\fontsize{20}{22}\selectfont}{\color{Sea}\sffamily\bfseries\small\MakeUppercase{\sectionname}\quad\thesection}{4pt}{}
+\providecommand{\sectionname}{Section}
+\titleformat{\subsection}{\color{Sea}\sffamily\bfseries\fontsize{13}{15.5}\selectfont}{}{0pt}{}
+\titleformat{\subsubsection}{\color{Ink}\bfseries\normalsize}{}{0pt}{}
+\titlespacing*{\section}{0pt}{-7pt}{9pt}
+\titlespacing*{\subsection}{0pt}{11pt plus 3pt minus 1pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{7pt}{2pt}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{#1}}
+\fancyhead[LE,RO]{\sffamily\bfseries\footnotesize\color{Sea}THE RATIONAL QUARTIC}
+\fancyhead[RE,LO]{\sffamily\footnotesize\color{Slate}\nouppercase{\leftmark}}
+\fancyfoot[LE,RO]{\color{Ink}\sffamily\bfseries\small\thepage}
+\fancyfoot[RE,LO]{\color{Slate}\sffamily\footnotesize Independent mathematical study\quad\textbar\quad December 2026}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{Rule}\leaders\hrule height .5pt\hfill}}
+\newtheoremstyle{clean}{8pt}{5pt}{\itshape}{}{\color{Sea}\sffamily\bfseries}{.}{.4em}{}
+\theoremstyle{clean}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\renewcommand{\proofname}{\textcolor{Ink}{Proof}}
+\renewcommand{\qedsymbol}{\textcolor{Sea}{\ensuremath{\square}}}
+\newcommand{\topic}[1]{\par\noindent{\color{Ink}\bfseries #1.}\enspace}
+\newcommand{\take}[1]{\par\addvspace{6pt}\noindent{\color{Rust}\sffamily\bfseries #1}\enspace}
+\newcommand{\start}[2]{\clearpage\section[#1]{#2}\sectionmark{#1}}
+\newcommand{\pp}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\II}{\mathcal I}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\GG}{\mathcal G}
+\newcommand{\kk}{k}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\CC}{\mathbf C}
+\newcommand{\NN}{\mathbf N}
+\newcommand{\mfr}{\mathfrak m}
+\newcommand{\sym}{\operatorname{Sym}}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\Ann}{\operatorname{Ann}}
+\newcommand{\ext}{\operatorname{Ext}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\shHom}{\mathcal H om}
+\newcommand{\Cl}{\operatorname{Cl}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\APic}{\operatorname{APic}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Supp}{\operatorname{Supp}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\red}{\mathrm{red}}
+\newcommand{\cok}{\operatorname{coker}}
+\newcommand{\res}{\operatorname{res}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\len}{\operatorname{length}}
+\newcommand{\tor}{\mathrm{tors}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\ceil}[1]{\lceil #1\rceil}
+\newcommand{\fl}[1]{\lfloor #1\rfloor}
+\newcommand{\grp}{\mathbf G_m}
+\newcommand{\mathtxt}[1]{\text{\sffamily\footnotesize #1}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/4c716e40dc4444c7b5915ee64d47951aeb58fce7/research/#1}{#2}}
+\newcommand{\owner}[1]{\csname owner#1\endcsname}
+\expandafter\def\csname owner0001\endcsname{\repo{results/quartic_carrier_exclusion.md}{\mbox{\textsf{R-0001}}}}
+\expandafter\def\csname owner0003\endcsname{\repo{results/fixed_carrier_conductor_criterion.md}{\mbox{\textsf{R-0003}}}}
+\expandafter\def\csname owner0020\endcsname{\repo{results/quartic_conormal_characteristic_jump.md}{\mbox{\textsf{R-0020}}}}
+\expandafter\def\csname owner0046\endcsname{\repo{results/sextic_three_generator_full_limit.md}{\mbox{\textsf{R-0046}}}}
+\expandafter\def\csname owner0051\endcsname{\repo{results/constant_embedded_orbit_image.md}{\mbox{\textsf{R-0051}}}}
+\expandafter\def\csname owner0071\endcsname{\repo{results/quartic_ancestor_direction_reduction.md}{\mbox{\textsf{R-0071}}}}
+\expandafter\def\csname owner0084\endcsname{\repo{results/chow_acm_parity_vanishing.md}{\mbox{\textsf{R-0084}}}}
+\expandafter\def\csname owner0089\endcsname{\repo{results/quartic_quintic_nonzero_first_moment.md}{\mbox{\textsf{R-0089}}}}
+\expandafter\def\csname owner0109\endcsname{\repo{results/unit_power_nilpotent_descent.md}{\mbox{\textsf{R-0109}}}}
+\expandafter\def\csname owner0110\endcsname{\repo{results/pure_normalization_quotient_descent.md}{\mbox{\textsf{R-0110}}}}
+\expandafter\def\csname owner0115\endcsname{\repo{results/pure_boundary_section_cohomology.md}{\mbox{\textsf{R-0115}}}}
+\expandafter\def\csname owner0118\endcsname{\repo{results/quartic_quintic_cycle_image.md}{\mbox{\textsf{R-0118}}}}
+\expandafter\def\csname owner0130\endcsname{\repo{results/singleton_sextic_residual_gcd_ten.md}{\mbox{\textsf{R-0130}}}}
+\expandafter\def\csname owner0146\endcsname{\repo{results/minimal_punctual_equation_defect.md}{\mbox{\textsf{R-0146}}}}
+\expandafter\def\csname owner0147\endcsname{\repo{results/quartic_quintic_ideal_fiber.md}{\mbox{\textsf{R-0147}}}}
+\expandafter\def\csname owner0148\endcsname{\repo{results/smooth_surface_model_obstruction.md}{\mbox{\textsf{R-0148}}}}
+\expandafter\def\csname owner0150\endcsname{\repo{results/quartic_pencil_contact_slopes.md}{\mbox{\textsf{R-0150}}}}
+\expandafter\def\csname owner0154\endcsname{\repo{results/pure_fixed_sextic_exclusion.md}{\mbox{\textsf{R-0154}}}}
+\expandafter\def\csname owner0155\endcsname{\repo{results/marked_apolar_realization.md}{\mbox{\textsf{R-0155}}}}
+\expandafter\def\csname owner0157\endcsname{\repo{results/singleton_extremal_loewy_bounds.md}{\mbox{\textsf{R-0157}}}}
+\expandafter\def\csname owner0181\endcsname{\repo{results/endpoint_spectral_partitions.md}{\mbox{\textsf{R-0181}}}}
+\begin{document}
+\input{proofs/front}
+\input{proofs/opening}
+\input{proofs/rank}
+\input{proofs/curve}
+\input{proofs/quartics}
+\input{proofs/jets}
+\input{proofs/jetuses}
+\input{proofs/motion}
+\input{proofs/rigidity}
+\input{proofs/biliaison}
+\input{proofs/outlook}
+\appendix
+\renewcommand{\sectionname}{Appendix}
+\input{proofs/families}
+\input{proofs/surface}
+\input{proofs/sextic}
+\input{proofs/review}
+\end{document}

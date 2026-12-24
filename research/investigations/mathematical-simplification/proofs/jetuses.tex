@@ -1,0 +1,43 @@
+\subsection{What can now be omitted from the sextic calculation}
+
+Use \(q=zw-xy\) and the first chart coordinates
+\[
+        t=x,\quad v=y-t^3,\quad u=w-t^4-\tfrac32tv .
+\]
+On the other chart take \(T=y/w,\ v'=2/w+T^4-3Tx/w,\ u'=(x/w-T^3)/2\). Their linear transitions are both \(t^{-7}\). This gives \(E_C=\OO(-7)^2\) in characteristic zero, as in \owner{0020}. It also identifies a specific higher term that the abstract bundle misses.
+
+In degree six, quadratic symbols have dimension \(3(24-14+1)=33\). The space of actual double sextics has dimension 23 and its triple subspace is \(kq^3\). Indeed use repeatedly the quadric sequence
+\begin{equation}
+ 0\to\II_C^{j-1}(d-2)\xrightarrow{q}\II_C^j(d)
+       \to\OO_Q(d-j,d-3j)\to0 .                               \label{eq:quadflag}
+\end{equation}
+Here and below the same letter \(Q\) may denote the containing quadric. For \(d=6,j=2\) the quotient gives five sections, since \(H^1(\II_C(4))=0\), and \(h^0(\II_C(4))=35-17=18\). For \(j=3\) the three quadric quotients are \(\OO_Q(3,-3),\OO_Q(2,-2),\OO_Q(1,-1)\). Thus the missing quadratic symbols have dimension \(33-22=11\), split by \eqref{eq:quadflag} into groups of sizes eight and three in \(H^1(\II_C^3(6))\). The preceding \(H^1(\II_C^2(6))\) is zero by the same sequence. The two groups have unshifted torus weights \(7,8,10,11,13,14,16,17\) and \(9,12,15\), respectively, by the two ruling coordinates of weights three and one and the equation weights \(3,4\).
+
+One small calculation remains if one wants to know \emph{when} these eleven conditions first appear. All quadratic symbols lift through order three since the cubic layer has no \(H^1\). The map from cubic corrections to the order-four obstruction is
+\[
+              H^0(\OO(3))^4\longrightarrow H^1(\OO(-4))^5.
+\]
+For completeness, compare \(t^k u^i v^j\), \(i+j=3,\ 0\le k\le3\), with \(w^6 T^{3-k}(u')^i(v')^j\). Expanding to normal degree four gives four terms. Order them by decreasing exponent of \(u\), starting with \(u^{i+2}v^{j-1}\). The exponents of \(t\) are \(k-5,\ldots,k-2\), and the coefficients are
+\[
+  3j,\qquad 3+k-\tfrac52 i-j,\qquad
+  (15+k)/2-3i-\tfrac94 j,\qquad -\tfrac38 i .
+\]
+Keep only exponents \(-3,-2,-1\), omitting any zero term. By weights \(9,10,11,12\) the negative of this matrix has maximal minors of absolute values \(3/4,3/8,21/32,21\), using increasing \(i\) and the first three columns at weight twelve. Reversal gives the rest. Thus all fifteen obstruction directions are hit and the sole surviving correction is \(q^3\).
+
+Consequently every quadratic symbol lifts through order four. At order five Theorem~\ref{thm:polar} identifies the whole space with actual forms. The \(q^3\) ambiguity extends, so the next obstruction has rank eleven on the symbols themselves. This recovers the genuine third differential in the \repo{arguments/equations/global_equation_jets.md}{global jet calculation}, including its source kernel, without the order-five elimination. The dimensions through orders two to six are \(33,49,34,23,23\) for sections vanishing initially to order two. For all sextics the cutoff is five, for all octics it is six. In an octic with its quadratic symbol fixed, cubic differences must first be divisible by the symbol of \(q\), since \(\II_C^3(8)\) has quotient \(\OO_Q(5,-1)\) in \eqref{eq:quadflag}. This gives \(48-33=15\) conditions, followed by the same eleven sextic conditions. It says nothing about divisibility of the absolute cubic term of a freely chosen lift.
+
+\subsection{Two more substitutions}
+
+\topic{A smooth surface along the marked curve} If \(F_a\) is smooth along \(C\), local parameters extending \(F_a\) give
+\[
+ 0\to \II_C^{m-1}(b-a)\xrightarrow{F_a}\II_C^m(b)
+              \to\OO_{V(F_a)}(b)(-mC)\to0 .
+\]
+For \(b>a\) restriction on \(H^0\) is an isomorphism already at
+\(m\ge\ceil{3(b-a)/4}+2\), since the first term has zero \(H^0,H^1\) by Theorem~\ref{thm:polar}. For \(b\le a,\ m\ge2\) the same vanishing follows directly from the negative layers. Thus high contact on this surface has an actual ambient representative modulo \(F_a\). This does not authorize division by a surface equation whose first normal symbol vanishes somewhere. The distinct arguments for \owner{0148} and \owner{0150} remain relevant.
+
+\topic{Availability before imposing rank} In the notation \(d=a+b-4\) of \owner{0157}, let \(V(r)=H^1(\OO_{W_{r+1}}(d))^*\). Once \(r-1\ge\ceil{3d/4}\), the next symbol map
+\[
+    V(r)/V(r-1)\longrightarrow H^1(\sym^r E_C(d))^*
+\]
+is an isomorphism by the layer sequence. All the top slots are therefore available, simultaneously. For \(d\ge8,\ r-1\ge\ceil{3(d+1)/4}\) they can also be prescribed independently of all the central binary moments. Indeed on \(W_r\) the class of \(f(x,y)/(zw)\) for a binary form of degree \(d+2\) can vanish only if \(f=zA+wB\) there, by the two-section Koszul sequence. Theorem~\ref{thm:polar} lifts \(A,B\) to degree \(d+1\) forms. Since \(2r>d+2\), restriction is injective on degree \(d+2\) forms by secants. Then \(f=0\). Dualizing gives the assertion. This replaces the octic base calculation and the induction in \repo{arguments/torus/singleton_weight_availability.md}{the availability proof}. The small-order bounds on successful functionals require further arguments about their ranks.

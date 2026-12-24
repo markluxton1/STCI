@@ -1,0 +1,28 @@
+\start{Starting again}{How much mathematics would I develop?}\label{sec:outlook}
+
+I would develop the recognition theorem, the marked pencil and the jet theorem first. They answer three questions that keep recurring in different language. Which critical classes actually give ideals? Does the divisor on a carrier lift to a mate, with the requested degree? At what order is a compatible section already a homogeneous polynomial? Each answer is exact under its own hypotheses.
+
+\topic{A short route for a candidate} Given an integral \(F_a\) through \(C\), generically smooth there, put \(m=ab/4\). On \(F\) the only possible pure scheme is the closure of the \(m\)-fold point at \(\eta_C\). Compute the space of degree-\(b\) forms vanishing there modulo \(F\). Any nonzero member works, by degree. Equivalently on the generic pencil cut test the single line bundle in \S\ref{sec:curve}. The first formulation uses actual equations, the second makes the possible torsion explicit. If the carrier is singular along \(C\), keep its one-dimensional local ring. Replacing it by its normalization and guessing one branch can change the answer. For unrestricted degrees, positivity on all branches and a power at the conductor restore the equivalence.
+
+\topic{A short route for an obstruction} If both equations are unknown, one could try to prove that for every even \(n\) the critical annihilator kernel in degree \(n\) jumps from at most one to at least four. The missing value is exactly two. Three is already impossible by biliaison. This highlights the difficulty with a closed rank inequality. The locus of classes killed by an equation of degree \(n-1\) is a legitimate source of excess kernel, even if the desired locus is empty. The half-length argument reduces the amount of transverse algebra required, at the price of varying a smaller scheme. Neither change bounds the degrees.
+
+\topic{What I would retain from motion} The sign pairing measures how much the actual embedding must move. It proves \(2c<m\) for a curvilinear singleton, but no general reason is known here for a larger overlap. At an endpoint, duality still supplies an eigenclass. Its residual degree measures what failed to persist, and the two costs recover the finite correction. These are useful facts about the source even when a limit cannot be a CI. An invariant class at one end need not be the extreme of any actual global class. Two individually possible ends need not interpolate.
+
+\subsection{The smallest arithmetic control}
+
+Keep the following exact example in every account. On \(X=V(zw^3-y^4)\) use \([s^4:u:st^3:t^4]\) with weights \(1,1,4\) on \(s,t,u\). The image ring is \(k[s^4,st^3,t^4,u]\). The inverse image of the quartic is \(u=s^3t\), as is seen off \(st=0\) and then at both ends. Thus a mate of degree \(N\) must pull back to a scalar times \((u-s^3t)^N\), by unique factorization and weighted degree. Conversely membership of this polynomial in the image ring gives a mate. A term \((s^3t)^j\) belongs to the binary subring exactly when \(j=3a+4b\) with \(a,b\ge0\). Indeed use \((st^3)^a(t^4)^b(s^4)^{2a+3b}\).
+
+In characteristic zero the first nonleading coefficient already fails at \(j=1\). In characteristic \(p>0\), write \(N=p^e M\) with \(p\nmid M\). The first nonleading term is at \(j=p^e\) and all others are multiples of it by Frobenius. Consequently
+\[
+            N\text{ works on }X \quad\Longleftrightarrow\quad
+                       p^{v_p(N)}\in\langle 3,4\rangle .
+\]
+The gaps \(1,2,5\) give least degrees \(4,3,25,p\) for \(p=2,3,5,\ge7\), respectively, and all their positive multiples. This recovers the \repo{arguments/arithmetic/positive_characteristic_constructions.md}{fixed-carrier classification} for arbitrary mates. Compare the explicit binomial construction of \href{https://doi.org/10.1090/S0002-9939-01-06289-X}{Barile--Morales--Thoma, Theorem 5 and Example 1}. The minima refer to this carrier. The constructions in varying characteristic have unbounded degrees. They cannot on their own supply a fixed characteristic-zero pair.
+
+\subsection{Where I would stop compressing}
+
+I would keep the facts that a power can change the scheme, a geometric cycle can have a positive-dimensional ideal fiber, and a relative defect can be invisible on both fibers. Each has an explicit witness in this account. I would also retain the full case proofs when they establish more than the short implication used here. The general quartic proof replaces a lengthy exclusion for the purpose of bounding degrees. It does not recover every local classification on the way to that exclusion.
+
+The reported \href{https://hexagonmath.org/pdf/2612.05475v1}{quintic preprint} concerns a stronger bound. I use the section-count idea of its \S4.1.2 as a comparison, with the \repo{literature/quintic_preprint_comparison.md}{corpus literature assessment}. The reported full computer-assisted theorem is not assumed. The unconditional degree floor used here is five. The bounded sextic and common-ancestor tests are kept in the accompanying files because their coverage is more delicate than their arithmetic.
+
+\take{Remaining difficulty.} Every route still needs a statement that forces or forbids an actual global class with the prescribed rank. On a surface chosen in advance it is a divisor problem, and after varying the surface it is the existence of a positive numerical relation on a realizable normalization. For fixed degrees the ambient source is finite and explicit. Across degrees we have neither a construction nor a uniform argument excluding that rank.

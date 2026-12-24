@@ -1,0 +1,86 @@
+\start{Motion and the first moment}{Averaging the two functionals}\label{sec:motion}
+
+We now allow an entire cycle of translates. A mark is the projective point \([w_i:u_i:v_i]\) with \(w_i u_i v_i\ne0\), representing
+\[
+ C_i=[w_i s^4:w_i s^3t:u_i st^3:v_i t^4].
+\]
+Assume a proper homogeneous intersection \(J=(F_a,G_b)\) has cycle \(\sum_i n_i[C_i]\) with distinct marks. Thus \(m=\sum_i n_i=ab/4\). Put \(B=k[z,w]\), \(K=\operatorname{Frac} B\), and let \(\tau\) fix \(z,w\) and negate \(x,y\). The corresponding conjugate ideal is \(J'\). Write
+\[
+          M_1=\sum_i n_i u_i/v_i .
+\]
+The spectral polynomial \(\prod_i(v_i A-u_i D)^{n_i}\) sees this sum in its first nonleading coefficient after normalization. It forgets the \(w_i\). All comparisons of actual schemes below use the full marks.
+
+\begin{theorem}[Overlap obstruction]\label{thm:overlap}
+At the generic point of each \(C_i\) let \(R_i\) be the regular local ring of the ambient space and use the same letters for the localized ideals. Suppose there are ideals \(Y_i,T_i\) of finite colength, allowing the unit ideal, with
+\[
+      Y_iT_i\subset J\cap J',\qquad
+      \len(R_i/Y_i)+\len(R_i/T_i)\le n_i .                   \tag{2}
+\]
+Then there is a sign-invariant complete intersection of the same degrees with exactly the given cycle. In particular \(M_1=0\).
+
+If the local algebras are curvilinear, (2) is equivalent to
+\[
+                  2c_i\ge n_i,\qquad c_i=\len R_i/(J+J').
+\]
+Consequently a sole-supported generically curvilinear pair must satisfy \(2c<m\). Every entire translated cycle realized with all multiplicities at most two has \(M_1=0\).
+\end{theorem}
+
+No choice of \(Y_i,T_i\) has to extend to a homogeneous equation. The conclusion about two equations will follow from keeping a single global pairing fixed at the projection center.
+
+\subsection{The binary pairing recovers two equations}
+
+The line \(z=w=0\) misses every mark. Thus \(S/J\) is finite free of rank \(ab\) over \(B\), since \(z,w\) form a system of parameters of the Cohen--Macaulay ring. The reduction \(A_0=k[x,y]/(f,g_0)\) is a binary complete intersection with socle degree \(e=a+b-2\). Choose homogeneous basis lifts, and let \(\lambda:S\to B\) be the degree-\(-e\) functional on the quotient taking the coefficient of its top basis vector. It gives a perfect multiplication pairing. Indeed a Gram determinant for these lifts is nonzero modulo \((z,w)\) by binary duality. If their degrees are \(d_j\), this determinant has degree \(2\sum d_j-eab=0\). It is a unit.
+
+Here is the part of \owner{0155} we need. Suppose \(\mu:S\to B\) has the same degree and central reduction as \(\lambda\), factors through a fixed thickening supported on the marks, and its multiplication pairing has rank at most \(4n_i\) over \(K\) on the factor at each mark. The same Gram minor is a unit. Its size \(ab\) exhausts the sum of the allowed ranks. Project orthogonally onto its free span using the inverse matrix over \(B\). The complement pairs to zero over \(K\), hence over \(B\). The pairing radical is an ideal, and the quotient by it is free on those lifts. Its central reduction is \(A_0\), by the perfect pairing there. Freeness makes reduction of the ideal exact, so lifting \(f,g_0\) and applying graded Nakayama gives two homogeneous generators. Their quotient has dimension two. They are a regular pair, with the required lengths on every component. The factor four is the degree of the projection restricted to a mark. Equivalently, one can work on its four separable generic sheets.
+
+\begin{proof}[Proof of the rank assertion in Theorem \ref{thm:overlap}]
+Put \(\lambda'=(-1)^e\lambda\circ\tau\). This normalization keeps the entire central reduction fixed. Interpolate
+\[
+                      \lambda_t=(1-t)\lambda+t\lambda'.
+\]
+These functionals factor through \(S/(J\cap J')\). On each split generic sheet, the \(Y_i,T_i\) are mutually orthogonal for every \(\lambda_t\). A bilinear form with two orthogonal subspaces has rank at most the sum of their codimensions, by first restricting its domain to one of the subspaces. Thus (2) supplies every local cap. Colengths are unchanged on a split sheet, by separability, or by passing to the completed transverse ring. The preceding argument works for every finite \(t\). At \(t=1/2\) the functional is a sign eigenvector, so its radical is invariant.
+
+For a curvilinear algebra of length \(n\) the ideals containing its defining ideal form a chain, with one ideal of each colength \(0,\dots,n\). If \(c\ge\ceil{n/2}\), the two common ideals of colengths \(\fl{n/2},\ceil{n/2}\) obtained from the length-\(c\) quotient have product zero in both algebras. Conversely, equality of the rank bound with \(n\) for either perfect factor forces any pair in (2) to contain both radicals. Indeed the rank estimate holds also after passing to either quotient, and neither codimension can drop. Thus both colengths are at most \(c\), proving necessity. At length one or two the algebras are curvilinear and \(c\ge1\).
+\end{proof}
+
+\subsection{Why symmetry kills the moment}
+
+The following proof of \owner{0084} also explains why an invariant pure limit need not give a contradiction. Let \(X,Y\) be the commuting matrices for \(x,y\) in a homogeneous \(B\)-basis of a graded finite free algebra with the stated cycle. The form
+\[
+       d\tr(X\,dY)=\tr(dX\wedge dY)=2 M_1\, dz\wedge dw           \tag{3}
+\]
+is independent of the basis. A parameter-dependent change adds a trace of \(X[Y,A]\) to the primitive, hence zero. Triangularize over a separable splitting field. Each diagonal character contributes \(dx_j\wedge dy_j\), repeated with its local length even for a nonreduced scheme. At a mark,
+\[
+ x_j^4=(w_i/v_i)z^3w,\qquad x_jy_j=(u_i/v_i)zw.
+\]
+Logarithmic differentiation gives \(dx_j\wedge dy_j=(u_i/2v_i)\,dz\wedge dw\). Summing the four sheets proves (3).
+
+Only equal-degree basis blocks contribute. The entries \(X_{ij},Y_{ji}\) have degrees summing to two and both derivatives must be nonzero. In a sign-invariant quotient choose basis lifts of binary monomials. A lift of degree \(d_j\) has sign \((-1)^{d_j}\). Since multiplication by \(x,y\) changes sign, their equal-degree blocks vanish. This proves \(M_1=0\) and completes Theorem~\ref{thm:overlap}. The same argument applies to an invariant arithmetically Cohen--Macaulay (ACM) curve missing the center. It requires no Gorenstein hypothesis. For a singleton \(M_1=m>0\) in characteristic zero. Even a single sign-eigen generator would suffice, by taking the product of the other generator with its conjugate. The norm pair has twice the cycle.
+
+\subsection{The largest Gorenstein quotient}
+
+Condition (2) has a meaning intrinsic to the union of the schemes. On one split generic sheet let \(D=R/(J\cap J')\) and \(H,H':D\to D^*\) be the multiplication pairings of the two functionals. Their radicals have zero intersection. Over the infinite sheet field \(E\) one has
+\begin{align*}
+ \rk_{E(t)}(H+tH')&=\min_{UV=0}\bigl(\dim D/U+\dim D/V\bigr)\\
+                  &=\max_{D/L\ {\rm Gorenstein}}\dim D/L .
+\end{align*}
+Here \(U,V,L\) are ideals. In particular a nonzero moment requires at least one sheet where the union has a Gorenstein quotient \emph{longer} than either of its original algebras. This is an instance of the linear-algebra idea of a compression space, compare \href{https://www.mat.univie.ac.at/~slc/wpapers/s52reut.pdf}{Fortin--Reutenauer, Theorem 1}. The multiplicative version has a short direct proof.
+
+Every product pairing is bounded by every such sum of codimensions. Conversely let \(U\) be the span of all coefficients of polynomial vectors \(p(t)=\sum_{j=0}^d p_jt^j\) in the kernel of \(H+tH'\). It is an ideal. The recurrences
+\[
+       Hp_0=0,\quad Hp_{j+1}=-H'p_j,\quad H'p_d=0
+\]
+give \(HU=H'U=W\). By backward substitution from \(p_d\), the image of \(U_{E(t)}\) under \(H+tH'\) is \(W_{E(t)}\). The kernel lies in \(U_{E(t)}\) by clearing denominators. Thus the rank is \(\dim D-\dim U+\dim W\). Put \(V=W^\perp\subset D\). For \(u\in U,\ v\in V\) both forms vanish on \((du,v)\) for every \(d\in D\), whence \(uv=0\) by the joint radical condition. Conversely any element annihilating \(U\) belongs to \(V\). These ideals attain the minimum. Taking two polynomial kernel vectors with independent parameters and using symmetry gives vanishing of each form on every pair of their coefficients. As \(U\) is an ideal, this gives \(U^2=0\).
+
+A product pairing is perfect on its radical quotient, every Artin local Gorenstein quotient admits such a pairing, and some scalar attains the generic rank. This proves the second equality. The argument works over the transverse residue field or over a splitting field. A product witness after splitting already suffices for the global rank bound.
+
+For a numerical version let \(A,A'\) be the two length-\(n\) algebras, \(D=A\times_{Q_0}A'\), \(Q_0=R/(J+J')\), and \(c=\dim Q_0\). Let \(\pi:A\to Q_0\), and let
+\(\gamma=\pi H_A^{-1}\pi^*:Q_0^*\to Q_0\) for the perfect pairing \(H_A\) on \(A\), with the analogous \(\gamma'\). For \(t\ne0,1\),
+\[
+ \rk\big((1-t)H+tH'\big)=2(n-c)+\rk\big(t\gamma+(1-t)\gamma'\big).
+\]
+In fact \(D=\ker(\pi,-\pi')\) inside \(A\oplus A'\). Its orthogonal for the weighted perfect direct sum is the image of \(Q_0^*\) under the inverse form applied to \((\pi^*,-\pi'^*)\). Intersecting with \(D\) gives exactly the kernel on the right. In the curvilinear case with \(2c\le n\), \(\gamma=\gamma'=0\), since the annihilator of the kernel of \(\pi\) is the \((n-c)\)-th power of the maximal ideal. Thus the generic rank excess is precisely \(\max(0,n-2c)\).
+
+\topic{Why colength alone is insufficient} In \(k[[x,y]]\) take \(J=(x^3,y^5)\) and \(J'=(y^3,x^5)\). Here \(n=15,\ c=9\) and \((J')^2\subset J\). The top binary inverse forms are \(X^{[2]}Y^{[4]}\) and \(X^{[4]}Y^{[2]}\), using divided powers. A general linear combination has derivative dimensions \(1,2,3,4,3,2,1\). For example the four third derivatives have independent degree-three terms by separating the even and odd exponents of \(X\). Thus the pairing has rank sixteen. This is a local test of the proposed inference, with no global realization assumed.
+
+\topic{A broader automatic case} If the last nonzero maximal-ideal power in a sheet is \(r\) and \(n=\fl{(r+2)^2/4}\), take the two powers \(\mfr^{\fl{(r+1)/2}},\mfr^{\ceil{(r+1)/2}}\) of the transverse maximal ideal. Their colengths in two variables sum to \(n\) and their product lies in both ideals. One can mix such components with the curvilinear cases. In particular a realized cycle with \(M_1\ne0\) needs a component of length at least three. This is sharp for translated cycles by the actual \((4,5)\) example of \owner{0089} with multiplicities \(3,2\). Its two distinct curves matter.

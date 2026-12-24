@@ -1,0 +1,82 @@
+\start{The boundary and its finite correction}{What survives when the equations specialize}\label{sec:boundary}
+
+Use the torus with weights \(0,1,3,4\) on \(z,x,y,w\). Let \(L\) be a torus-fixed flat projective limit of proper intersections of type \((a,b)\) with \(L_{\red}=C\). Write \(Y\) for the pure quotient, removing the maximal finite subsheaf of \(\OO_L\). We do not require the nearby intersections to have fixed support in this paragraph. Semicontinuity and finite-kernel comparison give
+\[
+     h^1(\OO_Y(g-4))\ge1,\qquad
+     h^0(\II_Y(j))\ge h^0(\II_{\rm CI}(j)).
+\]
+For the first inequality use adjunction on the general fiber and \owner{0115}. Take an eigenline in the dual of this first cohomology and form its annihilator \(X\subseteq Y\) as in \S\ref{sec:rank}. Let \(l\le m\) be its transverse length. It is invariant, hence sign-invariant. Its moment is \(l\ne0\), so it cannot be arithmetically Cohen--Macaulay by \owner{0084}. The same applies to every nonzero eigenclass obtained from it by multiplication.
+
+\subsection{The first divisor and all its factors}
+
+Let \(H\) be a least equation of \(X\) of degree \(e\le a\), and \(c=g-e\). The curve \(Z\) in \eqref{eq:biliaison} is non-ACM by the shift of the deficiency module, so it is nonempty, nonplanar and has degree at least two. Equation \eqref{eq:kernel} now says
+\[
+       \text{every equation of \(Y\) through degree \(c+1\) is divisible by \(H\).}
+\]
+The same is true for \(X\). In particular \(H\) is unique up to scalar. If \(e=a\), this would give at most \(N_{b-a}\) degree-\(b\) equations for \(Y\), contradicting the second semicontinuity bound. Thus \(e<a\). For an actual pair moving by the torus this applies to both ends and \(H\) divides each extreme equation after the appropriate shears of \owner{0181}. It need not equal their gcd.
+
+Write \(H=\prod_{j=1}^k P_j\) including repetitions. Each factor contains \(C\), by purity and minimality, and is a weight form by connectedness. Let \(d_j=\deg P_j\). The class \((H/P_j)\alpha\) has degree \(-(c+d_j)\) in \eqref{eq:colon} and least annihilator \(P_j\), again by minimality. Write its cyclic length as \(s_j\). Its residual \(Z_j\) satisfies \(\deg Z_j=4s_j-cd_j\ge2\). For the generic cyclic module \(V\) of \(\alpha\), put \(B_j=\prod_{i\le j}P_i\). Multiplication by \(H/B_j\) gives
+\[
+            B_{j-1}V/B_jV\twoheadrightarrow (H/P_j)V .
+\]
+Hence \(\sum s_j\le l\). This gives an exact decomposition into nonnegative terms
+\begin{equation}
+       (a-e)(b-e)
+        =4(m-l)+4\Big(l-\sum_j s_j\Big)+\sum_j\deg Z_j .       \label{eq:budget}
+\end{equation}
+The middle term vanishes precisely when \((0:_V H/P_j)=P_jV\) for each occurrence. Put that factor first to prove necessity, and apply the condition to a representative \(B_{j-1}v\) of each layer kernel for sufficiency.
+
+For a quadric occurrence the cyclic scheme is \(s_j C\) on the smooth quadric, by purity. It requires \(H^1(\OO_{s_j C}(c-2))\ne0\). The quadric sequence identifies this group with \(H^2(\OO_Q(c-2-3s_j,c-2-s_j))\), so \(s_j\ge c\). If there are \(r\) such occurrences, then
+\[
+                    4m\ge ce+2k+(2c-2)r .
+\]
+This alone excludes \(a=3\) for an actual pair, since \(e=2\) would give \(3b/4\ge b+1\). If the only possible factor is the quadric, then \(m\ge r(g-2r)\ge g-2\). In type \((6,6)\) the possibilities reduce to an irreducible cubic with \(l=8,9\) or an irreducible quartic with \(l=9\). Indeed \(e\ge5\) leaves at most one for the residual, and a double quadric would require two lengths at least eight.
+
+\subsection{In degree six the correction is large}
+
+\begin{theorem}\label{thm:lengths}
+For any such fixed limit in type \((6,6)\), the length of \(\ker(\OO_L\to\OO_Y)\) lies in \(\{13,20,52\}\). None of these lengths is asserted to occur.
+\end{theorem}
+
+On the punctured orbit use coordinates \([1:r:r^3U:r^4V]\). The homogeneous Laurent ideal is extended from its weight-zero part, giving a fixed algebra \(E\) of length nine at \(U=V=1\). The opposite coordinates are
+\[
+      U'=V^2/U^3,\quad V'=V^3/U^4,\qquad r'=U/(Vr).
+\]
+Let \(D_0,D_\infty\) be the sums of the nine successive costs of independent monomials, assigning costs \(3,4\) to the respective coordinates. At the first end the coefficient of \(r^n\) is spanned by monomials of cost at most \(n\), because \(r\) itself is available. The reverse chart gives the other flag. Comparing with the two free lattices of rank nine, a basis vector of cost \(j\) removes \(j\) coefficients. In twist \(d\) the transition has factor \(r^{4d}V^d\), with the parameter change by a unit. Equivalently summing the two flag dimensions minus nine over Laurent modes gives \(\chi(\OO_Y(d))=36d+9-D_0-D_\infty\), as in \owner{0051}. The CI polynomial is \(36d-144\). Thus the correction is \(D_0+D_\infty-153\).
+
+Put \(A=1/V,\ B=U/V\). Listing the degree-three and degree-four monomials of a common weight gives, up to reversal \(A\mapsto B^4/A\), the following irreducible possibilities for \(H\) at the mark, with \(D=a_0+(1-a_0)B\):
+\[
+\begin{array}{c|ccccc}
+(\text{degree},\text{weight}) &(3,3)&(3,6)&(4,4)&(4,6)&(4,7)\\
+\hline
+ A&B&B^2&D&B^2/D&BD
+\end{array}
+\]
+Degeneracies with a common factor are discarded. Weight eight in degree four is a binary quadratic in \(zw,xy\). For the direct \(D\) row one can allow \(a_0=1\), and \(a_0=0\) gives the cubic graph. Each graph gives \(k[B-1]/(B-1)^l\) on \(X\).
+
+If \(A=P/R\) in lowest terms, \(2\le p=\deg P\le4,\ \deg R<p\), the cost-sixteen flag already fills that quotient. Indeed, multiply the monomials \(U^iV^j,\ i+j\le4\), by the unit \(A^4\). Their span is \(\sum_{k=0}^4 A^k S_{4-k}\), where \(S_j\) here denotes polynomials in \(B\) of degree at most \(j\). The partial sum through \(k\), multiplied by \(R^k\), equals \(S_{4+k(p-1)}\) for \(k\le\min(4,6-p)\). Induct by reducing modulo \(P^k\). The previous polynomials multiplied by \(R\) supply every remainder since \(4+(k-1)(p-1)\ge kp-1\). The quotient then has degree at most \(4-k\). Taking \(k=4,2,2\) respectively supplies at least nine jets. If both ends fill by sixteen, every mode in twist eight is supplied by one end, contradicting \(H^1(\OO_X(8))\ne0\). This leaves \(A=B\) or \(A=D\) up to reversal.
+
+\topic{The lower bound without determinants} For the cubic, \(U=1\) on a quotient of length at least eight, so \(D_0\ge4(0+\cdots+7)+3=115\). For the quartic \(1=a_0V+(1-a_0)U\) on all of \(E\), so \(D_0=3(0+\cdots+8)=108\). At the other end even the cheapest nine monomials cost \(0+3+4+6+7+8+9+10+11=58\). This proves the bound thirteen and recovers the exclusion of pure limits in \owner{0154}. Its finer statements about other candidate algebras remain useful.
+
+\topic{The exact cubic costs} Put \(u=U-1,\ v=V-1\). If \(u=0\) on \(E\), the costs on the first side sum to \(144\). On the other side \(U'=V^2,V'=V^3\), so the first nine independent costs are \(0,3,4,6,7,8,10,11,12\) by the Vandermonde determinant for distinct exponents. The sum is \(61\), giving \(52\). Otherwise \(ku=(u)\) is killed by the maximal ideal, \(E/(u)=k[v]/v^8\), and \(v^8\) is a multiple of \(u\). The first sum is \(115\). Modulo \(u\) take the first eight powers in the preceding list. At cost nine, \((U')^3-(V')^2=-uV^6/U^9=-u\) supplies the missing direction. This gives \(58\) and correction \(20\).
+
+\newpage
+\topic{The one small determinant} For the quartic put \(a=a_0\ne0,\ b=(a-1)/a\), so \(V=1+bu\). In \(T=B^{-1}\) the opposite coordinates are \(T^2(1-a+aT), T^3(1-a+aT)\). Take the cheapest nine monomials and form the determinant \(p\) of their coefficients at orders \(k=0,\ldots,8\) in \(T-1\). The column for \((i,j)\) has entries
+\[
+       \sum_{h=0}^k\binom{2i+3j}{k-h}\binom{i+j}{h}a^h .
+\]
+Replace the last column \((1,2)\) by \((0,3)\) to get \(q\). The Euclidean algorithm gives
+\[
+ \gcd(p,q)=a^2,\qquad
+ \gcd(p,a^9-1)=\gcd(p,a^{10}-10a+9)=1 .
+\]
+The file \texttt{checks/flags.py} verifies these three identities over \(\QQ\) and modulo seventeen. Thus the opposite flag is full by twelve.
+
+At exponent \(32-t\) the two spaces to add are the direct cost-\((32-t)\) flag and the opposite cost-\(t\) flag times \(V^8 B^t\). Only \(t=9,10,11\) can fail, with the direct side missing \(u^8\). The opposite monomial contributes \(U^{t-3i-4j}V^{8-t+2i+3j}\). At eleven, \((1,0)\) gives \(U^8/V\) with coefficient \((1-b)^8\). At nine and ten only the constant monomial can supply the missing jet. Its coefficients are
+\[
+        \frac{a^9-1}{a^8(a-1)},\qquad
+        \frac{a^{10}-10a+9}{a^8(a-1)^2}
+\]
+with values \(9,45\) at one. Nonzero first cohomology forces one to vanish. Thus \(p\ne0\) and the opposite sum is \(58\), giving \(13\). This finishes the theorem. \hfill\(\square\)
+
+The supplementary proofs on extreme weights and matched corrections use the original pair. For example the quartic at an actual extreme requires \(a^9=1,\ a\ne1\). The argument above deliberately retains the other polynomial until the last step. Flatness alone supplied no parity of that label.
