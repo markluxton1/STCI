@@ -198,6 +198,8 @@ Untyped source passages do not synthesize proof-route reviews.
 | [STCI-R-0187](results/monogenic_transverse_graph_extension.md) | Monogenic transverse graph recovery and the fixed quartic fifth-step test | CRT graph presentation and pure homogeneous contraction: accepted; conditional coefficient extension on a spectral graph: accepted; fourth-layer proper pair and fixed fifth-step obstruction: accepted | [scope](results/monogenic_transverse_graph_extension.md#scope) |
 | [STCI-R-0188](results/five_mark_carrier_and_saturated_ideal.md) | Five-mark carrier divisibility, opposite conics and saturated ideal recovery | quartic weight table as four exact conic spaces: accepted; common graph divisibility and repeated spectral partitions: accepted; residual sixth point for the two tangency cases: accepted; saturated graph and two-pencil generators: accepted | [scope](results/five_mark_carrier_and_saturated_ideal.md#scope) |
 | [STCI-R-0189](results/single_orbit_hilbert_resolution.md) | Single-orbit toric Hilbert resolution and split equation bundles | six Graver systems and ten-ray minimal resolution: accepted; graded boundary ideals and a length-two collision: accepted; ruled divisor classes and exact splitting by characters: accepted; weight-space product comparison and exhaustive fixed-split count: accepted | [scope](results/single_orbit_hilbert_resolution.md#scope) |
+| [STCI-R-0190](results/minimal_constant_envelope.md) | Minimal constant transverse envelope and its necessary source extension | minimal constant envelope and common subscheme: accepted; exact homogeneous eigenform cost: accepted; quartic-quintic envelope from moving directions: accepted; actual Koszul extension and syzygy degree: accepted | [scope](results/minimal_constant_envelope.md#scope) |
+| [STCI-R-0191](results/pooled_equation_gap_certificates.md) | Pooled homogeneous coefficient gaps and the uniform powered control | intrinsic pooled homogeneous coefficient gap ideals: accepted; uniform rank-window checks: accepted; fiber-only obstruction within the stated method: accepted; conditional intermediate-level bounds: accepted | [scope](results/pooled_equation_gap_certificates.md#scope) |
 
 ## Arguments
 
@@ -543,6 +545,14 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0189: graded boundary ideals and a length-two collision; joint premises []; proof `research/arguments/torus/single_orbit_hilbert_surface.md#the-middle-cubic-detects-what-the-chow-cycle-forgets`; review accepted, reconstructed at `#review`.
 - STCI-R-0189: ruled divisor classes and exact splitting by characters; joint premises []; proof `research/arguments/torus/single_orbit_hilbert_surface.md#quadric-ruling-and-tautological-bundles`; review accepted, reconstructed at `#review`.
 - STCI-R-0189: weight-space product comparison and exhaustive fixed-split count; joint premises []; proof `research/arguments/torus/single_orbit_hilbert_surface.md#two-plane-charts-and-multiplication-of-weight-spaces`; review accepted, reconstructed at `#review`.
+- STCI-R-0190: minimal constant envelope and common subscheme; joint premises []; proof `research/arguments/torus/minimal_constant_envelope.md#the-minimal-envelope-and-the-common-subscheme`; review accepted, reconstructed at `#review`.
+- STCI-R-0190: exact homogeneous eigenform cost; joint premises []; proof `research/arguments/torus/minimal_constant_envelope.md#least-ambient-eigenform-degree`; review accepted, reconstructed at `#review`.
+- STCI-R-0190: quartic-quintic envelope from moving directions; joint premises []; proof `research/arguments/torus/minimal_constant_envelope.md#the-quartic-quintic-minimal-envelope`; review accepted, reconstructed at `#review`.
+- STCI-R-0190: actual Koszul extension and syzygy degree; joint premises []; proof `research/arguments/torus/minimal_constant_envelope.md#the-source-koszul-extension`; review accepted, reconstructed at `#review`.
+- STCI-R-0191: intrinsic pooled homogeneous coefficient gap ideals; joint premises []; proof `research/arguments/torus/pooled_equation_gap_certificates.md#all-homogeneous-equation-choices-at-once`; review accepted, reconstructed at `#review`.
+- STCI-R-0191: uniform rank-window checks; joint premises []; proof `research/arguments/torus/pooled_equation_gap_certificates.md#exact-rank-window-certificate`; review accepted, reconstructed at `#review`.
+- STCI-R-0191: fiber-only obstruction within the stated method; joint premises []; proof `research/arguments/torus/pooled_equation_gap_certificates.md#consequences-for-the-fiber-only-estimate`; review accepted, reconstructed at `#review`.
+- STCI-R-0191: conditional intermediate-level bounds; joint premises []; proof `research/arguments/torus/pooled_equation_gap_certificates.md#intermediate-drops-and-the-exact-intrinsic-level-ideals`; review accepted, reconstructed at `#review`.
 
 ## Research relationships (grouped)
 
@@ -786,3 +796,5 @@ Untyped source passages do not synthesize proof-route reviews.
 - STCI-R-0187: no declared backlinks.
 - STCI-R-0188: no declared backlinks.
 - STCI-R-0189: no declared backlinks.
+- STCI-R-0190: no declared backlinks.
+- STCI-R-0191: no declared backlinks.

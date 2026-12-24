@@ -83,6 +83,16 @@ remain essential. The normalized quartic–quintic pair has a quotient
 of this envelope with \(M_1=1\), disproving universal first-moment
 vanishing in characteristic zero.
 [Explicit equations and cycle](../../results/quartic_quintic_nonzero_first_moment.md)
+The [minimal constant envelope and source extension](../../arguments/torus/minimal_constant_envelope.md)
+refine this comparison using the actual full endpoint interpolation
+pencil: the annihilator gives the least constant envelope, the
+coefficient ideal gives the greatest common constant subscheme,
+and the pulled-back Koszul extension is nonsplit. The
+[pooled equation-space gap test](../../arguments/torus/pooled_equation_gap_certificates.md)
+is intrinsic to the homogeneous ideal, including all generator
+choices; the powered (8,10) control limits the fiber-only mechanism
+uniformly in the nonzero shear, rather than proving general failure.
+
 The [equation-source response theorem](../../arguments/torus/second_layer_source_compatibility.md)
 shows that all the specified linear/quadratic trace conditions, including
 the leading translated-cycle Jacobian class, admit arbitrary source residue

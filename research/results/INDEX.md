@@ -195,3 +195,7 @@ mathematical rank.
 - [STCI-R-0188 — Five-mark carrier divisibility, opposite conics and saturated ideal recovery](five_mark_carrier_and_saturated_ideal.md).
 
 - [STCI-R-0189 — Single-orbit toric Hilbert resolution and split equation bundles](single_orbit_hilbert_resolution.md).
+
+- [STCI-R-0190 — Minimal constant transverse envelope and its necessary source extension](minimal_constant_envelope.md).
+
+- [STCI-R-0191 — Pooled homogeneous coefficient gaps and the uniform powered control](pooled_equation_gap_certificates.md).

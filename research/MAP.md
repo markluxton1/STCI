@@ -360,6 +360,16 @@ paired Chow configuration, even with repeated multiplicities; collisions
 need higher polars or the mixed-residue tower below. This parameter compression does not replace full-chain membership or
 the norm condition by the two first polars.
 
+The [minimal constant transverse envelope](arguments/torus/minimal_constant_envelope.md)
+is recovered as the annihilator of the full endpoint interpolation
+module. It is smaller than or equal to the canonical cycle envelope
+and carries the actual CI Koszul extension and eigenform-degree test.
+The [pooled coefficient gap certificates](arguments/torus/pooled_equation_gap_certificates.md)
+range over all homogeneous equation choices, but the uniform powered
+quartic–quintic test shows the limitation of fiber-only and terminal-only
+bounds in that family, without excluding independently certified
+intermediate levels.
+
 An [integral full exceptional cut](results/integral_exceptional_cut.md) gives an embedded tower. The [finite interpolation controls](results/marked_tower_interpolation.md) distinguish early tangent freedom from terminal realization. [Auxiliary degree bounds](arguments/equations/exceptional_tower_degree.md) explain why uniqueness of continuation alone does not give a lower-degree equation following the tower.
 
 #### Mixed residues and actual-source deformation
