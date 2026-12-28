@@ -14,6 +14,11 @@ For retrospective recovery only, the [December 18–23 source-proof comparisons]
 identify supplied chat material that still needs comparison with the
 canonical proofs. They do not change the strategic ordering below.
 
+For the new source material and the user's December 27 design objectives,
+see the [December 24–28 reconciliation](dec28-source-reconciliation/README.md).
+It records provisional work and exact replay status, without changing
+strategic ordering or accepted proof scope.
+
 ## Strategic decisions
 
 For any sole-support pair, its abstract scheme cannot embed into a smooth

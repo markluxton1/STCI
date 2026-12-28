@@ -148,6 +148,8 @@ of plane restrictions for common factors. The endpoint formula for
 entire support no longer applies even at \(p_+\). Its proof would
 have required that the whole punctured family be vertical.
 
+For the follow-up, see the [source comparison on first moments and CI lifts](../../investigations/proof-audit/dec28-source-reconciliation/moments/STCI-first-moments-and-CI-lifts.md). It uses the shear below and distinguishes the nonnegative splitting of the separated algebra from the signed degrees of the physical predecessor generator bundle; proposed new bounds are pending review.
+
 ## A change of thickening with fixed cycle
 
 For \(A_c=F^2+z(Q+cz^2)G\) and \(G^2\), the radical is unchanged.

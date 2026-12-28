@@ -10,6 +10,8 @@ with \(m=ab/4\) integral. Put \(e=a+b-4\) and
 The determinant identity follows by adjunction for the regular embedding
 of \(C\). The arguments apply in arbitrary characteristic.
 
+The [December 24–28 predecessor and equation notes](../../investigations/proof-audit/dec28-source-reconciliation/equations/README.md) compare the adjunction quotient, extension conics, multiplication divisors, partition constraints and actual homogeneous sources. The [moment-minima note](../../investigations/proof-audit/dec28-source-reconciliation/moments/STCI-moment-splitting-minima.md) proposes an arbitrary-rank recovery of the two lowest torsion-free predecessor-generator degrees. Those new claims await independent verification.
+
 ## Detecting the last step on a fixed embedded curve
 
 Fix a locally Cohen–Macaulay curve \(Y\) with reduced support \(C\) and
