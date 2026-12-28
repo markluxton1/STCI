@@ -5,7 +5,7 @@ explanations for the fixed quartic \(C_0=[s^4:s^3t:st^3:t^4]\). Its unrestricted
 characteristic-zero STCI status remains open. [R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
 settles the universal translated-cycle first-moment question negatively.
 
-- For unrestricted STCI, start with the [general roadmap](unrestricted-roadmap.md) and [review scope](unrestricted-review.md). Study which [changes at shared singularities](../../results/canonical_degree_and_attachment.md) lift to the same two equations at fixed degrees. Compare [how changing a surface alters its branches](../../results/high_order_surface_intersections.md).
+- For unrestricted STCI, start with the [consolidated roadmap](unrestricted-roadmap.md) and [review scope](unrestricted-review.md). Seek strictness in the [least-surface socle bound](../../results/least_surface_socle_bound.md), using the actual multiplication and predecessor geometry uniformly in degree and generic socle rank.
 - For the wider translated-cycle question, [KG02 and the strategic reassessment](knowledge-gain-priorities.md#current-choice-and-reassessment) give the current inquiry into which arrangements two equations realize, what their spectral marks recover, and how a carrier constrains the weights.
 - **Compare mechanisms:** the [source-to-cycle synthesis](../../arguments/torus/actual_pair_to_chow_transfers.md) follows a pair through carrier restrictions, limits, liaison and Chow projection. The [fixed-carrier audit](cross-repo-audit.md) retains the precise quartic/quintic boundary.
 - **Read or change mathematics:** the [framework map](../../MAP.md), [proof routes](../../INDEX.md#find-a-statement-proof-or-open-question) and canonical Argument/Result/Framework owners control all claims.
@@ -22,16 +22,19 @@ strategic ordering or accepted proof scope.
 
 ## Strategic decisions
 
-For the single quartic, [actual families](../../results/moving_prescribed_singularities.md)
-show that the positions of shared singularities can move. Use
-[trace subtraction](../../results/trace_and_residual_motion.md)
-to ask which changes to the thickening persist with little
-residual degree. For the [first-order motions](../../results/normal_order_and_first_trace.md),
-start with [the question over the function field](../../results/rescaling_and_descent_of_normal_forms.md#the-question-with-several-lower-degrees).
-The [full attachment](../../results/factoring_on_the_full_attachment.md)
-also tests when that residual can be divided out. The companion
-question concerns simultaneous changes at old and new singularities
-under [variation of the carrier](../../frameworks/carrier-normalization/index.md#varying-the-carrier-and-the-cut).
+For the single quartic, the main question is whether the intrinsic
+geometry forces a strictly positive term in the
+[least-surface socle discrepancy](../../results/least_surface_socle_bound.md).
+Use the [moving predecessor](../../results/moving_predecessor_and_attachment.md)
+and existing [last-layer criterion](../../results/penultimate_coordinate_sections.md)
+to connect multiplication and the missing coordinate to actual equation
+spaces. The [canonical-degree jump](../../results/canonical_degree_and_attachment.md)
+and [full attachment](../../results/factoring_on_the_full_attachment.md)
+are useful where they apply. High-degree singularity motions and
+[variation of the carrier](../../frameworks/carrier-normalization/index.md#varying-the-carrier-and-the-cut)
+are secondary tests; the fixed-carrier optimum is not a new independent
+obstruction, and local order-lowering must be compared with Granger's
+theorem and the function-field descent condition.
 
 For any sole-support pair, its abstract scheme cannot embed into a smooth
 projective surface, and there is no single smooth formal surface through
