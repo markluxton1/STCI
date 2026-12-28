@@ -8,6 +8,35 @@ and review scope.
 
 ## Current choice and reassessment
 
+**Unrestricted STCI.** The [roadmap](unrestricted-roadmap.md)
+recommends studying how two polynomials of prescribed degrees
+can move the embedded primary curve and the residual together
+at shared singularities. We can already [move the positions](../../results/moving_prescribed_singularities.md)
+in high degree. Use the [two attachment lengths](../../results/canonical_degree_and_attachment.md)
+to see what changes intrinsically and [subtract the fixed trace](../../results/trace_and_residual_motion.md)
+to follow a smooth residual. When both equations are singular
+along the curve, [first-order variations](../../results/normal_order_and_first_trace.md)
+can lower their order. The [first rescaling](../../results/rescaling_and_descent_of_normal_forms.md)
+forces several lower degrees to work together for general leading
+forms of equal order. Ask first which choices descend to the
+function field of the quartic and then which lift simultaneously
+in actual homogeneous equations. The
+[change in the last quotient](../../results/moving_predecessor_and_attachment.md)
+gives a target for a one-unit transition. Existence of such
+incoming families is open.
+
+In parallel, compare changes of carrier at [new contacts](../../results/special_multipliers_and_residual_contact.md)
+and [old singularities](../../arguments/carriers/changes_at_old_fibers.md).
+This direction covers unrestricted existence even if a defining
+pair has no deformation of the proposed kind. Use the
+[optimum on a fixed surface](../../results/optimizing_the_socle.md)
+and the [product test on the full attachment](../../results/factoring_on_the_full_attachment.md)
+to distinguish gain from changing the description of the residual.
+See the [evidence and gaps](unrestricted-review.md). This is a
+recommendation for the single quartic. The broader inquiry into
+realized arrangements below retains its own objectives.
+
+**Translated cycles.**
 **UM1 is false in characteristic zero.** [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
 gives a proper quartic–quintic complete intersection with entire cycle
 \(3[C_{1,1}]+2[C_{1,-1}]\) and \(M_1=1\). The proof uses both actual
@@ -27,8 +56,10 @@ the identical first normal equation and quadric restriction can have a
 strictly smaller contact bound. [Carrier pencil and five singularities](../../results/quartic_pencil_contact_slopes.md).
 For the singleton question, one smooth surface model along the whole
 curve is excluded, including a smooth formal surface in the given ambient
-completion. Locally primitive and singular surface neighborhoods remain
-relevant to the actual source question. [Smooth surface obstruction](../../results/smooth_surface_model_obstruction.md).
+completion. The [full polar argument](../../results/shared_singularity.md)
+now rules out an everywhere primitive intersection, even allowing the
+local surface to vary. The [smooth surface obstruction](../../results/smooth_surface_model_obstruction.md)
+retains its separate abstract and formal mechanisms.
 
 The [December 21 preprint comparison](../../literature/quintic_preprint_comparison.md)
 reports the claimed all-quintic exclusion and compares its section and
@@ -54,9 +85,9 @@ In the first open degree type \((6,6)\), the equations already force a
 cycle over a single spectral mark to have just one supporting quartic.
 The proof uses ramification on its quadric and a local norm. A formal
 three-mark divisor can have the same cusp class as \(9[1]\).
-Whether two sextics realize such cancellation is open. Give priority
-to how the equations restrict a fiber of the spectral projection;
-use the marked sum to test which such restrictions survive cusp addition.
+Whether two sextics realize such cancellation is open. Within the
+translated-cycle question compare restrictions on a spectral fiber
+with those surviving cusp addition.
 [Feasibility and an explicit residual control](../../arguments/torus/marked_first_moment_feasibility.md) · [Sextic one-mark theorem](../../results/sextic_single_spectral_quadric.md)
 
 For a sextic singleton the [exceptional support must have vertical fibers](../../results/integral_exceptional_cut.md#proof) alongside its section. Their total cycle multiplicity is constrained, but their attachment and compatibility with one pencil remain open.
@@ -102,7 +133,7 @@ seven, so the [moving-symbol bound](../../arguments/carriers/sextic_pencil_ramif
 rules out a sole-support lift of that pencil. The example remains a
 control for the local tests.
 
-**Current inquiry.** Which weighted arrangements occur as the entire
+**Arrangement inquiry.** Which weighted arrangements occur as the entire
 intersection of two surfaces, and how much of one can we recover from
 its spectral divisor? Start with a carrier that actually contains the
 curves. Its mate cuts a divisor of the prescribed degree. The geometry
@@ -172,8 +203,8 @@ recovers every realizing ideal up to the torus action. Its all-degree
 mate systems now follow for every choice of either generator. Other
 special mixed quintics could still have a first mate in degree at
 least eight, but endpoint contact already excludes a singleton on
-these carriers. To test singleton realization, the \((6,6)\) one-mark
-locus gives a more direct question. There the equations force one
+these carriers. As a bounded comparison, the \((6,6)\) one-mark
+locus relates spectrum to actual realization. There the equations force one
 support, and the residual gcd must have degree at least ten. It remains
 to realize an admissible profile with the same two global sextics.
 [One-mark theorem](../../results/sextic_single_spectral_quadric.md) · [Gcd bound](../../results/singleton_sextic_residual_gcd_ten.md)
@@ -280,6 +311,26 @@ cases. This reduction depends on a symmetry of the carrier absent
 from the quartic–quintic example. [Symmetric carrier and endpoint frontier](../../arguments/torus/fixed_surface_restriction_lifts.md#the-sextic-symmetric-arrangement-must-escape-ade-at-an-endpoint)
 
 ### KG03. Globalizing a marked absorption step
+
+The [first project](unrestricted-roadmap.md#first-project--moving-the-shared-singularities)
+starts on actual pairs with a smooth residual. Compare
+[infinitesimal changes](../../arguments/residuals/moving_quartic_tangent.md)
+of the full primary part and its residual with the
+[limiting attachment and multiplication](../../results/limiting_attachment_and_top_multiplication.md)
+if a last collision is possible. In the generically curvilinear
+case [canonical degree](../../results/canonical_degree_and_attachment.md)
+separates inherited shared singularities from new contributions
+at the limit.
+
+The [lower bound on marked attachment](../../results/residual_attachment_and_socle.md)
+offers a second goal for an actual family on integral surfaces.
+Equality lets us factor off the residual on the carrier. For the
+last step with prescribed degrees, compare the
+[product of relative ideals](../../results/carrier_predecessor.md)
+and the [least-degree tests](../../arguments/equations/predecessor_residue_comparison.md#the-two-degree-tests)
+as the predecessor changes. The first needs a specified integral
+carrier and the second an embedded quotient with the indicated
+generic socle.
 
 A flat fixed-quartic partial collision absorbs a translated component
 and reduces the residual degree from twelve to eight, the sharp floor

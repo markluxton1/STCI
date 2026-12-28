@@ -685,6 +685,11 @@ does not give those singularity hypotheses or transfer the
 polarization. Exclusion of the unrestricted Chow diagonal \(m[C_0]\)
 remains open. Carrier/APic, inverse-root support, arithmetic and
 ancestor questions remain governed by their own hypotheses.
+The [unrestricted roadmap](../../investigations/proof-audit/unrestricted-roadmap.md)
+uses the [residual attachment on an integral carrier](../../results/residual_attachment_and_socle.md)
+and the [least equation through an embedded curve](../../results/least_surface_socle_bound.md).
+They test the part of an actual intersection supported on the quartic.
+Neither requires moment balance on an arrangement with several supports.
 [Sole-support framing](problem_framing_and_proof_routes.md)
 · [Moving-root limit of the ruling comparison](../carriers/quadric_rulings_and_nodal_carriers.md#where-the-gradient-estimate-loses-its-force)
 · [Current research questions](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)

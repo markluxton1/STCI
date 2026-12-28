@@ -16,6 +16,22 @@ A proper degree-\((a,b)\) pair through \(C_0\) gives the cycle
 exceptional contact, and the residual projective cycle play different
 roles. Sole support is the case \(R=0\).
 
+For the unrestricted question start with the
+[roadmap](investigations/proof-audit/unrestricted-roadmap.md).
+On an integral carrier the [residual attachment](results/residual_attachment_and_socle.md)
+detects when the part along \(C_0\) is itself a complete intersection.
+On carriers normal off the curve, [auxiliary pencils](results/optimizing_the_socle.md)
+bound the same discrepancy from below. The
+[least-surface criterion](results/least_surface_socle_bound.md)
+starts with the embedded thickening instead. At a shared singularity,
+compare [the two attachment lengths](results/canonical_degree_and_attachment.md),
+[actual motions of the points](results/moving_prescribed_singularities.md)
+and [trace subtraction](results/trace_and_residual_motion.md).
+To change both normal orders, start with the [infinitesimal
+directions](results/normal_order_and_first_trace.md) and
+[descent along the curve](results/rescaling_and_descent_of_normal_forms.md).
+For a possible last step see [the change in the equation module](results/moving_predecessor_and_attachment.md).
+
 The selected universal first-moment question has a negative answer. An actual quartic–quintic CI has cycle \(3[C_+]+2[C_-]\) at marks \(1,-1\), so \(M_1=1\). The same integral equations specialize to \(5[C_0]\) in characteristic two. On the fixed quartic every entire translated mate is a power of the same quintic up to scalar and a multiple of the carrier equation. [Statement and proof](results/quartic_quintic_nonzero_first_moment.md)
 In characteristic different from two, the entire translated mates of every quintic generator \(G+LF\) are powers of \(F\) up to scalar and a carrier multiple. [Endpoint contact proof](arguments/torus/quintic_endpoint_contact.md)
 In characteristic zero every proper \((4,5)\) ideal over the fixed full \((3,2)\) cycle lies on one smooth \(\mathbf G_m\), with both equations recovered by residual linkage. [Ideal fiber and forgetful maps](results/quartic_quintic_ideal_fiber.md)
@@ -25,7 +41,9 @@ embedding from its dualizing bundle. It cannot be enlarged by one in
 generic length within another locally Gorenstein curve supported on the
 quartic in the given \(\mathbf P^3\). Its abstract scheme cannot lie in a
 smooth projective surface, and its given embedding admits no single smooth
-formal surface along the whole curve. The [surface obstruction](results/smooth_surface_model_obstruction.md)
+formal surface along the whole curve. In fact [both surfaces must be
+singular at a common point](results/shared_singularity.md) even when
+smooth local charts may vary. The [surface obstruction](results/smooth_surface_model_obstruction.md)
 and [diagonal and ambient section calculations](arguments/normal-geometry/diagonal_and_transverse_contact.md)
 relate these conclusions to the actual equations. On a quartic pencil
 with fixed first normal equation, the [maximum contact](results/quartic_pencil_contact_slopes.md)
@@ -52,8 +70,8 @@ two moment-minima comparisons. These are provisional source accounts,
 not newly accepted Results.
 
 The [two independent December 24 branch dispositions](investigations/proof-audit/dec24-independent-branches.md)
-preserve the full source histories and identify the one-rank, marked-plane,
-jet and shared-contact arguments for comparison before further casework.
+preserve the source histories. The [scope of the review](investigations/proof-audit/unrestricted-review.md)
+separates the deductions now in use from provisional material.
 The [source coverage and content recovery](investigations/proof-audit/source-recovery/README.md)
 locates previously unintegrated mathematical sources and the consolidated
 proof owners; the latter remain authoritative.

@@ -6,6 +6,23 @@ For the fixed rational quartic \(C_0\subset\mathbf P^3\) in characteristic zero,
 
 The [quartic–quintic counterexample](results/quartic_quintic_nonzero_first_moment.md) resolves the universal first-moment question. Its two opposite marks carry unequal multiplicities, giving \(M_1=1\). The [Chow realization framework](frameworks/chow-realization/index.md#current-research-direction) compares the embedded source with the cycle and its projection. The [geometric synthesis](arguments/torus/geometry_of_translated_intersections.md) records which restrictions on an actual mate still force balance.
 
+For the unrestricted problem the [roadmap](investigations/proof-audit/unrestricted-roadmap.md)
+connects three descriptions of the same intersection. The last
+nilpotents of its primary component measure [residual attachment](results/residual_attachment_and_socle.md).
+[Varying auxiliary equations](results/optimizing_the_socle.md)
+measures the optimum over allowed branch orders on a fixed carrier.
+Starting with the embedded curve, [least equations and the socle](results/least_surface_socle_bound.md)
+can instead recover the pair. The [product of the two ideals](results/factoring_on_the_full_attachment.md)
+tests division on a surface. For a smooth residual the same quotient
+[detects regular motion](arguments/residuals/moving_quartic_tangent.md).
+The [canonical degree](results/canonical_degree_and_attachment.md)
+and [multiplication traces](results/trace_and_residual_motion.md)
+connect these motions to the [last quotient](results/moving_predecessor_and_attachment.md)
+and [limiting full attachment](results/limiting_attachment_and_top_multiplication.md).
+[Changing normal order](results/normal_order_and_first_trace.md)
+gives a separate starting family, with a [descent question for
+the normal directions](results/rescaling_and_descent_of_normal_forms.md).
+
 Use the [research index](INDEX.md) for exact proof routes and the
 [active front door](investigations/proof-audit/open-items.md) for current work.
 The map routes to mathematical owners; the strategic queue alone ranks tasks.

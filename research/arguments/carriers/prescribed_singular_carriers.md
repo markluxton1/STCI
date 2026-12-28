@@ -197,6 +197,11 @@ equation y already exists, and a general section of J_r(b) can have
 residual avoiding P. Thus the change in attachment has a precise local
 class-group meaning.
 
+For arbitrary thickness, including multiples beyond the local
+index, [the two attachment lengths](../../results/moving_prescribed_singularities.md)
+extend this construction to independently moving points and
+identify where both surfaces must be singular for smooth residuals.
+
 ### 4.1. Integration control on the blowup graph
 
 This is an exact local test of the actual-cycle dictionary in the

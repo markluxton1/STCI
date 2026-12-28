@@ -10,7 +10,12 @@ with \(m=ab/4\) integral. Put \(e=a+b-4\) and
 The determinant identity follows by adjunction for the regular embedding
 of \(C\). The arguments apply in arbitrary characteristic.
 
-The [December 24–28 predecessor and equation notes](../../investigations/proof-audit/dec28-source-reconciliation/equations/README.md) compare the adjunction quotient, extension conics, multiplication divisors, partition constraints and actual homogeneous sources. The [moment-minima note](../../investigations/proof-audit/dec28-source-reconciliation/moments/STCI-moment-splitting-minima.md) proposes an arbitrary-rank recovery of the two lowest torsion-free predecessor-generator degrees. Those new claims await independent verification.
+The [December 24–28 predecessor and equation notes](../../investigations/proof-audit/dec28-source-reconciliation/equations/README.md) compare the adjunction quotient, extension conics, multiplication divisors, partition constraints and actual homogeneous sources. The [moment-minima note](../../investigations/proof-audit/dec28-source-reconciliation/moments/STCI-moment-splitting-minima.md) proposes an arbitrary-rank recovery of the two lowest torsion-free predecessor-generator degrees. The [predecessor comparison](../equations/predecessor_residue_comparison.md)
+verifies recovery from the full algebra and the two regular lattices,
+and separates that test from rank with a global residue. The
+[relative module](../../results/moving_predecessor_and_attachment.md)
+tracks the last quotient in an incoming family. The remaining
+proposals retain their individual review scope.
 
 ## Detecting the last step on a fixed embedded curve
 
@@ -197,3 +202,11 @@ Then the lifts generate \(J'\) along \(C\) by Nakayama. Any common
 surface factor would meet \(C\), contradicting local height two.
 Bézout exhausts the degree, and purity gives equality of ideals.
 Thus a local determinant alone cannot certify homogeneous generation.
+
+In this split bundle situation, once the local determinant is nonzero,
+[one nonzero degree-\(a\) generator class](../../results/one_equation_realization.md)
+forces a mate by equality of the Cartier intersections on all components.
+The [moving moment pairs](../equations/predecessor_residue_comparison.md#what-an-existing-moving-moment-space-supplies)
+recover the minimum from the actual algebra and test generic cyclicity.
+With a quotient and generically Gorenstein kernel one can also use the
+two least-degree tests there, even outside the split bundle situation.

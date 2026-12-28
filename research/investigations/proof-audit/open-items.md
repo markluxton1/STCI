@@ -5,7 +5,8 @@ explanations for the fixed quartic \(C_0=[s^4:s^3t:st^3:t^4]\). Its unrestricted
 characteristic-zero STCI status remains open. [R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
 settles the universal translated-cycle first-moment question negatively.
 
-- [KG02 and the strategic reassessment](knowledge-gain-priorities.md#current-choice-and-reassessment) give the current inquiry into which arrangements two equations realize, what their spectral marks recover, and how a carrier constrains the weights.
+- For unrestricted STCI, start with the [general roadmap](unrestricted-roadmap.md) and [review scope](unrestricted-review.md). Study which [changes at shared singularities](../../results/canonical_degree_and_attachment.md) lift to the same two equations at fixed degrees. Compare [how changing a surface alters its branches](../../results/high_order_surface_intersections.md).
+- For the wider translated-cycle question, [KG02 and the strategic reassessment](knowledge-gain-priorities.md#current-choice-and-reassessment) give the current inquiry into which arrangements two equations realize, what their spectral marks recover, and how a carrier constrains the weights.
 - **Compare mechanisms:** the [source-to-cycle synthesis](../../arguments/torus/actual_pair_to_chow_transfers.md) follows a pair through carrier restrictions, limits, liaison and Chow projection. The [fixed-carrier audit](cross-repo-audit.md) retains the precise quartic/quintic boundary.
 - **Read or change mathematics:** the [framework map](../../MAP.md), [proof routes](../../INDEX.md#find-a-statement-proof-or-open-question) and canonical Argument/Result/Framework owners control all claims.
 - **Improve a proof explanation:** use the [proof-dependency workbench](README.md) only for a current owner and a specific explanatory payoff, not as 44 outstanding tasks.
@@ -21,21 +22,37 @@ strategic ordering or accepted proof scope.
 
 ## Strategic decisions
 
+For the single quartic, [actual families](../../results/moving_prescribed_singularities.md)
+show that the positions of shared singularities can move. Use
+[trace subtraction](../../results/trace_and_residual_motion.md)
+to ask which changes to the thickening persist with little
+residual degree. For the [first-order motions](../../results/normal_order_and_first_trace.md),
+start with [the question over the function field](../../results/rescaling_and_descent_of_normal_forms.md#the-question-with-several-lower-degrees).
+The [full attachment](../../results/factoring_on_the_full_attachment.md)
+also tests when that residual can be divided out. The companion
+question concerns simultaneous changes at old and new singularities
+under [variation of the carrier](../../frameworks/carrier-normalization/index.md#varying-the-carrier-and-the-cut).
+
 For any sole-support pair, its abstract scheme cannot embed into a smooth
 projective surface, and there is no single smooth formal surface through
-it in the given ambient completion. The surviving local primitive degree
-types and singular surface cases still require actual equations. A hypothetical
+it in the given ambient completion. The [polar proof](../../results/shared_singularity.md)
+requires a point where both equations are singular, closing the
+everywhere primitive possibility. A hypothetical
 intersection cannot be recovered as a truncation inside a locally Gorenstein
 curve in the given \(\mathbf P^3\) supported on \(C\) with one more unit of generic length.
 [R-0148](../../results/smooth_surface_model_obstruction.md).
 
 In the step into a sole-support pair, all four coordinate sections
-survive. For a fixed penultimate curve the open existence question is
-whether its two homogeneous source spaces admit a coprime pair and
-its full higher-degree source fails to span the generic minimal generators.
+survive. For a fixed penultimate curve one can test the two
+homogeneous spaces and generic rank. With a proposed last quotient
+and generic cyclicity, [two degree tests](../../arguments/equations/predecessor_residue_comparison.md#the-two-degree-tests)
+suffice. The open construction question is how to realize those
+conditions on the same embedded curve.
 A one-unit jump in a family must move the primary component and
 specialize a smooth geometrically rational residual quartic to \(C\).
-[R-0151](../../results/penultimate_coordinate_sections.md).
+[R-0151](../../results/penultimate_coordinate_sections.md) ·
+[The change required in the predecessor](../../results/moving_predecessor_and_attachment.md) ·
+[Limiting contact](../../results/limiting_attachment_and_top_multiplication.md).
 
 Every quintic generator \(G+LF\) of the known pair has only the
 \((3,2)\) weight ray in characteristic different from two.

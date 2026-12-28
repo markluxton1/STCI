@@ -7,6 +7,10 @@ scope: "#scope"
 bridges: "#bridges"
 relations:
   - kind: uses
+    from: [STCI-R-0211, STCI-R-0212, STCI-R-0213, STCI-R-0214, STCI-R-0215, STCI-R-0216, STCI-R-0217, STCI-R-0218, STCI-R-0219, STCI-R-0220, STCI-R-0221, STCI-R-0222, STCI-R-0223, STCI-R-0224, STCI-R-0225, STCI-R-0226]
+    to: [STCI-F-0007]
+    at: "#scope"
+  - kind: uses
     from: [STCI-R-0075, STCI-R-0076, STCI-R-0077]
     to: [STCI-F-0007]
     at: "#interfaces"
@@ -20,6 +24,35 @@ Start with a proper pair through the fixed quartic, with cycle
 comes from the actual generic transverse algebra. Degree exhaustion then
 tests sole support. A curve on the exceptional divisor may instead account
 for contact at a single point of \(C_0\); a separate comparison is needed to infer residual support in projective space.
+
+If the first surface is integral, in characteristic zero the marked
+attachment \(A\) satisfies [\(A\ge4\deg R/a\)](../../results/residual_attachment_and_socle.md).
+Equality lets us divide out the residual on that surface. Here \(A\)
+uses the linked residual intersected with **reduced** \(C_0\).
+The [upper bound from cubic generation](../../arguments/residuals/residual_capacity_and_constructions.md#marked-attachment-controls-genuine-residual-degree)
+goes the other way. On a carrier normal off the curve, one can
+[minimize the difference](../../results/optimizing_the_socle.md)
+and bound it using auxiliary equations. A [fixed pair with positive
+residual](../../results/contact_under_surface_replacement.md)
+retains a positive difference at fixed total weight through large
+power replacements.
+
+At a smooth residual the [full attachment module](../../arguments/residuals/moving_quartic_tangent.md)
+tests [division](../../results/factoring_on_the_full_attachment.md)
+and motion. Compare the [canonical degree](../../results/canonical_degree_and_attachment.md)
+with [moving marked singularities](../../results/moving_prescribed_singularities.md).
+[Trace subtraction](../../results/trace_and_residual_motion.md)
+recovers the moving curve. A last collision changes the
+[equations along the quartic](../../results/moving_predecessor_and_attachment.md)
+and constrains [top multiplication](../../results/limiting_attachment_and_top_multiplication.md).
+Before it compare [first traces for two high normal orders](../../results/normal_order_and_first_trace.md)
+with [the first scale of a family](../../results/rescaling_and_descent_of_normal_forms.md).
+
+For [high-order variation](../../results/high_order_surface_intersections.md)
+compare [simple zeros](../../results/special_multipliers_and_residual_contact.md),
+[repeated components](../../results/repeated_residual_and_normal_derivative.md),
+[the first neighborhood](../../results/contact_and_the_first_neighborhood.md)
+and [the curve paying for higher contact](../../results/two_successive_surface_replacements.md).
 
 The [geometry of two surfaces](two_surfaces.md) relates generic normal
 length to the common graph and the two contraction maps. The

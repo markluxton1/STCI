@@ -7,7 +7,7 @@ scope: "#scope"
 bridges: "#bridges"
 relations:
   - kind: uses
-    from: [STCI-R-0151]
+    from: [STCI-R-0151, STCI-R-0205, STCI-R-0208, STCI-R-0209, STCI-R-0217, STCI-R-0218, STCI-R-0222]
     to: [STCI-F-0006]
     at: "#scope"
   - kind: uses
@@ -22,6 +22,17 @@ relations:
 For the fixed embedded quartic \(C_0=[s^4:s^3t:st^3:t^4]\subset\mathbf P^3\), organize what it takes for two *actual homogeneous forms* to have a prescribed supported intersection. The characteristic-zero STCI question remains open in unrestricted degree. A local multiple structure, normal symbol, cycle, Chow equation, complement pencil, or abstract bundle section retains only part of a global pair. The [global equations account](../../arguments/equations/global_equations_and_constructions.md) gives the geometric mechanisms; the [actual equation-jet filtration](../../arguments/equations/global_equation_jets.md) tracks their source maps.
 
 For a proper pair of degrees \((a,b)\), the cycle identity \(ab=4m_{C_0}+\deg R\) makes \(m_{C_0}=ab/4\) equivalent to sole support. This is an exact existence reformulation, not an independent multiplicity bound. A viable obstruction must supply a structural restriction on **arbitrary actual pairs**, beyond the classical intersection formula or a change of parameter space.
+
+For a pure thickening the [socle and the least degree](../../results/least_surface_socle_bound.md)
+together recognize a complete intersection. With the expected split
+equation bundle, [one generator class](../../results/one_equation_realization.md)
+of the smaller degree suffices. With an embedded predecessor one can
+start instead from a [specified integral carrier](../../results/carrier_predecessor.md)
+or a [quotient to the last line](../../arguments/equations/predecessor_residue_comparison.md).
+The latter account separates the degree tests, general-line rank and
+simultaneous lift on all planes. Compare the [marked-plane and
+compatible-jet descriptions](../../arguments/equations/branch_jet_comparison.md)
+of the same ambient equations. For a moving cut use [the product test](../../results/factoring_on_the_full_attachment.md), [trace subtraction](../../results/trace_and_residual_motion.md) and [the last quotient in families](../../results/moving_predecessor_and_attachment.md).
 
 On a carrier smooth along all of the curve, the restriction of actual
 ambient ideal powers computes the mate sections whenever the mate degree

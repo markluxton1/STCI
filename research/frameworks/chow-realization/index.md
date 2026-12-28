@@ -24,9 +24,12 @@ relations:
 The current inquiry asks which weighted arrangements two homogeneous
 equations realize. The [post-UM1 reassessment](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
 compares recovery of a cycle with restrictions on its realization.
+The [unrestricted roadmap](../../investigations/proof-audit/unrestricted-roadmap.md)
+asks how the linked residual meets the quartic, which depends on
+the embedded scheme.
 Start with the [opposite marks of a quartic–quintic pair](../../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum),
 the [inverse spectral theorem on quartic carriers](../../results/quartic_spectral_inverse.md),
-and the [endpoint contact that forces the mate weights on every quintic generator of the explicit ideal](../../arguments/torus/quintic_endpoint_contact.md).
+and [endpoint contact for the quintic generators](../../arguments/torus/quintic_endpoint_contact.md).
 The [transverse Chow coefficient bound](../../arguments/torus/residue_moments_and_joint_spectrum.md#a-degree-bound-for-recovering-paired-marks-from-chow-polars)
 also applies to repeated marks in higher degrees. For two sextics
 whose entire translated cycle has one spectral mark, the
@@ -39,13 +42,18 @@ as an actual subcycle. The [homogeneous constraints](../../arguments/torus/orbit
 can force support outside a proposed list. Whether every entire translated
 CI with nonzero moment admits some nonempty balanced subcycle remains open.
 
-Use the homogeneous Chow polynomial as the primary coordinate object:
+Take the homogeneous Chow polynomial as the primary coordinate
 \[
  [R_Z]=[\prod_i R_{C_i}^{n_i}]\in\mathbf P H^0(\operatorname{Gr}(2,4),\mathcal O(4m)).
 \]
-The full paired Chow coefficient polynomial is a convenient presentation of the cycle coordinates; the binary spectral polynomial is a projection, not a substitute for the full paired data. The torus action remains relevant through its induced action on Chow forms, including weights and equivariant degenerations. Do not use transverse torus coordinates as a parallel coordinate model; the existing parametrization below identifies the family and the historical formulas.
+The paired polynomial presents the cycle. Its binary spectral projection
+can lose the pairing. Use the torus action on Chow forms for weights
+and equivariant limits. The transverse parameters below identify the
+family and translate the earlier formulas.
 
-This framework studies the birational geometry of the moduli of these Chow configurations, the forgetful maps on marked configurations (subcycle correspondences after forgetting labels), their images, fibers, and compatibility on collisions, and their relationship to the actual CI realization locus. Begin with the [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md), [marked boundary](../../arguments/torus/marked_chow_configuration_boundary.md), [relative projectivities](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces) and [proof boundary](../../arguments/torus/universal_first_moment_proof_boundary.md).
+Compare the images and fibers of the marked forgetful maps with
+actual CI realization, especially at collisions. Forgetting labels
+gives subcycle correspondences. Begin with the [marked forgetful geometry](../../arguments/torus/marked_arrangement_forgetful_geometry.md), [marked boundary](../../arguments/torus/marked_chow_configuration_boundary.md), [relative projectivities](../../arguments/torus/transverse_chow_product_models.md#relative-projectivities-and-moving-joining-line-surfaces) and [proof boundary](../../arguments/torus/universal_first_moment_proof_boundary.md).
 
 The homogeneous spectral coefficient \(h_1=[A^{m-1}B]\mathcal H_\sigma\)
 defines the balanced locus, with \(M_1=-h_1/h_0\) on the translated

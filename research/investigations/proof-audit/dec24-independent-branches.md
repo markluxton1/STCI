@@ -13,8 +13,10 @@ complete investigations in the working tree as provisional investigations,
 with the following selective reading and integration guide.** Neither branch establishes unrestricted STCI. The following
 is a source comparison and prioritization, not an independent reconstruction
 of every proof. Branch-local verification records are valuable but do not
-constitute an acceptance review on main. No Result, theorem status, or
-existing strategic decision changes.
+constitute an acceptance review on main. The recovery itself changed no theorem status. For what was
+subsequently reconstructed, use the [roadmap review](unrestricted-review.md)
+and the linked proof owners. The comparison below records the initial
+disposition of the source material.
 
 ## Complete sources
 
@@ -115,17 +117,15 @@ the separate verification programs have not been replayed here.
 
 ## Recommended handoff
 
-When returning to the current uniform realization problem, first reconcile
-the one-rank theorem with the existing apolar theorem and marked-plane
-potential. Check precisely the global multiplication information retained
-by each, especially through the common-equation boundary and on the same
-embedded predecessor at both endpoints. In parallel with that reading
-(not a new degree-by-degree search), compare the claimed sharp jet cutoff
-with the known filtered-source bounds. The generic marked pencil and
-shared-polar correction are secondary geometric tools if they make this
-comparison simpler. Pursue a new result only after the existing theory
-and the independent arguments have been checked. Use the sextic
-calculations as test examples, not as the organizing principle.
+The [equation and jet comparison](../../arguments/equations/branch_jet_comparison.md)
+now relates the homogeneous rank, binary pairing and marked potential.
+The [predecessor comparison](../../arguments/equations/predecessor_residue_comparison.md)
+adds the role of the global residue. The [shared singularity proof](../../results/shared_singularity.md)
+includes the finite polar contribution. The [general roadmap](unrestricted-roadmap.md)
+uses these together with [surface replacement](../../arguments/carriers/general_surfaces_and_deep_jets.md)
+and [the marked generic pencil](../../arguments/carriers/branch_conductor_and_pencil.md).
+The review does not extend to every later correction or local index
+estimate in either investigation.
 
 ## Recovery
 

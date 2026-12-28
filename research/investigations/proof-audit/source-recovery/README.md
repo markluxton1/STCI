@@ -51,6 +51,9 @@ is a new acceptance review.
   In particular distinguish a minimum compatible pair at one end, the joint
   family of image filtrations, and a common global homogeneous lift. The
   [exact moment-pair program](dec28-new/checks/stci_moment_pairs.py) is included.
+  For the subsequent mathematical comparison, see
+  [predecessors, least equations and a common lift](../../../arguments/equations/predecessor_residue_comparison.md)
+  and the [review of the unrestricted roadmap](../unrestricted-review.md).
 - **Earlier standalone sources**: [toric handoff](pre-december/notes/STCI_toric_handoff.md)
   and [three standalone computation files](pre-december/checks) preserve
   the selected pre-December mathematical work; the later exact Smith-rank

@@ -69,6 +69,12 @@ are both singular on \(C\). The common zero scheme, including its
 multiplicities, is \(\operatorname{Fitt}_1(\omega_Y)\).
 [Equation bundle and simultaneous singularities](../arguments/normal-geometry/penultimate_equation_bundle.md).
 
+The [polar argument](shared_singularity.md) guarantees at least one
+such point. Two complementary tests now apply. Given an integral
+surface through \(Y\), use the [product of the relative ideals](carrier_predecessor.md).
+Given the quotient with generically Gorenstein enlargement, use the
+[two equation degrees](../arguments/equations/predecessor_residue_comparison.md#the-two-degree-tests).
+
 The full \(C\)-primary component of an actual pair with just four degrees
 of residual cycle can never be the predecessor of a sole-support pair
 of any bidegree. When the generic endpoint is curvilinear, the exact
@@ -228,3 +234,7 @@ a discrete valuation ring making the last multiplicity jump, the genuine
 generic residual must be a smooth geometrically rational quartic
 specializing to \(C\).
 [Specialization of the residual and predecessor](../arguments/residuals/residual_liaison.md#specializing-the-last-residual-quartic).
+
+For a family of such primary parts, [the change in the minimum](moving_predecessor_and_attachment.md#starting-with-a-family-of-primary-parts)
+together with the factor condition detects exactly when the
+generic ideal extends to a defining pair.
