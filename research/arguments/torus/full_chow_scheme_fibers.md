@@ -102,6 +102,8 @@ Indeed the maximal ideal of any local Artin ring of length \(n_i\) has
 normal order, not the Hilbert polynomial or the degrees of the rational
 coefficients specifying the \(J_i\).
 
+The [December 28 pure-structure and moment source comparisons](../../investigations/proof-audit/dec28-source-reconciliation/moments/README.md) retain the proposed classifications in multiplicities two through five, the centered inverse-system span, and finite executable checks. Pure translates and arbitrary pure thickenings have different restrictions; these source proposals do not change the established fiber statements below.
+
 ## Hilbert fibers and the reduced-cycle case
 
 For fixed \(Y\) and \(e=\operatorname{length}Q\), step 2 is the Quot

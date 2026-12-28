@@ -63,6 +63,16 @@ proof route, and the subsequent pole and normalization arguments retain their
 own scope.
 No determinant rank computes the decomposable higher-contact incidence.
 
+## December 24–28 source import
+
+The [new source reconciliation](dec28-source-reconciliation/README.md)
+preserves 44 new saved artifacts by mechanism, records 20 exact repeats,
+and links to the existing mathematical owners. The new source claims
+remain provisional; all three standalone programs and the ten paper
+checks were replayed. The later counterexamples, shifted moment spaces
+and normal-partition proposals are available without promoting new
+unreviewed Results.
+
 ## December 18–23 pilot: remaining source-proof comparisons
 
 The reconciliation against main `5f38f0627842a309cac0259e8ee0d90f1c1aae9f`

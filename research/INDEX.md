@@ -45,6 +45,12 @@ and [special plane and line sections](arguments/curve/special_plane_and_line_sec
 Find exact claims in the [catalog](CATALOG.md) and external sources in the
 [shared literature](literature/README.md).
 
+The [December 24–28 imported research](investigations/proof-audit/dec28-source-reconciliation/README.md)
+contains the working agreement, moduli and flatness constructions,
+predecessor and partial-partition tests, pure structure computations and
+two moment-minima comparisons. These are provisional source accounts,
+not newly accepted Results.
+
 ## Find a statement, proof, or open question
 
 Use `python3 scripts/research.py show ID` for a known claim, its proof routes
