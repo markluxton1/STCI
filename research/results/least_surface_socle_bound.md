@@ -347,6 +347,19 @@ for any such \(j\), to prove that the actual multiplication forces
 \(l_j>-16(d_{j+1}-1)/a\), or to violate the more general inequality
 using the actual \(c_j\).
 
+There is strictness on the **complementary** curves before the
+first coordinate loss: whenever \(s^2t^2\) lifts to \(D_j\), it is
+not ambient, so \(H^1(\mathcal I_{D_j}(1))\ne0\).
+CI linkage dualizes the Rao module, whence \(Y_j\) is not ACM
+and in particular cannot be a CI. The unrefined bound on \(Y_j\)
+is therefore strict:
+\[
+ d_j<\frac{(a-c_j)(b-c_j)}4-\frac{c_jl_j}{16}.
+\]
+This gives genuine positive loss for that residual, even if its
+socle rank is one. It does not show positive loss for \(X\) itself:
+the equation degrees and multiplicities in the two bounds differ.
+
 The existing [first-coordinate-loss calculation](../arguments/torus/first_loss_complementary_pairing.md#the-leading-section-and-its-five-quartic-multiples)
 gives a nonzero map from the layer at the jump to
 \(\omega_C(-1)=\mathcal O_{\mathbf P^1}(-6)\). This implies
