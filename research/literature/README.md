@@ -22,6 +22,16 @@ curve uses [Poonen and Slavov, Theorem 1.5](https://arxiv.org/pdf/2001.08672#pag
 illustrate why a totally invariant point alone need not force
 homogeneous affine equations.
 
+**Punctual order-lowering baseline (December 28 comparison).** M. Granger,
+[*Géométrie des schémas de Hilbert ponctuels*](https://doi.org/10.24033/msmf.293),
+Mémoires de la SMF 8 (1983), proves over the complex plane that an ideal
+of finite colength and order at least two can deform, preserving colength
+and punctual support, to order one less. See the [primary source](https://smf.emath.fr/publications/geometrie-des-schemas-de-hilbert-ponctuels).
+This addresses the underlying geometric local question, not descent over
+k(C), prescribed leading homogeneous equations, or simultaneous ambient
+lifting in degrees a,b. Those are the distinct issues in R-0225/R-0226.
+Compare [Granger's examples and strata](https://archive.numdam.org/item/10.24033/msmf.293.pdf).
+
 The November 20, 2026 joint review of PRs #168 and #169 freshly checked
 the primary sources cited below for Jordan type, embedded multiple curves,
 conductor duality, common-factor blowups and actual-pair coregularity.
