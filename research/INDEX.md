@@ -51,6 +51,10 @@ predecessor and partial-partition tests, pure structure computations and
 two moment-minima comparisons. These are provisional source accounts,
 not newly accepted Results.
 
+The [two independent December 24 branch dispositions](investigations/proof-audit/dec24-independent-branches.md)
+preserve the full source histories and identify the one-rank, marked-plane,
+jet and shared-contact arguments for comparison before further casework.
+
 ## Find a statement, proof, or open question
 
 Use `python3 scripts/research.py show ID` for a known claim, its proof routes
