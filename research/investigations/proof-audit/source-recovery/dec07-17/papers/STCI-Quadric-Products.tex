@@ -1,0 +1,280 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,margin=.96in,top=.89in,bottom=.93in,headheight=23pt,headsep=15pt,footskip=32pt]{geometry}
+\usepackage{xcolor,microtype,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{teal}{HTML}{006D6B}
+\definecolor{slate}{HTML}{465B68}
+\definecolor{rust}{HTML}{A84729}
+\definecolor{pale}{HTML}{EAF5F3}
+\definecolor{rulecol}{HTML}{AEC7CA}
+\hypersetup{pdftitle={Products in the quadric pencil},pdfauthor={STCI research notes},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\textcolor{teal}{\textbf{STCI}}\quad\textcolor{slate}{Products in the quadric pencil}}
+\fancyhead[R]{\sffamily\small\textcolor{slate}{14 December 2026}}
+\fancyfoot[L]{\sffamily\small\textcolor{slate}{Research note \quad / \quad Rulings, factorizations and coefficient comparisons}}
+\fancyfoot[R]{\sffamily\small\bfseries\textcolor{teal}{\thepage}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}\linespread{1.04}
+\setlength{\emergencystretch}{1.8em}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{page#1}{\sffamily\bfseries\small\color{teal}#1\enspace / \enspace #2\par}\vspace{2pt}{\sffamily\fontsize{20}{23}\selectfont\bfseries\color{ink}#3\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\sffamily\bfseries\large\color{teal}#1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\foot}[1]{\vfill{\color{rulecol}\hrule height .5pt}\vspace{3pt}{\small\color{slate}#1\par}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1}{#2}}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\A}{\mathbf A}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\diag}{\mathrm{diag}}
+\newcommand{\crat}{\operatorname{cr}}
+\begin{document}
+\color{ink}\raggedbottom
+
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\K}{\mathcal K}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Ch}{\operatorname{Ch}}
+\newcommand{\kk}{\mathbf k}
+\newcommand{\mi}{\mathbin{-}}
+\newcommand{\dref}{\href{https://arxiv.org/abs/math/0503721}{D'Andrea--Jeronimo, \S2.1}}
+
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Fact}{\operatorname{Fact}}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\bbC}{\mathbf C}
+\newcommand{\CR}{\operatorname{cr}}
+\newcommand{\Lamb}{\bigwedge}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Gatto}{\href{https://doi.org/10.4153/CMB-2009-023-x}{Gatto--Santiago, Thm.~3.4 and Rem.~3.6}}
+
+\sect{01}{THE RULINGS}{What the product of the labels measures}
+Work over an algebraically closed field $k$ of characteristic zero. Use $[z:x:y:w]$ and
+\[
+ C_{u,v}=[s^4:s^3t:u st^3:v t^4],\qquad uv\ne0,\qquad C=C_{1,1}.
+\]
+Each translate lies on $Q_\lambda=\{xy=\lambda zw\}$ for $\lambda=u/v$. Write $[p_i:q_i]$ for homogeneous representatives $[v_i:u_i]$, so $\lambda_i=q_i/p_i$. This convention reserves $p_i$ for a homogeneous coordinate. The other affine mark $1/v_i$ will be called $\rho_i$. Repeat each label according to its cycle multiplicity, for $m$ occurrences in all.
+\[
+ P(U,V)=\prod_{i=1}^m(p_iU-q_iV),\quad
+ H=\frac{P}{P(1,0)}=\prod_{i=1}^m(U-\lambda_i V),\quad
+ \Delta=\prod_i\lambda_i=(-1)^m\frac{P(0,1)}{P(1,0)} .
+\]
+
+\sub{Go out along one ruling and return along another}
+Every smooth $Q_\lambda$ contains $L=\{y=w=0\}$ and $L'=\{z=x=0\}$. Its other ruling pairs points on these lines. Indeed the join of $[1:t:0:0]$ and $[0:0:1:h]$ lies on $Q_\lambda$ just when $t=\lambda h$. Start on $L'$, follow the ruling on $Q_\lambda$ to $L$, then return along the ruling on $Q_1$. The resulting map on $L'$ is
+\[
+                    g_\lambda(h)=\lambda h .
+\]
+\fact{For any ordering of the occurrences, $g_{\lambda_m}\circ\cdots\circ g_{\lambda_1}(h)=\Delta h$. The product is $1$ precisely when a point away from $0,\infty$ comes back, in which case every point comes back. The product is $-1$ precisely for the nonidentity involution $h\mapsto-h$ fixing the two ends.}
+
+All maps commute. Thus every subset gives a walk along rulings. The composition for a subset $I$ gives the quadric labelled by $\prod_{i\in I}\lambda_i$. It need not belong to the original arrangement. The reference $Q_1$ supplies the identity. With $Q_c$ in its place, the comparison is $\Delta/c^m$.
+
+\sub{A divisor on the pencil}
+The singular quadrics $Q_0$ and $Q_\infty$ mark the ends. For $D=\sum_i[\lambda_i]$, the rational function $f(T)=H(T,1)/(T-1)^m$ has divisor $D-m[1]$, value $1$ at infinity and value $\Delta$ at zero. Thus $\Delta$ is the class of $D-m[1]$ in $J(\PP^1,0+\infty)\simeq\G$ with this choice of ratio. The condition $\Delta=1$ says $f$ descends as a unit at the node obtained by identifying the two ends.
+
+For comparison the first moment enters at a doubled point. With $s=1/T$,
+\[
+ f(1/s)=1+\Big(m-\sum_i\lambda_i\Big)s+O(s^2).
+\]
+Thus the constant and first coefficient tests compare the same function on two length-two subschemes of the pencil, $0+\infty$ and $2\infty$.
+
+\foot{See the project's \repo{arguments/torus/transverse_chow_product_models.md}{relative projectivities} and \repo{arguments/torus/spectral_cusp_pole_and_addition.md}{boundary comparisons}. For the generalized Jacobian with two distinct points see \href{https://static1.squarespace.com/static/5aff705c5ffd207cc87a512d/t/5b037363aa4a99b7ce1ae0a3/1526952805840/Generalized\%2BJacobians.pdf}{Example 5.5.13}.}
+
+\sect{02}{THE EQUATIONS}{The determinant on the actual intersection}
+Let $Y=V(F_a,G_b)$ be a proper complete intersection with its entire cycle made of translates. Put $4m=ab$. For $t$ transcendental over $k$ cut by the plane $x=tz$ and keep the part in the dense torus. This residual finite scheme has coordinate algebra $A$ of dimension $m$ over $k(t)$. Each translate contributes its generic length, since $x/z$ is a degree-one coordinate there.
+
+\sub{A multiplication operator from the two surfaces}
+Let $M$ be multiplication by $xy/(zw)=ty/w$ on $A$. On each local Artin factor it is the corresponding scalar $\lambda_i$ plus a nilpotent operator. Hence
+\[
+ H(U,V)=\det(UI-VM)=\sum_{j=0}^m c_jU^{m-j}V^j,\qquad
+ c_j=(-1)^j\tr(\bigwedge\nolimits^j M),\qquad \Delta=\det M .
+\]
+The eigenvalues of $\Lamb^j M$ are all $j$-fold products of the labels, counted by occurrences. Triangularization suffices, including for nonreduced intersections.
+
+\sub{The same invariant in the resultant}
+Define the plane resultant
+\[
+ \RR_t(U,V)=\Res_{z,y,w}
+ \big(F_a(z,tz,y,w),G_b(z,tz,y,w),Uw-Vty\big).
+\]
+The endpoint $[0:0:0:1]$ contributes $3m$ copies of $U$. At the remaining points the linear evaluation is $w(U-\lambda_iV)$. The zero-cycle product formula gives
+\[
+ \frac{\RR_t(U,V)}{\RR_t(1,0)}=U^{3m}H(U,V),\qquad
+ \boxed{\Delta=(-1)^m\frac{[U^{3m}]\RR_t(U,1)}{\RR_t(1,0)}} .
+\]
+In particular this compares a leading term at the line through the endpoint with a value on the opposite line. No eigenform hypothesis enters.
+
+\sub{An actual product equal to one}
+Take $F=x^4-z^3w$, $G_h=y^4-hxyw^2+(h-1)zw^3$. On $F$ in the torus write $[1:t:\lambda t^3:t^4]$. Then $G_h=t^{12}(\lambda^4-h\lambda+h-1)$. For $h\ne1$, the four nonzero roots with multiplicity exhaust degree sixteen. Thus
+\[
+ H_h(T,1)=T^4-hT+h-1,\qquad \Delta=h-1 .
+\]
+At $h=2$ the product is $1$ and the four roots are distinct. They do not pair up by inversion, as the polynomial is not reciprocal. At $h=0$ the product is $-1$. The trace is zero throughout this family.
+
+\foot{See \dref\ for the local-length formula, \href{https://www.cambridge.org/core/services/aop-cambridge-core/content/view/26F8B8A6E4C4EBFAE28DB8B0B88F02C3/S0010437X22007254a.pdf/div-class-title-witt-vectors-with-coefficients-and-characteristic-polynomials-over-non-commutative-rings-div.pdf}{Dotto et al., Ex.~2.10} for exterior traces, and the project's \repo{arguments/torus/root_pencil_geometry.md}{quartic pencil} and \repo{arguments/torus/transverse_coefficient_realization_synthesis.md}{two spectral algebras}.}
+\sect{03}{FACTORIZATION}{What a subarrangement parametrizes}
+Set $h(T)=H(T,1)$ and $E=k[T]/(h)$, with $B$ multiplication by $T$. This companion operator is determined by the spectrum. The operator $M$ on the actual section has the same characteristic polynomial, but its Jordan blocks can differ.
+
+\sub{A factor gives an invariant quotient}
+A monic factorization $h=fg$ with $\deg f=j$ gives the exact sequence
+\[
+ 0\longrightarrow k[T]/(g)
+ \xrightarrow{\;\cdot f\;} E
+ \longrightarrow k[T]/(f)\longrightarrow 0 .
+\]
+The map $B$ acts on all three terms. Conversely every $B$-stable subspace of $E$ is an ideal, so every invariant quotient arises this way. The sequence splits as $k[T]$-modules precisely when $(f,g)=1$. The determinant on the quotient is $(-1)^j f(0)$, the product of its labels.
+
+\fact{Let $\Fact_j(h)$ parametrize such monic factorizations. It is finite of length $\binom mj$. The pushforward of its zero-cycle under $f\mapsto(-1)^j f(0)$ is exactly
+\[
+ D_j=\sum_{|I|=j}\left[\prod_{i\in I}\lambda_i\right].
+\]
+Its Chow form is $\det(UI-V\Lamb^j B)$. The sum of its marks is $(-1)^jc_j$.}
+
+Indeed the universal factorization algebra is free of rank $\binom mj$ over the monic coefficient ring. Over the squarefree locus this is the ordinary enumeration of subsets. The norm of $U-V(-1)^jf(0)$ on the universal algebra and the exterior determinant are polynomial in the coefficients of $h$. Agreement on that dense open proves the identity through every collision. For $h=(T-1)^m$ all factorizations coalesce at one geometric point of length $\binom mj$.
+
+\sub{What induction gives}
+Deleting one occurrence $\lambda$ gives $e_j(D)=e_j(D')+\lambda e_{j-1}(D')$ for the elementary symmetric functions. Complementation gives $D_{m-j}$ from $D_j$ by $x\mapsto\Delta/x$. These are universal identities. Over an algebraically closed field every monic polynomial with nonzero constant term occurs as a formal spectrum. Marking $1$ adds the equation $h(1)=0$.
+
+For an actual CI one can choose a split of the curve multiplicities above the chosen labels. Generic ideals and linkage realize complementary pure subcurves. Those subcurves need not themselves be complete intersections, so CI induction requires more input.
+
+For instance, if $D$ contains $[1]$ and $\Delta=1$, deleting that occurrence preserves the determinant and lowers the trace by one. A factorization alone supplies no pair of smaller-degree equations cutting out this deletion.
+
+\foot{For the factorization algebra see \href{https://mathweb.ucsd.edu/~ssam/talks/2021/FOTR.pdf}{Sam, slide 7} and \Gatto. Compare \repo{arguments/torus/spectral_subcycle_linkage.md}{subcycle linkage}. The pushforward identity also applies to the exterior determinant of $M$ after scalar extension.}
+
+\sect{04}{INDEPENDENCE}{Matching coefficients from the two ends}
+Fix the weight at $1$. Write the remaining distinct labels as $\ell_1,\ldots,\ell_r\in\G\setminus\{1\}$ with fixed positive integer weights $n_i$. Put $n=\sum_i n_i$ and assume $r>0$. Vary these $r$ labelled points freely, keeping them distinct. Compare $H$ to $(U-V)^m$ by matching
+\[
+ c_1,\ldots,c_A\quad\text{and}\quad c_{m-B+1},\ldots,c_m
+ \qquad(A,B\ge0,\ A+B\le m).
+\]
+When $B\ge1$ the second group includes $\Delta=1$.
+
+\sub{The Jacobian on this stratum}
+Newton identities identify the first block with the first $A$ power sums. Reversing and dividing by the nonzero constant identifies the second block with $\Delta$ and the first $B-1$ inverse power sums. These changes are invertible and triangular within their respective blocks. Up to nonzero row scalars the differentials are
+\[
+  \left(n_i\ell_i^e\right)_{i=1}^r,\qquad -B\le e\le A-1,
+\]
+where the row $e=-1$ uses $d\Delta/\Delta$. Multiplying the columns by $\ell_i^B/n_i$ gives the usual Vandermonde matrix. Its rank is $\min(r,A+B)$.
+
+\fact{On the free stratum every nonempty match with $A+B\le r$ has codimension $A+B$ and is smooth. On an integral CI realization stratum a single regular coefficient equality cuts in codimension one if the zero set is nonempty and proper. Further equalities can be dependent or inconsistent. On p.~2 the determinant isolates $h=2$, while the target trace $4$ never occurs.}
+
+\sub{Why too many matches force the full target}
+Use the centered form from the earlier calculation,
+\[
+ R(X)=H(1+X,X)=\prod_i(1+(1-\ell_i)X)^{n_i},\qquad
+ R(0)=1,\quad R(-1)=\Delta .
+\]
+The two blocks are equivalent to $X^{A+1}(X+1)^B\mid R-1$. Each factor follows by taking the order at the respective endpoint in the homogeneous expansion of $H-(U-V)^m$.
+
+The $r$ zeros of $R$ consume $n-r$ of the $n-1$ zeros of $R'$, with multiplicity. The two endpoints consume at least $A+\max(B-1,0)$ more. Hence
+\[
+                \boxed{A+\max(B-1,0)\le r-1.}
+\]
+
+\foot{See \href{https://stacks.math.columbia.edu/tag/01WQ}{Stacks Project, effective Cartier divisors}. At the full collision in ordered root coordinates all the differentials of the elementary symmetric functions are proportional to $\sum_i d\lambda_i$. The rank calculation above stays within a fixed multiplicity stratum.}
+\sect{05}{THE LAST POSSIBLE MATCH}{A finite list of formal spectra}
+Suppose $B\ge1$ and $A+B=r>0$. At equality in the derivative bound, $R'$ has no other zeros. Explicitly,
+\[
+ R'(X)=c X^A(X+1)^{B-1}\prod_{i=1}^r(1+(1-\ell_i)X)^{n_i-1},
+ \qquad c\ne0 .
+\]
+Thus $R$ is a Shabat polynomial. It has finite critical values only in $\{0,1\}$. Necessarily $n\ge r+1$, since $R-1$ vanishes to orders $A+1,B$ at two distinct points. All remaining roots of $R-1$ are simple.
+
+\sub{Count by the corresponding plane trees}
+Over $\bbC$ the Shabat correspondence uses the bicolored plane tree $R^{-1}([0,1])$. The black vertices over zero have valencies $n_1,\ldots,n_r$. Mark two white vertices over one, in order, with valencies $A+1$ and $B$. They sit at $X=0,-1$, fixing the affine freedom in the source. The other white vertices are leaves. The coloring fixes the target values, even if one is regular.
+
+These two marked vertices have a unique common black neighbor. A longer path would require an unmarked white vertex of degree at least two. Every other black vertex is attached to one of the marked whites. If black $i$ is the common neighbor, the cyclic order there has $n_i-1$ choices for the second marked edge relative to the first. At the white vertices the remaining labelled black vertices occupy two ordered lists of lengths $A$ and $B-1$. This gives $(r-1)!$ choices. All remaining white leaves are indistinguishable.
+
+\fact{For specified labelled weights the number of solutions is
+\[
+                 \sum_i(n_i-1)(r-1)!=(n-r)(r-1)! .
+\]
+For fixed $n,r$ and all weights the number of unordered spectra is $\binom{n-1}{r}$. Indeed there are $\binom{n-1}{r-1}$ positive ordered compositions of $n$ and each unordered spectrum has $r!$ labellings.}
+
+Conversely any such tree gives a normalized polynomial. Its black points $x_i$ recover $\ell_i=1+1/x_i$, which are distinct and avoid $0,1$. The case with just one finite critical value is included, with the other color supplying regular marked points. Over any algebraically closed characteristic-zero field the count is unchanged, since p.~4 gives a finite reduced system defined over the rationals.
+
+If the mark $1$ occurs at least once and $m$ is fixed, sum over $n\le m-1$. The number of off-target unordered spectra at $A+B=r$ is $\binom{m-1}{r+1}$. These counts concern the pencil alone.
+
+\sub{A check in degree nine}
+For $m=9$, $r=3$ and $(A,B)=(2,1)$ the formal count is $\binom84=70$. The counts by mass $n=4,5,6,7,8$ are $1,4,10,20,35$. The script \textsf{verify\_quadric\_products.py} confirms these numbers independently by solving the moment equations over quadratic fields. It uses polynomial gcds to check that none of the 70 spectra has a vanishing subsum of distinct labels.
+
+\foot{Classical input is \href{https://www.labri.fr/perso/zvonkin/Research/adrzvon.pdf}{Adrianov--Zvonkin, \emph{Composition of Plane Trees}, Thm.~1.5}. The count here keeps the two white points individually marked, also when they have the same degree.}
+
+\sect{06}{A SEXTIC APPLICATION}{Two coefficients force a product inequality}
+\fact{\textbf{Working deduction.} Suppose $Y$ is a proper $(6,6)$ CI with its entire cycle made of translates and $C$ among them. Thus $m=9$. If $c_1=-9$ and $c_2=36$, then either $[Y]=9[C]$ or $|\Delta|>1$ in every complex embedding of the field generated by the labels. In particular
+\[
+ [Y]=9[C]\quad\Longleftrightarrow\quad
+             c_1=-9,\qquad c_2=36,\qquad c_9=-1 .
+\]
+Even requiring $\Delta$ to be a root of unity in the last test suffices. This recognizes the target within the stated locus. Existence of a singleton CI stays open.}
+
+Pages 7--8 give the needed geometry. There are at most four distinct translates. When there are four distinct labels, some subset of those \emph{distinct} labels sums to zero. If there is just one label, \repo{results/sextic_single_spectral_quadric.md}{R-0091} forces a single translate. Hence it suffices to consider $1\le r\le3$. By p.~4 with $A=2,B=0$, only $r=3$ remains.
+
+\sub{Three displacement vectors}
+Put $z_i=\ell_i-1$. The first two matches give $\sum n_i z_i=\sum n_i z_i^2=0$. Embed the finitely generated label field in $\bbC$. Regard $z_i$ as real plane vectors. The rows of the $2\times3$ matrix $D$ with columns $\sqrt{n_i}z_i$ are perpendicular and have equal squared norm $h>0$ by the second identity. They annihilate $v=(\sqrt{n_i})$ by the first. Thus
+\[
+ D^{\mathsf t}D=h(I-vv^{\mathsf t}/n),\qquad
+ \langle z_i,z_j\rangle=-h/n<0\quad(i\ne j).
+\]
+If $k\ge2$ distinct labels sum to zero, their displacements sum to $-k$. Include the displacement zero if $1$ is selected. Taking the inner product with each $z_i$ gives
+\[
+ -k\operatorname{Re}z_i\le |z_i|^2,\qquad
+ |\ell_i|^2\ge 1+(1-2/k)|z_i|^2 .
+\]
+There is a selected nonzero displacement. Taking $i$ different from its index gives a strictly negative cross term, hence strict inequality for at least one $i$. Consequently $\prod_i|\ell_i|^{n_i}>1$.
+
+\sub{Why the equations matter}
+The formal spectrum $5[1]+2[-1/3]+[(7+4\sqrt2\,i)/3]+[(7-4\sqrt2\,i)/3]$ passes all three tests. Its centered polynomial is $1+\tfrac{256}{27}X^3(X+1)$. The zero-sum condition supplied by the surfaces is essential.
+
+\foot{The inequality uses complex absolute values only on the field of the finitely many labels. The conclusion for torsion, including $\Delta=\pm1$, is independent of any choice of embedding.}
+\sect{07}{THE SEXTIC INPUT}{The two rows at a noncollinear endpoint}
+We prove the endpoint assertion used on p.~6. The two sets of affine points are
+\[
+ (u,v),\qquad (u',v')=(v^2/u^3,v^3/u^4).
+\]
+The second comes from reversing the coordinates and reparametrizing. In particular $\lambda=u/v=u'/v'$, $uu'=\lambda^{-2}$ and $\rho\rho'=\lambda^4$ for $\rho=1/v$, $\rho'=1/v'$.
+
+\sub{A lowest weight argument}
+Suppose the first set is noncollinear. Give $z,x,y,w$ weights $0,1,3,4$. Each weight part of either equation vanishes on every translate by comparison of powers of $t$. In degrees of weight below six the evaluations at $(1,1,u,v)$ use independent subsets of $1,u,v$, so these parts vanish identically. Choose a pencil basis $F,G$ with $x^6$ present only in $F$ since the $x$-vertex is absent from $Y$. The first possible form is
+\[
+ F_6=a x^6+b z^2x^3y+c z^3x^2w+d z^4y^2 .
+\]
+Here $a,d\ne0$ by the choice and noncollinearity. Evaluation has kernel of dimension at most one, so the lowest weight $j$ of $G$ is greater than six.
+
+If $F_6,G_j$ were coprime, rescaling by the weight action and dividing out the two lowest powers would give a flat limit with these equations. Indeed the special pair is a regular sequence, and the Koszul resolution has the same degrees on every fiber. The support of the limit would be the same union of translates, since the punctured family has constant support and flatness forbids vertical components. Avoiding the $y$-vertex forces $j=18$. Both weights $6,18$ vanish on $L_*=\{x=y=0\}$ since its monomials have weight divisible by four, a contradiction.
+
+If $c\ne0$, the form $F_6$ is primitive linear in $w$ and irreducible. It cannot divide $G_j$ of equal degree and different weight. Thus $F_6$ is proportional to $H_\alpha H_\beta$ for two distinct row values $\alpha,\beta$, where $H_e=z^2y-ex^3$. Noncollinearity requires both rows. After exchange write $G_j=H_\alpha K$ with $K$ cubic of weight $j-3>3$.
+
+\sub{The row with $u=\beta$}
+On this row $K(1,1,\beta,v)$ must vanish at every occupied $v$. In weights four through eight the possible monomial pairs are
+\[
+ (z^2w,zxy),\ (zxw,x^2y),\ (x^2w,zy^2),\ (zyw,xy^2),\ (zw^2,xyw).
+\]
+Each allows at most one nonzero $v$. Weight nine gives $(xw^2,y^3)$, allowing two opposite values. Higher weights are single monomials. Thus one row has at most two points. If it has two, then $j=12$ and $G_j$ vanishes on $L_*$.
+
+\foot{This adapts the argument of \emph{A line at each endpoint}, pp.~4--5. Compare the project's \repo{arguments/torus/translated_arrangement_endpoint_geometry.md}{endpoint incidence restriction} and \repo{arguments/torus/chow_realization_moment_separation.md}{regular initial sequences, \S3}.}
+
+\sect{08}{THE SEXTIC INPUT}{Four labels force a vanishing subsum}
+Write $s$ for the number of distinct translates. When $s\ge3$ they cannot all have one label. On the corresponding smooth quadric three translates of class $(1,3)$ cannot fit into a divisor of class $(6,6)$, so both surfaces would contain the quadric. Collinearity in $(u,v)$ then means $\rho=A+B\lambda$, by dividing the line equation by $v$. The analogous opposite line is $\rho'=C+D\lambda$.
+
+\sub{At most four translates}
+If both ends are collinear the labels distinguish the translates, and
+\[
+                 \lambda^4=(A+B\lambda)(C+D\lambda).
+\]
+Thus $s\le4$. Suppose $s\ge5$ and reverse if necessary so the first end is noncollinear. By p.~7 there is a row $u=a$ of size at least $s-2$. An opposite line would imply $a\lambda^3=C+D\lambda$ on that row. Four points are impossible. For three we would have $s=5$, with a second row of two opposite $v$-values. Their opposite points share $u'$, forcing the opposite line to have constant $u'$, impossible on the first row. Hence both ends are noncollinear.
+
+Let $k,k'$ be the largest row sizes at the two ends. On $L_*$ every pencil member vanishes to orders at least $k,k'$ at the respective endpoints. Indeed its coefficient of $z^{6-i}w^i$ is the coefficient of $v^i$ of its weight-$4i$ evaluation at fixed $u$, a polynomial of degree at most $i$. For $i<k$ it vanishes identically on a largest row. Reverse for $k'$. Some member is nonzero on $L_*$, hence $k+k'\le6$. Both are at least three, so both are three. By p.~7 each split is $3+2$.
+
+The member without $x^6$ starts at weight twelve and that form vanishes on $L_*$. Its order there is at least four at the first end and three at the second, so it contains $L_*$. The member without $y^6$ does too. They coincide, since otherwise $Y$ would contain the line. This common member has only weight twelve by reversal. It has a cubic factor by p.~7. Intersecting the cubic with a complementary sextic gives degree eighteen supported on quartics, impossible.
+
+\sub{The vanishing subsum when four labels are distinct}
+If both ends are collinear, the displayed monic quartic has zero cubic coefficient. Otherwise a $2+2$ split on a noncollinear end supplies opposite labels. For a $3+1$ split the triple satisfies $a\lambda^3=C+D\lambda$ if the other end is collinear, so the three sum to zero. If the other end is noncollinear, two of the triple have equal $u'$. They have equal squares by $uu'=\lambda^{-2}$ and thus are opposite. This proves the input used on p.~6.
+
+\foot{The three-coefficient criterion is a working deduction with no independent review. The only prior sextic classification used on p.~6 is \repo{results/sextic_single_spectral_quadric.md}{the single-quadric result}. No general statement that three coefficients suffice in higher degrees is intended.}
+\end{document}

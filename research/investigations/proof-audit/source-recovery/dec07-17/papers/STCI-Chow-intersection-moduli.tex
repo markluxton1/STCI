@@ -1,0 +1,432 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,left=0.94in,right=0.94in,top=0.91in,bottom=0.90in,headheight=23pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{xcolor,booktabs,array,microtype,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{sea}{HTML}{006D6B}
+\definecolor{grey}{HTML}{496172}
+\definecolor{mist}{HTML}{EBF5F2}
+\definecolor{rulecol}{HTML}{ACC6C7}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Moduli of Chow intersections},pdfauthor={Research notes on the rational quartic}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{1.8em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}\textbf{STCI}\quad\color{grey}Geometry of complete intersections}
+\fancyhead[R]{\sffamily\small\color{grey}13 December 2026}
+\fancyfoot[L]{\sffamily\small\color{grey}Moduli of Chow intersections}
+\fancyfoot[R]{\sffamily\small\color{sea}\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{p#1}%
+{\color{sea}\sffamily\bfseries\small #1\quad / \quad #2\par}
+\vspace{2pt}{\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont #3\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\color{sea}\sffamily\bfseries\large #1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{10pt}
+\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\pagenote}[1]{\vfill{\color{rulecol}\hrule height .45pt}\vspace{4pt}{\color{grey}\small #1\par}}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Aff}{\mathbf A}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\Cyc}{\operatorname{Chow}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\trop}{\operatorname{Trop}}
+\newcommand{\ini}{\operatorname{in}}
+\newcommand{\qq}{\mathbin{/\mkern-6mu/}_{\mathrm{Ch}}}
+\newcommand{\sch}{sch\"on}
+\newcommand{\hubs}{h\"ubsch}
+
+\newcommand{\res}[2]{\href{#1}{#2}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1}{#2}}
+\begin{document}
+\color{ink}\raggedbottom
+\sect{01}{THE QUESTION}{Moduli of Chow intersections}
+{\large In the projective graph the two equations can acquire a common factor while every displayed Chow coordinate stays nonzero. The missing quantity is the common scale of the resultant.\par}
+
+Work over an algebraically closed field of characteristic zero with trivial valuation. Let $1\leq a\leq b$. Keep both surfaces in their given order and divide by the simultaneous diagonal torus $T=(\G)^4/\G$ of $\PP^3$. In particular, changing generators of the same ideal can change the moduli point.
+
+Write $Y$ for the locus of the closed graph where every input and output coordinate is nonzero, modulo $T$. Write $U\subset Y$ for the part where the two equations meet properly. Both are very affine. The following classification uses all monomial input coefficients and either a basis of output weight coordinates or all nontrivial coefficients in two Stiefel rows. Identically zero coordinate functionals are always omitted.
+
+\sub{The classification}
+\begingroup\renewcommand{\arraystretch}{1.27}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+\textbf{Degrees} & \textbf{Proper intersections $U$} & \textbf{Projective graph open $Y$}\\
+\midrule
+$(1,1)$ & \hubs, isomorphic to $M_{0,6}$ & \hubs, a different arrangement\\
+$(1,b)$, $b\geq 2$ & \hubs & smooth, fails \sch ness\\
+$2\leq a\leq b$ & nonreduced initial scheme & singular on the open itself\\
+\bottomrule
+\end{tabular*}\par\endgroup
+
+Each negative assertion rules out \sch ness in every closed torus embedding of that open. Every row admits tropical compactifications. The positive cases use the theorem of Hacking, Keel and Tevelev for connected hyperplane arrangements.
+
+\fact{\textbf{The geometric distinction.} On $U$ there is a flat family of embedded intersections in a natural $\PP^3$-bundle. For $a\geq 2$, even all the characters of $U$ together fail to separate some embedded limits. A blowup of the graph exhibits exactly which equation directions coalesce when $G$ becomes divisible by $F$.}
+
+\sub{How this bears on the quartic}
+For the rational quartic the prescribed output lies outside both opens. The graph still measures compatibility on each torus orbit. Its resultant divisor detects precisely which exposed faces can arise from proper initial equations. For equal sextics the four output vertices give only one possible common vertex with the weighted sum of the input polytopes. Whether that vertex occurs has a test on one coordinate line.
+
+\pagenote{The arguments on pp.\ 2--13 are deductions for this ordered graph. Page 14 identifies the external results and earlier project calculations. No priority claim is intended. The characteristic-zero set-theoretic complete intersection problem remains open.}
+
+\sect{02}{ONE GRAPH}{The scale lost in projectivization}
+Put $S=k[x_0,x_1,x_2,x_3]$, $N_j=\dim S_j=\binom{j+3}{3}$ for $j\geq0$, $d=ab$, and
+\[
+ B_0=\PP S_a\times\PP S_b,\qquad W_d=H^0(\Gr(2,4),\OO(d)).
+\]
+Use lines for projectivizations of vector spaces. Restricting the forms to a variable line gives $R(F,G)(\ell)=\Res(F|_\ell,G|_\ell)$. This vector in $W_d$ has bidegree $(b,a)$. Its projective class is the intersection Chow form, with multiplicities, whenever the pair is proper. Its zero set on $B_0$ consists of pairs sharing a surface. Such a surface meets every line, whereas a curve admits a disjoint line.
+
+\sub{The global divisor}
+Let $\Gamma\subset B_0\times\PP W_d$ be the closed graph, with output denoted by $[Z]$. It is the blowup of the ideal of all coefficients of $R$, including their scheme structure. On $\Gamma$ the resultant factors through the tautological output line, giving
+\[
+ \rho\colon \cL_F^{\otimes b}\otimes\cL_G^{\otimes a}\longrightarrow\cL_Z,\qquad
+ E=\Div(\rho).
+\]
+Here the three lines are tautological subbundles. Locally $R=\rho Z$ after choosing representatives. The pullback of the coefficient ideal is $\OO_\Gamma(-E)$. A change of representatives multiplies the local equation by a unit.
+
+\sub{The quotient in coordinates}
+Let $A$ be the projective coordinate torus of the two inputs and $D$ that of the output. Then $Y=(\Gamma\cap(A\times D))/T$ is closed in $(A\times D)/T$. Indeed the three ratios of the coefficients of $x_0^{a-1}x_i$ to that of $x_0^a$, $1\le i\le 3$, transform by a basis of the character lattice of $T$, up to sign. Thus the action splits off a torus. Both opens have dimension $N_a+N_b-5$.
+
+For a calculation choose that splitting and normalize one coefficient in each input block. Let $A_0$ be the coordinate ring of the input quotient torus and $r_i$ the resulting raw resultant coefficients. Scheme-theoretic closure and localization give
+\[
+ k[Y]=A_0[(r_i/r_0)^{\pm1}]_{i},\qquad
+ k[U]=k[Y][r_0^{-1}]=A_0[r_i^{\pm1}]_i .
+\]
+The first algebra is a subalgebra of the fraction field. On $Y$, $r_0$ cuts out $E$ in this frame. Thus $U$ embeds as the graph of $s=r_0$ in $Y\times\G$.
+
+If the list has $l$ distinct output forms up to scalar, the two intrinsic tori have ranks
+\[
+ \operatorname{rk} M_Y=N_a+N_b-5+l-1,\qquad
+ \operatorname{rk} M_U=\operatorname{rk} M_Y+1,
+\]
+where $M_X=k[X]^*/k^*$. The proof is on p.\ 6. Intrinsically, the projection of these tori has a one-dimensional kernel. A coordinate for the kernel depends on the frame.
+
+\pagenote{Even when no coordinate vanishes, the two equations may fail to meet properly. The formula for $\rho$ needs no choice of frame. A weight basis is a choice inside each repeated weight space. The weight polytope is independent of that choice.}
+
+\sect{03}{THE EQUATION DIRECTION}{A blowup intrinsic to the graph}
+There is a natural comparison with the parameter space that remembers the second equation modulo multiples of the first. It works with the entire output coordinate vector.
+
+Over $\PP S_a$ form the subbundle $\cA=\cL_F\otimes S_{b-a}\subset S_b\otimes\OO$ and its quotient $\cE$. Multiplication by a nonzero $F$ has constant rank. Denote by $B$ the graph closure of the Chow map on $\PP(\cE)$, whose points before closure specify $[F]$ and a line $[\bar K]$ in $S_b/FS_{b-a}$. When $a=b$ this retains a marked first member of the pencil. Write $\cD$ for the inverse image in $S_b\otimes\OO_B$ of the tautological line $\cL_{\bar K}\subset\cE_B$.
+
+\fact{Let $\Sigma\subset\Gamma$ be the zero scheme of the map $\cL_G\to\cE$. Thus $\Sigma$ is the inverse image of the locus $F\mid G$. Then
+\[
+ \Bl_{\Sigma}\Gamma \ \simeq\ \PP_B(\cD),\qquad
+ 0\longrightarrow\cA_B\longrightarrow\cD\longrightarrow\cL_{\bar K}\longrightarrow0 .
+\]
+Over $([F],[FM],[Z])$ the fiber of the blowup is exactly $B_{([F],[Z])}$, with its scheme structure.}
+
+\textbf{Proof.} Adjoin the rational coordinate $[\bar G]$ to $\Gamma$. Locally its entries generate the ideal of $\Sigma$, so the Rees algebra realizes the blowup as the closure of this enlarged graph. The closed incidence $\bar G\in\cL_{\bar K}$ over $B$ is $\PP_B(\cD)$. This projective bundle is integral and agrees with that graph over the dense proper locus. The closures therefore agree. When $G=FM$ the incidence condition vanishes identically, leaving precisely the indicated fiber of $B$.
+
+\sub{The order of contact}
+Let $\pi$ and $p$ denote the maps to $\Gamma$ and $B$. Put $D_0=\PP_B(\cA_B)$ and let $E_B$ be the raw resultant divisor on $B$. In local coordinates $G=FM+sK$. Invariance under row addition and the degree in $G$ give
+\[
+ R(F,FM+sK)=s^aR(F,K),\qquad
+ \boxed{\ \pi^*E=aD_0+p^*E_B.\ }
+\]
+Thus order $a$ already arises when only the second generator direction is lost. The other summand records failure of properness after that direction is retained.
+
+\sub{A comparison on an integral carrier}
+If $V(F)$ is integral, every nonzero class $[\bar K]$ gives a proper pair. If the surface is also normal, its effective Cartier divisor is determined by its Weil cycle. Two sections giving the same cycle differ by a global unit, hence by a scalar. In that case the fiber just described has at most one geometric point. The next page illustrates a different behavior on a multiple plane.
+
+\pagenote{The fiber on this page is taken \emph{after} the global graph closure. Fixing the first equation before taking closure can give a smaller space, as the variation on p.\ 5 shows. The comparison is $T$-equivariant.}
+
+\sect{04}{THE UNIVERSAL FAMILY}{What descends without a marked point}
+Let $P\to U$ be the $T$-torsor of proper triples in the coordinate torus. The canonical ambient space and the universal curve are
+\[
+ \mathcal P=(P\times\PP^3)/T,\qquad
+ \mathcal Z=\{(F,G,[Z],x)\mid F(x)=G(x)=0\}/T\ \subset\ \mathcal P .
+\]
+The action is simultaneous. Fiberwise regular sequences give flatness, which descends along the torsor. Pulling back along $P\to U$ gives the original embeddings into $\PP^3$. On the full proper locus the same construction works over the quotient stack, allowing stabilizers and vanishing coordinates.
+
+\sub{Distinct ideals at a single boundary point}
+Suppose $a\ge2$. Take general $H\in S_1$, $K\in S_b$ and $M\in S_{b-a}$. Write $D_H=V(H,K)$. Vary $N\in S_{b-1}$ in
+\[
+ F=H^a,\qquad G_t=H^aM+t(K+HN).
+\]
+For $t\ne0$ the ideal is constant in $t$ and equals $(H^a,K+HN)$. Its cycle is $a[D_H]$. In every case the raw vector is $t^a R(H,K)^a$. General choices put the common limit in the graph torus by the spanning argument on p.\ 6.
+
+Two such ideals agree exactly when their degree-$b$ generators differ modulo $H^aS_{b-a}$ after scaling. Restriction to $H$ fixes that scale. Thus the distinct limits are parametrized by
+\[
+ S_{b-1}/H^{a-1}S_{b-a},\qquad \dim=N_{b-1}-N_{b-a}>0 .
+\]
+The plane is spanned by $D_H$ and has trivial diagonal stabilizer since all its coefficients are nonzero. Even equivalence under $T$ preserves the distinction.
+
+\sub{Why every torus embedding identifies these arcs}
+On $U$, units are generated by input characters and the raw coefficients in a frame (p.\ 6). Their orders and leading coefficients on these arcs are independent of $N$. The frame from $F$ is constant. In any closed torus embedding, the ratio of two arcs therefore extends in the ambient torus with value $1$. The torus action and separatedness force their centers to coincide in every proper toric closure.
+
+\fact{No such closure, nor a finite modification unchanged over $U$, carries a flat embedded extension in the fixed frame. A map to the separated Hilbert scheme would have to give infinitely many values over finitely many points.}
+
+\pagenote{A flat extension is available on the closure of the graph with the Hilbert point adjoined. Pull back the universal Hilbert family and retain the simultaneous action. This gives an equivariant projective model and a family on its quotient stack. It does not assert properness of that stack.}
+
+\sect{05}{A SINGULARITY INSIDE THE TORUS}{The whole plane appears in the tangent space}
+Assume $2\le a\le b$. Work before dividing by $T$ and let
+\[
+ p=([H^a],[H^a M],a[D_H]),\qquad
+ n=N_a+N_b-2,\qquad h_j=\binom{j+2}{2}.
+\]
+Here $h_j$ counts plane forms of degree $j$. Write $T_p\Gamma$ for the Zariski tangent space. The projection to the input tangent space misses at most $h_b-1$ dimensions. The tangent directions with both inputs fixed contribute at least $h_{ab}-1$ dimensions.
+
+\sub{Directions seen by the inputs}
+The graph contains $([F],[FM],[R(F,K)])$ for $F$ near $H^a$, as follows by using $FM+tK$. Varying $F$ gives every first-input direction. With $F=H^a$ fixed, the arcs of p.\ 4 span the second-input directions
+\[
+ (H S_{b-1}+kK)/kH^aM .
+\]
+This space has dimension $N_{b-1}$. The projected tangent thus has dimension at least $(N_a-1)+N_{b-1}=n-h_b+1$.
+
+\sub{Directions invisible to both inputs}
+For a linear form $L$ and a scalar $u$ consider
+\[
+ F_s=H^a-u s^a L^a,\qquad
+ G_s=F_s M+s(HL^{b-1}+sK).
+\]
+On each plane $H=srL$, $r^a=u$, the second form restricts to $s^2(K+rL^b)$. As $s\to0$ the limiting cycle on $H$ is the plane divisor with equation
+\[
+ \prod_{r^a=u}(\bar K+r\bar L^b)
+   =\bar K^a-(-1)^a u\bar L^{ab},
+\]
+where bars denote restriction to $H$ and roots carry multiplicity. This follows by multiplicativity on the variable line. For general $u$ the leading product is nonzero, and closure supplies the resulting line of cycles through $p$.
+
+Plane divisors of degree $ab$ map linearly and injectively to Chow forms by evaluation at the intersection of a test line with $H$. The pure powers $\bar L^{ab}$ span the plane system in characteristic zero. Differentiating in $u$ gives the whole system modulo $k\bar K^a$.
+
+\fact{$\displaystyle \dim T_p\Gamma\ \ge\ n+h_{ab}-h_b\ >\ n=\dim\Gamma.$
+\par The torus splits on this chart, so the tangent excess persists on $Y$.}
+
+\pagenote{If one fixes $F=H^a$ from the beginning, the possible cycles from proper pairs are $a$ times plane divisors. The family above moves both inputs and yields additional limits even though its first input specializes to $H^a$.}
+
+\sect{06}{THE PROPER OPEN}{A nonreduced initial degeneration}
+\textbf{Units.} For a nonzero functional $\lambda\in W_d^*$, the polynomial $\lambda(R(F,G))$ is irreducible. By Borel--Weil, $W_d$ is irreducible under $\mathrm{GL}_4$ in characteristic zero. Thus the powers $[A,B]^d$ of brackets of independent linear forms span it, where $[A,B]=R(A,B)$. Choose a pair on which $\lambda$ is nonzero. Restriction to $F=f(A,B)$ and $G=g(A,B)$ gives
+\[
+ \lambda(R(F,G))=\lambda([A,B]^d)\Res(f,g).
+\]
+A factorization has bihomogeneous factors. Each nonconstant factor stays nonconstant on this restriction, contradicting irreducibility of the generic binary resultant. Distinct functionals up to scalar give distinct primes, again by spanning. The same argument makes every chosen output nonzero simultaneously for general $H,K$ in $R(H,K)^a$, by testing $K=B^b$.
+
+On the input torus dehomogenize and localize. The distinct primes, up to proportionality, and input characters generate the units of the proper open modulo constants. This follows from unique factorization. Splitting off $T$ converts each eigenfunction to its framed version by a character. The arc of p.\ 4 shows that a unit extending invertibly to $Y$ must have total raw exponent zero. Conversely the ratios extend, so these are exactly the units on $Y$.
+
+\sub{The initial scheme is the resultant divisor}
+In the intrinsic coordinates of p.\ 2 give all input characters and projective output ratios weight zero, and $s=r_0$ weight one. This is primitive since the unit lattice gains precisely the free generator $s$. The family $\tau s=r_0$ in $Y\times\G\times\Aff^1$ is saturated in $\tau$ (eliminate $\tau$). Hence
+\[
+ \ini_w U\simeq (E\cap Y)\times\G ,
+\]
+where $E\cap Y$ denotes the descended divisor with its scheme structure.
+
+\sub{An explicit nilpotent when both degrees exceed one}
+Use $F=H^a,\ G=HM'+tK$ with $M'\in S_{b-1}$ general. The raw order is $a$. The maximal minors of
+\[
+ S_{b-1}\oplus S_{a-1}\longrightarrow S_{a+b-1},\qquad (A,B)\longmapsto AF+BG
+\]
+vanish on every improper pair. At $t=0$ the kernel is generated by $(M',-H^{a-1})$. Its derivative image $-H^{a-1}K$ survives in the cokernel since $K\notin(H,M')$ by generality. Indeed cancel $H$ and use that $H$ is regular modulo $M'$. A maximal minor $\Delta$ therefore has order one by splitting an invertible block. Use framed inputs throughout.
+
+On $E\cap Y$ the class of $\Delta$ is nilpotent by the Nullstellensatz, but its $(a-1)$st power survives by reducing the arc modulo $t^a$. Exchanging the inputs gives the bound $b$ as well. The smooth-initial criterion and Luxton--Qu's intrinsic-torus lemma exclude every \sch{} embedding.
+
+\pagenote{For a weight-coordinate list longer than a basis, repeating proportional forms adds no units. A nonproportional linear combination may define a different prime. For the nilpotent argument only spanning of the full output dual is needed.}
+\sect{07}{ONE INPUT IS A PLANE}{When visible contours apply}
+Take $a=1$. The planes with every coefficient nonzero form a $T$-torsor. For the computation put $H=x+y+u+v$ in four homogeneous variables. This uses the first equation to describe the quotient. No point of the curve is chosen. Write
+\[
+ V=S_b,\qquad W=V/H S_{b-1},\qquad q\colon V\to W .
+\]
+The output map is linear in $G$ and has kernel $H S_{b-1}$. It is the plane divisor map from p.\ 5, so it identifies $W$ with a linear subspace of the Chow vector space. Write $f_i\in W^*$ for the output coordinates after restriction. They are nonzero and span $W^*$. Nonvanishing follows from equivariance, transitivity on planes with no coefficient zero, and the spanning argument on p.\ 6.
+
+\sub{Proper intersections}
+$U$ is the complement in $\PP V$ of the input coordinate hyperplanes and the hyperplanes $f_i(qG)=0$. This arrangement is essential and connected. Indeed, the identity component of its stabilizer fixes each hyperplane. It acts diagonally in the input coefficients and preserves the common kernel $H S_{b-1}$ of the output forms. For every degree-$(b-1)$ monomial $x^\beta$, it must carry $Hx^\beta$ to a form divisible by $H$. Hence the four diagonal entries with indices $\beta+e_i$ are equal. Moving a single exponent at a time connects all monomials. Only scalars remain. The projective stabilizer is finite.
+
+Hacking--Keel--Tevelev, Theorem 1.12, now gives the \hubs{} compactification by the visible contour. When $b=1$ the four coefficient ratios are distinct nonzero points up to common scaling. With $0,\infty$ they give $M_{0,6}$.
+
+\sub{The projective graph}
+$Y$ is the open part of the smooth incidence $\{([g],[z])\mid qg\in kz\}\subset\PP V\times\PP W$, a projective bundle over $\PP W$. Every $[z]$ specifies its plane curve even when $qg=0$. Thus the plane family is flat on the graph. It extends on any toric refinement making the output projection regular, via the universal degree-$b$ divisor on the fixed plane.
+
+For $b=1$ normalize $g_0=1$ and describe $[z]$ by differences of $(0,1,y_2,y_3)$. Then $g_i=1+s y_i$, including $s=0$. Set $u_i=1/y_i$ for $i=2,3$. In $[w:u_2:u_3:s]$ with $w=1$, the excluded linear forms are
+\[
+ w,\ u_2,\ u_3,\ u_2-w,\ u_3-w,\ u_2-u_3,\ s+w,\ s+u_2,\ s+u_3 .
+\]
+Their three-term dependencies connect all nine forms. This is another connected arrangement, so $Y$ is also \hubs.
+
+\pagenote{The common-scale coordinate distinguishes the two cases. The proper open excludes $s=0$ in the last display's affine chart. The projective graph retains that locus.}
+
+\sect{08}{THE PLANE GRAPH IN HIGHER DEGREE}{A crossing in one initial degeneration}
+Assume $a=1$, $b\ge2$. The smooth graph open $Y$ has a singular initial degeneration. The argument only needs a single missing hyperplane in the chosen output list. Page 9 verifies the required linear algebra for every degree.
+
+\sub{How the crossing arises}
+Let $c\in W^*$ be nonproportional to every displayed $f_i$. Partition the degree-$b$ monomials into the support $I$ of $c\circ q$ and its complement $J$. Write $V_I,V_J$ for the coordinate subspaces. Suppose
+\[
+ q(V_J)=\ker c,\qquad
+ \ker q\cap V_J\ \text{contains a vector nonzero at every index in }J .
+ \tag{1}
+\]
+Lift both projective blocks to nonzero vectors. This adds two split tori. Impose the open conditions on $g$ and on $f_i(z)$. The projective graph equation has a uniquely determined scalar $s$, regular on this open, with $qg=sz$.
+
+Give the $I$ coefficients of $g$ weight one and all other coordinates weight zero. The resulting family has equation
+\[
+ q(g_J+\tau g_I)=s z .
+\]
+Choose a complement to $\ker c$ in $W$. The equations in $\ker c$ eliminate $\dim W-1$ entries of $g_J$ by (1). The only remaining equation is
+\[
+ \boxed{\ \tau\,c(qg_I)=s\,c(z).\ }
+\]
+After the elimination, it is a hypersurface equation in independent affine coordinates, restricted to an open set. It has no factor $\tau$, so the ideal is $\tau$-saturated. We have computed the actual initial scheme.
+
+\sub{Both branches meet inside the torus}
+Choose $g_J$ in the kernel as in (1), set $s=0$, choose $g_I$ with all entries nonzero, and take general $z\in\ker c$. The last choice has every $f_i(z)\ne0$ since none is proportional to $c$. The special fiber is locally $s\,c(z)=0$ with independent factors. It is singular at this point.
+
+On removing the two scalar tori the singularity persists. The displayed input and output ratios generate the entire unit lattice by p.\ 6. Redundant characters only impose monomial equations. This is an intrinsic initial degeneration and rules out \sch ness in every embedding.
+
+\pagenote{The graph itself is smooth in this case. The crossing occurs because the leading input terms can either vanish under restriction to the plane or force the output into a proper linear subsystem.}
+
+\sect{09}{THE MISSING HYPERPLANE}{Three pairings of four variables}
+Identify a functional $c$ on plane forms with the polynomial $c(qL^b)$ in the coefficients of $L=Xx+Yy+Uu+Vv$. In this paragraph capital letters denote scalars. Polarization is injective and preserves the monomial support. The following polynomials are invariant under adding the same constant to the four letters, so they specify elements of $W^*$.
+\[
+ (X-Y)^{b-2}\big\{(X-Y)(U-V),\ (X-U)(Y-V),\ (X-V)(Y-U)\big\}.
+\]
+Call these $c_1,c_2,c_3$ in order. They are pairwise nonproportional.
+
+\sub{Why at least one is missing}
+The value of an output coordinate on $L^b$ is obtained from $[H,L]^b$. For a weight $\omega$ in the line-basis convention, the exponent of each letter is at most $\omega_i$. Each candidate has coordinate maxima $(b-1,b-1,1,1)$ of sum $2b$, forcing this exact weight. Its dimension is two. Indeed the bracket monomials are $p_{xy}^{b-2}$ times the three pairings of four indices, with one Pl\"ucker relation. An eigenbasis thus misses at least one candidate.
+
+For all two-row coefficients, $c_2$ is missing. In hyperplane rows $P,Q$ a coefficient of $P^\alpha Q^\beta$ could give $c_2$ only if $\alpha+\beta=(1,1,b-1,b-1)$, by complementary brackets. At $X=U=1,Y=V=0$, the determinant to the $b$th power is, up to sign,
+\[
+ \big[(P_x-P_u)(Q_y-Q_v)-(P_y-P_v)(Q_x-Q_u)\big]^b .
+\]
+Every coefficient with these totals is nonzero. The number of first products must be $\alpha_x+\alpha_u$, leaving a product of nonzero binomial coefficients. Yet $c_2$ vanishes. For rows of points the same argument uses sums in place of differences and totals $(b-1,b-1,1,1)$.
+
+\sub{Why condition (1) holds}
+For $c_1$, $J$ consists of the binary $x,y$ monomials and the multiples of $(u,v)^2$ in degree $b$. On the plane modulo $(u,v)^2$ the dimension is three and the binary forms span two. A relation with full support on $J$ is obtained from $(x+y)^b-(-1)^b(u+v)^b$ by adding a general element of $H((u,v)^2)_{b-1}$.
+
+For $c_2$, $J$ consists of $x^b,y^b,ux^{b-1},vy^{b-1}$ and all monomials divisible by $u^2$ or $v^2$. On the plane modulo $(u^2,v^2)$ the dimension is four, and those first four span three by substituting $y=-x-u-v$. Use $(x+u)^b-(-1)^b(y+v)^b$ plus a general element of $H(u^2,v^2)_{b-1}$. For $b=2$ the displayed relations already suffice. For $b\ge3$ removing one surplus factor shows that every remaining allowed monomial occurs in the added system. Interchanging $u,v$ gives $c_3$.
+
+\pagenote{A weight group comprises all terms with the same four column totals. In a two-row expansion some formal monomials have zero coefficient for every section. Only nonzero coordinate functionals enter the definition of the open.}
+\sect{10}{THE QUOTIENT FAN}{Forgetting a labeled equation}
+Let $X$ be the product of the three projective coordinate spaces and $\mathbb T=A\times D$ its dense torus. Write $\mathcal Q=(\Gamma\qq T)^\nu$ for the normalized Chow quotient. A general point records the closure of a three-dimensional torus orbit of triples. Its cycle lives in $\Gamma$. The curve represented by the third entry lives in $\PP^3$.
+
+\sub{The ambient fan and the actual boundary}
+Let $q_T\colon N_{\mathbb T,\mathbf R}\to N_{\mathbb T/T,\mathbf R}$ be the quotient of cocharacter spaces. By Kapranov--Sturmfels--Zelevinsky the normalization of $X\qq T$ is toric with fan given by the common refinement of the projected cones $q_T(\sigma)$ of the product fan. Equivalently, take the fiber polytope of the projection of the product of coordinate simplices to the simultaneous weights. The three blocks share one weight space.
+
+Close $Y$ in this toric space and normalize that closure to obtain $\mathcal Q$. Indeed the ambient normalization is finite and is an isomorphism on its torus, and a general orbit closure of a triple lies in $\Gamma$. Before the last normalization a toric stratum meets the closure exactly when the relative interior of its cone meets $\trop(Y)$. Normalization may also change the open $Y$ itself. Tevelev gives a tropical compactification of $Y$ after choosing a suitable fan on $\trop(Y)$. The same applies to $U$, in its larger intrinsic torus.
+
+\sub{A compatible system of maps}
+For up to three labeled surfaces in $\PP^3$, take the closure of the single graph recording every nonempty subintersection on the common proper locus. For each block omit identically zero coordinates. Deleting labels and all blocks involving them defines projective morphisms on graphs and on their normalized Chow quotients.
+
+For the quotient assertion let $\bar p$ denote the induced projection of quotient cocharacter spaces, and $q_T'$ the quotient for the retained blocks. For a retained cone $\sigma'$,
+\[
+ \bar p^{-1}\big(q_T'(\sigma')\big)
+ =\bigcup_{\tau} q_T(\sigma'\times\tau).
+\]
+The omitted fan is complete, and the same element of $T$ adjusts all retained coordinates. Thus membership in every projected target cone is constant on the relative interior of a source quotient cone. This gives a fan map. Restrict to the closures and lift to normalizations by dominance. The maps compose by agreement on the dense locus.
+
+\pagenote{Associativity alone cannot supply omitted limits. For general planes $F,G$ take $K_t=F+G+tA$. All pairwise lines tend to $L=V(F,G)$, whereas the triple point is $L\cap V(A)$ and can vary. The first plane has trivial diagonal stabilizer. Remembering the triple output resolves this ambiguity.}
+
+\sect{11}{TORUS ORBITS AND THE RESULTANT}{An exact compatibility of exposed faces}
+For a particular proper pair use the ordinary monomial polytopes $P_F,P_G$. For the output write $P_Z$ for the column weights in \emph{two hyperplane rows}. To use the same sign as the input exponents, put
+\[
+ P^{\ell}_Z=d\mathbf 1-P_Z,\qquad \mathbf 1=(1,1,1,1).
+\]
+This uses two points spanning the test line. Complementary Pl\"ucker brackets exchange the two conventions, replacing each weight $e_i+e_j$ by $\mathbf1-e_i-e_j$. In this convention act on forms by $F(x)\mapsto F(t^u x)$, and likewise on $G$. The corresponding action on points is inverse scaling.
+
+\sub{Two different polytope operations}
+With the Segre polarization the orbit closure of the triple has weight polytope $P_F+P_G+P^{\ell}_Z$. Its normalization is toric for the common refinement of their normal fans in the effective orbit lattice. In contrast, the bidegree of the \emph{map} gives
+\[
+ P^{\ell}_Z\ \subseteq\ B_{F,G}:=bP_F+aP_G.
+\]
+Indeed each output weight comes from monomials of that weight involving $b$ first-input coefficients and $a$ second-input coefficients. Some can cancel.
+
+\fact{For $h_P(u)=\min_{x\in P}\langle u,x\rangle$, set
+\[
+ \delta(u)=h_{P^\ell_Z}(u)-b h_{P_F}(u)-a h_{P_G}(u).
+\]
+Along the orbit arc with integral weight $u$, $\delta(u)$ is the order of the pulled-back divisor $E$. In particular
+\[
+ \delta(u)=0\quad\Longleftrightarrow\quad
+ \gcd(\ini_u F,\ini_u G)=1 .
+\]}
+
+\textbf{Proof.} Normalize the first input by $t^{-h_{P_F}(u)}$ and the second by $t^{-h_{P_G}(u)}$ after substitution. Equivariance gives the displayed order for the vector of their resultants. Its constant term is the full resultant of the two initial forms. The base-locus characterization on p.\ 2 proves the equivalence. These are orders along the indicated arcs. The primitive ray in an effective quotient lattice can have a different parameter.
+
+\sub{What the order measures}
+On a general fixed test line the Sylvester determinant has that same order. Its corank modulo $t$ is the degree of the gcd of the two initial forms on the line, hence the degree of the common surface factor. Each positive elementary-divisor exponent contributes at least one. Thus $\delta(u)$ bounds that degree from above and can also record higher contact.
+
+\pagenote{This orbit calculation uses a three-dimensional cocharacter space before stabilizers. The quotient fan on p.\ 10 instead records how the orbit itself varies. The same action must be used on every block.}
+
+\sect{12}{THE RATIONAL QUARTIC}{Which vertices can the input sum share?}
+For $C=[s^4:s^3t:st^3:t^4]$ and $ab=4m$, use the full column polytope. The project's \repo{results/chow_polytope_rigidity.md}{R-0074} says that $P_Z=mP_C$ characterizes effective cycles that are sums of $m$ diagonal translates, with repetition. The special orbit of $m[C]$ corresponds to all $m$ copies coinciding. It lies outside the coordinate torus, since its weights lie in one level for $(0,1,3,4)$. In addition every containing equation vanishes at the two endpoints.
+
+\sub{Four extreme degenerations}
+Let $L_{ij}$ join the coordinate points $i,j$. The four subdivisions of the interval with marked positions $0,1,3,4$ give the rows below by the toric Chow theorem of GKZ. Each segment contributes its lattice length. Translates have the same extreme cycles. Write $v$ for a vertex of $P^\ell_Z$.
+
+\begingroup\renewcommand{\arraystretch}{1.21}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+\textbf{Limit divided by $m$} & $\boldsymbol{v/m}$ & \textbf{Requirement for $v$ to be a vertex of $B_{F,G}$}\\
+\midrule
+$4L_{03}$ & $(0,4,4,0)$ & one pure restriction on $L_{12}$, as below\\
+$L_{01}+3L_{13}$ & $(3,0,4,1)$ & one pure $x_2$ power, other exponents $x_0:x_3=3:1$\\
+$3L_{02}+L_{23}$ & $(1,4,0,3)$ & one pure $x_1$ power, other exponents $x_0:x_3=1:3$\\
+$L_{01}+2L_{12}+L_{23}$ & $(3,1,1,3)$ & impossible\\
+\bottomrule
+\end{tabular*}\par\endgroup
+
+For a common vertex take a generic exposing weight for the input sum. By p.\ 11 the two initial monomials are coprime. Write them $x^\alpha,x^\beta$. Each pair $i\in\mathrm{supp}(\alpha)$, $j\in\mathrm{supp}(\beta)$ contributes $\alpha_i\beta_j$ copies of $V(x_i,x_j)$. Thus the \emph{complementary} index pairs must form a complete bipartite graph. In the last row the complementary edges $23,03,01$ form a path on four vertices, missing one edge of the required rectangle. The middle rows are stars with ratio $3:1$, so one generator degree must be divisible by four.
+
+In the first row the two initials must be powers of $x_1,x_2$ in some order. The higher-weight one then restricts to a pure power on $L_{12}$. Conversely, given such a restriction, make its variable higher in weight than the other, and $x_0,x_3$ much higher still. The mate must contain the opposite pure power since $Z$ misses $L_{12}$. These monomial initials are coprime, proving sufficiency.
+
+\fact{For $(6,6)$ only the first row can occur. Allowing a change of basis, it occurs precisely when the base-point-free sextic pencil restricted to $L_{12}$ is totally ramified at a coordinate endpoint. A fiber there must be six copies of that point.}
+
+\pagenote{The test concerns common vertices, with no assertion that one must occur. An output vertex may lie inside the input sum or in a positive-dimensional face. For the singleton, the proper quotient over $T\cdot m[C]$ is the actual fixed-cycle fiber modulo $T_C=\operatorname{diag}(1,t,t^3,t^4)$ in the stack sense. Its nonemptiness remains open.}
+
+\sect{13}{THE TWO INTRINSIC LIMITS}{A geometric meaning for the order}
+Use the normalized arc $F_t,G_t$ of p.\ 11. The unsaturated family $\mathcal W=V(F_t,G_t)$ in $\PP^3_{k[[t]]}$ is a complete intersection in the total space. No common divisor dominates the base, and neither equation is divisible by $t$. Write $\sum_i n_i[S_i]$ for its vertical surface cycle, with $n_i$ the lengths at the generic points of those surfaces.
+
+\fact{The difference of support functions measures the degree of the vertical cycle.
+\[
+ \delta(u)=\sum_i n_i\deg S_i .
+\]
+These surfaces are precisely the two-dimensional components removed by saturation in $t$. The limiting curve comes from the horizontal part.}
+
+\textbf{Proof.} Intersect with a general constant test line over $k[[t]]$. It misses the horizontal special curve and cuts each $S_i$ transversely in its smooth locus, away from other components. The intersection length at each such point is $n_i$. Indeed, near the generic point filter $\OO_{\mathcal W}$ by powers of the ideal of $S_i$. On a dense open the filtration terminates and its layers are locally free on $S_i$ by generic freeness. Their ranks sum to $n_i$. The two line equations form a regular sequence on these layers, so restricting preserves exactness.
+
+On the test line twist the Koszul resolution by $a+b-1$. The left term $\OO(-1)$ is acyclic, so the Sylvester matrix presents the sections of the twisted finite intersection. Its determinant order equals their length. A general line avoids the zero set of the leading Chow section, giving exactly $\delta(u)$.
+
+\sub{The first cancellation gives a sharper bound}
+Write $F_0=HA$, $G_0=HB$ with $\gcd(A,B)=1$, $h=\deg H>0$. Set $BF_t-AG_t=t^r D_t$ with $D=D_t|_{t=0}\ne0$, and $g=\deg\gcd(H,D)$. Such $r$ exists since otherwise a degree-$h$ factor persists generically. Then
+\[
+ \boxed{\ \delta(u)\ge rh+g,\qquad \delta(u)=rh\ \Longleftrightarrow\ g=0.\ }
+\]
+For each irreducible factor $H_i$ of $H$ work at the prime $(t,H_i)$. Write $R_i$ for this regular local ring. If $A$ is a unit there, the ideal is $(F_t,t^rD_t)$. Additivity of length on $F_t=0$ gives
+\[
+ n_i=r\,\ord_{H_i}(H)+\operatorname{length}R_i/(F_t,D_t).
+\]
+Exchange roles where $B$ is a unit. Reducing the second term modulo $t$ gives the lower bound $\min(\ord_{H_i}H,\ord_{H_i}D)$. That term vanishes when $H_i\nmid D$. Sum with weights $\deg H_i$.
+
+\pagenote{For an actual singleton in characteristic zero the project's \repo{arguments/torus_hilbert_boundary.md}{clean-cancellation proof} and \repo{results/eigenform_trace_obstruction.md}{R-0042} give $h_\pm,g_\pm\ge1$ at both signs of $e=(0,1,3,4)$. Otherwise a nonempty eigenform complete intersection would have sole support $C$. Since the output has zero $e$-width,
+$ b\,\mathrm{width}_e P_F+a\,\mathrm{width}_e P_G=\delta(e)+\delta(-e)\ge\sum_{\pm}(r_\pm h_\pm+g_\pm)$.}
+
+\sect{14}{REFERENCES AND SCOPE}{What the existing theorems supply}
+\sub{Chow forms and parameter spaces}
+\res{https://doi.org/10.21099/tkbjm/1496164805}{T.\ Tanaka, \emph{On arithmetical bounds of Chow-forms}}, Thm.\ 3.1. For homogeneous equations of the expected height, the resultant with the necessary general hyperplane rows yields the complete intersection Chow form with multiplicities. Elimination of the two rows gives the line version used here.
+
+\res{https://arxiv.org/abs/1212.4862}{O.\ Benoist, \emph{On the birational geometry of the parameter space for codimension 2 complete intersections}}, Introduction and \S0.3, describes the bundle of generator classes. \res{https://doi.org/10.1017/S1474748021000384}{K.\ Ascher, K.\ DeVleming and Y.\ Liu, \emph{K-moduli of curves on a quadric surface and K3 surfaces}}, \S6, use its Chow graph for $(2,d)$. Page 3 compares this type of graph to ordered equations.
+
+\res{https://stacks.math.columbia.edu/tag/01OF}{Stacks Project, Tag 01OF} gives the Rees construction of blowups. \res{https://stacks.math.columbia.edu/tag/0470}{Tag 0470} gives flatness for fiberwise regular sequences in a flat ambient family locally of finite presentation. For p.\ 13 see \res{https://stacks.math.columbia.edu/tag/051S}{Tag 051S} on generic freeness and \res{https://stacks.math.columbia.edu/tag/02QA}{Tag 02QA} on lengths and determinants.
+
+\sub{Compactifications and torus embeddings}
+\res{https://arxiv.org/abs/math/0412329}{J.\ Tevelev, \emph{Compactifications of subvarieties of tori}}, Thms.\ 1.2, 1.4, 1.5. A closed subvariety of a torus admits a proper closure with faithfully flat multiplication. Smooth multiplication defines \sch ness. \res{https://arxiv.org/abs/math/0702505}{P.\ Hacking, S.\ Keel and J.\ Tevelev, \emph{Stable pair, tropical, and log canonical compact moduli of del Pezzo surfaces}}, Def.\ 1.9 and Thm.\ 1.12, give the \hubs{} property for connected arrangement complements. Their log canonical model is a tropical visible contour.
+
+\res{https://www.ma.imperial.ac.uk/~dhelm/monodromy.pdf}{D.\ Helm and E.\ Katz, \emph{Monodromy filtrations and the topology of tropical varieties}}, Prop.\ 3.10 in the linked manuscript, tests smoothness of all initial degenerations. \res{https://arxiv.org/abs/0902.2009}{M.\ Luxton and Z.\ Qu, \emph{On tropical compactifications}}, Lemma 2.13, passes \sch ness to the intrinsic torus. Their Thm.\ 1.4 permits shrinking in characteristic zero, which changes the question.
+
+\sub{Fans and the quartic}
+M.\ Kapranov, B.\ Sturmfels and A.\ Zelevinsky, \emph{Quotients of toric varieties}, Math.\ Ann.\ 290 (1991), Thm.\ 2.1(a), describes the normalized ambient quotient. See also \res{https://doi.org/10.1007/s00209-022-03047-y}{S.\ Di Rocco and L.\ Schaffler}, \S3.1 and Prop.\ 3.7 for equal factors, and \res{https://arxiv.org/abs/0707.1801}{A.\ Gibney and D.\ Maclagan}, \S3, for the closure of a torus-invariant subscheme's quotient.
+
+\res{https://webhomes.maths.ed.ac.uk/~v1ranick/papers/gelkapzel.pdf}{I.\ Gelfand, M.\ Kapranov and A.\ Zelevinsky, \emph{Discriminants, Resultants, and Multidimensional Determinants}}, Ch.\ 8, Thms.\ 3.1--3.2, identify the extreme cycles from coherent triangulations. The configuration $0,1,3,4$ spans the integer lattice. Compare the project's \repo{arguments/torus/chow_quotient_fan_and_blowup_comparison.md}{four orbit limits} and \repo{arguments/equations/chow_polytope_rigidity.md}{proof of full polytope rigidity}.
+
+\pagenote{Earlier project notes \emph{The order of the Chow form} and \emph{What a four-sheeted cover forgets} analyze equal-degree pencils with extra open conditions. The tests here use the original ordered graph. The argument on p.\ 6 adapts the earlier order calculation. The family on p.\ 4 specifically uses the retained choice of generators.}
+\end{document}

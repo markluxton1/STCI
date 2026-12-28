@@ -1,0 +1,380 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,top=.92in,bottom=.88in,left=.93in,right=.93in,headheight=21pt,headsep=12pt,footskip=28pt]{geometry}
+\usepackage{xcolor,graphicx,tikz,booktabs,array,microtype,fancyhdr}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{172C3B}
+\definecolor{sea}{HTML}{006B68}
+\definecolor{clay}{HTML}{A44224}
+\definecolor{muted}{HTML}{4A6170}
+\definecolor{paper}{HTML}{EAF4F2}
+\definecolor{rulecol}{HTML}{BCD2D2}
+\usepackage[pdfencoding=auto,colorlinks=true,urlcolor=sea,linkcolor=sea,
+pdftitle={What the two attachments leave undetermined},
+pdfauthor={STCI research note}]{hyperref}
+\input{glyphtounicode}\pdfgentounicode=1
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\fontsize{8.6}{10}\selectfont\color{sea}STCI\quad\textcolor{rulecol}{/}\quad CONTRACTION FIBERS}
+\fancyhead[R]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}RATIONAL QUARTIC\qquad 12 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}Longitudinal motion and projective linkage}
+\fancyfoot[R]{\sffamily\bfseries\small\color{sea}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .6pt\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.9pt plus .4pt minus .6pt}
+\linespread{1.058}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\GG}{\mathbf G}
+\newcommand{\CC}{\mathbf C}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\Pc}{\mathcal P}
+\newcommand{\calI}{\mathcal I}
+\newcommand{\rr}{\mathrm{red}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Proj}{\operatorname{Proj}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\len}{\operatorname{length}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\kk}{\Bbbk}
+\newcommand{\full}{\widehat X}
+\newcommand{\head}[2]{
+\pdfbookmark[1]{#2}{p\thepage}{\sffamily\bfseries\fontsize{9.5}{11}\selectfont\color{clay}#1\par}\vspace{1pt}
+{\sffamily\bfseries\fontsize{21}{24.8}\selectfont\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\sffamily\bfseries\large\color{sea}#1\par}\vspace{-2pt}}
+\newcommand{\key}[1]{\textbf{\color{ink}#1}}
+\newcommand{\claim}[1]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{paper}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\sources}[1]{\par\vfill\noindent{\color{rulecol}\rule{\linewidth}{.55pt}}\par\vspace{-2.5pt}
+{\sffamily\color{muted}\fontsize{9}{11.65}\selectfont\raggedright #1\par}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1.md}{#2}}
+\newcommand{\tor}[2]{\repo{arguments/torus/#1}{#2}}
+\newcommand{\res}[2]{\repo{results/#1}{#2}}
+\newcommand{\st}[1]{\href{https://stacks.math.columbia.edu/tag/#1}{#1}}
+\newcommand{\dotsep}{\enspace\textcolor{clay}{$\cdot$}\enspace}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{6.8pt}
+\setlength{\belowdisplayskip}{6.8pt}
+\setlength{\abovedisplayshortskip}{3.4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+
+\newcommand{\NN}{\mathcal N}
+\newcommand{\Ann}{\operatorname{Ann}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\cH}{\mathcal H\!om}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\linkref}{\href{https://arxiv.org/pdf/math/0003075}{Franco--Kleiman--Lascu, \emph{Gherardelli linkage and complete intersections}}}
+\newcommand{\ferrand}{\href{https://arxiv.org/pdf/math/0501036}{Manolache, \emph{Linkage extensions}, Thms.~2.4 and 2.10}}
+\newcommand{\casnati}{\href{https://arxiv.org/pdf/math/0106104}{Casnati--Catanese, \emph{Quadratic sheaves and self-linkage}}}
+\pdfbookmark[1]{What the two attachments leave undetermined}{intro}
+{\sffamily\bfseries\fontsize{25}{29}\selectfont What the two attachments\\leave undetermined\par}
+\vspace{5pt}
+{\large Two complete intersections can have the same contracted finite scheme, the same torus marking and the same attachments to the endpoint surfaces, yet differ even as abstract schemes. The lost information is how functions on the contraction vary along a quartic.\par}
+\vspace{5pt}
+
+\sub{The geometry in one instance}
+Think of a thickened curve $Y$ that stays fixed in the transverse plane. Double it by keeping a line quotient of its two conormal directions as a square-zero layer. As we travel along the quartic, this quotient can turn. At the ends we know which direction survives. The intervening map can have many different inverse images of a given direction.
+
+For a family of $(8,8)$ complete intersections the two ends and the entire marked algebra leave \key{33 parameters} after longitudinal rescaling. We will exhibit two members where the embedding dimension of the projective curve jumps to three at eight versus sixteen interior points on \emph{each} supporting quartic. Even the order-19 embedded neighborhoods at both ends of the separated family agree.
+
+\begin{center}
+\begin{tikzpicture}[x=.715cm,y=.68cm,>={Stealth[length=1.5mm]},every node/.style={font=\small\sffamily}]
+\fill[paper,rounded corners=2pt](-.47,0) rectangle (9.47,.89);
+\fill[clay!10,rounded corners=2pt](9.53,0) rectangle (20.47,.89);
+\foreach \i in {0,...,20}{\node[inner sep=0pt] at (\i,.445){$\scriptstyle\i$};}
+\node[sea,font=\bfseries\small\sffamily] at (4.5,1.42){From the jet at zero};
+\node[clay,font=\bfseries\small\sffamily] at (15,1.42){From the jet at infinity};
+\draw[->,ink,line width=.8pt] (9,-.06) .. controls (9,-.65) and (10,-.65) .. (10,-.06);
+\node[muted,font=\sffamily\small] at (10,-1){Multiplication by $r$ carries coefficient 9 across the divide.};
+\end{tikzpicture}\\[-2pt]
+{\small\color{muted}A section of $\OO(20)$ is visible in jets of orders $9$ and $10$ in the two local frames.\\The lists can still leave the relative scale of those frames undetermined.}
+\end{center}
+\sub{Three questions and their answers}
+\key{How much should we remember at the ends?} If we keep the maps restricting the same global functions to both endpoint neighborhoods, the sum of the two required jet orders is bounded by the largest splitting degree. The bound is sharp among actual complete intersections (pp.~2 and 6).
+
+\key{Which motions come from two surfaces?} In a class where the fixed part is itself a complete intersection, arbitrary lifts are maps of projective lines over a finite base. Actual complete intersections are exactly the motions supplied by a single homogeneous form shared by every label, including its nilpotents (pp.~3--6).
+
+\key{What reaches the single quartic?} Its fixed invariant part cannot be arithmetically Cohen--Macaulay in characteristic zero. In the case where this part is its own residual, the problem becomes one about lifting sections and perfectly pairing the failures of projective extension. The criterion on pp.~7--10 is necessary and sufficient in that case. It does not assume the invariant part is locally a complete intersection.
+
+\sources{Companion to \emph{Two ways to contract a translated quartic arrangement}, pp.~5--7 and 12. Throughout, $k$ is algebraically closed of characteristic zero. Parameter classifications concern embedded ideals over $k$, with the specified equivalences. No claim about the scheme structure of a moduli fiber is needed.\\
+Starting comparisons\quad \res{quartic_quintic_ideal_fiber}{R-0147, the rescaling family}\dotsep \tor{sign_source_controls}{Equation (AS7)}\dotsep \tor{residue_cycle_and_scheme}{Fixed cycles and different local algebras, \S4}}
+\newpage
+\head{01\quad RECONSTRUCTION}{How much of each end is enough?}
+Write $T=\Spec R$, $R=k[u^{\pm1},v^{\pm1}]$. On the open orbit surface the separated model uses
+\[
+ ([s:t],(u,v))\longmapsto [s^4:s^3t:ust^3:vt^4]=[z:x:y:w],\qquad r=t/s.
+\]
+For a pure curve $Z$ supported on translates, take the scheme closure $W\subset\PP^1\times T$ of its torus part. Then $\pi:W\to\PP^1$ is finite flat of rank $m$, the sum of the multiplicities. The scheme image in $\PP^3$ recovers $Z$ by purity. Set
+\[
+ \BB=\pi_*\OO_W\simeq\bigoplus_{i=1}^m\OO(\beta_i),\quad
+ \Lambda=H^0(\BB),\quad I_x=\ker(\Lambda\to\BB|_x),\quad L=\max_i\beta_i .
+\]
+The marking $R\to\Lambda$ generates $\BB$ over the line, so $\beta_i\ge0$. We fix $(R\to\Lambda,I_0,I_\infty)$ up to marked isomorphism. This retains the two attachments of the contracted $W$. The full image in the product of the quotient surface with the pencil base carries more information.
+
+\sub{The missing identification}
+Multiplication by $r$ gives $\tau:I_\infty\to I_0$. The exact sequence of the diagonal of the line, or evaluation on each summand, gives
+\[
+ 0\longrightarrow I_\infty\otimes\OO(-1)
+ \xrightarrow{\ t\,\mathrm{incl}-s\,\tau\ }\Lambda\otimes\OO
+ \longrightarrow\BB\longrightarrow0. \tag{1}
+\]
+The image is an ideal, so knowing $\tau$ recovers the algebra and the embedded $W$. The coordinate $r$ is fixed here. Forgetting its scale permits a common dilation. Changing the chosen identification of a lift with the marked algebra just conjugates the arrows in (1).
+
+\claim{Keep the two jets of $W$ through orders $j_0,j_\infty\ge0$ \emph{and} their evaluation maps from $\Lambda$. If $j_0+j_\infty\ge L$, these determine $\tau$ and hence $Z$.}
+
+Indeed for $f\in I_\infty$, compute $rf$ through order $j_0$ at zero. At infinity divide by $1/r$ to compute it through order $j_\infty-1$, with no condition there if $j_\infty=0$. The two restrictions determine the section uniquely since their total length is $j_0+j_\infty+1>L$. Equivalently the combined evaluation on $\Lambda$ with this last order dropped is injective. This can be checked directly without a splitting. A jet of order $j$ means restriction modulo the $(j+1)$st power of the parameter.
+
+This is a bound for guaranteed recovery. Particular families can be determined with less. The distinction in the figure on p.~1 comes from having to identify the coefficients of a \emph{product}, even when the two lists already distinguish every section.
+
+\sources{\tor{separated_longitudinal_cusp_cut}{Separated closure and projective recovery}\dotsep \res{torus_quotient_movement_bounds}{R-0072, quotient splitting}\dotsep \href{https://arxiv.org/pdf/1906.10290\#page=6}{Larson, Lemma~3.1, on the resolution of Str{\o}mme}. The interpolation argument works for any such finite flat family. It does not use linkage.}
+\newpage
+\head{02\quad THE FIXED PART AND ITS RESIDUAL}{Two transverse schemes control a third}
+Put $N=I_0+I_\infty$, $D=\Lambda/N$, $K=\Spec D$ and $h=\dim_kD$. Each positive summand of $\BB$ has two distinct evaluation hyperplanes. They span all its sections. On a constant summand both kernels vanish. Hence $N$ generates the positive part $\NN$ of $\BB$, and
+\[
+       0\longrightarrow\NN\longrightarrow\BB\longrightarrow
+       D\otimes\OO\longrightarrow0,\qquad H^0(\NN)=N .
+\]
+This is a sequence of an ideal and its quotient. The marking surjects onto $D$. Any constant quotient kills the positive summands, so $K$ is the \emph{largest} transverse scheme with $\PP^1_K\subset W$. Its projective image $Y_D$ is a pure invariant curve of degree $4h$. Here $Y_D$ always denotes a curve in $\PP^3$.
+
+At the opposite extreme set $P=\ker(R\to\Lambda)$ and $J=\ker(R\to D)$. Then $\Spec(R/P)$ is the \emph{smallest} constant transverse scheme containing every slice of $W$. In $T$ the first scheme is the intersection of the slices, and the second their scheme-theoretic union. Indeed equations of $W$ vanish on the product with an intersection of all slices, by testing coefficients in a basis of the finite quotient. Conversely an equation vanishing on every slice vanishes in $\BB$ by local freeness. Both schemes depend only on the marked contraction.
+
+\sub{Where the residual must live}
+Suppose $Z$ is an actual CI. Link $Y_D$ inside $Z$, obtaining the residual with ideal $\calI_Z:\calI_{Y_D}$. Its smallest constant transverse host has ring
+\[
+                  E=R/(P:J)=R/\Ann_R N,\qquad
+                  \dim_k E\ \ge\ m-h.                                  \tag{2}
+\]
+Indeed over $k(r)$ let $B$ be the generic fiber algebra of $W$. Its kernel from $R$ is $P$ by flatness. The ideal of $Y_D$ is $JB$ and the residual has algebra $B/\Ann_B(JB)$. Its kernel from $R$ is precisely $P:J$. Also $J$ generates $\NN$ as a sheaf, so annihilating $J$ on $W$ is equivalent to annihilating $N$. Artin Gorenstein duality gives residual length $m-h$. Purity extends the containments from the generic point.
+
+\claim{Equality in (2) means the residual itself is invariant. It must then lie inside $Y_D$, so $N^2=0$. Conversely $N^2=0$ implies $J^2\subset P$, hence $m-h\le\dim_k E\le h$. If $2h=m$, square-zero is exactly self-linkage of $Y_D$ in $Z$.}
+
+For equality, the surjection from $E\otimes k(r)$ to the residual algebra is an isomorphism. Conversely every constant residual gives equality. In the half-length case the surjection $D\to E$ is an isomorphism. This detects self-linkage before recovering $\tau$. More generally, strict inequality in (2) detects variation in the residual even when we cannot reconstruct a single one of its slices. The constant case $h=m$ has empty residual.
+
+\sources{\res{constant_embedded_orbit_image}{R-0051, pure images of embedded quotients}\dotsep \linkref, \S2\dotsep \casnati, Def.~1.1 and Rem.~1.2. The host $R/P$ is attached to this family and can be smaller than the \tor{full_transverse_chow_pullback_envelope}{envelope from cycle multiplicities alone}.}
+
+\newpage
+\head{03\quad ONE ENTIRE FIBER}{All motions over two fixed directions}
+Suppose $Y=V(U,Q)$ is an invariant complete intersection supported entirely on translated quartics. Allow nonreduced structure. With weights $(0,1,3,4)$ assume $U,Q$ have respective degrees $d,b$ and weights $d,3b$, where $b<d<3b$. Put
+\[
+ p=U(1,1,u,v),\quad q=Q(1,1,u,v),\quad J=(p,q),\ D=R/J,
+ \quad c=d-b,\ \nu=3b-d,\ M=\nu+4c.
+\]
+Then $Y=Y_D$, by invariance and purity. The two basis directions of $J/J^2\simeq D^2$ will be $q,-p$. Write $V=H^0(\PP^1_D,\OO(M))=D[r]_{\le M}$ in the finite chart.
+
+\sub{Fixing the marked algebra}
+Start with $V$ as a square-zero ideal over $D$. Mark $q$ by $1\in V$ and $-p$ by $r^M$. Take $I_0,I_\infty$ to be the kernels of the constant and leading coefficients on $V$. These prescriptions make sense even for nonreduced $D$. Explicitly, for the indicated map $\mu:J/J^2\to V$, the ring is
+\[
+ \Lambda=\big((R/J^2)\ltimes V\big)\big/\{(x,-\mu(x)):x\in J/J^2\}.       \tag{3}
+\]
+Here $R/J^2$ acts through $D$ on $V$. The vector marked by $q$ is distinct from the ring unit. This description does not require a splitting of the ring onto $D$.
+
+\claim{All embedded lifts of these records are exactly the generating pairs of sections
+\[
+  q\mapsto A,\quad -p\mapsto B,\qquad A,B\in H^0(\PP^1_D,\OO(M)),
+  \qquad [A:B](0)=[1:0],\quad [A:B](\infty)=[0:1],
+\]
+modulo a common $D^\times$. These are maps of projective lines over $\Spec D$. Both endpoint equalities hold over the entire finite base.}
+
+Indeed the pairs define quotients of the conormal of $\PP^1_D$ in $\PP^1\times T$. Quotient $R/J^2\otimes_k\OO$ by the kernel in its square-zero ideal. The result is finite flat, an extension of $D\otimes\OO$ by $\OO_{\PP^1_D}(M)$. Global sections give (3) with $1,r^M$ replaced by $A,B$. The basis change fixing $r,\ldots,r^{M-1}$ and making those replacements is invertible and preserves both evaluation kernels. Hence every pair gives the same records. The quotient line is intrinsic, so its frame accounts for exactly the common unit.
+
+Geometrically the ring sees the two marked sections in a free module, together with the two evaluation hyperplanes. A change of basis in that module can forget how the intervening values depend on the point of the line. The converse follows on p.~5.
+
+\sources{\res{invariant_translated_cycle_degree_types}{R-0117, invariant CI degree types}\dotsep \href{https://stacks.math.columbia.edu/tag/0C6R}{Conormal sequence for a first-order thickening}. This is the conormal quotient construction of doubling. The line is a sheaf on $\PP^1_D$. The double itself need not retract onto $\PP^1_D$.}
+\newpage
+\head{04\quad THE PROJECTIVE CONDITION}{One form must supply every direction}
+To finish the converse on p.~4, use (1) for any lift with those records. Restricting to $V=N$ gives
+\[
+ 0\longrightarrow I_\infty\otimes\OO(-1)
+ \longrightarrow V\otimes\OO\longrightarrow\NN\longrightarrow0.
+\]
+The first map is $D$-linear between bundles of ranks $M,M+1$ over $\PP^1_D$, because $N^2=0$. Fiberwise injectivity over $k$ implies full rank modulo each maximal ideal of $D$. Otherwise lift a residue kernel vector with a unit entry and multiply by a nonzero socle element of that local block. This contradicts injectivity. Hence the cokernel is a line bundle, necessarily $\OO(M)$ by determinants. The marking generates it by $q,-p$, with the asserted endpoint values. This proves exhaustiveness.
+
+\sub{Which lifts have complete intersection images?}
+Put $S=k[z,x,y,w]$, with $S_i=0$ for $i<0$. The answer, with no degrees assumed for the sought CI, is exactly
+\[
+ \boxed{\quad Z_H=V(U+H Q,Q^2),\qquad
+ H\in S_c/Q S_{c-b},\quad H(0,0,0,1)\ne0.\quad}                  \tag{4}
+\]
+Every such pair is proper and has cycle $2[Y]$. On the torus the relation is
+\[
+ B=\lambda_H A,\qquad
+ \lambda_H=r^\nu H(1,r,ur^3,vr^4)\in D[r].
+\]
+Its constant is zero and its degree-$M$ coefficient is a unit. Thus $A=1,B=\lambda_H$ in the finite chart, homogenized to degree $M$, gives a generating pair. On the torus its ideal is exactly $(p+r^\nu Hq,q^2)$ with $H$ evaluated as above, since this ideal already contains $J^2$. Flat closure gives the claimed lift.
+
+Conversely p.~3 gives self-linkage. As $Y$ is subcanonical, the theorem of Franco--Kleiman--Lascu gives $Y=(F,G)$ and $Z=(F,G^2)$ for suitable homogeneous forms. Minimal generator degrees for $Y$ are $b,d$. The common equation cannot be $Q$ since $q$ survives at zero and flatness forbids a section supported only at the ends. Thus $F=U+H Q$ after scaling and $G$ is proportional to $Q$.
+
+The identity $B=\lambda_H A$ extends over the finite chart. Reducing modulo each maximal ideal, $A$ has no finite zero and $B$ has degree $M$. So $\lambda_H$ has unit leading coefficient, forcing the top condition. Even over $D$, degree comparison now makes $A$ constant. Two choices of $H$ give the same slope exactly when their difference vanishes on $Y$, hence lies in $Q S_{c-b}$ since $c<d$.
+
+The CI condition singles out a polynomial slope with prescribed weights. More stringently, the same $H$ must give it simultaneously on every local block of $D$. A separately chosen polynomial on each branch need not extend.
+
+\sources{\linkref, \href{https://arxiv.org/pdf/math/0003075\#page=5}{Thm.~3.2}. The theorem applies to a pure Cohen--Macaulay subcanonical codimension-two scheme in $\PP^n$, $n\ge3$, over algebraically closed $k$ of characteristic zero, including reducible and nonreduced schemes.}
+\newpage
+\head{05\quad A SHARP EXAMPLE}{When both endpoints agree to high order}
+In (4), dilation $r\mapsto ar$ scales a weight-$i$ part of $H$ by $a^{\nu+i}$. All exponents are positive, so stabilizers are finite. The CI family modulo this common dilation has dimension $\dim S_c-\dim S_{c-b}-1$. The unrestricted pairs on p.~4 have $(2M-1)\dim_k D$ parameters \emph{before} dilation, by normalizing $A(0)=1$.
+
+Take $4\mid b$, $b>0$, and
+\[
+ P_b=x^b-z^{3b/4}w^{b/4},\qquad Q=y^b-z^{b/4}w^{3b/4},\qquad U=P_b^2 .
+\]
+The only boundary points are the endpoints. The torus equations for the support are $1-v^{b/4}=u^b-v^{3b/4}=0$, with independent differentials. Thus there are $b^2/4$ labels, each doubled in $Y$ and quadrupled in $Z_H$. Here $d=2b$, $M=5b$, and $L=M$ since the bundle extension on p.~4 splits over $k$. At $b=4$ the CI dimension after dilation is $35-1-1=33$. The general dimension $\binom{b+3}{3}-2$ is unbounded.
+
+\sub{Different curves with the same embedded jets}
+Use $H_i=(z^{b/2}+w^{b/2})^2+(i-1)w^b$ for $i=1,2$. On each reduced label,
+\[
+          \lambda_i=r^b(1+2r^{2b}+i r^{4b}).
+\]
+Writing $X=r^{2b}$ gives $(1+X)^2$ versus $1+2X+2X^2$. The first slope has $2b$ distinct interior zeros, the second $4b$. Along the punctured quartic the differentials of the two equations are $H_i\,dQ$ and zero, with $dQ\ne0$. Thus these zeros are exactly the points of embedding dimension three there. Both curves have the same endpoint count of such points, one at $b=4$ and two for $b>4$. Indeed $dQ$ vanishes at $p_0$, while at $p_\infty$ both $H_i$ are nonzero and $dQ$ vanishes just when $b>4$. The distinct total counts imply abstract nonisomorphism.
+
+Over the \emph{full} $D$, the slopes differ by $v^b r^M$. The graph near zero uses $\lambda_i$, and near infinity uses its reciprocal. Their differences vanish to order $M$ at the respective ends. Thus both embedded jets agree through order $M-1$. At order $M$ the jet at zero recovers the entire polynomial slope. This statement alone does not compare the evaluation maps.
+
+\sub{Even the evaluation maps can agree}
+For $j_0+j_\infty<M$ identify the two copies of $V$ as follows. Write $x'=1/r$, $h_i=(x')^M\lambda_i(1/x')$. Keep coefficients below $M-j_\infty$ fixed. On the high coefficients, written as $(x')^M f(1/x')\bmod (x')^{j_\infty+1}$, multiply by $h_2/h_1$. The two coefficient ranges are disjoint since $j_0<M-j_\infty$. The change fixes $1$ and sends $\lambda_1$ to $\lambda_2$, since only their top coefficients differ. It is invertible and induces a marked isomorphism by (3). It preserves evaluation in frame $q$ at zero and in frame $-p$ at infinity, where the value is $f/\lambda_i$. This proves sharpness of p.~2.
+
+\sources{At $j_0+j_\infty=L-1$ the two unshortened evaluations together are already injective. Dividing by the parameter at infinity costs exactly one coefficient. The jet statements concern $W$ in $\PP^1\times T$, without identifying the full two-pencil graphs.}
+
+\newpage
+\head{06\quad BEYOND AN INVARIANT COMPLETE INTERSECTION}{The obstruction to lifting sections}
+Now allow \emph{any} finite embedded quotient $D$ of $R$ and put $Y=Y_D$. For this section $D$ may even define a smaller fixed part inside the maximal one. The finite image theorem makes $Y$ locally Cohen--Macaulay. Also $H^0(\OO_Y)=k$. Indeed global functions pull back injectively to constants in $D$ on $\PP^1_D$. Such a constant in the image chart $k[r,ur^3,vr^4]$ is a scalar.
+
+Fix prospective degrees $a,b$ with $ab=2\deg Y$ and put $\ell=a+b-4$. Seek actual complete intersections in which $Y$ is its own residual. Let
+\[
+ M_n=H^1(\PP^3,\calI_Y(n))=
+ \frac{H^0(Y,\OO_Y(n))}{\im H^0(\PP^3,\OO(n))},
+ \qquad \mathcal F=\omega_Y(-\ell).
+\]
+Here $M_\bullet$ is the Rao module of $Y$, unrelated to the integer $M$ on pp.~4--6. It measures sections that glue on the curve but have no ambient polynomial lift.
+
+\sub{The parameter space}
+Noether linkage identifies $\calI_Y/\calI_Z$ with $\mathcal F$. Thus the possible doubles are governed by a single conormal map
+\[
+       \phi\in\Hom_Y(\calI_Y/\calI_Y^2,\mathcal F).
+\]
+Use the same letter for the induced map from $\calI_Y$. Its cohomology map
+\[
+ \delta_n:M_n\longrightarrow H^1(\mathcal F(n))
+              \simeq H^0(\OO_Y(\ell-n))^\vee
+\]
+measures whether a section of $Y$ lifts across the double. When $M_\ell=0$ its values annihilate ambient polynomials, so the target may be replaced by $M_{\ell-n}^\vee$.
+
+\claim{The CI ideals sought are in bijection with the projective classes $[\phi]$ satisfying all three conditions below. The ideal sheaf is $\ker(\calI_Y\to\mathcal F)$.
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\item $M_\ell=0$.
+\item Every map $H^0(\calI_Y(n))\to H^0(\mathcal F(n))$ is onto.
+\item All induced pairings $M_n\times M_{\ell-n}\to k$ are perfect.
+\end{enumerate}}
+The tests define an open set, possibly empty. For the second, test just the degrees of generators of the finitely generated section module of $\mathcal F$. The Rao module has finite length. Both maps vary linearly with $\phi$.
+
+In particular each rank requirement can be investigated separately in the same vector space. If every individual open condition is attainable and $M_\ell=0$, irreducibility gives a single map attaining them all, before prescribing the marking.
+
+\sources{\linkref, Prop.~2.3\dotsep \casnati, Rem.~1.2 and Thm.~2.4. Compare the \tor{self_linkage_spectral_pairing}{graded duality for reduced all-double support, \S3}. The open set describes self-links of $Y$ before fixing the entire marked contraction.}
+\newpage
+\head{07\quad THE CONVERSE}{Why the two lifting conditions suffice}
+For a surjective $\phi$ the kernel gives a pure double $Z$ with sequences
+\[
+ \begin{aligned}
+ 0&\to\calI_Z\to\calI_Y\to\mathcal F\to0,\\
+ 0&\to\mathcal F\to\OO_Z\to\OO_Y\to0 .
+ \end{aligned}                                                       \tag{5}
+\]
+Purity follows from the second sequence and the Cohen--Macaulay property of its ends. Its kernel is square-zero. The connecting map on sections of $\OO_Y(n)$ is $\delta_n$ after taking the quotient by ambient polynomials. This follows by choosing local ambient lifts and applying $\phi$ to their differences.
+
+\sub{Why the pairing is alternating}
+When $M_\ell=0$, multiplying a section by an ambient polynomial of complementary degree gives a section that lifts. This proves the factorization on p.~7 by duality. For any two sections of complementary degrees, their product also lifts. Modulo $\calI_Y^2$, differences of local product lifts obey the product rule. Applying $\phi$ and taking trace in $H^1(\omega_Y)$ therefore gives
+\[
+                 \langle x,y\rangle_\phi+\langle y,x\rangle_\phi=0 .
+\]
+The pairing is balanced over the homogeneous coordinate ring, since multiplication can be transferred from one entry to the other. Both arguments work for arbitrary $\phi$ using ambient lifts modulo $\calI_Y^2$.
+
+\sub{Necessity and sufficiency}
+For an actual self-link, linkage gives (5). Since $Z$ is arithmetically Cohen--Macaulay (ACM), condition 2 holds and each $\delta_n$ is injective. At $n=\ell$ the next map $H^1(\omega_Y)\to H^1(\OO_Z(\ell))$ is dual to restriction on constants and is an isomorphism. Thus $M_\ell=0$. Injectivity in complementary degrees now gives perfection.
+
+Conversely condition 2 implies surjectivity of sheaves by twisting sufficiently high. Conditions 2 and 3 give $H^1_*(\calI_Z)=0$ from (5). Dualizing the second sequence and twisting gives
+\[
+          0\to\mathcal F\to\omega_Z(-\ell)\to\OO_Y\to0 .
+\]
+The unit lifts since the dual boundary $H^0(\OO_Y(\ell))\to H^1(\omega_Y)$ is zero by condition 1. Multiplication by a lift identifies the second row of (5) with this dual sequence. Explicitly the quotient map restricts a functional to the ideal $\mathcal F$. The lift acts there as the identity by construction. For $x\in\mathcal F$, multiplying the lift by $x$ evaluates it at $x$, giving $x$ in the left-hand term by canonical biduality. Hence $\omega_Z\simeq\OO_Z(\ell)$.
+
+\sources{Duality for pure curves\quad Stacks \st{0FVU}\dotsep \ferrand. Local Gorensteinness alone does not give the global twist. The unit lift supplies the global identification. The last step and the prescribed marking follow on p.~9.}
+\newpage
+\head{08\quad RETURN TO THE CONTRACTION}{Recovering the marked fiber from the double}
+An ACM subcanonical curve in $\PP^3$ is a CI. Indeed its graded canonical module is a shift of its coordinate ring by the section description and ACM. Its last Betti number is one, so the codimension-two resolution has two ideal generators. Their sum of degrees is $\ell+4$ and their product is $2\deg Y$, giving precisely $a,b$. In (5) the ideal $\mathcal F$ is faithful over $\OO_Y$, so its annihilator in $\OO_Z$ equals itself. This proves self-linkage. Maps with the same kernel differ by an automorphism of $\mathcal F$, necessarily a scalar since $\mathcal{E}nd_Y(\omega_Y)=\OO_Y$ and $H^0(\OO_Y)=k$.
+
+\sub{Keeping the two attachments}
+Suppose a particular marked contraction is prescribed with $N^2=0$ and $2\dim_k D=m$, using the notation of p.~3. There is a direct way to impose its marking on the open set of p.~7. On $\GG_m$ the invariant curve is the product with $\Spec D$. Trivialize the longitudinal dualizing factor by $dr/r$ and the twist by $z$. Write $J=\ker(R\to D)$ and $D^\vee=\Hom_k(D,k)$. The restriction of $\phi$ is
+\[
+ f:(J/J^2)\otimes_k\OO_{\GG_m}\longrightarrow D^\vee\otimes_k\OO_{\GG_m}.
+\]
+Extend the image across the two endpoints by taking the sheaf $\cE$ generated by these same sections inside $j_*(D^\vee\otimes_k\OO_{\GG_m})$, where $j:\GG_m\hookrightarrow\PP^1$. This convention retains their actual orders at the two ends. It gives a vector bundle since it is coherent and torsion-free on the line.
+
+\claim{Keep exactly those $[\phi]$ for which there is a $D$-linear isomorphism $H^0(\cE)\simeq N$ carrying $f$ on constant classes to the given marking $J/J^2\to N$, and carrying the two evaluation kernels to $I_0,I_\infty$.}
+
+Indeed quotient $(R/J^2)\otimes_k\OO$ by the kernel of the map from $(J/J^2)\otimes_k\OO$ onto $\cE$. The result is flat, an extension of $D\otimes\OO$ by $\cE$, and agrees with the double on the torus. Thus it is the separated closure. Its global ring is precisely (3) with $V=H^0(\cE)$, since constants in $D$ lift through $R$. The test forces the two evaluation kernels to span $H^0(\cE)$, so no extra constant part survives. Conversely an isomorphism of marked contractions restricts to the displayed isomorphism.
+
+\sub{When the fixed part is maximal}
+If only maximality of $D$ is prescribed, the exact condition is $H^0(\cE^\vee)=0$. Equivalently, the dual images of the rows $f(r)$ in $(J/J^2)^\vee$ have zero common intersection. A constant functional factoring through each row kills the kernel bundle on a dense open and hence everywhere. The converse follows by dualizing the generating quotient. This separates a fixed direction from a direction that really moves.
+
+\sources{The prescribed-marking condition is a further restriction on the open set. No openness for a fixed marked algebra is asserted. The test uses the $D$-module and the images of the conormal classes even when the square-zero algebra has no chosen splitting.}
+
+
+\newpage
+\head{09\quad THE TWO ENDPOINT CHARTS}{What a single functional must do}
+The pairing on p.~7 can be defined before choosing either surface. Let $\mathcal C=\calI_Y/\calI_Y^2$ and let $Y^{(1)}$ be the first neighborhood cut out by $\calI_Y^2$. Its square-zero ideal is $\mathcal C$. Set $V_\ell=H^1(Y,\mathcal C(\ell))$. The connecting map from the first neighborhood is
+\[
+ \partial_n:H^0(\OO_Y(n))\longrightarrow H^1(\mathcal C(n)).
+\]
+By Serre duality the space of conormal maps on p.~7 is precisely $V_\ell^\vee$. No local freeness of $\mathcal C$ is needed.
+
+\sub{The two intrinsic products}
+Assume $M_\ell=0$. The following maps take values in the same space $V_\ell$.
+\[
+\begin{aligned}
+ M_n\times M_{\ell-n}&\longrightarrow V_\ell,
+    & (x,y)&\longmapsto y\,\partial_n x,\\
+ H^0(\calI_Y(n))\times H^1(\OO_Y(\ell-n))&\longrightarrow V_\ell,
+    & (F,\eta)&\longmapsto (F\bmod\calI_Y^2)\,\eta.
+\end{aligned}
+\]
+The first uses representatives. Products in complementary degrees lift from projective space, so their boundary vanishes. The product rule on p.~8 proves alternation and independence of the representatives even before taking a scalar trace.
+
+\claim{A self-link of the specified degrees exists exactly when some linear functional on $V_\ell$ makes the first product perfect and the second have zero right kernel in every degree, assuming $M_\ell=0$ and $ab=2\deg Y$.}
+
+Indeed naturality of duality identifies the first evaluation with $\delta_n$ and the second with the section map paired against its dual target. In particular, any section on $Y$ that lifts to $Y^{(1)}$ but fails to lift to an ambient polynomial precludes a self-link. Such a section would lift to every intermediate $Z$, contradicting ACM.
+
+\sub{Where the geometry enters}
+A section on $Y$ is given by expressions at the two ends that agree on the punctured curve. Their first-order lifts can disagree on the overlap. Multiplying this discrepancy by a second section gives the first product. A polynomial vanishing on $Y$ already has a well-defined first normal term on both charts. Multiplying that term by an overlap class gives the second product. The same functional must detect both kinds of information.
+
+There is a useful simplification for any viable candidate. The second condition at $n=0$ forces $H^1(\OO_Y(\ell))=0$ because $H^0(\calI_Y)=0$. Along with $M_\ell=0$ this identifies $V_\ell$ with $H^1(\OO_{Y^{(1)}}(\ell))$ by the first-neighborhood sequence. Thus its dual really does measure the new overlap classes introduced by thickening $Y$.
+
+\sources{\href{https://stacks.math.columbia.edu/tag/0FVU}{Stacks, Lemma 48.27.1(6), duality for proper schemes over fields}\dotsep \href{https://stacks.math.columbia.edu/tag/01X8}{\v{C}ech cohomology for affine covers}. This formulation uses the actual first neighborhood of $Y$ in $\PP^3$. It requires no smooth carrier and no hypothesis of normal flatness.}
+\newpage
+\head{10\quad THE SINGLE QUARTIC}{What the contraction asks of a single label}
+For a hypothetical CI on $C=[s^4:s^3t:st^3:t^4]$, any nonempty invariant subcurve $Y_D$ has first moment $\dim_k D\ne0$. It is invariant under the sign involution, so R-0084 rules out ACM for $Y_D$. This uses symmetry of the \emph{fixed part} alone. A self-linked $Y_D$ could not even be subcanonical by the theorem on p.~5. This is precisely where the explicit classification on pp.~4--6 stops.
+
+\sub{When does a fixed half occur?}
+The criterion on p.~7 applies whenever $N^2=0$ and $2h=m$. It can also apply without that equality. Suppose the generic transverse algebra is curvilinear, $m$ is even and $h\ge m/2$. The algebra $k(r)[e]/(e^m)$ has a unique quotient of each length. Hence the length-$m/2$ truncation of $D$ is fixed. Its ideal on the generic CI equals its own annihilator, and purity extends this equality. Use this truncation as $D$ below, even if the full intersection of the two surfaces is larger.
+
+\sub{The products directly from the two ends}
+In $D[r^{\pm1}]$ take the two rings and their common frame change
+\[
+ A_0=k[r,ur^3,vr^4],\qquad
+ A_\infty=k[(u/v)r^{-1},v^{-1}r^{-3},v^{-1}r^{-4}],\qquad g=vr^4 .
+\]
+Let $A_i^+$ be the $k$-algebras given by the same monomials in $(R/J^2)[r^{\pm1}]$, with $J=\ker(R\to D)$. Put $W'=(J/J^2)[r^{\pm1}]$. The affine cover $z\ne0,w\ne0$ gives
+\[
+ M_n=\frac{A_0\cap g^n A_\infty}{\{F(1,r,ur^3,vr^4): F\in S_n\}},
+ \qquad
+ V_\ell=\frac{W'}{(A_0^+\cap W')+g^\ell(A_\infty^+\cap W')}.
+\]
+Here $A_i^+$ are the restriction images of the first neighborhood. Their intersections with $W'$ are the images of the conormal, since a reduction vanishing on the torus vanishes on the pure $Y$. Endpoint torsion has zero restriction and does not affect this cokernel. Subtracting two lifts in $A_0^+,g^n A_\infty^+$ using $g$ over $R/J^2$ gives $\partial_n$ modulo the analogous denominator for $n$. For the second product use $H^1(\OO_Y(j))=D[r^{\pm1}]/(A_0+g^jA_\infty)$.
+
+\claim{The next question concerns the first product on p.~10 for $D$ supported at $(1,1)$. Can any scalar evaluation pair all the missing sections perfectly? Every cyclic submodule must be isotropic since $\langle fx,gx\rangle=\langle x,fgx\rangle=\langle gx,fx\rangle$. A nonzero cyclic Rao module cannot work.}
+
+\sources{\res{chow_acm_parity_vanishing}{R-0084, sign symmetry}\dotsep \res{constant_embedded_orbit_image}{R-0051, affine charts}\dotsep \res{torus_quotient_movement_bounds}{R-0072, movement bounds}. A fixed half has not been proved to exist in general. When the residual moves, (2) still locates it, but the two sides of linkage can differ. No limiting scheme has been assumed to stay a CI.}
+\end{document}

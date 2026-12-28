@@ -1,0 +1,258 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.92]{helvet}
+\usepackage[letterpaper,top=.89in,bottom=.86in,left=.92in,right=.92in,headheight=21pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{xcolor,graphicx,tikz,microtype,fancyhdr}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{1B2C37}
+\definecolor{sea}{HTML}{006963}
+\definecolor{clay}{HTML}{A64629}
+\definecolor{muted}{HTML}{455F70}
+\definecolor{tint}{HTML}{EDF6F3}
+\definecolor{rulec}{HTML}{B4D0CC}
+\usepackage[pdfencoding=auto,colorlinks=true,urlcolor=sea,linkcolor=sea,
+pdftitle={What a moving plane can recover},pdfauthor={STCI research note}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\fontsize{8.6}{10}\selectfont\color{sea}STCI\quad\textcolor{rulec}{/}\quad THE RATIONAL QUARTIC}
+\fancyhead[R]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}CHARACTERISTIC ZERO\qquad 12 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}What a moving plane can recover}
+\fancyfoot[R]{\sffamily\bfseries\small\color{sea}\thepage\quad\textcolor{rulec}{/}\quad 7}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulec}\leaders\hrule height .55pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt plus .4pt minus .5pt}
+\linespread{1.041}\raggedbottom\setlength{\emergencystretch}{2em}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\II}{\mathcal I}
+\newcommand{\kk}{\Bbbk}
+\newcommand{\soc}{\operatorname{Soc}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\red}{\mathrm{red}}
+\newcommand{\CI}{\mathrm{CI}}
+\newcommand{\res}[2]{\href{https://github.com/markluxton1/STCI/blob/0026455b175a388342b817b5544e461bc6291e79/research/#1.md}{#2}}
+\newcommand{\labelhead}[2]{\pdfbookmark[1]{#2}{pg\thepage}\par{\sffamily\bfseries\fontsize{9.5}{12}\selectfont\color{clay}#1\par}\vspace{1pt}{\bfseries\fontsize{22.8}{25.5}\selectfont #2\par}\vspace{1.5pt}}
+\newcommand{\minor}[1]{\par\vspace{3pt}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{sea}#1\par}\nopagebreak}
+\newcommand{\key}[1]{\textcolor{sea}{\textbf{#1}}}
+\newcommand{\callout}[1]{\par\vspace{2pt}\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{tint}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\setlength{\parskip}{4.5pt}#1\end{minipage}}\endgroup\par\vspace{1pt}}
+\newcommand{\sources}[1]{\par\vfill{\color{rulec}\hrule height .55pt}\vspace{6pt}{\color{muted}\raggedright\sffamily\fontsize{8.9}{11.4}\selectfont #1\par}}
+\newcommand{\proofdone}{\hfill\textcolor{sea}{$\square$}}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+\labelhead{01\quad / \quad NECESSARY MOTION}{What a moving plane can recover}
+
+Over an algebraically closed field of characteristic zero, can two surfaces meet set-theoretically in
+\[
+ C=[s^4:s^3t:st^3:t^4]\ \subset\ \PP^3_{[z:x:y:w]} \,?
+\]
+This remains open. The Chow point remembers a multiple of $C$. The question is what geometry a pair of equations would force along that cycle. Two families of planes give complementary answers. Planes through a fixed line detect motion of the base points after blowing up. A general plane in the full dual space can recover the surfaces from partial information. The recognition criterion is on pages 5--7.
+
+\minor{A branch must lose contact}
+Write $\tau[z:x:y:w]=[z:-x:-y:w]$. It acts on $C$ by $r\mapsto-r$ and fixes the disjoint line $L=V(z,w)$ pointwise. Suppose $V(F_a,G_b)_{\red}=C$. Write $\tau F=F\circ\tau$.
+\callout{\key{Branch theorem.} On the normalization of \emph{every} integral component $S$ of $V(G)$, the rational function $\tau F/F$ has a pole along a curve over $C$. Thus on at least one branch of $S$ above the generic point of $C$, the reflected surface has strictly less contact than $F$. The same holds with the two equations exchanged.}
+
+The established input is the repository's sign obstruction. A proper pair supported on $C$ cannot have even one equation spanning a $\tau$-stable line. In the first-jet formulation, such an equation would have zero normal derivative along $L$, whereas the determinant of the normal derivatives of $F,G$ has nonzero residue for a cycle supported on $C$.
+
+\textbf{Proof.} The denominator vanishes on $S$ precisely along $C$. With no pole over $C$, the ratio is regular on the normal projective surface, hence constant. At any point over $S\cap L$ its value is $(-1)^a$. The form
+\[
+                   F_+=\tfrac12\big(F+(-1)^a\tau F\big)
+\]
+would then agree with $F$ on $S$. Pairing $F_+$ with the irreducible equation of $S$ contradicts the sign obstruction. Finiteness of normalization makes every polar curve dominate $C$.\proofdone
+
+\minor{What survives after forgetting the equations}
+In $R=\OO_{\PP^3,\eta_C}$ take $J=(F^u,G^v)$ for \emph{any} positive integers $u,v$. Then
+\[
+               (\tau F)^u\notin\overline J,\qquad
+               (\tau G)^v\notin\overline J .
+\]
+Indeed, on the branch just found, $G$ vanishes and $\ord(\tau F)<\ord(F)$. Integral dependence would survive restriction to its discrete valuation ring, where the image of $J$ is principal and integrally closed. Thus even the integral closure of the transverse ideal has to move.
+
+\key{Size of the pole.} On the normalization of $S$ put $h=\tau F/F-(-1)^a$ and let $M$ be the pullback of a plane. For a general plane $H$ through $L$, the zeros of $h$ on $H$ include the full cut by $L$. Indeed $h$ lies in the ideal of $L$ at every base point. The cut is proper since the base is finite. A normal surface is Cohen--Macaulay, so local intersection lengths give $M\cdot(h)_\infty=M\cdot(h)_0\ge M^2=\deg S$.
+
+\sources{Status and inputs\quad \href{https://arxiv.org/pdf/1907.05472\#page=16}{Hartshorne--Polini, Example 7.10(1)}.
+\res{arguments/torus/sign_symmetry_and_actual_sources}{Sign obstruction, \S1}.
+\res{arguments/torus/spectral_jacobian_first_jet_bridge}{First-jet identity, \S4, (11)}.
+Compare \res{results/torus_quotient_movement_bounds}{R-0072} for movement of the embedded quotient. The branch and integral-closure conclusions here are deductions from those inputs.}
+
+\newpage
+\labelhead{02\quad / \quad THE PLANES THROUGH THE FIXED LINE}{Where the two pencils agree}
+
+Take powers to reach equal degree $d$. The pencil $f=[F:G]$ has degree $d$ on $L$. A general plane $H$ through $L$ is invariant under $\tau$ and meets $C$ in four points.
+
+\callout{\key{Another curve of agreement.} The two pencils on $H$ agree along $L$. They must also agree along a curve distinct from $L$ on which their common value varies. On a common resolution of the two plane pencils their fiber classes $A,B$ satisfy $A\cdot B>d$.}
+
+\minor{Why the agreement cannot come only from the fixed line}
+Each member $T$ is coprime to $\tau T$. A nonconstant greatest common divisor would span a $\tau$-stable line and cut out $C$ with another member, violating the sign obstruction.
+
+Write $R=F\,\tau G-G\,\tau F$. It is nonzero. Along $L$ its linear part is $zU+wV$ with $U,V$ binary forms of degree $2d-1$. These are not both zero. In fact, vanishing in either normal direction would make the derivative pair in that direction proportional to $(F|_L,G|_L)$. Coprimality and the smaller derivative degree would force both derivatives to vanish, contrary to the first-jet residue. Hence $R|_H$ contains $L$ simply for general $H$.
+
+Suppose every component left after removing $L$ has constant pencil value. If $U,V$ share a zero $p\in L$, the residual curve passes through $p$ for every general $H$. A component through $p$ must lie in $T\cap\tau T$ for the \emph{fixed} member of value $f(p)$. This proper intersection has only finitely many components. A curve other than $L$ belongs to at most one plane of our family.
+
+Thus $U,V$ have no common zero. Each $p\in L$ now singles out the plane whose residual curve meets $p$. This map to the plane pencil has degree $2d-1$. Paired with $f|_L$ it is birational onto its image, since the degree onto that image divides both $2d-1$ and $d$. A general residual curve therefore meets $L$ simply in $2d-1$ points with pairwise distinct $f$-values.
+
+Each component meets $L$ simply in just one point, so is a line. Each is invariant by uniqueness at its point of $L$. These lines must all pass through the isolated fixed point $H\cap V(x,y)$. That point lies outside $C$ and can have only one pencil value, a contradiction.
+
+\minor{The base points that have to move}
+Resolve the two plane pencils by point blowups and let $A,B$ denote their fiber classes. The diagonal pulls back to a divisor of class $A+B$ containing $L$ and the further varying curve. Intersecting with the nef class $A$ gives $A\cdot B>d$ since $A^2=0$. Identical weighted base points would give $A=B$. The four ordinary points have the same multiplicity by generic constancy along $C$. The difference therefore occurs above them.\proofdone
+
+There is also a three-dimensional consequence. The four sections $F,G,\tau F,\tau G$ give a dominant map to $\PP^3$. Split into the two signs of $\tau$, normalized by $(-1)^d$. On $L$ one pair gives the separable map $f|_L$. The other pair vanishes there and has independent normal derivatives at a general point by the same residue identity. The differential thus has full rank.
+
+\sources{For the relation between multiplicities and infinitely near points see \res{arguments/residuals/valuations_and_residual_contact}{Valuations and residual contact} and \href{https://www.math.purdue.edu/~iswanso/book/SwansonHuneke.pdf\#page=299}{Huneke--Swanson, \S14.5}. The strict inequality concerns the intersection on the resolved plane.}
+
+\newpage
+\labelhead{03\quad / \quad THE FULL FAMILY OF PLANES}{Recovering the last layer}
+
+The planes $z=0$ and $w=0$ see one point each, with multiplicity. A general plane $H$ in the full dual space sees the four points $Z=C\cap H$ together. They lie on the smooth conic cut by $zw-xy=0$, so no three are collinear. They are the complete intersection of two conics.
+
+A \emph{pure multiple curve} $Y$ on $C$ means an embedded curve with reduced support $C$ and no embedded points. Put $\Gamma=Y\cap H$. Plane ideals below are saturated homogeneous ideals in the plane. In particular it may have equations whose lifts we do not know.
+
+\callout{\key{One layer below.} Suppose $\Gamma$ is residual to $Z$ in a plane complete intersection $W$ of degrees $5\le r\le s$ supported on $Z$. Then there is a unique ambient complete intersection $X$ of those degrees realizing these sections. It has support $C$ and $Y=X:C$. There is no separate Euler characteristic assumption.}
+
+\minor{The lifting input}
+Let a nondegenerate, equidimensional, locally Cohen--Macaulay space curve have general plane ideal with smallest first syzygy degree $\sigma$. The Huneke--Ulrich lifting theorem, in the form for these curves recorded by Migliore and Gorla, lifts the equations in degrees $j$ with
+\[
+                              j\le \sigma-3 .
+\]
+In particular a general section that is a complete intersection of two curves of degrees at least three lifts to a complete intersection of the same degrees. The two equations lift, their intersection is proper and equality follows from degree and purity.
+
+\minor{Why the four points are useful}
+Write $W=V(D,h)$ and $Z=V(u,v)$, where $u,v$ are conics. Express $D,h$ in $(u,v)$. The determinant of the coefficient matrix is the extra generator of the link $W:Z$. The usual complete-intersection linkage resolution has the following degrees.
+\[
+\begin{array}{c|c}
+ \text{minimal generators of }I_{W:Z}&\text{relations}\\ \hline
+ r,\ s,\ r+s-4 & r+s-2,\ r+s-2
+\end{array}
+\]
+Indeed the two identities obtained by the adjugate matrix give the Hilbert--Burch presentation. All entries have positive degree. Thus $D,h$ lift through degree $s$, before the extra generator appears.
+
+These lifts can be chosen once in space. In the lowest degree the space is a pencil if $r=s$. For $r<s$ it is a line, and the next generator is unique modulo multiples of the first. Restriction has kernel given by multiples of the plane equation in the preceding degree of the curve ideal. Thus a fixed minimal pair cuts out $W$ on general planes. Any extra curve component would meet a general plane away from $Z$. Finally, linkage commutes with generic restriction, and pure curves with identical generic ideals agree. This proves the assertion.\proofdone
+
+\sources{\href{https://arxiv.org/pdf/math/0309189\#page=9}{Gorla, \emph{The general hyperplane section of a curve}, Remark 2.3} and \href{https://arxiv.org/pdf/math/0309189\#page=27}{Lemma 3.3}. See Huneke--Ulrich, \emph{General hyperplane sections of algebraic varieties}, Thm.~3.16, and Migliore, \emph{Hypersurface sections of curves}, Prop.~2.2 and Thm.~2.4. For the link see \href{https://academicweb.nd.edu/~jmiglior/MN6final.pdf\#page=36}{Migliore--Nagel, Prop.~9}. Compare the ambient predecessor in \res{results/penultimate_coordinate_sections}{R-0151}.}
+
+\newpage
+\labelhead{04\quad / \quad RECONSTRUCTION}{The freedom in one extra layer}
+
+Now start on the other side of the unknown intersection. Suppose that at each of the four points the general plane section contains a plane complete intersection with \emph{one unit of length to spare}. The choice of which unit to discard might appear to depend on the plane.
+
+\callout{\key{One layer above.} Let $Y$ be pure on $C$. Suppose its general plane section $\Gamma$ contains some complete intersection $W$ of degrees $5\le r\le s$ supported on $Z$, with $\ell(\OO_{\Gamma,p})=\ell(\OO_{W,p})+1$ at every $p\in Z$. Then $W$ is unique and comes from a unique ambient complete intersection $X\subset Y$ supported on $C$. No coherent choice of $W$ is assumed.}
+
+\minor{Remove everything killed by the reduced curve}
+Form $Y'=Y:C$ using the ideal quotient. It is pure, since multiplication by local generators of $\II_C$ embeds $\OO_{Y'}$ in a sum of copies of $\OO_Y$. Its general section is $\Gamma:Z$. To see this precisely, work over the generic plane. The incidence variety of points in planes is a plane bundle over $\PP^3$. Passing to the generic point of the dual space is a localization, so the resulting map to $\PP^3$ is flat. Ideal quotients by finitely generated ideals commute with this pullback.
+
+At a point of $Z$ the kernel of $\OO_\Gamma\to\OO_W$ is a line killed by the maximal ideal, hence lies in the socle. The socle modulo this line injects into the one-dimensional socle of $\OO_W$. Thus the socle of $\OO_\Gamma$ has dimension one or two. It has the same dimension at all four points, by generic constancy along the integral curve. Removing the entire socle gives
+\[
+ \Gamma:Z=
+ \begin{cases}
+ W & \text{in dimension one},\\
+ W:Z & \text{in dimension two}.
+ \end{cases}
+\]
+In the second case the remaining socle line maps onto the socle of $\OO_W$. In both cases the equations through degree $s$ of the resulting ideal recover $W$ uniquely by page 3. They lift to the fixed pair defining $X$. The containment $X\subset Y$ follows at the generic point by faithful flatness there and extends by purity of $X$.\proofdone
+
+\minor{Exactly what can still vary}
+The kernel $\II_X/\II_Y\subset\OO_Y$ has generic length one. It is killed by $\II_C$ generically, hence everywhere by purity, and is torsion-free on the smooth curve $C$. It is a line bundle $M$. The possible $Y$ over this $X$ are precisely the line bundle quotients, up to isomorphism,
+\[
+                  \II_X/\II_C\II_X\simeq
+                  \OO_C(-r)\oplus\OO_C(-s)\ \twoheadrightarrow\ M .
+\]
+Conversely take the kernel in $\II_X$. The resulting structure sheaf is an extension of $\OO_X$ by $M$, so is pure with the required extra length. In equal degrees, after choosing a pencil basis, these quotients are exactly maps $C\to\PP^1$. The map selects an equation direction at each point.
+
+Consequently the condition on $\Gamma$ is also necessary for existence, after taking powers if needed. Starting with $X$, either projection onto a summand produces such a $Y$.
+
+\sources{All containments are scheme-theoretic. The descriptions here classify embedded curves over a fixed $X$ on geometric points. They make no claim about the scheme structure of a parameter space. For the opposite operation see \res{arguments/normal-geometry/penultimate_equation_bundle}{The penultimate equation bundle}.}
+
+\newpage
+\labelhead{05\quad / \quad RECOGNITION WITHOUT A GIVEN PENCIL}{Three plane equations suffice}
+
+There is a way to dispense with the plane complete intersection in the hypothesis. It works for \emph{every integral nondegenerate curve} $C\subset\PP^3$ over an algebraically closed field of characteristic zero. Here $C$ is allowed to be singular.
+
+\callout{\key{Recognition theorem.} $C$ is a set-theoretic complete intersection if and only if it supports a pure multiple curve $Y$ whose general plane section has exactly three minimal homogeneous ideal generators of degrees $5\le a\le b\le c$ and
+\[
+                                   \deg Y\ \ge\ ab .
+\]
+One may require equality, or require arbitrarily large degree for some fixed $a,b$ while allowing $c$ and $Y$ to vary. The degrees of the recovered pair may differ from $a,b$.}
+
+\minor{Why this is necessary}
+Given a defining pair, take powers of equal degree $n\ge3$, denoted by $F,G$. Superimpose the two complete intersections $(F,G)$ and $(F,G^N)$ by basic double linkage.
+\[
+                 I_Y=(F^2,FG,G^N),\qquad N\ge3 .
+\]
+The residual by $F$ is $(F,G)$ and the cut by $F$ is $(F,G^N)$. The usual two relations between consecutive generators give the height-two Hilbert--Burch presentation, also on a general plane. Thus $Y$ is pure, the generators remain minimal and the two pieces give degree $(N+1)n^2$. The first two degrees are $2n$. Taking $N=3$ gives equality.
+
+\minor{Why this is sufficient}
+Work over the function field of the dual space, passing to geometric points when needed. The generic plane cuts $C$ in a single closed point $Z$ of degree $\deg C$, since the incidence over $C$ is integral. Geometrically the points form one Galois orbit. They span the plane by nondegeneracy and $H^1(\II_C)=0$.
+
+Write $\Gamma=Y\cap H$. The first two equations through $\Gamma$ must share a curve. Otherwise Bézout would give equality and the two equations would already generate the saturated ideal. The important point is that the shared curve splits the entire scheme into two complete intersections.
+
+Here is the short resolution argument. Let $\sigma\le\rho$ be the two relation degrees, and put $p=\sigma-c$, $q=\rho-c$. The Hilbert--Burch length identity is
+\[
+                     pq=ab-\deg Y,\qquad p+q=a+b-c .
+\]
+These follow by reading the length and the first-order vanishing of the Hilbert numerator at $1$. The last row of a minimal presentation has entry degrees $p,q$. It cannot vanish identically, so $q>0$ and $p\le0$. Minimality forces its first entry to vanish. Taking minors gives
+\[
+    I_\Gamma=(Du,Dv,h),\qquad h\in(u,v),\qquad
+    \gcd(u,v)=\gcd(D,h)=1,\quad \deg D=q .
+\]
+The coprimalities follow from height two. This is precisely a basic double link.
+
+\sources{Background\quad \href{https://arxiv.org/pdf/math/0309189\#page=4}{Gorla, \S1, Hilbert--Burch degree matrices}. \href{https://arxiv.org/pdf/math/0411445\#page=8}{Geramita--Migliore--Sabourin, Lemma 2.15, basic double linkage}. The two pieces may have identical reduced support. All the numerical input to the splitting is contained in the displayed degree identity.}
+
+\newpage
+\labelhead{06\quad / \quad PROOF OF RECOGNITION}{Which piece comes from space?}
+
+Put $U=V(u,v)$ and $W=V(D,h)$. The residual by $D$ is $U$ and the cut by $D$ is $W$. They fit into the exact sequence
+\[
+                 0\longrightarrow\OO_U(-q)
+                 \xrightarrow{\ D\ }\OO_\Gamma
+                 \longrightarrow\OO_W\longrightarrow0 .
+\]
+Both are nonempty and defined over the generic plane field. Each therefore has the \emph{whole} reduced support $Z$. Write $e=\deg u\le f=\deg v$. Spanning gives $e,f,q\ge2$. The first relation is the one between $Du,Dv$, so $\sigma=b+e=a+f$. In particular $c\ge\sigma>b$.
+
+\minor{When both low equations lift}
+If $e\ge3$, the lifting theorem applies through degree $b$. Choose the corresponding two fixed forms in space as on page 3. Their greatest common divisor cuts out $D$ on a general plane, since a coprime pair remains coprime there. After division the two surfaces cut out $U$ on a general plane. Their intersection has support $C$, as claimed.
+
+\minor{When only the first equation is forced to lift}
+If $e=2<f$, then $\sigma=a+f$ lifts $Du$, the unique lowest equation. Every irreducible factor of its fixed lift stays integral on a general plane by Bertini, and distinct factors stay distinct. Thus the divisor $D$ is cut by a fixed factor $\widetilde D$ with the appropriate multiplicities. Here $q=a-2\ge3$. Remove any embedded points from $Y\cap V(\widetilde D)$. Its general section is the complete intersection $W$ of degrees $q,c\ge3$, so this pure curve is itself a complete intersection.
+
+\minor{When neither lift is guaranteed}
+If $e=f=2$, the length of $U$ is four. Since $\deg C$ divides four and is at least three, $\deg C=4$ and $U=Z$. The exact sequence gives one extra unit of length over $W$ at each point. Use the socle argument of page 4. It gives $W$ or $W:Z$ as the general section of $Y:C$.
+
+Here $q$ might be only three or four. We need just $D$. For $W$ its lift is immediate. For $W:Z$ the first relation has degree $q+c-2$, so $c\ge5$ lifts $D$. It is the unique lowest generator since $q<c$ and $q+c-4>q$. The same cut by $\widetilde D$ now recovers a complete intersection with support $C$.\proofdone
+
+\minor{What was recovered}
+In the first case the two initial plane equations already come from space. Dividing out their common surface recovers the residual complete intersection $U$. In the other cases the shared plane component itself comes from space. Cutting by that surface recovers $W$. This distinction explains why the argument works even if some of the equations of $\Gamma$ fail to lift.
+
+The support hypothesis is essential here. Having two pieces detects a complete intersection on $C$ because \emph{both} pieces meet the same orbit of plane points. With a reducible support, the pieces could select different components.
+
+\sources{The argument in the two-conic case uses only the four-point complete intersection $Z=U$ and the socle step on page 4. Smoothness of the space curve was used there for the line bundle description, which is unnecessary in this proof.}
+
+\newpage
+\labelhead{07\quad / \quad BACK TO THE QUARTIC}{What would settle the question?}
+
+Return to the fixed rational quartic. A pure curve $Y$ immediately below a hypothetical intersection has degree $ab-4$. The recognition test on page 5 can reach this far if the transverse algebra of $Y$ is not Gorenstein. This is exactly what happens to the predecessor after taking suitable powers of a defining pair.
+
+\callout{\key{Quartic criterion.} The fixed $C$ is a set-theoretic complete intersection if and only if some pure multiple curve $Y$ on $C$ satisfies these conditions.
+
+\textbf{1.}\enspace Its generic transverse Artin algebra has socle dimension at least two.
+
+\textbf{2.}\enspace Its general plane ideal has exactly three minimal generators of degrees $5\le a\le b\le c$.
+
+\textbf{3.}\enspace Its degree is at least $ab-4$.
+
+One can require $\deg Y=ab-4$. No ambient equations for $Y$ are prescribed.}
+
+\minor{How the missing quartic is detected}
+For necessity choose defining equations of degrees $a,b\ge5$ vanishing to order at least two along $C$ by taking powers. Take $Y=X:C$. In the presentation on page 3 the coefficients expressing the two equations in the conics vanish at the four points, since the conics are local parameters there. The presentation stays minimal locally. This gives socle dimension two and the claimed degrees.
+
+Conversely use $p\le q$ from page 5. Every entry of the Hilbert--Burch matrix must vanish at the four points. A unit would leave a local complete intersection, whose socle is one-dimensional. Hence $q\ge2$, and a first entry of degree at most one in the last row is zero by spanning. If $p\ge2$, the bound $pq\le4$ forces two conics.
+
+If those conics are independent they cut out $Z$. The first two generators can have no common zero outside $Z$, since the two relations would force the third generator to vanish there as well. Both lift by the relation degree $a+b-2$. This recovers a proper pair with support $C$.
+
+If the conics are dependent, a column operation makes the first entry zero. In every zero-entry case the splitting on page 5 applies. Page 6 needs only $c>b$ and $\sigma=b+e=a+f$. Here $c-b=e-p>0$, since $e\ge2$ and in the two-conic case $e=a-2\ge3$. This proves sufficiency.\proofdone
+
+\minor{Why the threshold deserves attention}
+For the fixed quartic let $Q=zw-xy$ and $\II=\II_C$. The pure curve with ideal $Q\II+\II^N$, $N\ge3$, has plane ideal $(u^2,uv,v^N)$ for conics $u=Q|_H,v$ cutting out $Z$. Indeed $Q$ is a normal parameter along $C$ and the displayed plane ideal is saturated by basic double linkage. Its first degrees are $4,4$ and its length grows without bound. Both pieces now start with conics. Only one member of the conic pencil lifts to a quadric through $C$. Lowering five to four would already settle the open problem for this curve.
+
+\sources{\res{arguments/normal-geometry/penultimate_source_examples}{Source of the boundary example}. What remains open is whether a single embedded thickening on this quartic has the stated pattern for a general plane in the full dual space. The argument recovers a pair if one does. It does not construct such a thickening.}
+\end{document}

@@ -1,0 +1,444 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.92]{helvet}
+\usepackage[letterpaper,top=.89in,bottom=.86in,left=.92in,right=.92in,headheight=21pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{xcolor,graphicx,tikz,microtype,fancyhdr}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{1B2C37}
+\definecolor{sea}{HTML}{006963}
+\definecolor{clay}{HTML}{A64629}
+\definecolor{muted}{HTML}{455F70}
+\definecolor{tint}{HTML}{EDF6F3}
+\definecolor{rulec}{HTML}{B4D0CC}
+\usepackage[pdfencoding=auto,colorlinks=true,urlcolor=sea,linkcolor=sea,
+pdftitle={One equation for a whole family},pdfauthor={STCI research note}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\fontsize{8.6}{10}\selectfont\color{sea}STCI\quad\textcolor{rulec}{/}\quad SPACE CURVES}
+\fancyhead[R]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}CHARACTERISTIC ZERO\qquad 12 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}One equation for a whole family}
+\fancyfoot[R]{\sffamily\bfseries\small\color{sea}\thepage\quad\textcolor{rulec}{/}\quad 12}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulec}\leaders\hrule height .55pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt plus .4pt minus .5pt}
+\linespread{1.041}\raggedbottom\setlength{\emergencystretch}{2em}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\II}{\mathcal I}
+\newcommand{\kk}{\Bbbk}
+\newcommand{\soc}{\operatorname{Soc}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\red}{\mathrm{red}}
+\newcommand{\CI}{\mathrm{CI}}
+\newcommand{\res}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1.md}{#2}}
+\newcommand{\labelhead}[2]{\pdfbookmark[1]{#2}{pg\thepage}\par{\sffamily\bfseries\fontsize{9.5}{12}\selectfont\color{clay}#1\par}\vspace{1pt}{\bfseries\fontsize{22.8}{25.5}\selectfont #2\par}\vspace{1.5pt}}
+\newcommand{\minor}[1]{\par\vspace{3pt}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{sea}#1\par}\nopagebreak}
+\newcommand{\key}[1]{\textcolor{sea}{\textbf{#1}}}
+\newcommand{\callout}[1]{\par\vspace{2pt}\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{tint}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\setlength{\parskip}{4.5pt}#1\end{minipage}}\endgroup\par\vspace{1pt}}
+\newcommand{\sources}[1]{\par\vfill{\color{rulec}\hrule height .55pt}\vspace{6pt}{\color{muted}\raggedright\sffamily\fontsize{8.9}{11.4}\selectfont #1\par}}
+\newcommand{\proofdone}{\hfill\textcolor{sea}{$\square$}}
+\newcommand{\cJ}{\mathcal J}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cT}{\mathbb G_m}
+\newcommand{\ph}{\Phi}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+
+\newcommand{\Sing}{\operatorname{Sing}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Alb}{\operatorname{Alb}}
+\newcommand{\Supp}{\operatorname{Supp}}
+\newcommand{\degr}{\operatorname{deg}}
+
+\newcommand{\CC}{\mathbf C}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\Cl}{\operatorname{Cl}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\rr}{\mathbf R}
+\newcommand{\cod}{\operatorname{codim}}
+\newcommand{\vv}{\varphi_V}
+\newcommand{\minusC}{\setminus C}
+
+\labelhead{01\quad / \quad LINEAR SYSTEMS}{One equation for a whole family}
+
+Fix an integral curve $C\subset\PP^3$ over an algebraically closed field of characteristic zero. A \emph{mate} for a surface $S$ is a hypersurface of positive degree whose intersection with $S$ has reduced support exactly $C$. Both surfaces may be singular along all of $C$.
+
+Suppose we vary $S$ in a linear system. A priori its mate might vary as well, and there might be no common bound on the degree of a mate. Under one geometric hypothesis, a single surface works for the entire general family.
+
+\minor{The map defined by the family}
+Let $R_j=H^0(\PP^3,\OO(j))$. Take a vector subspace $V\subset R_b$ with set-theoretic base locus exactly $C$. Evaluation defines
+\[
+        \vv:\PP^3\minusC\longrightarrow\PP(V^\vee).
+\]
+A member of the system consists, away from $C$, of the points sent into a hyperplane. Assume the image has dimension three. The map may have degree greater than one.
+
+\callout{\key{Family theorem.} The following conditions are equivalent.
+\begin{enumerate}\setlength{\itemsep}{2pt}\setlength{\parskip}{1pt}
+\item A Zariski dense set of members admits a mate in some degree.
+\item The map $\vv$ sends an integral surface $V(F)$, away from $C$, to one point.
+\item For some irreducible $F$ of degree $a<b$ and $G\in V$,
+\[
+             V\subset kG+F R_{b-a},\qquad V(F,G)_{\rm red}=C.
+\]
+\end{enumerate}
+In this situation $F$ works for every member outside a single parameter hyperplane.}
+
+\minor{Why a contracted surface supplies a mate}
+A hyperplane missing the image point misses the whole surface away from $C$. Two positive-degree surfaces in $\PP^3$ must meet along a curve. Since $C$ is integral, that intersection has support $C$. Conversely, contraction means all members restrict to proportional equations on $V(F)$. The kernel consists of multiples of $F$, and has dimension at least three. Thus $a<b$.
+
+\minor{What needs proof}
+The difficult implication is that independently chosen mates force a contraction. It comes from studying which divisor classes disappear on restriction to a general member. The argument gives a necessary boundary condition for an individual exceptional member too.
+
+Over $\CC$, the same phenomenon can be read from winding numbers on the affine cone. Pages 8--9 give a topological criterion for the unrestricted problem. Page 10 shows how to recover the lower-degree surface from the deformations that preserve the embedded topology near $C$.
+
+\sources{Research deductions for the STCI problem. No symmetry or normality of $S$ is assumed. The unrestricted rational quartic question remains open. The two principal inputs are \href{https://arxiv.org/pdf/math/0511134\#page=2}{Ravindra--Srinivas, Theorems 1 and 2} and \href{https://arxiv.org/pdf/2505.18729\#page=4}{Hu--Xiao, Theorem A}.}
+
+\newpage
+
+\labelhead{02\quad / \quad THE PROOF}{Where the second surface must be}
+
+Resolve the base ideal and the ideal of $C$ simultaneously by $\rho:X\to\PP^3$, with $X$ smooth projective and $\rho$ an isomorphism off $C$. Write $E_i$ for the prime divisors over $C$, $H$ for the hyperplane pullback, $L$ for the moving line bundle and $f$ for the resolved map. The bundle $L$ is globally generated and big because the image has dimension three.
+
+\minor{The boundary of a general member}
+Let $D\in |V|$ on $X$ be general. It is smooth integral by Bertini. Each curve in $D\cap\bigcup E_i$ has numerical class in
+\[
+           B=\Span_{\QQ}\{L\cdot E_i\}\subset N_1(X)_{\QQ}.
+\]
+Indeed, if $E_i$ maps onto a surface, its general hyperplane cut is integral by Bertini irreducibility. If it maps onto a curve, the cut consists of fibers over general points after Stein factorization on $E_i$. These fibers are numerically equivalent on $X$. A divisor mapping to a point is missed.
+
+Suppose the corresponding surface downstairs has a mate of degree $t$. On $D$ the pulled-back equation has a divisor supported entirely on the boundary. Pushing that cycle into $X$ gives $tH\cdot L\in B$. Thus for some rational $r_i$,
+\[
+             M=H-\sum_i r_i E_i,\qquad L\cdot M=0\quad\text{in }N_1(X)_{\QQ}.
+\]
+
+\minor{What the kernel contains}
+On a smooth threefold with $L$ big and free, the kernel of intersection by $L$ on divisor classes is spanned by prime divisors sent to points. Over $\CC$ this is the threefold case of Hu--Xiao's theorem. Here is a second proof in the present setting.
+
+Restrict $M$ to a fresh general member $D'$. Its square and its intersection with an ample class vanish, so Hodge index makes it numerically trivial there. Since $X$ is rational, $H^1(X,\OO_X)=0$. Kawamata--Viehweg vanishing and duality give $H^2(X,\OO_X(-L))=0$, hence $H^1(D',\OO_{D'})=0$. A multiple of $M|_{D'}$ is therefore trivial. Ravindra--Srinivas, Theorem 2(a), gives precisely the asserted generators of the restriction kernel.
+
+\callout{Now $H^2\cdot M=1$. Every divisor over $C$ has intersection zero with $H^2$. At least one divisor sent to a point must therefore descend to a surface in $\PP^3$. This proves the family theorem. \proofdone}
+
+\minor{An equivalent numerical test}
+Conversely a contracted surface of degree $a$ has strict transform of class $aH-\sum u_iE_i$, and a general $D$ misses it. Hence $H\cdot L\in B$. This gives an exact test for the general member using only numerical classes on the resolved threefold.
+
+\sources{\href{https://arxiv.org/pdf/2505.18729\#page=3}{Hu--Xiao, Conjecture 1.1 and Theorem A}, with one free class of numerical dimension three. \href{https://arxiv.org/pdf/math/0511134\#page=3}{Ravindra--Srinivas, Theorem 2(a)} applies to a base-point-free subsystem of a big bundle. See also \href{https://homepages.math.uic.edu/\string~ein/DFEM.pdf\#page=124}{Kawamata--Viehweg vanishing, Theorem 2.2.1}.}
+
+\newpage
+
+\labelhead{03\quad / \quad INTEGRAL REFINEMENT}{Recovering every equation off the curve}
+
+Let $F_1,\ldots,F_s$ define all integral surfaces sent to points. There are finitely many since their strict transforms are exceptional for the birational part of $f$. Let $S$ be a general member and $W=S\minusC$. The same generality conditions work simultaneously for every degree.
+
+\callout{Every nowhere-vanishing regular section of $\OO_W(t)$, for any $t\in\ZZ$, has the form
+\[
+            c\,\prod_{j=1}^s F_j^{m_j}\bigg|_W,
+          \qquad m_j\in\ZZ,\qquad \sum_j m_j\deg F_j=t.
+\]
+The exponents are unique. A single list of surfaces controls all these sections, including ordinary units when $t=0$.}
+
+\minor{Push to the normal image}
+Factor $f$ by Stein factorization as $X\xrightarrow{g}Y\to\PP(V^\vee)$. Here $Y$ is a normal projective threefold, $g$ is birational and the second map is finite onto the image. A general hyperplane pulls back to a normal surface $A$ on $Y$ and to $D$ on $X$. The map $D\to A$ is birational.
+
+View the section as a rational section on $D$. Its divisor lies on the boundary. For every $E_i$ mapping onto a surface, subtract from $tH$ the multiple of $E_i$ given by the coefficient on its integral cut. Call the result $M$. Then $M|_D$ is represented by curves contracted by $D\to A$. Consequently $[g_*M]$ restricts to zero in $\Cl(A)$. This can be read on the isomorphism locus of $g$, whose complement downstairs meets $A$ in at most finitely many points.
+
+By Ravindra--Srinivas, Theorem 1, $\Cl(Y)\to\Cl(A)$ is injective. Hence $g_*M$ is principal. Pulling back the corresponding rational function gives a rational section of $tH$ on $X$ with the prescribed coefficients and only $g$-exceptional terms left over.
+
+\minor{Why the restriction agrees}
+On $D$ its quotient by the original section has divisor contracted to points in $A$. It is constant by normality and projectivity of $A$. A nonboundary exceptional divisor mapping to a curve cannot occur upstairs. Its cut would be visible on $D$, and distinct fixed prime divisors in our finite list share no curve on a general cut. Pushing to $\PP^3$ gives the displayed product.
+
+For uniqueness, take a degree-zero product constant on $D$. Its divisor on $X$ is supported only on divisors mapped to points, by the same general-cut argument. It is constant on $Y$ and hence on $\PP^3$. Unique factorization finishes the proof. \proofdone
+
+\sources{\href{https://arxiv.org/pdf/math/0511134\#page=2}{Ravindra--Srinivas, Theorem 1}. A signed product on $W$ may have poles on the boundary or fail to descend through a singularity. The individual $F_j$ themselves are actual equations on all of $S$.}
+
+\newpage
+
+\labelhead{04\quad / \quad CONSEQUENCES}{The largest linear families}
+
+Fix the curve and degree $b$. Consider linear systems with base set $C$, image of dimension three and a dense set of members admitting a mate. The maximal ones under inclusion are exactly
+\[
+        V_{F,G}=kG+F R_{b-a},\qquad
+        F\text{ irreducible},\quad a=\deg F<b,\quad V(F,G)_{\rm red}=C.
+\]
+
+\minor{Why these systems are maximal}
+Every system under consideration lies in one of these by page 1. On the complement of $F$, the coordinates $F R_{b-a}$ recover the point by the degree-$(b-a)$ Veronese embedding. The map is therefore birational onto its image, and $F$ is the only surface it contracts to a point.
+
+An enlargement still has base set $C$ and image of dimension three. If it still has a dense set of successful members, it must contract a surface, which the original system must also contract. That surface is $F$. Restriction to $F$ must still have rank one, so the enlargement already lies in $V_{F,G}$.
+
+\callout{\key{A unique second equation.} For general $S=V(G+PF)$, every mate on $S$ is, up to scalar, the restriction of a positive power of $F$. Its smallest possible degree is exactly $a$. This conclusion includes the case where both equations are singular along the whole curve.}
+
+\minor{What happens if we add one new direction}
+Choose a form $T\in H^0(\II_C(b))$ with $T\notin V_{F,G}$. In the enlarged space $V_{F,G}+kT$ a general member has no mate in any degree. Even a nonzero power of its hyperplane bundle cannot be trivial away from $C$, by page 3.
+
+This concerns general combinations of all the generators. It does not say that every member of the particular pencil through $G$ and $T$ fails. A special member can acquire additional boundary curves. Page 5 makes that distinction geometric.
+
+\minor{Scope for the unrestricted question}
+Every STCI presentation produces such a maximal family in some degree. Select an irreducible factor $F$ of one equation. Its intersection with the other equation still has support $C$. Raise the other equation to a power if necessary to make its degree larger than $a$. The family preserves the reduced curve. Powering can change the thickening.
+
+\minor{Why the degree matters}
+If $b>a$ from the start, replacing $G$ by $G+PF$ even preserves the ideal $(F,G)$. In equal degrees the original pencil has image dimension one, so the family theorem does not apply directly. The degree change above addresses existence in that case.
+
+\sources{Compare \href{https://doi.org/10.1017/S0027763000017323}{Robbiano, \emph{Some properties of complete intersections in good projective varieties}, \S3, Corollary 2}, for the replacement by powers and multiples. The \res{results/fixed_whole_cycle_mate_uniqueness}{fixed-cycle uniqueness result R-0103} assumes generic regularity on the prescribed components.}
+
+\newpage
+
+\labelhead{05\quad / \quad INDIVIDUAL MEMBERS}{Where a special solution can hide}
+
+Return to page 2. Suppose the map has three-dimensional image and contracts no surface of $\PP^3$ to a point. Then $H\cdot L\notin B$, by the kernel argument there. There is a rational divisor class $A$ on $X$ such that
+\[
+       A\cdot H\cdot L>0,\qquad A\cdot E_i\cdot L=0\quad\text{for all }i.
+\]
+
+\minor{A necessary splitting on the boundary}
+Take \emph{any} member with moving transform $D$ containing no $E_i$. If the surface downstairs has a mate, the pullback of that mate to $D$ gives an effective cycle supported on the boundary whose intersection with $A$ is strictly positive. Some component $T$ must therefore have $A\cdot T>0$. Choose an $E_i$ containing $T$. The entire effective cut $E_i\cdot D$ has intersection zero with $A$, so a different component has strictly negative intersection.
+
+\callout{At least one boundary cut must split into curves of different numerical directions. A multiple of a single curve cannot suffice. This conclusion requires no smoothness assumption on the chosen member away from the boundary.}
+
+There is a separate possibility if the member contains an $E_i$ in its moving transform. Its order at that divisor has increased beyond the common order of the system. Thus the test distinguishes an increase of order from a split at the existing order.
+
+\minor{What this means for the rational quartic}
+Let $C=[s^4:s^3t:st^3:t^4]$. On the first blowup the exceptional surface is a product of two projective lines. One records position on $C$ and the other records a normal direction. The cut is exactly the first nonzero normal equation, including vertical fibers at points of increased order.
+
+For the full system of degree $b$ and normal order at least $r\ge1$, with $b>3r$, the moving bundle $bH-rE$ is very ample on the blowup. Indeed the ideal of $C$ is generated in degrees at most three. The graph of the cubics embeds the blowup in a product with $\PP^3$, and the indicated bundle is the restriction of $\OO(b-3r,r)$. A member of exact order $r$ therefore needs two nonproportional components in its first normal divisor.
+
+The first-blowup version recovers a known restriction in the project. The argument applies again on higher resolutions of systems meeting the same image and contraction hypotheses. It tests the numerical classes of the new boundary cuts there.
+
+\sources{Compare the sharper first-blowup bounds \res{arguments/carriers/numerical_surface_pullback}{N8--N9} and the \res{results/connected_normal_directions}{common-direction result R-0077}. Those use the special normal geometry of the quartic. The separating divisor argument works for any integral space curve.}
+
+\newpage
+
+\labelhead{06\quad / \quad THE IMAGE DIMENSION}{Why the mate can move in dimension two}
+
+The three-dimensional image in the family theorem is essential. There is a way to see its role using just a tangent to a conic. The same construction works for every curve that admits any STCI presentation.
+
+\minor{Conics through a point}
+Project $\PP^3$ from a point $O$ to a plane. Fix a point $p$ in that plane, and let $C$ be the line through $O$ over $p$. Take the cones over all conics through $p$. Their base set is $C$.
+
+A general conic is smooth. Its tangent at $p$ cuts the conic only at $p$, so the plane above that tangent is a mate for the corresponding cone. As the conic moves, so does the tangent.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm, font=\small\sffamily]
+\fill[tint,rounded corners=3pt] (0,0) rectangle (6.55,3.16);
+\fill[tint,rounded corners=3pt] (6.85,0) rectangle (13.4,3.16);
+\begin{scope}[shift={(2.22,1.54)}]
+\draw[sea,line width=1.25pt] (0,0) ellipse (1.48 and 1.09);
+\draw[clay,line width=1.25pt] (1.48,-1.32)--(1.48,1.34);
+\fill[ink] (1.48,0) circle(2.2pt);
+\node[right] at (1.54,.06){$p$};
+\node[clay,align=left,anchor=west] at (1.84,-.79){Tangent at $p$};
+\end{scope}
+\begin{scope}[shift={(10.55,1.5)}]
+\begin{scope}[shift={(-.98,-.48)},rotate=33]
+\draw[sea,line width=1.25pt] (0,0) ellipse (1.17 and .62);
+\draw[clay,line width=1.25pt] (1.17,-1.4)--(1.17,1.40);
+\fill[ink] (1.17,0) circle(2.2pt);
+\end{scope}
+\node[anchor=west] at (.12,.24){$p$};
+\node[clay,align=left,anchor=west] at (.37,1){New tangent};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+In coordinates with $p=[0:0:1]$, the conic system is generated by $x^2,xy,y^2,xz,yz$. Away from $p$ these coordinates recover the point of the plane. Thus the fibers of the system on $\PP^3\minusC$ have dimension one. No surface maps to a point, and no fixed mate works for the general family.
+
+\minor{Why the phenomenon applies to the general problem}
+Given any STCI pair, raise its equations to a common degree. Add two forms of the same degree with no common zero on the curve, for example powers of two linear forms whose common line misses it. Together the four forms give a finite surjection $\PP^3\to\PP^3$, since the hyperplane pullback is ample.
+
+Pull back the conic system and the varying tangent planes, taking the first two coordinates to be the given powered equations. The base set is the original curve. Finiteness preserves the bound on fiber dimension. Each pulled-back tangent still cuts out the required support.
+
+\callout{The image of this system still has dimension two. Its members come from curves on a surface. On a smooth conic, a divisor of degree two concentrated at one chosen point always belongs to the hyperplane series. This is what allows the second equation to follow the member.}
+
+\sources{The construction is conditional on an existing pair. It explains a failure of the common-equation conclusion in families of image dimension two. It supplies no STCI presentation of the rational quartic.}
+
+\newpage
+
+\labelhead{07\quad / \quad RESIDUAL CURVES}{How one extra curve prevents every mate}
+
+Work over $\CC$. This time let $F$ be irreducible of degree $a$ and let $G$ have degree $b>a$, with $F\nmid G$. Assume $V(F,G)$ contains $C$ and also a different irreducible curve $R$. For general $P\in R_{b-a}$ set
+\[
+     S=V(G+PF),\qquad U=\PP^3\setminus V(F),\qquad W=S\cap U .
+\]
+Here the base set is larger than $C$, so page 1 by itself does not apply.
+
+\callout{\key{Residual obstruction.} There is a closed integral topological two-cycle in $S\minusC$ of strictly positive projective degree. Consequently no equation of any positive degree can cut out $C$ on this $S$.}
+
+\minor{A small disk and a cap}
+On $U$ the coordinates given by $G$ and $F R_{b-a}$ give a locally closed embedding. Projection to the second block recovers the Veronese coordinates, leaving the first block as a graph. The chosen $W$ is a general hyperplane section in this embedding. Hamm--Lê gives
+\[
+                      H_1(W,\ZZ)\simeq H_1(U,\ZZ)=\ZZ/a.
+\]
+For the last equality, a meridian generates by transversality and irreducibility. A general line gives the degree-$a$ relation, and winding of $F$ in a local frame modulo $a$ gives exact order $a$. Equivalently use the relative homology sequence of $(\PP^3,U)$.
+
+Resolve $S$ and its cut by $F$, leaving $W$ unchanged. Over a general point of $R$ away from $C$, take a small transverse disk at a smooth point of a single boundary component. The pullback of $F$ has positive order $w$ on the disk. Its circle lies in $W$. Since $a$ times that circle bounds a two-chain in $W$, cap $a$ copies of the disk with such a chain. The resulting closed cycle maps to $S\minusC$.
+
+The section $F$ trivializes $\OO(a)$ on the cap. Its relative Chern number on the disks is $aw$, so the projective degree of the cycle is $w$. A mate of degree $e$ would trivialize $\OO(e)$ on $S\minusC$, contradicting this positive degree. \proofdone
+
+\minor{All the degrees seen on the resolution}
+Write $w_i$ for the orders along the boundary curves whose images are not contained in $C$. The degrees of cycles on the resolution avoiding the full inverse image of $C$ are precisely the integers $d$ with $ad\in\sum_i w_i\ZZ$. Necessity follows by intersection with the divisor of $F$. Conversely, take the signed disk combination realizing $ad$. Its boundary has total winding zero modulo $a$, hence bounds in $W$.
+
+\minor{The fixed quadric}
+On a smooth quadric a divisor of type $(b,b)$ containing a curve of type $(1,3)$ must contain a residual curve. Thus in \emph{every} nonzero fixed restriction to this quadric containing our quartic, the general lift of degree $b>2$ fails. Individual special lifts remain possible candidates.
+
+\sources{\href{https://numdam.org/item/10.24033/bsmf.2023.pdf\#page=5}{Hamm--Lê, Theorem 1.1.3(ii)}, also stated in \href{https://arxiv.org/pdf/math/0204176\#page=1}{Chéniot--Eyral, introduction}. For the meridian relation see \href{https://people.math.wisc.edu/\string~maxim/MATAMS.pdf\#page=18}{Dimca--Maxim, \S5}. The cycle is a singular homology class. No algebraic curve disjoint from $C$ is asserted.}
+
+\newpage
+
+\labelhead{08\quad / \quad WINDING}{What a single surface remembers}
+
+Let $S$ be any integral complex surface in $\PP^3$ containing $C$ and smooth off it. Write $W=S\minusC$ and keep the scale of the homogeneous coordinates by passing to
+\[
+                T=\widehat S\setminus\widehat C
+                 =\OO_W(-1)^\times .
+\]
+Hats denote affine cones in $\CC^4$. A positive circuit in a scaling fiber measures homogeneous degree. A circuit around a branch of the missing curve measures order of vanishing.
+
+\minor{Which loops to use}
+Resolve the pair on a smooth projective surface $Y\to S$, unchanged on $W$, with full inverse image of $C$ supported on a divisor. At a general point of each component take the boundary of a small complex transverse disk, oriented positively. Lift it to $T$ using a nonzero local frame extending over the disk. This defines a meridian in $H_1(T,\ZZ)$ independent of the frame. Include components above individual points of $C$.
+
+\callout{\key{Fixed-surface criterion.} A mate exists on $S$ exactly when there is a morphism of mixed Hodge structures $\ZZ(-1)\to H^1(T,\ZZ)$ whose associated character is positive on all these meridians. If $b_1(T)=1$, the Hodge condition is automatic. It suffices that the meridians lie on one open half-line in $H_1(T,\rr)$.}
+
+\minor{Why a character becomes an equation}
+A mate is a regular unit on $T$, and its winding class has the indicated type and signs. Conversely the degree-one theorem of Abel, as stated by Arapura--Kumar, realizes every such class by a regular unit. In local frames a unit on the punctured line bundle is a unit times a Laurent monomial. Its exponent is constant since $W$ is connected. It therefore gives a nowhere-zero section of $\OO_W(t)$ for some integer $t$.
+
+On $Y$ its meridian values are exactly the orders of the rational section at the boundary. Positivity gives a regular section vanishing precisely there. Intersecting its divisor with the hyperplane pullback shows $t>0$. By proper birational pushforward the section descends to the normalization of $S$. It vanishes everywhere above the conductor, which is supported over $C$. A power lies in the conductor ideal in local frames and descends to $S$. The hypersurface restriction sequence then lifts it to $\PP^3$. \proofdone
+
+Finally, the weight-one part of $H^1$ comes from a smooth projective compactification and has even dimension. The remaining part is of type $(1,1)$. Thus rank one suffices.
+
+\minor{What the family theorem counts}
+For a general member on page 3, $T$ compactifies to a projective line bundle over $D$. Page 2 gives $H^1(D,\OO_D)=0$, so every integral character has type $(1,1)$. A unit with zero winding has zero divisor on a smooth compactification, hence is constant. Applying page 3 to the homogeneous units gives
+\[
+             b_1(T)=\#\{\text{integral surfaces sent to points by }\vv\}.
+\]
+Thus each such surface gives an independent winding, and all windings arise this way.
+
+\sources{\href{https://www.isibang.ac.in/\string~manish/Publication/BeilinsonHodge.pdf\#page=2}{Arapura--Kumar, \emph{Beilinson--Hodge cycles on semiabelian varieties}, Theorem 1.1}. For descent see \res{results/fixed_carrier_conductor_criterion}{R-0003}. A primitive winding class may need a power to give a polynomial on the singular surface.}
+
+\newpage
+
+\labelhead{09\quad / \quad EXISTENCE}{One winding direction is enough}
+
+\callout{\key{Global criterion over $\CC$.} An integral space curve $C$ is an STCI if and only if there is an integral surface $S$ containing it, smooth off $C$, such that
+\[
+       \pi_1(\widehat S\setminus\widehat C)\simeq\ZZ
+\]
+and every meridian on page 8 represents a strictly positive multiple of one generator. One may weaken the group condition to $b_1=1$ with the same sign condition in real homology.}
+
+The converse is page 8. To see why one can impose even the stronger condition, begin with an arbitrary STCI pair. Choose an irreducible factor $F$ of one equation and a power $G$ of the other with $b=\deg G>a=\deg F$. Use the general replacement $S=V(G+PF)$. Bertini gives integrality and smoothness off $C$.
+
+\minor{First change of surface}
+The system $kG+FR_{b-a}$ defines a morphism on $\CC^4\setminus\widehat C$ with three-dimensional image. Its domain is $2$-connected. By stratified transversality, disks of real dimension at most three can avoid the removed set of real codimension four.
+
+Apply Shimada's Corollary 2.1 to this morphism and a general hyperplane in its target projective space. The target hyperplane complement is simply connected and the domain has trivial $\pi_1$ and $\pi_2$. The theorem identifies the fundamental group of the inverse image of that complement with $\pi_2$ of the projective target. Thus
+\[
+                         \pi_1(\CC^4\setminus\widehat S)=\ZZ.
+\]
+
+\minor{Exchange the two roles}
+Keep $S$ fixed and replace $F$ by a sufficiently high power plus a general multiple of the equation of $S$, obtaining $S'$. As on page 7, $S'\minusC$ is a general hyperplane cut of a locally closed embedding of $\PP^3\setminus S$. Its inclusion induces an isomorphism on $\pi_1$ and a surjection on $\pi_2$. The homotopy sequences of the punctured tautological bundles now give
+\[
+          \pi_1(\widehat {S'}\setminus\widehat C)
+             \simeq \pi_1(\CC^4\setminus\widehat S)=\ZZ.
+\]
+The equation of $S$ is a mate on $S'$, so its winding is positive along the whole boundary. The character is a positive multiple of a primitive one, which therefore has the same signs. This proves necessity. \proofdone
+
+\minor{The remaining question}
+For our quartic, can any surface have this oriented winding behavior? A special member can have a split boundary where the signs must be tested together. The following pages show how varying the equation can destroy the winding.
+
+\sources{\href{https://doi.org/10.4153/CJM-2003-007-9}{Shimada, \emph{Zariski hyperplane section theorem for Grassmannian varieties}, Corollary 2.1, p.\ 160}. For the second change use the quasi-projective hyperplane theorem cited on page 7. Both changes preserve support and may increase the degrees.}
+
+\newpage
+
+\labelhead{10\quad / \quad RECOVERY}{Which deformations leave the curve alone?}
+
+Let $S=V(K)$ have degree $b$ and admit some mate $M$. Fix any irreducible form $A$ through $C$ of degree $e<b$ with $A\nmid K$. For a general form $P$ of degree $b-e$, vary the surface by
+\[
+                       S_t=V(K+tAP).
+\]
+Say the deformation preserves the embedded topology near $C$ if there are ambient homeomorphisms $h_t$ varying continuously from the identity, preserving $C$ as a set, such that $h_t(S_t)$ agrees with $S$ in a fixed open neighborhood of $C$ for all small $t$.
+
+\callout{If this deformation preserves the embedded topology near $C$, then $A$ itself is a mate for $S$. The initial mate $M$ can have arbitrary degree, and $A$ can be singular along $C$.}
+
+\minor{Why a change far from the curve cannot help}
+Suppose $A$ leaves a residual curve. Page 7 gives a positive-degree two-cycle in $S_t\minusC$ for general $t$ arbitrarily close to zero. Indeed a general line through the original parameter meets the good open set of lifts. The homeomorphism $h_t$ carries the cycle to one of the same degree.
+
+But $h_t(S_t)$ misses $M$ off $C$ for all sufficiently small $t$. Inside the chosen neighborhood this is the assumed agreement. Outside it, any intersections along a sequence $t\to0$ would have a limit in $S\cap M$ outside the neighborhood, by compactness and uniform convergence of $h_t$ to the identity. This is impossible. The equation of $M$ now trivializes a positive hyperplane power on the transported cycle, contradicting its degree. \proofdone
+
+\minor{Recovering the lower equation}
+Take a general member $S$ of a maximal family $V_{F,G}$ on page 4. Then, up to scalar, \emph{$F$ is the unique irreducible lower-degree equation through $C$ whose general multiples preserve the embedded topology near $C$ in this sense}.
+
+Indeed, all such directions for $F$ remain in the system. On a dense open part of its parameter space the ambient pairs are locally topologically trivial. Apply Thom's first isotopy lemma to the projective ambient product, stratified compatibly with the universal surface and the fixed curve, after removing the critical values of the strata. Conversely the preceding argument forces $A$ to be a mate. Page 4 gives $A=cF^j$ on $S$. Since $\deg A<b$, the equality already holds in space, and irreducibility gives $j=1$.
+
+\callout{Page 11 sharpens this recovery statement. It suffices to ask for a local product of pairs over the disk separately at each singular point on $C$. This property holds for $F$ by the same isotopy argument and fails somewhere on $C$ for every other lower prime.}
+
+\sources{\href{https://www.journalofsingularities.com/volume17/elduque-geske-maxim.pdf\#page=16}{Elduque--Geske--Maxim, Theorem 5.1}, for Thom's first isotopy lemma. This tests deformation of the embedded pair. Constancy of the generic transverse singularity alone would not justify the argument.}
+
+\newpage
+
+\labelhead{11\quad / \quad LOCALIZATION}{The change occurs at a point of the curve}
+
+Continue with $S_t=V(K+tAP)$ as on page 10. Suppose $S_0$ has a mate and $A$ leaves a residual curve.
+
+\callout{For general $P$ there is a point $p\in C\cap\Sing(S_0)$ at which the family of pairs $(S_t,C)$ fails to be topologically a product over a disk near $t=0$. No simultaneous choice of local homeomorphisms along $C$ is needed.}
+
+\minor{The class that cannot disappear}
+Let $f:\mathcal X\to\Delta$ be the projective family over a small complex disk, $\mathcal D=C\times\Delta$, and write $j$ for the inclusion of $\mathcal X\setminus\mathcal D$ into $\mathcal X$. Write $i$ for the inclusion of the central fiber and $j_0$ for $S_0\minusC\hookrightarrow S_0$. Consider the natural restriction map of complexes of sheaves
+\[
+               i^{-1}Rj_*\QQ \longrightarrow Rj_{0*}\QQ .
+\]
+Its stalks compare the cohomology of punctured neighborhoods in the total space and in the central fiber. The map is an isomorphism on cohomology away from $C$. It is one at any point with a local product of pairs, by contracting the parameter disk. This includes every smooth point of $S_0$ on $C$, by solving for a transverse coordinate. The solution fixes $C$ pointwise.
+
+If the comparison were an isomorphism on cohomology at all points, proper base change for $f$ applied to $Rj_*\QQ$ would give an isomorphism
+\[
+ \varinjlim_{0\in U\subset\Delta} H^2(f^{-1}(U)\setminus\mathcal D,\QQ)
+             \longrightarrow H^2(S_0\minusC,\QQ).
+\]
+The ambient hyperplane class maps to zero, since a power of its bundle is trivial on the central complement. But in every such $U$ a nearby fiber carries the positive-degree cycle of page 7. Hence the class on the left is nonzero. This contradiction proves the assertion. \proofdone
+
+\minor{When there are only finitely many singular points on the curve}
+At one of these points the \emph{local winding class of the mate} fails to extend to the punctured total space, even rationally. Indeed, write $W_U=f^{-1}(U)\setminus\mathcal D$, $W_0=S_0\minusC$. A mate $M$ of degree $a$ gives a relative Chern class
+\[
+    c_1(\OO(a),M)\in\varinjlim_U H^2(W_U,W_0;\QQ).
+\]
+It is nonzero since its absolute image is $a$ times the class above. By the same proper base change, this group is the degree-one hypercohomology of the cone of the comparison map. With finite support it is the direct sum of the degree-one stalk groups. In a local frame the relative class is the boundary of the winding of $M$, so a nonzero summand gives the claimed failure of extension.
+
+Choose $P$ nonzero at all these points. Locally $u=tP(x)$ identifies the total space, removed subset and central slice with the germs for $K+uA=0$. Thus the test is independent of $P$ there.
+
+\sources{\href{https://stacks.math.columbia.edu/tag/09V6}{Stacks Project, Tag 09V6, Theorem 20.18.2}, proper base change in topology. Properness is used for the projective family and the complex $Rj_*\QQ$. The punctured family itself need not be proper.}
+
+\newpage
+
+\labelhead{12\quad / \quad BACK TO THE QUARTIC}{Where the winding disappears}
+
+Write the coordinates of $\PP^3$ as a $2\times2$ matrix, so our quadric $Q$ is the determinant locus. The affine cone over the complement is $\mathrm{GL}_2(\CC)$. Its fundamental group is $\ZZ$, measured by the determinant. This gives a precise account of the change forced in every family of lifts on page 7.
+
+\callout{Fix any nonzero section of $\OO_Q(b)$ with $b>2$ vanishing on the quartic $C$. For a general lift $S$,
+\[
+                 \pi_1(\widehat S\setminus\widehat C)=1 .
+\]
+For a lift admitting a mate, the same space has a character with nonzero winding, even if the lift is singular away from $C$.}
+
+\minor{Begin by deleting the whole quadric}
+Let $W=S\setminus Q$. By the hyperplane argument of page 7 the inclusion $W\to\PP^3\setminus Q$ induces an isomorphism on $\pi_1$ and a surjection on $\pi_2$. Passing to the punctured tautological bundles gives an isomorphism on fundamental groups. Thus the determinant still measures the unique positive generator over $W$.
+
+\minor{Put one residual component back}
+There is a residual component $R$ by bidegree. At a good point of $R$ away from $C$ take $x$ to be the quadric equation and let $z$ cut $R$ on $Q$. If $R$ occurs simply, the surface crosses $Q$ transversely and a normal disk in $S$ has determinant order one.
+
+If $R$ occurs with multiplicity $m>1$, the lift has local equation
+\[
+               x(A+P)+u z^m=0,\qquad u\text{ a unit}.
+\]
+Here $P$ varies in degree $b-2$. Along $R$ the original normal coefficient $A$ is a section of $\OO_R(b-2)$. Indeed the original differential along $R$ is a multiple of the quadric differential on a dense open. The quadric differential generates a subbundle everywhere because $Q$ is smooth, so the coefficient extends. On the normalization of $R$, the system spanned by $A$ and the ambient forms is base-point-free of positive degree. Thus a general $A+P$ has a simple zero away from the finitely many bad points. There $y=(A+P)/u$ completes $x,z$ to coordinates. The disk $y=z=0$ on $xy+z^m=0$ again has determinant order one.
+
+Lift the disk in a local frame. Its boundary kills the generator. The general lift is smooth at generic points of every residual component and smooth off the base by Bertini, hence normal off $C$. The open inclusion upstairs therefore surjects on $\pi_1$. A mate would give a unit winding by its degree around the scaling circle. This proves both assertions. \proofdone
+
+\minor{The consequence for a hypothetical pair}
+By page 11 any successful lift must lose local triviality at a singular point on $C$ under a general perturbation by a multiple of $Q$. A change confined to singularities away from $C$ cannot account for the loss of winding.
+
+\sources{\href{https://arxiv.org/pdf/1412.1483\#page=5}{Arapura--Dimca--Hain, Theorem 2.1}, for surjectivity on fundamental groups. The outstanding problem is whether an exceptional lift can retain a winding with all the required positive orders.}
+
+\end{document}

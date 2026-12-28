@@ -73,6 +73,11 @@ checks were replayed. The later counterexamples, shifted moment spaces
 and normal-partition proposals are available without promoting new
 unreviewed Results.
 
+The [later content recovery](source-recovery/README.md) restores missing provisional
+mathematical sources and evidence, including the earlier invariant-half paper,
+while retaining the audited consolidated owners below. The old scope limits
+remain in force.
+
 ## December 18–23 pilot: remaining source-proof comparisons
 
 The reconciliation against main `5f38f0627842a309cac0259e8ee0d90f1c1aae9f`

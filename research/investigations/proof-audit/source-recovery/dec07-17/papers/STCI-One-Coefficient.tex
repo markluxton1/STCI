@@ -1,0 +1,254 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,margin=.96in,top=.89in,bottom=.93in,headheight=23pt,headsep=15pt,footskip=32pt]{geometry}
+\usepackage{xcolor,microtype,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{teal}{HTML}{006D6B}
+\definecolor{slate}{HTML}{465B68}
+\definecolor{rust}{HTML}{A84729}
+\definecolor{pale}{HTML}{EAF5F3}
+\definecolor{rulecol}{HTML}{AEC7CA}
+\hypersetup{pdftitle={Can one coefficient detect the marked quartic?},pdfauthor={STCI research notes},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\textcolor{teal}{\textbf{STCI}}\quad\textcolor{slate}{Can one coefficient detect the marked quartic?}}
+\fancyhead[R]{\sffamily\small\textcolor{slate}{14 December 2026}}
+\fancyfoot[L]{\sffamily\small\textcolor{slate}{Research note \quad / \quad Homogeneous coordinates and coefficient tests}}
+\fancyfoot[R]{\sffamily\small\bfseries\textcolor{teal}{\thepage}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}\linespread{1.04}
+\setlength{\emergencystretch}{1.8em}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{page#1}{\sffamily\bfseries\small\color{teal}#1\enspace / \enspace #2\par}\vspace{2pt}{\sffamily\fontsize{20}{23}\selectfont\bfseries\color{ink}#3\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\sffamily\bfseries\large\color{teal}#1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\foot}[1]{\vfill{\color{rulecol}\hrule height .5pt}\vspace{3pt}{\small\color{slate}#1\par}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1}{#2}}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\A}{\mathbf A}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\diag}{\mathrm{diag}}
+\newcommand{\crat}{\operatorname{cr}}
+\begin{document}
+\color{ink}\raggedbottom
+
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\K}{\mathcal K}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Ch}{\operatorname{Ch}}
+\newcommand{\kk}{\mathbf k}
+\newcommand{\mi}{\mathbin{-}}
+\newcommand{\dref}{\href{https://arxiv.org/abs/math/0503721}{D'Andrea--Jeronimo, \S2.1}}
+\newcommand{\polref}{\href{https://assets.cambridge.org/97811070/17658/excerpt/9781107017658_excerpt.pdf}{Dolgachev, \emph{Classical Algebraic Geometry}, \S1.1}}
+
+\sect{01}{THE THIRD COORDINATE}{A plane of quartics and a marked pencil}
+Work over an algebraically closed field of characteristic zero. Let $\Gamma=V(F_a,G_b)$ be a proper complete intersection in $\PP^3$, with $ab=4m$. First suppose its entire cycle consists of translates,
+\[
+ [\Gamma]=\sum_i n_i[C_{u_i,v_i}],\quad
+ C_{u,v}=[s^4:s^3t:u st^3:v t^4],\quad uv\ne0,\quad \sum_i n_i=m.
+\]
+Use $[z:x:y:w]$ and put $C=C_{1,1}$, $q_i=u_i/v_i$, $p_i=1/v_i$. Let $n_C$ denote the weight of $C$, possibly zero. The spectral polynomial is $P(T)=\prod_i(1-q_iT)^{n_i}$.
+
+\sub{The third coordinate has a geometric meaning}
+In the plane $x=tz$ for $t\ne0$, a translate contributes $3[0:0:0:1]$ and one moving point $[1:t:ut^3:vt^4]$. A general line in this plane is
+\[
+ L_t(Z,X,Y)=Z w+X(w-ty)+Y(w-t^4z)=0 .
+\]
+The moving point evaluates the linear form to $t^4(vZ+(v-u)X+(v-1)Y)$. The endpoint contributes $(Z+X+Y)^{3m}$ to the full product. Removing it and normalizing at $[1:0:0]$ gives the residual zero-cycle Chow form
+\[
+ \boxed{\K(Z,X,Y)=\prod_i\big(Z+(1-q_i)X+(1-p_i)Y\big)^{n_i}.}
+\]
+Thus $K(X,Y)=\K(1,X,Y)$, $P(T)=\K(1-T,T,0)$ and the target $m[C]$ gives $Z^m$. Only the marked point contributes the factor $Z$, so $\ord_{Z=0}\K=n_C$.
+
+\sub{Two kinds of homogeneity}
+The form $\K$ has degree $m$ in dual coordinates. Under $t\mapsto\lambda t$ and $(z,x,y,w)\mapsto(z,\lambda x,\lambda^3y,\lambda^4w)$, all three terms of $L_t$ have weight four. The moving dual plane therefore has invariant coordinates $[Z:X:Y]$ in this basis.
+
+\fact{On $z\ne0$, substitute $t=x/z$ and clear denominators. The whole dual plane becomes the linear system
+\[
+ Zz^3w+X(z^3w-z^2xy)+Y(z^3w-x^4)=0.
+\]
+Its members through $C$ form exactly the line $Z=0$. Each monomial has both ordinary degree four and torus weight four.}
+
+For a point $[0:\alpha:\beta]$ of that line the quartic can also be written
+\[
+ \beta x^4+\alpha z^2xy-(\alpha+\beta)z^3w=0.
+\]
+Thus the question of which pencil member contains a given translate is just incidence in the dual plane.
+
+\foot{For the product formula with local lengths see \dref. The \repo{arguments/torus/chow_section_spectral_geometry.md}{project's spectral section} uses the subpencil $Y=0$. The coordinates above retain the two marks of each translate together.}
+
+\sect{02}{THE MOVING LINE}{One coefficient keeps the entire pencil}
+Write $\K(Z,X,Y)=\sum_{j=0}^m Z^{m-j}K_j(X,Y)$, where $K_j$ is homogeneous of degree $j$. Put $d=m-n_C$. The top nonzero piece is $K_d$, even when $\K(0,X,Y)$ vanishes identically because the support contains $C$.
+
+\sub{Take the coefficient one step below the target}
+Choose a pencil member $[0:\alpha:\beta]$ and move the second point on the line joining it to $[1:0:0]$. Keep $\rho,\alpha,\beta$ free. Then
+\[
+\begin{aligned}
+ \D(\rho;\alpha,\beta)
+ &= [s^{m-1}]\K\big(s,(1+\rho s)\alpha,(1+\rho s)\beta\big)\\
+ &=\sum_{j=1}^m j\rho^{j-1}K_j(\alpha,\beta)\\
+ &=\frac{d}{d\rho}K(\rho\alpha,\rho\beta).
+\end{aligned}
+\]
+Indeed the $j$th term contributes the coefficient of $s^{j-1}$ in $(1+\rho s)^j$. Equivalently $\D$ is the first polar in direction $(0,\alpha,\beta)$ evaluated at $(1,\rho\alpha,\rho\beta)$.
+
+\fact{In characteristic zero, $\D\equiv0$ exactly for $[\Gamma]=m[C]$. Otherwise
+\[
+ \deg_\rho\D=d-1,\qquad
+ [\rho^{d-1}]\D=d\prod_{C_i\ne C}
+       \big(\alpha(1-q_i)+\beta(1-p_i)\big)^{n_i}.
+\]
+The zeros of the leading coefficient identify the quartic through each other translate, with weights added when the same member occurs several times.}
+
+\sub{What a fixed coefficient forgets}
+At $\rho=0$ and $(\alpha,\beta)=(1,0)$ the answer is $m+c_1$, where $c_j=[T^j]P$. It can vanish by cancellation. For $a_i=\alpha(1-q_i)+\beta(1-p_i)$ the logarithmic derivative makes the difference visible,
+\[
+ \frac{\D}{K(\rho\alpha,\rho\beta)}
+   =\sum_{a_i\ne0}\frac{n_i}{\rho+1/a_i}.
+\]
+At a shared pole the residues add. With a generic direction every component other than $C$ gives a pole. Fixing just the quadric direction misses all translates with $q_i=1$.
+
+\sub{The original differential equation is the binary case}
+Let $H(A,B)=\K(A-B,B,0)=A^m P(B/A)$. Polar symmetry gives
+\[
+ [s^{m-1}]H(1+s,1+sT)=[s]H(1+s,T+s)=mP(T)+(1-T)P'(T).
+\]
+It vanishes identically precisely when $P=(1-T)^m$, as one sees by differentiating $P/(1-T)^m$.
+
+\foot{See \polref, especially (1.9)--(1.13), on polar symmetry and Euler's identity. The coefficient is polynomial-valued. Its identical vanishing imposes several scalar conditions.}
+\sect{03}{A FIXED SCALAR}{Five tests on the same quartic}
+In bidegree $(4,6)$ the target is $(1-T)^6$. For \emph{each} $j=2,\ldots,6$ there is a reduced complete intersection containing $C$, entirely composed of translates, for which $c_j$ has the target value. All five witnesses lie in one family,
+\[
+ \begin{aligned}
+ F&=x^4-2z^2xy+z^3w,\\
+ G_h&=y^6-(1-h)xy^3w^2-2hzy^2w^3+h x^2 w^4,\qquad h\ne0 .
+ \end{aligned}
+\]
+On $F=0$ in the torus take $T=zw/(xy)=v/u$. Then $u=1/(2-T)$ and $v=T/(2-T)$. Set $U=T^2(T-2)$ and $V=TU$. The functions $xw^2/y^3$ and $zw^3/y^4$ restrict to $-U$ and $-V$. Hence
+\[
+\begin{aligned}
+ P_h(T)=G_h/y^6\big|_F
+  &=1+U+h(U^2+2V-U)\\
+  &=1+(-2+2h)T^2+(1-5h)T^3+6hT^4-4hT^5+hT^6 .
+\end{aligned}
+\]
+Here $P_h(1)=0$ and $P_h(0)=P_h(2)=1$. The six roots give exactly six translates counted with multiplicity, as proved on p.~4. The choices below have $\gcd(P_h,P'_h)=1$, so the cycles are reduced. A proper complete intersection has no embedded points.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.36}
+$\begin{array}{c|rrrrr}
+ j&2&3&4&5&6\\ \hline
+ [T^j](1-T)^6&15&-20&15&-6&1\\
+ h&17/2&21/5&5/2&3/2&1
+\end{array}$
+\end{center}
+
+\fact{Each column uses its own $h$. For instance $h=1$ matches $c_6$ while $c_1$ is zero throughout. Any single ordinary nonconstant coefficient that separates the target from \emph{every} such intersection in this degree must therefore be $c_1$.}
+
+\sub{The actual first-coefficient question}
+For cycles containing $C$, the proposed separation is
+\[
+ c_1\ne-m\quad\Longleftrightarrow\quad
+ M_1=\sum_i n_i q_i\ne m.
+\]
+The $(4,5)$ example with $M_1=1$ refutes universal vanishing of $M_1$ and satisfies this inequality. The project proves the inequality for smaller generator degree at most four. Its general validity is open.
+
+For invariant generators in the usual orientation, the first coefficient already separates in all degrees. In the monic elimination presentation $P=\operatorname{Res}_R(f,g)$, the second equation satisfies $g\equiv1\bmod T^2$. Its multiplication determinant on the free module $\kk[T,R]/(f)$ is also $1\bmod T^2$. Arbitrary pairs need not admit this presentation.
+
+\foot{Project references include \repo{arguments/torus/marked_first_moment_feasibility.md}{marked first-moment feasibility} and \repo{results/quartic_quintic_nonzero_first_moment.md}{the quartic--quintic example}. The accompanying script checks the five gcds and the degree-preserving Sylvester determinant.}
+
+\sect{04}{THE INTERPOLATION ARGUMENT}{Every higher coefficient in type (4r, b)}
+\fact{Fix $r\ge1$, $b\ge6$ and $m=rb$. For each $2\le j\le m$ there exists a proper CI of degrees $(4r,b)$ through $C$ with entirely translated cycle, $c_1=0$ and $c_j=(-1)^j\binom mj$. We allow multiplicities, including a power of the quartic.}
+
+\sub{Lift a polynomial to a surface}
+Keep $F,U,V$ from p.~3. For a polynomial in $U,V$ of weighted degree at most $b$ with weights $3,4$, lift each term by
+\[
+ U^i V^\ell\longmapsto
+ (-1)^{i+\ell}x^i z^\ell y^{b-3i-4\ell} w^{2i+3\ell}.
+\]
+The resulting form $G$ has degree $b$. Its quotient by $y^b$ restricts to the chosen polynomial $p(T)$ on $F$ in the torus. Suppose $\deg_T p=b$, $p(0)=p(2)=1$ and $p(1)=0$.
+
+The quartic is irreducible, being primitive and linear in $w$ over $\kk[z,x,y]$. Since $p\ne0$, the intersection is proper. The open part of $F$ has coordinates $x/z$ and $T$, with $x/z\ne0$ and $T\ne0,2$. Each root therefore gives a translated quartic with its root multiplicity. These exhaust degree $4b$ by B\'ezout. Normalization at zero makes $p$ the spectral polynomial. Replacing $F$ by $F^r$ multiplies each length by $r$, giving $P=p^r$.
+
+\sub{A direction with no gaps in its coefficients}
+Use $p_h=1+U+hW_b$, with
+\[
+\begin{aligned}
+ W_6&=U^2+2V-U,& W_7&=U^2+V-U-UV,\\
+ W_8&=U^2+3V-U+V^2,& W_{b+3}&=(1-U)W_b\quad(b\ge6).
+\end{aligned}
+\]
+These have weight at most $b$ and vanish at $T=0,1,2$. Every coefficient of $W_b(-T)$ from degree $2$ through $b$ is positive. For the three initial cases this follows from $-U(-T)=T^2(T+2)$ and $V(-T)=T^3(T+2)$. Multiplication by $1+T^2(T+2)$ preserves this property.
+
+At $h=0$, $|[T^j](1+U)^r|\le\binom{3r}j<\binom{br}j$ for $2\le j\le br$, by coefficientwise comparison with $(1+T)^{3r}$. As real $h$ increases, every coefficient of $p_h(-T)$ in degrees $2$ through $b$ tends to $+\infty$. Sums of $r$ entries from $\{0,2,3,\ldots,b\}$ cover $2,\ldots,rb$. Thus $[T^j]p_h(-T)^r$ also tends to $+\infty$. It attains $\binom{br}j$ at a positive algebraic $h$, which transfers to $\kk$. This $h$ gives degree $b$ and the required coefficient.
+
+\foot{This argument uses the \repo{results/quartic_spectral_inverse.md}{quartic spectral inverse, R-0090}. The lift and the interpolation argument are included explicitly. The construction leaves degree pairs such as $(6,6)$ untreated.}
+\sect{05}{PROJECTION CAN LOSE COMPONENTS}{An exact match with extra curves}
+For an arbitrary pair through $C$, restrict both equations to the lines
+\[
+ [z:x:y:w]=[L:tL:H:tTH].
+\]
+Take the binary resultant in $L,H$ at the given degrees and divide by its value at $T=0$ when nonzero. For an entirely translated cycle this produces $P(T)$. A proper pair through $C$ alone need not have this interpretation.
+
+\sub{Two quartics}
+Let $Q=xy-zw$ and take
+\[
+ F=y^2Q,\qquad G=x^4+y^4-z^3w-zw^3 .
+\]
+Both vanish on $C$. The restriction of $F$ is $t(1-T)LH^3$, and $G$ takes values $1,t^4$ at $(L,H)=(0,1),(1,0)$. By multiplicativity the resultant is, up to sign,
+\[
+             t^{16}(1-T)^4 .
+\]
+The pair is proper and includes the plane section $y=G=0$ with weight two. In the moving plane, that section has $y=0$ throughout. Its contributions to $w-tTy$ are independent of $T$, so normalization discards them. Even the two generators can both be smooth. The form $G$ is smooth since $G_x=G_y=0$ forces $x=y=0$ and $zw(z^2+w^2)$ is squarefree. Replace $F$ by a general $G+cF$ with $c\ne0$.
+
+\sub{The same equality in every admissible degree pair above two}
+Suppose $a,b\ge3$ and $4\mid ab$. Interchange degrees to put $a=4k$ if possible. Otherwise $a=4k+2$ and $b\equiv2\bmod 4$. Write $a=4k+2j$, with $j=0,1$. Set
+\[
+\begin{aligned}
+ H_d&=x^{d-3}(x^3-z^2y)-y^{d-3}(y^3-xw^2),\\
+ F&=y^{a-2k-j}(x-y)^j Q^k,\qquad
+ G=\begin{cases}
+ H_b&j=0,\\
+ Q^{b/2}+(x-y)H_{b-1}&j=1.
+ \end{cases}
+\end{aligned}
+\]
+Both vanish on $C$. On the line, $F=t^k(1-T)^k L^k H^{a-k-j}(tL-H)^j$. The two endpoint values of $G$ are $\pm1,t^b$. For $j=1$, at $(L,H)=(1,t)$ the value is $t^b(1-T)^{b/2}$. The resultant is therefore
+\[
+ \pm t^{ab}(1-T)^{kb+jb/2}=\pm t^{ab}(1-T)^m .
+\]
+This nonzero determinant proves properness. The factor $y$ of $F$ supplies extra support in every case, including $(6,6)$.
+
+\foot{For multiplicativity see \href{https://msp.org/jsag/2018/8-1/jsag-v8-n1-p03-s.pdf}{Staglian\`o, \emph{A package for computations with classical resultants}, Prop.~1.5}. This is equality on a restricted family of lines. The full Chow forms distinguish the cycles.}
+
+\sect{06}{THE UNRESTRICTED TEST}{A coefficient of the actual resultant}
+Return to arbitrary coprime $F_a,G_b$. Work over $\kk(t)$, with $t$ transcendental. Exclude the case where the base line $z=x=0$ is an intersection component, which already precludes sole support on $C$. In the generic plane $x=tz$ form
+\[
+ \RR_t(Z,X,Y)=\Res_{z,y,w}
+ \big(F_a(z,tz,y,w),G_b(z,tz,y,w),L_t(Z,X,Y)\big).
+\]
+The finite section has length $N=ab=4m$. Its degree-$N$ Chow form is $\RR_t$ up to scale. Only $[1:t:t^3:t^4]$ contributes the linear factor $Z$, since $w-ty=w-t^4 z=0$ picks out exactly this point. Its local length is $n_C$ because $x/z$ is a degree-one parameter on $C$. Passing to the generic fiber and localizing there gives the local ring of $\Gamma$ at the generic point of $C$.
+
+\sub{Use exactly the same coefficient index}
+\fact{With $\rho,\alpha,\beta$ indeterminate define
+\[
+ B_t=[s^{m-1}]\RR_t\big(s,(1+\rho s)\alpha,(1+\rho s)\beta\big).
+\]
+Then $B_t\equiv0$ if and only if $[\Gamma]=m[C]$. Otherwise
+$\deg_\rho B_t=m-1-n_C$. This works without a torus action on the equations or any prescribed decomposition of the residual cycle.}
+
+To see this, expand $\RR_t=\sum_{j=0}^N Z^{N-j}R_j(X,Y)$ with $\deg R_j=j$ for nonzero terms. The largest index present is $N-n_C$. Put $q=N-m+1=3m+1$. The binomial theorem gives
+\[
+ B_t=\sum_{j=q}^N\binom jq \rho^{j-q}R_j(\alpha,\beta)
+     =\frac{1}{q!}\frac{d^q}{d\rho^q}\RR_t(1,\rho\alpha,\rho\beta).
+\]
+The top term survives when $n_C<m$ since the characteristic is zero. The degree budget $4n_C\le ab$ shows that the only remaining case is $n_C=m$. Complete-intersection purity then gives sole support.
+
+\sub{What remains open}
+For entirely translated support one can divide out $(Z+X+Y)^{3m}$ first. This changes $N$ to $m$ and $q$ to $1$, recovering p.~2. For arbitrary equations the undivided formula is essential. Proving $B_t\not\equiv0$ for every candidate pair would settle the characteristic-zero STCI problem. The calculation gives a way to recognize that condition for a given pair.
+
+\foot{The product formula is the one used on p.~1. The classical polar calculation applies to any homogeneous form. The accompanying \textsf{verify\_spectral\_coefficients.py} checks both versions of the formula and the sample line resultants over the rationals.}
+\end{document}

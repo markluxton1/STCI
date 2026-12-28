@@ -1,0 +1,560 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.92]{helvet}
+\usepackage[letterpaper,top=.89in,bottom=.86in,left=.92in,right=.92in,headheight=21pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{xcolor,graphicx,tikz,microtype,fancyhdr}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{1B2C37}
+\definecolor{sea}{HTML}{006963}
+\definecolor{clay}{HTML}{A64629}
+\definecolor{muted}{HTML}{455F70}
+\definecolor{tint}{HTML}{EDF6F3}
+\definecolor{rulec}{HTML}{B4D0CC}
+\usepackage[pdfencoding=auto,colorlinks=true,urlcolor=sea,linkcolor=sea,
+pdftitle={When plane pencils come from space},pdfauthor={STCI research note}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\fontsize{8.6}{10}\selectfont\color{sea}STCI\quad\textcolor{rulec}{/}\quad THE RATIONAL QUARTIC}
+\fancyhead[R]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}CHARACTERISTIC ZERO\qquad 12 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}When plane pencils come from space}
+\fancyfoot[R]{\sffamily\bfseries\small\color{sea}\thepage\quad\textcolor{rulec}{/}\quad 20}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulec}\leaders\hrule height .55pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt plus .4pt minus .5pt}
+\linespread{1.041}\raggedbottom\setlength{\emergencystretch}{2em}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\II}{\mathcal I}
+\newcommand{\kk}{\Bbbk}
+\newcommand{\soc}{\operatorname{Soc}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\red}{\mathrm{red}}
+\newcommand{\CI}{\mathrm{CI}}
+\newcommand{\res}[2]{\href{https://github.com/markluxton1/STCI/blob/0026455b175a388342b817b5544e461bc6291e79/research/#1.md}{#2}}
+\newcommand{\labelhead}[2]{\pdfbookmark[1]{#2}{pg\thepage}\par{\sffamily\bfseries\fontsize{9.5}{12}\selectfont\color{clay}#1\par}\vspace{1pt}{\bfseries\fontsize{22.8}{25.5}\selectfont #2\par}\vspace{1.5pt}}
+\newcommand{\minor}[1]{\par\vspace{3pt}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{sea}#1\par}\nopagebreak}
+\newcommand{\key}[1]{\textcolor{sea}{\textbf{#1}}}
+\newcommand{\callout}[1]{\par\vspace{2pt}\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{tint}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\setlength{\parskip}{4.5pt}#1\end{minipage}}\endgroup\par\vspace{1pt}}
+\newcommand{\sources}[1]{\par\vfill{\color{rulec}\hrule height .55pt}\vspace{6pt}{\color{muted}\raggedright\sffamily\fontsize{8.9}{11.4}\selectfont #1\par}}
+\newcommand{\proofdone}{\hfill\textcolor{sea}{$\square$}}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+
+\labelhead{01\quad / \quad THE EXISTENCE QUESTION}{When plane pencils come from space}
+
+Let $k$ be algebraically closed of characteristic zero. Can two surfaces in $\PP^3$ meet set-theoretically in the smooth rational quartic
+\[
+                C=[s^4:s^3t:st^3:t^4]\subset\PP^3_{[z:x:y:w]} \,?
+\]
+This is open. A general plane cuts $C$ in four points in general linear position. Any two such configurations are projectively equivalent. If two surfaces realize the quartic, they impose additional conditions at those points. How much geometry do the conditions carry?
+
+\callout{\key{The strongest restriction.} Pass to a pencil of surfaces with integral general member, as one can for any solution. Remember just the orders of contact on a plane, encoded by the integral closure of the plane base ideal. Even after forgetting the coordinates and the four labels, the resulting plane schemes vary in \emph{three dimensions}. A general one can occur in only finitely many planes.}
+
+The proof on pages 13--17 follows a hypothetical family of projectively identical cuts to its boundary. Compare the collision of the four points with the splitting of the conic that carries them. Holding contact fixed would produce a rational function with poles and no zeros on a complete curve.
+
+\minor{Which plane pencils come from space?}
+Fix a line $L$ disjoint from $C$ and turn a plane about it. In the generic plane over the function field of this family choose a pencil of curves based precisely at the points of $C$. Allow arbitrary contact above them.
+
+\callout{\key{Lifting.} Take the limit of the whole two-dimensional space of equations in each plane. The pencil comes from two surfaces cutting out $C$ set-theoretically exactly when no limiting pencil acquires a common curve. Every such curve meets $L$.}
+
+Follow the member through a fixed general point of $L$. It sweeps out a surface. Any excess in its degree occurs along the line itself. Pages 2--5 turn this picture into an intrinsic test on the normalized blowup, valid for any integral space curve. Pages 18--20 give the proof with isolated exceptional centers.
+
+\minor{What a single family remembers}
+For a minimum-degree-sum intersection, the integral closure of the original ideal determines the embedded scheme. In the stable contraction setting the first infinitesimal image already suffices. Even the unmarked plane contact schemes over one fixed general pencil of planes suffice. The special axis $L=V(z,w)$ leaves a fourfold ambiguity explained by the symmetry of its projection. Pages 6--12 give these reconstruction results, including the treatment of unequal degrees.
+
+\sources{Research note for review. For the open problem see \href{https://arxiv.org/pdf/1907.05472\#page=16}{Hartshorne--Polini, Example 7.10(1)}. Project inputs include \emph{STCI-General-Plane}, pp.\ 1--2, \emph{STCI-stable-contraction}, pp.\ 3--4, and the \res{arguments/torus/spectral_jacobian_first_jet_bridge}{first-jet identity}. The lifting, recovery and variation assertions are deductions, with no claim of priority.}
+
+
+\newpage
+\labelhead{02\quad / \quad THE MOVING PLANE}{The line detects every failed lift}
+
+For now $C$ is any integral curve in $\PP^3$ disjoint from a line $L$. The planes through $L$ form a projective line $B$. Their universal plane is
+\[
+       \PP^3 \ \xleftarrow{\ \rho\ }\ P=\operatorname{Bl}_L\PP^3
+                         \ \xrightarrow{\ q\ }\ B .
+\]
+Write $H$ for a pulled-back hyperplane. The marked line in each plane is canonically $L$. Over $K=k(B)$ the intersection with $C$ is one separable closed point $Z$ of degree $\deg C$. Choose a pencil of degree $e$ over $K$ with base support exactly $Z$.
+
+\minor{How to take the limit}
+Extend the two-dimensional subspace by saturation to a subbundle
+$\mathcal V\subset q_*\OO_P(eH)$. Equivalently, extend the section of the relative Grassmannian by properness. This keeps two independent equations in every plane. Merely specializing a pair of rational generators can produce a spurious collapse.
+
+Restriction gives a map to the constant bundle of binary forms on $L$. In the generic plane its image has dimension two and has no base point. A dependent pair would have a common zero on $L$. The binary resultant is therefore a nonzero section of $(\det\mathcal V^\vee)^e$. It vanishes exactly when the limiting pair has a common point on $L$.
+
+\callout{\key{A common point there forces a common curve.} Near such a point two local equations in the smooth threefold $P$ cut a locus of dimension at least one. The only component dominating $B$ is the closure of $Z$, which misses the marked lines. A curve through the point must therefore lie in the special plane. Conversely every common plane curve meets its marked line.}
+
+\minor{Why the equations then extend}
+If no such curve occurs, the resultant has no zero, so $\deg\mathcal V=0$. Choose two linear functionals on the fixed binary forms giving an isomorphism on the generic pencil. Their determinant has degree zero, hence is nowhere zero. Thus $\mathcal V$ is trivial. Its two basis sections are global sections of $\OO_P(eH)$, hence forms on $\PP^3$.
+
+Their common locus contains $C$. Any additional curve would appear in the generic plane or lie in a special plane. Both are excluded, and a proper intersection of surfaces is pure. Conversely an actual pair restricts independently in every plane since $C$ meets every plane of this family in finitely many points. This proves the criterion.\proofdone
+
+\minor{Why the four points alone give the wrong answer}
+For our quartic put $w=\lambda z$. The two conics $xy-\lambda z^2$ and $y^2-\lambda x^2$ cut out exactly the four generic points. At zero both contain $y=0$. At infinity use $z=\lambda^{-1}w$ and rescale the second equation. Both contain $x=0$. These two lines are exactly where the attempted lift fails.
+
+
+\newpage
+\labelhead{03\quad / \quad WHAT CONTACT REMEMBERS}{Recovering the primitive pencil}
+
+A pencil is \emph{primitive} if its general member is geometrically integral. A composite pencil groups several members of a primitive pencil into one divisor. The following observation works both in the generic plane and in $\PP^3$.
+
+\minor{The connected fibers}
+Take two coprime degree-$e$ forms $A,B_1$ with no common point on $L$. Let $\pi:S\to\PP^r$, $r=2$ or $3$, normalize the blowup of their ideal $I$. Write $I\OO_S=\OO_S(-E_S)$. The pencil becomes a morphism to $\PP^1$ whose hyperplane class is $eH-E_S$.
+
+The Stein factor has a normal projective curve as intermediate target. The line $L$ dominates it, so by L\"uroth the curve is $\PP^1$ over the ground field, including over $K$. In characteristic zero the connected part has geometrically integral generic fiber. Write it as $[U:V]$ in coprime forms of degree $d$. The finite part has degree $h$. Thus $e=hd$ and $A,B_1$ are coprime binary forms of degree $h$ in $U,V$.
+
+\callout{\key{Recovery from integral closure.} For every $n\ge1$,
+\[
+ H^0\big(\PP^r,\overline{I^n}(ne)\big)
+       =\operatorname{Sym}^{nh}\langle U,V\rangle .
+\]
+Restriction of this entire space to $L$ is injective. Its map for $n=1$ has a rational normal curve as image. Normalizing that image recovers the primitive pencil up to a change of parameter.}
+
+Indeed, $\pi_*\OO_S(-nE_S)=\overline{I^n}$ by the valuative description of integral closure. Upstairs $n(eH-E_S)$ comes from $\OO(nh)$ on the connected target. Apply the projection formula. Injectivity follows since $L$ dominates the target. Equivalently every valuation gives $I$ the value $h$ times that of $(U,V)$, since the two binary forms have no common root.\proofdone
+
+\minor{Why primitivity costs nothing}
+Raise a proposed surface pair to a common degree, then take the connected part. The base support stays unchanged. The primitive surface pencil stays primitive on a general plane through $L$. Indeed its general member is integral and cuts $L$ simply, by separability on $L$. The pencil of planes on that surface has simple base points there. After resolving the surface and blowing up these points, each exceptional line is a section. A section forces the finite Stein factor to have degree one. The general plane cut is therefore integral. Applying this to a general pair of parameters proves the assertion over the generic plane.
+
+\sources{Inputs\quad \href{https://stacks.math.columbia.edu/tag/03GX}{Stein factorization} and
+\href{https://www.math.purdue.edu/~iswanso/book/SwansonHuneke.pdf}{Huneke--Swanson, \emph{Integral Closure}, Chs.\ 5, 6, 10}. Here and below closures of ideals on projective spaces are sheafwise.}
+
+
+\newpage
+\labelhead{04\quad / \quad AN INTRINSIC LIFTING CRITERION}{One divisor on the normalized blowup}
+
+Fix a primitive degree-$d$ pencil $(U,V)$ on the generic plane, based at $Z$. The local ring of that plane at $Z$ is $\OO_{\PP^3,\eta_C}$, since passing to the generic plane just localizes along the base away from $L$. Let $\mathcal J_n$ be the contraction of $\overline{(U,V)^n}$ from this local ring to $\PP^3$. Thus $Z_n=V(\mathcal J_n)$ is the unique pure extension of those conditions, without extra conditions at individual points.
+
+\callout{\key{The criterion.} On the normalized blowup $\pi:X\to\PP^3$ of $\mathcal J_1$, write $\mathcal J_1\OO_X=\OO_X(-E)$ and $D=dH-E$. Then
+\[
+              D^3\le 0,\qquad
+              D^3=0\quad\Longleftrightarrow\quad
+              \text{the pencil lifts to space.}
+\]
+Equality recovers the pencil up to a change of basis. The assertion holds for arbitrary integral $C$ disjoint from $L$.}
+
+The restriction of $D$ to the generic plane after resolving the projection is a fiber class. In particular $D^2H=0$. The issue is whether the curves in these fibers fit together as divisors in space.
+
+\minor{Isolated conditions can be measured separately}
+More generally take any coherent ideal $\II$ with reduced zero set exactly $C$ and the same generic integral closure as $\mathcal J_1$. Use its normalized blowup and the same conventions for $D,E$. Call an exceptional prime \emph{vertical} if it maps to a closed point of $C$. Pages 18--20 prove
+\[
+ D^3+\sum_{x}\epsilon(\II_x)
+     = \lim_{n\to\infty}\frac{6\chi(\mathcal J_n(nd))}{n^3}
+     = \lim_{n\to\infty}\frac{6p_a(Z_n)}{n^3}-2d^3\ \le 0.
+\]
+The sum is over vertical centers. Its terms are positive. The common value is zero exactly for a lift. Thus an arbitrary extension can lower the cube even when the pencil lifts.
+
+For a lift, its two equations give a regular embedding. The exceptional divisor on the ordinary graph is a projective line bundle over that intersection. Finite normalization introduces no prime over a point. All integral closures of powers are therefore already pure by the valuation criterion. In particular $\mathcal J_1$ gives this same normalized blowup and $D$ comes from the target line. This proves the equality direction for the canonical choice.
+
+\sources{An equivalent reading for a locally complete intersection $Y=V(\II)$ is $D^3=2\big(p_a(Y)-1-d^2(d-2)\big)$. Indeed $\deg Y=d^2$ by generic multiplicity, and the \href{https://www.math.fsu.edu/~aluffi/archive/paper569.old.pdf\#page=7}{Segre formula} and adjunction give the identity. Equality recovers the integral closure. It need not identify $Y$ with the lifted intersection.}
+
+
+\newpage
+\labelhead{05\quad / \quad THE GEOMETRIC PROOF}{Follow one point of the common line}
+
+Assume first that the normalized blowup $X$ has no exceptional prime over a closed point of $C$. This includes every locally complete intersection extension. The proof in this case explains the sign and the equality condition using just the index theorem on a surface.
+
+\minor{Sweep out a surface}
+Choose a general $p\in L$. The unique member through $p$ on the generic plane is integral and its fiber on the normalized plane graph contains no exceptional curve. Indeed $L$ dominates the pencil target, so a general constant $p$ avoids the finitely many exceptional values over $\overline K$. Let $T$ be the closure of this fiber in $X$ and $\Pi_p$ its image in $\PP^3$.
+
+The generic plane cuts $\Pi_p$ in that member together with a possible copy of $L$ of multiplicity $\delta_p$. Away from $L$ this follows by taking the generic fiber of the closure. Thus $\deg\Pi_p=d+\delta_p$. On $X$ we have
+\[
+              \pi^*\Pi_p=T+E,\qquad T\sim D+\delta_pH.
+\]
+Every exceptional coefficient can be read at the generic plane because all the primes dominate $C$. There the chosen member has exactly the fixed exceptional divisor $E$, and the extra line misses the center. In particular $T$ is Cartier.
+
+\minor{The index theorem measures the excess}
+Resolve $T$ together with its rational map to the line of planes $B$, obtaining a smooth surface $\widetilde T$. Write $M$ for the pullback of $D$ and $R$ for a general fiber. The class $R$ is nonzero with square zero. The pencil is constant along its chosen member, so $M\cdot R=0$. Also $D^2H=0$ by restriction to the generic plane. Here blowing up $L$ changes no intersection with $D^2$ since the extra divisor maps to a line. Hence
+\[
+                 D^3=D^2T=M^2\le 0.
+\]
+Equality in the Hodge index theorem forces $M$ numerically proportional to $R$.
+
+\callout{\key{Why the proportionality constant vanishes.} The point $p$ belongs to every chosen member. In the graph of the family it traces a curve dominating $B$ and mapping to the single point $p$ in $X$. On its strict transform $M$ has degree zero and $R$ has positive degree. Thus equality forces $M$ numerically trivial.}
+
+Now $T$ cannot contain $L$, since $D$ has degree $d$ on $L$. So $\delta_p=0$. Two general points giving distinct generic members produce two degree-$d$ surfaces. They restrict to a basis on the generic plane and have no common point on $L$. A further intersection curve would either be visible there or meet $L$ in a special plane. This is the required lift.\proofdone
+
+
+\newpage
+\labelhead{06\quad / \quad THE FIRST INFINITESIMAL IMAGE}{How many intersections share the image?}
+
+Let $I=(F_a,G_b)$ be an actual proper intersection in $\PP^3$, with $a\le b$. Write $W=V(\overline I)$, $V_i=H^0(\overline I(i))$, and $S_i=H^0(\OO_{\PP^3}(i))$. The stable contraction note obtains $W$ as its first infinitesimal image after suitable base change for a general linear smoothing. The argument here starts from $W$ alone.
+
+The normalized blowup $X$ and total divisor $E$ are determined by $\overline I$. The regular embedding formula for the Segre class gives $-HE^2=ab$ and $E^3/(HE^2)=a+b$. Thus even the unordered degrees are determined. We describe the embedded complete intersections with this same integral closure.
+
+\minor{Equal degrees}
+By page 3, $V_a=\operatorname{Sym}^h\langle U,V\rangle$. The possibilities are precisely the two-dimensional subspaces of this space with no common root on the primitive target. Indeed the transformed pair must generate $\OO_X(aH-E)$ everywhere, and conversely this gives the same orders on every valuation. Two bases give the same scheme exactly when they span the same subspace. For $h=1$ there is only one.
+
+\minor{Unequal degrees}
+Write $F'$ for the Cartier zero divisor of $F$ after removing $E$. On the ordinary blowup it is a copy of $V(F)$, since the other generator cuts a Cartier divisor there. Thus $F'$ is finite over $V(F)$ and has no exceptional component. Put $A=H^0(F',\OO_{F'})$. Then
+\[
+            V_a=kF,\qquad V_b/(F S_{b-a})\simeq A .
+\]
+For the first assertion use the morphism defined by $[G:F S_{b-a}]$ after removing $E$. It contracts $F'$ to one point. Off this fiber the Veronese coordinates and the ratio of the generators recover a point of the ordinary graph, so the morphism there is finite and birational onto its image. On passing to the normal Stein target this open part is an isomorphism. For $T\in V_a$, the ratio $T/F$ is regular there. It extends across the finitely many omitted points by normality, hence is constant.
+
+For the second assertion restrict $\OO_X(bH-E)$ to $F'$ and trivialize it by $G$. The kernel sheaf is $\OO_X((b-a)H)$, with $H^1=0$ by birational vanishing of $R^1\pi_*\OO_X$. The possible mates therefore correspond exactly to $A^\times/k^\times$. A unit generates along $F'$. A nonunit vanishes on a component, giving a common surface. For integral $F$, the transform is integral and $A=k$.
+
+\callout{\key{Minimum degree sum gives uniqueness.} A reducible or repeated equation could be replaced by a factor, and a composite equal-degree pencil by its primitive pair. Each change lowers the degree sum and preserves the irreducible support. Thus the first image determines every minimum solution.}
+
+\sources{\href{https://arxiv.org/pdf/2410.15282\#page=3}{Ishii--Yoshida, Cor.\ 1.4}, applied to the proper birational map from normal $X$ to regular $\PP^3$.
+\href{https://www.math.fsu.edu/~aluffi/archive/paper569.old.pdf\#page=7}{Aluffi, Segre classes of regular embeddings}.}
+
+
+\newpage
+\labelhead{07\quad / \quad THE QUARTIC}{Every plane keeps its identity}
+
+Return to $C=[s^4:s^3t:st^3:t^4]$ and $L=V(z,w)$. Suppose a pair $F_a,G_b$ cuts out $C$ set-theoretically. Pick $ua=vb=d$ with $u,v>0$ and set $P=F^u$, $Q=G^v$. In the plane $H_\ell$ parametrized by
+\[
+         [t:x:y]\longmapsto[\lambda t:x:y:\mu t],
+          \qquad \ell=[\lambda:\mu],
+\]
+retain just the integral closure $J_\ell=\overline{(P|_{H_\ell},Q|_{H_\ell})}$.
+
+\callout{\key{Separation.} A projectivity $H_\ell\to H_{\ell'}$ fixing $L$ pointwise and identifying $J_\ell$ with $J_{\ell'}$ forces $\ell=\ell'$ and is the identity. This holds for every plane, including $z=0$ and $w=0$. Here one restricts the equations \emph{before} taking integral closure. No commutation with specialization is assumed.}
+
+\minor{The center and the first derivative}
+In the chosen coordinates the projectivity has the form
+$[t:x:y]\mapsto[ct:x+\alpha t:y+\beta t]$. In the affine complement $t=1$ the reduced support has centroid the origin. Away from the two ends this follows from the four fourth roots and their cubes. At an end the origin is the entire reduced support. Consequently $\alpha=\beta=0$.
+
+By page 3 the full degree-$d$ space of $J_\ell$ injects into the binary forms on $L$, even for a composite plane pencil. The transported $P,Q$ have their original values on $L$, so agree individually with the original restrictions. Comparing their first derivatives in $t$ along $L$ gives
+\[
+   \left.\begin{pmatrix} P_z&P_w\\ Q_z&Q_w \end{pmatrix}\right|_L
+        \binom{\lambda-c\lambda'}{\mu-c\mu'}=0.
+\]
+The repository's residue identity says that the determinant has nonzero residue, twice the first moment, here $d^2/2$. It is therefore nonzero at the generic point of $L$. This proves the assertion.\proofdone
+
+\minor{Where the asymmetry must live}
+Reflection $\tau[z:x:y:w]=[z:-x:-y:w]$ preserves every plane and fixes $L$ pointwise. Thus no $J_\ell$ is reflection invariant. At either endpoint the differential at the sole base point is scalar, so every direction on the first exceptional line is fixed. A difference in the weighted cluster has to appear \emph{above} that line.
+
+In fact $(\tau F|_{H_\ell})^u$ belongs to $J_\ell$ exactly when $\tau F|_{H_\ell}=(-1)^aF|_{H_\ell}$, by injectivity and the scalar on $L$. This forces $\lambda F_z+\mu F_w=0$ on $L$, possible on at most one plane. The analogous exception for $G$ must be distinct by the same determinant.
+
+\sources{\res{arguments/torus/spectral_jacobian_first_jet_bridge}{Spectral--Jacobian bridge, \S4, (11)} and \res{arguments/torus/sign_symmetry_and_actual_sources}{sign obstruction}. For the correspondence with weighted points see \href{https://www.math.purdue.edu/~iswanso/book/SwansonHuneke.pdf\#page=299}{Huneke--Swanson, \S14.5}.}
+
+
+\newpage
+\labelhead{08\quad / \quad FORGETTING THE LINE \quad 1 OF 3}{Four points and a moving pencil}
+
+Here the quartic is essential. Let $\mathcal W$ be any primitive pencil of degree $d$ in space cutting out $C$ set-theoretically. Write $H_\lambda$ for $w=\lambda z$, and $J_\lambda$ for the integral closure of its restricted ideal. We now forget both the marking of $L$ and the ordering of the four points.
+
+\callout{\key{Extension of projectivities.} For general $\lambda$, every projectivity from $(H_\lambda,V(J_\lambda))$ to another such plane scheme extends uniquely to a projective automorphism of $\PP^3$ preserving $\mathcal W$. In particular the general plane scheme has trivial projective automorphism group, and its projective class varies.}
+
+For the reduced sections, L'vovsky's criterion gives a useful baseline. An irreducible nondegenerate curve in $\PP^n$ in characteristic zero has projectively equivalent general hyperplane sections when its degree is at most $n+1$. Here any four points in general linear position form a projective frame. The extra information is entirely in the contact above the points.
+
+\minor{Fix the frame after a fourth-root base change}
+Put $\lambda=t^4$. For $t\ne0,\infty$ identify the planes with a fixed plane by
+\[
+      i_t[Z:X:Y]=[Z:tX:t^3Y:t^4 Z],\qquad
+      \Phi(t)=i_t^*\mathcal W .
+\]
+The four points are now $[1:\xi:\xi^3]$ with $\xi^4=1$. They lie on a smooth conic and form a frame. The pencil $\Phi(t)$ is a point of a fixed Grassmannian. For general $t$, page 3 recovers it from the contact scheme. A projectivity carrying one such scheme to another must be one of the $24$ permutations of the frame. Even if only the source is general, the dimension of its recovered space forces the same recovery at the target.
+
+Choose $\mathrm i^2=-1$ and let $\sigma[Z:X:Y]=[Z:\mathrm i X:-\mathrm i Y]$. Then
+\[
+         \Phi(\mathrm i t)=\sigma^*\Phi(t),\qquad
+         \Phi(-t)\ne\Phi(t) \quad(t\ne0,\infty).
+\]
+The second assertion is page 7, since equality would preserve the plane ideal under reflection. In particular the map is nonconstant.
+
+\minor{The only possible covering}
+The normalization of the image curve is a projective line by L\"uroth. On it $\sigma$ has order four. Its square fixes exactly two points. Every preimage of either point must belong to $\{0,\infty\}$ by the displayed inequality, and the map is surjective. Thus in suitable coordinates the map to the normalization is $s=t^k$ for an \emph{odd} positive integer $k$. Even $k$ would identify $t$ with $-t$.
+
+\sources{\href{https://doi.org/10.4153/CMB-1994-056-8}{S.\ L'vovsky, \emph{On Curves and Surfaces with Projectively Equivalent Hyperplane Sections}}, Prop.\ 0.1, Canad.\ Math.\ Bull.\ 37 (1994), 384--392. Here the frame gives the reduced assertion directly over $k$.}
+
+
+\newpage
+\labelhead{09\quad / \quad FORGETTING THE LINE \quad 2 OF 3}{The family recovers the line}
+
+Write $\mathcal R$ for the closed image of $\Phi$. Two limits must be distinguished. In the actual pencil of planes the points collide at the ends, and the surface pencil always restricts properly. In the coordinates of page 8 the four points stay fixed and the moving frame becomes singular at the ends.
+
+\minor{In the fixed frame both limits acquire a common curve}
+Let $T_t=\operatorname{diag}(1,t,t^3,t^4)$ on space. At either end let $\mathcal W_0$ be the Grassmannian limit of $T_t^*\mathcal W$, a torus-invariant two-dimensional space. Its restriction to $H_1$ lies in the limiting plane pencil by closed incidence, since $i_t=T_t i_1$.
+
+Suppose the limiting plane pencil were proper. Its support would still be exactly the four fixed points. Indeed any component of the total intersection over the local base has dimension at least one, so none can lie entirely in the finite special fiber. Thus the limiting plane pencil has no common point on $L$, and restricts injectively to it.
+
+The kernel of $\mathcal W_0\to H^0(L,\OO_L(d))$ is torus stable. A nonzero kernel would contain an eigenform. Its restriction to $H_1$ must be zero by the preceding injectivity. It would then vanish on the dense union of torus translates of $H_1$, an impossibility.
+
+Consequently $\mathcal W_0$ restricts isomorphically to the limiting plane pencil. It has no common point on $L$, hence no common surface. Its intersection has support $C$ by the same total-space dimension argument, since its general support is $C$ and the special intersection is proper. But $\mathcal W_0$ is reflection invariant. This contradicts page 7.\proofdone
+
+\minor{Which permutations preserve the curve?}
+Let $\Gamma\le S_4$ preserve $\mathcal R$. It contains the four-cycle $\sigma$. The only places on the normalization with a common curve are now $0,\infty$, so $\Gamma$ preserves that pair. Every automorphism of the normalized line preserving this pair commutes with the action $s\mapsto-s$ of $\sigma^2$.
+
+If $g\in\Gamma$ moved $\sigma^2$ by conjugation, its conjugate and the further conjugate by $\sigma$ would give the other two double transpositions. All three would act by $s\mapsto-s$. This is impossible because their product is the identity. Thus
+\[
+       \langle\sigma\rangle\ \subseteq\ \Gamma\
+       \subseteq\ C_{S_4}(\sigma^2)=\langle\sigma,\rho\rangle,
+           \qquad \rho[Z:X:Y]=[Z:Y:X].
+\]
+\callout{\key{Intrinsic marking.} The square of any order-four element preserving the framed image is the same double transposition. Its unique pointwise fixed line is $Z=0$. This recovers $L$ from the family. Relabeling the frame conjugates the construction.}
+
+
+\newpage
+\labelhead{10\quad / \quad FORGETTING THE LINE \quad 3 OF 3}{From plane equivalence to space symmetry}
+
+A general point of $\mathcal R$ is smooth and lies on no distinct translate of $\mathcal R$ by $S_4$. Thus any projectivity under consideration has frame map in $\Gamma$. Write $R[z:x:y:w]=[w:y:x:z]$.
+
+\minor{Lifting an identification}
+Suppose $g^*\Phi(u)=\Phi(t)$ for a general $t$. If $g=\sigma^j$, page 8 gives $\mathrm i^ju=\zeta t$ with $\zeta^k=1$. The identification between the actual planes is the restriction of $T_\zeta$. If $g=\sigma^j\rho$, then $\rho$ preserves $\mathcal R$ and interchanges its two boundary places, since it conjugates $\sigma$ to its inverse. On the normalization it acts by $s\mapsto b/s$. Thus $\mathrm i^ju=c/t$ for some $c^k=b$. This identification is the restriction of $T_cR$, since $R i_t=i_{1/t}\rho$ projectively.
+
+In each case the same ambient transformation identifies the plane pencils for a dense set of $t$, by the formula on the normalization. It preserves $\mathcal W$ globally. Indeed on every such plane the change of basis is determined on $L$ by two independent binary forms, hence is the same on all planes. The equations then agree throughout space.
+
+An extension is unique. The ratio of two extensions fixes four points of $C$, hence fixes the rational curve pointwise, and $C$ spans space. The group of extensions has rotations $\mu_k$ and at most one coset of reversals. It acts faithfully on $\lambda=t^4$ since $k$ is odd. Its general stabilizer is trivial. This proves page 8. In fact every ambient projectivity preserving $C$ is a scaling or a scaling followed by $R$, since only the two endpoints have a hyperplane cut concentrated there. This last fact follows from the missing middle coefficient of a fourth power.\proofdone
+
+\minor{Comparing two possible solutions}
+Suppose the unmarked contact schemes for primitive $\mathcal W,\mathcal W'$ are projectively equivalent on a dense set after an automorphism of the base $\lambda\mapsto\beta(\lambda)$. The degrees agree because the sum of the local Hilbert--Samuel multiplicities of the contact ideals is $d^2$. On a component of $u^4=\beta(t^4)$ a single frame map $g$ identifies the two image curves, since only finitely many maps occur and the equality conditions are closed on the open family.
+
+It conjugates $\sigma$ to $\sigma^\varepsilon$ for $\varepsilon=\pm1$ by page 9 applied to the second curve. It also preserves the pair of boundary places. Thus $u^{k'}=b t^{\delta k}$ with $\delta=\pm1$. Taking fourth powers and comparing degrees gives $k=k'$. Intertwining the four-cycles gives $\delta k\equiv\varepsilon k'\pmod4$, hence $\delta=\varepsilon$. Therefore $u=a t^\varepsilon$ on this component. The same lifting argument identifies the pencils by a scaling or a scaling followed by $R$, inducing $\beta$.
+
+\callout{\key{Exactly four choices over the fixed base.} If $\beta$ is the identity, the possible pencils are precisely the four translates under $T_\zeta$ with $\zeta^4=1$. They are distinct because any nontrivial subgroup of $\mu_4$ contains the forbidden reflection.}
+
+
+\newpage
+\labelhead{11\quad / \quad THE ORIGINAL IDEAL}{No choice of generators is needed}
+
+We now use the contact scheme $V(J_H)$ with $J_H=\overline{I\OO_H}$ for the \emph{original} complete intersection $I=(F_a,G_b)$, $a\le b$, of any degrees supported on the quartic. This removes a choice, since replacing $G$ by $G+FQ$ can change an equalized pencil. Here an unmarked family means the projective class of the geometric generic plane scheme over a specified base. The line and all point labels are forgotten.
+
+\minor{A general contact scheme has no projective automorphism}
+Let $V=H^0(\PP^3,\overline I(a))$. On a general plane $H$ through $L$ we have
+\[
+                 H^0(H,J_H(a))=V|_H .
+\]
+For unequal degrees both sides are spanned by $F|_H$. Indeed the ratio proof on page 6 works also on a plane, since the omitted finite set on the normal surface has codimension two. For equal degrees page 3 identifies both sides with the same symmetric power of the primitive pencil, by primitivity on a general slice. In both cases restriction of $V$ to $L$ is injective.
+
+Consider the permutations of the four-point frame preserving $V|_H$ at the geometric generic plane. This subgroup of $S_4$ is normalized by the four-cycle $\sigma$, since the monodromy of $t^4=\lambda$ acts by that cycle. Any nontrivial such subgroup contains $\sigma^2$. Indeed if its order is even, its fixed subgroup under conjugation by $\sigma$ has even order by orbit counting, and lies in the cyclic centralizer of $\sigma$. An odd nontrivial subgroup would have order three, and its unique fixed frame point would have to be fixed by $\sigma$.
+
+But $\sigma^2$ acts as $\tau$. By injectivity on $L$ it would force $\tau F|_H=(-1)^a F|_H$. This would hold on a dense family of planes, contrary to the first-jet identity. Thus even the stabilizer of the subspace among frame permutations is trivial.
+
+\minor{The support cover forces the identification}
+For two such intersections, a projective equivalence on the geometric generic plane is now unique. It therefore descends by Galois invariance. On the four support points it gives an isomorphism of the covers $C\to B$, since finite separable algebras correspond to finite Galois sets. The isomorphism extends across the ends by normalization. For the fixed base $t\mapsto t^4$ it is $t\mapsto\zeta t$, $\zeta^4=1$. If a projective change of base is allowed it must permute the two branch values, giving $t\mapsto ct$ or $c/t$.
+
+Each of these maps extends to space. Its restriction agrees with the given projectivity since the four points form a frame. After making this identification the two original ideals have identical contact conditions on the generic plane. Page 12 explains why this suffices.
+
+\sources{Compare the monodromy argument of \href{https://doi.org/10.4153/CMB-1994-056-8}{L'vovsky, Prop.\ 1.1}. For descent of the four points see \href{https://stacks.math.columbia.edu/tag/04JI}{Stacks Project, 04JI}.}
+
+
+\newpage
+\labelhead{12\quad / \quad CHANGING THE PROJECTION}{What one unmarked family determines}
+
+\minor{From generic contact to the embedded intersection}
+Equality of integral closures after extending the field of the generic plane descends by faithful flatness. Indeed membership of $f$ in $\overline J$ is equivalent to $f^n\in J(J+(f))^{n-1}$ for some $n>0$. Contract this membership and localize at the closed point $Z$. The resulting ring is exactly $\OO_{\PP^3,\eta_C}$. For an actual complete intersection the global closure is the pure contraction from this ring, as on page 4. Conversely mutual integral dependence persists on restriction, so equal ambient closures give equal plane closures.
+
+\callout{\key{Reconstruction.} Among intersections of minimum degree sum, the unmarked family over the fixed pencil through $L$ determines exactly four embedded ideals, related by $T_\zeta$ with $\zeta^4=1$. Over a fixed general pencil of planes it determines just one. For arbitrary degrees the same conclusions hold for the integral closures, and page 6 describes the remaining choices of ideal.}
+
+Indeed page 6 gives uniqueness at minimum degree sum. In the first assertion all four translates give equivalent families. They are distinct even at the level of closures, because a nontrivial stabilizer would contain $\tau$, contradicting injectivity on $L$ and the first-jet identity applied to $V$ on page 11.
+
+\minor{Why a general axis removes the ambiguity}
+The trivial stabilizer of $V|_H$ among frame permutations persists for a general plane in the full dual space. Over the open set of four-point frames the ordered frames form a finite cover. Preservation by a fixed permutation is closed there, since $V|_H$ has constant rank. For equal degrees the two primitive forms remain coprime on every such plane, and for unequal degrees the lower form stays nonzero. The union for nonidentity permutations has closed image and misses a general plane through $L$ by page 11.
+
+Now take a general disjoint axis. Page 3 still applies. The degree-four projection of $C$ has simple ramification with separate branch values. Indeed binary quartics with a triple root or two double roots form two surfaces in the full space of quartics. Neither lies in the hyperplane with missing middle coefficient, so a general pencil there avoids both. The six simple ramification points given by Hurwitz must each be fixed by an automorphism over the base. Thus this cover has trivial automorphism group. The unique generic equivalence fixes the four points individually, hence is the identity. The contraction argument above finishes the proof.\proofdone
+
+\minor{What remains of the original problem}
+The unmarked generic scheme has to remember how its four support points are permuted. Once those four points are identified with the projection cover, they place the entire scheme in the correct plane by a unique projectivity. For a primitive plane pencil this also places its equations by page 3. The unsolved part is to arrange proper limits in that moving plane, simultaneously over the whole base.
+
+\sources{\href{https://stacks.math.columbia.edu/tag/0C1B}{Stacks Project, Riemann--Hurwitz}. All comparisons keep the base parameter unless a reparametrization is explicitly allowed. The reconstruction statement assumes a realizing intersection.}
+
+
+\newpage
+\labelhead{13\quad / \quad ALL PLANES \quad 1 OF 5}{The contact has maximal variation}
+
+Let $H$ run through the full dual space of planes. Over the open set where $H\cap C$ is a frame, order its points and identify them with one fixed frame in $\PP^2$. The identification is unique. The equations on the plane can now be compared in a single Grassmannian. Removing the ordering is a finite quotient, so preserves the dimension of variation.
+
+\callout{\key{Maximal variation.} Let $\mathcal W$ be a primitive pencil of surfaces with base support exactly $C$. The projective classes of the plane schemes defined by $\overline{(\mathcal W|_H)}$ vary in dimension three. Equivalently only finitely many planes give a scheme projectively equivalent to a general one.}
+
+This is a necessary condition on every solution after equalizing degrees and taking connected fibers. By page 3 the contact scheme determines $\mathcal W|_H$ on a general plane. Conversely the pencil determines the scheme. It suffices to prove that the framed map to the Grassmannian has three-dimensional image.
+
+\key{Infinitesimal meaning.} In characteristic zero this makes the differential of the framed map injective at a general plane. Move the plane in any nonzero first-order direction and use the four points to identify the old and new planes. The recovered pencil must change. The four reduced points themselves have no projective moduli.
+
+\minor{A first bound without any change of generators}
+For the original ideal of \emph{any} proper pair on $C$, the unmarked contact varies in at least two dimensions. Even the lowest-degree space on page 11 together with the four points does so. Indeed, in the affine parameters $r_i$ on $C$ the ordered frame cover is an open subset of the irreducible quadric
+\[
+                      \sum_{i<j}r_ir_j=0 .
+\]
+This is the missing middle coefficient of the binary quartic. The map recording the lowest-degree space in a fixed frame is $S_4$-equivariant, with generically trivial stabilizer by pages 11--12.
+
+The commuting transpositions $(12),(34)$ fix a smooth point of this quadric, namely $(1,1,c,c)$ where $c^2+4c+1=0$. If the image were a curve, its complete normalization would have a fixed point for this Klein four group by the going-down theorem of Reichstein--Youssin. A finite subgroup fixing a smooth curve point in characteristic zero acts faithfully on its tangent line, hence is cyclic. This excludes a curve, and triviality of the generic stabilizer excludes a point.
+
+\minor{What forces the third parameter}
+For the primitive pencil we can follow a supposed curve of equivalent sections through a general plane. It must meet the discriminant of $C$. A singular change of frame at such a meeting forces a precise pattern of collisions. The conics cut out by $Q=V(zw-xy)$ detect this pattern even when the four points alone have lost their frame.
+
+\sources{\href{https://msp.org/pjm/2001/200-1/pjm-v200-n1-p10-s.pdf}{Reichstein--Youssin, \emph{Splitting fields of $G$-varieties}, Thm.\ 2.6}, for an abelian finite group and complete target. Compare \href{https://msp.org/ant/2024/18-12/ant-v18-n12-p01-s.pdf}{\emph{Moduli of linear slices of high degree smooth hypersurfaces}}. Its smooth hypersurface theorem does not cover these pencils.}
+
+
+\newpage
+\labelhead{14\quad / \quad ALL PLANES \quad 2 OF 5}{What a general plane cannot contain}
+
+Fix the primitive surface pencil $\mathcal W$ of degree $d$. Its degree is even by B\'ezout, and $d\ge4$, since the quartic lies on only one quadric. Indeed on $Q$ the curve has class $(1,3)$ up to swapping rulings, so another quadric cannot contain it. No member contains $Q$ as a component, since a mate would cut a divisor of class $(d,d)$ supported on $C$. Consequently \emph{each} member has order along $C$ at most $d/3$ by restriction to $Q$. Denote the order of a general member by $r$.
+
+\minor{In a general plane no member contains a line}
+Otherwise there is a family of dimension at least two of lines contained in members, since a line lies in only a one-dimensional family of planes. Each line meets $C$. The restrictions of the two generators are proportional, so any nonzero restriction has all its zeros on $C$.
+
+The family cannot consist generically of secants. That would include a general secant. A general member cuts a general secant to order exactly $r$ at each end, since projecting $C$ from its tangent line at one end gives varying normal directions. A general secant has no third point on $C$ by the quadric. Yet $2r<d$.
+
+On a line meeting $C$ only at $p$, both restrictions vanish to order at least $d$ at $p$. If $p$ is fixed, the family fills the star through $p$. The closed order condition would then hold on a secant through $p$, forcing both restrictions to vanish identically. If $p$ varies, take a general $p$. The lines through it lie in the tangent cone of a general member, a finite union of planes through $T_pC$ by its binary normal form. They must fill a pencil in one plane. That plane cannot contain another point of $C$, by the same closed condition. But only the endpoint planes cut $4p$. This proves the claim.
+
+\minor{No large pure tangent cone at a base point}
+In a general plane no member has multiplicity greater than $d/2$ at a base point, or multiplicity $d/2$ there with tangent cone a single repeated line. To see this take a general $p\in C$. A jump above $r$ requires cancellation of the leading normal forms. At most one member can jump. If the member is constant, its general order is at most $d/3$.
+
+Otherwise write $F\equiv\alpha(u)G$ modulo order $r+1$ along $C$, with parameter $u$ on $C$, $G_r$ the nonzero leading form and $\alpha$ nonconstant. At $p$ the jumping member has next term, on a transverse plane with tangent graph $u-u(p)=\ell(v,w)$ in local coordinates,
+\[
+                         R_{r+1}(v,w)+\alpha'(p)\ell(v,w)G_r(v,w).
+\]
+As $\ell$ varies this affine plane cannot lie in the nonlinear irreducible cone of pure powers, of dimension two. Thus the term is nonzero and not pure in a general cut. Since $r+1\le d/2$ this suffices. Generality holds simultaneously at all four points by the irreducible point-plane incidence.
+
+
+\newpage
+\labelhead{15\quad / \quad ALL PLANES \quad 3 OF 5}{Why all four points must collide}
+
+If the image dimension were less than three, take a nonconstant curve in a fiber of the framed map through a general ordered plane. Normalize and complete it to a smooth projective curve $B'$. Its planes give a morphism to the dual space. The four labeled points extend to $B'$ by properness. Write $\mathcal W_*$ for the fixed general plane pencil and $A$ for the projectivity from its plane to the moving plane identifying the ordered points. Then $A^*(\mathcal W|_H)=\mathcal W_*$ generically.
+
+\minor{Follow a place where the frame degenerates}
+Work over the local discrete valuation ring with uniformizer $t$. Trivialize the moving plane and scale $A$ so it has integral entries, at least one a unit. Its reduction is singular since the frame degenerates. Rank two is impossible. The image line cannot be a common component of the moving pair at the limit. A nonzero restriction would therefore pull back to a binary cone in $\mathcal W_*$ by closed incidence, contradicting page 14.
+
+The inverse matrix, also scaled to have a unit entry, cannot reduce to rank two either. The fixed pencil restricts independently on its image line by page 14. The moving limit would then consist of two cones with a common vertex. Properness forces that vertex to be the only base point, hence an endpoint. There such a pencil is invariant under reflection, contradicting page 7.
+
+\minor{The surviving point and the surviving line}
+Elementary divisors give coordinates over the local ring in which $A$ acts as
+\[
+       [X:Y:Z]\longmapsto[X:t^aY:t^b Z],\qquad 0<a<b .
+\]
+The forward kernel at the limit is the line $X=0$, and the reduced inverse has image $q=[0:0:1]$ in the fixed plane. Choose bases $P_j$ of the moving pencil and $U_j$ of the fixed pencil, in these varying coordinates, with
+\[
+             P_j(X,t^aY,t^bZ)=t^{w_j}U_j(X,Y,Z) .
+\]
+This is elementary divisor theory again, since both pencils have independent reductions and thus define saturated lattices.
+
+Both $w_j\ge da$ by restriction to $X=0$. Equality forces the reduced restriction to be proportional to $Y^d$, so occurs at most once. If both were larger, both reduced $P_j$ would contain $Z=0$. Thus $w_1=da$ after numbering, and only $q$ could be a frame point on the kernel line. The reduced $U_1$ has weights at most $da$ for weights $(0,a,b)$. Its multiplicity at $q$ is at least $d(1-a/b)$, since the exponent of $Z$ is at most $da/b$.
+
+\callout{Three frame points off the kernel have unit images congruent projectively modulo $t^a$. Since they lie on a smooth curve their triple wedge has order at least $3a$. Indeed after subtracting the first column, both differences are along the same tangent modulo $t^{2a}$. Its exact order is $a+b$, so $b\ge2a$. When $b=2a$, multiplicity $d/2$ forces pure tangent term $X^{d/2}$ by the weight bound. Page 14 therefore excludes $q$ from the frame. All four points collapse, necessarily at an endpoint.}
+
+
+\newpage
+\labelhead{16\quad / \quad ALL PLANES \quad 4 OF 5}{Look at the collision in the quartic's frame}
+
+Exchange endpoints if needed. Write the four points as $[1:r_i:r_i^3:r_i^4]$ with $r_i\to0$. The coefficient of $w$ in the plane equation is a unit, so we may use the first three coordinates on the plane. By page 15 the columns obtained by applying $A$ to the four fixed frame vectors are unit multiples of $(1,r_i,r_i^3)$. Any three fixed vectors are a basis.
+
+The least order of their pairwise differences $r_i-r_j$ is $a$, by the two-row minors of $A$. The least order among the $r_i$ is also $a$. Otherwise they would have the same nonzero leading term at a smaller order, contradicting $\sum_{i<j}r_ir_j=0$. In particular the three rows have orders at least $0,a,3a$. Thus $b\ge3a$, and the member found on page 15 has multiplicity at least $2d/3$ at $q$.
+
+\minor{Use the torus to separate the first visible positions}
+Apply $T_{t^{-a}}$ to the moving planes and points. The rescaled matrix is regular and has rank at least two on reduction. Its first two rows are independent there by the separated leading positions. If the rank is two, its kernel point is $q$. Indeed the lowest-order two-row minors before rescaling come from precisely these rows, and their common kernel is the image of the leading adjugate, the reduced inverse. The minors involving the third row have order at least $3a$, so contribute nothing to this leading adjugate.
+
+Rank three is impossible. Otherwise the transformed pencils still have a proper limit isomorphic to $\mathcal W_*$ on the scaled plane $H_*$. The ambient torus limit $\mathcal W_0$ restricts into that pencil. No eigenform vanishes identically on $H_*$, since $H_*$ is noncoordinate and its torus translates sweep a dense set. If two eigenforms of different weights restricted proportionally, their common restriction would vanish on the line $H_*\cap T_c H_*$ for general $c$, since translating changes the proportionality factor. Page 14 forbids this. Equal weights give injectivity directly. Thus $\mathcal W_0$ would be proper and supported on $C$ as on page 9, contradicting reflection.
+
+\minor{Why two opposite pairs cannot coalesce}
+The first visible positions are therefore collinear, obtained by projecting the frame from $q$. No three coincide, and a line meets $C$ in at most three points by the rulings of $Q$. Two pairs would make $q$ the intersection of opposite sides of the frame. Each such diagonal point of a general plane is general in $\PP^3$. Indeed it lies off $Q$, and through a point off $Q$ there are only finitely many secants. Otherwise projection would have degree at least two onto a nondegenerate plane curve, hence degree two onto a conic. That would put $C$ on a quadric cone. Two secants determine the plane, so each three-dimensional family of paired frames maps dominantly to space.
+
+At a general point the unique surface member through it is smooth and its tangent cut has order two. This follows from separability of the nonconstant Gauss map on a general integral nonplane member. Thus no plane cut there has multiplicity at least $2d/3>2$. Only a single pair can coalesce at this scale.
+
+
+\newpage
+\labelhead{17\quad / \quad ALL PLANES \quad 5 OF 5}{A rational function with no zeros}
+
+On the space of planes there are two natural divisors. The discriminant $\Delta$ records when points of the quartic collide. The dual quadric $D$ records when the plane conic $H\cap Q$ splits. The binary quartic discriminant has degree six and the dual quadric has degree two. Thus on the complete parameter curve $B'$ the two effective divisors
+\[
+                         \Delta|_{B'}\quad\text{and}\quad 3D|_{B'}
+\]
+have the same positive degree. Here restriction denotes pullback. Neither contains the general plane of our curve.
+
+\minor{The collision order}
+Every place meeting $\Delta$ loses its frame. Pages 15--16 show that all four points approach an endpoint there. On first rescaling, exactly one pair still coincides. Number that pair $1,2$. Let $c>a$ be the order of $r_1-r_2$. The other five differences have order $a$. Since the discriminant is the squared product of these differences,
+\[
+                        \ord\Delta=2c+10a .
+\]
+
+\minor{The splitting order}
+Write $e_i$ for the elementary symmetric functions of the $r_i$, and $S_i=e_1-r_i$ for the sum of the other three. The plane is given by $w-e_1y-e_3x+e_4z=0$ since $e_2=0$. In this chart the equation of the dual quadric is
+\[
+               e_4-e_1e_3=\prod_i(e_1-r_i)=\prod_i S_i.
+\]
+Geometrically $S_i$ tests collinearity of the other three points after removing the ordinary diagonal factors. Indeed the determinant of their columns $(1,r_j,r_j^3)$ is their Vandermonde times $S_i$ up to sign.
+
+All four triple determinants have equal order, since the four columns come from the same $A$ up to units and any fixed triple is a basis. Consequently $S_3,S_4$ have equal order. Their difference has order $a$, and both vanish to order at least $a$, so both have order $a$. Equality of triple determinant orders now gives order $c$ for $S_1,S_2$.
+
+\callout{\key{The contradiction.} At every collision,
+\[
+               3\ord D-\ord\Delta=3(2c+2a)-(2c+10a)=4(c-a)>0.
+\]
+Thus the rational function $\Delta/D^3$ on $B'$ has a pole at every collision. Away from collisions it cannot vanish. A complete curve meets the discriminant, and a rational function on it with a pole must take the value zero somewhere. This contradiction proves maximal variation.\proofdone}
+
+This argument uses the ratio of the two boundary degrees, independently of the degree of the proposed surfaces. It requires the three parameters of plane contact to survive. It does not prove that the resulting generically finite map is birational or that a realizing pencil exists.
+
+
+\newpage
+\labelhead{18\quad / \quad PROOF WITH ISOLATED CENTERS \quad 1 OF 3}{Recording a failed lift on the line}
+
+Here is a proof of the full criterion on page 4, including cases in which a single transverse contact condition develops extra exceptional divisors over closed points. The key is that a common curve in even one plane forces a loss in the leading term of the Euler characteristic.
+
+\minor{Filter functions by their degree in the plane}
+The projection $\PP^3\setminus L\to B$ is the total space of $\OO_B(1)^{\oplus2}$. Use $x,y$ for its two fiber coordinates in a local frame. The pure scheme $Z_n$ is finite flat over $B$ by properness, finite fibers and absence of torsion over the smooth base. Filter the pushforward of its structure sheaf by images of polynomials of degree at most $i$ in $x,y$. Denote the successive quotients by $G_i$. They can have torsion. Set
+\[
+       M=nd,\qquad h_i=\operatorname{rank} G_i,\qquad
+       b_i=\deg(G_i(i)).
+\]
+The map $\OO_B^{\,i+1}\to G_i(i)$ is surjective, so $b_i\ge0$ with torsion counted by length. Its kernel consists of the top binary forms of degree-$i$ equations satisfying the contact conditions. Indeed a top form belongs to the kernel precisely if lower terms can complete it to an equation on $Z_n$. For equations regular over a local base it suffices to check this on the generic plane, by flatness.
+
+\minor{Only a bounded interval of ranks is undetermined}
+For $i<M$ the rank is $i+1$. Otherwise a generic equation would give an effective divisor of class $iH-nE_S$ on the normalized plane graph. Its intersection with the nef fiber $dH-E_S$ would be negative. For $i\ge M+d-1$ the rank is zero. Indeed the conditions are contained as a scheme in the ordinary $n$th power thickening of the plane pair. Its ideal has resolution
+\[
+       0\to\OO(-M-d)^n\to\OO(-M)^{n+1}\to (U,V)^n\to0.
+\]
+Thus degree $M+d-2$ already interpolates all functions on the generic finite scheme.
+
+\callout{\key{The contribution of the line.} Add Euler characteristics of the successive quotients, using $\OO(1)|_{Z_n}=q^*\OO_B(1)|_{Z_n}$. The full ranks below $M$ account for all but $M+1$ of the sections of $\OO_{\PP^3}(M)$. Hence
+\[
+ \chi(\mathcal J_n(M))=
+ M+1-h_M+\sum_{i\ge M+2}(i-M-1)h_i-\sum_i b_i
+ = O(n)-\sum_i b_i .
+\]}
+
+The generic multiplicity of the parameter ideal is the length of the plane intersection over its residue field. Integral closure preserves multiplicity, so $\deg Z_n=d^2n^2/2+O(n)$. The same Euler characteristic is therefore $p_a(Z_n)-d^3n^3/3+O(n^2)$. It remains to see why one bad plane forces $\sum b_i$ to grow at least cubically.
+
+
+\newpage
+\labelhead{19\quad / \quad PROOF WITH ISOLATED CENTERS \quad 2 OF 3}{How one common curve forces strict loss}
+
+Take a local parameter $t$ at a bad plane and a basis $A,B_1$ of the extended pencil over $R=k[t]_{(t)}$. Let $g$ be the nonconstant common factor of the two independent specializations. Fix an irreducible component $G$ of $g=0$ and $p\in G\cap L$.
+
+\minor{Use a general member to compare components}
+Introduce a transcendental pencil parameter $u$. Resolve the projective family $A-uB_1=0$ over $k(u)[t]_{(t)}$ to a regular proper model of the normalization of its generic curve. The original family is flat since the equation is primitive over the discrete valuation ring. Its generic curve is geometrically integral by primitivity of the pencil.
+
+Write the special fiber as $\sum f_i C_i$. Some component lies over $G$ with positive order of $B_1$. Another lies over a component of $(A_0-uB_{1,0})/g$ where $B_1$ has order zero. Indeed the two residual forms are coprime and independent, and $u$ is transcendental.
+
+For a nonzero relative equation $W$ of degree $nd+j$ satisfying the generic conditions of page 18, $j\ge0$, consider $W/B_1^n$. It is a rational section of $jH$ on this model. Its horizontal divisor $P$ is effective by integral dependence, since $A=uB_1$ there. The equation $W$ is independent of $u$ and cannot vanish identically on this generic member. Write its quotient's vertical divisor as $\sum a_i C_i$.
+
+The intersection matrix $Q=(C_i\cdot C_l)$ has kernel spanned by $f=(f_i)$. Moreover
+\[
+ (Qa)_i=jH\cdot C_i-P\cdot C_i,\qquad
+ P\cdot C_i\ge0,\qquad \sum f_i P\cdot C_i=jd .
+\]
+Thus $a$ differs from a multiple of $f$ by $O(j)$, uniformly in $W,n$. On the component where $B_1$ has order zero, $a_i\ge0$. Hence every $a_i\ge -c j$ for a fixed $c$.
+
+\minor{The consequence at the marked point}
+At the component over $G$ this gives $v(W)\ge n v(B_1)-cj$. Substitution $u=A/B_1$ identifies the function field with that of the moving plane over $k(t)$, and $v$ is centered at the generic point of $G$ in the threefold. Each coordinate derivative lowers this valuation by at most a fixed constant. Indeed its values on the valuation ring have bounded poles by finite generation of differentials. Apply the product rule to a unit times a power of a uniformizer.
+
+A derivative of order $\ord_p W$ is a unit at $p$ in local coordinates, hence has value zero at $v$. Therefore for $0\le j\le c'n$ with $c'>0$ small, all these $W$ vanish at $p$ to order at least $N=\lfloor c''n\rfloor$, with $0<c''<d$. On $L_R$ their top forms vanish to this order too. For $d-1\le j\le c'n$ the torsion quotient $G_{M+j}(M+j)$ thus surjects locally onto the jets $\OO_{L_R,p}/\mathfrak m_p^N$ with the indicated twist. Binary forms span those jets over $R$. Their length is quadratic in $n$ across a linear number of degrees. This proves strict cubic loss.\proofdone
+
+\sources{Regular models and the intersection matrix\quad Stacks Project, \href{https://stacks.math.columbia.edu/tag/0C61}{0C61}, \href{https://stacks.math.columbia.edu/tag/0C62}{0C62}, \href{https://stacks.math.columbia.edu/tag/0C66}{0C66}. The derivative step uses characteristic zero.}
+
+
+\newpage
+\labelhead{20\quad / \quad PROOF WITH ISOLATED CENTERS \quad 3 OF 3}{What comes from individual points}
+
+It remains to connect the preceding argument with the single divisor on page 4. Let $\II$ be any extension there, and let $X$ be its normalized blowup. By relative Serre vanishing for $-E$, the pushforward formula for integral closure and the leading term of Riemann--Roch,
+\[
+       \chi(\overline{\II^n}(nd))=\chi(\OO_X(nD))
+                    =D^3 n^3/6+O(n^2)\qquad(n\gg0).
+\]
+This uses no positivity of $D$ on $X$.
+
+\minor{The discrepancy is local}
+The valuation conditions with center $C$ cut out $\mathcal J_n$. Thus $\mathcal J_n/\overline{\II^n}$ is supported at the finitely many centers of vertical primes. At such an $x$ it is exactly the maximal-ideal torsion of $\OO_{\PP^3,x}/\overline{\II_x^n}$, since removing this torsion leaves the contraction from the generic point. Its length divided by $n^3/6$ tends to the epsilon multiplicity $\epsilon(\II_x)$.
+
+For precision, the local ring is a three-dimensional excellent regular local ring. The normalized powers form a divisorial filtration, so the normalized length has a limit by Cutkosky--Sarkar, Theorem 1.3. Choose a Veronese generated in degree one in the finite normalized Rees algebra. Along this subsequence the ideals are powers of $\overline{\II_x^r}$ for a fixed $r$. Invariance under integral closure and scaling of epsilon multiplicity identify the limit with $\epsilon(\II_x)$, by Theorems 1.8 and 1.1.
+
+By the Ulrich--Validashti criterion this term is positive exactly for analytic spread three. That says the ordinary blowup has a surface over $x$. Normalization is finite, so this is exactly the vertical prime condition. Adding the local lengths proves the identity on page 4.
+
+\minor{Equality and the remaining problem}
+With a lift, take the actual two-generator ideal. It has no vertical prime and $D$ is pulled back from a line, giving zero. Without a lift, page 2 supplies a common curve, and pages 18--19 give a strictly negative limiting value. This proves both directions even for contact conditions with isolated exceptional centers.\proofdone
+
+\callout{\key{The unresolved step for the quartic.} Over $k(w/z)$, does there exist a primitive pencil based exactly at the four conjugate points whose limiting pencils stay free of common curves everywhere? A positive answer constructs a set-theoretic complete intersection. A negative answer requires forcing one common curve for \emph{every} candidate. Maximal variation excludes any construction whose primitive plane contact depends, up to projectivity, on fewer than three parameters across the full dual space. It does not force a common curve for every candidate.}
+
+\sources{\href{https://arxiv.org/pdf/2305.17532\#page=2}{Cutkosky--Sarkar, \emph{Epsilon multiplicity and analytic spread of filtrations}}, Theorems 1.1, 1.3, 1.4 (Ulrich--Validashti), 1.8. The strict loss on page 19 depends on the chosen pencil. No uniform lower bound across degrees is used.}
+
+\end{document}

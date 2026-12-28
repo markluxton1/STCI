@@ -1,0 +1,340 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,left=0.94in,right=0.94in,top=0.91in,bottom=0.90in,headheight=23pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{xcolor,booktabs,array,microtype,fancyhdr,hyperref}
+\usepackage{tikz}
+\definecolor{rust}{HTML}{B64E2E}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{sea}{HTML}{006D6B}
+\definecolor{grey}{HTML}{496172}
+\definecolor{mist}{HTML}{EBF5F2}
+\definecolor{rulecol}{HTML}{ACC6C7}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Discriminants and first derivatives},pdfauthor={Research notes on the rational quartic}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{1.8em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}\textbf{STCI}\quad\color{grey}Geometry of complete intersections}
+\fancyhead[R]{\sffamily\small\color{grey}13 December 2026}
+\fancyfoot[L]{\sffamily\small\color{grey}Discriminants and first derivatives}
+\fancyfoot[R]{\sffamily\small\color{sea}\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{p#1}%
+{\color{sea}\sffamily\bfseries\small #1\quad / \quad #2\par}
+\vspace{2pt}{\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont #3\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\color{sea}\sffamily\bfseries\large #1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{10pt}
+\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\pagenote}[1]{\vfill{\color{rulecol}\hrule height .45pt}\vspace{4pt}{\color{grey}\small #1\par}}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Aff}{\mathbf A}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\Cyc}{\operatorname{Chow}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\trop}{\operatorname{Trop}}
+\newcommand{\ini}{\operatorname{in}}
+\newcommand{\qq}{\mathbin{/\mkern-6mu/}_{\mathrm{Ch}}}
+\newcommand{\sch}{sch\"on}
+\newcommand{\hubs}{h\"ubsch}
+
+\newcommand{\res}[2]{\href{#1}{#2}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1}{#2}}
+\newcommand{\Disc}{\operatorname{Disc}}
+\newcommand{\mult}{\operatorname{mult}}
+\newcommand{\pr}{\mathbf P}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\supp}{\operatorname{supp}}
+\begin{document}
+\color{ink}\raggedbottom
+\sect{01}{THE RESULT}{Discriminants and first derivatives}
+{\large A curve can meet a coordinate line at a smooth point where the line is tangent to just one of the defining surfaces. This is enough to obstruct \sch ness.\par}
+
+Work over an algebraically closed field of characteristic zero with trivial valuation. Use ordered equations and divide by the simultaneous coordinate torus $T$ of $\PP^3$. Relabel the degrees so that $\deg F=a\ge b=\deg G\ge1$.
+
+\sub{Two opens of the intersection graph}
+Require every monomial coefficient of both inputs to be nonzero. Also require Newton nondegeneracy of each input, including its full face. Thus every restriction to a positive-dimensional coordinate subspace cuts a smooth hypersurface there. Full support is imposed separately.
+
+On proper pairs use the line resultant
+\[
+ \mathcal R(F,G)(L)=\Res(F|_L,G|_L)\in k
+\]
+in a frame on the test line $L$. Its projective class is the Chow form. In $U$ require every chosen nontrivial Chow coordinate to be nonzero. Use weight coordinates, including the six vertex coefficients obtained by evaluation on the coordinate lines. In $U^+$ also remove all mixed face discriminants, requiring transverse intersections on every coordinate subspace, with emptiness in expected negative dimension.
+
+\fact{\textbf{Classification.} Both $U$ and $U^+$ are very affine. Both are \hubs{} for $(1,1)$ and neither is \sch{} for any other pair of positive degrees. The negative result holds in every closed torus embedding.}
+
+\sub{A stronger restriction on possible repairs}
+For $a\ge2$, even finitely many additional divisors coming from the individual inputs and the embedded intersection cannot suffice. A new divisor must measure the two equations jointly and be sensitive to a change $F\mapsto F+QG$. This holds on each coordinate line separately.
+
+The first such equation can be chosen as a resultant of degrees $(a-1,b)$. The calculation also identifies an independent obstruction at triple roots. The proposed cuts are sufficient locally at the specified general contacts.
+
+\sub{Reading the argument}
+Pages 2--4 prove the classification. Pages 5--6 identify the missing first order and give a lower-degree divisor. Pages 7--9 treat other faces and higher contact. Page 10 separates these tests from the general existence theorem.
+
+\pagenote{The classification concerns the proper locus with all the specified coordinates inverted. For $(1,b)$ with $b>1$ the extra input discriminants change the earlier arrangement complement. The argument uses no property special to the rational quartic.}
+
+\sect{02}{THE BOUNDARY}{A tangency on a coordinate line}
+Fix a coordinate line $L$ and write $f=F|_L$, $g=G|_L$. Two deleted divisors are
+\[
+ D=\{\Disc(f)=0\},\qquad R=\{\Res(f,g)=0\}.
+\]
+The second is a Chow coordinate divisor because a pure Pl\"ucker power is the only surviving monomial at the corresponding coordinate line. Use reduced equations throughout.
+
+Let $Z_L$ be the closure of pairs with $f$ having an ordinary double zero $p$ off the coordinate endpoints of $L$ and $g$ a simple zero there. Generically there are no further repeated or common roots. The three linear conditions $f(p)=f'(p)=g(p)=0$ at variable $p$ give an irreducible center of codimension two. They allow full support. For instance, powers of a general linear form vanishing at $p$ have full support.
+
+\sub{A two-dimensional slice}
+In an affine coordinate $z$ on $L$ the double cluster of $f$ and the nearby simple root $r$ of $g$ split off \'etale locally by coprime factorization. Write
+\[
+ f(z)=h(z)((z-c)^2-s),\qquad g(z)=k(z)(z-r),\qquad u=r-c .
+\]
+Here $h,k$ are units near the cluster. The root formulas for discriminants and resultants give the following equations up to units.
+\[
+ D:\ s=0,\qquad R:\ s-u^2=0,\qquad D\cap R:\ (s,u^2)=0 .
+\]
+The parameters $s,u$ vary independently. The other boundary equations are units generically along $Z_L$, as proved on p.~3.
+
+\begin{center}
+\begin{tikzpicture}[x=1.37cm,y=.80cm, font=\small]
+\draw[sea, line width=1.25pt] (-2.3,0)--(2.28,0) node[anchor=west] {$D$};
+\draw[ink, line width=1.25pt] (-1.5,2.25) parabola bend (0,0) (1.5,2.25) node[anchor=west] {$R$};
+\draw[rust, line width=1.1pt] (0,-.56)--(0,2.4);
+\node[rust,above] at (0,2.4) {$u=0$};
+\fill[ink] (0,0) circle (1.65pt);
+\node[below right,grey] at (.13,0) {$Z_L$};
+\end{tikzpicture}
+\end{center}
+
+\textbf{Quadratic example.} For $f=z^2+Bz+C$ and $g=z-r$ put $\delta=B^2-4C$ and $\rho=f(r)$. Then
+\[
+ \boxed{\,\delta+4\rho=(2r+B)^2=f'(r)^2.\,}
+\]
+\pagenote{The vertical line illustrates the missing first derivative. For higher degrees the actual polar equation can differ from $u$ by a unit and a multiple of $s$.}
+
+\sect{03}{THE GENERATORS}{Why the other cuts miss the center}
+All assertions here are about the generic point of $Z_L$. We may work on the affine coefficient spaces before rescaling. We take closures there, so changing the generators is defined even when some coefficients become zero.
+
+\sub{The individual equations}
+The projection of $Z_L$ to $F$ is dense in $D$. The projection to $G$ is dominant, since a general $g$ has a root and one can prescribe a double root of $f$ there. The binary discriminant and resultant are irreducible by the usual root incidences. The maps restricting coefficients to $L$ are surjective linear projections.
+
+Thus $D$ is the only prime from either separate input through $Z_L$. In particular, a double root on $L$ does not force a singularity of a containing plane curve or surface. The normal derivatives are free.
+
+\sub{The output and every mixed discriminant}
+Let $S_j=H^0(\PP^3,\OO(j))$. The connected additive group $S_{a-b}$ acts on equations by
+\[
+ (F,G)\longmapsto (F+QG,G).
+\]
+This fixes the embedded scheme, every restriction of its defining ideal to a coordinate subspace and the raw resultant in fixed frames. For the latter, adding a multiple of $G$ to $F$ preserves all values used in the product formula at the roots of $G|_L$ on a general test line. The identity extends polynomially.
+
+\fact{\textbf{The sweep of $Z_L$ is dense in $R$.} At a general point of $R$ the common root $p$ is simple in both restrictions. Choose $Q$ with $Q(p)=-f'(p)/g'(p)$ in a local frame. Then $f+Q|_L\,g$ has a double zero at $p$. Higher contact is allowed in the closure defining $Z_L$.}
+
+Each invariant divisor has invariant prime components because the group is connected. We apply this to the closures on the full affine space of equations, before restricting to the coefficient torus. A component containing $Z_L$ contains its sweep and hence equals $R$. This works also for closures of inverse images of divisors in the Hilbert or Chow space. It handles any multiplicities or repetitions among the coordinates.
+
+\sub{Consequences}
+Only $D$ and $R$ pass through the generic center in either proposed boundary. The same holds after any finite collection of additional cuts of the two types above. The two divisors are genuinely distinct and the common root is generically simple in the gcd. The argument applies to the input of higher degree. For equal degrees it applies with either input in that role.
+
+\pagenote{The transvections are used to test dependence on generators. The moduli problem still remembers the two ordered surfaces. No quotient by changes of generators is taken.}
+
+\sect{04}{THE INITIAL SCHEME}{The doubled intersection survives}
+Let $X$ be the quotient of the two projective coefficient tori by $T$. This is a split torus. Indeed the ratios of the coefficients of $x_0^{a-1}x_j$ to that of $x_0^a$ for $j=1,2,3$ transform by a lattice basis up to sign. They give a section by normalization. Thus the smoothness and multiplicity calculations upstairs hold on $X$.
+
+\sub{Use the full unit lattice}
+Write $A=k[X]$. Any of the opens here is obtained by inverting finitely many nonassociate irreducible Laurent polynomials $d_i$. Since $A$ is factorial,
+\[
+ k[U]^\times/k^\times=X^*(X)\ \oplus\ \bigoplus_i\Z[d_i].
+\]
+Indeed, if a fraction and its inverse lie in the localization, every nonunit prime in the fraction divides some $d_i$. The graph of $y_i=d_i$ in $X\times(\G)^m$ is consequently a closed embedding into the intrinsic torus. This proves very affineness, including for $U^+$.
+
+\sub{The weight}
+Assign weight one to the prime equations $\delta,\rho$ of $D,R$, and zero to all other characters in this basis. Near a general point of $Z_L$ eliminate the other graph coordinates, which are units of weight zero. The family for this weight is
+\[
+ \delta=\tau Y,\qquad \rho=\tau W,\qquad Y,W\in\G .
+\]
+Its central fiber has the full scheme structure of $D\cap R$ times $(\G)^2$. To see this, $\delta,\rho$ are a regular sequence. Thus $\tau,\delta-\tau Y,\rho-\tau W$ is a regular sequence along that fiber. Permuting the sequence in the local rings shows that $\tau$ is a nonzerodivisor on the family. No further saturation changes it there.
+
+\fact{By p.~2 the local initial scheme has a nonzero class $u$ with $u^2=0$. It is nonempty, so the weight is tropical. In particular the initial scheme is singular.}
+
+The statement about the completed local equations can also be checked without adjoining the roots. Page 6 supplies a regular parameter $p$ on the coefficient space with $(\delta,\rho)=(\delta,p^2)$ at this center. Passing to local frames for the split torus only changes the equations by units.
+
+The smooth initial degeneration criterion of Helm--Katz and the intrinsic torus lemma of Luxton--Qu now exclude every \sch{} embedding. This proves the negative classification and the assertion about separate and output cuts.
+
+\pagenote{\textbf{The remaining case.} For $(1,1)$ normalize $F$ to have four coefficients equal to 1. The four coefficients of $G$ are nonzero and pairwise distinct up to common scaling. Marking them with $0,\infty$ gives $M_{0,6}$. All mixed conditions already hold. This connected arrangement complement is \hubs{} by Hacking--Keel--Tevelev.}
+
+\sect{05}{WHAT IS FORCED}{A divisorial test for the missing functions}
+Blow up $Z_L$ at a general point, then blow up the common intersection of the two strict transforms with the first exceptional divisor. In the two-dimensional normal slice the substitutions $s=u v$ and $v=u w$ give $s=u^2 w$. The second exceptional valuation $\nu$ therefore has
+\[
+ \nu(u)=1,\qquad \nu(s)=2,\qquad \nu(\delta)=\nu(\rho)=2 .
+\]
+The rational function $w$ on the second exceptional divisor is generically free. Every other original prime has order zero. In particular the old units see only even orders.
+
+\sub{An odd order is necessary}
+For a finite enlargement by divisors let $\nu_i$ be the orders of \emph{all} its boundary primes in $X$, including the original ones. If the new complement is \sch, at least one $\nu_i$ must be odd.
+
+\textbf{Proof.} Assume every order is even. Give the prime variables weights $\nu_i/2$ and the coefficient characters weight zero. Take an arc at the generic point of the second exceptional divisor, transverse to it, with parameter $t$. We can work over an extension of the residue field. The arc has $\ord_t d_i=\nu_i$ simultaneously. Thus
+\[
+ \tau=t^2,\qquad y_i=d_i(t)/t^{\nu_i}
+\]
+defines an arc of the actual flat closure of the torus family. Indeed the generic point lies in it and every $y_i$ is a unit. Its reduction modulo $t^2$ lies in the initial scheme.
+
+There is a regular transverse parameter $h$ with $h^2\in(\delta,\rho)$ and $\nu(h)=1$ by p.~6. Hence $h^2$ vanishes on the initial scheme near this center, since both original prime weights are positive. Yet $h$ maps to a nonzero multiple of $t$ modulo $t^2$. This proves nonreducedness even after all saturation. \hfill$\square$
+
+\fact{\textbf{If the added divisors are smooth at the generic center, at least one must be transverse to the common tangent.} A smooth equation through the center with differential proportional to $ds$ has order exactly two. A term linear in $u$ gives order one.}
+
+\sub{Interpretation}
+The obstruction concerns the primitive order of approach to the second exceptional divisor. A subdivision of the old fan cannot supply the missing value. An extra prime with odd order supplies a unit of order one after division by a suitable power of $\delta$.
+
+\pagenote{This necessity argument uses the explicit relation $h^2\in(\delta,\rho)$ at this contact. A nonprimitive image of an arbitrary divisorial valuation would not by itself give the same conclusion.}
+
+\sect{06}{A LOCAL REPAIR}{A lower-degree intersection detects contact}
+Choose either coordinate $x_i$ on $L=\PP(x_i,x_j)$. A natural new divisor is
+\[
+ \boxed{\ P_{L,i}=\Res_L\big((\partial_{x_i}F)|_L,\ G|_L\big)=0 .\ }
+\]
+It measures whether $G$ passes through a zero of the first polar of $F$ on the line. This is a torus semi-invariant. It gives a function on $X$ after division by a monomial in a frame. Differentiation onto the binary forms of degree $a-1$ is a surjective linear map in characteristic zero, so the binary resultant gives a prime equation.
+
+\sub{Why it has the required order}
+Dehomogenize by $x_j$ and put $z=x_i/x_j$. At a general point of $Z_L$ only one root $r$ of $g$ contributes a zero to the product formula. In the notation of p.~2 the relevant factor is
+\[
+ f'(r)=2h(r)u+h'(r)(u^2-s).
+\]
+Thus a local equation $p$ of the polar is a unit times $u$ modulo $s$. The functions $\delta,p$ give transverse parameters and
+\[
+ (\delta,\rho)=(\delta,p^2),\qquad \rho=A\delta+Bp^2
+\]
+for local units $A,B$. The last assertion follows by reducing modulo $\delta$ and comparing differentials. The ideal equality descends from the \'etale neighborhood by faithful flatness. This supplies the parameter used on p.~5.
+
+\sub{All initial schemes above the generic contact}
+Add this one prime. For an initial degeneration centered here, coefficient characters and the other primes have weight zero. Write $m,n,\ell>0$ for the weights of $\delta,p,\rho$. Substitute
+\[
+ \delta=\tau^m Y,\qquad p=\tau^n P,\qquad
+ \tau^\ell W=A\tau^mY+B\tau^{2n}P^2 .
+\]
+Divide the last equation by $\tau^{\min(\ell,m,2n)}$. On the special fiber at least two terms must tie. The resulting equation has a nonzero derivative in $W$ or $Y$, while $d\delta,dp$ are independent in the coefficient directions. The relative Jacobian criterion gives smoothness and hence flatness of this model there. It therefore equals the flat closure locally.
+
+\textbf{Keeping both endpoints.} Euler's identity gives the other polar at $r$ as $a f(r)-r f'(r)$. Up to units its equation is $C\delta+D p$ with $C,D$ units. When $m\ne n$, its new variable occurs linearly in the initial equation. When $m=n$, the first equation forces $\ell=m$ and has a nonzero $W$ derivative. The second has a nonzero derivative in one of its torus variables. Thus the two rows retain full rank in either case.
+
+\pagenote{Weights may be taken integral after scaling, by rationality of the Gr\"obner cones. This local conclusion concerns initial points with coefficient limit in the indicated open part of $Z_L$.}
+
+\sect{07}{HIGHER FACES}{A node on the second surface}
+The same mechanism applies when the mixed discriminant is present, on \emph{every} coordinate subspace $\Pi=\PP^r$, $1\le r\le3$, including the whole space. Use $a\ge b$ and $a\ge2$. Let $F|_\Pi$ have a unique ordinary quadratic singularity $p$ in the dense torus of $\Pi$, and let $G|_\Pi$ be general through $p$.
+
+The incidence is irreducible of codimension two after forgetting $p$. At fixed $p$ there are $r+1$ independent linear conditions on $F$ and one on $G$, with $r$ parameters for $p$. A general $F$ in the system has nondegenerate Hessian at $p$ and is smooth elsewhere by Bertini. The tangent hyperplane of $G|_\Pi$ cuts the quadratic form nondegenerately. Away from $p$ the intersection is transverse for general $G$.
+
+\sub{Which divisors meet here?}
+The separate discriminant of $F|_\Pi$ and the mixed discriminant on $\Pi$ are prime. For the mixed locus, at a fixed point impose both values zero and dependence of the two differentials. The latter is the irreducible rank-at-most-one condition on a $2\times r$ matrix. The jets are free. Varying $p$ gives an irreducible divisor since the failure just described is isolated. For $r=1$ the mixed equation is the resultant.
+
+A general member of that mixed divisor has $dG\ne0$ at the failure and $dF$ proportional to $dG$. Changing $F$ by $QG$ makes $dF$ zero there. This proves the sweep assertion of p.~3 for $\Pi$. The same projection argument excludes all other separate and invariant primes through the generic center.
+
+\sub{The missing divisor on $\Pi$}
+In the chart $x_j=1$ on $\Pi$ let $q$ be the nearby critical point of $F|_\Pi$. Write $s=F(q)$ and $u=G(q)$ in this chart. Use $z=G$ as one local coordinate and eliminate the other $r-1$ variables by solving the tangential critical equations. The resulting function $\phi(z)$ satisfies
+\[
+ \phi(u)=s,\quad \phi'(u)=0,\quad \phi''(u)\ne0,\qquad
+ \phi(0)=s+B u^2,\quad B\ \text{a unit}.
+\]
+The two discriminants are given by $s$ and $\phi(0)$ in the completed local ring. Their first derivatives are nonzero by variation of the constant term of $F$.
+
+If $I_\Pi$ indexes the coordinates on $\Pi$, the following resultant supplies $u$ up to a unit near this center.
+\[
+ \boxed{\ \Res_\Pi\left(
+  \left((\partial_{x_i}F)|_\Pi\right)_{i\in I_\Pi\setminus\{j\}},\,G|_\Pi\right).\ }
+\]
+The simple critical point contributes one factor and general $G$ misses the other critical points. The proofs on pp.~4--6 apply to this center as well.
+
+\pagenote{For $r=1$ the elimination involves zero tangential variables. For $r=2$ it tests tangency of plane curves, and for $r=3$ it tests a singular complete-intersection curve.}
+
+\sect{08}{NESTED FACES}{A second source of tangency}
+Even after adding all the edge polars of p.~6, a separate obstruction occurs for one input alone. Take a coordinate flag
+\[
+ \Lambda=\{x_k=0\}\cap\Pi\ \subset\ \Pi,\qquad
+ \dim\Pi=2\ \text{or}\ 3.
+\]
+Let $F|_\Pi$ have an ordinary quadratic singularity at a general $p\in\Lambda^\circ$. Assume its Hessian stays nondegenerate upon restriction to $\Lambda$. Take $G$ general. The discriminants of $F|_\Pi$ and $F|_\Lambda$ are tangent at this codimension-two center.
+
+\sub{The same local calculation}
+Choose $x_j(p)\ne0$. Substitute $z=x_k/x_j$ in the calculation on p.~7. The two equations are again $s$ and $s+B u^2$, where $u$ measures displacement of the critical point from $\Lambda$. The argument of pp.~4--6 applies. A transverse divisor is
+\[
+ \Res_\Lambda\left(
+       \left((\partial_{x_i}F)|_\Lambda\right)_{i\in I_\Lambda\setminus\{j\}},
+       (\partial_{x_k}F)|_\Lambda
+ \right)=0 ,
+\]
+where $I_\Lambda$ indexes the coordinates on $\Lambda$. At the nearby tangential critical point the last entry is $\phi'(0)$, a unit times $u$. The free normal derivative avoids the other critical points.
+
+\sub{Genericity checks}
+The only forced singular restrictions are those on $\Pi,\Lambda$. Smaller or incomparable faces missing $p$ have basepoint-free restrictions. A face through $p$ extending outside $\Pi$ has a free normal derivative there. Bertini applies off $p$. General $G$ misses $p$, meets the smooth strata transversely and avoids the finitely many edge polar roots.
+
+No chosen nonzero Chow coordinate vanishes identically on this incidence. It contains in its closure $(F,G)=(P^a,Q^b)$ for general linear $P,Q$, since $P=0$ meets $\Lambda^\circ$. The output forms $[P,Q]^{ab}$ span $H^0(\Gr(2,4),\OO(ab))$ by irreducibility under $\mathrm{GL}_4$ in characteristic zero. Here $[P,Q]$ is the Chow form of their line.
+
+\sub{Quadrics give a familiar determinant identity}
+For $F=x^tMx$ with $M$ symmetric let $I=I_\Lambda\setminus\{j\}$ and $d_J=\det M_{J,J}$. Write $Ij$ for $I\cup\{j\}$, and likewise for $k$. The original discriminants are principal minors. The new polar is, up to a constant, the almost-principal minor $p=\det M_{Ik,Ij}$. Desnanot--Jacobi gives
+\[
+ p^2=d_{Ij}\,d_{Ik}-d_I\,d_{Ijk}.
+\]
+Here $d_{Ik}$ and $d_I$ are units. Thus the square is visible directly in the original determinants.
+
+\pagenote{\textbf{Critical points in the resultant.} For general input in either incidence, the chart partials have no common zero at infinity, since the opposite face section is smooth. Their common scheme is therefore finite by projectivity. The designated critical point is simple by the Hessian test. The resultant product formula then gives the asserted single local factor.}
+
+\sect{09}{HIGHER CONTACT}{Three roots collide}
+Suppose $a\ge3$. On a coordinate line take a single triple root of $f$ in the torus, with all other roots simple and with general $G$. After splitting off the cluster and translating its center, the binary polynomial has the local form
+\[
+ f(z)=H(z)(z^3+u z+v),\qquad H(0)\ne0 .
+\]
+The parameters $u,v$ are independent. The only original boundary prime through this generic center is the edge discriminant, whose equation is a unit times $4u^3+27v^2$. Weight one on that prime gives the cusp times $\G$ locally, by the one-equation version of p.~4. This is a singular, reduced initial scheme.
+
+\sub{Why the first polars can all miss it}
+General extensions off the edge are smooth along the triple root by freedom of the normal derivatives, and elsewhere by Bertini. General $G$ avoids the point. The pure-power test on p.~8 again excludes forced output coordinates.
+
+For the resultants on pp.~6--8, the common scheme of the tangential partials on a positive-dimensional face is generically finite. Off the edge we can prescribe first jets using multiples of an outside coordinate that is nonzero there. Hence the number of partials equals the number of independent conditions on that face. On the edge at least one edge derivative occurs if the face contains the edge. No vertex is a common critical point, since even the coefficients adjacent to the pure powers are nonzero.
+
+Consequently general $G$ misses these finite schemes. In the reverse direction, the tangential partials of general $G$ avoid the fixed hypersurface by the same dimension count. For a flag polar the remaining normal derivative is free if the face contains the edge. Otherwise it can be varied independently at any one of the finitely many critical points off the edge by adding $x_k$ times a form vanishing on the edge, where $x_k$ is the new coordinate. Thus the first polars described here still leave this cusp.
+
+\sub{Two further cuts at the generic cusp}
+In a fixed edge chart put $A=\Disc(f')$ and $B=\Res(f,f'')$, using the original affine coordinate for the derivatives. At the nearby root of $f''$, these are units times $f'$ and $f$, respectively. Generically the other factors are units. Since the root of $f''$ moves by $O(u,v)$, Taylor expansion gives
+\[
+ A=\alpha u+\beta v+O((u,v)^2),\qquad B=\gamma v+O((u,v)^2),
+ \qquad \alpha\gamma\ne0.
+\]
+The discriminant in $A,B$ has leading terms $cA^3+dB^2$ with $cd\ne0$ for weights $(2,3)$. Every other term has higher weight than the minimum of these two for all positive weights. The Jacobian test of p.~6 gives smooth initial schemes above this generic cusp after adding these two cuts.
+
+\pagenote{Here each of $A,B$ has a single simple local factor. The cubic calculation is local, including when the other roots are present. No global sufficiency of iterated derivative resultants is assumed.}
+
+\sect{10}{SCOPE AND SOURCES}{Local tests and global choices}
+\sub{What the geometry determines}
+Any finite divisorial enlargement giving a \sch{} open must include a prime through each generic bad center. At the quadratic contacts it must supply an odd value for the second exceptional valuation. Among smooth cuts this forces a first-order transverse direction. No collection from separate inputs and the embedded intersection suffices. There are many equations with the required differential.
+
+The polar equations above remove the indicated generic defects locally. Intersections among the added divisors, more singular strata and degenerations of the coefficient torus require their own tests. Whether a small natural family of such equations gives a global \sch{} model in all degrees remains unsettled by this calculation.
+
+\sub{A sufficient construction with choices}
+Take a smooth projective compactification of the selected open on the quotient with simple normal crossings boundary $\sum_i E_i$, resolving the desired blowups as needed. Choose $L$ sufficiently positive that $L$ and every $L+E_i$ are very ample. The proof of Luxton--Qu, Theorem 1.4, adds sufficiently many general members of these systems. The resulting smaller open is \sch{} with the chosen projective model. For $A\in |L|$ and $B\in|L+E_i|$ the principal divisor $E_i+A-B$ illustrates how a new unit acquires order one along $E_i$. This construction depends on auxiliary choices.
+
+\sub{References and proof status}
+\small
+\res{https://www.ma.imperial.ac.uk/~dhelm/monodromy.pdf}{D. Helm and E. Katz, \emph{Monodromy filtrations and the topology of tropical varieties}}, Prop.~3.10 in the linked manuscript, gives the smooth initial degeneration criterion.
+\res{https://arxiv.org/abs/0902.2009}{M. Luxton and Z. Qu, \emph{On tropical compactifications}}, Lemma~2.13, Proposition~3.1 and the proof of Theorem~1.4, give the intrinsic torus and shrinking results.
+
+\res{https://arxiv.org/abs/math/0702505}{P. Hacking, S. Keel and J. Tevelev, \emph{Stable pair, tropical, and log canonical compact moduli of del Pezzo surfaces}}, Theorem~1.12, handles connected arrangement complements.
+
+\res{https://arxiv.org/abs/2204.04556}{\v S. \v Spenko and M. Van den Bergh, \emph{On the GKZ discriminant locus}}, Proposition~1.1, describes the union over faces over $\mathbf C$.
+\res{https://www.numdam.org/item/AIF_2012__62_3_1189_0/}{O. Benoist, \emph{Degr\'es d'homog\'en\'eit\'e de l'ensemble des intersections compl\`etes singuli\`eres}}, Proposition~3.1, identifies the projective discriminant with the Cayley dual. The definitions on p.~1 specify the opens directly.
+
+\res{https://arxiv.org/abs/1310.6617}{C. D'Andrea and M. Sombra, \emph{A Poisson formula for the sparse resultant}}, Theorem~1.1, supplies the product formula. The uses here have full simplex supports and no common zeros of the chosen partials at infinity near the ordinary contact.
+
+\res{https://people.math.harvard.edu/~williams/papers/KParxiv.pdf}{B. Sturmfels, E. Tsukerman and L. Williams, \emph{Symmetric matrices, Catalan paths, and correlations}}, \S4, equation (7), gives the almost-principal minor identity in signed coordinates.
+
+\pagenote{The boundary tests, classification and local polar calculations are deductions for the specified ordered graph. No priority claim or conclusion on the set-theoretic complete intersection problem is intended.}
+\end{document}

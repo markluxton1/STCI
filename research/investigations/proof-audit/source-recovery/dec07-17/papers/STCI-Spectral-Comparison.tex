@@ -1,0 +1,231 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,margin=.96in,top=.89in,bottom=.93in,headheight=23pt,headsep=15pt,footskip=32pt]{geometry}
+\usepackage{xcolor,microtype,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{teal}{HTML}{006D6B}
+\definecolor{slate}{HTML}{465B68}
+\definecolor{rust}{HTML}{A84729}
+\definecolor{pale}{HTML}{EAF5F3}
+\definecolor{rulecol}{HTML}{AEC7CA}
+\hypersetup{pdftitle={From surface equations to the spectral polynomial},pdfauthor={STCI research notes},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\textcolor{teal}{\textbf{STCI}}\quad\textcolor{slate}{Surface equations and the spectral polynomial}}
+\fancyhead[R]{\sffamily\small\textcolor{slate}{14 December 2026}}
+\fancyfoot[L]{\sffamily\small\textcolor{slate}{Research note \quad / \quad Comparing an intersection with a multiple quartic}}
+\fancyfoot[R]{\sffamily\small\bfseries\textcolor{teal}{\thepage}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}\linespread{1.04}
+\setlength{\emergencystretch}{1.8em}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{page#1}{\sffamily\bfseries\small\color{teal}#1\enspace / \enspace #2\par}\vspace{2pt}{\sffamily\fontsize{21}{24}\selectfont\bfseries\color{ink}#3\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\sffamily\bfseries\large\color{teal}#1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\foot}[1]{\vfill{\color{rulecol}\hrule height .5pt}\vspace{3pt}{\small\color{slate}#1\par}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1}{#2}}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\A}{\mathbf A}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\diag}{\mathrm{diag}}
+\newcommand{\crat}{\operatorname{cr}}
+\begin{document}
+\color{ink}\raggedbottom
+
+
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Nm}{\operatorname{Nm}}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\pmark}{\widehat P}
+\newcommand{\spec}{P_C}
+\newcommand{\Y}{\mathcal Y}
+
+\sect{01}{THE DEGREE AND THE WEIGHT}{Where the quartic comes from}
+Use $[z:x:y:w]$ over an algebraically closed field of characteristic zero. The translates are
+\[
+ C_{u,v}=[s^4:s^3t:u st^3:v t^4],\qquad q=u/v,\quad p=1/v,\qquad uv\ne0 .
+\]
+Fix $C=C_{1,1}$. For a proper complete intersection $Y=V(F_a,G_b)$ with entire cycle $\sum_i n_i[C_{u_i,v_i}]$ put $m=\sum_i n_i=ab/4$. Distinct indices label distinct curves.
+
+\sub{One coefficient along an orbit}
+At the point $[0:1:0:0]$ at least one generator is nonzero. Call it $H$ of degree $d$, and scale its $x^d$ coefficient to one. Each monomial of $H$ has two degrees. Its ordinary degree is $d$, while its weight for $(0,1,3,4)$ is its power of $t$ in $H(1,t,ut^3,vt^4)$. Since the latter vanishes identically on each support, every weight part vanishes separately.
+
+The terms that can cancel $x^d$ must satisfy
+\[
+ z^\ell x^h y^i w^j,\qquad \ell+h+i+j=d,\quad h+3i+4j=d .
+\]
+Thus the weight-$d$ part and its restriction are
+\[
+ H_{[d]}=\sum_{3i+4j\le d} f_{ij}\,z^{2i+3j}x^{d-3i-4j}y^iw^j,\qquad
+ h_d(u,v)=\sum_{3i+4j\le d}f_{ij}u^iv^j,\quad f_{00}=1.
+\]
+\fact{For $d=4$, the only possibilities are $x^4,z^2xy,z^3w$. Writing $f_{10}=-B$, $f_{01}=-A$, the restriction gives $1-Bu-Av=0$, equivalently $p=A+Bq$.}
+\[
+\begin{array}{c|l|r}
+ d& \text{nonconstant monomials in the marks}&\text{coefficients to determine}\\ \hline
+ 4,5 & u,v & 2\\
+ 6 & u,v,u^2 & 3\\
+ 7 & u,v,u^2,uv & 4\\
+ 8 & u,v,u^2,uv,v^2 & 5
+\end{array}
+\]
+Each new mark imposes one linear equation on these coefficients. The indicated number of marks determines them if the evaluation matrix has full rank. Reversing coordinates gives the other endpoint with $(u,v)$ replaced by $(v^2/u^3,v^3/u^4)$.
+
+\foot{A weight part need only contain the reduced support. It can factor or fail to be an actual generator. In degree five the displayed part is $x$ times a quartic. The stronger result for a quartic generator with at least three supports comes from \repo{results/quartic_three_support_vanishing.md}{R-0087} and the \repo{results/quartic_spectral_inverse.md}{spectral inverse}. See also \repo{arguments/torus/marked_chow_endpoint_incidence.md}{endpoint interpolation}.}
+
+\sect{02}{THE POLYNOMIAL IN ALL DEGREES}{A line becomes a finite cover}
+First assume the ideal is invariant under the intrinsic torus. One can choose generators homogeneous for the weights. On $z=w=0$ they have to be pure powers of opposite variables by coprimality there. After orienting the pair, write $F_a$ of weight $a$ and $G_b$ of weight $3b$, with coefficients of $x^a,y^b$ equal to one.
+
+\sub{Eliminating the second mark}
+Use $T=1/q=v/u$ and $R=1/u=p/q$ on the torus of marks. Put $r=\lfloor a/3\rfloor$. The first equation on p.~1 multiplied by $R^r$, and the reversed equation at the other endpoint, become
+\[
+ f(R,T)=\sum_{3i+4j\le a} f_{ij}T^jR^{r-i-j},\qquad
+ g(R,T)=\sum_{3i+4j\le b} g_{ij}R^{i+j}T^{2i+3j}.
+\]
+Here $f_{00}=g_{00}=1$. Indeed the opposite coordinates are $(RT^2,RT^3)$. The polynomial $f$ is monic of degree $r$ in $R$.
+
+\fact{The entire spectral polynomial is the norm of the second equation along this finite cover,
+\[
+  P(T)=\prod_i(1-q_iT)^{n_i}
+      =\Nm_{k[T,R]/(f)\,/\,k[T]}(g)
+      =\Res_R(f,g).
+\]
+The norm is the determinant of multiplication by $g$ on a free $k[T]$-module of rank $r$.}
+
+To verify this, $g(R,0)=g(0,T)=1$ excludes extra zeros on the axes. On the torus the normalized equations are exactly $f,g$ up to units. The orbit parameter $x/z$ is free there. Thus each local intersection length is the multiplicity of its quartic. The order of the determinant at any $T_0$ is the length of the cokernel over $k[T]_{(T-T_0)}$, the sum of those lengths above $T_0$. Finally the norm at zero is one.
+
+\sub{What changes with the degree}
+For $a=4$, $f=R-B-AT$. Substituting $R=B+AT$ recovers $P\in k[T^2(B+AT),T^3(B+AT)]$. For $a=6$, $f$ is quadratic. For example $x^6-z^4y^2$ and $y^8-z^2w^6$ give $f=R^2-1$, $g=1-R^2T^6$, hence $P=(1-T^6)^2$. Two different curves lie over each spectral root.
+
+In every degree $g\equiv1\bmod T^2$. Thus $P'(0)=0$ for these invariant pairs, whereas $((1-T)^m)'|_{T=0}=-m$. The passage to arbitrary equations is the issue on the next page.
+
+\foot{Inputs include the \repo{arguments/torus/invariant_translated_cycle_degree_types.md}{invariant degree theorem}, \repo{arguments/torus/invariant_quartic_spectral_image.md}{quartic elimination}, and the classical \href{https://stacks.math.columbia.edu/tag/0BD2}{finite locally free norm}. The displayed monic presentation packages the two endpoint systems in the same variables.}
+
+
+\sect{03}{WITHOUT SYMMETRY}{Read the polynomial from the actual pair}
+Let $t$ be an indeterminate, take the plane $x=tz$ and put $K=k(t)$. Assume $Y\cap\{x=tz,\ w=0\}=\varnothing$ over $K$. This holds for the translated cycles on p.~1, and for every candidate with sole support $C$. The plane cuts $Y$ in a finite scheme of length $ab=4m$. Use a line in this plane to define
+\[
+ \begin{aligned}
+ D_t(T,S)&=\Res_{Z,U}\big(F_a(Z,tZ,U,tTU+t^4SZ),\\[-3pt]
+ &\hspace{101pt}G_b(Z,tZ,U,tTU+t^4SZ)\big),\\
+ \mathcal P_t(T,S)&=D_t(T,S)/D_t(0,0).
+ \end{aligned}
+\]
+Equivalently, take the two restricted plane equations together with $w-tTy-t^4Sz$. Eliminating $w$ gives the same binary resultant up to a constant. Its value at $(0,0)$ is nonzero by the avoidance assumption.
+
+\sub{Where the multiplicities go}
+By the zero-cycle Chow formula,
+\[
+ \mathcal P_t(T,S)=\prod_{P\in Y\cap\{x=tz\}}
+   \left(1-T\frac{ty(P)}{w(P)}-S\frac{t^4z(P)}{w(P)}\right)^{e_P},
+\]
+where the product is over geometric points and $e_P$ is local length. Each $C_{u_i,v_i}$ meets the plane in three copies of $[0:0:0:1]$ and the moving point $[1:t:u_i t^3:v_i t^4]$. The endpoint gives the constant factor one. Cartier intersection with the cycle supplies the weights, also on a nonreduced CI.
+\fact{For the entire translated cycle one obtains
+\[
+ \mathcal P_t(T,S)=\prod_i(1-q_i T-p_i S)^{n_i}.
+\]
+In particular $P(T)=\mathcal P_t(T,0)$ and $\pmark(S)=\mathcal P_t(0,S)$ retain the two separate lists of marks. The full product also retains their pairing.}
+
+\sub{Why a single weight need not compute the answer}
+Putting $S=0$ and changing $U$ to $t^3U$ makes the restriction of any degree-$d$ equation $H$ equal to
+\[
+ H(Z,tZ,t^3U,t^4TU)=\sum_j t^j H_{[j]}(Z,Z,U,TU).
+\]
+The common change of variables cancels in the normalized resultant. One weight suffices per equation on p.~2. In general the resultant mixes the weights. Taking individual weight parts before eliminating can change the intersection multiplicities or introduce a common component.
+
+\foot{See the project's \repo{arguments/torus/chow_section_spectral_geometry.md}{plane zero-cycle Chow form} and \repo{arguments/torus/semigroup_descent_projection_resultants.md}{joining-line resultant}. For the product with local lengths see D'Andrea--Jeronimo, \href{https://arxiv.org/abs/math/0503721}{\emph{Rational formulas for traces in zero-dimensional algebras}}, \S2.1.}
+
+\sect{04}{THE TARGET}{What would a successful comparison prove?}
+For $m[C]$ both one-variable polynomials are $(1-T)^m$. In the translated family, the first equality says exactly that all the curves are on $Q=\{xy=zw\}$. Indeed all $q_i=1$ is equivalent to this statement. Equality for the second says all $p_i=1$. Together they force $(u_i,v_i)=(1,1)$.
+
+\fact{\textbf{A test before assuming translated support.} For any proper pair of degrees $a,b$ with $ab=4m$ satisfying the avoidance assumption on p.~3, one has
+\[
+ Y_{\rm red}=C\quad\Longleftrightarrow\quad
+ \mathcal P_t(T,0)=(1-T)^m=\mathcal P_t(0,T)
+ \quad\text{in }k(t)[T].
+\]
+This is a recognition test for specified equations. It does not decide whether equations solving the identities exist.}
+
+\sub{Why two projections suffice for this target}
+Necessity follows from the moving plane cut. Conversely write $q=ty/w$, $p=t^4z/w$ on that finite cut. The product formula implies that each lies in $\{0,1\}$ at every geometric point and that the total length with $q=1$ is $m$. There is no cancellation between the factors of a polynomial.
+
+A point with $q=1$ and $p=0$ would be $[0:0:1:t]$. Because $t$ is transcendental and the equations have coefficients in $k$, this would place the whole line $z=x=0$ in $Y$. That line meets $w=0$ inside the cutting plane, contradicting avoidance. Thus every point with $q=1$ has $p=1$, giving the unique point $[1:t:t^3:t^4]$ with length $m$.
+
+This point sweeps out $C$. On $z\ne0$ the pencil parameter $x/z$ is a degree-one coordinate on $C$. Localizing at the generic value of that parameter therefore reads the actual generic multiplicity of $C$ in $Y$. It is $m$, already accounting for degree $4m$. Purity of the complete intersection excludes any remaining support.
+
+\sub{The comparison to use in characteristic zero}
+For $P(0)=1$ and $\deg P=m$ put $\mathcal D_m P=(1-T)P'+mP$. In characteristic zero this vanishes identically exactly for $P=(1-T)^m$, by differentiating the quotient. On translated cycles
+\[
+ \frac{\mathcal D_m P}{P}
+   =\sum_i\frac{n_i(1-q_i)}{1-q_iT},\qquad
+ [T^j]\mathcal D_m P=(j+1)c_{j+1}+(m-j)c_j .
+\]
+Here $c_0=1$. Each distinct mark other than $1$ gives a pole. At $T=0$ the comparison only asks whether $M_1=m$, which permits cancellation among different marks.
+
+\foot{The proof uses the generic plane, not a single special section. On the translated locus either axis specialization can be evaluated at $t=1$. Equal marginal polynomials can lose pairing for more general targets, as shown by the \repo{arguments/torus/residue_moments_and_joint_spectrum.md}{paired examples, \S5}.}
+
+
+\sect{05}{A FINITE COMPARISON}{How many coefficients are needed?}
+Return to the entire translated-cycle locus of p.~1. Assume $C$ occurs, $4\le a\le b$, and $F_a$ is irreducible. These are conditions on the present comparison. For the original existence question a pair of smallest degree product with sole support would have irreducible generators, since each positive-degree factor with the other generator already cuts out the same support.
+
+\fact{\textbf{Working deduction.} Put $k_q=\lfloor a(a-1)/4\rfloor-1$ and $k_p=\lfloor a/3\rfloor-1$. Then $[Y]=m[C]$ exactly when
+\[
+ \begin{aligned}
+ P(T)&\equiv(1-T)^m\pmod{T^{k_q+1}},\\
+ \pmark(T)&\equiv(1-T)^m\pmod{T^{k_p+1}}.
+ \end{aligned}
+\]
+The orders depend only on the smaller degree. An order of zero means there is no nonconstant coefficient to check.}
+
+\sub{The first coefficient bounds the number of supports}
+The first congruence requires $M_1=m\ne0$. By the project's \repo{arguments/torus/sign_symmetry_and_actual_sources.md}{sign-symmetry theorem, AS1}, the involution $\tau[z:x:y:w]=[z:-x:-y:w]$ cannot fix $F_a$ up to scale. Thus $F_a,\tau^*F_a$ are coprime and intersect in degree $a^2$. Both contain every translate in $Y$, since $\tau$ preserves each one.
+
+On $L=\{z=w=0\}$ the two restrictions are proportional, and $F_a|_L\ne0$ since $Y$ avoids $L$ and $G_b$ has a zero there. They cut a scheme of length $a$ on $L$. A general plane through $L$ cuts their intersection properly, since $L$ is not a component. It contains that length-$a$ scheme and four distinct points off $L$ on each distinct quartic. The latter points are pairwise disjoint, as different translates meet only at the endpoints, which this plane avoids. Hence
+\[
+               a+4\,\#\{\text{distinct supports}\}\le a^2 .
+\]
+
+\sub{From a finite jet to the whole polynomial}
+If the distinct $q$-values other than $1$ are $q_1,\ldots,q_s$, then $s\le k_q$ since $C$ occurs. Let $N_i$ be the total weight over $q_i$. By p.~4 the congruence forces
+\[
+ \sum_{i=1}^s N_i(1-q_i)q_i^j=0\qquad(0\le j<s).
+\]
+Vandermonde invertibility would give $N_i(1-q_i)=0$ for all $i$. Hence $s=0$.
+
+Now every support lies on $Q$. There $F_a$ cuts a divisor of class $(a,a)$ containing curves of class $(1,3)$, so at most $\lfloor a/3\rfloor$ distinct translates occur. The identical argument for $\pmark$ with at most $k_p$ exceptional $p$-values finishes the proof.
+
+\foot{The sign theorem and the \repo{arguments/torus/canonical_quadric_pencil_geometry.md}{quadric ruling bound} are existing inputs. This coefficient bound is a sufficient length of comparison. Sharpness is not asserted.}
+
+
+\sect{06}{APPLICATIONS AND LIMITS}{What remains to prove}
+\sub{A comparison uniform in the second degree}
+Suppose $C$ is present, the smaller generator is irreducible and all components are translates, as on p.~5. The following are sufficient numbers of nonconstant coefficients in the two comparisons. They remain the same however large the second degree becomes.
+\[
+\begin{array}{c|c|c|c}
+ a &\text{supports if }M_1\ne0&\text{coefficients of }P&\text{coefficients of }\pmark\\ \hline
+ 5&\le 5&4&0\\
+ 6&\le 7&6&1\\
+ 7&\le 10&9&1\\
+ 8&\le 14&13&1\\
+ 9&\le 18&17&2
+\end{array}
+\]
+For example, in type $(6,b)$ the first check compares $c_j$ with $(-1)^j\binom{3b/2}{j}$ for $1\le j\le6$. Once those agree, all components lie on $Q$. Besides $C$ there is room for at most one other translate, and one additional coefficient detects it.
+
+\sub{For two sextics there is a stronger input}
+In type $(6,6)$ the project's \repo{arguments/torus/translated_arrangement_endpoint_geometry.md}{endpoint estimate} gives at most six distinct supports and \repo{results/sextic_single_spectral_quadric.md}{R-0091} shows that a single spectral mark forces a single support. Thus, on the translated locus containing $C$, the first five coefficients of $P$ suffice, with no second comparison. The target begins
+\[
+           (1-T)^9=1-9T+36T^2-84T^3+126T^4-126T^5+\cdots .
+\]
+The earlier working note \emph{A line at each endpoint} proposes a four-support bound. If one uses that bound, the same argument needs only the first three coefficients. The five-coefficient statement does not use that additional deduction.
+
+\sub{What would give an obstruction?}
+For any degree pair, the target requires simultaneous satisfaction of the coefficient relations on p.~4 by the same two equations. On the invariant locus the norm on p.~2 forces a discrepancy in the first coefficient. Outside it, the \repo{results/quartic_quintic_nonzero_first_moment.md}{quartic--quintic example} realizes $P=(1-T)^3(1+T)^2$. Its first coefficient is $-1$, whereas the target coefficient is $-5$. It defeats universal vanishing of $M_1$ while still failing the target comparison.
+
+\fact{The open question is whether the equations of an actual pair force at least one discrepancy. The finite comparison bounds how far one would have to look under its hypotheses. It does not supply that discrepancy.}
+
+\foot{The norm presentation, the unrestricted two-projection test and the finite comparison are working deductions here, without independent review. See the project's \repo{arguments/torus/marked_first_moment_feasibility.md}{marked first-moment analysis} for the weaker one-coefficient target.}
+\end{document}

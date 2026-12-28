@@ -1,0 +1,334 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,left=0.94in,right=0.94in,top=0.91in,bottom=0.90in,headheight=23pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{xcolor,booktabs,array,microtype,fancyhdr,hyperref}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\newcommand{\Lin}{M_{\mathrm{lin}}}
+\newcommand{\Nd}{M_{\mathrm{nd}}}
+\newcommand{\Wh}{\mathcal W}
+\newcommand{\Ms}{\overline M}
+\newcommand{\CC}{\mathcal C}
+\definecolor{rust}{HTML}{B64E2E}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{sea}{HTML}{006D6B}
+\definecolor{grey}{HTML}{496172}
+\definecolor{mist}{HTML}{EBF5F2}
+\definecolor{rulecol}{HTML}{ACC6C7}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Plane-quadric intersection moduli},pdfauthor={Research notes on the rational quartic}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{1.8em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}\textbf{STCI}\quad\color{grey}Geometry of complete intersections}
+\fancyhead[R]{\sffamily\small\color{grey}13 December 2026}
+\fancyfoot[L]{\sffamily\small\color{grey}Plane--quadric intersection moduli}
+\fancyfoot[R]{\sffamily\small\color{sea}\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{p#1}%
+{\color{sea}\sffamily\bfseries\small #1\quad / \quad #2\par}
+\vspace{2pt}{\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont #3\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\color{sea}\sffamily\bfseries\large #1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{10pt}
+\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\pagenote}[1]{\vfill{\color{rulecol}\hrule height .45pt}\vspace{4pt}{\color{grey}\small #1\par}}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Aff}{\mathbf A}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\Cyc}{\operatorname{Chow}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\trop}{\operatorname{Trop}}
+\newcommand{\ini}{\operatorname{in}}
+\newcommand{\qq}{\mathbin{/\mkern-6mu/}_{\mathrm{Ch}}}
+\newcommand{\sch}{sch\"on}
+\newcommand{\hubs}{h\"ubsch}
+
+\newcommand{\res}[2]{\href{#1}{#2}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1}{#2}}
+\newcommand{\Disc}{\operatorname{Disc}}
+\newcommand{\mult}{\operatorname{mult}}
+\newcommand{\pr}{\mathbf P}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\supp}{\operatorname{supp}}
+\begin{document}
+\color{ink}\raggedbottom
+\sect{01}{THE RESULT}{Plane--quadric intersection moduli}
+{\large The ten coefficients of a quadric, together with $0$ and $\infty$, give a single configuration on a line. It remembers the two equations up to the coordinate torus. Its four natural forgetful maps are differentiation.\par}
+
+\sub{What the three spaces parametrize}
+Work over an algebraically closed field of characteristic zero with trivial valuation. Use ordered equations in $\PP^3$ modulo $T=(\G)^4/\G$, with the four coordinate labels fixed. The plane has full support and fixes the frame. All three spaces below are smooth, very affine and nine-dimensional.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.29}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.19\linewidth}>{\raggedright\arraybackslash}p{.46\linewidth}>{\raggedright\arraybackslash}p{.28\linewidth}@{}}
+\toprule
+\textbf{Space} & \textbf{Conditions retained} & \textbf{Conclusion}\\
+\midrule
+$M_{0,12}$ & Ten distinct, nonzero normalized coefficients & Stable compactification $\Ms_{0,12}$\\
+\addlinespace
+$\Lin$ & Also require a proper intersection and nonzero Chow coordinates & \hubs{} with an explicit smooth wonderful refinement\\
+\addlinespace
+$\Nd$ & Also require Newton nondegeneracy of the individual inputs & Fails \sch ness in every torus embedding\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\fact{\textbf{Where the answer changes.} Removing even one of the six coordinate-line discriminants from $\Lin$ produces a doubled eight-dimensional boundary stratum. Its general conic is smooth. Adding all polar minors and the signed coefficient tests still leaves this obstruction.}
+
+\sub{What the positive model gives}
+The compactification on p.\ 4 maps to $\Ms_{0,12}$, to each of the four copies of $\Ms_{0,6}$, and to the framed intersection graph. It carries a flat family of plane conics. On the open with full Chow support the joint orbit closures also recover the ambient spaces in which these conics sit. A point on a conic is never part of the input.
+
+\sub{How to use the result}
+Use $\Lin$ to study the incidence, limits and forgetful maps with the individual discriminants retained as loci in the space. Use $\Nd$ when the original Newton restrictions are required. The same projective model and flat family extend this smaller open. Its enlarged boundary fails the \sch{} criterion. The last page gives a necessary condition on further linear cuts.
+
+\pagenote{The calculation uses a specified standard Pl\"ucker basis or the coefficients in two rows of line coordinates. The choice in one weight space is material. The result is about presentations modulo $T$. Forgetting the quadric changes the moduli problem.}
+
+\sect{02}{THE FRAME}{Differentiation forgets marked points}
+For a plane $\sum h_iX_i=0$ with each $h_i\ne0$, put $x_i=h_iX_i$. This selects a unique representative of the torus orbit up to the usual projective scalars. Write
+\[
+ H=\sum_{i=0}^3x_i,\qquad \Pi=V(H),\qquad Q=\tfrac12 x^tAx,\qquad A=A^t .
+\]
+
+\sub{Two additional hyperplanes in the quadratic embedding}
+Take $Z_{ii}=x_i^2$ and $Z_{ij}=2x_ix_j$ for $i<j$. Then
+\[
+ H^2=\sum_{i\le j}Z_{ij},\qquad
+ 2Q=\sum_{i\le j}A_{ij}Z_{ij}.
+\]
+The ten coordinate hyperplanes and these two hyperplanes in $\PP^9_Z$ are in linear general position exactly when every $A_{ij}$ is nonzero and the ten upper-triangular entries are pairwise distinct. Expanding determinants along coordinate rows leaves either one entry or a difference of two entries. The coordinates and the sum alone already form a projective frame. Requiring the second hyperplane in general position is the extra condition.
+
+\fact{The ordered configuration
+\[
+ (0,\infty,\ A_{00},A_{01},A_{02},A_{03},A_{11},A_{12},A_{13},A_{22},A_{23},A_{33})
+\]
+is defined up to common scaling of the ten entries. This identifies the open in $\PP^9_{[A]}$ with $M_{0,12}$. Conversely the labels reconstruct the symmetric matrix up to scale.}
+
+\sub{Four overlapping projections}
+The plane $P_i=\partial_iQ=\sum_j A_{ij}x_j$ selects just row $i$. Retaining $0,\infty$ and its four entries gives the map $(H,Q)\mapsto(H,P_i)$. For example, the maps for $i=0,1$ share the mark $A_{01}$. All four extend by forgetting the other six marks and stabilizing.
+\[
+ \pi_i:\Ms_{0,12}\longrightarrow\Ms_{0,6}.
+\]
+The construction is equivariant because a coordinate change multiplies the corresponding partial derivative by an overall scalar. It descends to ordered presentations.
+
+\sub{Why the sum needs care}
+The sum in these coordinates pulls back to the double plane $H^2$. Its role here is to normalize the coefficients. We use $H$ itself to cut out the conic. Substituting $H^2$ for $H$ in the ideal would change the scheme and its degree.
+
+\pagenote{For the configuration correspondence and compactification see \res{https://arxiv.org/abs/alg-geom/9210002}{Kapranov, \emph{Chow quotients of Grassmannians I}}, Chs.\ 2 and 4. The identification with the four derivative maps follows directly from the choice of coordinates above.}
+
+\sect{03}{THE CHOW CONDITIONS}{Six evaluations determine the conic}
+Set $s_i=Q(e_i)$ and $c_{ij}=Q(e_i-e_j)$ for the six pairs $i<j$. These ten linear coordinates give
+\[
+ Q=H\sum_i s_i x_i-\sum_{i<j}c_{ij}x_ix_j,\qquad
+ A_{ii}=2s_i,\qquad A_{ij}=s_i+s_j-c_{ij}.
+\]
+On $\Pi$ only $c$ remains. The six marked vertices $[e_i-e_j]$ of the coordinate lines on $\Pi$ therefore give independent evaluations on plane conics. Write $q_c=Q|_\Pi$.
+
+\sub{The complete linear boundary}
+For Pl\"ucker coordinates $p_{ij}$ of a test line, its intersection with $\Pi$ has coordinates $y_i=\sum_jp_{ij}$ whenever $y\ne0$. The Chow form is $Q(y)$. This expression extends polynomially to lines in $\Pi$. Set $S=(c_{01}+c_{23},c_{02}+c_{13},c_{03}+c_{12})$. Eliminate $p_{03}p_{12}$ by the Pl\"ucker relation. Up to nonzero factors, the required linear forms are as follows.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{@{}p{.29\linewidth}p{.56\linewidth}r@{}}
+\toprule
+\textbf{Source}&\textbf{Forms required nonzero}&\textbf{Count}\\
+\midrule
+Coefficient frame & $A_{ij}$ and all differences between labels & 55\\
+Chow squares & $c_{ij}$ & 6\\
+Chow pairs sharing $i$ & $c_{ij}+c_{ik}-c_{jk}$, with $j<k$ distinct from $i$ & 12\\
+Four distinct indices & $3S_r-\sum_m S_m$ for $r=1,2$ & 2\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus $\Lin$ is the complement of 75 hyperplanes. Expanding in two rows for the test line yields the third form in the last row as well, giving 76. All conclusions here hold for either convention. The six Chow squares ensure proper intersection.
+
+\sub{The quadric still has four parameters}
+Let $W\subset\PP^5$ be the complement of the Chow hyperplanes alone. For fixed $[c]\in W$, set $c_{02}=1$. All lifts are parametrized by $\Aff^4_s$. Their ten coefficient functions have different nonzero linear parts $2e_i$ and $e_i+e_j$. Avoiding zeros and coincidences cuts out a nonempty open. Thus $\Lin$ maps onto $W$.
+
+\fact{For $\Nd$ the image is exactly $W$ minus the Veronese surface of double lines. On each coordinate vector space the lift adds one row and column to the form on its intersection with $\ker H$. A nonsingular extension exists exactly for corank at most one. Below dimension four the nonzero $c_{ij}$ suffice. In dimension four the condition is $\operatorname{rank}q_c\ge2$. All these nonempty opens of $\Aff^4_s$ meet.}
+
+\pagenote{Singular reduced conics are allowed. The image statement concerns the displayed spaces before optional extra minor tests. For the relation between all face tests and the principal determinant see \res{https://arxiv.org/abs/2204.04556}{\v Spenko--Van den Bergh, Prop.\ 1.1}.}
+
+\sect{04}{COMPACTIFICATION}{One space carries all the maps}
+The coefficient arrangement is the projectivized braid arrangement of type $A_{10}$. It is connected since the circuits $\{A_e,A_f,A_e-A_f\}$ join the entire coordinate basis. Every extra Chow form is connected to that basis by its linear expansion. The connected arrangement theorem of Hacking--Keel--Tevelev therefore makes $\Lin$ \hubs. Its log canonical compactification is the visible contour of this arrangement. The same argument works with any further finite list of linear cuts.
+
+\sub{Resolving the common-factor locus}
+The coefficient frame alone contains quadrics $Q=HL$. For example, if the coefficients of $L$ are $1,2,4,8$, the ten sums $L_i+L_j$ for $i\le j$ are nonzero and distinct. The conic is undefined there. In the plane frame its complete projective graph is
+\[
+ \Gamma=\Bl_{\Sigma}\PP^9
+ =\{([s:c],[z])\in\PP^9\times\PP^5:c\in kz\},
+ \qquad \Sigma=\{c=0\}\simeq\PP^3.
+\]
+This is the graph closure of a linear projection, since the output coordinates span the dual of the conic space. It is a $\PP^4$-bundle over $[z]$. Even at a common factor, the extra coordinate records the limiting conic.
+
+\sub{An explicit smooth model}
+Take the maximal wonderful model $\Wh$ of the arrangement on p.\ 3. Blow up all nonempty proper intersections of codimension at least two in increasing dimension, using proper transforms. Its boundary has simple normal crossings. Its fan is the nested set refinement indexed by chains of flats. It maps to the log canonical model.
+
+\begin{center}
+\begin{tikzpicture}[every node/.style={text=ink},arr/.style={-{Stealth[length=5pt]},draw=sea,thick}]
+\node (w) at (0,0) {$\Wh$};
+\node (m) at (-3.25,0) {$\Ms_{0,12}$};
+\node (g) at (3.25,0) {$\Gamma$};
+\node (s) at (-6.4,0) {$\Ms_{0,6}$};
+\node (p) at (6.35,0) {$\PP^5$};
+\draw[arr] (w)--node[above,font=\small]{frame}(m);
+\draw[arr] (m)--node[above,font=\small]{$\pi_i$}(s);
+\draw[arr] (w)--node[above,font=\small]{graph}(g);
+\draw[arr] (g)--node[above,font=\small]{conic}(p);
+\end{tikzpicture}
+\end{center}
+In the product-of-projections description of $\Wh$, the flat $\Sigma$ supplies the projection to $\PP^5$, and the full space supplies $\PP^9$. Together these give the map to $\Gamma$. Retaining the factors for the minimal braid building set gives the map to $\Ms_{0,12}$. All those subspaces remain intersections of hyperplanes in our larger arrangement.
+
+\fact{Pulling back the universal divisor $q_z=0$ on $\PP^5\times\Pi$ gives a flat family on $\Wh$. Each $q_z$ is nonzero, so the equation is regular on every plane fiber. This construction uses the smooth refinement. We make no descent claim for the family on the log canonical model.}
+
+For fixed $H$ and nonzero restriction, the ambiguity $Q\mapsto Q+HL$ leaves the ideal $(H,Q)$ unchanged. The map to $\PP^5$ forgets exactly that freedom, up to scale. The four polar maps depend on the chosen lift and hence belong to the space of presentations.
+
+\pagenote{\res{https://arxiv.org/abs/math/0702505}{Hacking--Keel--Tevelev, Thm.\ 1.12} gives the \hubs{} result. See \res{https://arxiv.org/abs/1306.3519}{Denham, Def.\ 5.10 and Thms.\ 5.23--5.24} for the wonderful model and fan, \res{https://arxiv.org/abs/alg-geom/9210002}{Kapranov, Thm.\ 4.3.3} for $\Ms_{0,12}$, and \res{https://stacks.math.columbia.edu/tag/0470}{Stacks, Tag 0470} for flatness.}
+
+\sect{05}{THE AMBIENT FAMILY}{How the conic sits in an orbit closure}
+Let $M=\Lin$ or $\Nd$. Before taking the quotient the space of triples of equations and Chow forms is $M\times T$. For a fixed normalized pair $(H,Q)$, parameterize its orbit by the plane coefficients $[u_0:\cdots:u_3]$. The equations along that orbit read
+\[
+ H_u(X)=\sum u_iX_i,\qquad Q_u(X)=Q(u_0X_0,\ldots,u_3X_3).
+\]
+
+\sub{Where the two sum hyperplanes belong}
+In the two projective coefficient spaces, let the sum hyperplanes use the ordinary monomial coefficients. On the displayed orbit their restrictions are
+\[
+ \sum u_i=0,\qquad
+ \tfrac12\sum_i A_{ii}u_i^2+\sum_{i<j} A_{ij}u_iu_j=0.
+\]
+These are exactly $H(u)=0$ and $Q(u)=0$. Their simultaneous vanishing recovers the torus part of the intersection. They meet individual torus orbits and are generally not invariant under $T$. Accordingly they mark divisors on the ambient family. Taking their complement before quotienting would lose the original torus action.
+
+\sub{What the Chow factor adds}
+The first factor compactifies the orbit to $\PP^3_u$. The second already extends over that space since the four square coefficients are nonzero. In the Chow factor each $p_{ij}$ scales by $z_{ij}=u_i u_j$. The nonzero weights give all squares $z_{ij}^2$, products $z_{ij}z_{ik}$ and the common disjoint product $u_0u_1u_2u_3$. After rescaling nonzero coefficients, these recover the second Veronese of $[z]$ since the three disjoint products coincide.
+
+The joint orbit closure is therefore the graph of the rational map $[u]\dashrightarrow[u_i u_j]_{i<j}$. Its base ideal is the reduced ideal of the four coordinate points. On $u_0=1$, for instance, it is $(u_1,u_2,u_3)$. With the base label retained, we obtain
+\[
+ M\times\Bl_{\{e_0,e_1,e_2,e_3\}}\PP^3_u
+ \quad\supset\quad
+ \CC=\{([Q],u):H(u)=Q(u)=0\}.
+\]
+The plane avoids all four centers. Blowing down maps its conic isomorphically to the normalized plane section. The original coordinates are $X_i=u_i/h_i$.
+
+\fact{The Segre orbit polytope is $3\Delta+2\Delta(2,4)$, where $\Delta=\operatorname{conv}(e_i)$ and $\Delta(2,4)=\operatorname{conv}(e_i+e_j)_{i<j}$. Its twelve vertices are the permutations of $(5,2,0,0)$. The maximal normal cones specify the two largest weights in order.}
+
+\pagenote{Compare \res{https://arxiv.org/abs/math/0501227}{Hacking--Keel--Tevelev, \emph{Compactification of the moduli space of hyperplane arrangements}}, Introduction, for visible contours. This calculation is over the full-support open. It does not identify every limiting orbit cycle over the boundary of $\Wh$.}
+
+\sect{06}{THE NEWTON OPEN}{One matrix tests all the proposed cuts}
+Let $\Nd$ be obtained from $\Lin$ by inverting every principal minor of $A$. This imposes individual Newton nondegeneracy on all faces. The size-one tests are already present. The eleven remaining determinants have sizes two, three and four.
+
+\sub{The larger versions of the open}
+We test the four polar planes $P_i$, their pair and triple intersections, and general position of the nine planes with rows $I_4,h,A$, where $h=(1,1,1,1)$. To include even more tests, require every non-identically-zero square minor of the bordered matrix $K$ below. The minors of $\binom{h}{A}$ include all the nine-plane tests by expansion along coordinate rows.
+
+Also allow distinctness tests after taking any fixed positive integral powers of the ten marks, on the whole configuration or on selected rows. The case of squares includes the signed tests. The counterexample works for any finite list of these tests together or separately.
+
+\sub{A boundary point, with $A_{00}=1$}
+\[
+ A_*=\begin{pmatrix}
+ 1&2&1&2\\
+ 2&4&5&5\\
+ 1&5&6&3\\
+ 2&5&3&0
+ \end{pmatrix},
+ \qquad K=\begin{pmatrix} A&h^t\\h&0\end{pmatrix}.
+\]
+Exactly seven distinct linear boundary equations vanish at $A_*$. Write
+\[
+\begin{aligned}
+ z_1&=A_{33},& z_2&=A_{02}-A_{00},\\
+ z_3&=A_{03}-A_{01},& z_4&=A_{13}-A_{12},\\
+ z_5&=A_{11}+A_{22}-2A_{12},& z_6&=A_{22}+A_{33}-2A_{23},
+\end{aligned}
+\]
+\[
+ z_7=2(A_{02}+A_{13})-A_{01}-A_{23}-A_{03}-A_{12}.
+\]
+The first four are one zero mark and three coincidences. The last three are $2c_{12},2c_{23}$ and the negative of $3S_2-\sum S_j$. The only further vanishing prime is
+\[
+ D=A_{00}A_{11}-A_{01}^2.
+\]
+
+\fact{Here $2c=(1,5,-3,0,-6,0)$ and the four-index tests have values $(3,0,-3)$. Every shared-index Chow coefficient is nonzero. Directly $\det A_*=37$ and $\det K_*=-3$. The quadric and its plane section are both smooth.}
+
+The proof needs only $D\ne0$ added to $\Lin$. Relabel $01$ as any chosen edge, sending $02\mid13$ to a retained opposite-edge pairing. At least one of the two choices is retained.
+
+\pagenote{The companion script verifies the two Chow conventions, all square minors of $K$, and the coordinate identity on p.\ 7 using exact integer arithmetic. Its counts include transposed minors and the identically zero bottom-right entry of $K$.}
+
+\sect{07}{THE PROOF}{A doubled eight-dimensional stratum}
+\sub{Why the additional tests do not intervene}
+At $A_*$ the vanishing entries of $K$ are $A_{33}$ and the permanent zero. Among minors of size two, the only zeros up to transposition are $D$ and the three differences $z_2,z_3,z_4$ up to sign. Among size-three minors only the two bordered principal minors on $12$ and $23$ vanish, giving $-z_5,-z_6$. All larger minors are nonzero.
+
+The ten marks are nonnegative integers with just one zero. For distinct labels $a,b$ each prime factor of $a^m-b^m$ is $a-\zeta b$ for some root of unity $\zeta$. Only $\zeta=1$ can give zero here. Thus none of the power tests adds a vanishing prime.
+
+\sub{All nine parameters retained}
+Put $t=A_{01},\ s=A_{23}$. The variables $(t,s,z_1,\ldots,z_7)$ are affine coordinates on the entire chart. Indeed $A_{02}=1+z_2$, $A_{03}=t+z_3$, $A_{33}=z_1$, and
+\[
+ \begin{aligned}
+ A_{12}&=2t+s-2+z_7-2z_2-2z_4+z_3,\qquad A_{13}=A_{12}+z_4,\\
+ A_{22}&=2s-z_1+z_6,\qquad A_{11}=2A_{12}-A_{22}+z_5.
+ \end{aligned}
+\]
+It follows that
+\[
+ \boxed{D=z_1-4z_2+2z_3-4z_4+z_5-z_6+2z_7-(t-2)^2.}
+\]
+On the two-plane $z=0$ we have $A_{11}=4(t-1)$. The binary quadric on the edge $01$ has a fixed root and a moving root,
+\[
+ 2Q|_{01}=(x_0+2x_1)(x_0+(2t-2)x_1).
+\]
+The roots meet at $t=2$, giving the square in the discriminant.
+
+\sub{The intrinsic torus calculation}
+The open is a localization of the polynomial chart. Its distinct deleted prime factors are a basis of units modulo constants. Give $D,z_1,\ldots,z_7$ weight one and every other generator weight zero. In the ray chart set $z_1=\tau,\ z_i=\tau Z_i$ for $i\ge2$ and $D=\tau E$, with $Z_i,E$ units. The equation becomes
+\[
+ (t-2)^2=\tau(1-4Z_2+2Z_3-4Z_4+Z_5-Z_6+2Z_7-E).
+\]
+The equation is monic in $t$, so its quotient has no $\tau$-torsion. The weight-zero coordinates include $t,s$. All other graph equations just express units in these variables and the $z_i$, and amount to localization. The orbit intersection at $\tau=0$ is
+\[
+ \boxed{U_s\times(\G)^7\times\operatorname{Spec}k[\epsilon]/(\epsilon^2),\quad \epsilon=t-2,}
+\]
+with $U_s$ open in $\Aff^1$ containing $3$. The initial degeneration has one further torus factor. The nilpotent survives with every parameter free, proving failure of \sch ness.
+
+\pagenote{\res{https://www.ma.imperial.ac.uk/~dhelm/monodromy.pdf}{Helm--Katz, Prop.\ 3.10} tests smoothness of all initial degenerations. \res{https://arxiv.org/abs/0902.2009}{Luxton--Qu, Lemma 2.13} transfers \sch ness in any closed torus embedding to the intrinsic torus. The certificate rules out every such embedding of the specified opens.}
+
+\sect{08}{COMPARISON}{What general position repairs}
+\sub{The earlier crossing}
+On $A_{02}=1$ put $(a,b,y,z,w)=(A_{01},A_{23},A_{03},A_{12},A_{13})$. The opposite-edge Chow coordinate $\ell$ and a polar minor $D'$ satisfy
+\[
+ L=1+y+z+w=\ell+2a+2b,\qquad D'=w-yz=L-(1+y)(1+z).
+\]
+Before imposing the full coefficient configuration, giving $a,b,\ell,D'$ weight one produced the crossing $(1+y)(1+z)=0$. Its singular locus has $y=z=-1$, $w=1$, $a=b=0$. All other minor and Chow tests are units for general diagonals, for instance $(3,4,5,6)$.
+
+\sub{What changes with the twelve marks}
+Inverting $g=a-b$, $r=w-1$ and $p=y-z$ gives two graph equations with diagonals free,
+\[
+ g=a-b,\qquad D'=L(1+r/2-L/4)+(p^2-r^2)/4 .
+\]
+For positive weights on these factors, the products $Lr,L^2$ contribute no terms of minimum weight. In the torus, the first initial equation must have at least two terms. If the second contains $D',\ell,p^2$ or $r^2$, it gives an independent derivative. Otherwise only $a+b$ can survive up to scale. Its derivative is independent of that of any possible first initial equation. Thus the scaled equations are smooth along their special fiber, hence saturated there. This proves smoothness over the generic crossing.
+
+\sub{The signed row tests also preserve this repair}
+These add $u=1+y$, $v=1+z$, $L-u$ and $L-v$. Choose a basis of the vanishing linear forms greedily in descending order of weight. Every dependent form has an expansion in basis elements of at least its weight, so its initial equation eliminates its own variable. Write $D'=L-uv$ in the basis. If $D'$ occurs initially it gives a free derivative. Otherwise the leading linear part of $L$ must tie with $uv$, or occur alone. In a tie its weight exceeds both weights of $u,v$, so a leading variable of $L$ cannot occur in their leading parts. Again the derivative is nonzero.
+
+\sub{A necessary condition on any further linear cuts}
+Return to p.\ 7. Put $F=\{z=0\}$ and $B=F\cap\{t=2\}$. To repair this example by deleting finitely many more hyperplanes, \textbf{at least one must cut $F$ exactly along $B$}. Indeed, work at the generic point of $B$. New forms missing it remain units. Forms containing all of $F$ are linear combinations of the $z_i$. Give these weight one. Their leading coefficients only remove finitely many hyperplanes in the $Z$ variables, so the double structure survives.
+
+\fact{One choice is $A_{01}-2A_{00}=\partial_0 Q(e_1-2e_0)$. The four marks $0,\infty,A_{00},A_{01}$ give the coordinate $t$ after normalization. Its value $2$ is the reflection of $0$ across $1$. Inverting $t-2$ repairs this center locally. Every initial equation with torus solutions then has a nonzero linear term in $D$ or some $z_i$. Global sufficiency of further cuts remains open here.}
+
+\pagenote{\res{https://arxiv.org/abs/0902.2009}{Luxton--Qu, Thm.\ 1.4} guarantees a dense \sch{} open in characteristic zero. The theorem leaves the choice of geometric boundary divisors unspecified.}
+\end{document}

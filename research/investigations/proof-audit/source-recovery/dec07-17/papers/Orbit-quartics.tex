@@ -1,0 +1,296 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.0in,top=1.03in,bottom=1.01in,headheight=16pt,headsep=19pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr,microtype}
+\definecolor{sea}{HTML}{00675E}
+\definecolor{ink}{HTML}{142B41}
+\definecolor{grey}{HTML}{486076}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,pdftitle={Orbit quartics and the first moment}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}RATIONAL QUARTICS\quad /\quad COMPLETE INTERSECTIONS}
+\fancyhead[R]{\small\sffamily\color{grey}Research note}
+\fancyfoot[L]{\small\sffamily\color{grey}Orbit configurations in projective three-space}
+\fancyfoot[R]{\small\sffamily\color{sea}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 1pt}\setlength{\belowdisplayskip}{6pt plus 1pt minus 1pt}
+\newcommand{\titleline}[1]{{\color{ink}\LARGE\sffamily\bfseries #1\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\smallskip{\color{sea}\sffamily\bfseries #1}\par\nobreak}
+\newcommand{\PP}{\mathbb P}\newcommand{\GG}{\mathbb G}
+\newcommand{\ini}{\operatorname{in}}\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\wt}{\operatorname{wt}}\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\red}{\mathrm{red}}
+\newcommand{\doneproof}{\hfill\ensuremath{\square}}
+\raggedbottom
+\begin{document}
+\titleline{Orbit quartics and the first moment}
+Work over an algebraically closed field $k$ of characteristic zero. In coordinates
+$[z:x:y:w]$ of weights $(0,1,3,4)$, put
+\[
+ C_{u,v}=[s^4:s^3t:u st^3:v t^4],\quad
+ q=u/v,\quad h=uq,\quad u'=v^2/u^3,\quad v'=v^3/u^4.
+\]
+The last pair is obtained by reversing the coordinates. The points $(u,v)\in\GG_m^2$ describe the open torus in the Chow quotient. We require a proper complete intersection $Y=V(F_a,G_b)$, $a\le b$, with
+\[
+ [Y]=\sum_{i=1}^r n_i[C_{u_i,v_i}],\qquad
+ m=\sum_i n_i=ab/4,\qquad M_1=\sum_i n_iq_i.
+\]
+The $r$ points are distinct. A general complete intersection in $\PP^3$ does not have this form. We impose no invariance on the scheme $Y$ or either equation. The cycle hypothesis and unmixedness give precisely this reduced support.
+
+\sub{Main conclusion}
+\textbf{If $a=4$, $r\ge2$ and $M_1\ne0$, the points are exactly $(u,v)$ and $(u,-v)$.}
+In bidegree $(4,5)$ the point conclusion holds even without the moment hypothesis, and the weights must be $3,2$ up to interchange.
+The singleton case is outside this assertion.
+
+For these configurations a diagonal change makes the two points $(1,1),(1,-1)$. Write
+\[
+ H=z^2y-x^3,\qquad J=y^3-xw^2,\qquad D=(xy-zw)(xy+zw).
+\]
+Then, with $S=k[z,x,y,w]$, \emph{every} degree-$d$ equation through the reduced support lies in
+\[
+ S_{d-3}H+S_{d-3}J+S_{d-4}D.
+\]
+This recovers the cubic pencil and the product of the two quadrics directly. Multiplicities still impose further conditions on the coefficients.
+
+\sub{Why the scheme matters}
+Every torus-invariant scheme of this type has $M_1=0$. Indeed its saturated CI ideal admits two generators of single weights. Take a weight basis of $I/S_+I$ and lift it weight by weight, then apply graded Nakayama. The norm calculation on page 3 now applies to the actual generators. In particular a reduced arrangement CI always has zero first moment. A nonzero moment detects a failure of scheme invariance even though every curve in the cycle is invariant.
+
+\sub{Which parts hold in arbitrary degrees?}
+The next two pages give the support equations, a bound on each quadric, an auxiliary intersection with zero first moment, and a factorization constraint on both extreme weight parts. Pages 4--5 use these to prove the quartic assertion. Pages 6--7 settle the multiplicities for $(4,5)$. Page 8 checks the example and records the scope of the argument.
+
+These are deductions from the stated hypotheses. The cited results supply the general algebra and specialization facts. I found no published classification of these weighted arrangements in the sources checked and make no priority claim.
+\newpage
+\titleline{Equations through an orbit configuration}
+\sub{The exact linear test}
+Give a degree-$d$ form $P$ its weight decomposition $P=\sum_j P_j$. Define
+\[
+ p_j(U,V)=P_j(1,1,U,V)
+ =\sum_{(i,l)\in T_{d,j}} c_{il}U^iV^l,
+\quad
+ T_{d,j}=\{(i,l)\in\mathbb N^2:3i+4l\le j,\ 2i+3l\ge j-d\}.
+\]
+Here $\mathbb N$ includes zero. The inverse substitution sends $U^iV^l$ to
+$z^{d-j+2i+3l}x^{j-3i-4l}y^iw^l$. Since $P(1,t,ut^3,vt^4)=\sum_j t^jp_j(u,v)$,
+\[
+ P\in I(Y_{\red})_d\quad\Longleftrightarrow\quad
+ p_j(u_i,v_i)=0\quad\text{for every }i,j.
+\]
+This gives all candidates for $F,G$ by linear algebra. It does not prescribe the transverse local intersection lengths.
+
+\sub{Why degree four suffices for the monomial comparisons}
+Within one weight and ordinary degree, compare two monomials by cancelling their gcd and factoring the comparison into pairs with no proper subcomparison. The primitive pairs, up to reversing the two columns, are
+\[
+\begin{array}{ccl}
+\toprule
+\text{Degree}&\text{Pairs}&\text{Ratio on the orbit}\\
+\midrule
+2& xy\ :\ zw & q\\
+3& z^2y\ :\ x^3,\quad zy^2\ :\ x^2w,\quad y^3\ :\ xw^2
+ & u,\quad h,\quad 1/u'\\
+4& z^3w\ :\ x^4,\quad y^4\ :\ zw^3 & v,\quad 1/v'\\
+\bottomrule
+\end{array}
+\]
+Indeed, shifting the weights by one gives equal-length partition identities with parts in $\{1,2,4,5\}$. Sturmfels's Theorem 6.4 bounds a primitive identity by four terms per side. Listing the disjoint pairs of lengths two through four and discarding decomposable ones gives the table. Thus one anchor monomial and these substitutions recover every monomial in a weight part. Each substitution replaces actual factors, so this works polynomially before restricting to the torus.
+
+\sub{A formula using the actual surfaces}
+Put $Q_q=xy-qzw$, $H_u=z^2y-u x^3$, $K_h=zy^2-hx^2w$ and $J_j=y^3-jxw^2$ with $j=uq^2$. At a single mark, subtract multiples of the anchor to express a vanishing weight part as a sum of binomials. Telescoping the substitutions above expresses each binomial in the corresponding surface equations. The two quartic comparisons reduce by
+\[
+ xH_u-z^2Q_q=q(z^3w-vx^4),\qquad yJ_j+jw^2Q_q=y^4-jqzw^3.
+\]
+Thus $I(Y_{\red})=\bigcap_i (Q_{q_i},H_{u_i},K_{h_i},J_{j_i})$. This gives an expression for each mark separately. Common generators impose a stronger requirement.
+
+\sub{The quadrics give an incidence bound}
+On the quadric $V(Q_q)$ the curves with mark $q$ all have the same class $(1,3)$ up to swapping the rulings. Indeed their two ruling projections have degrees one and three. Neither generator can contain this quadric, since its mate would cut a divisor of class $(d,d)$ entirely made of these curves. Restriction of $F$ now gives
+\[
+ \#\{i:q_i=q\}\le\lfloor a/3\rfloor .
+\]
+A plane factor is impossible because all the allowed curves are nonplanar.
+\newpage
+\titleline{The two endpoint systems}
+The points $[0:1:0:0]$ and $[0:0:1:0]$ are outside $Y$. Therefore some generator contains a pure $x^d$ and some generator contains a pure $y^e$, possibly the same generator. Their respective weight-$d$ and weight-$3e$ parts, after scaling, are
+\[
+ x^d A(u,v),\qquad y^e B(u',v'),\qquad
+ A(0,0)=B(0,0)=1,\quad
+ A=\sum_{3i+4l\le d} a_{il}u^iv^l
+\]
+with the analogous bound $e$ for $B$. Here $u=z^2y/x^3$, $v=z^3w/x^4$ and the primed functions come from reversal. Thus the cubic pencils and quartic nets give two compulsory incidence conditions. When $d=4$ the net is $\langle x^4,z^2xy,z^3w\rangle$. In degree five the system has a fixed $x$ factor.
+
+\sub{A balanced auxiliary intersection}
+The two selected forms are coprime. Every factor of a weight vector is a weight vector, since a connected torus fixes each of its finitely many irreducible factors up to scalar. A common factor of degree $l>0$ would contain both $x^l$ and $y^l$, of distinct weights. In particular the torus intersection is finite on the quotient and contains every given point.
+
+Put $\lambda=1/q$ and $N=\deg B$ in ordinary total degree. Form the norm
+\[
+ R(\lambda)=\det\big(\text{multiplication by } A(u,\lambda u)
+ \text{ on } k[\lambda,u]/(u^N B(\lambda^2/u,\lambda^3/u))\big).
+\]
+The modulus is monic in $u$. Modulo $\lambda^2$ it becomes $u^N$, so $R\equiv1\pmod{\lambda^2}$. At $u=0$ the first polynomial is a unit. Over the local DVR at each root of $R$, the order of the determinant is the length of its cokernel. These lengths count precisely the torus intersection multiplicities $m_P$ at the indicated $\lambda$. Consequently
+\[
+ R(\lambda)=\prod_P(1-q_P\lambda)^{m_P},
+ \qquad \sum_P m_Pq_P=0,\qquad
+ \sum_P m_P\le \lfloor de/4\rfloor .
+\]
+The inequality follows by degree. Boundary curves can consume part of the degree.
+
+\sub{A constraint on the extreme weight parts}
+If the lowest weight parts of $F,G$ are coprime, rescaling by the torus and removing the powers of the parameter gives a flat CI at the limit. Indeed the two special equations form a regular sequence, so the parameter acts injectively on the total quotient. Each orbit curve is fixed by this action, so flat specialization preserves its multiplicity (Stacks, Tag 0H4J). Both equations in the limit have a single weight, hence they must themselves be the two forms above. Their torus multiplicities are now the actual ones, forcing $M_1=0$.
+
+If the lowest part of $F$ is irreducible, subtract a homogeneous multiple of $F$ from $G$ whenever that part divides the lowest part of $G$. Each step raises its lowest weight and terminates with coprime parts. Reversing weights gives the same argument at the top. \textbf{For $M_1\ne0$ both extreme parts of $F$ must therefore be reducible.} For $(4,5)$ the same holds unconditionally, since a single-weight quintic containing $x^5$ or $y^5$ has a forbidden plane factor.
+\newpage
+\titleline{Why a quartic forces two opposite marks}
+Let $a=4$, $r\ge2$, and suppose $M_1\ne0$ or $b=5$. The quadric bound makes the $q_i$ distinct. We know both extreme weight parts of $F$ are reducible. A plane of single weight is a coordinate plane, and an irreducible quadric of single weight meeting the torus is some $Q_q$. The only irreducible cubics of single weight meeting the torus are
+\[
+ H_u=z^2y-u x^3,\qquad K_h=zy^2-h x^2w,\qquad
+ J_j=y^3-jxw^2.
+\]
+Here $j=1/u'=uq^2$. This follows by listing the cubic monomials of equal weight, or by the comparisons on page 2.
+
+Each extreme part must vanish on all the curves. Consequently it is a coordinate times a \emph{common} cubic, or, only when $r=2$, a scalar times $D=Q_{q_1}Q_{q_2}$, where we use $Q_q$ also for its equation. There must be at least one common cubic, since otherwise $F$ is just $D$.
+
+\sub{Two common cubics give the conclusion}
+Two of $u,h,j$ can be constant across distinct marks only if they are $u$ and $j$, since $h/u=j/h=q$. This makes $q^2$ constant. There are precisely two points, with $u$ fixed and $v$ opposite. It remains to rule out a single common cubic.
+
+\sub{One common cubic would give a very specific quartic}
+The weights of the coordinate multiples and the product are
+\[
+\begin{array}{c|cccc}
+ &z&x&y&w\\ \hline
+ H_u&3&4&6&7\\
+ K_h&6&7&9&10\\
+ J_j&9&10&12&13
+\end{array}
+\qquad\qquad \wt D=8 .
+\]
+If only $H_u$ is common, all of $F$ lies between weights 3 and 8. At each indicated weight the space vanishing on the points is exactly the displayed multiple. Indeed weights $4,6,7$ have three monomials, and their values have rank at least two because the ratios include $q$. Weight 3 has two monomials, and weight 5 is a monomial times a quadric comparison with distinct $q$ values. Weight 8 consists of binary quadratics in $xy,zw$. The other two rows follow by the same count and reversal. Thus in each single-cubic case $r=2$ and
+\[
+ F=L T+c D,\qquad T\in\{H_u,K_h,J_j\},\quad L\ne0\text{ linear},\quad c\ne0.
+\]
+Indeed $F=LT$ or $F=cD$ would have a forbidden factor.
+
+\sub{The two outside cubics}
+Reverse coordinates to take $T=J_j$. Blow up $\ell=V(y,w)$, with exceptional divisor $E$. Then $F$ has order two along $\ell$, and $G|_\ell$ is a nonzero multiple of $x^b$, as its only allowed zero there is $p_0=[1:0:0:0]$. On the exceptional fiber over $p_0$ the strict transform of $F$ cuts the nonzero quadratic $c q_1q_2 w^2$ in the normal coordinates. So the strict transforms meet $E$ in length $2b$, with no exceptional curve. Yet each strict orbit curve meets $E$ in length three, since $(y,w)$ pulls back to $(t^3)$ there. This gives $2b=3\sum n_i=3b$, a contradiction.
+\newpage
+\titleline{The middle cubic and the common ideal}
+\sub{Excluding $F=LK_h+cD$}
+Write $L=l_z z+l_x x+l_y y+l_w w$. Reversing the coordinates if necessary, we can assume $l_z\ne0$ or $l_x\ne0$, since reversal preserves the middle family up to scaling. Again $G|_\ell$ is a nonzero multiple of $x^b$. Work on $z=1$ and substitute
+\[
+ x=s^p,\quad y=s^d U,\quad w=s^e V,\qquad
+ (p,d,e)=
+ \begin{cases}(1,2,2)&l_z\ne0,\\(2,5,6)&l_z=0,\ l_x\ne0.\end{cases}
+\]
+The first nonzero coefficient of $F$ in $s$ is
+\[
+ f(U,V)=l(U^2-hV)+c q_1q_2 V^2
+\]
+with $l=l_z$ or $l_x$, respectively. This is a smooth irreducible projective conic after homogenization. Both marked branches approach its origin, with
+$U=u_i s$, $V=v_i s^2$. Their $u_i$ are distinct because $h$ is fixed.
+
+Let $g(U,V)$ be the first nonzero coefficient of $G$, at order $k\le pb$. We may arrange $f\nmid g$. Indeed, when $g=f r$, the maximum $(d,e)$-weight of $r$ is at most $k-2e$, since that of $f$ is $2e$. Every monomial of $r$ has weight congruent to $k-2e$ modulo $p$ (use the grading modulo $p$). Supply powers of $x$ to reach weight $k-2e$, then subtract this multiple of $F$ from $G$ on the affine chart. This raises $k$ and preserves $G|_\ell$. The process stops no later than $k=pb$, since at that order $g(0,0)\ne0$.
+
+After removing the initial powers of $s$, solve the first equation formally for $V$ near zero since $f_V(0,0)\ne0$. On this graph the second equation is divisible by $\prod_i(U-u_i s)^{n_i}$. To see this, work first over $k((s))$ at each branch. The base change $x=s^p$ and coordinate scaling preserve its transverse length $n_i$, and the graph is smooth there. The factors are distinct primes in $k[[s,U]]$ and none divides $s$, so divisibility descends before setting $s=0$.
+
+Thus $I_0(f,g)\ge b$. But $\deg g\le k/d$ and B\'ezout bounds this intersection by $2k/d$. The bound is strictly below $b$ in the second case and in the first case for $k<b$. In the only remaining case $k=b$, $g(0,0)\ne0$. This proves the point assertion.\doneproof
+
+\sub{Recovering the generators}
+Normalize to $C_+,C_-$ with $u=1$, $v=\pm1$. The signed maximal minors of
+\[
+ \begin{pmatrix}y^2&-z^2&x\\ w^2&-x^2&y\end{pmatrix}
+\]
+give $H,J,D$ up to signs. The ideal has height two. Indeed $H=J=0$ consists of the two curves and the line $x=y=0$, and $D$ removes that line away from its endpoints. Hilbert--Burch makes the ideal unmixed. It is generically reduced on both curves by the independence of $dH,dJ$ on their open orbits. This proves the asserted ideal formula.
+\newpage
+\titleline{Why four plus one is impossible}
+It remains to check the weights when $(a,b)=(4,5)$. Suppose after relabeling that $[Y]=4[C_+]+[C_-]$. By the common ideal formula, write
+\[
+ F=AH+BJ+cD,\qquad G=PH+RJ+LD,
+\]
+where $A,B,L$ are linear, $P,R$ quadratic and $c$ scalar. Subscripts on these letters will denote coefficients of the indicated monomials.
+
+\sub{Two determinants}
+The syzygies $xD=z^2J-y^2H$ and $yD=x^2J-w^2H$ give the quartics
+\begin{align*}
+ T_x&=x(AR-BP)-c(y^2R+z^2P)+L(Az^2+By^2),\\
+ T_y&=y(AR-BP)-c(w^2R+x^2P)+L(Ax^2+Bw^2).
+\end{align*}
+Indeed the determinants expressing $(xF,xG)$ and $(yF,yG)$ in $(H,J)$ are $xT_x,yT_y$. On the torus, both $T$'s annihilate $(H,J)$ modulo $(F,G)$, and
+\[
+ xT_y-yT_x=cG-LF .
+\]
+Along $C_+$ their images annihilate the maximal ideal of the transverse length-four algebra, so they vanish on $C_+$. On every smooth carrier among $F,G$ along this branch, they vanish to order at least three in the branch divisor. This follows in the transverse DVR by reducing modulo the fourth power of its parameter.
+
+On the open $C_-$ the complete intersection is reduced everywhere by unmixedness and generic length one. Both pairs of normals are bases there, so the determinants have no zeros. Units on $\GG_m$ are monomials. Therefore at $[1:t:t^3:-t^4]$
+\[
+ T_x=\rho t^k,\qquad T_y=\rho t^{k+2},\quad \rho\ne0.
+\]
+The curves meet in length four at each endpoint, by comparing $w=\pm x^4$ on $z=1$ and reversing. Since the pulled-back quartics have degree 16, we obtain $4\le k\le10$. In particular $\ord_0 T_x|_{C_-}$ and $\ord_\infty T_y|_{C_-}$ are each at most ten. If either generator were smooth at either endpoint, the order-three vanishing there on $C_+$ would give order at least $3\cdot4=12$ on $C_-$. Thus
+\[
+ A_z=B_w=P_{z^2}=R_{w^2}=0 .
+\]
+
+\sub{Case $c\ne0$}
+Scale $F$ to $c=1$ and remove $LD$ from $G$ by subtracting $LF$. If $A_x\ne0$, the tangent cone of $F$ at $p_0$ is the nonsingular projective conic $A_xxy+A_y y^2+A_w wy-w^2=0$. Blowing up resolves this node with exceptional conic $E$ of self-intersection $-2$. The pullback divisor of $G$ is locally $4C_+'+C_-'+\nu E$. Each smooth branch meets $E$ once, so intersecting with $E$ gives $0=5-2\nu$, impossible.
+
+Hence $A_x=0$. On $C_+$ the identity $T_x=0$ gives $(tB+1)P=(tA-t^6)R$. Since $A|_{C_+}$ has order at least three, $P|_{C_+}$ has order at least four at zero. Thus $P_{x^2}=0$. Both forms vanish at $[0:1:0:0]$, a contradiction.
+\newpage
+\titleline{The remaining quintic case}
+\sub{Case $c=0$}
+Here $F=AH+BJ$. On the line $x=y=0$ the first form vanishes and the second restricts to $-Lz^2w^2$. Hence exactly one of $L_z,L_w$ is nonzero. Reverse coordinates if needed to arrange $L_z\ne0$, $L_w=0$. This reversal preserves the two labeled curves. The coefficient of $t$ in $T_x|_{C_+}=0$ gives $A_x=0$, using the four vanishings on page 6.
+
+\sub{Resolving the other endpoint}
+Suppose $B_y\ne0$. At $p_\infty$ set $w=1$ and blow up via $x=yX$, $z=yZ$. The strict surface has equation
+\[
+ yA(Z^2-X^3)+(B_zZ+B_xX+B_y)(y^2-X)=0,
+\]
+where $A$ here is pulled back. It is smooth at the origin with coordinates $(y,Z)$. The strict branches are $X=y^2$, $Z=\pm y^3$, of contact three. The polynomial $T_y$ has order at least two at $p_\infty$, by $B_w=R_{w^2}=L_w=0$ and $c=0$. Thus after pulling back and dividing by $y^2$ its restriction to the surface is regular and still vanishes along the strict $C_+$ to order at least three. This forces
+\[
+ \ord_\infty T_y|_{C_-}\ge2+3\cdot3=11 ,
+\]
+contradicting the bound ten. We have proved $B_y=0$.
+
+\sub{One extra line gives too many zeros}
+Now $A=\beta y+\alpha w$ and $B=\delta z+\epsilon x$. The lines $y=w=0$ and $x=z=0$ lie on $F$. Their only possible intersections with $G$ are the corresponding endpoints. Restricting $G$ to these lines gives
+\[
+ P(z,x,0,0)=p x^2,\qquad R(0,0,y,w)=r_0 y^2,\qquad pr_0\ne0.
+\]
+Use $[\tau^4:\tau^3:\tau:1]$ on $C_+$. The $\tau^3$ coefficient of $T_y$ gives $\alpha r_0=0$, so $\alpha=0$ and $\beta\ne0$ since $F$ has no plane factor. The $t^3$ coefficient of $T_x$ at zero and the $\tau^4$ coefficient of $T_y$ at infinity now give
+\[
+ \beta L_z=\delta p,\qquad \beta r_0+\epsilon(L_y-P_{w^2})=0.
+\]
+In particular $\delta\epsilon\ne0$. With $t_0=-\delta/\epsilon$, the line
+\[
+ [z:t_0 z:t_0^3 z:w]
+\]
+lies on $F$, since $H=B=0$ there. At its two orbit points the surface is smooth because $dF=\beta y\,dH$ there. The restriction of $G$ to that line therefore has orders at least four and one at the respective points. It also vanishes at $p_\infty$. Six zeros counted with multiplicity are impossible on a line for a quintic unless the whole line lies in $Y$. This rules out the last case.\doneproof
+\newpage
+\titleline{The example and the limits of the result}
+\sub{Realization in bidegree $(4,5)$}
+Take the two normalized curves. The pair
+\[
+ F=zH-wJ+D,\qquad G=(x^2+yw)H+(y^2+zx)J
+\]
+realizes $3[C_+]+2[C_-]$. For a short verification, set $z=1$ and eliminate in the two directions. Direct Sylvester determinants give
+\[
+ \Res_y(F,G)=(w-x^4)^3(w+x^4)^2,\qquad
+ \Res_w(F,G)=x^2(y-x^3)^5 .
+\]
+Over $k(x)$ the second equation $G$ is monic of degree five in $y$. The first resultant therefore counts the fiber lengths in $w$ by the determinant of multiplication, and the other resultant forces $y=x^3$. There is no surface component dominating the $x$-line. No plane $x=\text{constant}$ divides $G$, nor is $z$ a common factor. The two curves already account for all $20$ degrees, so this is the full cycle. Thus $M_1=3-2=1$.
+
+The pure powers in $G$ yield $H,J$ after removing the fixed monomial factors. Their intersection consists of $C_+,C_-$ and the residual line $x=y=0$. The auxiliary norm is $1-\lambda^2$. Its two marks have multiplicities $1,1$, whereas $F,G$ have multiplicities $3,2$.
+
+\sub{What changes above degree four?}
+For $M_1\ne0$, both extreme parts of the smaller equation must factor. The factors of either part cover the points by surfaces of single weight of degrees below $a$, with total degree at most $a$ after discarding coordinate factors. For $a=5$, either one such surface of degree at most four contains the whole support, or a quadric and a cubic suffice, or at most two points occur. This follows by partitioning five and using the one-point bound on each quadric. The low-degree equations need not generate the common ideal in arbitrary degrees.
+
+For instance $x^8-z^6w^2$ and $y^8-z^2w^6$ cut out a reduced arrangement of sixteen translates. On $z=x=1$ the conditions are $v^2=1$ and $u^8=v^6$, with all roots simple. Degree and unmixedness give the claim. Its homogeneous ideal starts in degree eight. This example has $M_1=0$.
+
+The argument does not classify higher-degree weighted configurations or the admissible multiplicities for every $(4,b)$. It also makes no claim about a single supported curve.
+
+\sub{References for the general tools}
+{\small
+B. Sturmfels, \href{https://math.berkeley.edu/~bernd/GBCP.pdf}{\emph{Gr\"obner Bases and Convex Polytopes}}, AMS, 1996, Theorem 6.4 (homogeneous primitive partition identities).
+
+The Stacks Project, \href{https://stacks.math.columbia.edu/tag/0H4J}{Lemma 62.4.2, Tag 0H4J} (flat specialization of cycles over a DVR).
+
+W. Bruns and J. Herzog, \emph{Cohen--Macaulay Rings}, Theorem 1.4.17 (Hilbert--Burch).
+
+M. Reid, \href{https://mreid.warwick.ac.uk/surf/Reid_Park_City_chapters.pdf}{\emph{Chapters on Algebraic Surfaces}} (resolution of an ordinary double point).
+}
+\end{document}

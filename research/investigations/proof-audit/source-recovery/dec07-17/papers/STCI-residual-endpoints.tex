@@ -1,0 +1,516 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,top=.92in,bottom=.88in,left=.93in,right=.93in,headheight=21pt,headsep=12pt,footskip=28pt]{geometry}
+\usepackage{xcolor,graphicx,tikz,booktabs,array,microtype,fancyhdr}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{172C3B}
+\definecolor{sea}{HTML}{006B68}
+\definecolor{clay}{HTML}{A44224}
+\definecolor{muted}{HTML}{4A6170}
+\definecolor{paper}{HTML}{EAF4F2}
+\definecolor{rulecol}{HTML}{BCD2D2}
+\usepackage[pdfencoding=auto,colorlinks=true,urlcolor=sea,linkcolor=sea,
+pdftitle={Where the residual meets the endpoints},
+pdfauthor={STCI research note}]{hyperref}
+\input{glyphtounicode}\pdfgentounicode=1
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\fontsize{8.6}{10}\selectfont\color{sea}STCI\quad\textcolor{rulecol}{/}\quad RESIDUALS AT THE ENDPOINTS}
+\fancyhead[R]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}RATIONAL QUARTIC\qquad 12 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}Vertical curves and residual containment}
+\fancyfoot[R]{\sffamily\bfseries\small\color{sea}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .6pt\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.9pt plus .4pt minus .6pt}
+\linespread{1.058}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\GG}{\mathbf G}
+\newcommand{\CC}{\mathbf C}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\Pc}{\mathcal P}
+\newcommand{\calI}{\mathcal I}
+\newcommand{\rr}{\mathrm{red}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Proj}{\operatorname{Proj}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\len}{\operatorname{length}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\kk}{\Bbbk}
+\newcommand{\full}{\widehat X}
+\newcommand{\head}[2]{
+\pdfbookmark[1]{#2}{p\thepage}{\sffamily\bfseries\fontsize{9.5}{11}\selectfont\color{clay}#1\par}\vspace{1pt}
+{\sffamily\bfseries\fontsize{21}{24.8}\selectfont\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\sffamily\bfseries\large\color{sea}#1\par}\vspace{-2pt}}
+\newcommand{\key}[1]{\textbf{\color{ink}#1}}
+\newcommand{\claim}[1]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{paper}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\sources}[1]{\par\vfill\noindent{\color{rulecol}\rule{\linewidth}{.55pt}}\par\vspace{-2.5pt}
+{\sffamily\color{muted}\fontsize{9}{11.65}\selectfont\raggedright #1\par}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1.md}{#2}}
+\newcommand{\tor}[2]{\repo{arguments/torus/#1}{#2}}
+\newcommand{\res}[2]{\repo{results/#1}{#2}}
+\newcommand{\st}[1]{\href{https://stacks.math.columbia.edu/tag/#1}{#1}}
+\newcommand{\dotsep}{\enspace\textcolor{clay}{$\cdot$}\enspace}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{6.8pt}
+\setlength{\belowdisplayskip}{6.8pt}
+\setlength{\abovedisplayshortskip}{3.4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+
+\newcommand{\NN}{\mathcal N}
+\newcommand{\Ann}{\operatorname{Ann}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\cH}{\mathcal H\!om}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\linkref}{\href{https://arxiv.org/pdf/math/0003075}{Franco--Kleiman--Lascu, \emph{Gherardelli linkage and complete intersections}}}
+
+\newcommand{\casnati}{\href{https://arxiv.org/pdf/math/0106104}{Casnati--Catanese, \emph{Quadratic sheaves and self-linkage}}}
+
+\newcommand{\ra}{\longrightarrow}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\cdeg}{\operatorname{cdeg}}
+\newcommand{\fC}{\mathfrak c}
+\newcommand{\fJ}{\mathfrak j}
+\newcommand{\ext}{\operatorname{Ext}}
+\newcommand{\cM}{\mathcal M}
+\newcommand{\fA}{\mathfrak a}
+\newcommand{\fI}{\mathfrak i}
+\newcommand{\KMT}{\href{https://arxiv.org/abs/2111.06848}{Kuhn--Mallory--Thatte--Wickelgren, \emph{An explicit self-duality}}}
+\newcommand{\GGHV}{\href{https://arxiv.org/abs/1701.05592}{Ghezzi--Goto--Hong--Vasconcelos, \emph{Invariants of Cohen--Macaulay rings associated to their canonical ideals}}}
+\newcommand{\BF}{\href{https://www.math.lmu.de/~forster/eprints/multip_struct.pdf}{B\u{a}nic\u{a}--Forster, \emph{Multiplicity Structures on Space Curves}}}
+
+\pdfbookmark[1]{Where the residual meets the endpoints}{intro}
+{\sffamily\bfseries\fontsize{24}{28}\selectfont Where the residual meets the endpoints\par}
+\vspace{6pt}
+{\large There are two ways to lift a complete intersection to the separated model. One can lift the entire thickened curve, or lift the two surfaces and intersect them there. When the quartic is the entire support, the second operation must leave an extra curve over at least one endpoint.\par}
+
+\sub{The geometric conclusion}
+Assume a complete intersection $Z$ supported on the fixed quartic. Let $Y$ and $Y^*$ be any two residual partners in $Z$. At either end let $V$ be the vertical part left by the transformed equations. Write $W_Y$ for the separated curve belonging to $Y$. Then
+\[
+ \boxed{\len(V\cap W_Y)+\len(V\cap W_{Y^*})=\len(V\cap W_Z).}
+\]
+This even holds when the partners share their entire reduced support. All intersections in the box are taken locally at the lifted endpoint. There is a separate identity at the other end.
+
+\claim{At least one vertical component meeting the separated quartic is generically nonreduced. The two transformed surfaces fail to meet transversely along a curve contracted to a point of $\PP^3$. The proof on pp.~5 and 8 uses the whole thickening, even though the contact with the reduced quartic detects the conclusion.}
+
+\sub{What it says about the first failure of residual containment}
+Compare the transverse schemes at $r$ and $-r$. Suppose they are generically curvilinear of length $m$, and their overlap has length $c$. Our previous sign argument gives $2c<m$. The common truncation and its residual have lengths $c$ and $m-c$.
+
+Each of the additional $m-2c$ layers in the residual must contribute strictly positive contact with the vertical curves, summed over the two ends. Positivity for the surviving part of the product also holds without curvilinearity if the separated curve is Gorenstein at both ends.
+
+For arbitrary transverse algebras the surviving product has two descriptions, one from the common part and one from its residual. The corresponding modules of contact at each endpoint are dual. This controls which products of the two opposite equations can survive if all that contact disappears (pp.~7 and 13--14).
+
+\sub{Why the qualification matters}
+The ordinary product of the opposite pencil equations can vanish to high order where the pairing supplied by linkage is perfect. The distinction becomes visible on passing between the two models. Pages 10--12 locate the difference and exhibit it in a smooth local chart.
+
+\sources{Research note \dotsep Characteristic zero \dotsep Companion to \emph{Why an invariant half cannot occur}. The sign obstruction from that note is recalled on p.~6. The main comparison on pp.~2--5 does not require sign symmetry.}
+\newpage
+
+
+\head{01\quad THE TWO OPERATIONS}{The curves lying over an endpoint}
+Work over an algebraically closed field of characteristic zero. Assume that the proper intersection $Z=V(F_a,G_b)$ in $\PP^3_{[z:x:y:w]}$ has sole support
+\[
+        C=[s^4:s^3t:st^3:t^4],\qquad m=ab/4.
+\]
+This is a conditional study of an actual intersection. On the open torus write the point as $[1:r:ur^3:vr^4]$. For a pure subcurve $Y\subseteq Z$, let $W_Y$ be the full closure of its torus restriction in $\PP^1_r\times\GG_m^2$. Write $W=W_Z$. This separation retains the nilpotents and is finite over the original curve.
+
+\sub{The two endpoint charts}
+At zero take $t=x/z$, $X=y/z-t^3$, $Y'=w/z-t^4$, $U=u-1$, $V'=v-1$. At infinity use
+\[
+ t=y/w=(u/v)r^{-1},\quad X=x/w-t^3,\quad Y'=z/w-t^4,\qquad
+ U=v^2/u^3-1,\quad V'=v^3/u^4-1 .
+\]
+Both charts have $X=t^3U,\ Y'=t^4V'$. The second change of labels is unimodular. The parameter at infinity differs from $1/r$ by a unit on the thickening.
+
+Write $D=k[[t]]$. The completed endpoint algebras $A=\OO_Z^\wedge\subset B=\OO_W^\wedge$ are free of rank $m$ over $D$, with $B=A[X/t^3,Y'/t^4]$ inside $A[1/t]$. Write $A_Y,B_Y$ for the corresponding image algebras on $Y$. Set
+\[
+      n_Y=\rk_D A_Y,\qquad \delta_p(Y)=\len_D(B_Y/A_Y).
+\]
+
+\sub{Transform the equations separately}
+Dehomogenize in the indicated chart. Remove exactly the ambient powers of $t$ from the pullbacks of $F,G$, writing them as $t^\alpha f,t^\beta g$. Set $s_p=\alpha+\beta-7$. Neither $f$ nor $g$ is divisible by $t$. A common divisor would survive after inverting $t$, contradicting properness. Hence the transformed intersection is locally a pure complete intersection.
+
+Off $t=0$ it equals $W$. Its residual $V_p$ to $W$ is vertical, possibly empty locally. The intersection is the scheme union $W\cup V_p$, by purity and the disjoint sets of generic points. Define $v_p(Y)=\len(V_p\cap W_Y)$ here.
+
+\sources{\tor{tropical_thickenings_and_endpoint_duality}{Entire finite modification and endpoint lattices}\dotsep \res{intrinsic_limits_endpoint_fibers}{R-0070}\dotsep \tor{spectral_subcycle_linkage}{Strict graphs and conductor, (SL0)}. A vertical curve in the separated ambient space contracts to a point of $\PP^3$.}
+\newpage
+
+
+\head{02\quad ADJUNCTION}{The vertical intersection is a conductor ideal}
+At a fixed end suppress $p$. The conductor $\fC=A:B$ consists of the separated functions whose multiples by all separated functions still descend. Let $\fJ\subset B$ be the ideal cut on $W$ by $V_p$. Inside the common generic algebra,
+\[
+                       \boxed{\fJ=t^{-s_p}\fC.}                         \tag{1}
+\]
+The number $7$ in $s_p$ is the order of the change of normal volume, $3+4$. Adjunction uses this change once, and the two equation factors with the opposite sign.
+
+\sub{Why the two ideals represent the same dualizing module}
+Finite duality gives $\omega_B=\Hom_A(B,A)\omega_A=\fC\omega_A$, using a local generator of $\omega_A$. In the transformed intersection, linkage realizes $\omega_B$ as the ideal of the residual times the adjunction generator of that intersection. Restriction of this ideal to $B$ is injective because a section vanishing on both pieces vanishes on their union. These two descriptions have to be compared in the same generic frame.
+
+\sub{A direct check of the frame, including nilpotents}
+Put $P=D[U,V']$, $L=P/(f,g)$ and use $D$-duals denoted by $\vee$. One may work over the polynomial ring and complete at the point in question. Consider
+\[
+ B^\vee \simeq \ext^2_P(B,P)\longrightarrow
+ \ext^2_P(L,P)\simeq L\longrightarrow B .
+\]
+The middle arrow comes from $L\to B$. Change of rings identifies it with evaluation at $1$ on $\Hom_L(B,L)$, so its image in $B$ is $\fJ$. The first isomorphism follows by resolving $B$ on $P\otimes_D B$ by the two differences between the variables and their actions on $B$. These are monic successive relations and this Koszul resolution is free over $P$.
+
+Use the same construction downstairs with $A$, $X,Y'$ and $F,G$. It gives an isomorphism $\Phi_A:A^\vee\to A$. After inverting $t$, the two resolutions by differences compare in top degree by $t^7$. The equation resolutions compare by $t^{\alpha+\beta}$. Dualizing gives $t^{\alpha+\beta}\Phi_B=t^7\Phi_A$ on the common generic dual. Finally $\Phi_A(B^\vee)=\fC$ by finite duality. This proves (1) without a flatness assumption on $L$.
+
+\sources{\linkref, \S2\dotsep Stacks \st{0A70}, \st{0DWM}\dotsep \KMT, \S3. The finite flat self-duality applies directly to $A$. The comparison uses the two different Koszul resolutions upstairs.}
+\newpage
+
+\head{03\quad COMPLEMENTARY SUBCURVES}{Each end sees both partners}
+For a pure $Y\subseteq Z$, let $Y^*$ have ideal $\calI_Z:\calI_Y$. In the Gorenstein curve $Z$ the two partners are mutual residuals. We allow the empty curve. At either end,
+\[
+ \boxed{v_p(Y)=\delta_p(Y)+\delta_p(Z)-\delta_p(Y^*)-n_Ys_p.}          \tag{2}
+\]
+Thus the vertical contact of one partner can be read from the two ordinary attachments. Adding (2) for both partners gives
+\[
+       v_p(Y)+v_p(Y^*)=2\delta_p(Z)-ms_p=v_p(Z).
+\]
+
+\sub{How the partner enters}
+In $A$ let $I$ cut out $Y$ and $J=\Ann_A I$ cut out $Y^*$. The ideals are saturated over the parameter DVR. Choose a Frobenius functional $\lambda:A\to D$ so that the multiplication pairing identifies $A$ with $A^\vee$. The dual lattice of $B$ for this pairing is $\fC$. The orthogonal complement of $I$ in the generic algebra $Q=A[1/t]$ is $J[1/t]$, since $I$ is an ideal.
+
+The dual of $I+\fC$ inside $Q$ is therefore
+\[
+           (A+J[1/t])\cap B=A+(B\cap J[1/t]).
+\]
+Indeed a $D$-valued functional on $I$ extends to $A$ since $A/I$ is free. Subtract the element of $A$ representing this extension. The remainder is orthogonal to $I$. Dualizing the index now gives
+\[
+ \len A/(I+\fC)=\len (B\cap J[1/t])/J
+                 =\delta_p(Z)-\delta_p(Y^*).
+\]
+The last equality uses the quotient maps to the two orders of $Y^*$. Thus the image of $\fC$ has the indicated colength in $A_Y$. Passing from $A_Y$ to $B_Y$ adds $\delta_p(Y)$, and the rescaling in (1) subtracts $n_Ys_p$. This is (2).
+
+\claim{Changing the equations while keeping $Z$ can change $V_p$. Its ideal on $W$ changes only by the power of $t$ in (1). In particular $v_p(Y)-n_Yv_p(C)$ is independent of the chosen pair.}
+
+\sources{\tor{spectral_subcycle_linkage}{Existing strict subcurve duality, (SL0)}\dotsep \tor{tropical_thickenings_and_endpoint_duality}{The full conductor, (8)--(9)}. The functional is a generator of the dualizing module. The ordinary trace of multiplication would lose the nilpotents.}
+\newpage
+
+
+\head{04\quad THE GLOBAL COMPARISON}{The two ends measure longitudinal variation}
+Evaluate $F$ along the orbit $[1:r:ur^3:vr^4]$, with $u,v$ still variables. Write $w_F$ for the difference between the largest and smallest exponents of $r$ that occur. Define $w_G$ similarly and set $w=w_F+w_G$. Here and below $w$ in a degree formula denotes this sum. A choice of an auxiliary member of either pencil plays no role.
+
+Let $\pi$ be projection of the separated family to $\PP^1_r$. Write
+\[
+        E_Y=\pi_*\OO_{W_Y},\qquad e_Y=\deg E_Y,\qquad
+        v(Y)=v_0(Y)+v_\infty(Y).
+\]
+These bundles are quotients of a fixed transverse algebra tensored with $\OO_{\PP^1}$. Generic nilpotence extends by purity, and the labels generate the image algebra. In particular $e_Y\ge0$. It is the Pl\"ucker degree of the map classifying the embedded transverse quotient.
+
+\claim{For every pure subcurve, the two-end sum is
+\[
+                v(Y)=n_Y w+e_Y+e_Z-e_{Y^*}.                            \tag{3}
+\]
+In particular $v(Z)=m w+2e_Z$.}
+
+\sub{Proof}
+The orders removed from $F$ at the two ends add to $4a-w_F$, and similarly for $G$. Indeed the order at infinity reverses the exponents. Its adapted parameter differs from the inverse longitudinal coordinate by a transverse unit. Thus
+\[
+     s_0+s_\infty=4\ell+2-w,\quad \ell=a+b-4.
+\]
+The modification sequence gives $\sum_p\delta_p(Y)=n_Y+e_Y-\chi(\OO_Y)$. Linkage identifies $\calI_{Y/Z}$ with $\omega_{Y^*}(-\ell)$, giving
+$\chi(\OO_Z)=\chi(\OO_Y)-\chi(\OO_{Y^*})-4\ell n_{Y^*}$.
+Substitute in (2), using $\chi(\OO_Z)=-2m\ell$, to get (3).
+
+\sub{What this adds to the separation}
+A constant embedded family has degree zero. Strict movement gives $e_Z>0$ here. In fact $w_F,w_G\ge1$. A width-zero equation would be a torus eigenform. The repository's first-moment theorem for a pair with one such generator would force the sole mark's moment $m$ to vanish in characteristic zero. Thus the transformed surfaces necessarily leave vertical contact. These extra curves contract to points, so they use none of the projective degree $ab$.
+
+\sources{\tor{tropical_thickenings_and_endpoint_duality}{Finite modification, strict movement and the global presentation barrier}\dotsep \res{torus_quotient_movement_bounds}{R-0072}\dotsep \tor{chow_arrangement_moments}{First-moment theorem, one eigenform}\dotsep \linkref, (2.3.2).}
+\newpage
+
+\head{05\quad THE SIGN COMPARISON}{Which part carries the nonzero product?}
+Let $\sigma[z:x:y:w]=[z:-x:-y:w]$. Its action on the separated space is $r\mapsto-r$ with labels fixed. In the preceding note we proved that no two individually sign-invariant subcurves can be residual partners in a CI supported only on $C$ in characteristic zero. The input was the rank of the pencil of the two residue pairings, together with R-0084.
+
+\sub{Locating the first failure}
+Start with the pure part of $Z\cap\sigma Z$. For a common invariant part $H$, take its residual $R$ in $Z$ and the conjugate residual in $\sigma Z$. If both fit in $H$, form their union and intersect the two residuals to that union. Take the pure part again. This decreases length unless the partners are already invariant, by the order-reversing involution of linkage.
+
+Thus eventually $R$ does not fit in $H$. This is exactly when $K=\calI_{H/Z}$ has $K^2\ne0$, since $R$ is cut by $\Ann K$. On the first step the opposite pencil coordinates generate the ideal at the generic point. On later steps the ideal comes from the residual procedure.
+
+\sub{The two ways of seeing what survives}
+At this step put $T=(R\cap H)_{\rm pure}$ and $U=R\cup H$. Generically the two ideals $K$ and $\Ann K$ have intersection cutting out $U$ and sum cutting out $T$. Double annihilation shows $U^*=T$. In particular
+\[
+ d=n_R-n_T=n_U-n_H>0,\qquad
+ \calI_{H/U}\lhook\joinrel\longrightarrow\calI_{T/R}.
+\]
+The indicated restriction is generically an isomorphism. Its cokernel is exactly the finite part removed from $\OO_{H\cap R}$. The source is $K/(K\cap\Ann K)$, the part on which multiplication of two elements of $K$ has zero radical.
+
+\claim{The vertical contact carried by this part has two equal descriptions at \emph{each} end,
+\[
+ b_p=v_p(U)-v_p(H)=v_p(R)-v_p(T)\ \ge 0 .
+\]
+Globally $b_0+b_\infty=dw+e_U-e_H+e_R-e_T$.}
+
+These follow from (2) and (3). The first difference counts the kernel on restricting functions from $V_p\cap W_U$ to $V_p\cap W_H$. The second counts the analogous kernel for $T\subset R$. The next page compares the kernels themselves.
+
+\sources{\emph{Why an invariant half cannot occur}, pp.~3--4 and 9--11\dotsep \res{chow_acm_parity_vanishing}{R-0084}. Here $d$ measures the rank of the nondegenerate quotient of the product pairing. It need not equal the length of the product ideal $K^2$.}
+\newpage
+
+
+\head{06\quad WHAT THE PAIRING REMEMBERS}{The endpoint modules are dual}
+On the longitudinal line put $E=E_Z$, $P_Y=\ker(E\to E_Y)$ and
+\[
+ \mathcal G=\ker(E_U\to E_H),\qquad
+ \mathcal F=\ker(E_R\to E_T).
+\]
+Restriction gives $\mathcal G\hookrightarrow\mathcal F$ of equal rank $d$ since $W_U=W_H\cup W_R$ by purity. It can have a finite cokernel where the actual intersection of the two separated pieces has an embedded part.
+
+\sub{Duality on the separated curve}
+Write each orbit restriction homogeneously and divide by the largest common powers of the two longitudinal coordinates. This leaves degrees $w_F,w_G$ on $\PP^1\times\GG_m^2$. Let $\mathcal J\subset E$ be the ideal on $W$ cut by the vertical residual, pushed to the line. It has stalks as in (1). Linkage in the transformed intersection and finite duality give
+\[
+           \mathcal J \simeq E^\vee(-w).
+\]
+Indeed the difference resolution on p.~3 uses global transverse coordinates $u,v$ and gives the dual $E^\vee$. The equation resolution of the transformed intersection $L$ gives $\OO_L(w)$ in the same Ext degree. Change of rings therefore identifies $E^\vee$ with the pushforward of $\cH_L(\OO_W,\OO_L)(w)$, namely $\mathcal J(w)$.
+
+Under this identification $\mathcal J\cap P_Y=E_{Y^*}^\vee(-w)$. Generically these are the same by the annihilator pairing, and both are saturated in $\mathcal J$. Apply this to $H\subset U$ and use $H^*=R$, $U^*=T$. It gives
+\[
+ \ker(\mathcal J E_U\to\mathcal J E_H)
+ =\frac{\mathcal J\cap P_H}{\mathcal J\cap P_U}
+ \simeq \mathcal F^\vee(-w).
+\]
+
+\claim{Consequently the two contact kernels on p.~6 fit into exact sequences
+\[
+ \begin{aligned}
+ 0&\to\mathcal F^\vee(-w)\to\mathcal G\to D_{U,H}\to0,\\
+ 0&\to\mathcal G^\vee(-w)\to\mathcal F\to D_{R,T}\to0 .
+ \end{aligned}
+\]
+The two bundle maps are transposes. Hence $D_{R,T}\simeq
+\mathcal{E}\!xt^1(D_{U,H},\OO(-w))$. In particular they have the same elementary divisors at each end.}
+
+The cokernels follow by reducing modulo $\mathcal J$. Transposition holds generically by commutativity of the residue pairing, hence everywhere. Thus $b_p$ measures exactly the failure of the generic perfect pairing to identify the two integral dual lattices.
+
+\sources{Compare \linkref, \S2\dotsep Stacks \st{0DWM}. The Koszul argument works on this open ambient space. Only $W$ and its pure subcurves are used as finite flat covers.}
+\newpage
+
+\head{07\quad THE GENERAL CASE}{How non-Gorenstein ends affect the answer}
+Fix $p$ and choose $h\in\fJ$ of minimal order $v_p(C)$ on the reduced branch. It is a nonzerodivisor on every nonempty $B_Y$. Multiplication by $h$ has determinant of order $n_Yv_p(C)$, since on the generic algebra all eigenvalues are its value on the reduced point. Hence
+\[
+   \epsilon_p(Y):=n_Yv_p(C)-v_p(Y)
+            =\len\big(\fJ B_Y/hB_Y\big)\ge0 .
+\]
+For nested subcurves the module for the larger one surjects onto that for the smaller one. Thus $\epsilon_p$ is increasing under inclusion. Its maximum has a classical name.
+
+\sub{The canonical degree}
+The ideal $\fJ$ represents the canonical module of $B$ by (1). The element $h$ generates a reduction of $\fJ$. Indeed every $g/h$ with $g\in\fJ$ differs from a scalar in $D$ by a nilpotent in the generic algebra, and hence is integral over $B$. The one-dimensional canonical degree formula gives
+\[
+       \epsilon_p(Z)=\len(\fJ/hB)=\cdeg B .
+\]
+For the unit ideal one can use $t\fJ,th$. In particular the difference vanishes exactly when $B$ is Gorenstein. This also follows here from principality of the canonical ideal.
+
+\sub{Consequences for the first failure}
+Let $e_{\rm soc}=e_Z-e_{C^*}$. It is the degree of the line $\ker(E_Z\to E_{C^*})$ of saturated generic socle elements. Equation (3) gives
+\[
+       v(C)=w+e_{\rm soc},\qquad
+       \sum_p\cdeg B_p=m e_{\rm soc}-2e_Z .
+\]
+Thus $e_{\rm soc}\ge1$ by strict movement. The contact on p.~6 is exactly
+\[
+  b_0+b_\infty=d(w+e_{\rm soc})-
+                 \sum_p\big(\epsilon_p(U)-\epsilon_p(H)\big).
+\]
+\claim{When both separated ends are Gorenstein, $b_0+b_\infty\ge d(w+1)$. In general the amount subtracted is bounded by the sum of the two canonical degrees.}
+
+\sub{A multiple vertical component is unavoidable}
+Independently of sign, $v(C)=w+e_{\rm soc}\ge3$. At some end $n=v_p(C)\ge2$. The vertical curve there contains the length-$n$ subscheme of the smooth separated section, so $t^{n-1}\ne0$ on it although $t$ vanishes on its support. This persists at a generic point because $V_p$ has no embedded points. Indeed its ring embeds by multiplication into a sum of copies of the transformed CI ring. Thus some component through the lift has multiplicity at least $n$.
+
+\sources{\GGHV, Prop.~2.1, Def.~2.3 and Cor.~2.4. The endpoint rings are one-dimensional Cohen--Macaulay local rings with canonical ideals. For purity compare Stacks \st{0BXG}, \st{031R}.}
+\newpage
+
+\head{08\quad CURVILINEAR GENERIC FIBER}{Every intermediate layer contributes}
+Suppose the generic algebra is $k(C)[q]/(q^m)$. Write $Z_j$ for the unique pure truncation of length $j$, $Z_0=\varnothing$, $W_j=W_{Z_j}$. On the support line write
+\[
+ L_j=\calI_{Z_j/Z_{j+1}},\qquad
+ \widetilde L_j=\calI_{W_j/W_{j+1}},\qquad 0\le j<m .
+\]
+These are line bundles, obtained by saturating the generic power filtration. Let $c$ be the length of the intersection of opposite generic slices. We have $2c<m$ by the sign argument, since otherwise the two complementary half-length truncations would be individually invariant. The first step therefore fails, with
+\[
+                T=H=Z_c,\qquad U=R=Z_{m-c}.
+\]
+
+\sub{The sum is strictly positive, layer by layer}
+The residual of $Z_j$ is $Z_{m-j}$. Taking the difference in (3) yields
+\[
+      v(Z_{j+1})-v(Z_j)
+           = w+\deg\widetilde L_j+\deg\widetilde L_{m-1-j}.
+\]
+Every degree on the right is nonnegative. Some degree-$j$ transverse monomial maps nontrivially to the generic layer and supplies a global section. In particular
+\[
+ \boxed{b_0+b_\infty=(m-2c)w+
+                     2\sum_{j=c}^{m-c-1}\deg\widetilde L_j>0.}
+\]
+
+\sub{What is lost at a specified end}
+Let $\eta_{j,p}$ be the index of $L_j\subset\widetilde L_j$ at $p$. It equals $\delta_p(Z_{j+1})-\delta_p(Z_j)$. By (2) the local increment is $\eta_{j,p}+\eta_{m-1-j,p}-s_p$. Downstairs put $I_i=\calI_{Z_i/Z}$. In a local Frobenius pairing $I_i^\perp=I_{m-i}$ by generic equality and saturation. Since each quotient is free over the parameter DVR, dualizing the flag gives perfect multiplication $L_j\otimes L_{m-1-j}\to L_{m-1}$, with $L_{m-1}$ identified with the dual of $L_0$. Upstairs the same product can acquire a zero of order $\nu_{j,p}$. Comparing the two products gives
+\[
+ \nu_{j,p}=\eta_{m-1,p}-\eta_{j,p}-\eta_{m-1-j,p},\qquad
+ v_p(Z_{j+1})-v_p(Z_j)=v_p(C)-\nu_{j,p}.
+\]
+Thus precisely the losses of these complementary products add up to $\cdeg B_p$.
+
+\sources{\href{https://doi.org/10.1090/S0002-9939-1992-1120504-1}{Boraty\'nski, \emph{Locally complete intersection multiple structures on smooth algebraic curves}}\dotsep Compare the saturated duality proof in \res{saturated_complementary_pairings}{R-0092}, whose stated scope concerns a different graded type.}
+\newpage
+
+
+\head{09\quad THE OPPOSITE PENCILS}{Where the two continuations first differ}
+Keep the curvilinear hypothesis. We now follow the original pencil equations. At the generic point, evaluating the two pencils after sign pulls back the ideal of the central parameter to $(\sigma F,\sigma G)\OO_Z$. This ideal has order $c$, and its square has order $2c<m$. We want to know where their leading terms vanish.
+
+\sub{A ruled surface attached to the common part}
+Write $I=\calI_C$, $H=Z_c$ and $\cM=(\calI_H/I\calI_H)/{\rm torsion}$. It is a rank-two bundle on $C$, since the generic truncation has two equations. Its two line quotients
+\[
+            p:\cM\ra L_c,\qquad p':\cM\ra\sigma^*L_c
+\]
+come from $Z_{c+1}$ and $\sigma Z_{c+1}$. These are the embedded extensions of B\u{a}nic\u{a}--Forster. Their sections of the ruled surface $\PP(\cM)$ differ generically by maximality of $c$. Let $\Delta$ be their coincidence divisor, the zero divisor of $\det(p,p')$.
+
+Let $M=\ker(I/I^2\to L_1)$. For $j\ge2$ the image of $\calI_{Z_j}$ in $I/I^2$ is $M(-A_j)$ for an effective divisor $A_j$, with $A_2=0$. For $1\le j<m$ let $D_j$ be the zero divisor of $L_1^j\to L_j$. These conventions apply at nonprimitive points too.
+
+\sub{The divisor of the actual product}
+The kernel of $p$ is $M(-A_{c+1})$ by first symbols. Indeed every local kernel section lifts to an equation of $Z_{c+1}$, and the symbol map on that kernel line is generically injective. This includes $c=1$. Restrict $p$ to $\ker p'$. Its zero divisor is $\Delta$, as one sees by splitting $p'$ locally.
+
+The images of $\calI_{\sigma Z}$ in $L_c$ and of its square in $L_{2c}$ are generically nonzero. As subsheaves of these lines they have respective zero divisors
+\[
+ \boxed{\quad P=\Delta+\sigma^*(A_m-A_{c+1}),\qquad
+          Q=2P+D_{2c}-2D_c .\quad}                                    \tag{4}
+\]
+The first correction records the actual equations inside the extension line. The second is the zero divisor of $L_c^2\to L_{2c}$, by associativity. When $m=2c+1$, the corresponding separated multiplication has exactly the defect $\nu_{c,p}$ on p.~9.
+
+\sources{\BF, Prop.~2.4, Prop.~3.7 and \S3.8\dotsep \res{quasiprimitive_triple_contact_module}{R-0098}\dotsep \res{quasiprimitive_residual_cycles}{R-0019}. The two quotient maps, rather than dimensions of spaces of possible extensions, specify the divisor.}
+\newpage
+
+\head{10\quad CHANGE OF MODEL}{How much coincidence does separation create?}
+Use tildes for the same construction on $W_j$ in the product ambient space. The sections of the separated ruled surface have to meet at both ends. In fact
+\[
+              \ord_p\widetilde\Delta\ \text{is positive and odd}.
+\]
+In either adapted chart sign negates $t$ and fixes both transverse coordinates. The common separated ideal is invariant and saturated in $t$. Its odd equations are $t$ times even equations in the same ideal. Thus even generators give an invariant local basis of its torsion-free equation bundle. In transported target frames the rows of the determinant are $p(t)$ and $p(-t)$, proving the assertion.
+
+\sub{Translating the orders}
+Work at one endpoint. In the formulas below, $\Delta,P,Q$ and their tildes denote local orders. Suppress the endpoint index. Put
+\[
+ f_1=7-\eta_1,\qquad
+ \lambda_j=f_1+\ord_p A_j-\ord_p\widetilde A_j,\qquad j\ge2 .
+\]
+Here $\eta_1$ is $3$ or $4$, since the two separated normal coordinates generate $\widetilde L_1$ and acquire weights $3,4$. The determinant on the entire conormal has order $7$, so $f_1$ is the index on the kernel line $M$. Consequently $\lambda_j$ is the index on first-symbol images for the $j$th truncation.
+
+\claim{The coincidence divisor, the equation image and its square transform by
+\[
+ \begin{aligned}
+ \Delta&=\widetilde\Delta+\lambda_{c+1}-\eta_c,\\
+ P&=\widetilde P+\lambda_m-\eta_c,\\
+ Q&=\widetilde Q+2\lambda_m-\eta_{2c}.
+ \end{aligned}
+\]}
+
+For the first formula compare the map $\ker p'\to L_c$ in the two charts. The source index is $\lambda_{c+1}$ since the endpoint is fixed by sign. The target index is $\eta_c$. Replacing the source by the actual equations gives the second formula. Taking products gives the third. In all cases these are maps of lattices on the reduced curve.
+
+If $Z$ lies locally on a smooth surface at the endpoint, so does $W$. A smooth equation has a linear term of weighted order at most four, whereas nonlinear terms have order at least six. Dividing out its power of $t$ leaves a smooth equation. All multiplication defects vanish locally, so
+\[
+             \widetilde\Delta=\Delta+(c+1)\eta_1-7 .
+\]
+\newpage
+
+
+\head{11\quad A LOCAL MODEL}{A collision created by changing the contraction}
+Here is a single local intersection in which all the distinctions are visible. Use the chart at zero. Take an odd integer $c\ge3$, $m>2c$ and
+\[
+                 Z:\quad Y'-X^c=0,\qquad X^m=0 .
+\]
+Sign fixes $Y'$ and negates $X$. The opposite equation on $Z$ is $2X^c$. The two extensions after the common length-$c$ truncation are everywhere distinct in the local chart. The leading product $4X^{2c}$ has no zero in the order-$2c$ line.
+
+\sub{The same equation on the separated curve}
+Put $X=t^3U$ and $Y'=t^4V'$. After removing the endpoint factors,
+\[
+                 W:\quad V'-t^{3c-4}U^c=0,\qquad U^m=0 .
+\]
+Now the opposite equation on $W$ is $2t^{3c-4}U^c$. The two extension sections meet to order $3c-4$. The equations $Y'-X^c$ and $V'-t^{3c-4}U^c$ each define a smooth surface. The agreement at zero was introduced by the weights of the contraction.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+\textsf{Which square is being examined?} & \textsf{Leading coefficient} & \textsf{Order}\\
+\midrule
+Original, in the $X^{2c}$ line & $4$ & $0$ \\
+Pulled back, in the $U^{2c}$ line & $4t^{6c}$ & $6c$\\
+Separated, after removing the factors & $4t^{6c-8}$ & $6c-8$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\sub{No vertical component is needed at this end}
+Here $s_p=4+3m-7=3(m-1)$. In the basis of powers of $U$, the downstairs lattice has basis $t^{3j}U^j$ for $0\le j<m$. Its conductor is $t^{3(m-1)}B$, as one checks by multiplying each coefficient into the last layer. Thus (1) gives $\fJ=B$. The transformed pair cuts out exactly $W$.
+
+\claim{The collision of the extension sections, the vanishing of the actual opposite product and the intersection with a vertical curve are distinct phenomena. This local model allows arbitrarily high coincidence with zero vertical contact at this end.}
+
+\sources{This example is local. It is not a projective realization on the rational quartic. The global sum in (3) is why the two ends have to be studied together.}
+\newpage
+
+\head{12\quad THE TWO EQUATIONS}{Which product can escape the endpoints?}
+Assume the first failure occurs already at $H=(Z\cap\sigma Z)_{\rm pure}$. There is no curvilinearity or endpoint Gorenstein hypothesis on this page. Number the two equations so that $w_1\le w_2$.
+
+\sub{The opposite equations give two sections}
+Apply sign to the transformed equations on p.~7 and restrict them to $W_U$. They vanish on $W_H$ by generic containment and purity. At either end each agrees up to a sign with its original on the entire endpoint fiber, since sign fixes the labels. Each therefore vanishes there on $W_U$. The inclusion $\mathcal G\subset E_U$ is saturated, so dividing by both endpoint factors gives
+\[
+               a_i\in H^0(\PP^1,\mathcal G(w_i-2)),\qquad i=1,2 .
+\]
+Their constant transverse monomial multiples span $\mathcal G$ generically by the first-step assumption. Taking $d$ independent ones yields $\deg\mathcal G\ge d(2-w_2)$. Since $\mathcal G\hookrightarrow\mathcal F$, p.~6 gives
+\[
+       b_0+b_\infty=dw+\deg\mathcal G+\deg\mathcal F\ge d(4-w_2+w_1).
+\]
+
+\sub{A restriction on the product itself}
+Let $q_p$ be the least $q\ge0$ such that $t^q$ kills the contact module $D_{U,H}$ at $p$. Thus $q_p\le b_p$. For $\Xi=q_0[0]+q_\infty[\infty]$, the inverse of the first bundle map on p.~7 has poles bounded by $\Xi$, exactly because its cokernel before inversion is killed locally by $t^{q_p}$. Pair with $\mathcal F$ to get
+\[
+            \mathcal G\otimes\mathcal F\longrightarrow\OO(-w)(\Xi).
+\]
+Generically this evaluates multiplication against a Frobenius functional. If the product of opposite equations $i,j$ is nonzero on the generic thickening, some constant transverse monomial multiple is detected by the functional, since these monomials span the algebra. Pair the corresponding multiple of $a_i$ with the image of $a_j$ in $\mathcal F$. The resulting nonzero section of $\OO(w_i+w_j-4-w)(\Xi)$ forces
+\[
+                   \boxed{q_0+q_\infty\ge 4+w-w_i-w_j.}
+\]
+
+\claim{A surviving mixed product forces $q_0+q_\infty\ge4$. If both contact modules vanish, only the square of the wider equation can survive and $w_2-w_1\ge4$. The narrower opposite equation vanishes on $U$ since it annihilates both generators of $K$ and already belongs to $K$.}
+
+\sub{Why the two ends matter}
+Both equations vanish at both ends. In the mixed product their degrees cancel the adjunction twist. A nonzero residue must therefore acquire poles to compensate for four prescribed zeros. If the mixed product survives, the endpoint parameter acts nontrivially on at least one contact module.
+
+\sources{This concerns the part of the contact measured by $b_p$. Even when both $b_p$ vanish, the total vertical contact with the reduced section is positive by p.~8.}
+\newpage
+
+\head{13\quad THE BORDERLINE}{When only one square survives}
+Continue under the first-step hypothesis and assume $b_0=b_\infty=0$. Let $x$ denote the wider opposite equation in the generic algebra $A_\eta$ of $Z$, up to invertible longitudinal factors. The narrower equation belongs to $K\cap\Ann K$. Thus $K^2=(x^2)\ne0$.
+
+\sub{The subscheme detected by the square}
+Let $D\subset Z$ be the pure closure of the quotient $A_\eta/\Ann(x^2)$. Multiplication by $x$ identifies this quotient with the generic fiber of $\mathcal G$. Indeed $x$ generates $K/(K\cap\Ann K)$ and $ax$ annihilates $K$ exactly when $ax^2=0$. In particular $D$ has multiplicity $d$.
+
+Over the whole line use the divided section $a_2$ on p.~13. Its multiples give
+\[
+              E_D\lhook\joinrel\longrightarrow
+              \mathcal G(w_2-2)\lhook\joinrel\longrightarrow
+              \mathcal F(w_2-2).
+\]
+The first map descends from $E_Z$ by generic vanishing on the kernel and torsion-freeness of the target. Both inclusions are generically isomorphisms. Write $l$ and $h$ for the lengths of their two cokernels. The first measures where the divided section fails to generate. The second measures the embedded part of the separated intersection.
+
+From $0=dw+\deg\mathcal G+\deg\mathcal F$ and $\deg\mathcal G=e_D+l-d(w_2-2)$ we get
+\[
+             \boxed{d(w_2-w_1-4)=2e_D+2l+h .}
+\]
+Each term on the right is nonnegative. This expresses the freedom allowed by unequal widths as motion of an embedded quotient and failures of the two inclusions to be equalities.
+
+\claim{At width difference four, the square detects a \emph{constant} embedded transverse scheme. The divided equation generates everywhere and $W_H\cap W_R=W_T$ scheme-theoretically. Moreover $K^3=0$ while $K^2\ne0$.}
+
+Indeed $e_D=0$ makes the classifying map constant. Sign fixes its labels, so $D$ lies in both $Z$ and $\sigma Z$, hence in $H$. Thus $K\subseteq\Ann(x^2)$, proving the assertion. The earlier sign obstruction requires the residual $D^*$ to move.
+
+\sub{Research judgment}
+The question is now whether a single homogeneous pair can induce this fixed quotient and its moving residual with the required attachments at both ends. For larger gaps the quotient can move too. A later failure needs a separate argument since the two opposite equations need no longer generate. The unrestricted STCI problem remains open.
+
+\sources{Compare \res{torus_quotient_movement_bounds}{R-0072} and \emph{Why an invariant half cannot occur}, p.~10. The argument uses the actual intersection throughout. No limiting scheme was required to remain a complete intersection.}
+\end{document}

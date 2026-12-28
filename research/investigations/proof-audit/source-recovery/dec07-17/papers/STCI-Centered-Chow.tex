@@ -1,0 +1,315 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,margin=.96in,top=.89in,bottom=.93in,headheight=23pt,headsep=15pt,footskip=32pt]{geometry}
+\usepackage{xcolor,microtype,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{teal}{HTML}{006D6B}
+\definecolor{slate}{HTML}{465B68}
+\definecolor{rust}{HTML}{A84729}
+\definecolor{pale}{HTML}{EAF5F3}
+\definecolor{rulecol}{HTML}{AEC7CA}
+\hypersetup{pdftitle={Centering the Chow form at the rational quartic},pdfauthor={STCI research notes},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\textcolor{teal}{\textbf{STCI}}\quad\textcolor{slate}{Centering the Chow form at the rational quartic}}
+\fancyhead[R]{\sffamily\small\textcolor{slate}{14 December 2026}}
+\fancyfoot[L]{\sffamily\small\textcolor{slate}{Research note \quad / \quad Spectral polars and the equations of the two surfaces}}
+\fancyfoot[R]{\sffamily\small\bfseries\textcolor{teal}{\thepage}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}\linespread{1.04}
+\setlength{\emergencystretch}{1.8em}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{page#1}{\sffamily\bfseries\small\color{teal}#1\enspace / \enspace #2\par}\vspace{2pt}{\sffamily\fontsize{20}{23}\selectfont\bfseries\color{ink}#3\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\sffamily\bfseries\large\color{teal}#1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\foot}[1]{\vfill{\color{rulecol}\hrule height .5pt}\vspace{3pt}{\small\color{slate}#1\par}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1}{#2}}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\A}{\mathbf A}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\diag}{\mathrm{diag}}
+\newcommand{\crat}{\operatorname{cr}}
+\begin{document}
+\color{ink}\raggedbottom
+
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Newt}{\operatorname{Newt}}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cI}{\mathcal I}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\tD}{\widetilde D}
+\newcommand{\tC}{\widetilde C}
+\newcommand{\tQ}{\widetilde Q}
+\newcommand{\tR}{\widetilde R}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\der}{\partial}
+\newcommand{\mk}{\mathcal N}
+\newcommand{\ccref}[1]{\href{https://github.com/markluxton1/STCI/blob/main/obsidian/Chow\%20Resultants\%20and\%20Schubert\%20Pencils.md}{#1}}
+
+
+\sect{01}{SPECIALIZATION}{When is the resultant the Chow form?}
+Let $Y=V(F_a,G_b)\subset\PP^3$ be a proper intersection over an algebraically closed field of characteristic zero. Put $ab=4m$. The marked curve is $C=C_{1,1}$ in the family
+\[
+ C_{u,v}=[s^4:s^3t:u st^3:v t^4],\qquad
+ [z:x:y:w]\text{ in }\PP^3,\qquad q=u/v,\quad p=1/v,\quad uv\ne0.
+\]
+\fact{\textbf{The exact identity.} On the Grassmannian of lines, for any coprime pair,
+\[
+ \Res(F_a|_\ell,G_b|_\ell)\ \doteq\ \operatorname{Ch}_{[Y]}(\ell).
+\]
+Both sides are sections of $\cO(ab)$, with $\doteq$ denoting equality up to a nonzero constant. A component of generic length $n$ contributes its Chow factor to power $n$.}
+
+The universal line pulls back the Koszul resolution of $Y$. Twisting by $a+b-1$ and pushing forward kills the relative $\cO(-1)$ term. The remaining map sends $(h,k)$ to $Fh+Gk$ in binary degree $a+b-1$. Its determinant is the binary resultant. The Chow-complex theorem identifies its divisor with the Chow divisor of the cycle. If the equations share a surface, every line meets that surface and the determinant is identically zero.
+
+\sub{Which polytope can shrink?}
+Compute the Chow polytope from the column weights of the \emph{specialized} resultant in the same Stiefel coordinates. This gives the actual polytope. Predicting the weights from the input supports before specialization can give a larger polytope. A universal resultant also has variables for the coefficients of the two surfaces.
+
+For instance, let $F=x^4-z^3w$, $G=y^4-zw^3$. The generators $F+G,F-G$ have identical supports. Scale the point coordinates of the variable line by $(1,h,h^3,h^4)$. For independent generic coefficients on those supports the extreme resultant powers are $h^{32},h^{96}$. The two weight-four parts are generically coprime, as are the two weight-twelve parts. The binary resultant has bidegree $(4,4)$.
+
+For the actual pair the change of generators multiplies the resultant by $(-2)^4$. Only $h^{64}$ survives. Thus this projection of the predicted polytope collapses from an interval to one point. The spectral polynomial is still exactly $1-T^4$.
+
+\foot{Eisenbud--Schreyer with Weyman, \href{https://arxiv.org/abs/math/0111040}{Thm.~1.4} and the project's \ccref{universal-line calculation}. For the torus projection theorem under Newton nondegeneracy and its inequality without that hypothesis see \href{https://arxiv.org/abs/math/0611107}{Esterov--Khovanskii, Thm.~1.7}. The example uses point coordinates throughout.}
+
+\sect{02}{THE BINARY POLAR}{What the differential equation measures}
+Assume for now that the entire cycle is $\sum_i n_i[C_{u_i,v_i}]$, with $\sum n_i=m$. In the plane $x=tz$ each translate contributes three copies of $E_\infty=[0:0:0:1]$ and one point $[1:t:u_i t^3:v_i t^4]$ for $t\ne0$. Test incidence with the line $Aw=Bty$. Up to a constant, restriction of the Chow form gives
+\[
+ A^{3m} H(A,B),\qquad H(A,B)=\prod_i(A-q_i B)^{n_i},
+ \qquad P(T)=H(1,T).
+\]
+Thus $H$ is the Chow form of the projected residual zero-cycle, after the common endpoint factor is removed. In the parameter of the line the marked root is $[1:1]$.
+
+\sub{The point $[1:1]$ is a direction of differentiation}
+Euler's identity for a degree-$m$ form gives the first polar
+\[
+  (\der_A+\der_B)H(1,T)=mP(T)+(1-T)P'(T).
+\]
+It vanishes identically precisely when $H(A+h,B+h)=H(A,B)$ for every $h$. Indeed one is the derivative of the other along each such line, in characteristic zero. The invariant polynomials are polynomials in $A-B$. Homogeneity and $H(1,0)=1$ force $H=(A-B)^m$.
+
+\fact{There is a quantitative version. Move the marked point to infinity by writing
+\[
+ K_Q(X)=H(1+X,X)=(1+X)^mP\left(\frac{X}{1+X}\right)
+     =\prod_i\big(1+(1-q_i)X\big)^{n_i}.
+\]
+Then $\deg K_Q=\sum_{q_i\ne1}n_i$. Each mark on $Q=\{xy=zw\}$ contributes a constant. Every other mark contributes its full multiplicity to the degree.}
+
+Equivalently, $K_Q'(X)=(1+X)^{m-1}\big(mP(T)+(1-T)P'(T)\big)$ at $T=X/(1+X)$. The whole polar detects complete concentration on $Q$. Its value at zero is only $m-\sum n_iq_i$, where distinct marks can cancel.
+
+\sub{Where the small resultant fits}
+For eigenform generators oriented by $x^a,y^b$, set $R=1/u$, $T=v/u$. The first equation $f$ is monic in $R$ after clearing denominators, and the second satisfies $g(R,0)=g(0,T)=1$. Thus $\Res_R(f,g)$ is a finite free norm. Its order at each root is the length of the cokernel of multiplication by $g$ over the local base DVR, including repeated roots. No finite axis contributes. The norm at zero is one, so it equals $P$. For general generators use the full line resultant on p.~1.
+
+\foot{See \repo{arguments/torus/chow_section_spectral_geometry.md}{Chow restriction}, \href{https://arxiv.org/abs/math/0507531}{Carlini, Prop.~1} on essential variables, and \href{https://arxiv.org/abs/1310.6617}{D'Andrea--Sombra, Thm.~1.4} for the separate directional hypotheses on sparse elimination. In positive characteristic the degree count persists, while an ordinary derivative can miss $p$th powers.}
+
+
+\sect{03}{THE PAIRED MARKS}{The quartic pencil appears on the top face}
+In the residual plane Chow form keep both marks. Evaluate it on
+\[
+ (1+X+V)w-Xty-Vt^4z=0.
+\]
+The resulting polynomial and its degree are
+\[
+ K(X,V)=\prod_i\big(1+(1-q_i)X+(1-p_i)V\big)^{n_i},
+ \qquad d=\deg K=m-n_C,
+\]
+where $n_C$ is the multiplicity of the marked curve, taken to be zero if absent. This holds since simultaneous equality $q_i=p_i=1$ picks out precisely $C$.
+
+\sub{A direction selects a surface}
+For any $[\alpha:\beta]$, substitute $(X,V)=(\alpha h,\beta h)$. A factor is constant exactly when $\alpha(1-q_i)+\beta(1-p_i)=0$. Equivalently the entire translate lies on
+\[
+ S_{[\alpha:\beta]}\colon\quad
+ \beta x^4+\alpha z^2xy-(\alpha+\beta)z^3w=0 .
+\]
+When $\beta\ne0$ this is the earlier quartic with $B=-\alpha/\beta$ and $A=1+\alpha/\beta$. Thus $A+B=1$ because the pencil passes through $C$. The members $[1:0]$, $[0:1]$ and $[1:-1]$ select respectively $Q$, the quartic cone, and the cubic $x^3-z^2y$ on the dense torus.
+
+\fact{The highest homogeneous part of $K$ is
+\[
+ K_d(\alpha,\beta)=
+ \prod_{C_i\ne C}\big(\alpha(1-q_i)+\beta(1-p_i)\big)^{n_i}.
+\]
+Its zero divisor on the pencil records every other translate by the unique member containing it. A root of order $j$ means the degree along that direction drops from $d$ to $d-j$.}
+
+\sub{What the polygon alone remembers}
+Write $d_q=\deg_X K$ and $d_p=\deg_{V} K$. The Newton polygon is exactly
+\[
+ i,j\ge0,\qquad i\le d_q,\quad j\le d_p,\quad i+j\le d .
+\]
+Each factor contributes a point, a horizontal or vertical unit segment or the unit triangle. Their Minkowski sum gives the displayed polygon. The part of highest total degree retains the pencil positions. For example the $(4,5)$ counterexample has $K=(1+2X+2V)^2$. Its two units of weight away from $C$ both lie on the cubic member.
+
+\foot{The Newton polygon here uses coordinates chosen using $C$. The \repo{results/chow_polytope_rigidity.md}{full ambient Chow polytope} is constant on this family. The \repo{results/quartic_quintic_nonzero_first_moment.md}{quartic--quintic example} has weights $(3,2)$ on $C_{1,1}$ and $C_{1,-1}$. A member of the pencil through the support need not be a generator.}
+
+\sect{04}{THE ACTUAL EQUATIONS}{A single degree test without symmetry}
+Drop the assumption on the components of $Y$. Take $t$ transcendental over $k$ and use the plane $x=tz$. Assume the base line $z=x=0$ is not a component. Otherwise sole support on $C$ already fails. The generic plane cuts the pure curve $Y$ properly in length $ab$. Form the ternary homogeneous resultant over $k(t)$
+\[
+ \begin{aligned}
+ R_t(X,V)=\Res_{Z,U,W}\big(&F_a(Z,tZ,U,W),\ G_b(Z,tZ,U,W),\\
+                             &W+X(W-tU)+V(W-t^4Z)\big).
+ \end{aligned}
+\]
+The two marked linear forms $W-tU$ and $W-t^4Z$ vanish together only at $P_t=[1:t:t^3:t^4]$ in the plane. The remaining coefficient $W$ is nonzero there.
+
+\fact{\textbf{Multiplicity from total degree.} For every such pair,
+\[
+ \deg_{X,V} R_t=ab-n_C,\qquad
+ \deg\big([Y]-n_C[C]\big)=4\deg_{X,V}R_t-3ab .
+\]
+Consequently $\deg R_t\ge 3m$, with equality exactly for $[Y]=m[C]$.}
+
+\sub{Proof}
+The Chow form of the finite plane section is the product of its point evaluations, each raised to the local length. Only the factor for $P_t$ is constant. The highest homogeneous parts of all the other factors have nonzero product. The section length at $P_t$ is exactly $n_C$ because $x/z$ on $C$ is a degree-one parameter. Indeed localizing the affine chart at the generic value of $x/z$ identifies the local ring at this rational point with the original local ring at $\eta_C$. If $C$ is absent the moving point is absent.
+
+The second formula follows by subtracting $4n_C$ from $ab$. Complete-intersection purity gives the support criterion. A fixed special value of $t$ need not work for arbitrary components.
+
+\sub{Returning to translates}
+For an entire translated cycle, $R_t\doteq(1+X+V)^{3m} K(X,V)$. Thus one can use either the raw degree or the degree after removing the known endpoint factor. The former also works when the other components are unknown. In the $(4,4)$ example on p.~1, $K=(1+X)^4-X^4$, so the raw degree is $12+3=15$. For the $(4,5)$ example it is $15+2=17$.
+
+\foot{For the zero-cycle product with local lengths see \href{https://arxiv.org/abs/math/0503721}{D'Andrea--Jeronimo, \S2.1}, applied in a chart containing the finite cut. Compare the \repo{arguments/residuals/valuations_and_residual_contact.md}{generic-length criterion}. Proving strict inequality for all characteristic-zero pairs would solve the original problem. The degree identity by itself is a recognition criterion.}
+
+
+\sect{05}{THE FIRST BLOWUP}{How much can the two surfaces accommodate?}
+Suppose the entire cycle is translated and contains $C$. Write $r=\ord_C F_a$ and $s=\ord_C G_b$. Neither equation contains $Q$ as a factor. Otherwise the other cuts a divisor of equal bidegrees on $Q$, impossible for a nonempty sum of translates all of class $(1,3)$. Thus $3r\le a$ and $3s\le b$ by restriction to $Q$.
+
+Use the cubic member on p.~3 and the corresponding cubic after reversing the coordinates. Define
+\[
+ d_0=\deg_h K(h,-h)=\sum_{u_i\ne1}n_i,\qquad
+ d_\infty=\deg_h K^{\rm rev}(h,-h)=\sum_{v_i^2/u_i^3\ne1}n_i .
+\]
+Indeed reversing $[z:x:y:w]$ gives the new cubic coefficient $v_i^2/u_i^3$.
+
+\fact{\textbf{Comparison with the equations.} For a nonnegative integer $e$ described below,
+\[
+ \boxed{\,n_C-rs+d_0+d_\infty+e
+       =(a-3r)(b-s)+(a-r)(b-3s).\,}
+\]
+All four summands on the left are nonnegative. Only $e$ needs information about the exceptional directions beyond the two orders and cycle.}
+
+\sub{Intersect the strict transforms with the marked quadric}
+Let $\pi:B=\operatorname{Bl}_C\PP^3\to\PP^3$, with exceptional divisor $E$ and hyperplane pullback $H$. The strict transforms intersect properly in a curve $W$. Since $C$ is Cartier on $Q$, the strict transform $\tQ\simeq Q$ has class $2H-E$. Restricting the two surfaces to $\tQ$ gives bidegrees $(a-r,a-3r)$ and $(b-s,b-3s)$. Their intersection number is the right side, even if the restricted divisors share a component.
+
+For $C_i\ne C$, $E\cdot\tC_i$ is the sum of the two contact lengths. At zero the equations on $C_i$ are $(u_i-1)t^3$ and $(v_i-1)t^4$. The length is $3$ if $u_i\ne1$ and $4$ otherwise. The reversed calculation gives the second length. Subtracting their sum from $2H\cdot\tC_i=8$ and summing gives $d_0+d_\infty$.
+
+The remaining cycle $Z_E$ lies in $E$. Since $H\cdot W=ab-4rs$, its degree over $C$ is $n_C-rs$. The splitting $N_{C/\PP^3}=\cO(7)^{\oplus2}$ gives $E=\PP^1\times\PP^1$ with $H|_E=(4,0)$ and $E|_E=(7,-1)$. Hence $\tQ|_E=(1,1)$. Its contribution is $n_C-rs+e$, where $e$ is the degree of $Z_E$ in the second factor.
+
+In particular the two surfaces force a lower bound for the total degree on p.~3,
+\[
+ d\ge m-rs+d_0+d_\infty-(a-3r)(b-s)-(a-r)(b-3s).
+\]
+This bound can be positive or vacuous. Its equality condition is $e=0$.
+
+\foot{This specializes the \repo{arguments/residuals/blowup_residual_geometry.md}{strict-intersection identities} to the two endpoint degrees of the centered polynomial. For the normal bundle see \href{https://eisenbud.github.io/papers/pdfs/1981-001.pdf}{Eisenbud--Van de Ven, p.~463} or the \repo{results/quartic_conormal_characteristic_jump.md}{two-chart computation}.}
+
+\sect{06}{MAXIMAL ORDERS}{Only the opposite translate can remain}
+Suppose $a=3r$ and $b=3s$. The right side on p.~5 vanishes. It follows that $n_C=rs$, $d_0=d_\infty=0$ and $Z_E=0$ since $(1,1)$ is ample on $E$. Every other translate must satisfy $u_i=1$ and $v_i^2=1$. Write $D=C_{1,-1}$. Degree exhaustion now forces
+\[
+ [Y]=rs[C]+\frac{5rs}{4}[D],
+ \qquad P(T)=(1-T)^{rs}(1+T)^{5rs/4}.
+\]
+This is a necessary condition. It uses no symmetry of the equations. If $4\nmid rs$ the degree condition already fails.
+
+\fact{\textbf{Working exclusion for two sextics.} A proper $(6,6)$ intersection whose entire cycle is a sum of translates cannot have both equations vanish to order at least two along the same translate. After diagonal normalization the only possible cycle would be $4[C]+5[D]$. Pages 7--9 exclude this remaining possibility.}
+
+\sub{The curve left on the blowup}
+For the sextic case $r=s=2$ by the upper bound on p.~5. On $B$, put $L=3H-E$. Both strict surfaces are in $|2L|$, and their intersection $W$ has cycle $5[\tD]$. It is a local complete intersection with no embedded points. The map $\tD\to D$ is an isomorphism because the pulled-back center ideal on $D$ is invertible. In particular $H\cdot\tD=4$, $E\cdot\tD=8$ and $L\cdot\tD=4$. Adjunction gives
+\[
+ K_B=-4H+E,\qquad
+ \omega_W=\cO_W(8H-3E),\qquad \deg(\omega_W|_{\tD})=8.
+\]
+
+\sub{Why the remaining calculation is about actual equations}
+The spectral polynomial has allowed a particular weight-five component. The generic transverse length alone leaves several possible structures. Below, the space of sextics proves that one strict surface is smooth generically along $\tD$. Duality then forces its quadratic relation to have one simple pole on $\tD$. The same space of sextics prevents this.
+
+The existing \repo{arguments/carriers/sextic_pair_reduction.md}{singleton reduction} already rules out two double equations for a sole-supported pair. The extra issue here is the second component. The argument leaves open the singleton case where one equation has normal order one.
+
+\foot{The \repo{results/opposite_sign_quartic_union_canonical_module.md}{opposite-sign union} and the \repo{arguments/residuals/quasiprimitive_multiplicity_five.md}{multiplicity-five method} have precedents in the project. Here the multiplicity-five calculation takes place along the strict transform in the blowup. The deductions on pp.~5--9 have not undergone independent proof review.}
+
+
+\sect{07}{THE STRICT TRANSFORM OF THE OPPOSITE CURVE}{The fourteen available sextics}
+Put $q_*=xy-zw$ and use the cubics
+\[
+ a_0=z^2y-x^3,\qquad b_0=y^3-xw^2,\qquad c_0=zy^2-x^2w.
+\]
+Divide by the local frame $z q_*$ of $L$ on the $q_*$-chart of the blowup with $z=1$. In this chart put
+\[
+ t=x,\quad A=a_0/q_*,\quad B_1=b_0/q_*,\quad M=c_0/q_*,\quad
+ u=A,\quad v=B_1/t.
+\]
+Here $u,v$ are local normal coordinates, distinct from the earlier translate parameters. The chart has coordinates $(t,A,q_*)$ with $y=t^3+q_* A$, $w=ty-q_*$. The strict transform $\tD$ is $A=0,\ q_*=2t^4$. Two exact identities are
+\[
+ M=t^2+yA,\qquad B_1=y^2A+2t^2y-tq_* .
+\]
+Thus $u,v$ give a conormal frame even at zero, using $v\equiv 5t^5 A-(q_*-2t^4)$ modulo the square of the ideal of $\tD$. Only the conormal class of $v$ is extended at zero. To check the frame at infinity, reverse the coordinates. On the overlap $A'=-B_1/w$, $B_1'=-A/w$, and $t'=y/w$. Along $\tD$ one has $t'=-1/t$ and $(u',v')=t^{-3}(v,-u)$ in the conormal bundle. Hence $N^*_{\tD/B}=\cO(-3)^{\oplus2}$, with intrinsic degrees on $\PP^1$.
+
+\sub{A basis in the chart}
+Set $P=(1,t,M,y,-w)$ and $J=w+ty$. In the frame $(zq_*)^2$, all sextics double along $C$ and vanishing along $D$ have basis
+\[
+  A P_j,\quad B_1 P_j\ (0\le j\le4),\qquad J,\quad A^2,\quad A B_1,\quad B_1^2 .
+\]
+Indeed the five sections before division are $zq_*,xq_*,c_0,yq_*,-wq_*$. The extra section for $J$ is $q_*^2(zw+xy)$. These are genuine homogeneous expressions after restoring the frames.
+
+The dimension is at most $14$. Restricting to $Q$ bounds $h^0(\cI_C^2(6))$ by $h^0(\cI_C(4))+h^0(\cO_Q(4,0))=18+5$. Here $\cI_C^2$ is a sheaf power, and $18=10+h^0(\cO_Q(3,1))$. On $\tD$ the $P_j$ restrict to $t^j$ in the frame, so their products give nine independent restrictions. The eleven linear normal terms are independent, being $t^ju$, $t^{j+1}v$ and $v-t^5u$. The final three quadratic terms are independent as well.
+
+\foot{A generic order of at least two along the smooth curve gives membership in the ideal sheaf square since $\cI_C/\cI_C^2$ is locally free. The kernel of the restriction to $Q$ consists of $q_*$ times a quartic through $C$. See also the project's \repo{arguments/residuals/blowup_residual_geometry.md}{cubic section dictionary}.}
+
+\sect{08}{LENGTH FIVE AND DUALITY}{Why one simple pole is required}
+Among the fourteen sextics on p.~7, only $q_*^2(zw+xy)$ is nonzero on the line $x=y=0$. As that line is absent from $Y$, one strict equation $F$ has a nonzero coefficient of $J$. Its linear normal term has the form
+\[
+ (P_4(t)-ct^5)u+(tQ_4(t)+c)v,\qquad
+ \deg P_4,\deg Q_4\le4,\quad c\ne0.
+\]
+At zero the $v$ coefficient is $c$. At infinity the degree-five leading coefficient of $u$ is $-c$ since $N^*_{\tD/B}(2L)=\cO(5)^{\oplus2}$. Thus $W$ is generically curvilinear along $\tD$, with generic local algebra $k(\tD)[\epsilon]/(\epsilon^5)$ in the transverse coordinates.
+
+\sub{The saturated layers}
+Let $\mk$ be the ideal of $\tD$ in $W$. Saturate $\mk^i$ in $\cO_W$ by removing the point torsion of its quotient, giving $J_i$, and put $L_i=J_i/J_{i+1}$. Then $J_1=\mk$, $J_5=0$ and the $L_i$ are line bundles for $0\le i\le4$. The top layer is
+\[
+ L_4=\operatorname{Ann}(\mk)=\omega_{\tD}\otimes(\omega_W|_{\tD})^{-1}
+   =\cO(-10).
+\]
+The first equality holds generically and both subsheaves are saturated. The second follows by finite duality. Multiplication $L_2\otimes L_2\to L_4$ is perfect. Locally over a completed parameter DVR on $\tD$, $\cO_W$ is finite free and Gorenstein. Under its perfect Frobenius pairing $J_2^\perp=J_3$ by generic equality and saturation. Since $J_2$ is a direct summand over the DVR, restriction induces a perfect pairing on $J_2/J_3$. The pairing functional identifies the socle $J_4$ with the base DVR.
+
+Thus $L_2=\cO(-5)$. The quotient $\cO(-3)^{\oplus2}\twoheadrightarrow L_1$ and the generically nonzero map $L_1^2\to L_2$ force $\deg L_1=-3$. Its kernel in the conormal bundle is a constant direction. Both coordinates of this direction are nonzero by the two endpoint values of $F$. Rescaling $t$ by the intrinsic torus makes the direction $l=u+v$, since the weights of $u,v$ are $-1,4$.
+
+\fact{The map $L_1^2\to L_2$ vanishes on a divisor of degree one. Over $t\ne0,\infty$, $v$ generates $L_1$ and $l,v^2$ generate $L_2$. Thus the rational ratio $l/v^2$ in $L_2$ has exactly one simple pole. Indeed at the unique zero, $l$ must generate $L_2$. Neither endpoint is a zero since $F$ is smooth there, making $W$ locally the fifth multiple of $\tD$ on a smooth surface.}
+
+\foot{See \href{https://imar.ro/journals/Revue_Mathematique/pdfs/2023/1-2/10.pdf}{Manolache, \S2 and Remark 2} and \href{https://doi.org/10.1090/S0002-9939-1992-1120504-1}{Boraty\'nski}. To see the generation claim, express an element of $J_2$ as $a l+bv$. Its image in $L_1$ forces $b\in\mk$. Modulo $J_3$ only $l$ and $v^2$ are then needed.}
+
+
+\sect{09}{THE QUADRATIC TERM}{What the actual sextic allows}
+In the normalized direction $l=u+v$, the linear term of $F$ is $f(t)l$. By p.~8 its polynomial $f$ has degree five and $f(0)\ne0$. If $f_j$ denotes its $t^j$ coefficient, then $f_5=-f_0$. Up to the three quadratics $A^2,A B_1,B_1^2$, all equations with such a linear term are spanned by
+\[
+ F_0=A+B_1 w+J,\qquad F_j=A P_j+B_1P_{j-1}\quad (1\le j\le4).
+\]
+Their linear coefficients are $1-t^5,t,t^2,t^3,t^4$ respectively. They span by the independence of the eleven first symbols on p.~7.
+
+\sub{Restrict to the tangent direction}
+Write $\beta$ for the coefficient of $v^2$ after setting $u=-v$ on the open torus. To compute it, use the following expansions in $u,v$, where $O(j)$ denotes terms of normal order at least $j$.
+\[
+\begin{aligned}
+ y&=t^3+2t^4u+O(2),&
+ w&=-t^4+v-3t^5u+O(2),\\
+ M&=t^2+t^3u+O(2),&
+ J&=v-y^2u/t=v-t^5u-4t^6u^2+O(3).
+\end{aligned}
+\]
+These follow directly from $y=t^3+q_*u$, $B_1=tv$ and the chart identities on p.~7. In particular
+\[
+ \begin{array}{c|ccccc}
+      &F_0&F_1&F_2&F_3&F_4\\ \hline
+ \beta&t-t^6&0&t^3&t^4&1+t^5\\
+ \beta-tf&0&-t^2&0&0&1
+ \end{array}
+\]
+The three remaining quadratics add a polynomial of degree at most two. In $L_2$ all terms divisible by $l\mk$ or $\mk^3$ disappear. Therefore the equation $F=0$ gives
+\[
+ 0=f(t)\,l+\big(t f(t)+R(t)\big)v^2,\qquad
+ \frac{l}{v^2}=-t-\frac{R(t)}{f(t)},\qquad \deg R\le2.
+\]
+
+\fact{If $R=0$ there is no pole on the torus. If $R\ne0$, cancellation removes at most two of the five roots of $f$, counted with multiplicity. They are all on the torus. At least three orders of poles remain. Both possibilities contradict the single simple pole on p.~8.}
+
+Thus the two double sextics cannot give an entirely translated cycle. A double equation paired with a simple equation is outside that conclusion. The general strict degree inequality of p.~4 remains open.
+
+\foot{The accompanying \textsf{verify\_centered\_chow.py} checks the weight specialization, the centered determinants in three degree pairs, the two dimension counts, and the table of quadratic terms over the rationals. The global geometry and duality arguments are separate from those checks.}
+\end{document}

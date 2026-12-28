@@ -1,0 +1,546 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,left=0.94in,right=0.94in,top=0.91in,bottom=0.90in,headheight=23pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{xcolor,booktabs,array,microtype,fancyhdr,hyperref}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\newcommand{\Lin}{M_{\mathrm{lin}}}
+\newcommand{\Nd}{M_{\mathrm{nd}}}
+\newcommand{\Wh}{\mathcal W}
+\newcommand{\Ms}{\overline M}
+\newcommand{\CC}{\mathcal C}
+\definecolor{rust}{HTML}{B64E2E}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{sea}{HTML}{006D6B}
+\definecolor{grey}{HTML}{496172}
+\definecolor{mist}{HTML}{EBF5F2}
+\definecolor{rulecol}{HTML}{ACC6C7}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Collisions of translated quartics},pdfauthor={Research notes on the rational quartic}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{1.8em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}\textbf{STCI}\quad\color{grey}Geometry of complete intersections}
+\fancyhead[R]{\sffamily\small\color{grey}Intersection moduli \quad $(4,b)$}
+\fancyfoot[L]{\sffamily\small\color{grey}Collisions of translated quartics}
+\fancyfoot[R]{\sffamily\small\color{sea}\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{p#1}%
+{\color{sea}\sffamily\bfseries\small #1\quad / \quad #2\par}
+\vspace{2pt}{\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont #3\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\color{sea}\sffamily\bfseries\large #1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{10pt}
+\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\pagenote}[1]{\vfill{\color{rulecol}\hrule height .45pt}\vspace{4pt}{\color{grey}\small #1\par}}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Aff}{\mathbf A}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\Cyc}{\operatorname{Chow}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\trop}{\operatorname{Trop}}
+\newcommand{\ini}{\operatorname{in}}
+\newcommand{\qq}{\mathbin{/\mkern-6mu/}_{\mathrm{Ch}}}
+\newcommand{\sch}{sch\"on}
+\newcommand{\hubs}{h\"ubsch}
+
+\newcommand{\res}[2]{\href{#1}{#2}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/0026455b175a388342b817b5544e461bc6291e79/research/#1}{#2}}
+\newcommand{\Disc}{\operatorname{Disc}}
+\newcommand{\mult}{\operatorname{mult}}
+\newcommand{\pr}{\mathbf P}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\supp}{\operatorname{supp}}
+\begin{document}
+\color{ink}\raggedbottom
+\newcommand{\Fl}{\mathcal F}
+\newcommand{\Hyp}{\mathcal A}
+\newcommand{\Aop}{U_{\mathcal A}}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\val}{\operatorname{wt}}
+\newcommand{\Sy}{\operatorname{Sym}}
+\newcommand{\av}[1]{\left\langle #1\right\rangle}
+\newcommand{\LLL}{L_{03}}
+\newcommand{\Xd}{X_{d}^{+}}
+\newcommand{\Xr}{X_{d}^{-}}
+\newcommand{\wtX}{\widetilde X}
+\newcommand{\ca}{\mathcal A}
+\newcommand{\Trel}{L}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\Init}{\operatorname{in}}
+\newcommand{\minus}{\smallsetminus}
+\newcommand{\Aone}{\Aff^1}
+\newcommand{\ph}{\phantom{-}}
+\newcommand{\ps}{\mathcal P}
+\newcommand{\st}{\mathcal S}
+\newcommand{\avv}[1]{\langle #1\rangle}
+\newcommand{\mc}{\mathcal M}
+\newcommand{\four}{X_4}
+\sect{01}{THE REALIZATION LOCUS}{Collisions of translated quartics}
+{\large Four labels can collide on a smooth moduli surface. With six labels the doubled cubic sections give the first singularities.\par}
+
+\sub{The question in a torus}
+Over an algebraically closed field of characteristic zero with the trivial valuation, let
+\[
+ C_{u,v}=[s^4:s^3t:u st^3:v t^4],\qquad S=(\G)^2,\qquad
+ L_m=S^m/S_{\rm diag}.
+\]
+Allow repetitions. By \repo{results/chow_polytope_rigidity.md}{R-0074}, the unshifted full Chow polytope $mP_C$ selects exactly the cycles made up of $m$ translates. In $L_m$ the complete collision is the identity. Write $\mathcal R_{a,b}$ for the set of configurations realized by proper homogeneous complete intersections of type $(a,b)$, $ab=4m$. A collision subtorus requires the positions within each prescribed block of labels to agree.
+
+\fact{\textbf{Results for two quartics.} The reduced ordered realization locus is a smooth irreducible surface $\four$ together with three isolated points. The surface is \hubs{} in the relative configuration torus. It has a log canonical fan with 20 rays and 30 two-dimensional cones. Its smooth refinement gives a K3 surface with 26 boundary curves. All six pair-collision curves lie in the open.}
+
+\sub{What changes with the degree}
+For $(4,d)$ with $d\ge6$, the closure of the locus with distinct translates has two normal irreducible components, one for each endpoint orientation. On either component a configuration is singular precisely when its supports fit in a $(4,3)$ or $(4,4)$ invariant section of the same quartic. In particular, five distinct supports guarantee smoothness and independent splitting of the coincident labels.
+
+At $d=6$ these components are disjoint. On each the singular locus is the Cremona--Richmond configuration of 15 lines and 15 triple points with the coordinate boundary removed.
+
+\fact{For each sextic component a single divisor of sums of two cubic sections gives a smooth very affine complement. Fifteen divided differences realize its natural resolution over $L_6$ in a toric variety. All initial schemes with zero weight on the original positions are smooth.}
+
+\sub{Scope}
+For $(4,5)$, \repo{results/quartic_quintic_cycle_image.md}{R-0118} gives just ten isolated ordered $3+2$ points, one per choice of the two labels. Our results concern reduced cycle images in $L_m$. We use the project's characteristic-zero classifications. Extra two-support cycles in higher degrees and the full scheme fibers over Chow space remain separate questions.
+
+\pagenote{Pages 2--7 treat $(4,4)$. Pages 8--11 treat $(4,d)$. Pages 12--15 resolve the sextic collisions over $L_6$. The fan and collision calculations build on the existing mirror quartic and spectral inverse.}
+
+\sect{02}{FOUR LABELS}{The ordered double cover}
+Use the characters $q_i=u_i/v_i$ and $p_i=1/v_i$. Each tuple is considered up to common scale, independently of the other. Together they give coordinates $([q],[p])$ on $L_4$. The stabilizer $H$ of the quartic acts with weights $(0,1,3,4)$ on $\PP^3$. Invariance below refers to the entire ideal.
+
+\sub{Keep the second coordinate of each translate}
+The \repo{arguments/equations/chow_polytope_rigidity.md}{invariant quartic calculation} gives the normalized equations
+\[
+ \begin{aligned}
+ F&=x_1^4+b x_0^2x_1x_2-a x_0^3x_3,\\
+ G&=x_2^4+d x_1x_2x_3^2+c x_0x_3^3,\qquad ac\ne0 .
+ \end{aligned}
+\]
+Consequently $p_i=a-bq_i$, and the four $q_i$, counted with multiplicities, are the roots of $z^4+(a-bz)(dz+c)$. Let $e_j$ be the elementary symmetric functions of $q$. Matching coefficients and putting $\lambda=b/a$ gives
+\[
+ \boxed{\quad e_1=0,\qquad e_2-\lambda e_3+\lambda^2e_4=0,\qquad
+       [p_i]_{i=1}^4=[1-\lambda q_i]_{i=1}^4 .\quad}                 \tag{1}
+\]
+Here $q\mapsto t q$ sends $\lambda\mapsto t^{-1}\lambda$. Conversely choose $a\ne0$, $b=a\lambda$, $c=e_4/a$ and $d=(-e_3+bc)/a$. These give exactly the required polynomial. Every $1-\lambda q_i$ is a unit since their product is one.
+
+\sub{What this means as a scheme}
+In the chart $q_k=p_k=1$, write $h=\tfrac14\sum_i p_i$. Then
+\[
+ p_i=h+(1-h)q_i,\quad
+ h^2e_2+h(1-h)e_3+(1-h)^2e_4=0,\qquad \prod_i p_i=h^4.          \tag{2}
+\]
+These equations recover $\lambda=(h-1)/h$. Thus (1) is a closed subvariety of the relative torus. Over the plane $e_1=0$ with the four coordinate lines removed it is finite flat of degree two, including the constant-$v$ chart $\lambda=0$. The two sheets distinguish two possible \emph{paired} configurations above the same ordered $q$-tuple.
+
+\fact{\textbf{The extra points.} By \repo{results/quartic_chow_pencil_classification.md}{R-0079} and the \repo{results/quartic_44_filtered_exclusion.md}{single-support exclusion}, the only remaining cycles are $2[C_{u,v}]+2[C_{u,-v}]$. They give one point per partition of the labels into two pairs. At each one $\sum p_i=0$, impossible in (2). Each is isolated.}
+
+\sub{The invariant family without selecting a label}
+On the preimage of $\four$ in $S^4$ take $a=\tfrac14\sum p_i$, $b=\tfrac14\sum(a-p_i)/q_i$ and $c,d$ as above. These regular coefficients give a flat family of complete intersections, since the restrictions to $x_0=x_3=0$ are $x_1^4,x_2^4$ in every fiber. The construction is equivariant for $S$ acting by rescaling $x_2,x_3$. It descends to the associated $\PP^3$-bundle over $\four$. No point on a curve or choice of label enters the formulas.
+
+\pagenote{Here and below $[p_i]_{i=1}^m$ denotes one projective tuple. The \repo{arguments/torus/low_degree_ci_chow_fibers.md}{low-degree classification} also describes the orbit of non-invariant ideals over a fixed exceptional cycle. These are three points after ordering and taking relative positions, and one point after forgetting the labels.}
+
+\sect{03}{COLLISION SUBTORI}{Six rational curves inside the surface}
+The branch sextic of (1) is $\Delta=e_3^2-4e_2e_4$. Substitute
+\[
+ q=(x+y+z,\ x-y-z,\ -x+y-z,\ -x-y+z).
+\]
+The \repo{arguments/torus/marked_arrangement_forgetful_geometry.md}{marked-root model, \S6} gives
+\[
+ \Delta=8(x^2-y^2-z^2)(y^2-x^2-z^2)(z^2-x^2-y^2).
+\]
+The three smooth conics meet only at the six permutations of $[0:0:1:-1]$ up to scale. Each pair is tangent at two of those points. For example the first two equations imply $z=0$ and $x^2=y^2$ with contact order two. They have no common component. The sextic is reduced and nonsquare. The open double cover $\four$ is smooth and irreducible.
+
+\sub{Restrict to one pair}
+On $\four$ equality of two $q$ values forces equality of the paired positions by (1). The ideal of the collision restricts to $(q_i-q_j)$ since $p_i-p_j=(1-h)(q_i-q_j)$ in (2). Thus a codimension-two subtorus cuts out a divisor on the surface.
+\[
+ q=(1,1,t-1,-t-1)\qquad\Longrightarrow\qquad
+ \Delta=4(2-t^2).
+\]
+The collision curve is $w^2=2-t^2$. Its smooth completion is a conic. Delete the two points above each of $t=-1,1,\infty$. The two branch points $t=\pm\sqrt2$ are ordinary interior points of this curve.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.21}
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Partition} & \textbf{On the invariant surface} & \textbf{Local incidence}\\
+\midrule
+$2+1+1$ & Six copies of $\PP^1$ minus twelve points each & One branch\\
+$2+2$ & $3\cdot 2=6$ points & Two transverse branches\\
+$3+1$ & $4\cdot 2=8$ points & Three distinct tangents\\
+$4$ & Empty & $4q=0$ is impossible\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The $2+2$ and $3+1$ points occur at $t=0$ and $t=\pm2$, respectively. There $\Delta=8$ and $-8$. The cover is \'etale, so the local incidence is exactly that of the lines $q_i=q_j$ in the plane. In particular each pair curve contains two $2+2$ points and four $3+1$ points. On the full realization set the $2+2$ row also includes the three isolated points of p.\ 2.
+
+\fact{Taking the closure of the distinct-translate locus inside $L_4$ gives all of $\four$. No degeneration within that locus reaches any of the three exceptional configurations.}
+
+\pagenote{The node of the projective mirror quartic needs care. The locus $\lambda=0$ is retained by the double-plane construction. The complete diagonal inside the original translate torus is excluded by $e_1=0$.}
+
+\sect{04}{THE TROPICALIZATION}{Twenty rays from the relative positions}
+Let $\epsilon_i$ be the class of the $i$th coordinate vector in $\ZZ^4/\ZZ\mathbf1$. Use two copies of this lattice, in the order $(q,p)$. For $i\ne j$ put
+\[
+ A_i=(\epsilon_i,0),\qquad B_i=(\epsilon_i,4\epsilon_i),\qquad
+ C_{ij}=(\epsilon_i+\epsilon_j,\epsilon_i+3\epsilon_j).
+\]
+\fact{The tropicalization of $\four$ consists of the faces of the following cones,
+\[
+ \av{A_i,C_{ij}},\qquad\av{B_j,C_{ij}},\qquad
+ \av{C_{ij},C_{ji}} .
+\]
+There are $12+12+6=30$ maximal cones. Their initial schemes are smooth. Page 5 proves this with all the colliding strata still present.}
+
+\sub{Which weights can occur?}
+Use the minimum convention. For a valued point take $q_k=1$ of minimum order and normalize $p_k=1$. Set $\alpha_i=\ord q_i$, $\delta_i=\ord p_i$ and $s=\ord h$. The quadratic for $h$ in (2) has leading coefficient $e_2-e_3+e_4=-1$, by $\prod(1-q_i)=0$. Thus $s\ge0$ and all $\delta_i\ge0$. Since $\sum q_i=0$, at most two $\alpha_i$ are positive.
+
+If $s=0$, the product in (2) gives $\delta_i=0$ for every $i$. Two positive $\alpha_i$ would give $e_3=e_4=0$, $e_2\ne0$ on reduction, impossible. A single positive $\alpha_i$ gives $A_i$ up to scale.
+
+If $s>0$, the positive $\alpha_i$ and positive $\delta_i$ have the same index set by (2). Also $\sum\delta_i=4s$. With just one such index $j$ we get $\alpha_j=s$, $\delta_j=4s$, giving $B_j$. Otherwise order the two indices so that $\delta_i=r\le2s$. Then $\delta_j=4s-r>s$ and $\alpha_j=s$.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.21}
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Range}&\textbf{Order of $q_i$}&\textbf{Weight vector}\\
+\midrule
+$0<r<s$& $r$ & $(s-r)B_j+r C_{ij}$\\
+$r=s$ & $\alpha_i\ge s$ & $(\alpha_i-s)A_i+s C_{ij}$\\
+$s<r\le2s$ & $s$ & $\tfrac{3s-r}{2} C_{ij}+\tfrac{r-s}{2} C_{ji}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The ranges follow from $p_i=h+(1-h)q_i$. They also show that the indicated cones meet along common faces. Exchanging $i,j$ accounts for the other half of the last cone.
+
+\pagenote{Rational weights suffice by the fundamental theorem of tropical geometry and rational polyhedrality. The next page checks that each possible weight occurs. All computations use the original quotient torus and do not require an auxiliary unit.}
+
+\sect{05}{THE SCHEME TEST}{All initial degenerations are smooth}
+Clear denominators and rescale by $q_i=t^{\alpha_i}Q_i$, $p_i=t^{\delta_i}P_i$, $Q_k=P_k=1$. All leading variables are units. We compute the actual closure over the parameter $t$ near its special fiber. Write $M=\PP^1\minus\{0,1,\infty\}$.
+
+\sub{Weight zero and the rays $A_i$}
+At weight zero use p.\ 3. For $A_i$ impose $\sum q_j=0$, the quadratic in (2) and the linear formulas for $p_j$. The special fiber has three nonzero $q$ coordinates summing to zero with one normalized to one. This is $M$. The equation for $h$ reduces to $h(e_3-h)=0$. The root $h=0$ is excluded by the unit product. At $h=e_3$ the derivative is nonzero. The leading $Q_i$ is free. Thus the initial scheme is $M\times\G$.
+
+\sub{Positive order of $h$}
+Choose $j$ as on p.\ 4, so $\delta_j>s=\alpha_j$. Write $h=t^s U$. The extra variable is recovered regularly and is a unit at every special point,
+\[
+ U=\frac{t^{\delta_j-s}P_j-Q_j}{1-t^s Q_j}.
+\]
+After the linear equations and $\sum q_i=0$, the difference $\prod p_i-h^4$ equals $(1-h)^2$ times the quadratic in (2). Since $1-h$ is a unit here, use
+\[
+ \sum_i t^{\alpha_i}Q_i=0,\qquad \prod_i P_i=U^4,\qquad
+ t^{\delta_i}P_i=t^sU+(1-t^sU)t^{\alpha_i}Q_i\quad(i\ne k)
+\]
+and divide each last equation by $t^{\min(\delta_i,s,\alpha_i)}$.
+
+For $B_j$, the three weight-zero $Q$ values again give $M$ and their $P$ values equal them. We have $Q_j=-U$ and the product determines $P_j$. Only $U$ is free over $M$.
+
+With two positive indices, the weight-zero $Q$ values are $1,-1$ and so are their $P$ values. Now $Q_j=-U$, $P_j=-U^4/P_i$. Besides the free $U$, only one relation remains,
+\[
+\begin{array}{c|cccc}
+ &r<s&r=s=\alpha_i&r=s<\alpha_i&r>s\\ \hline
+ &P_i=Q_i&P_i=U+Q_i&P_i=U&Q_i=-U .
+\end{array}
+\]
+The second case gives $M$ by using $-Q_i/U$. The other three give a free torus coordinate.
+
+\fact{Each elimination has a unit pivot on the special fiber. Hence the displayed families are smooth there, in particular $t$-torsion free, so no equation is lost by specialization. All fibers are nonempty. Every ray gives $\G\times M$, and every maximal cone gives $(\G)^2$ in its relative interior.}
+
+\pagenote{This proves \sch ness by \res{https://www.ma.imperial.ac.uk/~dhelm/monodromy.pdf}{Helm--Katz, Prop.\ 3.10}. Over a ray the scaling subtorus acts on the free factor, using $Q_i$ on $A_i$ and $U$ on $B_i,C_{ij}$. In particular all open boundary curves of this fan are three-punctured lines.}
+
+\sect{06}{THE COMPACTIFICATION}{A K3 surface and its log canonical model}
+Let $\Sigma$ be the fan of p.\ 4. By \res{https://arxiv.org/abs/0902.2009}{Luxton--Qu, Thm.\ 1.5}, the closure in the toric variety of $\Sigma$, or of any refinement with this support, is a \sch{} compactification. For the first two cone types the lattice index is one. For each last cone the index is two. In the chart dropping the common zero index, the two vectors share first block $(1,1)$ and have second blocks $(1,3)$ and $(3,1)$. Insert the midpoint ray
+\[
+ M_{ij}=(C_{ij}+C_{ji})/2 .
+\]
+Each resulting cone is unimodular. The closure $\wtX$ for this refinement is smooth with simple normal crossings boundary by smoothness of the multiplication map.
+
+\sub{Comparison with the projective double plane}
+Both blocks of the fan map to the coordinate fans of projective space, since each cone has a common minimum index $k$ in both blocks. Thus $[q]$ and $[p]$ extend. On $q_k\ne0$ we also have $p_k\ne0$, by the supports on p.\ 4. In this chart (2) defines the finite double plane even at the coordinate lines. Its monic equation has discriminant $\Delta$, so these charts give a map from $\wtX$ to the normal double cover of $\PP^2$ with branch sextic of p.\ 3. They glue by agreement on the dense open.
+
+Over a single vanishing coordinate $q_i$ the two sheets have $h=e_3$ and $h=0$ and are covered by $A_i,B_i$. The only contracted curves lie over the six points $q_i=q_j=0$. Each is a tacnode of the branch divisor and gives an $A_3$ surface singularity. Locally a double cover of two tangent branches has equation $uv=w^4$ after formal changes of coordinates.
+
+Each such fiber has the three exceptional curves $C_{ij},M_{ij},C_{ji}$ in a chain. There is one component per ray and one point per maximal cone by p.\ 5 and the orbit description of initial schemes. Thus the resolution is minimal. The double sextic has trivial canonical class and $H^1(\OO)=0$ by the double-cover formula $\pi_*\OO=\OO\oplus\OO(-3)$. Rational double points preserve these properties, so $\wtX$ is K3.
+
+\sub{Contract just the six middle curves}
+Write $D$ for the reduced boundary on $\wtX$. Its components are smooth rational curves of square $-2$. Each $M_{ij}$ has two neighbors. Each other component has three. Hence $D\cdot M_{ij}=0$, $D\cdot D_k=1$ on every other component, and $D^2=20$. Every other complete curve meets $D$ because $\four$ is affine.
+
+The original fan contracts exactly the six middle curves to $A_1$ points. The reduced boundary downstairs pulls back to $D$ by the toroidal local model. Its log canonical divisor is ample by the surface Nakai--Moishezon criterion. Thus the original 20-ray compactification is log canonical, proving \hubs ness.
+
+\pagenote{The project identified the mirror model $\sum \xi_i=4,\ \prod\xi_i=1$, $\xi_i=1-\lambda q_i$, on $\lambda\ne0$. See \res{https://arxiv.org/abs/1101.4601}{Hartmann, \S4.1, Prop.\ 4.1}. The double plane keeps the directions over $\xi_i=1$ for all $i$. Its six $A_3$ points are at the coordinate boundary.}
+
+\sect{07}{THE BOUNDARY GRAPH}{Which coordinates are intrinsic?}
+Every unordered pair $\{i,j\}$ contributes this part of the boundary graph of $\wtX$. Curves with the same $A$ or $B$ label are shared between diagrams. An edge represents a single transverse intersection.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\tikzset{dd/.style={draw=sea,very thick,fill=mist,text=ink,minimum width=1.38cm,minimum height=.77cm,rounded corners=3pt},
+mm/.style={draw=rust,very thick,fill=white,text=rust,minimum width=1.35cm,minimum height=.77cm,rounded corners=3pt}}
+\node[dd] (a) at (0,1.12) {$A_i$};
+\node[dd] (b) at (0,-1.12) {$B_j$};
+\node[dd] (c) at (3,0) {$C_{ij}$};
+\node[mm] (m) at (6,0) {$M_{ij}$};
+\node[dd] (d) at (9,0) {$C_{ji}$};
+\node[dd] (e) at (12,1.12) {$A_j$};
+\node[dd] (f) at (12,-1.12) {$B_i$};
+\draw[ink,line width=1pt] (a)--(c)--(b) (c)--(m)--(d) (e)--(d)--(f);
+\node[font=\sffamily\small,text=rust] at (6,-1.16) {contracted in the log canonical model};
+\end{tikzpicture}
+\end{center}
+
+\sub{Six independent units}
+The intersection matrix on the 26 boundary components has rank 20. To see this, give a kernel vector entries $a_i,b_i,c_{ij},m_{ij}$ corresponding to the four types of vertices. The middle three equations in each diagram give
+\[
+ 2m_{ij}=a_i+a_j+b_i+b_j,\qquad
+ 4c_{ij}=3a_i+a_j+b_i+3b_j.
+\]
+Substituting in $2a_i=\sum_{j\ne i}c_{ij}$ and $2b_i=\sum_{j\ne i}c_{ji}$ gives precisely $\sum a_i=\sum b_i=0$. This leaves six parameters. The divisor of any unit is supported on the boundary and belongs to this kernel. Conversely the six relative torus coordinates are multiplicatively independent, since the rays span the cocharacter space. This proves the rank bound is attained.
+
+\sub{A finite difference between the two tori}
+The functions $\xi_i=1-\lambda q_i$ are units with $\prod\xi_i=1$ and $p_i/p_k=\xi_i/\xi_k$. Adjoin them to the $q$-ratios. The new cocharacter lattice is
+\[
+ N'=(\ZZ^4/\ZZ\mathbf1)\oplus\{w\in\ZZ^4:\sum w_i=0\}.
+\]
+Its image in the relative torus lattice has index four. The valuation vectors of the boundary components generate $N'$. Indeed the $A_i$ generate the first factor, and
+\[
+ C_{ij}-A_i-B_j=(0,\epsilon_i-\epsilon_j)
+\]
+generates the second as $i,j$ vary. In this formula lift each second block by subtracting its mean.
+
+\fact{Any unit is a rational character of this lattice modulo constants by the rank computation. Its integral boundary orders make it an integral character. Thus the intrinsic torus maps to $L_4$ by an isogeny of degree four. The original relative positions already give the \sch{} embedding proved above.}
+
+\pagenote{The same fan works intrinsically. Its cone lattices are unchanged since the rays of the unimodular refinement lift. Thus the finite toric cover is \'etale on these charts. The lifted closure maps finitely and birationally to the normal closure downstairs, hence isomorphic to it. Smoothness of multiplication follows by the \'etale charts.}
+
+\sect{08}{HIGHER DEGREES}{Two ordered components for degree at least six}
+For $(4,d)$, $d\ge6$, put $P(T)=\prod_i(1-q_iT)=1+\sum_{j=1}^{d} c_j T^j$ with $c_d\ne0$. We use the reciprocal of the project's monic polynomial. The \repo{arguments/torus/invariant_quartic_spectral_image.md}{spectral inverse} gives the following locus $\Xd$ of cycles realized on an invariant quartic of weight four,
+\[
+ \boxed{\quad c_1=0,\qquad D=\sum_{j=2}^{d} c_j\lambda^{j-2}=0,\qquad
+ E=\sum_{j=5}^{d}(j-4)c_j\lambda^{j-5}=0,\qquad [p]=[1-\lambda q].\quad}       \tag{3}
+\]
+Again simultaneous scaling of $q$ acts inversely on $\lambda$. The second orientation $\Xr$ is its image by ambient reversal, fixing $q$ and replacing $p$ by $q^4/p$ componentwise.
+
+\sub{Closed images, even at collisions}
+Write $\av{p}$ for the arithmetic mean, and $a=\av{p}$. Then $P(\lambda)=1$ and $c_1=0$ give
+\[
+ \prod p_i=a^d,\qquad \lambda=\av{q^{-1}}-\av{p/q}/a.
+\]
+The first identity keeps $a$ invertible on the closure in $L_d$. The second recovers $\lambda$ regularly in each scale chart. Substitution in (3) and $p=a(1-\lambda q)$ shows that the incidence maps isomorphically to a closed subscheme.
+
+\sub{Ordering the roots preserves irreducibility}
+Before scaling, the coefficient incidence in $(c,\lambda)$ is smooth integral of dimension $d-2$. Solve for $c_1,c_5,c_2$ in that order. Ordering the roots is finite free of rank $d!$ by \res{https://arxiv.org/abs/math/0211125}{Ekedahl--Laksov, Prop.\ 1.10} applied to the monic reciprocal. Its generic fiber is a field, as follows.
+
+Work at generic $\lambda$ over $\overline{k(\lambda)}$. Allow the constant coefficient to vary. In the degree-$d$ linear system on $\PP^1$ given by the three linear conditions in (3), we have the sections
+\[
+ 1,\qquad X=T^2(T-\lambda),\qquad Y=TX,\qquad X^iY^j \quad(3i+4j=d,\ i,j\ge0).
+\]
+The last section exists for all $d\ge6$. It satisfies (3) since $i+j\ge2$, or by substitution. These sections remove all base points, including infinity, and $Y/X=T$ gives birationality. The image is a nondegenerate integral curve of degree $d$. In characteristic zero the general hyperplane section has full symmetric monodromy by \res{https://arxiv.org/abs/1809.07293}{Kadets, Prop.\ 1.1}. Restricting to nonzero constant and leading coefficients preserves the generic group. It acts transitively on all orderings. Finite freeness embeds the ordered ring in its generic fiber, proving integrality.
+
+\fact{After setting $q_k=1$, each orientation is an irreducible complete intersection of dimension $d-3$ in its $(q,\lambda)$ chart. The simple-root locus is dense. A point common to both orientations must satisfy $q_i^4=(a-bq_i)(a'-b'q_i)$, so it has at most four supports.}
+
+\pagenote{By \repo{results/quartic_three_support_vanishing.md}{R-0087}, every actual realization with at least three distinct supports admits an invariant limit with the same cycle. Thus $\Xd\cup\Xr$ is exactly the closure of the distinct-translate locus, and covers all actual cycles with at least three supports.}
+
+\sect{09}{THE SMOOTHNESS CRITERION}{Collinearity at the opposite endpoint}
+Work on $\Xd$ with $d\ge6$. Fix the quartic $F=x_1^4+\rho\lambda x_0^2x_1x_2-\rho x_0^3x_3$ with $p_i=\rho(1-\lambda q_i)$. At the opposite endpoint the positions are $[1:p_i/q_i^3:p_i/q_i^4]$. A common projective coordinate change gives the columns
+\[
+ V(q_i)=\left(1,\ q_i,\ \frac{q_i^4}{1-\lambda q_i}\right)^{\!t}.
+\]
+\fact{\textbf{Criterion.} A point is singular on this ordered component exactly when its distinct opposite positions are collinear. Equivalently all its supports fit inside a smaller invariant $(4,3)$ or $(4,4)$ section on this same oriented quartic. Only containment of the supports is required.}
+
+\sub{Jacobian and collisions}
+The Jacobian of $(c_1,D,E)$ has the rank of the columns $V(q_i)$. Compute before scaling. For $\lambda\ne0$ the scaling direction makes the $\lambda$ column redundant. Use the equivalent equations $c_1=0$, $P(\lambda)=1$ and $P'(\lambda)+2\lambda c_2+\lambda^2c_3=0$. Differentiating in the $q_i$ gives rows, up to elementary operations, with entries for $t=\lambda q_i$
+\[
+ 1,\qquad \frac1{1-t},\qquad \frac1{(1-t)^2}+2t+t^2
+       =\frac{t^4}{(1-t)^2}+\frac4{1-t}-3 .
+\]
+Multiply each column by $1-t$ and change row basis to obtain $V$.
+
+At $\lambda=0$ we have $c_1=c_2=c_5=0$. The $q_i$ columns are $(-1,-q_i,-c_4-c_3q_i-q_i^4)^t$ and the extra column is $(0,c_3,2c_6)^t$. If $q_i^4=A+Bq_i$ for all $i$, the Newton sums $s_j=\sum_i q_i^j$ satisfy
+\[
+ s_1=s_2=0,\qquad s_3=-3c_3,\qquad s_6=B s_3=3c_3^2-6c_6.
+\]
+Thus $2c_6=c_3(c_3+B)$ and the extra column preserves the dependence. There are always at least two supports by centering.
+
+Imposing an equality block replaces equal columns by their sum. Its size is invertible. At rank three a partition into $r$ blocks therefore cuts a smooth locus of dimension $r-3$ after scaling, and the $d-r$ independent differences split the labels locally. This is an assertion inside the component. Ambient subtorus codimensions are twice as large.
+
+\sub{Why a smaller section appears}
+Collinearity says $q_i^4=(A+Bq_i)(1-\lambda q_i)$. For $A\ne0$ use $G$ on p.\ 2 with coefficients $c=-A/\rho$, $d=-B/\rho$. If $A=0$, cancel $q_i$ to get the cubic $x_2^3-(B/\rho)x_1x_3^2$. Both give proper sections with these supports. Conversely a smaller invariant mate with all components translates must restrict to a nonzero multiple of $x_2^j$ on $x_0=x_1=0$ in degree $j$. Its weight is $3j$. In degrees three and four these are exactly the two forms just used, giving the same line test.
+
+\pagenote{Each $(\lambda,A,B)$ allows finitely many root tuples. After scaling, the singular locus has dimension at most two. For $d\ge7$ this gives normality by the complete intersection property and Serre's criterion. The next page handles $d=6$. Reversal gives the same test on $\Xr$.}
+
+\sect{10}{THE SEXTIC MATE}{Fifteen lines of doubled cubic sections}
+For $d=6$ the last equation in (3) fixes $\lambda$. Forgetting $p$ identifies the plus component with a hypersurface in the torus part of the centered $\PP^4$,
+\[
+ \lambda=-\frac{c_5}{2c_6}=\frac12\sum_i q_i^{-1},\qquad
+ f=c_2+\lambda c_3+\lambda^2c_4-\lambda^4 c_6=0 .             \tag{4}
+\]
+Fix $\lambda$. By p.\ 8 and dimension, the entire system has the form
+\[
+ P(T)=1+aX+bY+cX^2,\qquad X=T^2(T-\lambda),\quad Y=TX,\quad c\ne0.
+\]
+At $T_i=1/q_i$ the points $[1:X:Y]$ are the opposite positions up to common rescaling. Since $X(T_i)\ne0$, distinct $q_i$ give distinct points.
+
+\sub{Where can the opposite positions be collinear?}
+Three or more distinct collinear points force the plane conic $1+aX+bY+cX^2=0$ to contain their line. Its quadratic part forces that line to be vertical and $b=0$. Every distinct value of $X$ solving the resulting quadratic contributes roots of $T^2(T-\lambda)=X$, all present in the spectrum. Thus one vertical line contains all the positions exactly when
+\[
+                      P(T)=(1+\alpha X)^2,\qquad \alpha\ne0 .
+\]
+With two distinct positions, centering forces $q$ up to scale to consist of $m$ copies of $6-m$ and $6-m$ copies of $-m$. For $m=1,2,3$, (4) gives $-1539/125,0,-27$ respectively. The surviving $4+2$ configuration is again a doubled centered triple.
+
+Conversely, the polynomial of any centered triple is $1+A T^2+B T^3$ with $B\ne0$. Squaring gives $\lambda=-A/B$ in (4), hence $(1+BX)^2$. This is the cycle of twice the cubic section on p.\ 9. In particular every configuration below has an actual complete-intersection realization.
+
+\fact{The reduced singular locus on each component is the union over the 15 perfect matchings of the six labels of the punctured projective lines
+\[
+ q=(a,a,b,b,c,c),\qquad a+b+c=0,\qquad abc\ne0.
+\]
+Each line has three points where two of $a,b,c$ agree. The resulting 15 points are indexed by the pair of labels of multiplicity two. Exactly three matchings contain a given pair.}
+
+\sub{The two orientations are disjoint}
+A common point has the same $\lambda$ by (4), so $q_i^4=K(1-\lambda q_i)^2$ with $K\ne0$. This implies collinearity by p.\ 9. On a doubled cubic $q_i^3/(1-\lambda q_i)$ is constant, so $q_i^2$ is constant. Centering now forces $3+3$, already excluded. Both threefolds are normal since their singular loci have codimension two.
+
+\pagenote{The lines in the centered projective space are the classical Cremona--Richmond configuration, restricted to nonzero coordinates. Compare \res{https://arxiv.org/abs/1712.08906}{Cheltsov--Kuznetsov--Shramov, \S3 and Appendix A}. The identification here concerns the singular configuration.}
+
+\sect{11}{LOCAL GEOMETRY}{What happens when the pairs coalesce?}
+There are two formal local models for each ordered threefold of p.\ 10. The calculations use the hypersurface $f$ in (4) after centering and dividing by common scale.
+
+\sub{Three different pairs}
+Write $q=(a\pm x,b\pm y,c\pm z)$ with $a+b+c=0$, fix one mean for scale, and put $\prod_{\beta=a,b,c}(Z-\beta)=Z^3+A Z+B$. Along the line of double roots $\lambda=-A/B$. The function $f$ is even in each splitting parameter. The coefficient of $x^2$ at the line is
+\[
+                 \frac{B(2a^3-B)}{a^6}
+                  =\frac{B a(a-b)(a-c)}{a^6}.
+\]
+Indeed use $D$ before substituting for $\lambda$. Splitting the pair at fixed $\lambda$ contributes $-1/(1-\lambda a)^2$. On the square, $D=2(A+B\lambda)+\lambda^2(A+B\lambda)^2$ and the change of $\lambda$ contributes $2B/a^3$. These expressions include $\lambda=0$. The cyclic coefficients for $y,z$ are also nonzero for three distinct means. The formal Morse lemma with the remaining mean as parameter gives a transverse $A_1$ singularity.
+
+\sub{Four equal labels and a second pair}
+Normalize the four values to $1+u_i$ with $\sum u_i=0$, and the pair to $-2\pm r$. Put $K=e_2(u)$, $J=e_3(u)$, $L=e_4(u)$, $R=r^2$. The monic polynomial becomes
+\[
+ ((Z-1)^4+K(Z-1)^2-J(Z-1)+L)((Z+2)^2-R).
+\]
+Substitution into (4) gives $(f_K,f_J,f_L,f_R)=(0,6,28,-9/16)$ at the origin. Absorb the unit multiplying $r^2$ into $r$ by a formal square root. Use the four linear forms on p.\ 3 for $u_i$, so $J=8xyz$. The term independent of $r$ begins with $48xyz$.
+
+The three lines through this point are the coordinate axes in $x,y,z$ with $r=0$. All first derivatives vanish there. Every remaining monomial of degree at least four is therefore in $(xy,xz,yz)^2$. Indeed its exponents off each axis must sum to at least two. At degree $n\ge4$ write the error as a linear combination of $yz,xz,xy$ with coefficients of degree $n-2$ in $(xy,xz,yz)$. Using these as corrections to $x,y,z$ kills that degree and fixes the axes. Iteration converges formally.
+
+\fact{At a general point of any of the lines the completed local equation is $x^2+y^2+z^2=0$ with a free fourth parameter. At each triple point the completed local equation is $r^2=xyz$. The singularity belongs to the space of ordered cycles itself. Consequently keeping the entire threefold rules out \sch ness in every very affine embedding.}
+
+\pagenote{The accompanying Python script checks the discriminant, fan, boundary matrix, matching incidence and Taylor coefficients exactly. The singularities concern the ordered cover. The unordered coefficient incidence before scaling in p.\ 8 is smooth, even over the doubled cubic sections.}
+
+
+\sect{12}{A DIVISOR WITH GEOMETRIC MEANING}{Sums of two cubic sections}
+Let $V=X_6^+$ and use the coefficients of p.\ 10. For $X(T)=T^2(T-\lambda)$ we have
+\[
+ P(T)=1+aX+bTX+cX^2,\qquad b=c_4-\lambda^2 c_6 .
+\]
+A scale change multiplies $b$ by a unit. Use $q_6=1$ throughout for functions on $L_6$.
+
+\fact{The divisor $D=\{b=0\}_{\rm red}$ is the locus of sums of two invariant cubic sections of the same quartic, including their doubles. Indeed $b=0$ if and only if $P=(1+\alpha X)(1+\beta X)$ for $\alpha,\beta\ne0$. By p.\ 10 it contains the entire singular locus $S_0$ of $V$.}
+
+Thus $U=V\minus D$ is smooth very affine. It retains collisions, for instance
+\[
+      \lambda=0,\qquad P(T)=1-3T^4+2T^6=(1-T^2)^2(1+2T^2).
+\]
+Removing only $S_0$ leaves a nonaffine open by the \res{https://stacks.math.columbia.edu/tag/0BCQ}{purity of the complement of an affine open}, since $S_0$ has codimension two.
+
+\sub{Ten components after labeling}
+A partition $I\mid I^c$ into triples gives the component $D_I=D_{I^c}$ with
+\[
+ \sum_{i\in I} q_i=\sum_{j\in I^c}q_j=0,\qquad
+ \sum_{i\in I} q_i^{-1}=\sum_{j\in I^c}q_j^{-1}=\lambda .
+\]
+These conditions are equivalent to the two factors, by multiplying the polynomial of a centered triple. Each component is smooth. The reciprocal sum on a centered triple is submersive since its three entries cannot all have the same square. Take the fiber product of two triples over this sum, then divide by common scaling. Where $\lambda\ne0$, scale to $\lambda=1$. Each triple varies over a centered projective line with the zero coordinates and zero reciprocal sum deleted. The $\lambda=0$ fiber has dimension one after scaling, so the product open is dense and $D_I$ is irreducible.
+
+For $\alpha\ne\beta$ the two values of $X$ separate the triples uniquely. The components meet only on $S_0$. Four choices of partition pass through each $2+2+2$ point, selecting one of each equal pair up to complement. Six choices pass through a $4+2$ point, selecting two of the four and one of the two, up to complement.
+
+\sub{Why the single coordinate fails}
+Embedding $U$ by the graph of $b$ over $V$ gives the initial scheme $(b=0)\times\G$ at weight one on the new coordinate and zero on all original positions. Indeed $b=tB$ with $B$ invertible is flat over $t$ since $b$ is a nonzero function on integral $V$. This initial scheme is singular where the components meet. Separating the branches requires more information.
+
+\pagenote{This deletion comes from a factorization on the quartic. It retains every configuration whose sextic fails to split into the two cubic sections above, even when its spectrum has repeated roots. The same construction works on the reversed component.}
+
+\sect{13}{THE BLOWUP}{Resolving all fifteen lines at once}
+Let $\pi:Z=\Bl_{S_0} V\to V$ blow up the reduced singular locus, with one exceptional divisor $E_M$ per matching $M$ of six labels. Write $\widetilde D_I$ for the strict transforms of the ten components. We prove $Z$ is smooth and $Z\minus U$ is a simple normal crossings divisor.
+
+\sub{At three distinct pairs}
+The blowup of a transverse $A_1$ point along the singular line has a smooth conic as fiber. At $(a\pm x,b\pm y,c\pm z)$ on p.\ 11, a partition through this point selects one sign $\epsilon_j$ per pair, modulo common negation. Its transverse tangent direction satisfies
+\[
+ \epsilon_1x+\epsilon_2y+\epsilon_3z=0,\qquad
+ \epsilon_1x/a^2+\epsilon_2y/b^2+\epsilon_3z/c^2=0 .
+\]
+The squares $a^2,b^2,c^2$ are pairwise distinct by centering and nonvanishing. Hence all three entries in the direction are nonzero. The four sign choices give four distinct points of the conic. Each smooth $D_I$ contains the singular line as a smooth divisor, so its transform meets the exceptional divisor transversely in the corresponding section.
+
+\sub{At a triple point of the singular locus}
+In the completed coordinates of p.\ 11, blow up $(r,xy,xz,yz)$ in $r^2=xyz$. In the $r$ chart set $A=yz/r$, $B=xz/r$, $C=xy/r$. The coordinates are free with
+\[
+                  x=BC,\qquad y=AC,\qquad z=AB,\qquad r=ABC .
+\]
+In the $yz$ chart, $y,z,\eta=r/(yz)$ are free with $x=yz\eta^2$. Two cyclic charts complete the cover. The exceptional divisors are coordinate planes. The fiber over the origin is three projective lines with one common point, each the intersection of two exceptional divisors.
+
+To locate the six surfaces, first use the coordinates \emph{before} the formal changes on p.\ 11. Select heavy labels $1,2$ and light value $-2+\delta r$ with $\delta=\pm1$. Centering gives $2x+\delta r=0$. Subtract the two reciprocal sums and substitute this relation to obtain
+\[
+                 (3\delta/2)r+8yz+\text{terms of order at least three}=0.
+\]
+Both axes $y,z$ lie on this surface. Therefore $r$ restricted to it equals $yz$ times a unit, with opposite leading constants for the two choices. The formal changes preserve these axes and only rescale the two constants by a common factor. In the $yz$ chart the strict transforms are two disjoint graphs of units $\eta$, transverse to $y=0,z=0$. The other four are obtained cyclically. The central point lies on no strict transform.
+
+\fact{The ten strict transforms are disjoint. The blowup retains all configurations with extra directions over the singular ones. Its complete conic fibers preclude affineness. It serves as a partial compactification of $U$ over the original torus.}
+
+\pagenote{For the two standard local toric resolutions compare \res{https://arxiv.org/abs/1108.5944}{Fine--Panov, \S3.1}. The second model is the quotient of affine three-space by the even sign changes. The calculation with the ten surfaces identifies the boundary on this particular space of cycles.}
+
+\sect{14}{THE FIFTEEN FUNCTIONS}{The fan over finite translate positions}
+Use the opposite endpoint coordinate $X(T)=T^2(T-\lambda)$ with $T_i=1/q_i$ and $\lambda=\tfrac12\sum T_i$. Record all its divided differences, including their polynomial values when $T_i=T_j$,
+\[
+ W_{ij}=T_i^2+T_iT_j+T_j^2-\lambda(T_i+T_j)\qquad (i<j).
+\]
+Put $X_i=X(T_i)$. Subtract the two equations for $P$ on p.\ 10 and cancel $T_i-T_j$ on the dense open of distinct roots. This gives an identity everywhere on $V$,
+\[
+ W_{ij}\big(a+c(X_i+X_j)+b T_i\big)=-bX_j.                     \tag{5}
+\]
+The $X_j$ are units. Thus $W_{ij}$ is a unit on $U$. Conversely every point on $D_I$ has $W_{ij}=0$ within either triple by the cubic equation, also at repeated roots by continuity. The graph of the fifteen functions over $U$ is therefore closed in $L_6\times(\G)^{15}$.
+
+\sub{Orders along the twenty-five boundary components}
+In the second torus block let $v_I,w_M\in\ZZ^{15}$ be given by
+\[
+ (v_I)_{ij}=\mathbf1_{\{i,j\ \mathrm{in\ the\ same\ triple}\}},\qquad
+ (w_M)_{ij}=\mathbf1_{\{\{i,j\}\notin M\}} .
+\]
+These are exactly the orders along $\widetilde D_I,E_M$, respectively. At the generic point of $D_I$ the two cubic factors are distinct and have simple roots. The ordered cover is then \'etale over the coefficient incidence before scaling. Thus $b$ vanishes simply, and (5) gives order one for each same-triple pair. For different triples $X_i\ne X_j$.
+
+At a general doubled cubic the three roots are simple in the cubic. For a matched pair $W_{ij}=X'(T_i)\ne0$. For two different pairs the first variation of $X_i-X_j$ in their splitting parameters is nonzero, since $\lambda$ is fixed to first order and both derivatives are nonzero. This linear form cannot vanish identically on the exceptional conic, giving order one.
+
+\sub{The fan}
+For each choice of light pair, let $M_1,M_2,M_3$ be its three matchings. Use the cones
+\[
+ \av{w_{M_1},w_{M_2},w_{M_3}},\qquad
+ \av{w_{M_j},w_{M_k},v_I}\quad (j<k),
+\]
+where every edge of $M_j$ and of $M_k$ joins opposite triples of $I\mid I^c$. There are two such partitions per pair of matchings. Page 13 gives precisely these incidences and their faces. They give 25 rays, 105 two-dimensional faces and 105 maximal cones.
+
+\pagenote{An exact finite fan check is included in the script. Each maximal cone has a $3\times3$ minor of determinant $\pm1$. Among all $\binom{105}{2}$ pairs, the minimum Gram determinants of the distinct generators in their union are $256,512,1536$ for union sizes $4,5,6$. Thus each union is independent and the cones meet along faces.}
+
+\sect{15}{THE RELATIVE RESULT}{Smooth limits while the positions stay in the torus}
+Let $\Sigma_6$ be the fan of p.\ 14, and $Y_{\Sigma_6}$ its smooth toric variety. The relative positions and the $W_{ij}$ extend to a morphism
+\[
+                  \Phi: Z\longrightarrow L_6\times Y_{\Sigma_6}.
+\]
+Indeed each character nonnegative on a cone is regular near the corresponding stratum by its boundary orders. The generators of each cone extend to a lattice basis. Thus the toric parameters normal to that orbit pull back to the local boundary equations times units. The map is proper because $Z$ is proper over $L_6$ and the target is separated over $L_6$.
+
+\sub{The extra functions embed the exceptional fibers}
+Outside $S_0$ the original positions suffice. Over a point of type $2+2+2$ consider the $W_{ij}$ from different pairs. After removing their common exceptional order, their values on the exceptional conic are the first variations from p.\ 14. They span the three splitting coordinates. In fact changing one of the two labels within its pair reverses exactly one term in the linear form. Their projective ratios therefore embed the conic. These ratios are visible in the toric target locally. Choose a denominator nonzero after removing the common order, so its order on any incident $\widetilde D_I$ is zero. Each ratio is then regular in that cone chart.
+
+At a $4+2$ point the fiber consists of three lines. On one such line use all $W_{ij}$ with one heavy and one light label. Each has order one on all three exceptional divisors. After subtracting their sum, its divisor on the line is one of the two points with a strict transform through them. Indeed the two partitions there differ by swapping the light labels, so exactly one puts $i,j$ together. Both simple zeros occur as the pair varies. These sections of a common degree-one bundle have no common zero and embed the line by ratios, regular as above.
+
+Different lines away from the central point map into distinct orbit strata. At their common point the three toric normal parameters already span the cotangent space. The fibers used here are reduced by the charts on p.\ 13. Thus $\Phi$ is injective on geometric points with injective differential, since any tangent vector in the kernel is vertical. Properness gives a closed immersion.
+
+\sub{Why this tests all finite-position degenerations}
+The orbit transversality above makes torus multiplication on the closure smooth. Pull it back along the arc $t^w$ for an integral weight in the fan, inverting the torus factor to identify its fibers with translates. This gives a smooth flat closure and hence a smooth initial scheme. Conversely every valued point with zero original weights lifts to $Z$ by properness over $L_6$. Its other orders lie in a cone by the boundary equations.
+
+\fact{All initial schemes of the graph with zero weights on $L_6$ are smooth. This includes every collision within the translate torus, even above doubled cubic sections. Full \sch ness of $U$ still requires the weights where the relative positions themselves degenerate.}
+
+\pagenote{Compare the global criterion in \res{https://arxiv.org/abs/0902.2009}{Luxton--Qu, Prop.\ 3.1}. Here properness over $L_6$ and the fiber calculation give the required embedding on the indicated part of the fan. The result applies to both orientations separately.}
+\end{document}

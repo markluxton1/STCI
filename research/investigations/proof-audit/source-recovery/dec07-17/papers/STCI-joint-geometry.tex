@@ -1,0 +1,431 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,top=.92in,bottom=.88in,left=.93in,right=.93in,headheight=21pt,headsep=12pt,footskip=28pt]{geometry}
+\usepackage{xcolor,graphicx,tikz,booktabs,array,microtype,fancyhdr}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{172C3B}
+\definecolor{sea}{HTML}{006B68}
+\definecolor{clay}{HTML}{A44224}
+\definecolor{muted}{HTML}{4A6170}
+\definecolor{paper}{HTML}{EAF4F2}
+\definecolor{rulecol}{HTML}{BCD2D2}
+\usepackage[pdfencoding=auto,colorlinks=true,urlcolor=sea,linkcolor=sea,
+pdftitle={Two ways to contract a translated quartic arrangement},
+pdfauthor={STCI research note}]{hyperref}
+\input{glyphtounicode}\pdfgentounicode=1
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\fontsize{8.6}{10}\selectfont\color{sea}STCI\quad\textcolor{rulecol}{/}\quad JOINT GEOMETRY}
+\fancyhead[R]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}RATIONAL QUARTIC\qquad 12 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}Two pencils and the Chow quotient}
+\fancyfoot[R]{\sffamily\bfseries\small\color{sea}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .6pt\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.9pt plus .4pt minus .6pt}
+\linespread{1.058}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\GG}{\mathbf G}
+\newcommand{\CC}{\mathbf C}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\Pc}{\mathcal P}
+\newcommand{\calI}{\mathcal I}
+\newcommand{\rr}{\mathrm{red}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Proj}{\operatorname{Proj}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\len}{\operatorname{length}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\kk}{\Bbbk}
+\newcommand{\full}{\widehat X}
+\newcommand{\head}[2]{
+\pdfbookmark[1]{#2}{p\thepage}{\sffamily\bfseries\fontsize{9.5}{11}\selectfont\color{clay}#1\par}\vspace{1pt}
+{\sffamily\bfseries\fontsize{21}{24.8}\selectfont\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\sffamily\bfseries\large\color{sea}#1\par}\vspace{-2pt}}
+\newcommand{\key}[1]{\textbf{\color{ink}#1}}
+\newcommand{\claim}[1]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{paper}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\sources}[1]{\par\vfill\noindent{\color{rulecol}\rule{\linewidth}{.55pt}}\par\vspace{-2.5pt}
+{\sffamily\color{muted}\fontsize{9}{11.65}\selectfont\raggedright #1\par}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1.md}{#2}}
+\newcommand{\tor}[2]{\repo{arguments/torus/#1}{#2}}
+\newcommand{\res}[2]{\repo{results/#1}{#2}}
+\newcommand{\st}[1]{\href{https://stacks.math.columbia.edu/tag/#1}{#1}}
+\newcommand{\dotsep}{\enspace\textcolor{clay}{$\cdot$}\enspace}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{6.8pt}
+\setlength{\belowdisplayskip}{6.8pt}
+\setlength{\abovedisplayshortskip}{3.4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\pdfbookmark[1]{The two contractions}{intro}
+{\sffamily\bfseries\fontsize{26}{29.8}\selectfont Two ways to contract a translated\\quartic arrangement\par}
+\vspace{4pt}
+{\large The projective embedding identifies the ends of different quartics. The complementary contraction identifies the two ends of each quartic. The scheme where the two endpoint surfaces meet measures \emph{what stays fixed} as one travels along the curves.\par}
+\vspace{6pt}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>={Stealth[length=2.1mm]},every node/.style={font=\small\sffamily},line cap=round]
+\fill[paper,rounded corners=3pt](-.02,-.05) rectangle (4.45,3.66);
+\fill[paper,rounded corners=3pt](5.46,-.05) rectangle (10.16,3.66);
+\fill[paper,rounded corners=3pt](11.17,-.05) rectangle (15.64,3.66);
+\node[font=\bfseries\sffamily\small] at (2.22,3.22){Original intersection};
+\node[font=\bfseries\sffamily\small] at (7.81,3.22){Separated graph};
+\node[font=\bfseries\sffamily\small] at (13.4,3.22){Stein contraction};
+\foreach \y in {-1.25,0,1.25}{
+\draw[sea,line width=1.15pt] (.73,1.86) .. controls (1.48,{1.86+\y}) and (2.95,{1.86+\y}) .. (3.72,1.86);}
+\foreach \x in {.73,3.72}{\fill[clay](\x,1.86) circle(2.3pt);}
+\node[left,inner sep=2pt] at (.71,1.86){$p_0$};
+\node[right,inner sep=2pt] at (3.74,1.86){$p_\infty$};
+\foreach \x in {6.37,9.25}{
+\draw[clay,line width=1.45pt](\x,.82)--(\x,2.88);}
+\foreach \y in {1.14,1.85,2.56}{
+\draw[sea,line width=1.15pt](6.37,\y)--(9.25,\y);
+\fill[clay](6.37,\y)circle(2pt);\fill[clay](9.25,\y)circle(2pt);}
+\node[left,inner sep=3pt] at (6.37,1.85){$S_0$};
+\node[right,inner sep=3pt] at (9.25,1.85){$S_\infty$};
+\draw[clay,line width=1.4pt] (11.69,1.85)--(15.1,1.85);
+\draw[clay,line width=1.4pt] (11.69,2.52).. controls (12.06,2.52) and (12.46,1.18) .. (12.83,1.18).. controls (13.20,1.18) and (13.60,2.52) .. (13.97,2.52).. controls (14.34,2.52) and (14.74,1.18) .. (15.11,1.18);
+\foreach \x in {12.26,13.40,14.54}{\fill[sea](\x,1.85)circle(2.5pt);}
+\draw[->,muted,thick](5.38,1.87)--(4.55,1.87);
+\draw[->,muted,thick](10.24,1.87)--(11.08,1.87);
+\node[muted] at (2.22,.32){Two common points};
+\node[muted] at (7.81,.32){Two marked surfaces};
+\node[muted] at (13.4,.32){One contact per mark};
+\end{tikzpicture}
+\end{center}
+\vspace{-6pt}
+{\sffamily\fontsize{9.3}{11.6}\selectfont\color{muted}Schematic of the reduced central fibers. Lines in red depict surfaces. The contact schemes can be nonreduced.\par}
+
+\sub{Three conclusions}
+\key{The full two-parameter image recovers both pencils.} For general auxiliary choices, the reduced image in $S\times B$ determines the two pencil maps up to one common longitudinal scaling. Here $S$ labels quartics and $B$ labels pairs of surfaces. This uses how \emph{all} the orbit images vary. The central slice alone cannot do this.
+
+\key{There is a projective small contraction.} On the normalized joint graph of the quotient and the pencils, exactly the lifted support quartics contract. The endpoint surfaces survive. They intersect along the largest scheme of orbit labels whose \emph{whole} constant families lie in the separated thickening. The contraction also retains a finite image of the thickening, strictly larger whenever it moves.
+
+\key{The distinction matters for STCI.} A sole-support CI in characteristic zero would force genuine motion even though the curve has just one label. The finite scheme at the contraction, together with a linear identification between two of its ideals, recovers that motion. The remaining issue is which such identifications can come from two homogeneous equations in the original space.
+
+\sub{Reading the argument}
+Pages 2--5 construct the contraction and identify its intersection scheme. Pages 6--7 recover the motion. Pages 8--10 compare the birational models and their degenerations. Pages 11--12 explain where a common pair of global equations makes a difference.
+
+\sources{Scope\quad Algebraically closed field of characteristic zero. Topological statements use $\CC$. The arguments below distinguish repository results from deductions made here. No exclusion of unrestricted STCI is claimed.\\[2pt]
+\href{https://github.com/markluxton1/STCI}{STCI repository}\dotsep \res{chow_polytope_rigidity}{R-0074, cycle rigidity}\dotsep \href{https://www.math.purdue.edu/~murayama/ma665.pdf\#page=240}{Murayama, MA665, p.~226, problem status}}
+
+
+\newpage
+\head{01\quad SETUP}{Which graph carries which fiber?}
+Let $Z=V(F,G)\subset\PP^3$ be a proper CI of degrees $a,b$ with $ab=4m$. Assume its full, unshifted column-weight Chow polytope is $mP_C$ for $C=[s^4:s^3t:st^3:t^4]$. By R-0074 its cycle is
+\[
+ [Z]=\sum_{i=1}^{n} m_i[C_{z_i}],\quad
+ z_i=[w_i:u_i:v_i]\in T=S^\circ,\quad \sum m_i=m,
+\]
+with distinct $z_i$ and $w_i u_i v_i\ne0$. Here $T\simeq\GG_m^2$ is the open torus of the compact orbit Chow surface $S$. Its symmetric power records the product of homogeneous Chow factors. A general deformation of $Z$ need not give a point of this symmetric power.
+
+\sub{Keep the source of the maps}
+On $T$ use the affine coordinates $u=u_i/w_i,\ v=v_i/w_i$ at the indicated mark. In the fixed longitudinal frame the quotient graph is
+\[
+ e:\PP^1\times T\longrightarrow\PP^3,\qquad
+ ([s:t],u,v)\longmapsto [s^4:s^3t:u st^3:v t^4].
+\]
+Write $r=t/s$. On the ambient coordinate torus this is an isomorphism, with $r=x_1/x_0$, $u=x_0^2x_2/x_1^3$, $v=x_0^3x_3/x_1^4$. Write $q$ for the quotient map to $S$. The marked quadric depends only on $[u:v]$. Also $[x_0:x_3]=[s^4:v t^4]$ on an orbit. That plane pencil has degree four there, while $r$ has degree one.
+
+Take general auxiliaries $A,D$ of degrees $a,b$ and use the fixed coordinates
+\[
+ \Phi=([F:A],[G:D]),\qquad B=\PP^1\times\PP^1,\qquad o=([0:1],[0:1]).
+\]
+We take $V(A),V(D)$ smooth, avoiding the endpoints, with no common point on $Z$ and with $\gcd(F,A)=\gcd(G,D)=1$. The pencil bases are then disjoint.
+
+\key{The ordinary graph $\Pc$.} Its two incidence equations give the graph closure in $\PP^3\times B$. Near a base curve the other parameter is determined, and the remaining equation is the primitive linear equation of a pencil. The fiber at $o$ is precisely $Z$. Proper intersection is open about $o$, and there the relative complete intersection is flat. General fibers are smooth for general auxiliaries.
+
+\key{The joint graph $X$.} Normalize the graph of $(q,\Phi)$, retaining the point of $\PP^3$. Write $X_o$ for the fiber over $o$. Over $T$ and the affine pencil chart $(x,y)=(F/A,G/D)$ the equations in $\PP^1\times T\times\mathbb A^2$ are
+\[
+        e^*(F-xA)=e^*(G-yD)=0.                                      \tag{1}
+\]
+\key{The full graph.} Take the closure over the common domain of
+\[
+       (\mathrm{id}_{\PP^3},q,\Phi,[x_0:x_1],[FD:AG]).
+\]
+Its normalization dominates $X$. Over $T$ the longitudinal coordinate is already regular on $X$. The direction requires a further modification, treated on p.~9. We isolate $X$ because it still carries both endpoint surfaces over the same central parameter. Both curve fibrations describe general fibers. Special fibers can acquire whole surfaces.
+
+\sources{\res{chow_polytope_rigidity}{R-0074, full Chow-polytope rigidity}\dotsep \tor{chow_quotient_fan_and_blowup_comparison}{Orbit surface, normality and fan, \S\S1--5}\dotsep \tor{longitudinal_plane_pencil_endpoints}{The plane projection}\\
+\href{https://arxiv.org/pdf/1201.3406}{Chen--Satriano, Thm.~1.1}. For a rank-one subtorus of a projective normal toric variety, the normalized Chow quotient coarsely parametrizes the specified stable log maps. This controls orbit cycles, with no assertion of embedded CI flatness.}
+\newpage
+\head{02\quad RECONSTRUCTION}{The full image remembers both pencils}
+Let $H\subset S\times B$ be the reduced closure of the image of $(q,\Phi)$. This threefold has two readings. At a general point of $B$ one sees the quotient image of a CI. At a general point of $S$ one sees the trace of a quartic in $B$. Both readings use the same incidence relation.
+\claim{\key{Reconstruction.} With the quotient coordinates, the two pencil coordinates and the degrees fixed, $H$ for general auxiliaries determines the two pencil maps up to simultaneous precomposition by
+$[x_0:x_1:x_2:x_3]\mapsto[x_0:c x_1:c^3 x_2:c^4 x_3]$.
+It determines the embedded central scheme up to this same action.}
+
+\sub{Normalize a single generic orbit image}
+Work over $L=k(u,v)$. A pencil base curve cannot dominate $T$, and the endpoints are base free. Hence the two maps from the generic $\PP^1_L$ have degrees $4a,4b$. They are jointly birational onto their image for general $A,D$.
+
+Indeed, consider two distinct longitudinal points on one orbit, where all four evaluations are nonzero. Equality of their first pencil values is one nontrivial linear condition on $A$, since degree-$a$ forms separate the two points. The second equality imposes an independent condition on $D$. The space of the mark and the two points has dimension four. Thus for general auxiliaries the locus of such coincidences has dimension at most two. A separable degree greater than one would give dimension three. Characteristic zero supplies separability.
+
+The normalization of the generic image is therefore $\PP^1_L$. Any other presentation of the same type has degree at most $4a$ on the first projection after cancellation. This degree also equals $4a$ times its degree onto the image. Thus its degree onto the image is one and neither projection admits cancellation.
+
+\sub{There is only one scale to forget}
+The inverse image of $o$ on the generic normalization consists of $0,\infty$. An additional point would require $Z$ to dominate $T$. So a second parametrization differs by $r\mapsto hr$ or $h/r$ with $h\in L^\times$. The coprime numerator and denominator of a fixed map are unique up to common scalar.
+
+For the first denominator the ratio of its top and constant coefficients in $r$ is $c_A v^a$ with $c_A=A(p_\infty)/A(p_0)\in k^\times$, using coordinate representatives. Scaling therefore requires $h^{4a}\in k^\times$, hence $h\in k^\times$. Inversion requires $h^{4a}\in k^\times v^{-2a}$, impossible by the integral $v$-valuation on $L$. The denominator constants now fix each common scalar over $k$. Equality on the dense torus gives equality of the forms up to these scalars and the common scaling. Conversely that scaling preserves $H$.
+
+\sources{Only the initial presentation needs general auxiliaries. Recovery uses a proper pair through both endpoints. The proof uses the given $S\times B$ marking. See Stacks \st{0BY1} for smooth projective curve models and \st{0AYZ} for degree under pullback. Compare \res{quartic_quintic_ideal_fiber}{R-0147, fixed Chow cycle with a moving ideal}.}
+
+
+\newpage
+\head{03\quad COMPLEMENTARY CONTRACTIONS}{Why the endpoint surfaces survive}
+The plain image $H$ identifies the endpoint values over \emph{every} label. In fact $H\cap (S\times\{o\})=S\times\{o\}$ as schemes. The Stein factorization separates the two points when no connected curve joins them in the fiber.
+\[
+ \Pc \ \xleftarrow{\ f\ }\ X\
+ \xrightarrow{\ g\ }\ Y=H^\nu\ \xrightarrow{\ \mathrm{finite}\ }\ H\subset S\times B.
+\]
+Here $Y$ is the normalization because $X$ is normal and $X\to H$ is proper and birational by the preceding argument. This is the Stein factor of the projection forgetting the point in $\PP^3$.
+
+\sub{The exceptional curves}
+On $T$ the incidence (1) really is the normal graph. At a base point only one pencil needs resolving. In the torus chart its equation is $F-xA=0$ or $G-yD=0$, with no common factor between the coefficients. The complementary chart works the same way. Smoothness of $V(A)$ allows $dF=x\,dA$ for at most one $x$ per first base point. The analogous statement holds for $D$. The singular locus has dimension at most one in a local complete intersection threefold, so Serre's criterion applies. Near either endpoint both parameters are regular functions.
+
+At fixed $(z,b')\in T\times B$ the fiber is a closed subscheme of $\PP^1$. It has positive dimension only if both restricted equations vanish identically. The endpoints force $b'=o$, so the only such fibers are $\PP^1\times\{z_i\}$. Each maps to one point in $Y$. The generic normalization separates the two preimages of $o$, so $H$ itself is nonnormal.
+
+There are no additional contracted curves over $S\setminus T$ for general auxiliaries. The point in $\PP^3$ lies on the corresponding Chow cycle by closed incidence. Every line through it meets the cycle, a closed condition on the Chow form. It is outside the coordinate torus. The boundary components form finitely many families of dimension at most one, obtained by translating the finite list of components over representatives of the toric boundary orbits. The stabilizer of a cycle permutes its finitely many components, so passing to a component adds no dimension. Normalization is finite.
+
+On any such curve $L$, at least one of $F,G$ restricts to a nonzero section. Say $F|_L\ne0$. A contracted curve would force $A|_L$ proportional to it, of codimension at least $a$ in the choices of $A$. Two linear forms with nonconstant ratio on $L$ already give $a+1$ independent monomials. Since $a,b\ge2$, the families cannot exhaust the choices. The same proof uses $G,D$. Thus $g$ is projective, birational and an isomorphism off these finitely many curves by finiteness there and normality. It is a small contraction.
+
+Near the endpoints $X$ is the normalized quotient graph. Its two sections $S_0,S_\infty\simeq S$ go to $p_0,p_\infty$ under $f$. In $Y$ each still maps isomorphically onto its own image since it is a section over $S$. For $n>1$ the two surfaces meet in several places. The ordinary projective model has exactly two attachment points shared by every component. These are complementary descriptions of the incidence of marks and endpoints.
+
+\sources{Stein factorization and finiteness\quad Stacks \st{03H0}, \st{02LS}. \tor{chow_quotient_fan_and_blowup_comparison}{Quotient graph, \S\S3--5}. The absence of extra contractions uses the full translated support and the freedom to choose the auxiliaries. It does not require flatness of all toric boundary fibers.}
+\newpage
+\head{04\quad SCHEME STRUCTURE}{What is the intersection of the two surfaces?}
+The whole fiber $X_o$ contains the two endpoint surfaces. Inside it, let $W$ be the scheme closure of the original torus part of $Z$ in $\PP^1\times T$. This removes every part confined to the endpoints. Dividing the two equations separately by their endpoint factors need not do this.
+
+\key{The established separated model.} The projection $\pi:W\to\PP^1$ is finite flat of rank $m$. Indeed $W$ lies over the fixed finite neighborhood in $T$ cut out by $\bigcap_i\mathfrak m_{z_i}^{m_i}$. This follows at the generic blocks by their lengths, then on the torus by purity, and at the ends by closure. Parameter torsion vanishes by purity and closure. The map $\rho:W\to Z$ is finite and an isomorphism off the endpoints. Its scheme image is $Z$ by purity. Ordinary normalization of $Z$ would have erased its nilpotents.
+
+\claim{Let $K=g(S_0)\cap g(S_\infty)$ in $Y$. Viewed in $T$, $K$ is the \key{largest closed subscheme} such that $\PP^1\times K\subset W$. Equivalently, it is cut out by all the binary coefficients of $e^*F$ and $e^*G$ in $s,t$.}
+
+\sub{A direct proof on the joint graph}
+Both sections over $T$ land over $T\times\{o\}$. Their intersection is their equalizer, tested by differences of restrictions of regular functions on the Stein factor. Write $K'$ for the coefficient scheme. Over $K'$ the fiber product with (1) is the whole $\PP^1_{K'}$. Every global function there comes from $K'$, even with nilpotents. The sections thus agree over $K'$.
+
+Conversely, write one equation of (1) as $\sum_{j=0}^d c_jr^j=0$. For $0<l<d$ the expressions
+\[
+ \sum_{j\ge l}c_jr^{j-l}\qquad\text{and}\qquad
+ -\sum_{j<l}c_jr^{j-l}
+\]
+are regular on the two charts and agree on their overlap. They define a function on $X$ over the affine base $T\times\mathbb A^2$, hence on $Y$ there. Its endpoint difference at $o$ is exactly $c_l|_o$. The two extreme coefficients already vanish there. Doing this for both forms gives $K=K'$. All other points of the two sections are separate by the preceding page.
+
+Finally, $\PP^1\times K'$ lies in $W$ by schematic density of its punctured part. The reverse maximality follows by restriction of the two forms. In particular for each label the intersection records precisely those transverse directions, to all orders, which occur along the entire longitudinal line. This description is independent of the two auxiliaries.
+
+\sub{Why both quotient coordinates matter}
+The earlier quadric-pencil graph uses just the spectral line. Its endpoint gluing ideal is a congruence in one variable and distinct labels can share that variable. Here the whole two-dimensional label survives. The coefficient scheme tests infinitesimal families of complete quartics in $Z$, including directions invisible on the spectral line.
+
+\sources{\tor{separated_longitudinal_cusp_cut}{Ordinary blowups and scheme closure}\dotsep \tor{transverse_neighborhood_motion_and_conormal}{Moving quotients, \S5}\dotsep \tor{spectral_cusp_endpoint_contraction}{Earlier quadric-pencil Stein gluing}\\
+Compare \href{https://arxiv.org/pdf/1007.5508\#page=8}{M.~Wood, Rings and ideals parametrized by binary $n$-ic forms, proof of Thm.~2.7} for the two-chart construction for one form. The equalizer argument here works directly with the two equations.}
+
+
+\newpage
+\head{05\quad THE CONTRACTED THICKENING}{Three schemes with the same support}
+Write $R=k[T]$ and $\BB=\pi_*\OO_W$. It is a quotient of the constant algebra bundle of the fixed finite neighborhood in $T$. Write
+\[
+ \BB\simeq\bigoplus_{j=1}^m\OO(\beta_j),\qquad
+ \beta_j\ge0,\quad e_W=\sum_j\beta_j,\quad p=\#\{j:\beta_j>0\}.
+\]
+The algebra $\Lambda=H^0(W,\OO_W)$ has dimension $m+e_W$. Denote by $B_\lambda$ the fiber algebra at $\lambda\in\PP^1$, and by $I_\lambda=\ker(\Lambda\to B_\lambda)$ its evaluation ideal. Each evaluation is onto since $R\to B_\lambda$ is onto.
+
+\sub{How the surfaces meet the finite image}
+Set $U=S_0\cup W\cup S_\infty$ inside $X_o$, with scheme unions. On the open quotient $T$ the image of $U$ in $Y$ has coordinate ring
+\[
+           R\ \times_{B_0}\ \Lambda\ \times_{B_\infty}\ R.              \tag{2}
+\]
+Thus $g(W)=\Spec\Lambda$, meeting each surface along its actual embedded endpoint fiber. The image of $U$ need not exhaust the scheme structure of $Y_o$.
+
+For the proof, take $M=T\times\mathbb A^2$ and restrict $X$ to this chart. The ambient $\PP^1_M$ has cohomological dimension one, so $H^1(\OO_X)=0$. The same is true for $(x,y)\OO_X$, a quotient of $\OO_X^2$. Hence functions on $X_o$ lift to $X$. The kernel of $\OO_{X_o}\to\OO_U$ is supported on a finite thickening of the two endpoint sections over affine $T$ and has no $H^1$. Functions on $U$ therefore lift as well. Gluing on the scheme union gives (2), and the surjective evaluations give the claimed images and intersections.
+
+\sub{The three lengths}
+In (2), the mutual intersection of the surface images has ring $\Lambda/(I_0+I_\infty)$. The two evaluations on each positive line summand have distinct hyperplanes as kernels. Their sum is the whole space of sections of that summand. Both kernels on a constant summand are zero. Consequently
+\[
+ \begin{array}{ccccc}
+ K &\subseteq& \Spec B_\lambda &\subseteq& \Spec\Lambda\\[-1pt]
+ m-p &&m&&m+e_W .
+ \end{array}                                                         \tag{3}
+\]
+The lower row gives lengths. Any two distinct slices intersect in $K$ \emph{inside $\Spec\Lambda$}. Their intersection in $T$ can be larger. Projecting $W$ straight to $T$ gives $\Spec(\im(R\to\Lambda))$, which in general can lose functions. The Stein construction keeps them.
+
+\sub{A minimal illustration of the loss}
+Take $\BB=\OO\oplus\OO(2)$ with square-zero second summand and send $u-1,v-1$ to $s^2,t^2$. These generate every fiber. The functions seen in $T$ miss the section $st$. The labels at $r=1,-1$ define identical embedded double points in $T$, yet their copies in $\Spec\Lambda$ intersect in length one. This illustrates the geometry of finite flat families only. No CI realization is assumed.
+
+\sources{For scheme unions see Stacks \st{0C4J}. For projective-space cohomology see \st{01XS}. The splitting is Birkhoff--Grothendieck. Compare the repository's \tor{tropical_thickenings_and_endpoint_duality}{finite modification and conductor} and \res{torus_quotient_movement_bounds}{R-0072, intrinsic splitting filtration}. Here $e_W$ is the degree of the quotient bundle, independent of the chosen splitting.}
+\newpage
+\head{06\quad RECONSTRUCTION FROM THE CENTRAL SCHEME}{One map restores the longitudinal family}
+If $e_W=0$, then $\BB$ is trivial and the quotient of the fixed algebra is constant. This always happens for a reduced arrangement, since each length-one block is fixed. Conversely a constant embedded family has $e_W=0$. Strict variation makes both inclusions in (3) strict.
+
+For a moving family the finite image and the two attachments leave a specific identification to recover. A function vanishing at infinity can be multiplied by $r=t/s$ without introducing a pole. The product vanishes at zero. Division by $r$ reverses the operation.
+
+\claim{The resulting $\Lambda$-linear isomorphism $\tau:I_\infty\xrightarrow{\sim} I_0$ determines the separated family $W$, given $\Lambda$, its two ideals and the marking $R\to\Lambda$. In the chosen coordinate, the entire family is the pencil of ideals
+\[
+                  I_{[s:t]}=(t\,\mathrm{incl}-s\,\tau)(I_\infty)\subset\Lambda .
+\]}
+
+\sub{Why a linear pencil is enough}
+Multiplication by the sections $s,t$ identifies $H^0(\BB(-1))$ with $I_\infty,I_0$, respectively. Evaluating the exact sequence for the diagonal of $\PP^1\times\PP^1$ gives
+\[
+0\longrightarrow I_\infty\otimes\OO(-1)
+ \xrightarrow{\,t\,\mathrm{incl}-s\,\tau\,}\Lambda\otimes\OO
+ \longrightarrow\BB\longrightarrow0.                              \tag{4}
+\]
+Indeed at $[s:t]$ the kernel consists of sections divisible by the linear form vanishing there. On the variable line $[s':t']$ this form is $ts'-st'$. Global generation gives $H^1(\BB(-1))=0$, so the sequence holds on every fiber. The first image is an ideal by $\Lambda$-linearity. The quotient retains multiplication, and the marking embeds its relative spectrum in $\PP^1\times T$.
+
+Conversely, start with a finite commutative $k$-algebra, a unital marking, two ideals and such an isomorphism. If the arrow is injective on every geometric fiber and the marking surjects onto every fiber quotient, its cokernel is a vector bundle of algebras defining an embedded finite flat family. The cohomology of $\OO(-1)$ recovers the original $\Lambda$ as global sections. This converse imposes no homogeneous CI condition.
+
+\sub{A precise loss of information}
+Reparametrizing by $r\mapsto cr$ preserves the marked finite algebra and both endpoint ideals up to isomorphism. It rescales the identification in (4). The repository's $(4,5)$ classification gives actual distinct CI ideals exchanged by this action over one fixed Chow cycle. Thus even knowing the contracted finite scheme with both attachments can leave genuinely different embedded sources in the fixed $\PP^3$. Keeping (4) recovers $W$, hence its scheme image $Z$.
+
+\sources{The linear resolution is classical. See \href{https://arxiv.org/pdf/1906.10290\#page=6}{H.~Larson, Universal degeneracy classes for vector bundles on $\PP^1$ bundles, Lemma 3.1}, generalizing Str{\o}mme's resolution. The use of the two endpoint ideals identifies its arrows here.\\
+\res{quartic_quintic_ideal_fiber}{R-0147, the smooth $\GG_m$ family over the full weighted $(4,5)$ cycle}\dotsep \tor{separated_longitudinal_cusp_cut}{Recovery of the pure projective image}}
+
+
+\newpage
+\head{07\quad BIRATIONAL GEOMETRY}{Why this contraction exists on this graph}
+On the product $\PP^1\times T$ alone, a morphism to a projective variety that contracts one complete longitudinal fiber contracts them all. Indeed the pullback of an ample line bundle has constant degree on the fibers. The two-pencil map changes this geometry. General fibers have nonconstant images in $B$, while the strict lifts of the selected quartics go to $o$.
+
+\sub{The pencil bases change the canonical degree}
+In the open chart (1) put $M=T\times\mathbb A^2$. The two equations have longitudinal degrees $4a,4b$ in $\PP^1_M$. Adjunction gives
+\[
+                 \omega_X\simeq \OO_X(4a+4b-2)
+                 \qquad\text{on this chart}.
+\]
+Each contracted line therefore has positive canonical degree. By comparison the degree on a longitudinal fiber of $\PP^1\times T$ was $-2$. Geometrically each auxiliary has $4a$ or $4b$ zeros along the corresponding quartic, counted with multiplicity. The graph resolves the pencil value precisely where those zeros become base points.
+
+This accounts for how much the full target remembers. On this chart $\OO_X(1)$ is relatively very ample for $g$ by the closed embedding into $\PP^1_Y$. Since $g$ is small, reflexive extension on the two normal spaces gives $g_*\omega_X^{\otimes j}=\omega_Y^{[j]}$, the reflexive $j$th power. Relative ampleness gives
+\[
+             X\simeq \underline{\Proj}_{Y}
+                   \bigoplus_{j\ge0}\omega_Y^{[j]} .
+\]
+In particular $K_Y$ cannot be $\QQ$-Cartier at a contracted point. A Cartier multiple would pull back to the corresponding multiple of $K_X$ by extension across codimension two, but its degree on the contracted line would be zero. This is a local statement near the exceptional curves. It gives no smoothness or flop assertion.
+
+\sub{What the other blowup contributes}
+The established link $\PP^3\leftarrow\mathrm{Bl}_C\PP^3=\mathrm{Bl}_{\Gamma_2}V_5\to V_5$ contracts the trisecant ruling on the transformed quadric to a conic $\Gamma_2$. Its advantage is direct control of \emph{homogeneous sections}. For hyperplane classes $H_3,L$ and exceptional divisors $E,Q'$ on the two sides,
+\[
+ d H_3-jE=(d-2j)L-(d-3j)Q'.
+\]
+For $d\ge3j$ this records prescribed vanishing along the conic. The ordinary blowup of $C$ still identifies different quotient labels at an endpoint. For instance the normal pair there is $((u-1)r^3,(v-u)r^4)$, with the same limiting direction for all $u\ne1$. A common resolution is possible. The two targets answer different geometric questions.
+
+Separation also changes the transverse geometry. In the quotient product the normal bundle of a fiber is trivial. At each end the map to its normal bundle in $\PP^3$ has elementary divisors $3,4$, directly from the factors $r^3,r^4$ and the reversed chart. Thus keeping the reduced line alone would lose the modification of the normal directions.
+
+\sources{Reflexive extension and projective reconstruction\quad Stacks \st{0EBJ}, \st{0C6J}. \href{https://arxiv.org/pdf/1809.09223\#page=23}{Cheltsov, Przyjalkowski and Shramov, Lemma 6.13 and diagram (6.14)}. \repo{arguments/residuals/blowup_residual_geometry}{Two-blowup section dictionary}\dotsep \tor{chow_quotient_fan_and_blowup_comparison}{Ordinary blowup, \S4}\dotsep \tor{relative_arrangement_blowup_family}{Normal bundles, \S5}.}
+\newpage
+\head{08\quad DEGENERATION}{What the extra direction can tell us}
+The relative smoothing coordinate $[x:y]=[FD:AG]$ is a function of the two pencil parameters where defined. Globally its graph on $B$ blows up $o$ and $(\infty,\infty)$. Near $o$ the exceptional line parametrizes tangent directions. It forgets contact of higher order along arcs with the same leading ratio.
+
+\sub{Take the main graph, then distinguish its parts}
+On $X$ over $T$, $r$ is already a morphism to $\PP^1$. The graph of the extra ratio near $o$ is the blowup of $(x,y)\OO_X$. Off the endpoints the central fiber is $W^\circ=W|_{\GG_m}$ and the two parameters form a regular sequence there. Thus its exceptional divisor there is
+\[
+                       W^\circ\times\PP^1_{\rm dir}.
+\]
+The scheme closure of this part in $X\times\PP^1_{\rm dir}$ is $W\times\PP^1_{\rm dir}$. It carries the full nilpotent structure. This statement is about the graph before any further normalization. It does not identify the entire exceptional locus.
+
+At a general point of $S_0$, write $x=r^\alpha c,\ y=r^\beta d$ for units $c,d$. The leading direction is $[1:0]$ if $\alpha<\beta$, $[0:1]$ if $\alpha>\beta$, and $[c:d]$ on the section for equal orders. There may be further indeterminacy where leading terms vanish. The same holds at infinity with the opposite parameter. Taking all of $X\times_B\mathrm{Bl}_{o}B$ would give every direction over both surfaces. This explains the need for graph closure. The contraction above factors through forgetting the direction. It does not assert that a fixed-direction fiber still contains both surfaces.
+
+\sub{Three differential questions}
+Where the denominators are units, put $J_T=\partial(x,y)/\partial(u,v)$ and $v_r=r\partial_r(x,y)^{\mathsf t}$. The differential of the two-pencil map has columns $[J_T\mid v_r]$. Its rank drop detects singular points of the curve fibers on this chart. The augmentation $(\Phi,r)$ has square Jacobian governed by $\det J_T$. On finite flat complete-intersection charts this determinant generates the different. This can detect tangency to a longitudinal level even at a smooth point of a CI fiber.
+
+By contrast, holding the quotient label fixed tests $v_r$. Modulo the two equations this is the infinitesimal motion of the embedded transverse quotient, up to sign and the units used to frame the equations. It can be nonzero in the nilpotents even when it vanishes on every reduced point. In fact \res{torus_quotient_movement_bounds}{R-0072} bounds the rank of this variation, as a map from relations to the fiber algebra, below by the same $L_1$ used on p.~12 for a sole-support CI. For any repeated block the trace discriminant of $W/\PP^1$ already vanishes generically, hence identically.
+
+\sources{Blowup, normal cone and different\quad Stacks \st{01OF}, \st{062Z}, \st{0BWB}, \st{0BVH}. \tor{transverse_neighborhood_motion_and_conormal}{Conormal map and embedded motion, \S\S1--3}.\\
+On the ordinary graph $\Pc$, the base ideal $(x,y)$ at the central fiber is regular everywhere. The new endpoint phenomenon enters upon introducing the quotient.}
+
+
+\newpage
+\head{09\quad VANISHING CYCLES}{How much of the change comes from the model?}
+Work over $\CC$. Take a general smooth disc in $B$ through $o$ and shrink it so the other fibers are smooth CIs disjoint from the six coordinate lines. Such parameters form a nonempty open since the pair $(A,D)$ is general. Use the \emph{full inverse images} of the disc on $\Pc,X,Y$, before adding the relative direction. No condition on the CI character of a limit is imposed.
+
+\sub{The two comparison maps}
+Over the punctured disc all three spaces agree. The quotient is regular off the coordinate lines, the ordinary graph is normal there by the base-curve argument, and $g$ only contracts curves over $o$. On the central fiber, $f$ replaces each endpoint by $S$ and is an isomorphism elsewhere. Indeed, in the normalized quotient fan every cone mapping to the interior of the endpoint cone contains its endpoint ray. The star of that ray is the fan of $S$. The auxiliary forms are units there. The other map $g$ contracts precisely one $\PP^1$ per distinct support.
+
+Use the unshifted convention $i^*\to\psi\to\phi\xrightarrow{+1}$. Let $\phi_V$ denote the vanishing cycles of the constant rational sheaf on the indicated disc family. For either proper map $h:X\to V$, with central restriction $h_o$, one has
+\[
+ \operatorname{Cone}\!\left(\phi_V\longrightarrow Rh_{o*}\phi_X\right)
+ \simeq \bigoplus_{z}\widetilde R\Gamma(h^{-1}(z),\QQ)_z[1].           \tag{5}
+\]
+Here $z$ ranges over the finitely many exceptional images and a subscript denotes a skyscraper. Indeed the cone of $\QQ_V\to Rh_*\QQ_X$ is supported on those points and has the displayed reduced cohomology before shifting, by proper base change. Its nearby cycles vanish. Apply $\phi$ and use proper commutation. For $g$ the right side is one $\QQ[-1]$ per mark.
+
+\sub{What the Euler characteristic can see}
+The compact toric surface has Euler characteristic four, from its four fixed points. The reduced original fiber consists of $n$ rational curves with two common ends, of Euler characteristic two. Set $c=ab(4-a-b)$, the Euler characteristic of a smooth CI by adjunction.
+\[
+\begin{array}{lcc}
+\toprule
+ \text{Family} & \chi(\text{central fiber}) & \chi(\text{vanishing cycles})\\
+\midrule
+ \Pc\ \text{(original)} &2& c-2\\
+ X\ \text{(separated)} &8& c-8\\
+ Y\ \text{(contracted)} &8-n& c-8+n\\
+\bottomrule
+\end{array}
+\]
+The entire difference here comes from the two surfaces and the $n$ lines. The correction cannot tell how the multiplicities are distributed. Equation (5) leaves room for finer monodromy and local specialization maps. It gives no splitting of those maps.
+
+\sources{\href{https://people.math.wisc.edu/~lmaxim/handbook.pdf\#page=67}{Maxim--Sch\"urmann, Constructible sheaf complexes in complex geometry and applications, Prop.~4.19(1) and Ex.~4.20}\dotsep \tor{chow_quotient_fan_and_blowup_comparison}{The twelve cones and two endpoint stars, \S5}. This comparison uses the named proper maps. A different refinement requires its own exceptional-fiber terms.}
+\newpage
+\head{10\quad EQUATIONS ON THE CONTRACTION}{How the two surfaces determine the map}
+The calculation of the surface intersection used partial sums of the two orbit equations. Those same sums also describe the entire identification $\tau$. They let us trace how the different longitudinal weights of each surface contribute to the variation of the transverse scheme.
+
+Write the restriction of $F$ as $f=\sum_{i=0}^d c_i r^i$, with $d=4a$ and $c_i\in R$. Use the same construction for $G$ with $d=4b$. On $W$ define
+\[
+ P_j(f)=\sum_{i>j}c_i r^{i-j-1}
+       =-\sum_{i\le j} c_i r^{i-j-1},\qquad 0\le j<d .
+\]
+The first expression is regular at zero. The second vanishes at infinity. These give $P_j(f)\in I_\infty$. Set $P_{-1}=P_d=0$.
+
+\claim{The two lists of $P_j$ from $F,G$ together generate $I_\infty$ as an $R$-module. On those generators the identification is given by
+\[
+            \tau P_j=P_{j-1}-c_j\quad\text{in }\Lambda .
+\]
+Here the coefficients are read via $R\to\Lambda$. We also have $c_d=P_{d-1}$.}
+
+\sub{Why the lists suffice}
+Write $V=X_o|_T$ and let $\mathcal J$ be its ideal on $\PP^1_T$. The two orbit equations generate $\mathcal J$ even though they share endpoint components. Since $\OO(-1)$ on the relative line has no cohomology over the affine base,
+\[
+ H^1\!\left(\OO(-4a-1)\oplus\OO(-4b-1)\right)
+ \twoheadrightarrow H^1(\mathcal J(-1))
+ \simeq H^0(V,\OO_V(-1))\twoheadrightarrow H^0(W,\OO_W(-1)).
+\]
+The first surjection follows from vanishing of $H^2$ for the relation sheaf. The last follows because the kernel sheaf is supported on a thickening of the endpoint sections, finite over $T$. On $W$, multiplication by $s$ identifies the last space with $I_\infty$.
+
+On $V$ use the pulled-back line bundle $\OO(-1)$. In the frames $s^{-1},t^{-1}$ take the first sum above and $-\sum_{i\le j}c_i r^{i-j}$, respectively. Their difference in the first frame on the overlap is $r^{-j-1}f$. Thus the Laurent basis on the left gives exactly the sections $P_j$ after restriction and multiplication by $s$. This calculation never cancels an endpoint parameter on $V$. The recursion itself follows by multiplication by $r$ on $W$.
+
+\sub{Where homogeneity enters}
+For $F$, each $c_j$ must lift to the span of $u^h v^l$ with $h,l\ge0$, $i=j-3h-4l\ge0$ and $i+h+l\le a$. These are the restrictions at weight $j$ of $x_0^{a-i-h-l}x_1^i x_2^h x_3^l$. The analogous spaces for $b$ act on the same two ideals. Generation uses the two equations on the product. These prescribed coefficient spaces remember the original embedding.
+
+\sources{This is the twisted version of the calculation on p.~5. See Stacks \st{01XS} and compare \href{https://arxiv.org/pdf/1007.5508\#page=12}{Wood, Thm.~2.11} for a single binary form. The proof uses cohomological dimension one and the actual ideal sheaf. It requires no regular-sequence claim for the pullbacks on the product.}
+
+\newpage
+\head{11\quad THE STCI QUESTION}{Where the two equations enter}
+For $[Z]=m[C]$ the Chow point specifies a single support label. Equations (2)--(4) show that this tells us neither how far the two surfaces meet infinitesimally nor how much of $W$ survives the contraction. Here the actual homogeneous equations supply a restriction.
+
+\sub{One label forces different lengths}
+Take $a\le b$. The repository's R-0072 gives, for every characteristic-zero sole-support pair, at least
+\[
+              L_1=\left\lceil\frac{4b-7}{7}\right\rceil
+\]
+positive summands of $\BB$. This uses the CI socle and the impossibility of an eigenform generator. In particular the lower bound is independent of generic curvilinearity and normality of the carriers. Substituting into (3) gives
+\[
+       \len K\ \le\ m-L_1,\qquad
+       \len g(W)=m+e_W\ \ge\ m+L_1 .
+\]
+For the same $W$, the finite modification at the other contraction gives
+\[
+ 0\to\OO_Z\to\rho_*\OO_W\to Q_0\oplus Q_\infty\to0,\quad
+ \len Q_0+\len Q_\infty=\len g(W)-\chi(\OO_Z).
+\]
+Here $\chi(\OO_Z)=-ab(a+b-4)/2$ and $H^1(\OO_W)=0$. For a fixed CI type, the sum of the two endpoint discrepancies grows by one per additional independent function on the contracted thickening. This is an equality of Euler characteristics. The lower bounds above are the substantive extra input. In particular they do not give an incompatible upper bound.
+
+\sub{The question worth pursuing}
+\key{Fix the marked finite algebra and its two endpoint ideals. For which identifications $\tau:I_\infty\to I_0$ in (4) is the projective image cut out by two homogeneous equations of the prescribed degrees?} Identify choices related by an automorphism of the marked algebra or a common scaling of $r$. This isolates the variation left after fixing both attachments. The two lists on p.~11 give a concrete way to study that variation.
+
+There is an exact way to ask it. For an admissible $\tau$ and degree $d$, substitute the orbit parametrization into a degree-$d$ form. Its binary polynomial with coefficients in $\Lambda$ must lie in the image of (4) twisted by $4d$. This is equivalent to vanishing on $W$, hence on its projective image. The two resulting spaces in degrees $a,b$ must contain a pair with no common factor. For a family of the prescribed lengths this suffices when $ab=4m$, since the pure image has degree $4m$ and a proper CI containing it has no finite embedded remainder.
+
+A first issue is whether two inequivalent identifications can both admit proper pairs with the same markings and degrees. Rigidity would allow reconstruction up to scaling. Failure would locate genuine freedom in the interior even with both ends fixed. Further Euler counts lose the nilpotents. Adding coordinates to $H$ has little appeal when it already determines the pencils.
+
+\sources{\res{torus_quotient_movement_bounds}{R-0072, transverse movement}\dotsep \res{eigenform_trace_obstruction}{R-0042, eigenform exclusion}\dotsep \tor{tropical_thickenings_and_endpoint_duality}{Endpoint conductor and finite modification}\dotsep \res{intrinsic_limits_endpoint_fibers}{R-0070, full Hilbert limits}. The strict model $W$ need not be a global intersection of two divisors upstairs. Realization by two equations in $\PP^3$ remains open.}
+
+
+\end{document}

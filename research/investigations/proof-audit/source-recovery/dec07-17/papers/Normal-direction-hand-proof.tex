@@ -1,0 +1,195 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,xcolor,booktabs}
+\usepackage[left=0.87in,right=0.87in,top=.89in,bottom=.88in]{geometry}
+\definecolor{navy}{HTML}{172E43}
+\definecolor{jade}{HTML}{006760}
+\definecolor{pale}{HTML}{EEF6F4}
+\setlength\parindent{0pt}
+\setlength\parskip{5pt}
+\setlength\abovedisplayskip{6pt}
+\setlength\belowdisplayskip{6pt}
+\setlength\abovedisplayshortskip{4pt}
+\setlength\belowdisplayshortskip{4pt}
+\renewcommand{\arraystretch}{1.16}
+\newcommand{\titleline}[1]{{\color{navy}\sffamily\bfseries\fontsize{21}{24}\selectfont #1\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\color{jade}\sffamily\bfseries\large #1\par}\nobreak}
+\newcommand{\result}[1]{\par\begingroup\setlength{\fboxsep}{8pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cf}[1]{[s^{#1}]}
+\newcommand{\kk}{\mathbf k}
+\newcommand{\av}{\mathop{\rm ord}}
+\newcommand{\dd}{\Delta}
+\raggedbottom
+\ifdefined\finishcopy\pagestyle{empty}\fi
+\begin{document}
+\titleline{One coefficient, read from both ends}
+\textit{A hand proof for the normal-direction calculation in the quartic--quintic case.}
+
+\result{If the fivefold structure exists, the moving normal direction meets the quadric direction at the other two points of the trisecant through the defect. This forces the whole line into both equations. The algebraic step uses just one cubic coefficient and coordinate reversal.}
+
+\sub{What we take from the geometric argument}
+Work over an algebraically closed field of characteristic zero. Suppose a quartic $F$ and a quintic $G$ cut out a fivefold structure supported on $C=[1:x:x^3:x^4]$ with its point at infinity. The earlier extreme-weight argument gives smoothness of $F$ at both endpoints. On the two charts use the transverse coordinates
+\[
+ v=y-x^3,\quad u=w-x^4-\tfrac32xv,\qquad
+ X=y/w,\quad u'=\tfrac12(x/w-X^3),\quad v'=2/w+X^4-3(x/w)X.
+\]
+Here the ambient coordinates are $[1:x:y:w]$ on the overlap. To first order $(u',v')=x^{-7}(u,v)$.
+
+We use the layer calculation of \S7a of \textit{Extreme weights}. Let $K$ be the ideal of $C$ on the intersection. The layers are the successive quotients of the saturations of $K^i$. Write $\mathcal L$ for the first positive layer and $D$ for the zero divisor of its square mapping to the second. The five layers are $\OO,\mathcal L,\mathcal L^2(D),\mathcal L^3(2D),\mathcal L^4(2D)$, with $(\deg\mathcal L,\deg D)=(-7,3)$ or $(-6,1)$. The direction is constant or linear, respectively, since $\mathcal L$ is a quotient of $\OO(-7)^2$. Each point of $D$ is singular on both surfaces, since on a smooth surface the intersection would be locally $5C$ with all layer products surjective. Hence $D$ misses the endpoints. We use just the following pole bounds. If $e$ generates the first layer and $m$ has zero first layer, in adapted transverse coordinates write
+\[
+ m=\phi(x)e^2+\psi(x)e^3\pmod{e^4}
+\]
+at the generic point. The pole divisor of $\phi$ is $D$, and that of $\psi$ is bounded by $3D$, in regular local frames. Indeed at a defect of multiplicity $j$, $e^2$ has order $j$ in the second layer and $m$ generates it. For a local parameter $h$, $h^jm-(h^j\phi)e^2$ lies in the third layer modulo the fourth, where $e^3$ has order $2j$. This proves the bounds.
+
+\sub{The constant direction disappears in one line}
+Write $(u,v)=(a,b)e$ to first order. Use $m=av-bu$ and the same linear frame on the other chart. Direct expansion to order two gives
+\[
+ \phi_\infty(1/x)=x^7(\phi+P_0),\qquad
+ P_0=\frac{3(2a+bx)(4a^2+b^2x^2)}{8x^5}.
+\]
+Let $d_0(x)$ cut out $D$. It has degree three and nonzero constant term. Since $d_0\phi$ is polynomial and $d_0(\phi+P_0)=O(x^{-4})$, the product
+$N=d_0(x)(2a+bx)(4a^2+b^2x^2)$ has zero coefficients in degrees $2,3,4$. Therefore
+\[
+ 0=[x^3](2a-bx)N=[x^3]d_0(x)(16a^4-b^4x^4)=16a^4[x^3]d_0.
+\]
+Thus $a=0$, and $[x^3]N=b^3 d_0(0)$ forces $b=0$, an impossibility.
+
+\newpage
+\titleline{The two orientations of the moving direction}
+Write $(u,v)=(a+bx,c+dx)e$ to first order, with $\Delta=ad-bc\ne0$. Let the unique defect be $p\ne0,\infty$. Leave $p$ free. The two hand calculations on pages 3 and 4 give the following conditions.
+
+\sub{1. The quadratic term leaves one parameter}
+Normalize $d=2b+c=1$ as on page 3. Put $A=2a$, $t=2b-c$, $Z=A+t^2$. Quadratic compatibility says
+\[
+ p(Z+5-3t)=3A+Z+2,\qquad p(3A+Z+2)=A(Z+5+3t),
+\]
+with all displayed factors nonzero. Multiply out $A((Z+5)^2-9t^2)=(3A+Z+2)^2$ and replace $t^2$ by $Z-A$. The $A^2$ terms cancel, leaving
+\[
+ A(Z^2-5Z+13)=(Z+2)^2.
+\]
+With $\rho=(Z-1)/3$, $D_0=\rho^2-\rho+1$, $E_0=\rho^2+2$, this gives
+\[
+ \boxed{\displaystyle A=\frac{(\rho+1)^2}{D_0},\qquad t^2=\frac{3\rho^2(\rho-1)}{D_0},
+       \qquad p=\frac{(\rho+1)(\rho+2+t)}{E_0}.}
+\]
+Indeed $D_0=0$ would force $\rho=-1$, a contradiction. Also $3A+Z+2=3(\rho+1)E_0/D_0\ne0$. Coordinate reversal followed by rescaling sends $(t,p)$ to $(-t,A/p)$ with $\rho$ unchanged.
+
+\sub{2. Read the same cubic condition twice}
+The coefficient on page 4 requires $\rho(3\rho^2P(\rho)+tV(\rho))=0$, with
+\[
+\begin{aligned}
+ P(\rho)&=2\rho^6-2\rho^5+11\rho^4-14\rho^3+31\rho^2-19\rho-4,\\
+ V(\rho)&=\rho^8+4\rho^7-7\rho^6+28\rho^5-18\rho^4+21\rho^3+39\rho^2+2\rho+4.
+\end{aligned}
+\]
+Reversal changes only the sign of $t$. If $\rho\ne0$, addition gives $P=0$. Then $t\ne0$, since otherwise $\rho=1$ and $P(1)=5$. Subtraction gives $V=0$. The following division table modulo $11$ rules this out. The first row lists the factors of $P/2$ in $\mathbf F_{11}[\rho]$.
+\[
+\begin{array}{c|cccc}
+ \text{factor}& \rho+2&\rho+4&\rho^2-5\rho+3&\rho^2-2\rho-1\\
+ \midrule
+ V\text{ remainder}&3&2&1-4\rho&5
+\end{array}
+\]
+The only root of $1-4\rho$ is $3$, which fails the corresponding quadratic. Both leading coefficients survive reduction, so coprimality holds over $\mathbf Q$ and hence in characteristic zero.
+
+\sub{3. The forced line}
+Now $\rho=t=0$, $A=p=1$ and $(a,b,c,d)=(1/2,1/4,1/2,1)$. In the double,
+\[
+ xy-w=-u-\tfrac12 xv=-\tfrac12(1+x+x^2)e\pmod{e^2}.
+\]
+At the primitive cube roots of unity the extra direction is tangent to the quadric. The derivatives of both surfaces then kill the whole tangent plane of the quadric. At $1$ both surfaces are singular. On the quadric write $F=(y-x^3)R$ and $G=(y-x^3)S$. Thus $R(x,1),S(x,1)$ vanish at all three cube roots of unity. Their degrees are at most one and two, respectively. Both surfaces contain the line $y=z,\ w=x$, contradicting the support.
+
+\newpage
+\titleline{Checking the overlap at infinity}
+\sub{Frames and the three quadratic coefficients}
+Use adapted variables
+\[
+\begin{array}{ll}
+m=(a+bx)v-(c+dx)u, & e=(du-bv)/\Delta,\\
+m'=(b+aX)v'-(d+cX)u', & e'=(-cu'+av')/\Delta .
+\end{array}
+\]
+Set $s=1/x$. To compute the three Laurent polynomials $P_*,Q_*,R_*$ below, assign weights one and two to $e,m$. Expand the chart formulas from page 1, keeping only the indicated orders.
+\[
+\begin{aligned}
+x^8m'&=m+P_* e^2+Q_* em/\Delta+R_* e^3+\cdots,\\
+x^6e'&=e+(T e^2+s m)/\Delta+\cdots,\qquad X=s+J e+\cdots .
+\end{aligned}
+\]
+Only $T=O(s)$ and $J=O(s^3)$ will matter. At second order in $m'=\phi_\infty(X)e'^2+\psi_\infty(X)e'^3$ one gets $\phi_\infty(s)=x^4(\phi+P_*)$. Thus $\phi+P_*=O(s^4)$. The polynomial part of $\phi$ in $x$ cancels that of $P_*$. Its sole finite pole is simple at $p$. Writing $L_i=\cf{i}P_*$ gives
+\[
+ \phi=-(P_*)_{\ge0\text{ in }x}-\frac{L_1}{x-p},\qquad
+ L_1\ne0,\quad L_2=pL_1,\quad L_3=pL_2.
+\]
+The coefficients from the first formula on page 4 are
+\[
+\begin{aligned}
+8L_1&=d(2ad+12b^2+16bc+9c^2),\\
+8L_2&=(2b+c)(8ad+12b^2+4bc+3c^2),\\
+8L_3&=2a(2ad+36b^2+16bc+3c^2).
+\end{aligned}
+\]
+In particular $a,d,2b+c$ are nonzero. Scale all four entries to give $2b+c=1$. The torus action on $x$ gives $(a,b,c,d,p)\mapsto(\lambda a,b,c,d/\lambda,\lambda p)$, so we can also set $d=1$. Substitution gives the two quadratic equations on page 2.
+
+Reversing $[z:x:y:w]$ to $[w:y:x:z]$ makes the new affine transverse pair $(v'/2,2u')$. Thus the linear coefficients become $(d/2,c/2,2b,2a)$ and $p$ becomes $1/p$. Rescale by $\lambda=2a$ to recover the normalization. This exchanges $2b$ and $c$ and sends $p$ to $A/p$.
+
+\sub{Why just one cubic coefficient suffices}
+Put $B=\phi+P_*$. At order three the chart change gives
+\[
+ x^{-10}\psi_\infty(s)=\psi+S,\qquad
+ S=R_*+\frac{Q_*\phi-2(T+s\phi)B}{\Delta}
+       +Jx^2\big(B'(x)+4B/x\big).
+\]
+The derivative is from the moving base coordinate $X$. Since $(x-p)^3\psi$ is polynomial and $\psi_\infty$ is regular at zero, $\cf4(1-ps)^3\Delta S=0$. In this coefficient the derivative drops out because $B=O(s^4)$. The simplification on page 4 uses only this coefficient in each orientation.
+
+\newpage
+\titleline{A worksheet for the cubic coefficient}
+\sub{Short products for the Taylor expansion}
+Write $U=a+bx$, $N=x(c+dx)$, $W=U+N/2$ and $L=W+N$. Use
+\[
+ \alpha=3W+xc,\qquad\beta=3U+a+xc/2,\qquad
+ \gamma=4U+3a+N/2+3xc/2 .
+\]
+The needed Laurent polynomials can be calculated without expanding the full change of variables.
+\[
+\begin{aligned}
+ x^5 P_*&=\alpha W^2-\beta WN,\\
+ x^5 Q_*&=(2\alpha W-\beta N)(b+xd/2)-\beta Wxd-\Delta xL,\\
+ x^9 R_*&=-\gamma W^3+3aW^2N-2Lx^5P_*.
+\end{aligned}
+\]
+To check these products take $q=(u+xv/2)/w$ and $n=xv/w$. Then $xX=1-q$ and exactly
+\[
+ x^3u'=q-n/2-3q^2/2+q^3/2,\qquad
+ x^4v'=n+3q^2-3qn-4q^3+q^4.
+\]
+Insert $u=Ue+bm/\Delta$, $v=(c+dx)e+dm/\Delta$ and $w=x^4+u+3xv/2$. Collect $e^2,em,e^3$ in $x^8m'$. The same identities with $u=ae,v=be$ give $P_0$ on page 1.
+
+\sub{Four coefficients to multiply}
+After normalization $P_* =3/(8s)+O(1)$ and $Q_*=3/4+O(s)$. In $\Delta S$ on page 3 put $\phi=B-P_*$. The coefficient multiplying $B$ is $Q_*-2(T+s\phi)=3/2+O(s)$.
+Also $\cf4(1-ps)^3\phi=0$ by the simple-pole formula. Therefore the entire test is
+\[
+ C_4-3pC_3+3p^2 C_2-p^3 C_1=0,\qquad
+ C_i=128\cf{i}\{\Delta R_*+(3/2-Q_*)P_*\}.
+\]
+For a check, set $a=A/2$, $b=(1+t)/4$, $c=(1-t)/2$, $d=1$ and replace $t^2$ by $Z-A$. The two columns give $C_i=f_i+t g_i$.
+{\small\[
+\begin{array}{c|ll}
+i & f_i & g_i\\ \midrule
+1&6A-10Z-80&54\\
+2&-3A-43Z-137&9(A+Z+11)\\
+3&-3A^2-4AZ-131A-Z^2-43Z-100&3(15A+5Z+7)\\
+4&-63A^2-18AZ-246A-3Z^2-22Z-29&6(2AZ-8A-3)
+\end{array}
+\]}
+\sub{The last substitution}
+Divide the test by $p^2$. Insert $Z=3\rho+1$ and the boxed values on page 2, using $1/p=D_0(\rho+2-t)/((\rho+1)E_0)$. Multiplication of entries $f+tg$ needs only the rule
+$(f,g)(h,k)=(fh+t^2gk,fk+gh)$. Collect the constant and linear terms in $t$ to get
+\[
+ (\rho+1)^2E_0^2D_0\left(\frac{C_4}{p^2}-\frac{3C_3}{p}+3C_2-p C_1\right)
+ =9\rho\big(3\rho^2 P(\rho)+t V(\rho)\big).
+\]
+This is the condition used on page 2. The denominators here are all nonzero by the quadratic relations.
+\end{document}

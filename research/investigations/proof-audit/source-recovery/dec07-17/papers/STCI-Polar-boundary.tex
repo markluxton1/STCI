@@ -1,0 +1,191 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,left=0.94in,right=0.94in,top=0.91in,bottom=0.90in,headheight=23pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{xcolor,booktabs,array,microtype,fancyhdr,hyperref}
+\usepackage{tikz}
+\definecolor{rust}{HTML}{B64E2E}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{sea}{HTML}{006D6B}
+\definecolor{grey}{HTML}{496172}
+\definecolor{mist}{HTML}{EBF5F2}
+\definecolor{rulecol}{HTML}{ACC6C7}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Differentiation and the boundary of plane-quadric moduli},pdfauthor={Research notes on the rational quartic}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{1.8em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}\textbf{STCI}\quad\color{grey}Geometry of complete intersections}
+\fancyhead[R]{\sffamily\small\color{grey}13 December 2026}
+\fancyfoot[L]{\sffamily\small\color{grey}Differentiation and plane--quadric moduli}
+\fancyfoot[R]{\sffamily\small\color{sea}\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{p#1}%
+{\color{sea}\sffamily\bfseries\small #1\quad / \quad #2\par}
+\vspace{2pt}{\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont #3\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\color{sea}\sffamily\bfseries\large #1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{10pt}
+\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\pagenote}[1]{\vfill{\color{rulecol}\hrule height .45pt}\vspace{4pt}{\color{grey}\small #1\par}}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Aff}{\mathbf A}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\Cyc}{\operatorname{Chow}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\trop}{\operatorname{Trop}}
+\newcommand{\ini}{\operatorname{in}}
+\newcommand{\qq}{\mathbin{/\mkern-6mu/}_{\mathrm{Ch}}}
+\newcommand{\sch}{sch\"on}
+\newcommand{\hubs}{h\"ubsch}
+
+\newcommand{\res}[2]{\href{#1}{#2}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1}{#2}}
+\newcommand{\Disc}{\operatorname{Disc}}
+\newcommand{\mult}{\operatorname{mult}}
+\newcommand{\pr}{\mathbf P}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\supp}{\operatorname{supp}}
+\begin{document}
+\color{ink}\raggedbottom
+\sect{01}{THE FOUR MAPS}{What differentiation detects}
+{\large Pulling the boundary of $M_{0,6}$ back along all four coordinate derivatives corrects the earlier generic contact on a coordinate line. The resulting moduli space still fails \sch ness.\par}
+
+Work over an algebraically closed field of characteristic zero with the trivial valuation. Use ordered equations modulo the diagonal torus of $\PP^3$. All plane coefficients are nonzero, so the plane fixes a unique frame. In this frame write
+\[
+ H=x_0+x_1+x_2+x_3,\qquad Q=\tfrac12 x^tAx,\qquad A=A^t.
+\]
+Our original open $M\subset\PP^9$ requires all entries of $A$, all principal minors and all chosen Chow coordinates of the intersection to be nonzero. The principal minors impose Newton nondegeneracy of the quadric on every face. We test strata of the moduli of pairs.
+
+\sub{What is pulled back}
+The polar plane $P_i=\partial_i Q$ has coefficient row $A_{i,*}$. For a pair of planes with the first normalized to $H$, the four coefficients of the second plane give four labeled points up to common scale. Marking $0,\infty$ gives the usual configuration in $M_{0,6}$. Thus
+\[
+ [Q]\dashrightarrow [H,P_i]
+ \longleftrightarrow
+ (0,\infty,A_{i0},A_{i1},A_{i2},A_{i3}).
+\]
+In the original coordinates the chain rule contributes a scalar to each polar, which is harmless projectively. Each row already has nonzero entries. Requiring all four maps to land in the interior amounts to removing the 24 hyperplanes
+\[
+ A_{ij}-A_{ik}=0,\qquad 0\le i\le3,\quad 0\le j<k\le3.
+\]
+Denote this open by $M_{\partial}$. Resolving the maps to $\overline M_{0,6}$ can record collisions on exceptional divisors. The common open remains the same.
+
+\sub{The earlier contact on a coordinate line}
+Put $c=Q(e_0-e_1)$, $s_1=Q(e_1)$ and $h=A_{10}-A_{11}$. The edge discriminant is
+\[
+ \det A_{01,01}=4s_1c-h^2.
+\]
+The derivative map for $i=1$ supplies exactly $h$. The other endpoint supplies $h+2c$. These distinguish the previously lost first-order direction.
+
+\fact{\textbf{A stronger negative test.} Even requiring every pair $[P_i,P_j]$ to lie in the $(1,1)$ interior leaves the obstruction on pp.\ 2--3. These extra pairwise tests invert the $2\times2$ minors of $A$.}
+
+\pagenote{This calculation uses the original Newton conditions. With only input and output coordinates and the four row tests, the open is a connected arrangement complement and is \hubs{} by \res{https://arxiv.org/abs/math/0702505}{Hacking--Keel--Tevelev, Thm.\ 1.12}. The circuits relating each Chow square to two diagonal entries and their cross term connect the coordinate basis.}
+
+\sect{02}{AN EXPLICIT BOUNDARY POINT}{A quadric cone with a moving vertex}
+Consider the coordinate plane $\Pi=\{x_3=0\}$. Let $Z_3$ consist of quadrics with a vertex somewhere on $\Pi$, meaning $\ker A\cap\langle e_0,e_1,e_2\rangle\ne0$. A general such quadric has rank three. Both the full quadric and its restriction to $\Pi$ are singular. The plane $H$ can avoid the vertex.
+
+\sub{The derivative configurations stay in the interior}
+Use the following boundary representative in the chart $A_{00}=1$.
+\[
+ A_*=
+ \begin{pmatrix}
+ 1&2&-3&-4\\
+ 2&-3&1&-1\\
+ -3&1&2&5\\
+ -4&-1&5&-2
+ \end{pmatrix},
+ \qquad \ker A_*=k(1,1,1,0)^t.
+\]
+Each row has four distinct nonzero entries. The entire matrix of $2\times2$ minors, with rows and columns indexed by $01,02,03,12,13,23$, has no zero.
+\[
+ \begin{pmatrix}
+ -7&7&7&-7&-14&7\\
+ 7&-7&-7&7&14&-7\\
+ 7&-7&-18&7&-8&26\\
+ -7&7&7&-7&-14&7\\
+ -14&14&-8&-14&5&3\\
+ 7&-7&26&7&3&-29
+ \end{pmatrix}.
+\]
+The principal minors of size three are $(0,77,77,77)$ in order $012,013,023,123$. The full determinant vanishes. These are the only two vanishing principal minors.
+
+\sub{Checking the original Chow boundary}
+Let $c_{ij}=Q(e_i-e_j)$ and set $(S_1,S_2,S_3)=(c_{01}+c_{23},c_{02}+c_{13},c_{03}+c_{12})$. For line coordinates $p_{ij}$ the Chow form is $Q(y)$ with $y_i=\sum_j p_{ij}$. Expansion yields the six $c_{ij}$ and the twelve $c_{ij}+c_{ik}-c_{jk}$ up to sign, using $j<k$ distinct from $i$. In the remaining weight use $2S_i-S_j-S_k$ for $i=1,2$, where $\{i,j,k\}=\{1,2,3\}$, eliminating $p_{03}p_{12}$ by the Pl\"ucker relation.
+
+Here $2c=(-6,9,7,-3,-3,-10)$ and $2S=(-16,6,4)$. All twenty tests pass, as does the third choice $i=3$ occurring in row coordinates for the test line.
+
+\fact{The plane section is smooth at this boundary example. Its Hessian determinant after eliminating $x_3$ is $693$. The two vanishing discriminants concern the quadric and its coordinate plane restriction.}
+
+\pagenote{All checks are in characteristic zero. The explicit example certifies nonemptiness of the open pieces used on p.\ 3. The argument on p.\ 4 also works for a different fixed weight basis of nonzero Chow coordinates, by avoiding those hyperplanes generically.}
+
+\sect{03}{THE SCHEME OF THE STRATUM}{The entire boundary stratum is doubled}
+Write $A_{I,J}$ for the submatrix in rows $I$ and columns $J$. Put
+\[
+ \begin{aligned}
+ r&=\det A_{01,01},& d&=\det A_{012,012},& e&=\det A_{013,013},\\
+ p&=\det A_{012,013},& D&=\det A. &&
+ \end{aligned}
+\]
+On the chart $A_{00}=1$ with $r,e$ invertible, $d$ and $p$ replace $A_{22}$ and $A_{23}$ as coordinates. Each is affine linear in its own entry with coefficient $r$. Write $z$ for the other seven coordinates. The Schur complement of the $01$ block is
+\[
+ \frac1r\begin{pmatrix}d&p\\p&e\end{pmatrix},
+ \qquad\text{so}\qquad rD=de-p^2.
+\]
+Here $r,e$ depend only on $z$. A kernel vector in $\Pi$ exists precisely when $d=p=0$. Consequently $(d,D)=(d,p^2)$, giving contact of order two along $Z_3$.
+
+\sub{Keeping the ratio of the two discriminants}
+All defining equations of the open are inverted in a polynomial chart. The distinct irreducible factors give a basis of units modulo constants by unique factorization. The two determinants $d,D$ are distinct primes, as follows from irreducibility of the symmetric corank-one locus and simple vanishing there. All other factors are units near $A_*$.
+
+Give $d,D$ weight one and all other unit generators weight zero. In the toric chart for this ray retain $\lambda=D/d$ as a unit. The equation for the closure is
+\[
+ p^2=d(e-r\lambda).
+\]
+It is monic in $p$, so there is no $d$-torsion. The remaining graph coordinates merely localize the chart. Setting $d=0$ thus gives the scheme-theoretic orbit intersection
+\[
+ \boxed{\displaystyle U\times\G\times\operatorname{Spec} k[p]/(p^2)}
+\]
+for a nonempty open $U\subset\Aff^7_z$. Equivalently, setting $d=tY,D=tW$ with $Y,W$ units gives $p^2=t(eY-rW)$. Its special fiber is the stratum times one more torus factor. This computes the full intrinsic initial scheme and rules out \sch ness in every torus embedding.
+
+\fact{\textbf{A numerical check.} Add $u$ to entry $22$ of $A_*$ and $v$ to entries $23,32$. Then $d=-7u$, $p=-7v$, $D=77u+7v^2$. The arc $(u,v)=(t^2,t)$ gives $D/d=-12$ and $p=-7t$. Its first-order parameter is invisible in the two determinant orders.}
+
+\pagenote{For the determinant identity see \res{https://arxiv.org/abs/1710.07175}{Boege--D'Alì--Kahle--Sturmfels, \emph{The geometry of gaussoids}}, \S2. The \sch{} criterion used here is \res{https://www.ma.imperial.ac.uk/~dhelm/monodromy.pdf}{Helm--Katz, Prop.\ 3.10}, together with \res{https://arxiv.org/abs/0902.2009}{Luxton--Qu, Lemma 2.13} for passage to the intrinsic torus.}
+
+\sect{04}{THE MISSING DIVISOR}{Why the first possible degree is three}
+\sub{No collection of linear and quadratic cuts suffices}
+For each $i$ let $Z_i$ parametrize quadrics with a nonzero kernel vector in $x_i=0$. It is irreducible of dimension seven. Indeed the incidence of a vector line $[v]\in\PP^2$ and a symmetric $A$ satisfying $Av=0$ is a $\PP^5$-bundle over that plane, and the kernel line is unique at rank three.
+
+Every symmetric matrix of rank at most two belongs to every $Z_i$, since its kernel meets each coordinate hyperplane. In particular every line joining two rank-one symmetric matrices is contained in $Z_i$. Rank-one matrices span the vector space of symmetric matrices. Thus a linear form vanishing on $Z_i$ is zero. A quadratic vanishing there has polarization zero on every pair of rank-one matrices, so it too is zero.
+
+\fact{Every finite union of hypersurfaces of degree one or two in the framed $\PP^9$ misses a dense open of each $Z_i$. There the calculation on p.\ 3 is unchanged. This rules out all such additions to $M$, including every pairwise test of fixed polar planes.}
+
+\sub{The cubic from three polar planes}
+On $e\ne0$, $P_0,P_1,P_3$ meet at a unique point. Its $x_3$ coordinate vanishes exactly when
+\[
+ p=\det A_{013,012}=0.
+\]
+This is a Chow coordinate of a triple intersection of planes. Equivalently it is, up to sign, the $23$ entry of the adjugate of $A$, so it is a coefficient of the dual quadric on $D\ne0$.
+
+Locally, inverting $p$ provides the missing first-order function. For positive weights on $d,D,p$, the initial equation of $de-rD-p^2=0$ must have at least two terms. At least one of $d,D$ occurs linearly with invertible coefficient. Its derivative gives smoothness, and the rescaled equation is flat since its reduction is nonzero. This settles this generic contact.
+
+\sub{Which cubics can meet these centers generically?}
+In characteristic zero the ideal of the rank-at-most-two symmetric locus is generated by the $3\times3$ minors. Thus every cubic containing $Z_i$ is a linear combination of adjugate entries. On rank-three matrices with kernel $kv$, the adjugate is proportional to $vv^t$. The associated quadratic in $v$ must vanish for $v_i=0$, hence must be divisible by $v_i$.
+
+It follows that the cubics through $Z_i$ form the span of row $i$ of the adjugate. The only cubic through both $Z_i$ and $Z_j$ for $i\ne j$, up to scale, is the $ij$ entry. No nonzero cubic covers three centers. Global sufficiency of the cubic additions remains unproved.
+
+\pagenote{For the ideal statement apply \res{https://arxiv.org/abs/1011.5867}{C.\ Raicu, \emph{Secant varieties of Segre--Veronese varieties}, Thm.\ 4.1} to the second Veronese of $\PP^3$. The elementary degree bound above is independent of that theorem.}
+\end{document}
