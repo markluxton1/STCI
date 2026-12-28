@@ -9,6 +9,10 @@ before the technical details. Distinguish discovery, proof and significance.
 A failed conjecture can expose a hidden assumption. A correct exclusion
 can leave our understanding unchanged.
 
+Define objects and new notation before using them. When explaining a
+construction, give its defining map or equations and identify the objects
+they relate; names, degree counts or links alone do not explain it.
+
 **Mathematical economy.** Prefer the simplest noncomputational argument
 that explains why something happens. Keep the hypotheses and detail
 that make the explanation work. Extra machinery, calculations and case

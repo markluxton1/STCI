@@ -52,5 +52,7 @@ in existing PR/handoff. Prefer Git history over precautionary backup branches
 or tracking registers. Safely fast-forward local main and return primary
 checkout to it when active work permits. Verify final branches, worktrees,
 main alignment and remaining edits. Briefly report removal and retained
-work with purpose and next action. Routine cleanup is the lead's responsibility;
+work with purpose and next action. Do not append an unchecked mathematical-status
+summary. If one is needed, recover it from the integrated canonical owner,
+not a retired branch or PR body. Routine cleanup is the lead's responsibility;
 escalate only unresolved content, ownership or authority.
