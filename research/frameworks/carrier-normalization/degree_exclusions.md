@@ -31,9 +31,12 @@ Begin with [Ellia, Theorems 12, 15 and Corollary 16](../../literature/README.md#
  (4,7),(6,26),(12,18),(10,28),(9,48),
  (22,50),(20,67),(19,84),(18,118),(17,220).
 \]
-The complete quartic exclusion removes \((4,7)\) for the fixed embedding. Outside the remaining nine pairs, any sole-supported CI has a common singular point of its original generators. These are eligible primitive pairs, not examples, and the unrestricted common-singular-point statement is not established.
+The complete quartic exclusion removes \((4,7)\) for the fixed embedding.
+The [full polar cut](../../results/shared_singularity.md) now rules out
+primitivity for that embedding in all degrees in characteristic zero.
+Every hypothetical defining pair must share a singular point on the curve.
 
-The correct all-degree division is by the **actual generic transverse embedding dimension**. The [normal replacement theorem](../../arguments/carriers/normal_carrier_divisor_geometry.md#47-unequal-degree-pairs-can-acquire-an-actual-normal-carrier) (independently reconstructed on November 23, 2026 at the scope recorded in the linked proof owner) treats all \(a\le b\), including pencils: a general degree-\(b\) generator of the same ideal is normal integral exactly when some generator has generic order one. For generic multiplicity \(m>1\) this means the CI is generically curvilinear. The primitive subclass has no defect anywhere; the quasiprimitive subclass has a finite common-singular divisor. With both orders at least two, no normal member is obtainable in this generator system, and the full normal-cone/actual-source geometry is essential.
+The correct all-degree division is by the **actual generic transverse embedding dimension**. The [normal replacement theorem](../../arguments/carriers/normal_carrier_divisor_geometry.md#47-unequal-degree-pairs-can-acquire-an-actual-normal-carrier) (independently reconstructed on November 23, 2026 at the scope recorded in the linked proof owner) treats all \(a\le b\), including pencils: a general degree-\(b\) generator of the same ideal is normal integral exactly when some generator has generic order one. For generic multiplicity \(m>1\) this means the CI is generically curvilinear. A generically curvilinear pair must have a finite nonempty common singular divisor. With both orders at least two, no normal member is obtainable in this generator system, and the full normal-cone/actual-source geometry is essential.
 
 Thus all \((5,b)\) and \((6,6)\) candidates are in the finite-defect branch, and \((6,8)\) is the first numerical pair admitting the entirely-thick order pattern under the existing graph bounds. Ellia's uniform marked ADE theorem is stronger in the everywhere-primitive subclass, while the replacement theorem allows arbitrary finite nonprimitive behavior.
 

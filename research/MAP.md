@@ -6,6 +6,20 @@ For the fixed rational quartic \(C_0\subset\mathbf P^3\) in characteristic zero,
 
 The [quartic–quintic counterexample](results/quartic_quintic_nonzero_first_moment.md) resolves the universal first-moment question. Its two opposite marks carry unequal multiplicities, giving \(M_1=1\). The [Chow realization framework](frameworks/chow-realization/index.md#current-research-direction) compares the embedded source with the cycle and its projection. The [geometric synthesis](arguments/torus/geometry_of_translated_intersections.md) records which restrictions on an actual mate still force balance.
 
+The [consolidated roadmap](investigations/proof-audit/unrestricted-roadmap.md)
+uses the [least-surface socle criterion](results/least_surface_socle_bound.md)
+as the principal intrinsic recognition result. The
+[moving predecessor](results/moving_predecessor_and_attachment.md)
+connects it to the actual equations and multiplication. The
+[attachment discrepancy](results/residual_attachment_and_socle.md),
+[canonical-degree jump](results/canonical_degree_and_attachment.md)
+and [factorization test](results/factoring_on_the_full_attachment.md)
+are specific residual comparisons. The
+[auxiliary-pencil optimum](results/optimizing_the_socle.md) measures
+the same normalized Hodge condition as the established carrier matrix,
+not a separate obstruction.
+
+
 Use the [research index](INDEX.md) for exact proof routes and the
 [active front door](investigations/proof-audit/open-items.md) for current work.
 The map routes to mathematical owners; the strategic queue alone ranks tasks.

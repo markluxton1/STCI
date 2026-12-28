@@ -7,6 +7,10 @@ scope: "#scope"
 bridges: "#bridges"
 relations:
   - kind: uses
+    from: [STCI-R-0200, STCI-R-0202, STCI-R-0203, STCI-R-0204, STCI-R-0205, STCI-R-0206, STCI-R-0207, STCI-R-0212, STCI-R-0214, STCI-R-0215, STCI-R-0216, STCI-R-0218, STCI-R-0219, STCI-R-0220, STCI-R-0224]
+    to: [STCI-F-0005]
+    at: "#varying-the-carrier-and-the-cut"
+  - kind: uses
     from: [STCI-R-0075, STCI-R-0076, STCI-R-0114]
     to: [STCI-F-0005]
     at: "#projection-polarization-and-low-degree-scopes"
@@ -36,6 +40,41 @@ The companion developments [carrier descent](carrier_descent.md),
 [open carrier cases](open_carrier_cases.md) collect the geometric orientation,
 scoped low-degree exclusions, and remaining interfaces. Proofs remain in
 their cited sources. The full-inverse-support and descent questions below remain open outside their covered cases.
+
+## Varying the carrier and the cut
+
+For unrestricted existence in characteristic zero one may change
+the ideal by [power replacement](../../arguments/carriers/general_surfaces_and_deep_jets.md).
+This permits integral surfaces smooth off the curve, with resolved
+irregularity zero. On these the [corrected numerical relation](../../results/branch_leading_coefficients.md)
+with all branch orders positive suffices after a power. The
+[auxiliary pencil comparison](../../results/branch_pencil_variation.md)
+tests prescribed proportions by moving leading ratios. A
+[divided first normal form](../../results/normal_symbol_pencil.md)
+can expose additional poles where entire fibers occur. The
+[unrestricted criterion](../../results/unrestricted_pencil_test.md)
+and [optimal lower and upper bounds](../../results/optimizing_the_socle.md)
+state exactly which proportions suffice. A fixed finite set of pencils
+need not certify the numerical relation.
+
+Under [deep changes](../../results/high_order_surface_intersections.md)
+of surface, compare the [location of the zeros](../../results/special_multipliers_and_residual_contact.md)
+with the [normal derivative on repeated components](../../results/repeated_residual_and_normal_derivative.md).
+The [full product condition](../../results/factoring_on_the_full_attachment.md)
+has an [interpretation at transverse attachments](../../results/contact_and_the_first_neighborhood.md).
+[Successive replacements](../../results/two_successive_surface_replacements.md)
+can concentrate contact on a moving curve. Compare changes at
+[old singular fibers](../../arguments/carriers/changes_at_old_fibers.md)
+and the [family with prescribed singularities](../../results/moving_prescribed_singularities.md).
+
+To keep a specified cut, the [socle line](../../results/socle_and_branch_variation.md)
+also measures its local generation. Given its predecessor on the
+surface, use the [product of ideals](../../results/carrier_predecessor.md)
+or, when the predecessor ideal is invertible over the relevant
+algebra, the [partial normalization and double curve](../../results/partial_normalization_predecessor.md).
+The [generic quadric pencil](../../arguments/carriers/branch_conductor_and_pencil.md)
+retains the marked local ring and off-curve descent for questions in
+a prescribed degree.
 
 ## Normalization and full inverse support
 
@@ -146,36 +185,16 @@ The stronger [complete-intersection Picard saturation](../../arguments/carriers/
 
 The [fixed-defect theorem](../../arguments/carriers/normal_carrier_divisor_geometry.md#the-exact-defect-budget-is-concentrated-at-common-singularities) identifies the support of the actual top-socle divisor with the common first-symbol divisor, independent of moving-root existence. The [reduced-gcd test RG1](../../arguments/carriers/normal_carrier_divisor_geometry.md#reduced-common-first-normal-divisor-a-uniform-marked-ade-and-rank-test) extracts the universal local ADE and global duality/rank mechanism from the sextic proof, and gives the RG2 congruence \(\gcd_{\varpi\mid m}(\varpi-1)\mid4(a+b)-14\), with the gcd over prime divisors. It forces a nonreduced common first-normal divisor in the hypothetical generically curvilinear \((14,14)\) case as well as the prime-\(1\bmod4\) cases. The fixed-defect and RG1 extensions are covered by the scoped independent reconstruction recorded in their proof owner. The precise scopes, remaining strata and arithmetic factor thresholds are in the [degree-exclusion synthesis](degree_exclusions.md#normal-carrier-replacement-across-unequal-defining-degrees).
 
-**Classical primitive starting point.**
-[Ellia (2015), Theorems 12 and 15,
-Corollary 16](../../literature/README.md#ellia)
-already gives stronger uniform
-marked \(A_n^k\) normal
-surface geometry for a
-**primitive** CI and a
-finite list of ten primitive
-rational-quartic degree pairs.
-None has a degree-five
-generator or is \((6,6)\).
-Consequently every
-hypothetical pair of those
-degrees has a
-**common singular point on
-\(C_0\)**; for quintic
-pairs the intersection
-is generically curvilinear
-but nonprimitive at
-finitely many points.
-This does **not** prove the
-unrestricted common-singular
-point assertion. The new
-all-degree Bertini lemma allows
-those finitely nonprimitive
-points, whereas Ellia's
-stronger primitive theorem
-requires a smooth containing
-surface locally at
-**every** point.
+**Shared singularities.** [Ellia's primitive theorem](../../literature/README.md#ellia)
+restricts the degrees of an everywhere primitive rational-quartic
+intersection. For the fixed embedding in characteristic zero,
+[the polar cut including its finite correction](../../results/shared_singularity.md)
+rules out that possibility in all degrees. If some first symbol is
+nonzero, the two equations have a finite nonempty common singular
+locus on the quartic. The normal replacement above retains the
+underlying ideal in this case. If both first symbols vanish identically,
+one can instead change the scheme by the
+[power construction](../../arguments/carriers/general_surfaces_and_deep_jets.md#retaining-a-mate).
 
 For degree five, the [December 21 preprint](../../literature/quintic_preprint_comparison.md)
 claims all-mate exclusion for every integral quintic. The following

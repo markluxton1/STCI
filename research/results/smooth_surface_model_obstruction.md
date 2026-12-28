@@ -267,8 +267,9 @@ give no such surface.
 ## Limitations
 
 Primitivity requires a smooth surface locally at each point of \(C\).
-Whether these local charts occur for a sole-support pair in the surviving
-primitive degree types remains open. Abstract primitive multiple curves
+For the fixed embedding in characteristic zero the
+[polar proof](shared_singularity.md) now excludes such charts covering
+the whole curve in any sole-support pair. Abstract primitive multiple curves
 can extend by one as abstract curves. For a primitive complete
 intersection the section bound above describes the cost of doing so
 for its given polarization. [Ellia, definition and Corollary 16](https://arxiv.org/abs/1409.3801) ·

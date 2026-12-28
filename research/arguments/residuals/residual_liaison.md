@@ -606,3 +606,11 @@ constructs families retaining residual components after a multiplicity
 increase. Here the entire residual degree specializes onto \(C_0\).
 The special full primary part is \(X\) itself. The limit \(X:C_0\)
 records the lower curve of degree \(ab-4\) retained through this jump.
+
+For what the limit must do to the low equations see
+[the equation module on the fixed curve](../../results/moving_predecessor_and_attachment.md).
+The [moving-side determinant](../../results/limiting_attachment_and_top_multiplication.md)
+records the limit of the full attachment. Before collision,
+[the tangent calculation](moving_quartic_tangent.md) and
+[trace subtraction](../../results/trace_and_residual_motion.md)
+work with an arbitrary smooth integral residual.

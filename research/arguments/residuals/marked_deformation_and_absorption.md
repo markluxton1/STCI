@@ -898,6 +898,12 @@ primary component to the special once-link. A fixed embedded primary
 component cannot make this jump.
 [Last-residual proof](residual_liaison.md#specializing-the-last-residual-quartic) ·
 [Fixed-predecessor theorem](../../results/penultimate_coordinate_sections.md).
+For the required change in a moving primary part, use
+[the last quotient in families](../../results/moving_predecessor_and_attachment.md)
+and [the limiting full attachment](../../results/limiting_attachment_and_top_multiplication.md).
+Before a collision, [fixed traces](../../results/trace_and_residual_motion.md)
+recover a smooth residual and [canonical degree](../../results/canonical_degree_and_attachment.md)
+measures the difference between the two attachment lengths.
 
 These are concrete open interfaces. The existence of partial absorption,
 vanishing of selected tangent classes, nonvanishing of an obstruction

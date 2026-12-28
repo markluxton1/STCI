@@ -6,6 +6,32 @@ This ledger records the scope actually used in the research report. A source is
 not listed as settling more than its hypotheses permit. “No later resolution
 found” is a documented search result, not a proof that no unindexed work exists.
 
+The [unrestricted review](../investigations/proof-audit/unrestricted-review.md)
+uses two further comparisons. [Cifani, Pirola and Schlesinger,
+Proposition 2.4 and Corollary 2.7](https://arxiv.org/pdf/2104.05576#page=6)
+relate the normal sequence and the functional of a divisor on a
+smooth surface. The [product test](../results/factoring_on_the_full_attachment.md)
+works on an actual hypersurface cut, including singular surfaces.
+[Ghezzi, Goto, Hong and Vasconcelos, Theorem 2.2 and Definition 2.3](https://arxiv.org/pdf/1701.05592#page=3)
+give the local canonical degree. Its [attachment and specialization formulas](../results/canonical_degree_and_attachment.md)
+use linkage and the socle in a family of embedded thickenings.
+For [descent of normal directions](../results/rescaling_and_descent_of_normal_forms.md)
+the restriction of a finite cover to a moving coefficient
+curve uses [Poonen and Slavov, Theorem 1.5](https://arxiv.org/pdf/2001.08672#page=2).
+[Favre and Jonsson, Example 3.14](https://www.numdam.org/item/10.5802/aif.1985.pdf#page=17)
+illustrate why a totally invariant point alone need not force
+homogeneous affine equations.
+
+**Punctual order-lowering baseline (December 28 comparison).** M. Granger,
+[*Géométrie des schémas de Hilbert ponctuels*](https://doi.org/10.24033/msmf.293),
+Mémoires de la SMF 8 (1983), proves over the complex plane that an ideal
+of finite colength and order at least two can deform, preserving colength
+and punctual support, to order one less. See the [primary source](https://smf.emath.fr/publications/geometrie-des-schemas-de-hilbert-ponctuels).
+This addresses the underlying geometric local question, not descent over
+k(C), prescribed leading homogeneous equations, or simultaneous ambient
+lifting in degrees a,b. Those are the distinct issues in R-0225/R-0226.
+Compare [Granger's examples and strata](https://archive.numdam.org/item/10.24033/msmf.293.pdf).
+
 The November 20, 2026 joint review of PRs #168 and #169 freshly checked
 the primary sources cited below for Jordan type, embedded multiple curves,
 conductor duality, common-factor blowups and actual-pair coregularity.
@@ -545,7 +571,12 @@ primitive setting**.
 
 The [all-degree normal replacement theorem](../arguments/carriers/normal_carrier_divisor_geometry.md#47-unequal-degree-pairs-can-acquire-an-actual-normal-carrier) uses classical characteristic-zero Bertini smoothness ([Kleiman 1997, Theorem 4.1](https://arxiv.org/abs/alg-geom/9704018)), Serre's criterion and hypersurface connectedness. Neither a non-pencil hypothesis nor prior integrality is required. It allows nonprimitive special points and equal or unequal degrees. This is a direct application of classical theory, not a new foundational Bertini result. Ellia's primitive theorem is stronger within its hypotheses. Simple first-symbol roots give the standard marked \(A_{r-1}\) germs of Ellia's Definition 8 and Lemma 10; the [reduced-gcd argument](../arguments/carriers/normal_carrier_divisor_geometry.md#reduced-common-first-normal-divisor-a-uniform-marked-ade-and-rank-test) uses this local geometry outside the everywhere-primitive case, combining it with the actual CI defect budget. The generalization was independently reconstructed in the scoped November 23 carrier review.
 
-The complete quartic exclusion removes \((4,7)\) from the ten eligible primitive pairs. Thus **outside the remaining nine pairs**, a hypothetical CI has a common singular point on \(C_0\). In the generically curvilinear branch this means a nonempty finite nonprimitive locus; if both generators have higher generic order then nonprimitivity is already generic. No primitive existence is claimed within the nine pairs, and the unrestricted common-singular assertion remains open.
+For this fixed quartic the [polar proof](../results/shared_singularity.md)
+excludes every primitive pair in characteristic zero, independently of
+the list. It compares the required Jacobian length to the full polar
+base, including its finite part. Thus the nonprimitive locus is finite
+and nonempty in the generically curvilinear situation and is the whole
+quartic when both surfaces have higher generic order.
 
 **Local and global smooth surface models.** Ellia's primitive hypothesis
 allows the smooth surface to vary from point to point. Drézet's abstract

@@ -11,7 +11,7 @@ relations:
     to: [STCI-F-0003]
     at: "#exceptional-geometry-and-components-downstairs"
   - kind: uses
-    from: [STCI-R-0148, STCI-R-0151]
+    from: [STCI-R-0148, STCI-R-0151, STCI-R-0201, STCI-R-0207, STCI-R-0210, STCI-R-0217, STCI-R-0221, STCI-R-0222, STCI-R-0223, STCI-R-0225, STCI-R-0226]
     to: [STCI-F-0003]
     at: "#classical-primitive-exclusion-and-the-fixed-nonprimitive-defect"
   - kind: uses
@@ -207,55 +207,44 @@ source conditions in this comparison.
 
 ### Classical primitive exclusion and the fixed nonprimitive defect
 
-[Ellia's primitive CI theorem](../../literature/README.md#ellia)
-is a **stronger existing
-starting point** than a
-generic normal-form
-enumeration: a primitive
-STCI on a smooth rational
-quartic must occur among
-ten explicit degree pairs,
-none with degree five or
-equal pair \((6,6)\).
-Therefore every hypothetical
-\((5,b)\) or \((6,6)\)
-sole-support pair has a
-point of \(C\) where
-**both defining surfaces
-are singular**. For a
-quintic generator the
-other equation's generic
-curvilinear intersection
-can still be primitive
-away from finitely many
-such points; the
-nonprimitive locus is
-not an optional special
-case. The unrestricted
-common-singular-point
-statement in all defining
-degrees remains **unproved**.
+For the fixed embedding in characteristic zero the
+[polar calculation](../../results/shared_singularity.md) forces a
+common singularity in any defining pair. It includes the finite
+contribution of the polar base. This closes the everywhere primitive
+possibility left by [Ellia's finite list](../../literature/README.md#ellia).
+The common singular locus is finite and nonempty for a generically
+curvilinear pair and is all of \(C\) when both first symbols vanish.
 
-In each of the nine primitive degree pairs surviving the quartic exclusion,
-the putative multiple curve would have only local smooth surface charts.
-[R-0148](../../results/smooth_surface_model_obstruction.md) rules out a
-global smooth quasi-projective surface model even after forgetting the
-embedding. It also rules out a single smooth surface in the given ambient
-formal completion. The failure is already visible at the
-[next layer](../../arguments/normal-geometry/complete_intersection_next_layer.md).
-In the given embedding an everywhere primitive intersection acquires
-a positive defect in every pure generically curvilinear enlargement
-by one. No supported locally Gorenstein enlargement of that length
-exists in this \(\mathbf P^3\). On an abstract primitive extension
-every lift of the hyperplane bundle has at most three sections.
-Whether the two defining surfaces must share a singular point in the
-nine remaining primitive types is open.
+Before a last collision use [fixed traces](../../results/trace_and_residual_motion.md)
+and the [equation module along the reduced curve](../../results/moving_predecessor_and_attachment.md).
+At the limit compare [top normal multiplication](../../results/limiting_attachment_and_top_multiplication.md)
+with the [canonical degree of the predecessor](../../results/canonical_degree_and_attachment.md).
+The latter comparison requires generic curvilinearity of the
+special pair. When both equations are singular along the curve,
+[lower-order perturbations](../../results/normal_order_and_first_trace.md)
+can pass all first traces. [Rescaling an actual motion](../../results/rescaling_and_descent_of_normal_forms.md)
+adds a choice of directions over the function field.
+
+The [smooth-model argument](../../results/smooth_surface_model_obstruction.md)
+and its [next-layer comparison](../../arguments/normal-geometry/complete_intersection_next_layer.md)
+distinguish local smooth charts, a single formal surface and an
+abstract embedding in a smooth surface. The impossibility of a
+one-step locally Gorenstein enlargement in the given embedding still
+applies at the nonprimitive points. Primitivity of a shorter truncation
+or of a strict transform has to be tested on that object separately.
 
 At the incoming step the four coordinate sections lift even across a
 common singular point. There the predecessor has Cohen–Macaulay type
 two. The restricted equation module recovers the common zero scheme
 and the unique quotient line under the actual proper-pair hypothesis.
 [Incoming section and equation module theorems](../../results/penultimate_coordinate_sections.md).
+
+For an integral surface and a generic principal equation, the
+[socle line of the pure closure](../../results/socle_and_branch_variation.md)
+measures whether the equation globalizes. On a surface normal off the
+curve its [growth under powers](../../results/socle_growth_under_powers.md)
+uses the largest required vanishing on any sheet above each point.
+A bounded error can persist in the choice of generic unit.
 
 The [early fifth-coordinate result](../../results/early_fifth_coordinate_loss.md)
 couples the actual equations to the pure truncation graph in \(\mathbf P^4\):

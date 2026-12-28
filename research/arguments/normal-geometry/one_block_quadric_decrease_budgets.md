@@ -59,6 +59,9 @@ If all drops have the same degree, \(\delta_1=0\) and effectivity force every \(
 (la-16)(lb-16)=4(l^2-14l+64).
 \]
 For \(a,b\ge5\), \(1\le l\le7\). The right side never vanishes, so this mechanism alone allows only finitely many degree pairs.
+The [shared-singularity theorem](../../results/shared_singularity.md)
+excludes equal drops for an actual sole-support CI on this quartic
+in characteristic zero. Therefore at least one extra loss occurs.
 
 ## 3. Why consecutive extra losses compete
 

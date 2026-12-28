@@ -107,6 +107,14 @@ should carry the marked section or pairing, not just a numerical index.
 
 ## How to compare the remaining routes
 
+For the unrestricted question the [general roadmap](../../investigations/proof-audit/unrestricted-roadmap.md)
+starts with the two equations even when their intersection contains
+a residual. [Attachment equality](../../results/residual_attachment_and_socle.md)
+detects a factorization on an integral carrier, and
+[pencil variation](../../results/optimizing_the_socle.md)
+bounds the excess attachment for a whole set of possible orders.
+The comparisons below explain the roles of the other approaches.
+
 - **Track the marked section when it exists.** Opposite-cut
   comparisons and an actual mate restriction can account for balance
   on particular source classes. The normalized norm and trace also

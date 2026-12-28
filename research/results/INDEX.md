@@ -215,3 +215,57 @@ mathematical rank.
 - [STCI-R-0198 — Quartic interpolation through a generic triple and the fivefold numerical layers](triple_quartic_interpolation.md).
 
 - [STCI-R-0199 — Early weighted fivefold obstruction and arbitrary-degree connecting-map test](fivefold_weighted_trace.md).
+
+- [STCI-R-0200 — Leading coefficients on inverse curves and the cost of extending sections](branch_leading_coefficients.md).
+
+- [STCI-R-0201 — A shared singular point is necessary on the rational quartic](shared_singularity.md).
+
+- [STCI-R-0202 — Testing possible mate orders by the variation of auxiliary pencils](branch_pencil_variation.md).
+
+- [STCI-R-0203 — What the next normal coefficient adds to a pencil through the quartic](normal_symbol_pencil.md).
+
+- [STCI-R-0204 — One inequality for unrestricted existence on the fixed quartic](unrestricted_pencil_test.md).
+
+- [STCI-R-0205 — Extending an embedded predecessor on a specified integral surface](carrier_predecessor.md).
+
+- [STCI-R-0206 — A partial normalization linking branch variation to the last layer](partial_normalization_predecessor.md).
+
+- [STCI-R-0207 — The last socle line bounds branch variation and can force a mate](socle_and_branch_variation.md).
+
+- [STCI-R-0208 — One homogeneous generator can force both equations](one_equation_realization.md).
+
+- [STCI-R-0209 — A socle bound with equality criterion at the least surface degree](least_surface_socle_bound.md).
+
+- [STCI-R-0210 — Pointwise comparison of leading terms computes socle growth under powers](socle_growth_under_powers.md).
+
+- [STCI-R-0211 — The least possible residual attachment and its behavior under powers](residual_attachment_and_socle.md).
+
+- [STCI-R-0212 — Minimum residual attachment and maximum variation in a pencil](optimizing_the_socle.md).
+
+- [STCI-R-0213 — A positive residual survives high-power surface replacement quantitatively](contact_under_surface_replacement.md).
+
+- [STCI-R-0214 — How high-order changes of surface alter the corrected branch intersections](high_order_surface_intersections.md).
+
+- [STCI-R-0215 — What a special multiplier must accomplish at the old residual](special_multipliers_and_residual_contact.md).
+
+- [STCI-R-0216 — Repeated residual components have a global normal derivative](repeated_residual_and_normal_derivative.md).
+
+- [STCI-R-0217 — How the last equation quotient appears when a residual quartic is absorbed](moving_predecessor_and_attachment.md).
+
+- [STCI-R-0218 — Factoring a hypersurface cut by interpolation on the full attachment](factoring_on_the_full_attachment.md).
+
+- [STCI-R-0219 — Which critical contacts already force a factor on the old surface?](contact_and_the_first_neighborhood.md).
+
+- [STCI-R-0220 — How two successive changes of surface concentrate contact](two_successive_surface_replacements.md).
+
+- [STCI-R-0221 — The limit of the full attachment and multiplication in the last layer](limiting_attachment_and_top_multiplication.md).
+
+- [STCI-R-0222 — Recovering a moving residual by subtracting the fixed trace](trace_and_residual_motion.md).
+
+- [STCI-R-0223 — Canonical degree at the attachment and its change under specialization](canonical_degree_and_attachment.md).
+
+- [STCI-R-0224 — Moving prescribed singularities and the two attachment lengths](moving_prescribed_singularities.md).
+
+- [STCI-R-0225 — First-order motions lowering the normal order of the equations](normal_order_and_first_trace.md).
+
+- [STCI-R-0226 — Rescaling a change of normal order and descending the directions along the curve](rescaling_and_descent_of_normal_forms.md).

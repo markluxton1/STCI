@@ -611,7 +611,11 @@ Both summands are nonnegative integers. At any singular point outside the nonpri
 \]
 This is an identity between *actual* defects and Cartier indices of the same scheme, not an independent bound from moving singularities. It also explains why the cyclic cover and Hodge equality computations share so much of their numerical input.
 
-Ellia's finite primitive-degree list excludes an everywhere-primitive rational-quartic CI outside his ten pairs; the complete quartic exclusion removes \((4,7)\) for \(C_0\). Consequently any hypothetical pair outside the remaining nine unordered degree pairs has a common singular point on \(C_0\), including entirely-thick pairs. For the generically curvilinear branch this is precisely \(\deg B_{\rm np}>0\). This does not prove the claim in the nine eligible primitive degree pairs, and the finite list is not a list of constructed CIs.
+The [polar argument](../../results/shared_singularity.md) strengthens
+the consequence of Ellia's finite list for this embedding. A pair has
+a shared singularity in all degrees. Thus in the generically curvilinear
+case \(\deg B_{\rm np}>0\). Moving singularities alone would not account
+for this fixed divisor.
 
 ### Reduced common first-normal divisor: a uniform marked ADE and rank test
 
