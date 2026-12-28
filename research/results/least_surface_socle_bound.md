@@ -278,6 +278,91 @@ by (2). The [predecessor comparison](../arguments/equations/predecessor_residue_
 explains how the two tests change when the last quotient or a global
 residue is already given.
 
+## Complementary truncations: a linked comparison
+
+**Status:** derived comparison using (8) and ordinary CI linkage, not a
+new independently reviewed result or a proof of strictness.
+
+The rank observation after (8) gives the explicit refinement, with
+\(h=\operatorname{rank}S\),
+\[
+ s\ge 14-4a-\frac{16(m-h+1)}a .
+\]
+To use this when the proposed CI itself has rank-one socle, apply it
+to complementary pure parts of the same putative CI.
+
+Let \(X\) be a hypothetical CI of type \((a,b)\) with \(a\le b\),
+supported solely on \(C\), \(4m=ab\). Set \(A=\mathcal O_X\),
+\(J=\mathcal I_{C/X}\), \(T=\omega_C(4-a-b)\).
+For any nonempty proper pure \(D\subset X\) of generic length \(d\)
+let \(P=\mathcal I_{D/X}\), \(Y=X:D\), \(c\) the least equation
+degree of \(Y\), and assume \(m-d\ge2\). Put
+\[
+ E=(P/JP)_{\rm tf},\qquad h=\operatorname{rank}E,\qquad
+ l=\min\operatorname{split}E.
+\]
+All splitting degrees are on the parameter line. Gorenstein linkage,
+or dualizing \(0\to P\to A\to\mathcal O_D\to0\) into \(A\),
+gives \(\mathcal O_Y=\mathcal Hom_A(P,A)\). The sheaf Ext term
+vanishes because \(\mathcal O_D\) is maximal CM on \(X\).
+Tensor-Hom adjunction identifies the socle of \(Y\) with
+\(\mathcal Hom_C(E,T)\); hence its largest line degree is
+\(14-4(a+b)-l\). Substitution in the rank-refined bound gives
+\[
+ \boxed{d+h-1\le\frac{(a-c)(b-c)}4-\frac{cl}{16}.}
+\]
+This compares actual embedded complementary ideals, not merely the
+Hilbert function of a transverse algebra.
+
+For the power filtration, let \(P_j\) be the saturation of \(J^j\)
+inside \(A\) by generic equality, so the quotient \(D_j\) is pure;
+put \(P_0=A\), \(d_j=\operatorname{length}_{\eta}(A/P_j)\),
+\(h_j=d_{j+1}-d_j\), \(Y_j=X:D_j\), and \(c_j\) its least degree.
+Every quotient \(P_j/P_{j+1}\) is killed by \(J\) and is torsion-free
+on \(C\). Since \(JP_j\subset P_{j+1}\) with equality generically,
+it is precisely the torsion-free part of \(P_j/JP_j\).
+The map from \(\operatorname{Sym}^j(\mathcal I_C/\mathcal I_C^2)\)
+to that quotient is generically surjective. By the
+[balanced conormal](quartic_conormal_characteristic_jump.md), each
+least line degree \(l_j\) is at least \(-7j\).
+For every \(1\le j\) for which \(Y_j\) has length at least two,
+\[
+ d_{j+1}-1\le
+ \frac{(a-c_j)(b-c_j)}4-\frac{c_jl_j}{16}
+ \le\frac{(a-c_j)(b-c_j)}4+\frac{7jc_j}{16}.
+\]
+
+There is an automatic interval with **no degree drop**. Standard
+linkage identifies \(\mathcal I_{Y_j/X}=\omega_{D_j}(4-a-b)\).
+The vanishing needed to prevent degree-\((a-1)\) equations is,
+by Serre duality, \(H^1(\mathcal O_{D_j}(b-3))=0\).
+Its power filtration has layers with minimum line degrees at least
+\(-7i+4(b-3)\), \(0\le i<j\), so this holds whenever
+\(7(j-1)\le4b-11\). Thus \(c_j=a\) on that interval and
+\[
+ \boxed{d_{j+1}-1\le-\frac{al_j}{16}\le\frac{7aj}{16}.}
+\]
+To force strictness for the original candidate it would suffice,
+for any such \(j\), to prove that the actual multiplication forces
+\(l_j>-16(d_{j+1}-1)/a\), or to violate the more general inequality
+using the actual \(c_j\).
+
+The existing [first-coordinate-loss calculation](../arguments/torus/first_loss_complementary_pairing.md#the-leading-section-and-its-five-quartic-multiples)
+gives a nonzero map from the layer at the jump to
+\(\omega_C(-1)=\mathcal O_{\mathbf P^1}(-6)\). This implies
+\(l_j\le-6\) at that layer, an upper rather than a lower bound.
+The five ambient multiples are additional realization information,
+but the existence of that functional alone cannot supply the required
+opposite inequality. The balanced conormal estimate need not violate
+the bound either. The remaining question is to constrain the **least**
+line degree using the joint embedded multiplication, rather than add
+another socle or residue encoding.
+
+This uses ordinary algebraic linkage of locally CM curves in an
+arithmetically Gorenstein scheme (Migliore--Nagel,
+[A tour of liaison theory](https://academicweb.nd.edu/~jmiglior/MN6final.pdf),
+and the socle result above); no claim of literature novelty is made.
+
 ## Limitations
 
 ### Relation to the speciality lemma
