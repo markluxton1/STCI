@@ -1,0 +1,656 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[margin=.95in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,graphicx,xcolor,fancyhdr}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{162C42}
+\definecolor{sea}{HTML}{006860}
+\definecolor{soft}{HTML}{EDF5F4}
+\definecolor{rust}{HTML}{9A461E}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Schemes on cycles of translated quartics}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}TRANSLATED QUARTICS}
+\fancyhead[R]{\sffamily\small\color{ink}Moduli and complete intersections}
+\fancyfoot[L]{\small\sffamily\color{sea}RESEARCH NOTE\quad / \quad 27 DEC 2026}
+\fancyfoot[R]{\sffamily\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\renewcommand{\headrulewidth}{.3pt}
+\renewcommand{\arraystretch}{1.22}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\pg}[2]{\clearpage\phantomsection\pdfbookmark[1]{#2}{pg#1}{\sffamily\bfseries\color{rust}\small #1\par}\vspace{-3pt}{\LARGE\bfseries\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\hd}[1]{\par\smallskip{\bfseries\color{sea}#1}\quad}
+\newcommand{\call}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{soft}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\A}{\mathbf A}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\II}{\mathcal I}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\p}{\mathbf p}
+\newcommand{\MM}{\overline M}
+\newcommand{\m}{\mathfrak m}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Trop}{\operatorname{Trop}}
+\newcommand{\soc}{\operatorname{Soc}}
+\newcommand{\len}{\operatorname{length}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ann}{\operatorname{Ann}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\src}[2]{\href{https://github.com/markluxton1/STCI/blob/1132587e7c8522d30556664d9b88dfd2c5e3aec1/research/#1.md}{#2}}
+\begin{document}
+\color{ink}
+\phantomsection\pdfbookmark[1]{The main results}{start}
+{\sffamily\bfseries\small\color{rust}ALGEBRAIC GEOMETRY\quad / \quad WORKING PAPER\par}
+{\fontsize{26}{30}\selectfont\bfseries Schemes on cycles of\\ translated quartics\par}
+{\large\color{sea}What survives forgetting a mark, and when two forms suffice\par}
+\medskip
+Let \(k\) be algebraically closed of characteristic zero. In fixed coordinates
+\([z:x:y:w]\) on \(\PP^3\), put
+\[
+ C_{u,v}=[s^4:s^3t:u st^3:v t^4],\qquad
+ Z=\sum_{i=1}^r n_i[C_{u_i,v_i}],\qquad \sum n_i=m.
+\]
+The pairs \(p_i=(u_i,v_i)\in T=\G^2\) are distinct. We count all \(m\) occurrences as marks. Write \(D=\bigcup C_i\) for the reduced union. The question is which embedded schemes have fundamental cycle \(Z\), and when one is a homogeneous complete intersection (CI).
+
+\call{\textbf{Main result.} For fixed \(2\le a\le b,\ ab=4m\), the proper CI ideals over \(Z\) can be recovered from a locally closed locus in a finite product of punctual plane Hilbert schemes. The test consists of two evaluation kernels and a base-point test on one line. It detects the \emph{whole} cycle, including the absence of additional components. No invariance or generic curvilinearity hypothesis is needed. See pp.~11--12.}
+
+\hd{What makes the construction useful}
+There are two different reconstruction problems. All positions can be organized by two pointed rational curves. An embedded scheme needs a further choice at repeated marks. For pure curves with all subcurves marked, the successive choices are compatible line quotients along the translated curves. The resulting space can have large fibers over its proper subconfigurations. On the CI locus of a specified type with both degrees at least four, \emph{one} embedded predecessor already recovers both defining equation spaces.
+
+\hd{How to read the paper}
+Pages 2--3 construct the marking space and its tropicalization. Pages 4--8 construct the scheme spaces and describe the two common endpoints. Pages 9--13 give two CI reconstruction theorems. Pages 14--17 treat collisions, limits and fixed surfaces. Pages 18--22 bound the dimension of possible singleton sextic pencils by seven using [P6--P9], and give an explicit recovery algorithm. Page 23 tests a cycle directly. Pages 24--25 give checks, limitations and sources.
+
+\hd{Scope}
+In the range \(7(m-r)\le4a-8,\ a\ge4\), even the unweighted support determines the only possible CI ideal of the given type and its multiplicities. Outside this range there is still a finite existence test for fixed input. Deciding nonemptiness uniformly as the degrees vary, particularly for \(Z=m[C]\), remains open here. The deductions below use the cited literature and project results. No priority claim is intended.
+
+\pg{01}{A marking space for every multiplicity}
+On the ordered positions \(T^m\), simultaneous translation acts freely. Normalize one position to \((1,1)\) to get the geometric quotient \(B_m=T^m/T\). This choice of origin is temporary. A change of origin transports ideals by the diagonal action
+\([z:x:y:w]\mapsto[z:x:uy:vw]\). One can always pull the construction back to the original ordered positions to answer a question in a fixed frame.
+
+\hd{A choice of coordinates}
+Use the two characters \(u,v\) separately. On the open where each character distinguishes every pair of labels, attach \(0,\infty\) to each coordinate line. The remaining automorphism group on either line is scaling. Hence
+\[
+ U_m=M_{0,m+2}\times M_{0,m+2},\qquad
+ P_m=\MM_{0,m+2}\times\MM_{0,m+2}.
+\]
+The two sets of \(m\) labels are matched. Only the simultaneous permutation action forgets their ordering. The dimension is \(2m-2\).
+
+\hd{Geometry}
+For \(m\ge2\), Hacking--Keel--Tevelev [1, Thms.\ 1.11, 1.18, type \(D\)] give the following by products (the first map to a point is immediate). The open is h\"ubsch. The log canonical class on \(P_m\) with reduced boundary is the sum of the pullbacks of two ample classes. The single-deletion map \(P_{m+1}\to P_m\) is flat. Its fiber over a pair of stable curves is their product, embedded in the corresponding product of stable toric fibers. The ambient torus here comes from the intrinsic tori of the opens. It need not have dimension two.
+
+\hd{Where repeated marks live}
+The pair ratios \(u_i/u_j,v_i/v_j\) extend to \(\PP^1\)-valued four-point maps. Let \(P_m^{\rm fin}\) be where all ratios are finite and nonzero. These maps give a proper surjection to \(B_m\), by base change from the projective ratio graph. Equivalently use Hassett reduction [3] to weights \(1,1,\epsilon,\ldots,\epsilon\) with \(m\epsilon\le1\) on each axis, over the single-component locus. The main component has the two anchors. Equal coordinates in a block \(A\), \(|A|\ge2\), acquire one stable tail with fiber \(\MM_{0,|A|+1}\), including the attaching point. This description follows by cutting off all maximal tails disjoint from the anchors. Any node on the path between the anchors would separate some pair of moving marks and give ratio zero or infinity.
+
+\hd{Combinatorics}
+For coordinate partitions \(\mathcal P,\mathcal Q\), the raw stratum is \(M_{0,|\mathcal P|+2}\times M_{0,|\mathcal Q|+2}\). A cell \(A\cap B\) has multiplicity \(|A\cap B|\). Delete a label, discard empty blocks and stabilize the trees. This covers every torus cycle, including the singleton. It describes stability for this model, without asserting a Chow quotient of \(S_{12}^m\).
+
+\pg{02}{Three moving labels recover the base}
+\hd{Closed embedding}
+For \(m\ge4\) the product \(P_m\to\prod_{|I|=3}P_I\) is a closed immersion. In particular all single deletions together give a closed immersion. Retained sets always keep both anchors on each axis.
+
+On one axis, the triple maps give all four-point maps containing \(\infty\). On a five-set \(a,b,c,d,\infty\), put \(a=0,b=1,c=x,d=y\) on its smooth locus. The four maps keeping \(\infty\) give, up to coordinate permutations,
+\[
+ x,\qquad y,\qquad y/x,\qquad (y-1)/(x-1).
+\]
+Their closed graph over \((\PP^1)^2\) blows up \((0,0),(1,1),(\infty,\infty)\). The first two centers come from the two quotients separately. At the last they differ by a unit in reciprocal coordinates. This is the usual \(\MM_{0,5}\) model (equivalently the universal four-pointed curve obtained by separating its four sections). Consequently the missing four-point map on this five-set is regular on that graph. This recovers every omitted quartet. Formally the recovered maps are defined on the closed locus imposing these little graph conditions. The full quartet map is a closed immersion by [2, Thm.\ 1.3], hence so is the original map, by separatedness. Apply this on both axes.
+
+\hd{Tropical linear slice}
+Use the trivial valuation. Root one axis at \(\infty\) and set \(x_0=0\). Its intrinsic weights are \(w_{ij}=\operatorname{val}(x_i-x_j)\) on edges of the complete graph on \(0,\ldots,m\), modulo a common constant. Indeed one may set \(x_1=1\), and the remaining differences are pairwise nonassociate irreducible polynomials up to sign before localization, freely generating units modulo constants afterwards. The support is exactly the locus where every triangle attains its minimum twice or more [4]. One can also lift directly by assigning distinct coefficients to children of each cluster at the valuation where they separate.
+\[
+ \boxed{\quad \Trop(U_m)\ \simeq\
+ \im(N_{m,\mathbb R})\ \cap\ \prod_{|I|=3}\Trop(U_I)\quad}
+\]
+Here \(N_m\) is the intrinsic cocharacter lattice for both axes and the map is restriction. It is injective since one reads \(w_{0i}-w_{0j}\) and \(w_{ij}-w_{0i}\) in these factors. Every triangle occurs. For \(m\ge4\) the proof also works for single deletions. This is equality of supports, with ordinary set intersection.
+
+\hd{Why triples}
+For three moving labels, take \(w_{0i}=0\), \(w_{12}=w_{13}=1\), \(w_{23}=0\). Every anchored pair passes but the moving triangle fails. Geometrically the tail carrying all three labels has a cross ratio that pair maps contract. Even at four labels the four triple tails at a common collision give \((\PP^1)^4\) if only pair overlaps are imposed. Genuine tails come from the surface \(\MM_{0,5}\).
+
+\pg{03}{All embedded schemes over a fixed cycle}
+\hd{The existing pointwise answer}
+At the generic point \(\eta_i\) of \(C_i\), choose an actual colength-\(n_i\) ideal in the regular local ring \(\OO_{\PP^3,\eta_i}\). Intersect its contractions with those from the other branches. This gives the unique pure curve \(Y\) with those generic ideals. Indeed contraction gives the isolated primary components, and purity leaves no further associated primes. For an arbitrary scheme \(X\) of cycle \(Z\), the remaining choice is a finite quotient
+\[
+ \II_Y\twoheadrightarrow Q,\qquad \II_X=\ker(\II_Y\to Q),\qquad
+ P_X(t)=P_Y(t)+\len Q.
+\]
+This is [P1]. For fixed \(Y\) and length, the extra choices form a Quot scheme. The description does not decompose a varying Hilbert fiber as a product. A proper CI is pure. For a reduced cycle, the only pure choice is \(D\).
+
+\hd{An exact family of pure curves}
+There is a useful way to keep the variation along each curve, including both endpoints. Project by \([z:w]\) from \(L=V(z,w)\). Its complement is the total space of \(E=\OO_{\PP^1}(1)^{\oplus2}\) with fiber coordinates \(x,y\). Put \(d=4m\). Over each base point take the length-\(d\) plane Hilbert scheme in that fiber. This is the relative Hilbert scheme of points \(\Hilb^d(E/\PP^1)\).
+
+\call{Pure degree-\(d\) curves avoiding \(L\) correspond to sections of this relative Hilbert scheme. Fix the cycle by prescribing the relative zero-cycle of each section to be the sum of the plane slices of the \(C_i\), counted \(n_i\) times.}
+
+Each fiber of the projection is finite, since a projective positive-dimensional curve in a pencil plane meets its line \(L\). Properness gives finiteness, and purity gives torsion freeness over the smooth base curve, hence flatness. Conversely a section gives a finite flat family, thus a pure curve. Its map into \(\PP^3\) is a closed immersion because the curve is proper and is already closed off \(L\). These constructions commute with families by the fiberwise flatness criterion. A fixed polynomial selects an open and closed Hilbert component union before imposing support conditions. Prescribing the relative norm gives the desired geometric points by the generic fiber. We distinguish this scheme structure from other possible Chow functors on nonreduced bases.
+
+\hd{A concrete presentation}
+The section has a rank-\(d\) algebra bundle \(A\), a unit, and commuting multiplication maps \(A\to A(1)\) for \(x,y\) that generate from the unit on every fiber. For \(P_Y(t)=dt+\chi\), \(\deg A=\chi-d\). See [5,6]. Unlike a constant cluster at \((u_i,v_i)\), such a section records variation all along the curve.
+
+\pg{04}{Constructing the scheme spaces by deletion}
+Label the \(m\) occurrences by a finite set \(J\). A flag here has a pure curve \(Y_I\) for every nonempty \(I\subseteq J\), with cycle \(\sum_{j\in I}[C_{p_j}]\), and inclusions for nested subsets. Put \(Y_\varnothing=\varnothing\). This permits different retained schemes even when the retained cycles agree.
+
+\hd{One step is a line quotient}
+Write \(W=Y_I,\ Y=Y_{I\cup j},\ C=C_{p_j}\).
+The sheaf \(\II_W/\II_Y\subset\OO_Y\) has generic length one on \(C\) and vanishes generically elsewhere. Multiplication by \(\II_C\) has image of finite support, hence zero by purity. It is a torsion-free rank-one sheaf on the smooth curve \(C\). Thus the choices of \(Y\) over \(W\), for fixed \(\chi_Y=\chi(\OO_Y)\), are precisely
+\[
+ \boxed{\quad \II_W/\II_C\II_W\twoheadrightarrow
+ \OO_{\PP^1}(\ell),\quad \ell=\chi_Y-\chi_W-1,\quad
+ \text{modulo scalar}.\quad}
+\]
+The kernel upstairs is an ideal. The sequence
+\(0\to\OO_C(\ell)_{\rm par}\to\OO_Y\to\OO_W\to0\)
+proves purity and the cycle assertion. The subscript means degree on the parameter line. Ambient twists have four times their indicated degree. If \(C\) is new, the unique pure result is \(W\cup C\). The line is the ideal on \(C\) of \(W\cap C\).
+
+\hd{Simultaneous construction}
+Fix \(\chi_I\) and take the product of Hilbert schemes with polynomials \(4|I|t+\chi_I\), over the ordered positions. Impose on every edge
+\[
+ \II_C\II_W\ \subseteq\ \II_Y\ \subseteq\ \II_W .
+\]
+These are closed incidence conditions, tested on sufficiently high twists of the universal sheaves. Take the open locus of pure curves. By induction, the degree-four increment killed by \(\II_C\) forces the intended cycle. The universal embedded curves are flat. The edge quotient is flat over the parameter base and a line on the relative \(C\), since this holds on all fibers. We impose the displayed conditions also on infinitesimal families.
+
+Restriction of indices gives all deletions, and permutation gives symmetry. Over the union of polynomial choices this is a functorial system. Divide by \(T\) by normalizing one label and transporting the embedded curves, renormalizing after deletion. Equivalently pull the normalized incidence back from \(B_m\) to \(P_m^{\rm fin}\). No extra choice of a stable tail changes the embedded ideal. The next page proves that every pure curve occurs.
+
+\pg{05}{A finite bound on the flags we need}
+Fix a pure \(X\) of cycle \(Z\) and Euler characteristic \(\chi\). At each support point choose a chain of ideals in the generic Artin algebra with successive quotients of length one. Contract the corresponding generic ideals, using the \emph{number} of retained occurrences at each branch to select its place in the chain. This produces a flag over \(X\). We can choose the chains with a uniform bound.
+
+\hd{Bounded flag lemma}
+For every \(X\) there is such a flag with the following bounds for \(j=|I|\):
+\[
+ j-4j(j-1)\le\chi_I\le
+ \chi-(m-j)+4\{m(m-1)-j(j-1)\}.                    \tag{1}
+\]
+For a singleton support, replace both coefficients \(4\) by \(7/2\).
+This bounds enough flags to cover all top schemes at fixed polynomial. Arbitrary choices of intermediate ideals need not obey these bounds.
+
+\hd{Proof}
+On a single branch use \(\II_C/\II_C^2=\OO_{\PP^1}(-7)^2\) [P2]. Refine the powers of the generic maximal ideal by a full flag of spans of monomials in the two balanced frame directions on each graded piece. Skip dependent monomials. The intermediate spans above the next power are ideals since multiplication by the maximal ideal goes into that power.
+
+When the \(q\)-th copy of this branch is added, the new line comes from a monomial of order \(h\le q-1\). Its image gives a nonzero map \(\OO(-7h)\to\OO(\ell)\) on the isolated branch. Indeed the \((h+1)\)-st power already vanishes on this truncation by generic vanishing and purity. The chosen monomial vanishes on the preceding truncation for the same reason. Thus the map is defined on the conormal power globally.
+
+In the presence of other branches the new line injects into this isolated line by restriction. Multiplication by an equation killing the other pieces sends the isolated line into the new one. At either endpoint a different translate admits a separator of order at most four on \(C\) (see p.~8). Raise it to the number of retained copies there, which kills that piece by purity, and multiply over the other branches. Off the endpoints there is no cost. The \(j\)-th step therefore satisfies
+\[
+ \ell\ge-7(q-1)-8(j-q)\ge-8(j-1).
+\]
+Sum \(1+\ell\) up to \(j\) and then from \(j+1\) to \(m\) to obtain (1). \hfill\(\square\)
+
+For CI type \((a,b)\) one puts \(\chi=-2m(a+b-4)\). Thus the flags needed for any given type form a finite list of finite-type incidence problems. For all pure lifts one takes the union over \(\chi\). Even ribbons have unbounded \(\chi\).
+
+\pg{06}{Exactly what the proper deletions miss}
+Fix the full marking and a compatible tuple of all proper subflags. The marking follows from the tuple for \(m\ge4\). Let \(Y_i\) denote a maximal predecessor, obtained by forgetting \(i\). We use a common ambient frame. For quotient data restore that frame from the positions. We describe the fiber when a pure top exists.
+
+\hd{Two distinct predecessors}
+If \(Y_i\ne Y_j\), the only possible top is their scheme union. At the generic points the kernels of the two quotient maps from the top algebra have total length one each. Distinct kernels intersect trivially, and equal generic kernels everywhere would give equal pure predecessors. Purity kills any finite-support kernel of the map to the sum. In particular, two different supports always suffice. Test the proposed union against all other inclusions and polynomials.
+
+This gives a locally closed immersion on the corresponding rank loci. In a common sufficiently large degree the two ideal subbundles intersect in exactly the required Hilbert dimension. On the flag space the intersection is the top subbundle, also over nonreduced bases, since the map from the top quotient to the two smaller quotients is fiberwise injective. An invertible minor gives local splitting. In the reverse direction take the intersection on that rank stratum, then impose the Hilbert and incidence conditions.
+
+\hd{All predecessors equal}
+Now all marks lie on a single \(C\) and all \(Y_i=W\). The exact fiber is the surjective locus in
+\[
+ \PP\Hom_C(\II_W/\II_C\II_W,\OO_{\PP^1}(\ell)).
+\]
+Here projectivization means lines of maps. This also describes families by the relative line property on p.~5. If the torsion-free quotient of the source splits as \(\bigoplus\OO(e_j)\), its points are tuples of binary forms of degrees \(\ell-e_j\) without common zero. This is an explicit calculation from a presentation of the ideal of \(W\). On strata of constant spaces of maps with base change this projection is an open in a projective bundle.
+
+\hd{Why global flatness can fail}
+Take a ribbon given by \(E=\OO(-7)^2\twoheadrightarrow L_1=\OO(-7)\), with kernel \(K=\OO(-7)\). Its equation module \(M=\II_2/\II_C\II_2\) sits in \(0\to L_1^2\to M\to K\to0\), locally from \((u,v^2)\) in normal coordinates. Vary the projection to \(K\) by a map nonzero on \(L_1^2\). A lift exists since \(\operatorname{Ext}^1(K,K)=0\). Surjectivity persists near zero. The central triple is \(\II_C^2\), and general triples are generically curvilinear. Their next equation modules have ranks three and two respectively. For a fixed sufficiently large target degree the two surjection spaces are nonempty and differ in dimension (leading terms \(3\ell,2\ell\)). This also obstructs flatness of the individual deletion from four to three. Pull back over this moving triple with all its pairs the chosen ribbon, fixing the polynomials by size. All remaining proper data has bounded dimension independent of \(\ell\). For distinct predecessors the top adds no freedom. For equal ones the generic fiber thus has dimension at most \(2\ell+O(1)\). The special fiber contains the \(3\ell+O(1)\) family with all triples equal. This contradicts flatness over the parameter curve for large \(\ell\).
+
+
+\pg{07}{How two different branches interact}
+Consider a square of a flag with bottom \(W\), sides \(Y_i,Y_j\), and top \(X'\), adding copies of distinct translates \(C_i,C_j\). By p.~7 the top is the union. Set \(L_i(W)=\II_W/\II_{Y_i}\), and use the same notation for the other edges.
+
+\hd{The extra intersection is measurable}
+There are simultaneous exact sequences
+\[
+ 0\to L_i(Y_j)\to L_i(W)\to Q\to0,\qquad
+ Q=\II_W/(\II_{Y_i}+\II_{Y_j}),
+\]
+and likewise with \(i,j\) exchanged. Thus \(Q\) is a quotient of both lines, killed by both curve ideals. Its length is
+\[
+ \delta=\chi_{Y_i}+\chi_{Y_j}-\chi_W-\chi_{X'}.
+\]
+It is supported at the common endpoints. Put \(u_i'=v_i^2/u_i^3\). Then
+\[
+ 0\le\delta_0\le 3+[u_i=u_j],\qquad
+ 0\le\delta_\infty\le 3+[u_i'=u_j'] .                    \tag{2}
+\]
+Indeed at zero the curves have graphs \(y=u_i x^3,\ w=v_i x^4\), and at infinity the reversed parameters are \((v_i^2/u_i^3,v_i^3/u_i^4)\). These give the displayed intersection lengths and the separators used on p.~6. Both bounds are attained for \(W=\varnothing\).
+
+For the actual defect, restrict \(\II_W\to L_i(W)\oplus L_j(W)\) to the endpoint intersection \(k[t]/(t^c)\). The cokernel is \(Q\) there, since the original cokernel is already killed by both ideals. Each row is surjective. After making one entry a unit pivot, the length is the order of the ideal of two-row minors, truncated at \(c\). In particular the defect records the order through which the two quotient directions agree.
+
+\hd{What a CI forces}
+Inside an actual CI \(X\) write \(s_0=a+b-4\) and replace every retained curve \(U\) by the residual \(U^*=X:U\), reversing inclusions. Linkage duality [7] pairs each edge of degree \(\ell\) with one of degree
+\[
+                  \ell^*=-2-4s_0-\ell .
+\]
+Indeed \(\mathcal Hom_X(\OO_U,\OO_X)=\II_{U^*}/\II_X\). Duality is exact on maximal Cohen--Macaulay modules. On a line carried by \(C_i\) the dual is its inverse tensored by \(\omega_{C_i}(-s_0)\). Dualizing the map of the two \(i\)-edges of a square preserves each order of vanishing. Thus the reflected square has the same two defects. This compares a flag to its residual flag. They need not coincide.
+
+\pg{08}{What a complete intersection remembers}
+Let \(X\) be a proper CI of type \(4\le a\le b\). Suppose \(Y\subset X\) is pure with \(k\) copies removed. Its residual \(R=X:Y\) is pure and has degree \(4k\), also when components coincide. The linkage sequence [7] and the Koszul resolution give
+\[
+ \dim (I_Y)_d-\dim(I_X)_d=h^1(\OO_R(s_0-d)).
+                                                        \tag{3}
+\]
+Here \(I\) denotes a saturated homogeneous ideal and \(S=k[z,x,y,w]\). This is an equality of dimensions, and the left spaces are nested.
+
+\call{\textbf{Reconstruction.} Any such \(Y\) determines \(X\) uniquely, including both generating spaces, if \(7k\le4a-8\). In particular any single deletion suffices. This conclusion requires the retained \emph{embedded scheme}.}
+
+\hd{Proof for one deleted support}
+If \(R\) is carried by one quartic and \(h\) is its generic nilpotence index, then \(\II_C^h\OO_R=0\) by purity. Every successive power layer is a quotient of \(\OO(-7j)^{j+1}\), \(0\le j<h\). On a curve quotients preserve \(H^1\)-vanishing. Hence \(4(a-4)\ge7(h-1)-1\) suffices in both generating degrees, and \(h\le k\). For \(k=1\) this is the direct vanishing for \(\OO_{\PP^1}(4a-16)\).
+
+\hd{Several supports}
+The same bound holds with \(h\) the sum of the primary nilpotence indices by [P3, uniform estimate]. That proof concerns the primary pieces of a pure union. It uses no property of the original linking partner. For clarity, at a piece of largest index \(h_i\), ordinary separators cost at most \(7\sum_{j\ne i} h_j+h_o\), with \(o\) the unique possible opposite partner, of index zero if absent. In the balanced conormal frame the shared cubic is one basis direction at zero and the other at infinity. In layer \(j\), spend these shared factors in the separator, saving at least \(4\min(j,h_o)\) over both ends. For \(h_i\ge2\),
+\(7(h_i-1-j)+4\min(j,h_o)\ge h_o\).
+Thus each layer of the kernel of removal is generated up to finite cokernel by lines of degree at least \(-7(h-1)\). For a reduced remainder of size at least three, a line through two other parameter points missing the target replaces two separators by one of cost four at a noncollinear end. Both ends collinear with an opposite pair allow at most two points. In that last pair the cost eight is covered by rounding \(4(a-4)\ge6\) to a multiple of four. This proves vanishing. Equation (3) recovers both spaces, which generate \(I_X\). \hfill\(\square\)
+
+\hd{Corollary for the reduced support}
+Put \(k=m-r\). In this range the reduced union \(D\) determines even the multiplicities, if a CI exists. The longitudinal torus fixes \(D\), so it must fix the recovered ideal. Choose eigenvectors for its two minimal generators, lifting from the quotient by multiples of the smaller generator if necessary. Each restricts to a single monomial on \(L\), by the distinct weights of \(x,y\). Coprimality forces pure powers at opposite ends. This explains when a search using only invariant schemes is justified. Compare p.~15.
+
+\pg{09}{An exact test on a proposed predecessor}
+Let \(Z\) and \(a,b\) be fixed and suppose a pure \(Y\) has the proposed subcycle with \(k\) omissions in the reconstruction range on p.~9. Define
+\[
+ H_d=(I_Y)_d,\qquad J=(H_a,H_b),\qquad
+ A_i=\OO_{\PP^3,\eta_i},\quad \m_i=\m_{A_i}.
+\]
+\hd{Criterion}
+A proper CI of cycle \(Z\) and this type containing \(Y\) exists if and only if both of the following tests pass.
+\begin{enumerate}
+\setlength\itemsep{3pt}
+\item \(H_a|_L\ne0\), and \(H_b|_L\) has no base point on \(L=V(z,w)\).
+\item For each desired component (including one entirely removed),
+\[
+             \len_{A_i} A_i/(JA_i+\m_i^{n_i})\ \ge\ n_i .
+\]
+\end{enumerate}
+If the answer is yes, \(J\) is the required homogeneous ideal.
+
+\hd{Proof}
+Necessity follows from reconstruction and the fact that a local algebra of length \(n_i\) is killed by its \(n_i\)-th maximal ideal power. Conversely choose \(F\in H_a\) nonzero on the line and \(G\in H_b\) avoiding its finitely many roots there. Their common scheme avoids \(L\). A common surface would meet \(L\), so the intersection is proper. Every required generic length is at least the prescribed one by test 2. The prescribed contributions already sum to \(ab\). B\'ezout and purity give exactly the requested cycle. The spaces are recovered by p.~9. \hfill\(\square\)
+
+\hd{For one omission}
+Only the omitted branch needs testing. Its criterion says the images of \(H_b\) fail to span \(I_{Y,\eta_i}/\m_i I_{Y,\eta_i}\), by Nakayama. Multiplication by a generic linear form to degree \(b\) includes the degree-\(a\) directions. If the omitted branch is new, this says the equations vanish on it. If the local ideal needs at least three generators, the two selected forms automatically give the extra length. This specializes [P4] to a test also valid with other branches present.
+
+\hd{In families}
+On a Hilbert chart choose \(q\gg b\). Compute \(H_d\) by the kernel of
+\(S_d\to\Hom(S_{q-d},H^0(\OO_Y(q)))\) for \(d=a,b\).
+The test works after base change because the multipliers have no common zero. On the expected rank strata these kernels are bundles. Recover the pencil if \(a=b\), or the line \(H_a\) and the line \(H_b/H_aS_{b-a}\) otherwise. The inverse is regular. Even over a nonreduced CI base, the known generator subbundle lies in the kernel and agrees fiberwise. On a complement a full-rank minor splits the map locally. Thus forgetting just the top scheme gives a locally closed immersion on the pure CI flag incidence with marking retained. Closedness across limits requires a separate argument.
+
+\pg{10}{A finite existence test using plane sections}
+This approach needs no prior curve \(Y\). Take \(2\le a\le b\), \(ab=4m\), and \(N=a+b-1\) distinct nonzero scalars \(t_j\). A plane degree is impossible since each quartic spans \(\PP^3\). In \(H_j=V(w-t_jz)\) work on \(z=1\). The prescribed points are
+\[
+             (x,y)=(r,u_i r^3),\qquad v_i r^4=t_j .
+\]
+There are four distinct points per branch, all disjoint from the other branches. At each choose an arbitrary embedded punctual scheme of length \(n_i\) in this plane. Let \(\Gamma_j\) be their union. For \(d=a,b\) compute
+\[
+ K_d=\ker\left(S_d\longrightarrow\bigoplus_{j=1}^N H^0(\OO_{\Gamma_j}),
+                 \quad f\longmapsto (f(1,x,y,t_j))_j\right).
+\]
+\call{\textbf{Plane-section theorem.} These choices occur as the actual plane sections of a CI of cycle \(Z\) and type \((a,b)\) exactly when
+\[
+                 K_a|_L\ne0,\qquad K_b|_L\ \text{is base-point-free}.
+\]
+The ideal is then unique. Thus existence over \(Z\) is nonemptiness of this explicit locus on the product of punctual Hilbert schemes.}
+
+\hd{Proof}
+An actual CI misses \(L\). Its plane lengths are \(n_i\) at each indicated point by Cartier intersection with the cycle, since the cuts are transverse on the reduced branches. This gives necessity. Conversely choose \(F,G\) from the two spaces as on p.~10. The CI \(X\) avoids \(L\). In each pencil plane the intersection is zero-dimensional since any projective curve there would meet \(L\). Its length is \(ab\). Containment of \(\Gamma_j\) forces equality. Each form vanishes on \(D\) by its \(4N>4b\) distinct zeros on each quartic.
+
+Put \(B=k[z,w]\) and \(R=S/(F,G)\). This is graded free over \(B\). Indeed \(z,w\) are parameters and a regular sequence. Lift a homogeneous monomial basis of the binary CI \(R/(z,w)\). Graded Nakayama and the Hilbert series give a free basis. Its top degree is \(l=a+b-2\). For each basis monomial \(M\), compare the trace of multiplication with the predicted trace
+\[
+                \tr_R(M)\quad\text{and}\quad \sum_i n_i\,\tr_{C_i}(M).
+\]
+The second trace can be taken in the finite flat degree-four projection of the smooth curve \(C_i\) to \(\PP^1\). Both are binary forms of degree \(\deg M\le l\). They agree at all \(N>l\) values, hence everywhere. Over a geometric generic fiber the marked points belong to \(X\). Linear equality on the basis gives equality on all idempotents. The trace of a local idempotent is its length, so characteristic zero forces the full cycle. Purity excludes isolated additions.
+
+\pg{11}{Fewer samples and the precise image}
+\hd{Uniqueness and rank strata}
+If \(f\) vanishes on the sampled schemes, its class in \(R\) is divisible by each \(w-t_jz\) since each plane CI ideal is saturated. Graded freeness makes it divisible by their product. For \(N>b\) this proves \(K_d=(I_X)_d\) for \(d=a,b\), completing the proof. In particular the two kernel dimensions are
+\[
+ (1,\dim S_{b-a}+1)\ \text{if }a<b,\qquad (2,2)\ \text{if }a=b.
+\]
+On this rank stratum the line test is open and the inverse of the section map is regular as on p.~10. Thus the construction identifies the \emph{reduced} fixed-cycle CI space with the reduced test locus. It also works with varying distinct \(p_i\) and fixed multiplicities, ordering the roots after an \'etale base change and descending by permutation. To track the scheme fiber of the full line resultant, impose that resultant on the reconstructed pair. Equality of geometric cycles alone cannot justify an identification of infinitesimal functors.
+
+\hd{A shorter certificate}
+In fact \(N=\max(b+1,a+b-3)\) suffices for the theorem. The graded pairing \(R\times R\to B,\ (f,g)\mapsto\Lambda(fg)\) is perfect for the functional extracting the unique top basis coefficient. Modulo \((z,w)\) this is binary CI duality, and the determinant has degree zero by the symmetric basis degrees. Write the difference of the two traces as \(\Lambda(Q\,\cdot)\) for \(Q\in R_l\). Equality at each sample implies
+\[
+ Q=\prod_j(w-t_jz)\,P,\qquad \deg P=l-N\le1.
+\]
+If \(l<N\) we are done by degree. On any \(C_i\) the restriction of \(Q\) vanishes to order at least three at both ends. To see this, let \(T_i\) represent \(\tr_{C_i}\) by this pairing. At \(z=1\), the branch algebra \(k[r]\) over \(k[w]\) has \(w=v_i r^4\). Trace is extraction of the coefficient of \(r^3\) after multiplication by \(4r^3\). If \(U_i\) represents extraction of that coefficient after restriction to \(C_i\), then \(T_i=4x^3 U_i\) on this chart by perfectness. At the other end use \(y/w=(u_i/v_i)/r\) in the same way. Over the generic base the trace difference on the \(i\)-factor is an integer multiple of its reduced trace. The other factors pair orthogonally. Hence \(Q|_{C_i}\) is that multiple of \(T_i|_{C_i}\).
+
+The sampled factors are units at both ends. A form of degree at most one restricts in degree at most four and cannot vanish to total order six unless it vanishes identically on the curve. Since \(C_i\) spans the space, \(P=0\), and the idempotent proof applies. For \((6,6)\), nine sections suffice.
+
+
+\pg{12}{A smaller test for the singleton in degree six}
+The reported degree bound [10] leaves \((6,6)\) as the first numerical singleton case. Normalize the translate to \(C=C_{1,1}\). There are two reductions of different kinds.
+
+\hd{On the curve}
+If \(X\) existed, deleting any two copies and retaining a pure length-seven subcurve \(Y\) would preserve the whole sextic pencil by p.~9. Its two sextics must give a pencil free of base points on \(L\), and test 2 on p.~10 must give length at least nine. This argument by itself uses no curvilinearity assumption.
+
+\hd{On nine planes}
+Fix nine distinct nonzero \(t_j\). At each of the four points \((r,r^3)\) in each plane, \(r^4=t_j\), choose a length-eight punctual ideal \(J_{jr}\) in the affine plane. There are 36 independent local inputs before compatibility. Evaluate all 84 sextic monomials in the resulting 36 algebras. The matrix has 288 rows.
+
+\call{A singleton \((6,6)\) exists if and only if some such choice has all three properties.
+\begin{enumerate}
+\setlength\itemsep{1pt}
+\item The evaluation matrix has rank \(82\).
+\item The two-dimensional kernel restricts to a base-point-free pencil on \(L\).
+\item At every chosen point the images of that pencil fail to span \(J_{jr}/\m_{jr}J_{jr}\), where \(\m_{jr}\) is the ambient point ideal.
+\end{enumerate}}
+
+\hd{Proof}
+For an actual solution each local length-nine plane CI algebra is Gorenstein. Delete its unique socle line. The residual to the four resulting length-eight schemes in that plane is the four reduced points. By Cayley--Bacharach [8, CB7] the extra sextics through the retained scheme have dimension \(h^1(\II_{\mathrm{four\ points}}(3))=0\). Indeed each point can be separated by a product of three lines. Hence the retained kernels recover the original pencil. Local strict containment proves the third condition.
+
+Conversely the pencil produces a proper CI avoiding \(L\). By Nakayama each local plane length is at least nine. Four times nine exhausts the section, giving the correct weighted points on all nine planes. Page 12 now forces the entire cycle \(9[C]\).
+
+The third test is automatic when \(J_{jr}\) needs at least three generators. The criterion involves only finite schemes of smaller length and two ranks plus binary coprimality. Simultaneous feasibility is open here.
+
+\pg{13}{The first information lost in a collision}
+Use \(\xi=u-1,\ \eta=v-1\). For \(c=1,2\), consider
+\[
+ (0,0),\quad (t,ct^2),\quad (2t,4ct^2).
+\]
+Every retained pair has the same tangent double \((\eta,\xi^2)\). On the two stable coordinate lines the tails have positions \(0,1,2\) and \(0,1,4\), up to affine change. Thus even the full point of \(P_3\) is the same. The actual triple limit is
+\[
+       (\eta-c\xi^2,\xi^3),
+\]
+since replacing \(\xi^3\) by \(\xi(\xi-t)(\xi-2t)\) gives a free flat family. This puts the missing parameter in the scheme fiber.
+
+\hd{Its effect on equations}
+Take the pure closure of the torus scheme
+\([1:r:r^3(1+h):r^4(1+ch^2)]\), \(h^3=0\). In weight \(j\) a monomial restricts after removing \(r^j\) to
+\[
+             1+A h+\bigl(\tbinom A2+cB\bigr)h^2 ,
+ \quad\text{where }A=\deg_y,\quad B=\deg_w.
+\]
+The 35 quartic columns give the following result, verified over \(\mathbb Q\) in the supplied code.
+\[
+ (I_{c=1})_4=\langle wx^3-2wyz^2+xy^2z\rangle,\qquad
+ (I_{c=2})_4=0.
+\]
+Both Hilbert polynomials are \(12d-11\). For a direct check, use the finite parametrization from \(\PP^1\times\operatorname{Spec} k[h]/h^3\) with Euler characteristic three. At zero its image algebra over \(k[[r]]\) has basis \(1,r^3h,r^4h^2\) since \(c\ne0\), hence colength seven. At infinity change to the parameter \(s=y/w\) and the opposite coordinates \(\alpha=v^2/u^3,\ \beta=v^3/u^4\). Modulo \(h^3\),
+\[
+ \beta-1-\tfrac43(\alpha-1)=\tfrac{c+6}{27}(\alpha-1)^2.
+\]
+Again the linear and quadratic directions are independent and the colength is seven. This proves the polynomial claim. The calculation concerns pure closures.
+
+\hd{Consequence}
+Adding an abstract length-three algebra to the stable marking would still identify these cases. The embedded quotient map is what distinguishes them. The change in quartic equations alone says nothing about the existence of a second generator.
+
+\pg{14}{One double remembers an entire CI family}
+Use the fixed cycle \(3[C_+]+2[C_-]\), where \(C_\pm=C_{1,\pm1}\). The project classification [P5] gives all \((4,5)\) ideals over it, with parameter \(\lambda\in k^\times\). Write \(H=z^2y-x^3,\ J=y^3-xw^2,\ D_4=x^2y^2-z^2w^2\). The generators are
+\[
+ F_\lambda=\lambda zH-\lambda^{-1}wJ+D_4,\qquad
+ G_\lambda=(\lambda x^2+yw)H+(\lambda^{-1}y^2+zx)J .
+\]
+Longitudinal scaling \([z:x:y:w]\mapsto[z:rx:r^3y:r^4w]\) acts transitively on the ideals and fixes every translate. Therefore even the closure of unions of distinct translates in a fixed Hilbert scheme cannot contain these ideals since the fixed locus of that torus is closed.
+
+\hd{Keep only two plus labels}
+At \(z=1\) write \(r=x,\ U=y-r^3,\ V=w-r^4\). The first-order expansion on \(C_+\) is
+\[
+ F_\lambda\equiv(1-r^5/\lambda)\{(\lambda+3r^5)U-2r^4V\}
+                     \pmod{(U,V)^2}.
+\]
+It is generically nonzero, so the transverse algebra there is curvilinear. The unique pure double uses the saturated kernel direction, with the generic scalar removed. In the balanced conormal frame \(f=U,\ e=V-\frac32 rU\) this becomes \(\lambda f-2r^4 e\). The frame at the other end in [P2, P3] gives the common transition \(r^{-7}\). Homogenizing \(\lambda=p/q,\ r=t/s\) gives a map
+\[
+    \OO_{\PP^1}(-11)\ \xrightarrow{\ (p s^4,\,-2q t^4)\ }\
+                   \OO_{\PP^1}(-7)^2 .
+\]
+Its cokernel has degree \(-3\). The double polynomial is \(8d-1\).
+
+\call{\textbf{Boundary reconstruction.} The reduced graph closure of this CI family with its pure subcurves retained is a projective line. Projection to this single double is already a closed immersion, including the two ends.}
+
+Indeed the displayed maps trace a linear projective line in the space of maps up to scalar. Every member is injective as a sheaf. At each end the quotient acquires torsion of length four. This still defines a flat embedded family. Conversely an ideal between \(\II_{C_+}^2\) and \(\II_{C_+}\) with this polynomial gives a rank-one kernel of degree \(-11\) in the conormal bundle, locally free even when the quotient has torsion. In families this kernel is the same line up to a base twist. Thus this projective space of maps is a closed Hilbert locus. The minus branch is generically a double. All subcurves are generically unique by curvilinearity and vary by the torus action. Their Hilbert maps extend from the smooth parameter curve by properness. The double line makes the product map a closed immersion.
+
+\pg{15}{Compactifications and the decision procedure}
+\hd{One compatible compactification}
+For fixed polynomial choices take the closure of the chosen incidence locus in \(P_m\) times the product of Hilbert schemes. To avoid choosing an origin at infinity, record each retained subset in the frame of \emph{each} of its labels. In the interior these are translates of one another, with \(p_j\) normalized to the identity in frame \(j\). Projecting away the factors involving a forgotten label gives the desired maps to the corresponding closures of the full incidence spaces. The identities under iteration hold on the nose. Take separate closures for loci restricted by extra conditions. In particular proper deletions of a CI go into the spaces of subcurves, which may have no CI presentation of their own.
+
+These are projective parameter schemes. The universal Hilbert families stay flat. A fiber at infinity can have extra zero-dimensional structure, and the separate frames can retain different limits. There is no assertion that every possible limit occurs from the distinct-mark locus. The flatness counterexample on p.~7 rules out automatic flatness of the scheme extension maps.
+
+\hd{Exact test for closed reconstruction at the boundary}
+Take a reduced irreducible component on which the proper deletions reconstruct the top generically. Let \(B'\) be the closure of its image in the retained factors. In a high Hilbert embedding, take Pl\"ucker coordinates of the missing top ideal, using a Segre product for several frames and including any missing \(P_m\) coordinates for \(m\le3\). They are rational functions on \(B'\), up to common scalar. Clear denominators locally to get an ideal \(\mathfrak a\). The reduced graph closure over \(B'\) is
+\(\operatorname{Bl}_{\mathfrak a}B'\) since the Rees algebra is exactly the algebra of those homogeneous coordinates [9]. Thus deletion is a closed immersion on this component precisely when the fractional ideal is invertible. This says nothing about two distinct components mapping to the same image.
+
+\hd{How to decide a given input}
+For each \(ab=4m\) use pp.~11--12. In each plane, at a prescribed point of length \(n\), parameterize quotient spaces of \(k[X,Y]/(X,Y)^n\) of dimension \(n\). Kernel invariance under \(X,Y\) is closed and makes them algebra quotients. On standard Grassmann charts write down the two evaluation matrices. Impose their specified ranks, then the open binary tests. All conditions are polynomial equalities and nonvanishings. A nonvanishing \(g\) can be imposed by adding \(tg-1=0\) in a fresh variable. Over an effective algebraically closed field, unit-ideal tests on these finitely many charts decide existence. The resulting nonempty charts parameterize the actual ideals. The complexity of the elimination may be large.
+
+\pg{16}{When one surface is already known}
+The plane construction treats both equations symmetrically. Sometimes the surface \(F=0\) is given. Here is a complementary description, including carriers singular along a component. Assume \(F\in S_a\) contains \(D\), its restriction to \(L\) is nonzero, and \(ab=4m\). The degrees can be taken in either order.
+
+\call{For fixed \(F\), the candidate degree-\(b\) forms satisfying the lower bounds on generic lengths form a finite union of vector subspaces. In each subspace the actual partners are precisely the forms whose restriction to \(L\) is relatively prime to \(F|_L\). This statement concerns geometric points.}
+
+\hd{Why linear spaces appear}
+Set \(z=1,\ x=r,\ y=u_i r^3+U,\ w=v_i r^4+V\). In the formal transverse plane over \(\overline{k(r)}\) factor \(F\) into branches \(f_{ij}\) of multiplicities \(e_{ij}\), ignoring a unit. Write \(\nu_{ij}(G)\) for the order on the normalized branch, allowing infinity. The intersection length is
+\[
+                     \sum_j e_{ij}\nu_{ij}(G).
+\]
+This is the classical branch formula. Completion and scalar extension preserve finite length here. Length is additive on factors by the multiplication exact sequence modulo \(G\) when the intersection is finite. Normalization on a branch preserves the answer because multiplication by \(G\) on the finite-length discrepancy has equal kernel and cokernel lengths. A shared branch gives infinite length.
+
+Enumerate \(0\le c_{ij}\le n_i\) with \(\sum_j e_{ij}c_{ij}\ge n_i\) at each mark. Every simultaneous choice gives linear conditions \(\nu_{ij}(G)\ge c_{ij}\) over \(k\). Their union gives the required inequalities. Avoid the roots on \(L\) as on p.~10. B\'ezout forces equality everywhere. One can decide the inequalities without factoring. On
+\[
+       Q_i=k(r)[U,V]/(F,(U,V)^{n_i})
+\]
+require multiplication by \(G\) to have rank at most \(\dim Q_i-n_i\). A local algebra of length at least \(n_i\) still has length at least \(n_i\) after truncation, by Nakayama on successive powers. Clear denominators in the minors and equate coefficients of \(r\).
+
+\hd{The smooth case}
+When a transverse partial of \(F\) is nonzero generically, solve for that variable to order \(n_i-1\) and substitute into \(G\). This gives a single linear system. With derivative \(d\) in \(g\) and other variable \(h\), set \(g=dZ,\ h=d^2T\) and divide \(F\) by \(d^2\). The coefficient of \(Z\) is one and all coefficients are polynomials in \(r\). This is the algorithm in \texttt{carrier\_test.py}.
+
+\pg{17}{Bounding the freedom in a thickening}
+Return to one support \(C\). Suppose the transverse algebra is generically \(k(C)[v]/v^m\). Then there is just one pure subcurve \(Y_j\) at each multiplicity \(j\), obtained by contracting truncation modulo \(v^j\). Write \(I_j=\II_{Y_j}\). The classical filtration [6] gives lines
+\[
+ E_j=I_j/I_{j+1}=L_1^j(D_j),\quad L_1=E_1=\OO(-l),\quad
+ e_j=\deg E_j=-jl+d_j,\quad d_j=\deg D_j.
+\]
+Here \(D_j\) is the zero divisor of multiplication \(L_1^j\to E_j\), \(D_1=0\). Associativity gives \(D_i+D_j\le D_{i+j}\) when the latter is defined. Put \(K=\ker(N_C^*\to L_1)=\OO(l-14)\).
+
+\hd{Linear extension bound}
+Given \(Y_j\) and the divisors, \(2\le j<m\), write \(K(-B_j)\) for the image of \(I_j\to N_C^*\), and \(b_j=\deg B_j\). This image has rank one by the generic local model \((u,v^j)\). The freedom in \(Y_{j+1}\) has dimension at most
+\[
+ \boxed{\ [15-l+e_j+b_j]_+,\qquad
+ b_j\le\sum_{i=2}^{j-1}\left(d_i-\max_{1\le p<i}(d_p+d_{i-p})\right).\ } \tag{4}
+\]
+Here \([x]_+=\max(0,x)\). Also \(b_j\le4c-14+l\) if a degree-\(c\) surface through \(Y_j\) is smooth at the generic point of \(C\), by its nonzero section of \(K(-B_j)(4c)\) in parameter degrees.
+
+\hd{Proof}
+The quotient \(q:I_j\to E_j\) must induce the prescribed product on \(L_1\otimes E_{j-1}\), with zero divisor \(D_j-D_{j-1}\). Normalize the scalar to fix this map. Two such quotients agree on \(I_C I_{j-1}\), where \(I_C=\II_C\). Generically this ideal is \(I_j\cap I_C^2\), as seen in the local model. The difference vanishes on the full intersection by torsion freeness. It thus factors through \(K(-B_j)\), giving the first bound by counting sections. This is an affine linear system followed by the open condition of surjectivity.
+
+For the second bound let \(N\) be the nilradical of \(Y_j\). The kernel of \(N/N^2\to L_1\) is \(K/K(-B_j)\). Filter it by the images of \(I_i/I_j\) for \(2\le i<j\). Each graded piece is a quotient of \(E_i\) killing the image of every product \(E_p E_{i-p}\), since these lie in \(N^2\). Its length is therefore at most the smallest of the product cokernel lengths, exactly the summand in (4). Summing proves the claim. \hfill\(\square\)
+
+\pg{18}{Sextic profiles and the two axis directions}
+For a singleton \((6,6)\) pencil we use the characteristic-zero results [P6]. Every such pencil is generically curvilinear. The quadric bounds each normal order by two, and the residual degree estimate excludes two orders of two. Adjunction and the self-dual saturated filtration in [P6] impose
+\[
+\begin{gathered}
+ l\in\{5,6,7\},\quad (D_0,\ldots,D_8)=(0,0,A,B,T,2T-B,2T-A,2T,2T),\\
+ t=\deg T=4l-17,\qquad 0\le A\le B\le T,\quad 2A\le T,\quad A+2B\le2T .
+\end{gathered}
+\]
+Here \(T\) denotes a divisor. Set \(\alpha=\deg A,\ \beta=\deg B\). For \(l=7\), [P6] gives \(\alpha\ge2\). Equality forces one of two fixed directions and \(A\) twice the corresponding endpoint. The argument below excludes \(\alpha=2\), including when both members have order one. It leaves the separate \(\alpha=5\) axis possibility in [P6] open.
+
+\hd{A cubic through the triple}
+After reversing the endpoints if needed, the triple for \(\alpha=2\) is on \(J=y^3-xw^2\) [P6,P7]. To make the chart uniform for pp.~19--20 write
+\[
+ r=x,\quad V=y-r^3,\quad U=w-r^4-\tfrac32 rV,\quad z=1.
+\]
+Use the pure multiplicity-four curve obtained by taking the fourth generic neighborhood of \(C\) \emph{inside} this cubic, meaning truncation modulo \(V^4\), and contracting. In its generic algebra
+\[
+                 U=\frac{3}{8r^2}V^2-\frac{1}{16r^5}V^3 .
+\]
+Its triple is the given one. At zero, the ideal of that triple is generated by \(r^2U-3V^2/8,UV,U^2,V^3\), by contraction. Their images in the fourth layer generate \(r^{-3}k[[r]]V^3\). Away from zero the cubic is smooth along \(C\), including at infinity. Thus the fourth layer is \(\OO(-21+3)=\OO(-18)\).
+
+\hd{Why this fourth layer is forced}
+Write \(M_j=(I_j/I_C I_j)/\mathrm{torsion}\). For this triple \(M_3\) is an extension of \(\OO(-9)\) by \(\OO(-19)\). The image in \(K\) is \(K(-2p_0)\) by the generators above. The kernel is \(L_1 E_2\) [P9]. Locally \(UV,U^2,V^3\) generate it, \(r^2U^2=0\) in the module before removing torsion, and \(V^3=\tfrac83r^2UV\) there. Thus \(UV\) generates, as \(U\) generates \(E_2\).
+
+The cubic construction gives a quotient to \(\OO(-18)\), hence a kernel of degree \(-10\). Since \(\beta\le10\), every candidate target has degree \(-21+\beta\le-11\). Every quotient kills that kernel. A surjection from \(\OO(-18)\) to a line is an isomorphism. Thus \(J\) contains \(Y_4\). Every subsequent \(e_j\), \(4\le j\le8\), is less than \(-12\), so \(J\) vanishes successively on all of \(X\). A sextic CI has no cubic equation, a contradiction.
+
+\pg{19}{The fourth layer over a primitive triple}
+Suppose \(l=6,\ \alpha=0\). The primitive triple classification [P8] uses only these assumptions. It leaves three orbits under longitudinal scaling after excluding the quadric triple, which forces both sextics to contain the quadric. The fourth-extension obstruction [P9] treats a split extension. We need the full splitting type of its middle bundle.
+
+\call{For each of these three triples, \(M_3\simeq\OO(-13)^2\). In particular the fourth layer requires \(5\le\beta\le7\). For a fixed triple its possible fourth layers with the quotient map form the base-point-free locus of pairs of degree \(\beta-5\) binary forms up to scalar.}
+
+\hd{A reproducible calculation}
+In the frame of p.~19, use a normal parameter \(h\). The representatives in [P8] have \(U=Ph-R\gamma h^2,\ V=Qh+S\gamma h^2\) modulo \(h^3\), where \(PS+QR=1\). Their tuples \((P,Q,S,R,\gamma)\) are
+\[
+ (1+r,-2-8r,4/3,1/6,96+192r),\qquad
+ (\rho r,1,0,1,0),\quad 12\rho^2+4\rho+3=0 .
+\]
+The local model \((u,h^3)\) gives \(0\to\OO(-18)\to M_3\to\OO(-8)\to0\). To compute its class, twist by 24 in parameter degree. Take sextics \(F_0,F_\infty\) with coefficients of \(1,h,h^2\) zero and with derivative in direction \((\delta U,\delta V)=(R,-S)\) at \(C\) equal to \(1,r^{16}\), respectively. Existence follows by the linear solves in \texttt{fourth.py} and agrees with [P8].
+
+These lift local frames of \(\OO(16)\). In the affine trivialization the difference \(F_0-r^{-16}F_\infty\) lies in the cubic layer. Substitution with the displayed quadratic terms and zero higher terms reads its \(h^3\) coefficient, independent of that last choice since the first symbols cancel. Keep the coefficients at powers \(-1,\ldots,-9\) for \(H^1(\OO(-10))\). In order these are
+\[
+ (512,-384,64,0,0,0,4,-6,2),\qquad
+ (0,0,0,0,(16\rho+12)/27,0,0,0,0).
+\]
+Writing them as \(c_1,\ldots,c_9\), the connecting map after twisting the original sequence by 12 is the Hankel matrix \((c_{i+j+1})_{0\le i,j\le4}\). The determinants are \(14680064\) and \(((16\rho+12)/27)^5\). Thus \(H^0(M_3(12))=0\), which forces the asserted splitting since the degree is \(-26\). Now apply p.~7 to \(E_3=\OO(-18+\beta)\). The second script \texttt{chart\_check.py} independently recovers the two classes by changing coordinates at infinity.
+
+\pg{20}{At most seven parameters for sextic pencils}
+\hd{Count all next layers at once}
+There is a useful second bound on p.~18, valid in any multiplicity. The kernel of \(M_j\to K(-B_j)\) contains \(L_1 E_{j-1}\) by multiplication. This map is defined after removing torsion since \(I_2 I_{j-1}\subset I_C I_j\) generically. It is nonzero in the generic curvilinear model. Since (4) telescopes to \(b_j\le d_{j-1}\), we get
+\[
+        \deg M_j\ge-14+e_{j-1}-b_j\ge-14-(j-1)l.
+\]
+For a quotient \(M_j\to E_j\) with kernel \(H\), restricting other maps to \(H\) has kernel \(\Hom(E_j,E_j)=k\). Therefore, even allowing the divisor to move, the dimension of the space of surjections up to scalar is at most
+\[
+     h^0(H^\vee E_j)=[1+2e_j-\deg M_j]_+
+                   \le [15-(j+1)l+2d_j]_+.                         \tag{5}
+\]
+A zero bound means at most one choice, since the space is open in a projective space. The arithmetic in \texttt{sextic\_profiles.py} retains 40 numerical rows after pp.~19--20.
+
+\hd{Counting by first quotient}
+The first quotient costs \(15-2l\) parameters, a pair of degree \(7-l\) forms modulo scale. For \(l=5,6\), step 4 costs zero by (5). With \(T\) then fixed, steps 5 and 6 cost zero by (4) and p.~20. Indeed \(b_5\le t,\ b_6\le 2t-\beta\). Thus in these rows \emph{the multiplicity-four subcurve determines the pencil}.
+\begin{center}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Row & First quotient & Step 2 & Step 3 & Total at most\\
+\midrule
+\(l=5,\ \alpha=0\) &5&0&1&6\\
+\(l=5,\ \alpha=1\) &5&2&0&7\\
+\(l=6,\ \alpha=0\) &1 by [P8]&0&5&6\\
+\(l=6,\ \alpha=1,2,3\) &3&\(0,1,3\)&\(3,3,1\)&\(6,7,7\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+For \(l=7\), \(\alpha=3,4,5\) by p.~19. The first quotient costs one. Step 2 costs at most \(2\alpha-6\) by (5). Choose \(T-2A\) in degree \(11-2\alpha\), then \(B\) has finitely many choices. With divisors fixed, (4) gives zero in steps 3 through 5 and at most one in step 6. Use \(\beta\le9,\ \alpha+\beta\le13,\ b_5\le11-[2\alpha-\beta]_+\) and \(b_6\le22-\max(2\alpha,\beta)\).
+
+\call{By p.~9, \(Y_7\) recovers the pencil. Thus the reduced pencil space, if nonempty, has dimension at most seven. These bounds apply successively on finitely many incidence strata, stratifying the coherent maps for base change. No numerical row is asserted realizable.}
+
+\pg{21}{Recovering the pencil from forty coefficients}
+The dimension bound uses ideal sheaves. Here is a separate reconstruction with more inputs and only small linear systems. It has the same hypotheses as p.~19. For each numerical row choose the first quotient \(N_C^*\to L_1\). In the balanced frame \(f=y-r^3,\ e=w-r^4-\tfrac32 rf\), take \(h\) to be one of the two with generically nonzero image and \(g\) the other. At an ordinary point of the filtration with \(x=r,\ z=1\), the slice through order \(j\) takes the form
+\[
+             g=c_1(r)h+\cdots+c_j(r)h^j\bmod h^{j+1}.
+\]
+The quotient fixes \(c_1\). Work where the quotient of \(h\) is nonzero, all multiplication maps are units and some sextic of the pencil has nonzero \(g\)-derivative. Only finitely many positions are bad. Longitudinal scaling moves them away from \(1,\ldots,16\) simultaneously. This normalization is for an existence test.
+
+\hd{Reconstruction}
+Start with \(K_2=H^0(I_2(6))\), computed by setting the coefficients of \(1,h\) to zero identically in \(r\) after substitution. At step \(j=2,\ldots,6\) use \(N_j\) distinct good positions, which can be chosen afresh. The required numbers are
+\[
+ (N_2,\ldots,N_6)=(25-2l+\alpha,\,25-3l+\beta,\,8,\,3l-9-\beta,\,2l-9-\alpha).
+\]
+Each is between zero and sixteen and their sum is forty. At each position supply just \(c_j(r)\). If lower coefficients there are missing, take any element of \(K_j\) with nonzero \(g\)-derivative and solve it successively through order \(j-1\). Every such element contains \(Y_j\), so an actual input gives the same lower coefficients.
+
+Evaluate the coefficient of \(h^j\) on \(K_j\) at these positions and take the joint kernel as \(K_{j+1}\). Indeed the restriction to \(Y_{j+1}\) of any member of \(K_j\) is a section of \(E_j(6)\), of parameter degree \(24+e_j\). Its vanishing is decided by \(25+e_j=N_j\) evaluations. If \(N_j=0\) the section is automatically zero. This proves the induction for data from a pencil.
+
+\hd{Checking trial data}
+Require \(\dim K_7=2\), coprimality on \(L\), and generic length at least nine. The last check can use p.~17 on one smooth member. These checks prove the returned pencil works even if arbitrary trial coefficients fail to glue. To verify the inputs themselves one must compare with its actual filtration. This procedure does not search all coefficient values. The smaller parameter count on p.~21 and these forty entries are different descriptions.
+
+\pg{22}{From the cycle alone to a yes or no}
+The program \texttt{cycle\_test.py} takes just \(a,b\) and rational marks with positive multiplicities. It tests existence over \(\overline{\mathbb Q}\). It implements a second decision procedure, with no plane schemes to choose.
+
+\hd{Linear part}
+For \(d=a,b\), compute the forms vanishing on the reduced support \(D\). In the affine chart a monomial \(x^i y^j w^k\) restricts to \(u^jv^k r^{i+3j+4k}\). Thus each weight gives one small matrix with rows indexed by the distinct marks. Call the resulting spaces \(H_a,H_b\). Check \(H_a|_L\ne0\) and that \(H_b|_L\) is base-point-free. A weight basis restricts to monomials or zero. In degree \(b\) both pure powers must occur.
+
+If \(k=m-\#\mathrm{Supp}(Z)\) is zero, these binary conditions suffice by B\'ezout. If \(a\ge4\) and \(7k\le4a-8\), choose any pair from these spaces passing the binary coprimality test. Test the lengths as on p.~17. This one pair decides the problem. Indeed if a CI exists, p.~9 identifies both spaces with its generating spaces, and every such pair generates that same ideal.
+
+\hd{Polynomial part}
+Otherwise take \(F,G\) with variable coefficients in those bases. Require \(\operatorname{Res}(F|_L,G|_L)\) invertible. At a mark of length \(n\), use the algebra \(k(r)[U,V]/(U,V)^n\) in the transverse coordinates of p.~17. Require
+\[
+              \operatorname{rank}[\,\mathrm{mult}_F\ \mathrm{mult}_G\,]
+                         \ \le\ \tbinom{n+1}{2}-n .
+\]
+The cokernel measures the truncated local length. Equate the coefficients in \(r\) of the next minors to zero. Adjoin an inverse variable for the resultant. By the Nullstellensatz the answer is yes exactly when the ideal of this system is proper. The implementation permits direct inspection of the equations. Large multiplicities can make even listing the minors impractical.
+
+\hd{The same reduced support can give both answers}
+Take the ordered marks \((2/5,2/5),(3/2,-5/4),(4,-5)\). Their quartic space has basis
+\[
+ x^4-\tfrac32 z^2xy-z^3w,\qquad
+ y^4-\tfrac{34}{25}w^2xy+\tfrac{24}{25}w^3z .
+\]
+These restrict to \(x^4,y^4\) on \(L\). The pair gives \((2,1,1)\), so neither \((1,2,1)\) nor \((1,1,2)\) works for \((4,4)\). The linear and polynomial tests agree. This settles every CI type of total multiplicity four here. A plane is impossible. The unique quadric of each translate is \(zw-(v/u)xy=0\), and the three ratios differ.
+
+\hd{When the multiplicities are unknown}
+In the same uniqueness range, \texttt{recover\_support} computes the pair from \(D\) and truncates each local length at \(k+1\), the largest possible multiplicity. Accept if these lengths sum to \(m\). B\'ezout then certifies all of them.
+
+\pg{23}{Checks and limits of the construction}
+\hd{What the code checks}
+The section test over \(\mathbb Q\) checks lengths and supports by multiplication matrices, then returns two forms or reports incompatibility. The package also checks carriers, singular pairs and the forty-entry algorithm.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+Sections for \(t=1,\ldots,8\)&\(\dim K_4\)&\(\dim K_5\)&Result\\
+\midrule
+All from \(\lambda=1\)&1&5&Original ideal\\
+All from \(\lambda=2\)&1&5&Original ideal\\
+Switch just \(t=8\) from 1 to 2&0&1&Incompatible\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In the last row all eight plane cycles agree with the proposal. The surviving quintic up to scale is \((w-8z)F_1\). Even individually realizable sections can fail global compatibility.
+
+A singular control uses \(H=z^2y-x^3,\ K=2zw^3-3xyw^2+y^4\). The pair \(H^2,K^2\) has multiplicities \(8,4\) at \((1,1),(1,-1/2)\). The separate rank verifier rejects \(7,5\) there. For \(9[C]\), the trial carrier \(x^3H+y^3(y^3-xw^2)+(z^2+w^2)^2(zw-xy)\) has only its own multiples in the sextic contact kernel.
+
+\hd{Three distinct conclusions}
+\begin{enumerate}
+\setlength\itemsep{3pt}
+\item The marking model has flat forgetful maps, toric fiber embeddings and reconstruction from triples. Its choice of axes matters. Mixed characters need not extend to this compactification. For instance \((u,v)=(t,ct)\) has the same limit in the pair model for every \(c\ne0\), although \(v/u=c\).
+\item The flag model covers all pure embedded schemes and shows exactly what a single extension costs. Its numerical strata can be organized by the Euler characteristics, endpoint defects and ranks of the equation maps. They do not in general classify individual ideals.
+\item On the CI locus the lower curves and the plane sections provide two independent reconstruction methods. The first gives a large range of unique completion. The second replaces unknown thickenings along an entire curve by compatibility among finitely many plane schemes.
+\end{enumerate}
+
+\call{\textbf{Remaining question.} For \(m[C]\) the cycle position has no moduli. The issue is whether the section matrices can have the required ranks while the two forms remain relatively prime on \(L\). Pages 13 and 18--22 give smaller versions of this problem for \((6,6)\). Neither a point of that locus nor a proof of its emptiness is supplied here. A uniform exclusion in arbitrary degrees would go further still.}
+
+\pg{24}{References and scope of the inputs}
+\small
+\textbf{Markings and the ambient geometry}
+
+[1] P. Hacking, S. Keel and J. Tevelev,
+\href{https://arxiv.org/abs/math/0702505}{Stable pair, tropical, and log canonical compactifications of moduli spaces of del Pezzo surfaces}, Thms.\ 1.11 and 1.18. We use the type \(D\) statements for pointed rational curves, then take products.
+
+[2] N. Giansiracusa and W. D. Gillam,
+\href{https://arxiv.org/abs/1103.4661}{On Kapranov's description of \(\MM_{0,n}\) as a Chow quotient}, Thm.\ 1.3 and \S3. For every \(4\le j\le n\), stabilization onto all \(j\)-sets gives a closed embedding. The anchored version on p.~3 uses the five-point calculation.
+
+[3] B. Hassett, \href{https://arxiv.org/abs/math/0205009}{Moduli spaces of weighted pointed stable curves}, Thm.\ 4.1 and Prop.\ 4.5. Compare S. Di Rocco and L. Schaffler,
+\href{https://doi.org/10.1007/s00209-022-03047-y}{Families of pointed toric varieties and degenerations}, Remark 5.7, on the difference between a toric family and the next quotient.
+
+[4] F. Ardila and C. Klivans, \href{https://arxiv.org/abs/math/0311370}{The Bergman complex of a matroid and phylogenetic trees}, complete graph case. We take minimum valuations.
+
+\textbf{Schemes and equations}
+
+[5] R. Bielawski and C. Peternell, \href{https://arxiv.org/abs/1903.01836}{Hilbert schemes, commuting matrices and hyperk\"ahler geometry}, \S2. We use the elementary finite projection description directly, without a genus or splitting restriction.
+
+[6] D. Rydh, \href{https://people.kth.se/~dary/famzerodivpow20080211.pdf}{Families of zero cycles and divided powers}. For the finite relative Hilbert scheme use the norm to the symmetric product in characteristic zero. For classical multiplicity filtrations see C. B\u{a}nic\u{a} and O. Forster, \href{https://www.mathematik.uni-muenchen.de/~forster/eprints/multip_struct.pdf}{Multiplicity structures on space curves}, \S\S1,3.
+
+[7] D. Franco, S. Kleiman and A. T. Lascu,
+\href{https://arxiv.org/abs/math/0003075}{Gherardelli linkage and complete intersections}, Props.\ 2.1, 2.3. Mutual residuals and the Noether sequence apply to Cohen--Macaulay subcurves in a proper CI.
+
+[8] D. Eisenbud, M. Green and J. Harris,
+\href{https://doi.org/10.1090/S0273-0979-96-00666-0}{Cayley--Bacharach theorems and conjectures}, CB7, applied to a plane complete intersection and residual subschemes.
+
+[9] The Stacks Project, \href{https://stacks.math.columbia.edu/tag/01OF}{Blowing up}, and \href{https://stacks.math.columbia.edu/tag/00MD}{fiberwise flatness}.
+
+[10] V. Djaljapayan, \href{https://hexagonmath.org/pdf/2612.05475v1}{A degree bound for set-theoretic complete intersections of smooth rational quartics}, preprint, Thm.\ 1.1. The computer-assisted exclusion of degree five is used only to place the example on p.~13.
+
+\textbf{Project results used directly}\quad
+[P1] \src{arguments/torus/full_chow_scheme_fibers}{Fixed Chow fibers}.
+[P2] \src{results/quartic_conormal_characteristic_jump}{Conormal splitting}.
+[P3] \src{arguments/torus/paired_conormal_endpoint_separation}{Paired endpoint separation}.
+[P4] \src{results/penultimate_coordinate_sections}{The last layer}.
+[P5] \src{results/quartic_quintic_ideal_fiber}{The quartic--quintic ideal fiber}.
+[P6] \src{arguments/carriers/sextic_pair_reduction}{Sextic profiles and constant directions}.
+[P7] \src{arguments/carriers/sextic_exceptional_order_histories}{The osculating cubic}.
+[P8] \src{arguments/carriers/sextic_ade_reduction}{Primitive triple orbits}, and
+\src{arguments/carriers/sextic_triple_intrinsic_contact}{their first symbols}. The classification used on p.~20 only requires the primitive triple with \(l=6\).
+[P9] \src{arguments/normal-geometry/intrinsic_fourth_extension}{The fourth-extension obstruction}, including the contact module for quasiprimitive triples.
+See also \src{arguments/residuals/layerwise_attachment_and_triples}{layerwise attachment},
+\src{results/marked_apolar_realization}{the dualizing-section criterion}, and
+\src{arguments/torus/marked_arrangement_forgetful_geometry}{the earlier configuration model}.
+The triple example on p.~14 is recalculated from the 25 December note on three colliding marks. The project inputs are used as stated, without a full independent audit.
+\end{document}
