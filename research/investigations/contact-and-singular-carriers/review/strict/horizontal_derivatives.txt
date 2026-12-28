@@ -1,0 +1,5 @@
+Local surpluses in the smooth, simple-root, small gradient and marked A cases verified.
+Weighted discriminants, derivative degrees and variance decomposition verified.
+Squared deviations cover every local deficit using exact minima and positive coefficients.
+Both degree intervals and e=2 with positive movement or nonreduced horizontal verified.
+252 admissible numerical pairs checked for 2 <= e <= 200. No global pair existence inferred.

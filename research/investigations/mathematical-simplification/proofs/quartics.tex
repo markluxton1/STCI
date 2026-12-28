@@ -1,0 +1,172 @@
+\start{The quartic theorem}{What the missing coordinate does}\label{sec:quartics}
+
+Here is the most substantial reduction in the length of a proof. The theorem for the fixed embedding is \owner{0001}. The wider statement appears in \href{https://arxiv.org/pdf/2612.26121}{V.~Djaljapayan, \emph{Smooth rational quartics and set-theoretic complete intersections}}. We give a different proof. In particular, we will need neither a list of surface singularities nor a calculation of all projection types.
+
+\begin{theorem}\label{thm:quartic}
+Over an algebraically closed field of characteristic zero, no integral quartic surface containing a smooth rational quartic \(C\subset\pp^3\) has a hypersurface section supported exactly on \(C\), in any positive degree.
+\end{theorem}
+
+We may work over \(\CC\). Any counterexample, including the equations certifying radical membership by powers and the parametrization giving the embedding, descends to a finitely generated subfield. The geometric properties can be checked after algebraically closed field extension.
+
+\subsection{Two uses of the projection from \(\pp^4\)}
+
+A smooth rational quartic has a unique containing quadric, smooth with \(C\) of type \((1,3)\) up to exchange. Existence follows by dimensions, uniqueness by the wrong genus of a complete intersection of two quadrics. A quadric cone would give a pencil via its rulings. Through the vertex the planes through that point leave degree three after removing the simple base point if it lies on the curve, impossible for the pullback of a conic. If the vertex is missed, the strict transform on \(\mathbf F_2\) is \(2E+4f\) with \(E^2=-2\), of genus one, also impossible.
+
+Write \(C\) as the projection of
+\[
+             R=[s^4:s^3t:s^2t^2:st^3:t^4]\subset\pp^4
+\]
+from a point \(p\). We need the balanced conormal \(\EE_C=\II_C/\II_C^2=\OO_{\pp^1}(-7)^2\). Here is a calculation also fixing a useful frame for ribbons. On \(s=1\) the three rows
+\[
+ \begin{pmatrix}
+ t^2&-2t&1&0&0\\
+ 0&t^2&-2t&1&0\\
+ 0&0&t^2&-2t&1
+ \end{pmatrix}
+\]
+annihilate \(R,R'\). They remain independent after homogenization at infinity, so by the Euler sequence give \(\EE_R=\OO(-6)^3\). Projection gives \(\EE_C\) as the kernel of evaluation on \(p\), valued in \(\OO(-4)\). The three resulting binary quadrics span all quadrics. Otherwise some nonzero binary quadratic \(f\) has \(p(fH^0(\OO(2)))=0\), viewing \(p\) as a functional on binary quartics. Indeed the three coefficients in a dependence give the coefficients of \(f\) by the displayed rows. This puts \(p\) on the span of the length-two divisor of \(f\), contrary to embedded projection. The two linear syzygies give the claimed splitting. Compare \owner{0020} for the characteristic dependence at the fixed embedding.
+
+The same rows describe an embedded ribbon on \(R\) of nilideal \(\OO(-6)\), by which we mean a double curve with this square-zero ideal over its reduction. Its conormal quotient is a constant triple \((a_0,b_0,c_0)\). In coordinates \(Y_0,\ldots,Y_4\), setting \(Y_0=1,\ t=Y_1\) and taking a frame \(\epsilon\) of the nilideal gives
+\begin{equation}
+ (Y_2,Y_3,Y_4)=(t^2,t^3,t^4)+
+ \epsilon(a_0,b_0+2ta_0,c_0+2tb_0+3t^2a_0).              \label{eq:rnc}
+\end{equation}
+This follows by solving the three triangular equations. No classification of the choices of triple is needed.
+
+\subsection{The cover forced by a mate}
+
+Let \(X\) be the integral quartic, \(S\) its normalization, \(H\) the hyperplane class there. A general plane cuts \(X\) in an integral plane quartic of arithmetic genus three. Thus \(X\) is smooth generically along \(C\), since four singular points are impossible. The curve \(c\) over \(C\) maps isomorphically to it by finite birationality. A putative mate \(G\) of degree \(b\) pulls back to a Cartier divisor with no isolated zeros. Thus \emph{every} point over \(C\) belongs to \(c\), and by degree the divisor is \(bc\). It follows that
+\[
+                     T=H-c\ \in\Cl(S)
+\]
+has finite order \(n\mid b\). Use the connected normal cyclic cover
+\[
+ p:N\longrightarrow S,\qquad
+ p_*\OO_N=\bigoplus_{i=0}^{n-1}\OO_S(iT)
+\]
+with reflexive summands. This is the normalization in the field obtained by adjoining the \(n\)-th root of a function of divisor \(nT\). Exact order gives irreducibility, and it is étale over the regular locus. See \href{https://arxiv.org/pdf/1310.3951\#page=25}{Ambro, \S4, Lemmas 4.1--4.2}. For \(n=1\) use the identity. The distinction between a Weil class and a Cartier divisor matters here.
+
+Let \(\pi\) be the genus of a general plane section after normalization. It equals the genus of the pulled-back section \(A\in|H|\), by Bertini and finiteness. One has \(\pi=3\) precisely when \(X\) is normal. Otherwise the plane encounters the singular curves. For \(\pi\le2\) we have
+\begin{equation}
+                 h^0(S,H)=6-\pi .                            \label{eq:sectionsH}
+\end{equation}
+For clarity, here is the short ruled-surface argument from the \repo{arguments/carriers/ruled_surface_degree_criterion.md}{degree criterion}. On a smooth resolution with polarization \(L\), one has \(-KL=6-2\pi>0\). If the resolution were nonrational it would be ruled over a curve of genus \(g\ge1\), by the classification of surfaces of negative Kodaira dimension. Write \(d\) for the degree of a fiber. The strict transform of \(c\) is vertical, hence \(d\ge4\). On a minimal ruling, \(L_0^2=d(-K_0L_0)+(2g-2)d^2\). At each blowup with multiplicity \(m\), \(0\le m\le d\) since the resulting divisor is nef and the exceptional curve occurs in a fiber. The difference \(L^2-d(-KL)\) increases by \(m(d-m)\). Thus \(4\ge d(6-2\pi)\), impossible. The resolution is rational, so \(H^1(S,\OO_S)=0\) by Leray. Restrict to \(A\) and use Riemann--Roch to get \eqref{eq:sectionsH}. For \(\pi=2\) only the upper bound is needed.
+
+\subsection{Genus three and two. The coordinate is still missing}
+
+For \(\pi=3\) or \(2\), \(h^0(S,H)=4\). The fifth section on \(c\) gives
+\[
+             H^1(S,\OO_S(T))\ne0
+\]
+by the ideal sequence of \(c\). Thus \(H^1(N,\OO_N)\) contains a nonzero faithful character of the cyclic group. The next two arguments explain the force of this observation.
+
+\topic{Normal surfaces} We use the elementary bound
+\[
+              \omega_N\simeq\OO_N \quad\Longrightarrow\quad
+                      h^1(N,\OO_N)\le2
+\]
+for normal projective integral surfaces over \(\CC\). Indeed the alternating cup pairing on this space is perfect by Serre duality. For a resolution \(W\to N\), Leray injects \(H^1(\OO_N)\) into \(H^1(\OO_W)\) and maps \(H^2(\OO_N)\) onto \(H^2(\OO_W)\), since the first higher direct image has finite support and higher ones vanish. If the latter space is nonzero the map is an isomorphism. Hodge symmetry on \(W\) gives a space of holomorphic one-forms with nondegenerate wedge pairing into a one-dimensional space of two-forms. At a point where a generating two-form is nonzero, evaluation of this space of one-forms is injective. This gives the bound.
+
+If \(H^2(\OO_W)=0\) and \(H^1(\OO_N)\ne0\), the smooth Albanese map of \(W\) has one-dimensional image, since otherwise two pulled-back one-forms would wedge nontrivially. Let \(E\) be its smooth Stein base. All of \(H^1(\OO_W)\) comes from \(E\) by the Albanese property on one-forms and Hodge symmetry. No exceptional curve can dominate \(E\), for the restriction to its normalization would be injective on this space by trace and would kill the classes from \(N\). The map to \(E\) descends to \(N\) since its graph over \(N\) is finite birational. Thus the entire cup pairing on \(H^1(\OO_N)\) comes from a curve, a contradiction. This proves the bound.
+
+For \(\pi=3\), adjunction gives \(\omega_X=\OO_X\), so \(\omega_N=\OO_N\) by étaleness in codimension one and reflexivity. We have \(n\ge4\). Indeed \(nc\sim nH\) would give a degree-\(n\) mate by the hypersurface sequence. Degrees one and two are impossible and degree three is excluded by \href{https://www.numdam.org/item/RSMUP_1989__81__171_0.pdf}{Craighero--Gattazzo}. The characters \(1,-1\) both contribute to irregularity by the missing section and duality. So does character \(2\). In fact the pure double on \(X\) defined by \(\OO_X(-2C)\) has square-zero nilideal a line bundle \(J\) on \(C\), by purity. It is generically a ribbon since \(X\) is generically smooth there. The map \(\EE_C\to J\) is generically nonzero, so \(\deg J\ge-7\). In twist two this gives at least \(9+2=11\) sections on the double since \(H^1(J(2))=0\). Only ten independent sections can come from \(X\). Hence \(h^1(\OO_X(2T))>0\). These three distinct characters contradict the bound.
+
+This proof replaces the exceptional graphs, including those with an irrational singular point. Alternatively the first nonzero character already forces a nonzero regular two-form on the resolution. It is a scalar multiple of the pulled-back generator on the regular open. A pole of order \(d\ge1\) on a resolution of \(X\) would pull back to a pole of order \(ed-(e-1)>0\) for ramification index \(e\) on a dominating resolution. Thus \(X\) would have only rational singularities by \href{https://stacks.math.columbia.edu/tag/0EA2}{Stacks, Lemma 58.28.1}, and \href{https://arxiv.org/pdf/alg-geom/9410008\#page=45}{Jaffe, Theorem 11.11} would give linear normality.
+
+\topic{Sectional genus two} There is exactly one singular curve and it is a line. A general plane has normalization defect one. Planes through that line cut residual curves of degree at most two, since the quartic has multiplicity at least two there. Resolve this pencil on \(N\), with smooth resolution \(W\to N\) and Stein base \(E\). The geometric generic components on \(S\) are birational to lines or conics. Each lifted component can ramify only over the at most two points on the line, since the other singular points are finite and avoided. Riemann--Hurwitz gives rational lifted components, even if the generic fiber over the original pencil is geometrically disconnected.
+
+Thus \(H^1(\OO_W)\) comes from \(E\), for instance by the genus-zero generic fiber and \href{https://stacks.math.columbia.edu/tag/03RD}{Tsen's theorem}, followed by birational invariance on smooth surfaces. As before the nonzero subspace from \(N\) precludes a horizontal exceptional curve. Hence \(N\to E\) is a morphism, and \(H^1(\OO_N)=H^1(\OO_E)\). The group acts on the Stein base by its action on function fields, faithfully by the character above. The quotient \(E/G_{\rm cyc}\) is dominated by \(c\) under the induced map from \(S\), since \(C\) is nonplanar. Thus this quotient is rational.
+
+Each fiber of \(S\to E/G_{\rm cyc}\) has \(H\)-degree at most two by the generic residual degree and constancy of intersection. At a branch value of \(E\to E/G_{\rm cyc}\) the inertia order divides every component multiplicity of that fiber. Indeed pull back the fiber to \(N\), using étaleness in codimension one. So all inertia orders are at most two. They generate the cyclic group since the projective line has no connected nontrivial étale cover. Hence \(n\le2\).
+
+Now \(2c\sim2H\) is Cartier. Its nilideal \(J\) on \(c\) is a line bundle as above. Two successive hyperplane differences give
+\[
+ \chi(\OO_{2c})=\chi(\OO_A)+\chi(\OO_A(-H))=-1-5=-6,
+                  \qquad J=\OO_{\pp^1}(-8).
+\]
+But \(\EE_C\to J\) must be nonzero at the generic point, impossible. This excludes torsion already on \(S\). No special-fiber classification enters.
+
+\subsection{Genus zero. One extra section is enough}
+
+Here \(h^0(S,H)=6\). A nonzero section \(h\) vanishing on \(c\) must cut exactly \(c\) by degree, so \(c\sim H\). We have \(h^b=G\) on \(S\) after scaling. Add this one section to the four coordinates of the projection.
+
+\begin{lemma}[Extra section]\label{lem:extra}
+The resulting map to \(\pp^4\) is a closed immersion.
+\end{lemma}
+\begin{proof}
+Let \(Y\) be its reduced image. Both maps \(S\to Y\to X\) are finite birational. At a point of \(C\) the scheme fiber algebra of \(S\to X\) modulo \(h\) is \(k\), since the cut \(c\) maps isomorphically to \(C\). Also \(h\) is nilpotent on that fiber. It therefore generates the fiber algebra, and Nakayama gives an isomorphism \(S\to Y\) near the cut. Off the cut, \(Y\) is an integral divisor on the smooth threefold \(h^b=G\) in that open set. Hence \(Y\) is \(S_2\) everywhere. Its nonnormal locus avoids a hyperplane section, so is finite. Serre's criterion gives normality, proving the assertion.
+\end{proof}
+
+The complete system realizes \(S\) as a surface of minimal degree in \(\pp^5\). Indeed the map is finite birational of degree-four image. By the \href{https://www.math.stonybrook.edu/~sorin/eprints/2-regular.pdf}{minimal degree theorem, Eisenbud--Green--Hulek--Popescu, Theorem 0.1}, that image is normal, a scroll \(S(i,4-i)\) or the Veronese surface. The cone has tangent dimension five at its vertex. Neither smooth scroll embeds in \(\pp^4\) with this polarization. Its normal bundle there would give by self-intersection
+\[
+     16=\int c_2(N_{S/\pp^4})
+       =10H^2+5HK+K^2-c_2(S)=40-30+8-4=14 .
+\]
+The ruled surface values follow from the relative tangent sequence.
+
+For the Veronese take two distinct points over one closed point of \(X\setminus C\). Represent them by independent vectors \(u,v\) in three-space, scaled so their squares project to the same nonzero vector in four-space. The substitutions
+\[
+        u'=a u+d v,\qquad v'=d u+a v,\qquad a^2-d^2=1
+\]
+preserve the difference of the squares. Thus the two images still agree. The ratio \(h(u')/h(v')\), evaluating \(h\) as a quadratic, is a \(b\)-th root of unity wherever defined. It is constant on this irreducible parameter curve. At \((0,\sqrt{-1})\) the two points swap with a common scalar, so the ratio is its own inverse. Hence \(h^2\) agrees over every reduced fiber away from \(C\).
+
+Here agreement really implies descent, including through any nilpotent conductor. In a local frame at a closed point off \(C\), \(h^2\) is a unit and a \(b\)-th root of \(G^2\). In the completed local ring of \(X\) the common residue determines a unique such root by Hensel's lemma. Its images must be \(h^2\) in all completed normalization factors by the same uniqueness. Faithful flatness descends the section. At the generic point of \(C\) the surface is regular. Thus \(S_2\) on \(X\) extends the section everywhere and the hypersurface sequence lifts it to a quadric. This is impossible by the bidegree of \(C\) on its unique quadric.
+
+\subsection{Genus one. The projection of a ribbon}
+
+Now there are five sections on \(S\) and thirteen in degree two. For the latter, restriction to a smooth elliptic hyperplane gives the upper bound \(5+8\), with equality since \(H^1(S,H)=0\) by the previous restriction sequence. Thus the complete image in \(\pp^4\) lies on two independent quadrics. They have no common factor since the image is irreducible and nondegenerate. Degree four forces equality with their complete intersection. A general hyperplane curve has arithmetic genus one and normalization of genus one, hence is smooth. The surface is regular in codimension one and is \(S_2\), so already equals \(S\).
+
+In particular \(K_S=-H\). On the minimal resolution \(M\) the divisor \(K_M+L\) has a section by restriction to a smooth elliptic member and \(H^1(K_M)=0\). It is exceptional since \((K_M+L)L=0\). Minimality and adjunction give nonnegative intersection with each exceptional prime. Negative definiteness gives \(K_M=-L\). Hence the resolution is crepant. The same is true for the minimal resolution of \(N\). Indeed the cover is étale in codimension one, and pulling a local canonical generator back on a common resolution introduces no poles since there were none on \(M\). Thus the discrepancies are nonnegative and minimality again makes them zero.
+
+Consequently the minimal resolution of \(N\) has \(K^2=4n\), with \(p_g=0\) since its anticanonical divisor is nef and big. Noether's formula gives \(K^2=10-8q-b_2\le9\), so \(n\le2\). The curve \(c\) cannot be a hyperplane section because it has genus zero. Hence \(n=2\), and restriction identifies the complete hyperplane series with the complete series on \(c\). We are projecting the rational normal quartic \(R\) from one point.
+
+The Cartier double \(2c\sim2H\) is cut by a third quadric by the Koszul resolution. It is a complete-intersection ribbon of genus five, with nilideal \(J=\OO_{\pp^1}(-6)\). Since the center misses \(S\), by completing the square and row operations we may write
+\[
+   S=V(Z^2-T_2,\ L_1Z+R_2),\qquad
+   2c=V_S(B),\qquad B=M_1' Z+N_2 .
+\]
+Here \(Z\) is the omitted coordinate up to addition of a downstairs linear form. The subscripts give ambient degrees downstairs. Put
+\[
+                 D=V(L_1,R_2),\qquad W=V_D(M_1',N_2).
+\]
+This is a genuine plane conic \(D\), with multiplicities. Otherwise \(X\) would lie in a quadric or \(S\) in a hyperplane. At every zero of \(L_1|_c\) we have \(T_2=0\) because both square roots lie in the fiber, which must be a singleton.
+
+\topic{The length test} For the projection \(\nu\) the cokernel
+\[
+       \cok(\OO_{\pp^3}\to\nu_*\OO_{2c})
+          =\OO_W(-1)
+          =\cok(\EE_C\longrightarrow J)
+\]
+is viewed on \(\pp^3\). Indeed reduce modulo \(Z^2-T_2\) on \(1,Z\) and project off the constant. The other two equations and their \(Z\)-multiples give exactly \(L_1,R_2,M_1',N_2\) on the remaining generator. The second description follows by reducing to \(c\), which maps isomorphically to \(C\). The map into \(J\) is generically nonzero, so it is given by two linear forms on \(\pp^1\). In particular
+\[
+                              \len W\le1 .
+\]
+
+\topic{The power test} No reduced component of \(D\) can have \(M_1'\) identically zero, since \(N_2\) would cut length at least two there. Write \(M=M_1'\), \(N_0=N_2\). On \(S\), \(B^b\) is a scalar times \(G^2\), by equality of divisors and normality. Over \(D\) the algebra is free on \(1,Z\). The coefficient of \(Z\) in \(B^b\) vanishes on the whole conic. Cancel the nonzerodivisor \(M\) to get
+\[
+             \sum_{j\ge0}\binom b{2j+1}
+                  N_0^{b-2j-1}(M^2T_2)^j=0                 \tag{4}
+\]
+with \(2j+1\le b\). For \(b=1\) this is impossible. Otherwise \(F=N_0/M\) satisfies, on dividing by \(M^{b-1}\), a monic equation after rescaling by \(b\). On the normalization of each reduced component it is a regular section of \(\OO(1)\) and vanishes over every zero of \(T_2\). Thus all zeros of \(M\) on the reduction belong to \(W\).
+
+On a smooth conic this gives \(N_0=MF\) globally. On two distinct lines the two values of \(F\) at the node agree. This is immediate where \(M\ne0\). Otherwise the node lies in \(W\), hence on \(C\), so \(T_2=0\) and both values vanish. Agreement glues the sections. In both cases \(W\) is the length-two cut by \(M\), a contradiction.
+
+Suppose \(D\) is a double line. If \(F\) vanishes identically on its reduction, \(N_0^2=0\) generically on \(D\). Here \(T_2\) is generically a unit, since otherwise \(B\) would be nilpotent over the reduced generic point where \(G\ne0\). Reducing first shows that \(b\) is even. Then the \(Z\) coefficient is \(bN_0 M^{b-1}T_2^{(b-2)/2}\), forcing \(N_0=0\) generically on the full conic and hence everywhere by purity. This gives the same contradiction.
+
+\topic{The last possibility} A nonzero \(F\) on the reduced line has just one zero. Every zero of \(L_1|_c\) maps there, including the unique point of \(W\). Choose parameters putting that point at \(t=0\) and complete coordinates \(Y_i|_c=s^{4-i}t^i\). Thus \(L_1=Y_4\) up to scalar. Since the conic is double, after absorbing a multiple of \(Y_4\) the second surface equation has the form
+\[
+            Y_4 U-\ell^2=0,\quad
+            \ell=\alpha Y_2+\beta Y_3,\quad
+            U|_c=(\alpha s^2+\beta st)^2 .
+\]
+Indeed \(\ell|_c\) vanishes to order at least two, and we can subtract its \(Y_4\) term. Both \(Y_4,\ell\) are retained by the projection. This choice of coordinates on the complete series does not change which linear forms are retained.
+
+Use \eqref{eq:rnc}. If \(\alpha\ne0\), the coefficient of \(\epsilon\) in the equation forces \(c_0+2tb_0+3t^2a_0\) divisible by \(t^2\), hence \(c_0=b_0=0\). Otherwise the equation is \(Y_4Y_2-Y_3^2=0\), forcing \(c_0=0\). Here \(Y_3\) is retained. Its restriction has zero derivative at the marked point, and the normal map \(\EE_C\to J\) vanishes there because it is the point of \(W\). Thus \(b_0=0\) as well. More explicitly divide by a retained linear form nonzero there. A function with zero differential along \(C\) at that point differs from a function in the ideal of \(C\) by an element in the square of the maximal ideal. Both have zero \(\epsilon\)-coefficient there.
+
+With \(b_0=c_0=0\), the three quadrics
+\[
+        Y_1Y_3-Y_2^2,\qquad Y_1Y_4-Y_2Y_3,\qquad Y_2Y_4-Y_3^2
+\]
+vanish on the ribbon, by substitution on the dense chart and purity. They span its whole space of quadrics since it is a complete intersection of three quadrics. Yet they contain the cone over a twisted cubic. This final contradiction proves Theorem~\ref{thm:quartic}.
+
+\take{Economy of the proof.} The same conormal calculation counts the second character in genus three, forbids the double in genus two, and bounds the projection defect of the double in genus one. In genus zero the root of the actual equation embeds the normalization with one more section. A generic unit test alone would have missed the nilpotent calculation in (4). These arguments retain the all-mate quantifier. Every irreducible factor of either equation of a defining pair must itself work with the other member, by purity and positive degree. Together with the results in degrees at most three this gives the lower bound five for every factor.

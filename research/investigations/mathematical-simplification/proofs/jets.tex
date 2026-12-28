@@ -1,0 +1,98 @@
+\start{Which jets are actual forms?}{The sharp order for homogeneous lifting}\label{sec:jets}
+
+The rank test uses a thickening large enough to contain every sought scheme. A different order governs when every compatible section of a given degree comes from a unique polynomial.
+
+\begin{theorem}\label{thm:polar}
+For the fixed quartic in characteristic zero and integers \(d,r\ge0\), the map
+\[
+       S_d\longrightarrow H^0(W_{r+1},\OO(d))
+             \quad\text{is an isomorphism exactly when}\quad
+                   \boxed{4r\ge3d.}
+\]
+The same upper bound holds for any smooth nondegenerate rational quartic in \(\pp^3\) in characteristic zero. The lower bound here uses the specified embedding.
+\end{theorem}
+
+Order \(r\) means reduction modulo \(\II_C^{r+1}\). The statement concerns all compatible jets, including the transitions in the base coordinate and in \(\OO(d)\). Taking kernels of further restriction gives the corresponding result with any prescribed initial vanishing. It would be incorrect to conclude that every individual normal symbol extends.
+
+\subsection{The obstruction is visible at one endpoint}
+
+If \(r<\fl{d/2}\), a multiple of \(Q^{r+1}\) gives a kernel element. For \(\fl{d/2}\le r<3d/4\), take the section \(x^{d+1}/z\) on \(z\ne0\). In the frame \(w=1\) write \(\tau=y,\ x=\tau^3+A,\ z=\tau^4+B\). On the overlap it equals
+\[
+       \sum_{i+j\le r}(-1)^j\binom{d+1}{i}
+                 \tau^{3d-1-3i-4j}A^iB^j
+                         \pmod{(A,B)^{r+1}} .
+\]
+The exponents are nonnegative, so this is a global section. Any ambient lift can be replaced by its weight \(d+1\) part for weights \(0,1,3,4\). In the chart \(z=1\) write \(x=t,\ y=t^3+u,\ w=t^4+v\). Such a polynomial has combined degree in \(u,v\) at most \(\fl{(d+1)/3}\le r\). It would equal \(t^{d+1}\) identically, impossible after undoing the change of variables. This part of the proof is characteristic free.
+
+\subsection{A general bound with no characteristic restriction}
+
+For any smooth positive-dimensional integral projective subvariety of projective space over \(k\), order \(d\) suffices in degree \(d\). Locally lift a section to a homogeneous function \(f\) on the punctured cone and expand
+\[
+          f(p+tX)=\sum_{i\ge0} t^i H_i(p,X).
+\]
+Along the cone over the subvariety the coefficients through \(d\) are independent of the lift. The entries of \(H_d\) have weight zero in \(p\) and hence are constant, giving a form \(F(X)\). Take the coefficient of \(t^d\) in
+\[
+ f(p+t(p+X))=(1+t)^d f\bigl(p+tX/(1+t)\bigr).
+\]
+This gives \(F(p+X)=\sum_{i=0}^dH_i(p,X)\), with no division by factorials. The coefficients through order \(d\) of \(f-F\) vanish. If the first possible normal symbol had order \(i\le d\), its image under the symmetric power of the conormal injection on the smooth punctured cone would be zero. This injection splits locally. Induction gives equality through order \(d\). Injectivity follows from \(H_d(F)=F\). All later restriction maps on sections are injective, since the conormal and Euler sequences put each layer of order \(i>d\) in copies of \(\OO(d-i)\). This proves the general bound. In particular the result about global sections of the formal twist does not require a theorem about fields of formal meromorphic functions.
+
+\subsection{One first-order equation}
+
+Let \(0\le r<d\), \(s=d-r\), \(V_j=H^0(\pp^1,\OO(j))\), and \(p(t)=(1,t,t^3,t^4)\). Write \(\partial_p\) for contraction by \(p\), acting by directional derivative on polynomials in an auxiliary variable \(X\). Use factorials in characteristic zero. There is an identification
+\begin{equation}
+ H^0(W_{r+1},\OO(d))=\ker\!\left(
+ V_{4s}\otimes S_r\xrightarrow{\ \mathcal D\ }V_{4s+2}\otimes S_{r-1}
+ \right),\qquad
+ \mathcal D T=\partial_pT'-s\partial_{p'}T .                         \label{eq:polar}
+\end{equation}
+For \(r=0\) the target is zero. A local homogeneous lift gives \(T=d^rf_{p(t)}\), its symmetric \(r\)-th derivative, with weight \(s\) in \(p\). In polarized notation, Euler's identity after differentiating gives \(T'(p,-)=sT(p',-)\). The potential coefficient of degree \(4s+3\) cancels. On changing the frame \(p\mapsto hp\), the \(h'\) terms cancel as well. This gives the stated target including the canonical factor of degree \(-2\).
+
+Conversely set \(T_r=T\) and successively \(T_i=T_{i+1}(p,-)/(d-i)\). The equation and the product rule give \(T_i'=T_{i+1}(p',-)\) for \(i<r\). In the first chart take \(n\) in the span of the \(y,w\) directions. The transverse Taylor polynomial \(\sum_{i=0}^r T_i(n,\ldots,n)/i!\), homogenized, has the required transverse derivatives. Induction recovers every remaining slot from the previous tensor by Euler for \(p\) and differentiation for \(p'\). Those two vectors and the two transverse vectors span. Apply the reversed chart at infinity. The tensors determine the Taylor polynomial, proving uniqueness and gluing. For another smooth parametrized quartic choose two constant transverse vectors where they complete this frame. The resulting local parametrization is étale there, giving the same calculation on truncated neighborhoods.
+
+Write \(E_C=\II_C/\II_C^2\). Its degree is \(-14\), and the Euler characteristic from the layers is
+\[
+ \sum_{i=0}^r(i+1)(4d+1-7i)=(4s+1)N_r-(4s+3)N_{r-1}.
+\]
+The cokernel dimension in \eqref{eq:polar} is therefore \(h^1(\OO_{W_{r+1}}(d))\).
+
+\subsection{Rank three explains the cutoff}
+
+On the dual \(\pp^3\), let \(q(t)\) be the restriction of a variable linear form to \(p(t)\). Write \(A=V_{4s}^*\), \(B=V_{4s+2}^*\). There is an exact sequence
+\begin{equation}
+ 0\longrightarrow E\longrightarrow B\otimes\OO(-1)
+  \xrightarrow{\phi} A\otimes\OO\xrightarrow{\psi}\OO(s)
+  \longrightarrow0 .                                              \label{eq:rankthree}
+\end{equation}
+The dual matrix of \(\phi\) is \(h\mapsto qh'-s q'h\), and \(\psi\) is evaluation on \(q^s\). Nondegeneracy gives \(q\ne0\) at every projective point. Differentiating \(h/q^s\) shows that the kernel is exactly \(kq^s\). Hence \(E\) is locally free of rank three and \(\det E=\OO(-3s-3)\).
+
+Twist by \(r\). Differentiation in \(X_i\) is dual to multiplication by the \(i\)-th coordinate under the factorial pairing. Thus \(H^0(\phi(r))\) is the transpose of \(\mathcal D\). The transpose of \(H^0(\psi(r))\) is ambient restriction up to a nonzero scalar, as is seen on powers of linear forms. Splitting \eqref{eq:rankthree} at the middle image gives
+\begin{align*}
+ h^0(E(r))&=h^1(\OO_{W_{r+1}}(r+s)),\\
+ H^1(E(r))&\simeq H^1(\II_C^{r+1}(r+s))^* .
+\end{align*}
+The second group measures failure to lift. The first will kill it at a different order.
+
+Put \(P=A^*\otimes\OO,\ R=B^*\otimes\OO(1),\ L=\OO(-s)\) in the dual sequence. The exterior square has the resolution
+\[
+ 0\to L\otimes P\to\sym^2P\oplus(L\otimes R)\to
+ P\otimes R\to\wedge^2R\to\wedge^2E^*\to0 .
+\]
+Indeed for \(f:P\to R\) the first map takes \(l\otimes p\) to \((2lp,-l\otimes f(p))\), the next sends \(pq\) to \((p\otimes f(q)+q\otimes f(p))/2\) and includes the other summand. Then take the wedge with \(f\) on the first factor. Splitting the two short exact sequences locally verifies exactness.
+
+Twist by \(v=r-3s-3\). The last term becomes \(E(r)\) by rank three. If \(r\ge3s\), then \(v\ge-3\). The four preceding bundles are sums of line bundles with degrees, from left to right,
+\[
+                  v-s,\qquad (v,v+1-s),\qquad v+1,\qquad v+2 .
+\]
+Only \(v-s,v+1-s\) can have third cohomology, and there is no intermediate line bundle cohomology. The long exact sequences give
+\[
+ H^1(E(r))^*=
+  \cok\!\big(H^3(L\otimes P(v))\to H^3(L\otimes R(v))\big)^*
+     \simeq H^0(E(4s-1-r)).
+\]
+The last isomorphism uses Serre duality and \(\phi\). For \(j=4s-1-r<0\) the right side vanishes by \eqref{eq:rankthree}. For \(0\le j\le s-1\) it is zero because every conormal layer through \(j\) in degree \(j+s\) has minimum summand degree at least \(4(j+s)-8j>0\).
+
+For the fixed quartic the flag \(C\subset V(Q)\subset\pp^3\) gives this last bound with factors \(\OO(-8),\OO(-6)\) on \(\pp^1\). In general a conormal summand of degree at least \(-5\) would give a nonzero linear vector \(A_0+tB_0\) annihilating both \(p,p'\) by the Euler sequence. Differentiating the first identity gives \(B_0p=0\). Nondegeneracy forces \(B_0=A_0=0\). The two degrees sum to \(-14\), so neither can be below \(-8\).
+
+Finally \(2(r+1)>d\), so a form in the kernel vanishes on every general secant. These fill space. For the fixed curve the endpoint tangents already span \(\pp^3\). In general, if general tangent pairs intersect, all tangents lie in a plane or pass through a fixed point, by fixing two intersecting tangents and using irreducibility. The latter case makes the projection from that point have zero differential and hence be constant in characteristic zero. Either case contradicts nondegeneracy. The differential of the secant parametrization now proves density. As \(r\ge3s\) means \(4r\ge3d\), this completes the proof.
+
+\topic{Comparison} For projective principal parts see \href{https://www.numdam.org/article/CM_1996__104_1_27_0.pdf\#page=12}{Perkinson, \S2, II}. The first transvectant in \eqref{eq:rankthree} is classical. Compare \href{https://arxiv.org/pdf/1203.4761\#page=9}{Abdesselam--Chipalkatti, \S3.2 and \S3.5}. The relevant extra step is the cohomology of its kernel on the dual three-space. General eventual stabilization, as in \href{https://www.math.utah.edu/~singh/publications/bblsz_2.pdf\#page=2}{Bhatt et al., Theorem 1.1}, by itself gives no sharp value in this calculation.

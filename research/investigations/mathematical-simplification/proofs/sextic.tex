@@ -1,0 +1,62 @@
+\start{Sextic tests and their limits}{What follows for the original sextics}\label{sec:sextic}
+
+This appendix keeps a bounded application separate from the all-degree statements. Assume a proper \((6,6)\) intersection \(Z\) with sole support the fixed \(C\) in characteristic zero. Use the \repo{arguments/carriers/sextic_pair_reduction.md}{established sextic reduction}. The generic algebra is curvilinear of length nine. Let \(P_i\) be the contractions of its radical powers, \(E_i=P_i/P_{i+1}\), and put
+\[
+ E_i=\OO_{\pp^1}(-i\ell)(D_i),\quad A=D_2,\quad B=D_3,\quad T=D_4 .
+\]
+Here \(D_i\) is the zero divisor of ordinary multiplication of the first line into the \(i\)-th line. The profile is
+\[
+\begin{gathered}
+  \ell\in\{5,6,7\},\qquad \deg T=4\ell-17,\\
+  (D_i)=(0,0,A,B,T,2T-B,2T-A,2T,2T),\\
+        A\le B\le T,\qquad 2A\le T,\qquad A+2B\le2T .
+\end{gathered}
+\]
+Put \(a_2=\deg A,\ b_3=\deg B\). The lower half of \S\ref{sec:half} is \(Z_4\) defined by \(P_4\). There is no quartic on it. Indeed its square would lie in \(P_8(8)=\OO_{\pp^1}(-2)\) and so vanish on \(Z\), contrary to the square test. The parity and section count become
+\[
+ \chi(\OO_{Z_4}(4))=68-6\ell+a_2+b_3,\quad
+ a_2+b_3\text{ odd},\quad a_2+b_3\ge6\ell-33 .
+\]
+
+\subsection{Two local cuts}
+
+Let \(S\) be the common zero divisor of the two first symbols in the saturated kernel line. Locally over a curve DVR combine the equations invertibly so their first rows are \(hx,0\), with \(\ord h=S_p\), \(x\) in the kernel direction, and complementary coordinate \(v\) generating \(E_1\). Generically \(x=\beta v^2+\cdots\), with pole order \(A_p\) when positive. The two tests give
+\[
+                         S\le2T,\qquad S\le4T-6A .
+\]
+For the first, cut by \(v=0\). After removing one common \(x\), the equations have the form \(f,xg\) with \(\ord f(t,0)=S_p\). The full punctual length is \((D_8)_p\) by the \repo{arguments/normal-geometry/curvilinear_genus_and_defects.md}{determinant of a Cartier cut}. Subtract \(S_p\). For the second use \(x=\lambda v^2\), with \(\lambda\) regular and \(\ord(\lambda-\beta)=-A_p\). The first equation is divisible by \(v^2\), the second by \(v^3\) since its quadratic term vanishes on the first direction. The total punctual length is \((2D_8-7A)_p\). From the first equation divided by \(v^2\) the extra intersection with \(v=0\) has length \(S_p-A_p\). Subtracting gives the second inequality. This change of equations need only exist locally.
+
+In the quadric restriction the residual gcd on \(C\) has divisor \(S+\Theta\) with \(\deg\Theta=8-\ell\), since the first symbol of \(Q\) is nonzero. The lower bound ten of \owner{0130} forces \(\deg S\ge2+\ell\). For \(\ell=5\) this gives \(7\le6\), impossible. The short argument still uses the full gcd theorem. For \(\ell=6\) it gives \(a_2\le3\). The preceding constraints leave
+\[
+ \begin{array}{c|cccc}
+ a_2&0&1&2&3\\\hline
+ b_3&3,5,7&2,4,6&3,5&4
+ \end{array}
+\]
+before additional gluing tests. If there is a global order-two member, the first symbol of its companion has \(\deg S=10+\ell\), forcing \(\ell=7\) by the first inequality. Then \(a_2\le4\) by the second. This last argument really uses a global equation.
+
+\subsection{Why a low-degree equation can improve a count}
+
+For \(\ell=7,\ a_2=2\), the triple has, up to reversal, \(A=2[0]\). On \(z=1\) write \(t=x,\ v=y-t^3,\ u=w-t^4-3tv/2\). The known triple gives
+\[
+ u=\frac{3}{8t^2}v^2+\gamma v^3+\cdots,\qquad
+                    \ord_0\gamma\ge-2-B_0 .
+\]
+The pole bound follows by taking the regular order-three difference after clearing \(t^2\). Now the cubic \(y^3-xw^2\) has coefficient \(-1/8-2t^5\gamma\) in order three. Since \(v^3\) has divisor \(B\), this section has at least \(\min(B_0,3)\ge2\) zeros at zero. But \(\deg E_3(3)=b_3-9\le1\), and every subsequent layer in this twist has negative degree. The cubic vanishes on \(Z\), impossible. Knowing its forced zeros saved an entire step of classification.
+
+For \(a_2=3\) the same idea uses a quartic through the triple with poles at \(0,-2,\infty\). It forces \(B=A+B'\), with \(B'\) disjoint from \(A\) of degree five, and \(T=A+B\). Squaring that quartic and correcting its local lifts produces a cocycle in the top socle. In a common frame the relevant Laurent factor is
+\[
+                         3/(2t)+4/t^2+2/t^3 .
+\]
+Its residue is nonzero. It would map to zero in \(H^1(\omega_Z)\) as a coboundary, although the map from \(H^1(\omega_C)\) is injective by duality. The companion proofs \texttt{constant/low.md} and \texttt{constant/three.md} include the regularity at each pole and the frame change. This argument allows every member of the pencil to have order one.
+
+\newpage
+\subsection{Exactly where the calculations enter}
+
+The companion files in \texttt{checks} give the remaining bounded proposals. The \(\ell=7\) classifications give \(2\le a_2\le5\). A separate ruling proof treats an order-two member at \(a_2=4\). For arbitrary pencil orders the two-chart calculation at \(a_2=4,5\) keeps the moving base coordinate through order five and treats excess and repeated poles. For \(\ell=6\) the trace calculation treats a primitive triple, then tests the defect-one family by two determinant norms and separate exceptional points. The nonzero minors for larger defects apply to the stated open subsets only.
+
+\take{Conditional conclusion.} If all the supplementary exclusions hold, a singleton sextic pair must have \(\ell=6\) and
+\[
+                     (a_2,b_3)=(2,3),\ (2,5),\ (3,4).
+\]
+This statement depends in particular on the full coverage arguments for the mixed degree-four gluing calculation and the defect-one trace test. Their final independent reviews are incomplete. The scripts reproduce the finite algebra. They cannot certify that every geometric source was represented. None of the remaining numerical cases has been shown here to occur. None of these sextic deductions is a premise of the general recognition theorems.
