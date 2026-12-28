@@ -17,20 +17,18 @@ exceptional contact, and the residual projective cycle play different
 roles. Sole support is the case \(R=0\).
 
 For the unrestricted question start with the
-[roadmap](investigations/proof-audit/unrestricted-roadmap.md).
-On an integral carrier the [residual attachment](results/residual_attachment_and_socle.md)
-detects when the part along \(C_0\) is itself a complete intersection.
-On carriers normal off the curve, [auxiliary pencils](results/optimizing_the_socle.md)
-bound the same discrepancy from below. The
-[least-surface criterion](results/least_surface_socle_bound.md)
-starts with the embedded thickening instead. At a shared singularity,
-compare [the two attachment lengths](results/canonical_degree_and_attachment.md),
-[actual motions of the points](results/moving_prescribed_singularities.md)
-and [trace subtraction](results/trace_and_residual_motion.md).
-To change both normal orders, start with the [infinitesimal
-directions](results/normal_order_and_first_trace.md) and
-[descent along the curve](results/rescaling_and_descent_of_normal_forms.md).
-For a possible last step see [the change in the equation module](results/moving_predecessor_and_attachment.md).
+[consolidated roadmap](investigations/proof-audit/unrestricted-roadmap.md).
+The [least-surface socle criterion](results/least_surface_socle_bound.md)
+recognizes a CI directly from an embedded thickening. The
+[moving predecessor](results/moving_predecessor_and_attachment.md)
+relates it to relative multiplication and equation spaces.
+The [two attachment lengths](results/canonical_degree_and_attachment.md)
+and [factorization test](results/factoring_on_the_full_attachment.md)
+belong to the residual framework; the
+[auxiliary-pencil optimum](results/optimizing_the_socle.md) is another
+measurement of the normalized carrier discrepancy. Their respective
+frameworks and proof owners give the hypotheses.
+
 
 The selected universal first-moment question has a negative answer. An actual quartic–quintic CI has cycle \(3[C_+]+2[C_-]\) at marks \(1,-1\), so \(M_1=1\). The same integral equations specialize to \(5[C_0]\) in characteristic two. On the fixed quartic every entire translated mate is a power of the same quintic up to scalar and a multiple of the carrier equation. [Statement and proof](results/quartic_quintic_nonzero_first_moment.md)
 In characteristic different from two, the entire translated mates of every quintic generator \(G+LF\) are powers of \(F\) up to scalar and a carrier multiple. [Endpoint contact proof](arguments/torus/quintic_endpoint_contact.md)
