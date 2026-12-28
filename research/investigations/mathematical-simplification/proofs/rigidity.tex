@@ -1,0 +1,62 @@
+\start{Half of a multiple curve}{Shorter inputs and a parity constraint}\label{sec:half}
+
+Let \(Z=V(F_a,G_b)\) be an actual complete intersection with sole support \(C\), in characteristic zero. Put \(p=\fl{m/2}\), and assume \(m\ge2\). A generic ideal in its transverse algebra has a unique contraction with pure quotient on the projective curve. This simple observation lets us replace an unknown long multiple structure by a shorter one.
+
+\subsection{An orthogonal quotient of rank at most one}
+Write \(A\) for the generic Artin local algebra, with residue field \(K=k(C)\). Lift a rational parameter to obtain a coefficient field. Choose an ideal \(J\) maximal by inclusion with \(J^2=0\). Under any Frobenius pairing its orthogonal is \(J^\perp=\Ann J\), since the kernel of a Frobenius functional contains no nonzero ideal. The induced symmetric form on \(U=J^\perp/J\) is perfect. The radical \(\mfr\) of \(A\) kills \(U\). Otherwise the last nonzero positive power \(\mfr^iU\) is isotropic since \(\mfr^{2i}U=0\). Its inverse image enlarges \(J\) and has square zero by the same ideal argument.
+
+Contract \(J,J^\perp\) to \(\mathcal J,\mathcal K\) on \(Z\). Then \(W=\mathcal K/\mathcal J\) is a bundle on \(C\), by purity and the generic radical assertion. Dualizing the sequence of the two quotients into \(\omega_Z\) gives
+\[
+        W\simeq W^\vee\otimes\omega_C\otimes\omega_Z^{-1}|_C
+              =W^\vee(14-4g)
+\]
+where this last twist is on \(\pp^1\). Indeed the annihilators are the complementary ideals by purity, the curve modules have no higher sheaf Ext into the dualizing sheaf, and the middle map is induced by multiplication. Thus \(W(2g-7)\) has a perfect symmetric pairing into the trivial bundle. A positive summand in its splitting is isotropic. If none is positive, all are trivial by degree and the form is constant. In rank at least two it again has an isotropic line. Every generic line is an \(A\)-submodule by the radical assertion, and a change of Frobenius functional rescales the form there. This would enlarge \(J\). Hence \(\dim_K U\le1\), \(\len J=p\), and \(A/J^\perp\) has length \(p\).
+
+\subsection{An exact smaller search}
+Vary a pure thickening \(X\) of generic length \(p\) on \(C\), and take the pure closure \(W_X\) of the generic ideal
+\[
+                         I_C^{m-2p} I_X^2 .
+\]
+Theorem~\ref{thm:rank} on these \(W_X\) is an exact existence test. Indeed \(X\) can be taken from \(A/J^\perp\). For even \(m\) we have \(J=J^\perp\). For odd \(m\), \(\mfr J^\perp\subset J\). The displayed product therefore vanishes on \(Z\) generically and purity gives containment. The converse is the rank theorem.
+
+The transverse length of \(W_X\) is at most \(4p+1+\fl{(\sqrt{8p+1}-1)/2}\), versus \(m(m+1)/2\) for the fixed power. To check this, let \(a_i\) be the nonincreasing row widths of a monomial initial ideal for \(I_X\) in the transverse plane, so \(\sum a_i=p\). Initial ideals of products contain the corresponding products of initials. The even and odd rows of the square have widths at most \(2a_i,a_i+a_{i+1}\). With an extra maximal ideal they are bounded by \(\min(2a_i+1,a_{i-1}+a_i),2a_i\), taking \(a_{-1}=\infty\). The excess over \(4p\) is bounded by one plus the number of distinct positive widths, giving the formula. The cost of this saving is that \(X\) varies.
+
+\topic{Curvilinear extensions} If the generic algebra is curvilinear, choose any \(2\le p\le m\) and adapted transverse coordinates with \(I_X=(u,v^p)\). The smallest neighborhood containing all such extensions of \(X\) has ideal
+\[
+ \sum_{j=0}^{\ceil{m/p}} I_X^j I_C^{\max(0,m-pj)}
+             = (u^j v^k:pj+k\ge m)
+\]
+generically, followed by pure closure. The inclusion follows from orders. Testing \(u=\lambda v^p\bmod v^m\) for all \(\lambda\) proves minimality by comparing coefficients. Conversely in a curvilinear quotient of length \(m>p\) killing this ideal, \(u^{\ceil{m/p}}=0\) forces \(u\) to have order at least two. Thus \(v\) generates the radical and \(uv^{m-p}=0\) forces order at least \(p\) for \(u\). This recovers \(X\) itself.
+
+For a fixed integral degree-\(a\) carrier \(F\) through \(X\), of normal order one, take \(p<m\) and \(u=F\). The displayed ideal together with \(F\) cuts length exactly \(m\). In the space \(T\) for this smaller neighborhood it suffices to find a nonzero \(\alpha\) with \(F\alpha=0\). Apply the lift in \eqref{eq:biliaison} directly on the integral carrier. A nonzero lift is generically invertible even without minimality. The residual has degree \(4l-ab\le0\) for a cyclic length \(l\le m\). It must be empty, giving an actual degree-\(b\) mate. The kernel is a line since purity fixes the ideal from the generic one. For sextics a triple gives length eighteen in place of forty-five. The companion proof on smaller spaces bounds the kernel matrix in the moving direction by 32 columns and 64 rows.
+
+\subsection{A parity statement for every generic algebra}
+
+Assume \(g\) even. Put \(h=(g-4)/2,\ L=\OO_Z(h)\), so \(L^2=\omega_Z\), and let \(X,X'\) correspond to \(\mathcal K,\mathcal J\). The middle bundle \(W\otimes L\) is zero or \(\OO_{\pp^1}(-1)\). Hence the two restriction spaces of sections on \(X,X'\) coincide. Also \(\mathcal J L=\omega_X\otimes L^{-1}\) by finite duality. The connecting homomorphism of the restriction to \(X'\) is therefore
+\[
+             H^0(X,L)\longrightarrow H^0(X,L)^* .
+\]
+It is alternating. For local lifts \(u_i,v_i\) on \(Z\) the sum of the transposed pairings is represented by the coboundary of \(u_iv_i\), because products of differences vanish in \(\mathcal J^2L^2\). The trace pairing is the Serre pairing by finite duality. The kernel has dimension \(h^0(Z,L)-h^1(X,L)\). Consequently
+\[
+      \chi(\OO_X(h))\equiv h^0(Z,L)=N_h-N_{h-a}-N_{h-b}
+                       \equiv m\pmod2,\quad p_a(X)\equiv1-m\pmod2 .
+\]
+Indeed \(a,b\) are even and \(N_j\) is odd precisely for nonnegative \(j\) divisible by four. For \(a\le b\), compare \(h\) and \(h-a=(b-a-4)/2\), obtaining odd parity precisely when \(a,b\equiv2\bmod4\). Twisting changes Euler characteristic by a multiple of four. The quotient of the lower sections by ambient forms carries a nondegenerate alternating pairing. This uses the original CI, including its global dualizing twist.
+
+\subsection{A restriction on actual powers}
+If \(H^n=AF+BG\) and \(n\nmid m\), both coefficients vanish on \(C\). Otherwise at its generic point replace one generator by \(H^n\) and compute length by additivity on the other hypersurface. It would be divisible by \(n\).
+
+For \((6,4d+2)\), \(d\ge1\), no nonzero section in degree \(h=2d+2\) has square zero. In fact \(m=6d+3\) is odd and \(F\) is irreducible by the small-degree exclusions. A lift \(H\) of such a section would have \(H^2=AF+BG\), with \(B\) a quadric through \(C\). If \(B=0\), then \(F\mid H\). Otherwise \(B\) is a nonzero multiple of \(Q\) and the equality of cycles
+\[
+                    2[F\cdot H]=[F\cdot Q]+m[C]
+\]
+on \(F\) is also an equality of cycles on \(Q\) by support. The right side has class \((6,6)+m(1,3)\), impossible modulo two. Thus \(H^0(\mathcal J L)=0\), and also \(H^0(\mathcal K L)=0\) by acyclicity of the middle term. We obtain
+\[
+                \chi(\OO_X(h))-h^0(Z,L)\in 2\ZZ_{\ge0}.
+\]
+
+In the curvilinear case write \(E_i=\OO_{\pp^1}(-i\ell)(D_i)\) for the saturated layers and \(p=3d+1\). The effective divisors \(D_p-D_i-D_{p-i}\) have degrees \(\Delta_i\). Pairing the layers with indices \(i,p-i\), including the acyclic middle \(E_p(h)\), gives
+\[
+  2\chi(\OO_X(h))=(p+1)(4h+1)-\sum_{i=0}^p\Delta_i .
+\]
+As \(h^0(Z,L)=12d^2+12d+11\), the sum is at most \(19d-4\) and congruent to it modulo four. This is a restriction on the individual multiplication divisors that survives without classifying the local singularities.

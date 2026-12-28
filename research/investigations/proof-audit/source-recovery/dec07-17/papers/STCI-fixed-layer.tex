@@ -1,0 +1,411 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,top=.92in,bottom=.88in,left=.93in,right=.93in,headheight=21pt,headsep=12pt,footskip=28pt]{geometry}
+\usepackage{xcolor,graphicx,tikz,booktabs,array,microtype,fancyhdr}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{172C3B}
+\definecolor{sea}{HTML}{006B68}
+\definecolor{clay}{HTML}{A44224}
+\definecolor{muted}{HTML}{4A6170}
+\definecolor{paper}{HTML}{EAF4F2}
+\definecolor{rulecol}{HTML}{BCD2D2}
+\usepackage[pdfencoding=auto,colorlinks=true,urlcolor=sea,linkcolor=sea,
+pdftitle={The fixed layer and its moving residual},
+pdfauthor={STCI research note}]{hyperref}
+\input{glyphtounicode}\pdfgentounicode=1
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\fontsize{8.6}{10}\selectfont\color{sea}STCI\quad\textcolor{rulecol}{/}\quad FIXED AND MOVING LAYERS}
+\fancyhead[R]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}RATIONAL QUARTIC\qquad 12 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}Two endpoint attachments and one pair of equations}
+\fancyfoot[R]{\sffamily\bfseries\small\color{sea}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .6pt\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.9pt plus .4pt minus .6pt}
+\linespread{1.058}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\GG}{\mathbf G}
+\newcommand{\CC}{\mathbf C}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\Pc}{\mathcal P}
+\newcommand{\calI}{\mathcal I}
+\newcommand{\rr}{\mathrm{red}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Proj}{\operatorname{Proj}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\len}{\operatorname{length}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\kk}{\Bbbk}
+\newcommand{\full}{\widehat X}
+\newcommand{\head}[2]{
+\pdfbookmark[1]{#2}{p\thepage}{\sffamily\bfseries\fontsize{9.5}{11}\selectfont\color{clay}#1\par}\vspace{1pt}
+{\sffamily\bfseries\fontsize{21}{24.8}\selectfont\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\sffamily\bfseries\large\color{sea}#1\par}\vspace{-2pt}}
+\newcommand{\key}[1]{\textbf{\color{ink}#1}}
+\newcommand{\claim}[1]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{paper}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\sources}[1]{\par\vfill\noindent{\color{rulecol}\rule{\linewidth}{.55pt}}\par\vspace{-2.5pt}
+{\sffamily\color{muted}\fontsize{9}{11.65}\selectfont\raggedright #1\par}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1.md}{#2}}
+\newcommand{\tor}[2]{\repo{arguments/torus/#1}{#2}}
+\newcommand{\res}[2]{\repo{results/#1}{#2}}
+\newcommand{\st}[1]{\href{https://stacks.math.columbia.edu/tag/#1}{#1}}
+\newcommand{\dotsep}{\enspace\textcolor{clay}{$\cdot$}\enspace}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{6.8pt}
+\setlength{\belowdisplayskip}{6.8pt}
+\setlength{\abovedisplayshortskip}{3.4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+
+\newcommand{\NN}{\mathcal N}
+\newcommand{\Ann}{\operatorname{Ann}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\cH}{\mathcal H\!om}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\linkref}{\href{https://arxiv.org/pdf/math/0003075}{Franco--Kleiman--Lascu, \emph{Gherardelli linkage and complete intersections}}}
+
+\newcommand{\casnati}{\href{https://arxiv.org/pdf/math/0106104}{Casnati--Catanese, \emph{Quadratic sheaves and self-linkage}}}
+
+\newcommand{\ra}{\longrightarrow}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\cdeg}{\operatorname{cdeg}}
+\newcommand{\fC}{\mathfrak c}
+\newcommand{\fJ}{\mathfrak j}
+\newcommand{\ext}{\operatorname{Ext}}
+\newcommand{\cM}{\mathcal M}
+\newcommand{\fA}{\mathfrak a}
+\newcommand{\fI}{\mathfrak i}
+\newcommand{\KMT}{\href{https://arxiv.org/abs/2111.06848}{Kuhn--Mallory--Thatte--Wickelgren, \emph{An explicit self-duality}}}
+\newcommand{\GGHV}{\href{https://arxiv.org/abs/1701.05592}{Ghezzi--Goto--Hong--Vasconcelos, \emph{Invariants of Cohen--Macaulay rings associated to their canonical ideals}}}
+\newcommand{\BF}{\href{https://www.math.lmu.de/~forster/eprints/multip_struct.pdf}{B\u{a}nic\u{a}--Forster, \emph{Multiplicity Structures on Space Curves}}}
+
+\newcommand{\Soc}{\operatorname{Soc}}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cG}{\mathcal G}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\fm}{\mathfrak m}
+\newcommand{\fp}{\mathfrak p}
+\newcommand{\bD}{\mathsf D}
+\newcommand{\bV}{\mathsf V}
+\newcommand{\Kf}{\mathbb K}
+\newcommand{\pr}{\mathrm{pure}}
+\newcommand{\jet}{\mathcal P}
+\newcommand{\Tor}{\operatorname{Tor}}
+\newcommand{\prev}{\emph{Where the residual meets the endpoints}}
+\newcommand{\sgnref}{\emph{Why an invariant half cannot occur}}
+\newcommand{\refst}{\tor{spectral_subcycle_linkage}{Pure subcurves and linkage}}
+\pdfbookmark[1]{The fixed layer and its moving residual}{intro}
+{\sffamily\bfseries\fontsize{24}{28}\selectfont The fixed layer and its moving residual\par}
+\vspace{6pt}
+{\large A fixed transverse scheme has two local equations in the borderline case of the sign comparison. Both must remain independent inside the surrounding thickening. That forces a larger fixed scheme and determines the last two directions in the moving residual.\par}
+
+\sub{The main geometric conclusion}
+Write $D$ for the fixed part detected by the surviving square, and $Y$ for its residual in the proposed complete intersection. If $J$ is the ideal of the transverse scheme and $\fm$ the ideal of the reduced point, enlarge $D$ to $D^+$ using $\fm J$. The two new directions are $J/\fm J$. On the other side, remove the generic socle from $Y$ to obtain $Y^-$. The two rows below are linked inside the same intersection.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>={Stealth[length=2mm]},every node/.style={text=ink}]
+\node at (-3.35,1.35) {\sffamily\small\color{sea}Fixed on separation};
+\node at (3.35,1.35) {\sffamily\small\color{sea}Moving on separation};
+\node (D) at (-3.35,.62) {$D$}; \node (E) at (-3.35,-.58) {$D^+$};
+\node (Y) at (3.35,.62) {$Y$}; \node (Z) at (3.35,-.58) {$Y^-$};
+\draw[<->,thick,sea] (D)--node[midway,fill=white]{\small residual partners} (Y);
+\draw[<->,thick,sea] (E)--node[midway,fill=white]{\small residual partners} (Z);
+\draw[->,clay,thick] (D)--node[left]{\small inclusion} (E);
+\draw[->,clay,thick] (Z)--node[right]{\small inclusion} (Y);
+\end{tikzpicture}
+\end{center}
+\claim{The two layers pair perfectly on the entire projective quartic, including both endpoints. With $\ell=a+b-4$,
+\[
+ \calI_{Y^-/Y}\ \simeq\
+         (\calI_{D/D^+})^\vee\otimes\omega_C(-\ell).
+\]
+The supporting curve stays fixed throughout. The motion concerns its embedded nilpotent structure.}
+
+\sub{Can the attachments come from one pair?}
+Pages 8--11 give an exact reconstruction criterion for specified curves. One map must realize the endpoint pairing and the multiplication on the common part. Two independent equation classes at the generic point then suffice, provided they are represented by global forms of the required degrees and weights.
+
+The reason to keep both contractions is visible here. Separation exhibits a single plane of transverse equations. Returning to projective space puts two filtrations on that plane, one from each end. The resulting bundle determines what the residual must lose under linkage. Whether a moving residual with all these properties exists remains open.
+
+\sources{Research note \dotsep Algebraically closed field of characteristic zero \dotsep 12 December 2026. The scope of the borderline is specified on p.~2. The reconstruction of an unmarked link on p.~11 applies more generally.}
+\newpage
+\head{01\quad INPUT FROM THE SIGN COMPARISON}{Where the fixed scheme comes from}
+Let $Z=V(F_a,G_b)$ be a proper CI supported on $C=[s^4:s^3t:st^3:t^4]$ with $ab=4m$. Denote the generic length of a pure subcurve $X$ by $n_X$. On the torus use $[1:r:ur^3:vr^4]$, with sign $\sigma$ sending $r$ to $-r$. Separate by closing the full scheme in $\PP^1_r\times\GG_m^2$. Write $W_X$ for this closure, $E_X$ for its algebra on the line and $e_X=\deg E_X$. Each $E_X$ is a bundle generated by fixed transverse monomials.
+
+\sub{The specific case considered here}
+Write $X^*$ for the residual defined by $\calI_Z:\calI_X$. Take $H=(Z\cap\sigma Z)_{\pr}$, $R=H^*$, $T=(R\cap H)_{\pr}$ and $U=R\cup H$. Pure closure is always taken from the generic scheme. In $A=\OO_{Z,\eta_C}$ let $K=(\sigma F,\sigma G)A$ define $H$. Failure of $R\subseteq H$ in this first comparison is equivalent to $K^2\ne0$, since $\Ann K$ defines $R$. Put $d=n_U-n_H=n_R-n_T>0$.
+
+The longitudinal width of a form is the largest exponent of $r$ minus the smallest in its torus restriction with $u,v$ left variable. Order the forms by width. No order on $a,b$ is assumed. We impose
+\[
+    w_F=k-2,\quad w_G=k+2,\quad b_0=b_\infty=0,\qquad K^2\ne0 .
+\]
+Here $b_p$ is the length of the kernel when functions on the vertical intersection with $W_U$ are restricted to that with $W_H$. The vertical curve is residual to $W_Z$ in the intersection of the separately transformed equations. The total vertical contact can be large.
+
+\sub{The previous result we use}
+The square comparison gives $K^2=(x^2)$ for $x=\sigma G|_A$ in a local frame. The narrower opposite equation annihilates $K$. The quotient $A/\Ann(x^2)$ has length $d$ and is constant in the transverse coordinates. Let $D$ be its pure projective closure, $\bD$ its fixed transverse algebra. Write $Y=D^*$. Thus $Y$ is cut out in $A$ by $K^2$. Since $D$ is sign-invariant, $D\subset H$, so $K^3=0$. The same comparison gives
+\[
+ \cG=\ker(E_U\to E_H)\ \xrightarrow{\ \sim\ }\
+ \cF=\ker(E_R\to E_T),\qquad
+ \cG\simeq\bD\otimes\OO_{\PP^1}(-k).
+\]
+The identifications respect the transverse algebra action. A generator after twisting by $k$ is the opposite normalized $G$ divided by both endpoint factors. In particular $k>0$.
+
+\sources{\prev, pp.~6--7 and 13--14. The width difference four is the smallest compatible with zero contact on this part. For the finite modification see \tor{tropical_thickenings_and_endpoint_duality}{the endpoint construction}. The argument does not cover failure first occurring after further residual steps.}
+\newpage
+\head{02\quad A FORCED ENLARGEMENT}{Both equations of the fixed part survive}
+Use $P=\Bbbk[u,v]_{(u-1,v-1)}$ with maximal ideal $\fm$, and write $\bD=P/J$. Let $\Kf=\Bbbk(C)$. For the generic transverse plane, extend the ground field to $\Kf$ and localize at the transverse point. We use $J,\fm$ also after this extension.
+
+The quotient by $\Ann(x^2)$ in the Gorenstein algebra $A$ is Gorenstein. A perfect functional $\lambda$ on $A$ induces the perfect functional $h\mapsto\lambda(hx^2)$ there. Hence $\bD$ is Gorenstein by scalar extension. Its ideal in the regular local plane has two generators, say $p,q$. We can clear denominators by units at the transverse point.
+
+\sub{Why a single surviving equation is impossible}
+First $D\subset T$. Indeed $K$ and $\Ann K$ both annihilate $K^2$. Suppose the image of $J$ in the generic algebra of $U$ were principal. One of $p,q$ would generate by Nakayama, say $p$. The kernel of multiplication by $p$ then has dimension $d$, since the quotient by $p$ has that dimension. It already contains the $d$-dimensional $\cG_\eta$, which is killed by $J$.
+
+Thus multiplication by the \emph{fixed} transverse function $p$ induces
+\[
+                       E_H\lhook\joinrel\longrightarrow E_U.
+\]
+The factorization and injectivity extend by torsion-freeness. Its cokernel is globally generated, so $e_H\le e_U$. But the kernel on p.~2 gives $e_H=e_U+kd$. This is impossible. The identical argument using $R,T$ gives the same conclusion there.
+
+\claim{Let $D^+$ be the pure projective image of $P/\fm J$. Then
+\[
+      n_{D^+}=d+2,\qquad D^+\subseteq T,\qquad T\subseteq H\cap R.
+\]
+In particular every transverse fiber of $W_Z$ contains this larger fixed scheme.}
+
+Indeed the ideal of $U$ in the generic plane is contained in $J$ and must map to zero in $J/\fm J$, or $J$ would become principal. The same holds for $R$. Since $D^+$ is fixed, it lies in $U$ and $\sigma U$, whose pure intersection is $H$. This gives the assertion by purity, first in projective space and then on separation.
+
+\sources{For an Artin plane quotient the number of minimal equations is one plus the socle dimension. The Koszul complex on the two parameters computes the last Betti number as the socle, and the alternating rank sum is zero. See \href{https://viasm.edu.vn/Cms_Data/Contents/Viasm-EN/Media/file/KhoaHocNganHan-12-Verma19-9.pdf\#page=16}{Verma, Lemma 3.11}, Stacks \st{08YW}, and \res{constant_embedded_orbit_image}{R-0051} for pure closure.}
+\newpage
+\head{03\quad DUALITY ON THE PROJECTIVE CURVE}{What is removed from the residual?}
+Put $Y^-=(D^+)^*$ inside $Z$. Enlarging a subcurve decreases its residual. In the generic algebra $A$ put $N=JA$, $L=K^2=\Ann N$. Then
+\[
+  \OO_{Y,\eta_C}=A/L,\qquad
+  \calI_{Y^-/Y,\eta_C}=\Ann_A(\fm N)/L=\Soc(A/L).
+\]
+The last equality says that $y$ is killed modulo $L$ by all functions vanishing on the reduced curve precisely when $y$ annihilates $\fm N$. Since $L=K^2\subset\fm N$, this socle is inside $N/L$. It has dimension two by the length difference on p.~3. Moreover $D^+\subset T=U^*$ implies $U\subset Y^-$, so removing the socle preserves the entire overlap with the opposite curve up to purity.
+
+\sub{The assertion through the attachments}
+Write $\cV=\calI_{D/D^+}$ and $\cS=\calI_{Y^-/Y}$. Both are killed by $\calI_C$ by generic vanishing and purity. As torsion-free sheaves on the smooth $C$, they are vector bundles. In fact $\cS=\Ann_{\OO_Y}\calI_C$, since both are saturated with the same generic fiber.
+
+Apply $\cH_Z(-,\OO_Z)$ to the sequence
+\[
+          0\to\cV\to\OO_{D^+}\to\OO_D\to0 .
+\]
+This duality is exact here. Locally the curve modules are maximal Cohen--Macaulay over the Gorenstein curve $Z$. Alternatively, project finitely to a smooth local parameter and dualize free modules using the CI dualizing generator. Evaluation at $1$ identifies the first two duals with the ideals of $Y$ and $Y^-$ in $Z$. Therefore
+\[
+ \boxed{\cS=\cH_Z(\cV,\OO_Z)
+       \simeq \cV^\vee\otimes\omega_C(-\ell),\qquad
+        \omega_C(-\ell)=\OO_{\PP^1}(14-4a-4b).}
+\]
+The pairing is multiplication in $Z$. The target is the ideal annihilated by $\calI_C$ in $\OO_Z$. There is no finite error term at either end.
+
+\claim{Both $Y$ and $Y^-$ have to move. Even after removing its whole generic socle, the residual cannot become constant. In fact neither residual can be sign-invariant.}
+
+Here we use the previous sign result. If both partners are invariant, their ideals multiply to zero on both $Z$ and $\sigma Z$. Complementary degrees then force constant rank in the pencil of the two residue pairings. Its sign-invariant midpoint preserves the cycle and forces the first moment to vanish by \res{chow_acm_parity_vanishing}{R-0084}. For the cycle $m[C]$ that moment is $m\ne0$.
+
+\sources{\linkref, Props.~2.1 and 2.3\dotsep \refst\dotsep \sgnref, pp.~3--4. The saturated socle here can be smaller after specialization than the full socle of a special Artin fiber.}
+\newpage
+\head{04\quad THE ENDPOINT MARKINGS}{Two filtrations specify the fixed layer}
+On the separated family $\cV$ becomes the constant vector space $V=J/\fm J$ of dimension two, in the sense that the kernel between the two separated algebras is $V\otimes\OO$. The projective kernel inside it consists of those sections descending at both ends. It is computable from the embedded $\bD$ alone.
+
+\sub{How an equation reaches one endpoint}
+In $P/\fm J$ use the following coordinates, writing $t$ for a local projective parameter.
+\[
+ \begin{array}{c|ccc}
+  & t & A & B\\ \hline
+  0 & r & u-1 & v-1\\
+  \infty &(u/v)r^{-1}&v^2/u^3-1 & v^3/u^4-1
+ \end{array}
+\]
+The two normal functions downstairs are $t^3A,t^4B$. Set
+\[
+ V_{p,i}= V\cap
+    \langle A^\alpha B^\beta:3\alpha+4\beta\le i\rangle_{\Bbbk}
+                  \ \subset P/\fm J .
+\]
+The completed lattice of $\cV$ consists of series $\sum_{i\ge0}t^i v_i$ with $v_i\in V_{p,i}$. Indeed this is the kernel of reduction to $\bD$ in the algebra generated over $\Bbbk[[t]]$ by $t^3 A,t^4 B$. At infinity the extra unit $u/v$ acts trivially on $V$.
+
+\sub{How both ends act on the same plane}
+Each filtration has at most one intermediate line. Choose a common adapted basis by using these two lines when distinct, or completing the common line when they agree. Let $i_{p,j}$ be the first index at which basis vector $j$ enters. Then, with $s_j=i_{0,j}+i_{\infty,j}$,
+\[
+ \cV\simeq\bigoplus_{j=1}^2\OO_{\PP^1}(-s_j),
+ \qquad
+ \cS\simeq\bigoplus_{j=1}^2\OO_{\PP^1}(14-4a-4b+s_j).
+\]
+Coincident lines pair the early direction at one end with the early direction at the other. Distinct lines pair early with late. The determinant degree alone cannot distinguish the two configurations.
+
+\claim{A proposed moving residual already has a socle bundle on its projective closure. Its two degrees are forced by these filtrations. The actual multiplication must identify the bundles as on p.~4. A splitting type alone does not supply this identification.}
+
+\sources{\tor{tropical_thickenings_and_endpoint_duality}{The full endpoint lattices, equation (6)}\dotsep \res{constant_embedded_orbit_image}{R-0051}. The kernels are computed after taking the two closures. Pulling back a short exact sequence through a contraction need not preserve its kernel.}
+\newpage
+\head{05\quad THE TWO SURFACES}{All four equations are indispensable}
+There is a second consequence of the negative twist on p.~2. A fixed transverse polynomial vanishing on $T$ vanishes on $R$. Otherwise its restriction is a nonzero global section of $\cF=\bD\otimes\OO(-k)$. Likewise $H$ and $U$ have the same fixed transverse equations. Thus even the largest collection of constant equations misses each difference.
+
+\sub{The generic socle of $R$}
+The generic algebra of $R$ cannot be Gorenstein. Otherwise a transverse monomial in the last nonzero power of its maximal ideal spans its socle. Every nonzero ideal contains this socle, in particular $\cF_\eta$. The monomial would be a nonzero section of $\cF$ by purity. This is impossible.
+
+Write $I_X$ here for the ideal in the generic regular local plane. By Artin duality $K$ is the dualizing module of $A/\Ann K=\OO_{R,\eta_C}$. It is generated by the two opposite equations, so the socle has dimension exactly two. In particular $\mu(K)=2$, where $\mu$ is the minimal number of generators.
+
+Since $I_H=I_Z+I_{\sigma Z}$, the image of $I_Z$ in $I_H/\fm I_H$ has codimension two. Sign gives the same for $I_{\sigma Z}$. The images span, and each has dimension at most two. Therefore $I_H$ needs all four equations.
+
+\sub{How much vanishing this forces}
+Choose their order as $F,G,\sigma F,\sigma G$. By Hilbert--Burch they are, up to signs and a common unit, the maximal minors of a minimal $4\times3$ relation matrix. Every entry belongs to $\fm$. In a column, let $c,d'$ be the last two entries. Modulo $I_Z$ the relation is
+\[
+                     c\,\sigma F+d'x=0 .
+\]
+Multiply by $x$. Since $(\sigma F)x=0$ in $A$, we obtain $d'\in J$. Applying sign to all relations shows that the second row also lies in $J$, since $J$ is fixed.
+
+\claim{Expanding the minors gives
+\[
+ F,\sigma F\in\fm J^2,\qquad G,\sigma G\in\fm^2J .
+\]
+In particular both surfaces vanish to order at least three along $C$. The entire fixed scheme cut by $\fm^2J$ lies in $H$.}
+
+\sub{Where the order bound still applies}
+Keep just $K^2\ne0$ in the first comparison and $w_F\le w_G$. Even with nonzero contact, $b_0+b_\infty<w_F+2$ suffices for order three. Indeed the divided opposite equations in $\cG(w_i-2)$ and their transverse monomial multiples span $\cG$ generically. A nonzero section of $\cF$ would pair nontrivially with one of them. The inverse duality map has poles bounded by the contact lengths, so the resulting section would have degree at most $b_0+b_\infty-w_F-2<0$. Thus $H^0(\cF)=0$, enough to force four minimal equations and cubic minors. See \prev, pp.~7 and 13.
+
+\sources{Hilbert--Burch in the regular transverse plane, \href{https://www.math.ens.psl.eu/~benoist/refs/Eisenbud.pdf\#page=501}{Eisenbud, \emph{Commutative Algebra}, Thm.~20.15}. The four equations minimally generate at the generic point. No global Hilbert--Burch resolution of $H$ is assumed.}
+\newpage
+\head{06\quad THE BRANCHED COVER}{What survives when opposite points coincide}
+Put $s=r^2$ and write $q:\PP^1_r\to\PP^1_s$. Sign fixes the labels, so $W_H$ descends to a family $\overline H$ on the $s$-line. At a branch point, an invariant ideal saturated in $r$ is generated by its even part. Split an equation into even and odd parts, then divide the latter by $r$. The same proof works at infinity.
+
+Let $\overline V$ be the scheme image of $W_U$ under $q$ with labels retained. Use bars also for the corresponding bundles on the $s$-line. Then
+\[
+ \boxed{\ker(E_{\overline V}\to E_{\overline H})=
+             q_*\cG,\qquad q^*\overline V=W_U\cup\sigma W_U .}
+\]
+The first equality asserts that descending from ambient equations loses none of the possible sections of the kernel. This needs the actual wider equation.
+
+\sub{Why the even and odd parts work}
+Write the normalized $G$ on the finite chart as $A(s)+r B(s)$ with transverse coefficients understood. Both $A$ and $B$ vanish on $\overline H$. On $W_U$ we have $A=-r B$, and $B$ is a generator of $\cG$ over the constant $\bD$ on this chart, since $G(-r)/r=-2B$. Hence $B,A$ map to a basis over $\bD[s]$ of $q_*\cG$. At infinity use the reversed coefficients. Globally with $N=k+2$ the two parity forms give
+\[
+ q_*\cG\simeq \bD\otimes\left(
+   \OO(-\lfloor N/2\rfloor)\oplus
+   \OO(-\lfloor (N-1)/2\rfloor)\right).
+\]
+They even split off this summand in $\calI_{\overline H}/J\calI_{\overline H}$. Indeed $J$ kills the target, and the two equations give a right inverse with the displayed twists.
+
+\sub{The intersection at the two branch points}
+After base change the map to the two copies of the kernel has columns $(1,1)$ and $(r,-r)$ in local frames, up to signs. It is injective with cokernel one copy of $\bD$ at $r=0$. The identical calculation holds at infinity. On the quotient by the kernel the map is diagonal on $W_H$. Thus the pullback is the union, and its two members meet along $W_H$ with an extra length $d$ at each end, killed by the local base parameter.
+
+\sources{For flat base change of scheme images see Stacks \st{081I}. The equality of kernels is proved above. In particular $e_H=2e_{\overline V}+2d(N-1)$ by the first sequence, so the overlap itself has to move.}
+\newpage
+\head{07\quad THE INVERSE PROBLEM}{One map has to realize both attachments}
+Now start with candidate pure curves on $C$, without an ambient CI. The input is a fixed transverse Gorenstein scheme $D$ of length $d$ and a proposed moving residual $Y\supset D^+$ with $n_Y=m-d$. The projective curves include the two endpoint attachments. Here $n_X$ always means generic length, so $\deg X=4n_X$. Put
+\[
+       \cM=\calI_Y/\calI_D\calI_Y,\qquad
+       \cL=\omega_D(-\ell),\qquad
+       \mathbb V=\Hom_D(\cM,\cL).
+\]
+Any CI completion supplies $\phi\in\mathbb V$ by the Noether linkage sequence
+\[
+      0\to\calI_Z\to\calI_Y\xrightarrow{\ \phi\ }\cL\to0.
+\]
+This means an equation of $Y$ has one remaining value, a section of the twisted canonical module of $D$. Those with value zero cut out the larger curve $Z$.
+
+\sub{Testing an already specified multiplication}
+For the borderline put $H=(Y\cap\sigma Y)_{\pr}$. This agrees with p.~2 for an actual solution because $H\subset Y\subset Z$ there. The product of any two equations of $H$ must lie in $\calI_Y$. To recover its value in the last layer one must specify $\phi$ on
+\[
+          \jet=(\calI_H^2+\calI_D\calI_Y)/\calI_D\calI_Y
+                    \subset\cM .
+\]
+One can include the products defining the pairing on p.~4 in the same way. Prescribed values must respect relations in $\cM$ and be regular on $D$, including both endpoints.
+
+\claim{For any such submodule $\jet\subset\cM$, a prescribed map $\psi:\jet\to\cL$ extends exactly when its Serre functional on $H^1(\jet(\ell))$ kills
+\[
+        \ker\big[H^1(\jet(\ell))\to H^1(\cM(\ell))\big].
+\]
+When it extends, the choices form an affine space.}
+
+Indeed restriction on the Hom spaces is dual to the displayed map by Serre duality on $D$. This is where separately plausible local multiplications can fail to agree globally. It precedes the requirement of two homogeneous generators.
+
+\sources{\linkref, Prop.~2.3\dotsep Stacks \st{0BS2}. Compare \href{https://arxiv.org/pdf/math/0501036}{Manolache, \emph{Linkage Extensions}} on simultaneous dualizing-module extensions. Here we start with a single quotient map and check its completion.}
+\newpage
+\head{08\quad A PLANE OF EQUATIONS}{How to recognize the missing two directions}
+Fix a map $\phi$ as on p.~8. We first work in the generic regular local plane $S$, with maximal ideal $\fm$ and residue field $\Kf=\Bbbk(C)$. Write
+\[
+  Q=I_Y,\quad B=S/Q,\quad J=I_D,\quad M=J/Q,\quad
+  L=\cL_{\eta_C},\quad P_\phi=\ker(Q\to L).
+\]
+Assume $\phi$ is generically onto. For the proposed residual require
+$\Soc B\subset M$, $\dim_{\Kf}\Soc B=\dim_{\Kf}M/\fm M=2$.
+These are necessary by pp.~3--4. The first two-dimensional space records the directions being removed from $Y$ and the second is $J/\fm J$.
+
+\sub{Test their pairing}
+Use lifts from $J$ in the map
+\[
+        \Soc B\times M/\fm M\ \longrightarrow\ \Soc L,
+        \qquad (y,j)\longmapsto\phi(\widetilde y\,\widetilde j).
+\]
+The product belongs to $Q$, and the value is independent of lifts since $JQ$ goes to zero. Also $\fm\widetilde y\subset Q$, giving both the socle target and factorization in $j$. The target is one-dimensional. Require this pairing to be perfect.
+
+Then $S/P_\phi$ is Gorenstein. Its kernel over $B$ is $L$, whose annihilator is the preimage of $M$ by faithfulness over $S/J$. Any socle element outside $L$ would therefore give a nonzero element of $\Soc B\cap M$ killed by the displayed pairing. Inside $L$ the socle is one-dimensional. This proves the assertion.
+
+\sub{The plane}
+The plane generator count on p.~3 gives $\mu(P_\phi)=2$ and $\mu(Q)=3$. The map on minimal generators induced by $\phi$ surjects onto the one-dimensional $L/\fm L$. Consequently
+\[
+ \boxed{P_\phi/\fm P_\phi\ \xrightarrow{\sim}\
+    \ker(Q/\fm Q\to L/\fm L).}
+\]
+Indeed its image is this kernel by right exactness, and both dimensions are two. This identifies exactly which plane in the three directions of $Y$ the two actual surfaces must span. Testing membership in the plane alone would discard the higher values of $\phi$.
+
+\sources{Artin duality, Stacks \st{08YW}\dotsep \href{https://viasm.edu.vn/Cms_Data/Contents/Viasm-EN/Media/file/KhoaHocNganHan-12-Verma19-9.pdf\#page=16}{Verma, Lemma 3.11}. The test concerns the generic plane. A global conclusion requires the homogeneous lifts on the next page.}
+\newpage
+\head{09\quad RECONSTRUCTION}{When a single homogeneous pair exists}
+Keep the input on pp.~8--9 with $ab=4m$ and $k>2$. Specify also $R\subset Y$ with $n_R+n_H=m$. Define $U,T$ by p.~2. Require $n_R-n_T=d$ and
+\[
+              e_U-e_H+e_R-e_T=-2kd .
+\]
+These hold for the desired borderline. Check $\calI_H^2,\calI_H\calI_R\subset\calI_Y$.
+
+\claim{A CI with the prescribed links $D,Y$ and $H,R$, initial sign overlap $H$, surviving square detecting $D$, widths $k-2,k+2$ and $b_0=b_\infty=0$ exists exactly under the following conditions together.
+\begin{enumerate}\setlength{\itemsep}{2pt}
+\item Some $\phi$ on p.~8 kills $\calI_H\calI_R$, maps $\calI_H^2$ onto $L$ generically, and satisfies the perfect pairing test on p.~9.
+\item For this same $\phi$, the global forms in $\ker\phi$ of degrees $a,b$ and widths at most $k-2,k+2$ respectively admit independent images in the plane on p.~9.
+\end{enumerate}}
+In condition 2 a form must vanish on $Y$ and its full value under $\phi$ must be zero. For each prescribed interval of longitudinal weights these are linear conditions on the form. The images are compared over $\Kf$, using any local frames for the twists. Independence asks that neither image space be zero and that their joint span have dimension two.
+
+\sub{Why generic independence suffices}
+The sheaf kernel defines a pure curve $Z$ since its structure sheaf extends $\OO_Y$ by $\im\phi\subset\cL$, a pure sheaf. Its degree is $ab$ by generic surjectivity. The two forms generate the kernel at $\eta_C$ by Nakayama. A common factor cannot contain $C$. Removing any other common factor would give a proper pair of smaller degree product still containing the entire generic length, contrary to B\'ezout. Thus the forms meet properly. Their CI contains $Z$ and has the same degree, so purity gives equality.
+
+The image of $\phi$ is generically faithful over $D$, hence faithful by purity of $D$. This gives $D=Y^*$. The Noether sequence now identifies $\im\phi$ with a copy of $\cL$ inside $\cL$. The finite cokernel has Euler characteristic zero and vanishes. Thus the same map works across both endpoints.
+
+The product condition and complementary lengths give $R=H^*$. Generically $I_Y=I_Z+I_H^2$, so $I_H=I_Z+I_{\sigma Z}+I_H^2$. Nakayama recovers the initial overlap, and $K^2$ cuts out $Y$.
+
+Finally the actual widths $w'_F,w'_G$ satisfy
+$0\le b_0+b_\infty=d(w'_F+w'_G-2k)\le0$.
+Both widths are forced, as are both zero contacts. Conversely pp.~2--4 and the Noether sequence give the stated conditions from any realization.
+
+\sources{\prev, pp.~5--7 and 13--14, for contact additivity and the square quotient. No assertion that a generic choice of $\phi$ preserves prescribed weight intervals is needed.}
+\newpage
+\head{10\quad FORGETTING THE MARKINGS}{The link alone is an open condition}
+If the question is simply whether given $D,Y$ can be linked by \emph{some} homogeneous pair of degrees $a,b$, there is a shorter answer. It applies to pure projective curves with degrees adding to $ab$ even without $D\subset Y$ or sign conditions. It also allows any prescribed linear restrictions on the quotient map, for example those on p.~8.
+
+In the homogeneous polynomial ring $S_0$ put
+\[
+    I=I(Y),\qquad W=\bigoplus_n H^0(D,\omega_D(n-\ell)),
+    \qquad f:I\to W
+\]
+with $I$ saturated and $f$ graded of degree zero. These maps correspond to the sheaf maps on p.~8 by sheafification and taking sections in all twists. The section module is finite by Serre duality and Serre vanishing. Write $T_i=\Tor_i^{S_0}(\Bbbk,-)$, $\beta_{i,n}(M)=\dim T_i(M)_n$. Thus $T_0$ records minimal generators and $T_1$ their minimal relations.
+
+\claim{A link exists precisely when $T_0(f)$ is onto and, in every degree $n$,
+\[
+ \beta_{0,n}(I)-\beta_{0,n}(W)+\beta_{1,n}(W)
+         -\rk T_1(f)_n\ \le\ [n=a]+[n=b]
+\]
+for one map $f$. Only finitely many degrees enter. Each requirement is an open rank condition on a linear map of the parameters. On a nonempty affine space of allowed maps they can therefore be met simultaneously if each can be met separately.}
+
+Surjectivity follows from graded Nakayama. The exact Tor sequence then identifies the displayed left side with the number of minimal degree-$n$ generators of $\ker f$. Its height is two since $I(D)I\subset\ker f\subset I$. Hence the bounds force precisely two generators of the indicated degrees. Their CI links $Y$ to $D$ since $(\ker f):I=\Ann W=I(D)$. Conversely the Noether sequence and $H^1_*(\calI_Z)=0$ give such an $f$ for every link.
+
+\sub{What remains geometric}
+Openness here concerns maps for fixed curves. Prescribing widths on the two generators adds a separate condition. I would start with the rank-two layer on p.~5 and the four necessary equations on p.~6. They constrain the possible moving residual before any choice of a CI. The remaining difficulty is whether its equation plane admits both homogeneous lifts simultaneously. The general STCI question remains open.
+
+\sources{\linkref, Prop.~2.3 and Rem.~2.4\dotsep Stacks \st{00M0}, \st{01YR}, \st{0BS2}. No step requires a limit of the proposed intersection to be a complete intersection.}
+\end{document}

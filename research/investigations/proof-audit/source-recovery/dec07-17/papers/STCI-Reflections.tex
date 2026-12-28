@@ -1,0 +1,205 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.92]{helvet}
+\usepackage[letterpaper,top=.89in,bottom=.86in,left=.92in,right=.92in,headheight=21pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{xcolor,graphicx,tikz,microtype,fancyhdr}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{1B2C37}
+\definecolor{sea}{HTML}{006963}
+\definecolor{clay}{HTML}{A64629}
+\definecolor{muted}{HTML}{455F70}
+\definecolor{tint}{HTML}{EDF6F3}
+\definecolor{rulec}{HTML}{B4D0CC}
+\usepackage[pdfencoding=auto,colorlinks=true,urlcolor=sea,linkcolor=sea,
+pdftitle={Reflecting one surface},pdfauthor={STCI research note}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\fontsize{8.6}{10}\selectfont\color{sea}STCI\quad\textcolor{rulec}{/}\quad THE RATIONAL QUARTIC}
+\fancyhead[R]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}CHARACTERISTIC ZERO\qquad 12 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}Reflecting one surface}
+\fancyfoot[R]{\sffamily\bfseries\small\color{sea}\thepage\quad\textcolor{rulec}{/}\quad 5}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulec}\leaders\hrule height .55pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt plus .4pt minus .5pt}
+\linespread{1.041}\raggedbottom\setlength{\emergencystretch}{2em}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\II}{\mathcal I}
+\newcommand{\kk}{\Bbbk}
+\newcommand{\soc}{\operatorname{Soc}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\red}{\mathrm{red}}
+\newcommand{\CI}{\mathrm{CI}}
+\newcommand{\res}[2]{\href{https://github.com/markluxton1/STCI/blob/0026455b175a388342b817b5544e461bc6291e79/research/#1.md}{#2}}
+\newcommand{\labelhead}[2]{\pdfbookmark[1]{#2}{pg\thepage}\par{\sffamily\bfseries\fontsize{9.5}{12}\selectfont\color{clay}#1\par}\vspace{1pt}{\bfseries\fontsize{22.8}{25.5}\selectfont #2\par}\vspace{1.5pt}}
+\newcommand{\minor}[1]{\par\vspace{3pt}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{sea}#1\par}\nopagebreak}
+\newcommand{\key}[1]{\textcolor{sea}{\textbf{#1}}}
+\newcommand{\callout}[1]{\par\vspace{2pt}\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{tint}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\setlength{\parskip}{4.5pt}#1\end{minipage}}\endgroup\par\vspace{1pt}}
+\newcommand{\sources}[1]{\par\vfill{\color{rulec}\hrule height .55pt}\vspace{6pt}{\color{muted}\raggedright\sffamily\fontsize{8.9}{11.4}\selectfont #1\par}}
+\newcommand{\proofdone}{\hfill\textcolor{sea}{$\square$}}
+\newcommand{\cJ}{\mathcal J}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cT}{\mathbb G_m}
+\newcommand{\ph}{\Phi}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+
+\newcommand{\Sing}{\operatorname{Sing}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\labelhead{01\quad / \quad THE PROPOSED TEST}{Reflecting one surface}
+
+Over an algebraically closed field of characteristic zero, let
+\[
+ C=[s^4:s^3t:st^3:t^4]\ \subset\ \PP^3_{[z:x:y:w]} .
+\]
+Suppose two surfaces meet only along $C$. Take powers to equalize their degrees and write $F,G$ for a basis of the resulting pencil of degree $d$. Its base curve has multiplicity $m=d^2/4$ along $C$. We use a general member $S=V(F)$. No assumption on the transverse algebra is needed.
+
+\minor{There is a whole family of reflections}
+Besides the sign change $\tau:r\mapsto-r$ on $r=t/s$, use the involutions $j_v:r\mapsto v/r$ for $v\ne0$. Write $j$ for either kind. Each fixes pointwise a line $L$ disjoint from $C$. Intersect $S$ with $jS$. Follow each reduced component through the marks $S\cap L$ and pass to its normalization $R$. These curves are distinct from $C$.
+
+\callout{\key{Necessary condition.} On every such $R$ there must be a nonconstant rational function $u$ with the following properties.
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\item $u\circ j=1/u$, and $u$ takes the value $1$ simply at every mark on $R$.
+\item Its zeros lie over $C\cap\Sing S$. Its poles are the reflections of its zeros.
+\item The zeros and poles have prescribed multiplicities when $S$ is generically smooth along $C$. Even in the singular case there are only finitely many choices on $R$.
+\end{itemize}
+These tests hold for a fixed $j$ and general $S$. One can also fix a general $S$ and vary $v$ over a dense open, retaining the test for $\tau$.}
+
+\minor{Why this could distinguish complete intersections}
+A single global thickening can detect all three directions of plane motion. Two global equations supply more. On $R$, each of $G$ and its reflection is nowhere zero off $C$. Their ratio measures how the equations differ. It has to change to first order at each mark, yet it has very few places to acquire a divisor when $S$ has few singularities along $C$.
+
+The resulting question is whether the singularities of \emph{one fixed surface} can supply these principal divisors as the reflecting line moves. A universal negative answer would exclude an STCI. The argument here establishes the necessary condition and the common surface behind it.
+
+\sources{Research note for review. The characteristic-zero problem is open. \href{https://arxiv.org/pdf/1907.05472\#page=16}{Hartshorne--Polini, Example 7.10(1)}. The inputs from the project are the \res{arguments/torus/spectral_jacobian_first_jet_bridge}{first-jet identity} and the \res{arguments/torus/contact_jacobians_and_hamiltonian_actions}{mixed Jacobian lemma}. Pages 2--3 explain the geometry. Pages 4--5 give the trace proof and the test on one surface.}
+\newpage
+\labelhead{02\quad / \quad WHERE THE DIVISOR COMES FROM}{A function on the residual curve}
+
+Use coordinates $A,B,X,Y$ in which $j$ fixes $A,B$ and negates $X,Y$, with $L=V(A,B)$. For a degree-$d$ form $H$ put $H^*=(-1)^d H\circ j$ so $H^*|_L=H|_L$. The normal derivatives change sign. Page 4 proves that
+\[
+                  (F_A G_B-F_B G_A)|_L\ne 0
+\]
+as a binary form. This condition survives any change of pencil basis. The base-point-free degree-$d$ map $[F:G]$ on $L$ is separable. Thus a general $F$ has $d$ simple roots there, avoiding the finite zero set of this determinant. These are open conditions on the member and the reflection parameter, giving both quantifiers of page 1.
+
+\minor{The marks force motion}
+At such a root, the two gradients of $F,F^*$ have the same nonzero tangential part on $L$ and opposite nonzero normal parts. Their intersection is smooth there. Its unique component through the mark is $j$-stable. Its tangent is the kernel of the normal derivative of $F$ in the two transverse coordinates. On this tangent the derivative of $G$ is nonzero. Hence
+\[
+                        u=G^*/G\quad\text{on }R
+\]
+equals $1$ with nonzero derivative at the mark. Changing $G$ to $aG+bF$ with $a\ne0$ preserves $u$ on $R$. Off $C$ both numerator and denominator are nonzero by sole support. This argument also works if the intersection has other components with multiplicities.
+
+\minor{The singularities specify the discrepancy}
+On $S$ let $I=\II_{C/S}$. Then $I^m\subseteq (G)$ in local frames. Indeed the maximal ideal of the generic length-$m$ algebra has zero $m$th power. The containment extends by purity of the complete intersection. Thus $I^m/(G)$, here meaning the fractional ideal $G^{-1}I^m$, is a regular ideal on $S$.
+
+This ideal is the unit ideal along $C$ precisely where $S$ is smooth. At smooth points $G$ cuts $mC$ and $I$ is principal. Conversely $I^m=(G)$ makes $I$ invertible with inverse $G^{-1} I^{m-1}$. A smooth Cartier curve on the surface forces the surface to be regular there, by lifting a local parameter and adding the Cartier equation.
+
+Write $B_R$ for the divisor of $I$ pulled back to $R$, and $D_R$ for the zero divisor of $G|_R$. Pulling back the discrepancy ideal gives
+\[
+ E_R=mB_R-D_R\ge0,\qquad
+ \boxed{\ \Div_R(u)=E_R-j^*E_R\ }.
+\]
+Indeed $B_R$ is $j$-invariant. The support of $E_R$ is exactly the preimage of $C\cap\Sing S$. Some of its terms may cancel against their reflections.\proofdone
+
+\sources{The fractional ideal uses the nonzerodivisor $G$ on $S$. The local descriptions glue because two choices of frame differ by a unit. $B_R$ retains orders of contact with $C$, including tangencies.}
+\newpage
+\labelhead{03\quad / \quad A SINGLE SURFACE FOR THE PENCIL}{Where the two pencils agree}
+
+For now hold $j$ fixed and let $S$ move in the pencil. Consider the surface
+\[
+                 W=V(FG^*-GF^*).
+\]
+Its equation changes by a nonzero scalar with the pencil basis. Off $C$ this is where the original and reflected pencils give the same value. The whole line $L$ lies on $W$.
+
+\minor{The component carrying the marks}
+At a general point of $L$, $(F,G)$ is nonzero and its normal derivative has rank two. Differentiating the determinant therefore gives a nonzero normal covector. So $W$ is smooth there and has exactly one irreducible component $Y$ containing $L$. This component is reduced at its generic point and preserved by $j$. The same smoothness holds at every mark chosen on page 2. All the marked residual curves lie on $Y$, since each lies on $W$ and has a point where only $Y$ occurs.
+
+On $Y\setminus C$ the two nonzero vectors are proportional. The common ratio
+\[
+                     (F^*,G^*)=U(F,G)
+\]
+is a regular invertible function, obtained by division wherever either entry is nonzero. It satisfies $j^*U=U^{-1}$. The function on each marked residual curve is precisely the restriction of $U$. In particular $U$ is nonconstant, and $U-1$ vanishes simply along $L$ by the transverse derivative at a general mark.
+
+\callout{\key{Two distinct branches are compulsory.} Normalize $Y$ projectively. The divisor of $U$ has both a positive and a negative part. Every prime in either part maps onto $C$, and the involution exchanges the two parts. In particular the component of agreement containing the disjoint line must contain $C$ and must have at least two distinct primes over its generic point.}
+
+Indeed a rational function with no divisorial poles on a normal projective integral surface is constant. Apply this to $U$ and its reciprocal. Since normalization is finite, a boundary prime cannot collapse to a point. This proves the assertion without assuming that $Y$ itself is normal.\proofdone
+
+\minor{Why the two descriptions are useful together}
+On $Y$ the discrepancy occurs over the generic point of $C$. On a marked curve it can show up only over singularities of the chosen member of the pencil. One must restrict the function before taking orders, since zeros and poles can meet.
+
+\minor{Now hold the member fixed and vary the reflection}
+On any overlap where $p,\tau p,j_{-v}p$ all lie on $S$ off $C$, the ratios obey
+\[
+                 u_{j_{-v}}(p)=u_{j_v}(\tau p)\,u_\tau(p).
+\]
+Indeed $j_v\tau=j_{-v}$. Use the linear lifts $j_v=v^{-2}T_v j_1$ and recall $d$ is even. The middle value of $G$ cancels. This is an identity on actual overlaps, including unmarked components where the ratio is defined. It does not assert that three specified marked components must meet.
+
+\sources{Compare the \res{arguments/torus/sign_source_controls}{parity family} and the \res{investigations/dec01-cuspidal-family/endpoint-framing-and-crossed-carrier}{crossed pencil, \S\S7--8}. The surface here is the agreement locus of the two projective maps. Only its component through $L$ is used.}
+\newpage
+\labelhead{04\quad / \quad WHY THE REFLECTIONS WORK}{Three zeros on one side and one on the other}
+
+For $\tau$ take $(A,B,X,Y)=(z,w,x,y)$. For reversal $j_1[z:x:y:w]=[w:y:x:z]$ take
+\[
+ \begin{array}{ll}
+ A=z+x+y+w,& B=z-x-y+w,\\
+ X=z+x-y-w,& Y=z-x+y-w .
+ \end{array}
+\]
+Both choices have $XY=AB$ on $C$. In the second, the restrictions are products of the linear factors $s\pm t$ and the cubic factors $s^3\pm t^3$. In particular $A,B$ have no common zero. The degree-four map $[A:B]$ on $C$ defines four generic sheets on the affine cone.
+
+\minor{The two projections see opposite orders}
+For $\tau$ the norm of $X$ over the sheets is proportional to $A^3B$. For reversal,
+\[
+ A=(s+t)(s^3+t^3),\quad B=(s-t)(s^3-t^3),\quad
+ X=(s+t)(s^3-t^3).
+\]
+One zero of $X$ lies over $A=0$ and three over $B=0$, counted with multiplicity. Thus the norm is proportional to $AB^3$. This is pushforward of the zero divisor of a section, using $\OO_C(1)=[A:B]^*\OO(1)$. On the generic sheets,
+\[
+ \sum_i dX_i\wedge dY_i=d\log\!\left(\prod_i X_i\right)\wedge d(AB)
+       =\begin{cases}2\,dA\wedge dB &(\tau),\\
+                     -2\,dA\wedge dB &(j_1).
+         \end{cases}
+\]
+
+\minor{Why this is a first derivative of the equations}
+Put $M_{ij}=F_iG_j-F_jG_i$. The binary residue of $M_{AB}|_L$ relative to $F|_L,G|_L$, oriented by $dX\wedge dY$, equals $m$ times the displayed coefficient. Here is the comparison including nilpotents. In the chart $A=1$ write one generic sheet as $X=x(B),Y=y(B)$. In the local Artin algebra the mixed Jacobian lemma gives
+\[
+ M_{BX}=y'M_{XY},\qquad M_{BY}=-x'M_{XY}.
+\]
+Euler's identity gives $M_{AB}=(xy'-yx')M_{XY}$ since the fiber Jacobian is in the socle. The multiplier is exactly the sheet's area coefficient. The Jacobian has residue $m$ by the trace formula. The relative residue is constant by homogeneity in degree $2d-2$ and specializes to the binary residue. In particular the determinant on page 2 is nonzero.
+
+For $v\ne0$ conjugate reversal by $T_a$ with $a^2=v$, where $T_a$ has weights $(0,1,3,4)$. Transport the coordinates by $T_a^{-1}$. The two square-root choices swap both ordered pairs. The disjoint line is $L_v=V(w+v^2z,y+vx)$. The closure of their union is the cubic $wx^2+zy^2=0$.
+
+\sources{\res{arguments/torus/contact_jacobians_and_hamiltonian_actions}{Mixed-minor lemma} and \res{investigations/trace-residue-projection-geometry/differential_trace}{trace comparison}. \href{https://arxiv.org/pdf/alg-geom/9404011}{Cattani--Dickenstein--Sturmfels, (1.17)--(1.18), (4.7)}. \href{https://arxiv.org/pdf/1309.2050\#page=50}{Eisenbud--Ulrich, Thm.\ 8.5}. These identities over characteristic zero can also be checked after embedding a field of definition finitely generated over $\mathbf Q$ into $\mathbf C$.}
+\newpage
+\labelhead{05\quad / \quad BEFORE FINDING THE SECOND EQUATION}{What to test on one surface}
+
+Fix a candidate $S$ of degree $d$. Work with reflections for which $S$ cuts $L$ simply and $S,jS$ are transverse there. Take the marked curves $R$ as on page 1. The test concerns a member that could play the role of a \emph{general} pencil member. A failed test on a special member alone need not exclude a pencil.
+
+\minor{When $S$ is smooth at the generic point of $C$}
+A general member is smooth away from $C$ by Bertini, hence in this case normal and integral. First check that $mC$ is locally Cartier. If not, a mate as above is impossible. Otherwise a local equation of $mC$ pulls back to each branch of $R$ over $C$. Its order is exactly the required coefficient of $D_R$. A mate has to cut $mC$ on $S$, so its local equation can differ only by a unit. Thus $E_R$ is already specified by $S$.
+
+The full classical criterion of Hartshorne--Polini is proportionality to the hyperplane class in $\operatorname{APic}(S)$ when $C$ meets $\Sing S$ in finitely many points. The curve test extracts a consequence that can be examined before proving a global divisor equality there.
+
+\minor{Even if the whole of $C$ is singular on $S$}
+Write $B_R=\sum c_q q$ and $h=\deg_{\OO(1)}R$. Each possible $D_R=\sum n_q q$ has
+\[
+        1\le n_q\le m c_q,\qquad \sum n_q=dh .
+\]
+The inequalities are strict on the right over singularities by page 2. This leaves finitely many candidates on each $R$. In both settings $E_R-j^*E_R$ must be a nonzero divisor with trivial class in $\Jac(R)$. Its function is unique up to scalar. Normalize it to $1$ at one mark. It must take that value with nonzero derivative at every mark.
+
+For instance, if $E_R$ is supported at one point $q$, then $q\ne j(q)$ and $[q-j(q)]$ must be torsion of order dividing $\deg E_R$. This is one way the required motion at $L$ can be tested at $C$.
+
+\minor{The first derivatives also have to agree}
+On $L$ use $X=1,\ t=Y$, with all marks finite for general $F$. Put $f(t)=F|_L$, $g(t)=G|_L$ in this chart. For each mark define the tangent $v_p=(-F_B\partial_A+F_A\partial_B)/f'(p)$. Across all marked components one needs
+\[
+ \sum_{p\in S\cap L} d\log u(v_p)
+ =-2\sum_p\frac{M_{AB}(p)}{f'(p)g(p)}
+ =\begin{cases}d^2 &(\tau),\\-d^2 &(j_v).\end{cases}
+\]
+The first equality is differentiation. The negative sum without the factor two is the binary residue on page 4. It kills $(f,g)_{2d-2}$ by interpolation and takes the fiber Jacobian to $d^2$, which characterizes it.
+
+\key{Open step.} Determine whether these marked principal divisors can persist for a fixed $S$ as $v$ moves, with the compatibility on page 3. The curves arise from the same surface, so generic independence of their marked points cannot be assumed.
+
+\sources{\href{https://arxiv.org/pdf/1301.3222\#page=24}{Hartshorne--Polini, Prop.\ 7.1 and Cor.\ 7.2}. For the divisor description of functions invertible off the marked boundary see \href{https://arxiv.org/pdf/1808.02742\#page=4}{Chen--Vemulapalli--Zhang, (3.1.1)}.}
+\end{document}

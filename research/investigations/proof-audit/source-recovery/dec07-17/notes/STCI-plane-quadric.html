@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A double point in the moduli of plane–quadric intersections</title>
+<style>
+:root{--bg:#f7f6f0;--ink:#172e36;--muted:#456069;--green:#00675f;--red:#ad472c;--line:#ccd6d2;--light:#e7f1eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:950px;margin:auto;padding:36px 24px 50px}
+header{border-top:3px solid var(--green);padding-top:16px}
+.tag{color:var(--green);font-weight:720;letter-spacing:.105em;font-size:12px;text-transform:uppercase}
+h1,h2,.math{font-family:Georgia,"Times New Roman",serif;font-weight:normal}
+h1{font-size:clamp(32px,5.5vw,49px);line-height:1.09;margin:10px 0 14px;letter-spacing:-.025em}
+h2{font-size:25px;margin:0;line-height:1.25}
+p{margin:8px 0} .lead{font-size:17px;max-width:770px;color:var(--muted)}
+.math{font-size:1.17em;line-height:1.4}.eq{margin:14px 0}.nowrap{white-space:nowrap}
+.control{margin:22px 0 16px;padding:14px 18px 12px;border:1px solid var(--line);border-radius:12px;background:white}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:15px}
+output{font-variant-numeric:tabular-nums;font-size:17px}
+input{width:100%;accent-color:var(--green);cursor:pointer;height:24px;display:block;margin:9px 0}
+button{font:inherit;font-size:14px;cursor:pointer;color:var(--green);background:var(--light);border:1px solid #abc7bf;padding:6px 12px;border-radius:8px}
+button:hover{border-color:var(--green)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.card{background:white;border:1px solid var(--line);border-radius:12px;padding:18px 18px 14px}
+svg{width:100%;height:auto;display:block;margin:6px auto;max-width:442px}
+svg text{font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:var(--muted)}
+.fine{font-size:14px;color:var(--muted)}.plus{color:var(--green)}.minus{color:var(--red)}
+#read{border-left:4px solid var(--green);background:var(--light);margin:15px 0 20px;padding:13px 17px}
+details{border-top:1px solid var(--line);padding:12px 2px}summary{font-weight:620;cursor:pointer;color:var(--green)}
+details p{max-width:785px}.formula{font-family:Georgia,"Times New Roman",serif;font-size:1.16em;line-height:1.5}
+a{color:var(--green)}.mono{font-variant-numeric:tabular-nums}
+@media(max-width:710px){.grid{grid-template-columns:1fr}main{padding:20px 14px 36px}h2{font-size:23px}.card{padding:14px}.control{padding:11px 13px}.lead{font-size:16px}.row{gap:7px}output{font-size:16px}header{padding-top:12px}}
+</style></head>
+<body><main>
+<header><div class="tag">Chow intersections &nbsp; / &nbsp; Degrees 1 and 2</div>
+<h1>Two quadrics, one conic</h1>
+<p class="lead">The two quadrics cut out exactly the same smooth conic on the plane. Move the slider to zero to see where a double point appears in the parameter space.</p>
+<p class="math eq">On the coordinate line, &nbsp; <span class="nowrap">h(z) = z</span> &nbsp; and &nbsp; <span class="nowrap">q<sub>±</sub>(z) = z² ± tz − 2t².</span></p>
+</header>
+<section class="control">
+<div class="row"><label for="t"><strong>Root displacement</strong></label><output id="values" for="t">t = 0.14     ·     τ = t² = 0.0196</output></div>
+<input type="range" id="t" min="0" max="200" step="1" value="140" aria-label="Root displacement t, in thousandths">
+<div class="row"><button id="zero">Show the limit</button><button id="reset">Reset</button></div>
+</section>
+<div class="grid">
+<section class="card"><h2>Roots on the line</h2>
+<p class="fine">The plane meets the line at the vertical mark <i>z</i> = 0.</p>
+<svg viewBox="0 0 390 212" role="img" aria-label="Two pairs of roots approach the plane's root at zero.">
+<path d="M195 12V178" stroke="#86a09e" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M27 71H363 M27 159H363" stroke="#849896" stroke-width="1.3"/>
+<g stroke="#849896"><path d="M39 66v10m78 -10v10m78 -10v10m78 -10v10m78 -10v10 M39 154v10m78 -10v10m78 -10v10m78 -10v10m78 -10v10"/></g>
+<text x="20" y="33" style="fill:#00675f;font-weight:bold">+t</text><text x="370" y="33" text-anchor="end" id="pairP" style="fill:#00675f">−0.28  and  0.14</text>
+<text x="20" y="122" style="fill:#ad472c;font-weight:bold">−t</text><text x="370" y="122" text-anchor="end" id="pairM" style="fill:#ad472c">−0.14  and  0.28</text>
+<g text-anchor="middle"><text x="39" y="194">−0.4</text><text x="117" y="194">−0.2</text><text x="195" y="194">0</text><text x="273" y="194">0.2</text><text x="351" y="194">0.4</text></g>
+<g id="roots"><circle cx="85.79999999999998" cy="71" r="6.2" fill="#00675f" stroke="#fff" stroke-width="2.4"/><circle cx="249.60000000000002" cy="71" r="6.2" fill="#00675f" stroke="#fff" stroke-width="2.4"/><circle cx="140.39999999999998" cy="159" r="6.2" fill="#ad472c" stroke="#fff" stroke-width="2.4"/><circle cx="304.20000000000005" cy="159" r="6.2" fill="#ad472c" stroke="#fff" stroke-width="2.4"/></g></svg>
+<p class="math plus">q<sub>+</sub> = (z + 2t)(z − t)</p><p class="math minus">q<sub>−</sub> = (z + t)(z − 2t)</p>
+</section>
+<section class="card"><h2>Two points in the fiber</h2>
+<p class="fine">Fix the rescaled discriminant and resultant. The remaining equation is <i>u</i>² = τ.</p>
+<svg viewBox="0 0 390 212" role="img" aria-label="The horizontal line tau equals t squared intersects the parabola tau equals u squared at plus and minus t.">
+<path d="M55 24H371M55 132H371" stroke="#e1e6e4"/><path d="M55 168H372M211 178V13" stroke="#7c9291" stroke-width="1.2"/>
+<path d="M55 24 Q211 312 367 24" fill="none" stroke="#162e36" stroke-width="2.6"/>
+<g text-anchor="middle"><text x="55" y="194">−0.2</text><text x="211" y="194">0</text><text x="367" y="194">0.2</text></g>
+<text x="11" y="30">0.04</text><text x="11" y="138">0.01</text><text x="220" y="19">τ</text><text x="376" y="174">u</text>
+<path id="level" d="M52 97.43999999999998H370" stroke="#567d87" stroke-width="1.9" stroke-dasharray="5 3"/><g id="fibers"><circle cx="101.79999999999998" cy="97.43999999999998" r="6.2" fill="#ad472c" stroke="#fff" stroke-width="2.4"/><circle cx="320.20000000000005" cy="97.43999999999998" r="6.2" fill="#00675f" stroke="#fff" stroke-width="2.4"/></g>
+</svg>
+<p class="math mono" id="coords">u = ±0.14     ·     v = −0.0392</p>
+<p class="math">D/τ = 9 &nbsp; &nbsp; R/τ = −2</p>
+</section></div>
+<div id="read" aria-live="polite"><strong>Two distinct quadrics.</strong> They have the same Chow form, the same discriminant on the line and the same resultant. Their derivatives at zero are opposite.</div>
+<details open><summary>Why this detects failure of schönness</summary>
+<p>Write the general monic restriction as <span class="formula">q = z² + uz + v</span>. Then <span class="formula">R = q(0) = v</span> and <span class="formula">D = u² − 4v</span>. The divisors <i>R</i> = 0 and <i>D</i> = 0 have a common tangent at the origin.</p>
+<p>Give both boundary primes weight one, leaving the other primes and coefficient characters at weight zero. Write <span class="formula">D = τd</span> and <span class="formula">R = τr</span>, with <i>d</i> and <i>r</i> invertible. Eliminating <i>v</i> gives</p>
+<p class="formula">u² = τ(d + 4r).</p>
+<p>This equation is monic in <i>u</i>, so the family is flat and has basis 1, <i>u</i> before localizing by the remaining units. At τ = 0 the equation becomes <i>u</i>² = 0 even as <i>d</i> and <i>r</i> vary freely. The diagram takes the slice <i>d</i> = 9, <i>r</i> = −2. The double point occurs throughout the local initial scheme.</p>
+<p>All remaining deleted equations are units here. The coefficient torus has a factorial Laurent ring, so including all irreducible boundary equations gives the intrinsic torus. A nonreduced initial scheme violates the smoothness criterion for schönness.</p>
+<p><strong>The missing derivative.</strong> The first polar gives <span class="formula">q′(0) = u</span>. Giving <i>u</i> weight one and <i>D</i>, <i>R</i> weight two instead yields <span class="formula">U² = d + 4r</span> in the limit. This is smooth and separates the two choices <i>U</i> = ±1 on the displayed slice.</p>
+</details>
+<details><summary>Full equations in projective 3-space</summary>
+<p class="formula">H = x₀ + x₁ + x₂ + x₃<br>Q₀ = H² + x₀x₂ + 3x₀x₃ + 3x₁x₂ + x₁x₃ + x₂x₃<br>Q<sub>u,v</sub> = Q₀ + u x₁H + v x₁²</p>
+<p>Use the line <i>L</i> given by <span class="formula">x₂ = x₃ = 0</span> and the chart <span class="formula">z = (x₀ + x₁)/x₁</span>. Set <span class="formula">u = ±t, v = −2t²</span>. The term containing <i>u</i> vanishes on the plane. Both pairs generate the very same ideal at fixed <i>t</i>.</p>
+<p>The diagonal coordinate torus fixes the plane equation to this form by a unique normalization on the full coefficient locus. Normalize the coefficient of x₀² to 1. The two parameters <i>u,v</i> are independent affine coordinates on the restriction to <i>L</i>. The other seven coefficients can vary freely nearby.</p>
+</details>
+<details><summary>Checks at the limiting pair</summary>
+<p>The determinant of the Hessian of Q₀ is 176. On the four coordinate planes the determinants are −8, −8, 12, 12. On the six coordinate lines in lexicographic order they are 0, −5, −21, −21, −5, −5. The restriction to H has Hessian determinant 56 after eliminating x₀. In the four coordinate planes its binary restrictions have determinants −4, −4, 3, 3.</p>
+<p>For a test line with Plücker coordinates <i>p</i><sub>ij</sub>, evaluate Q₀ at the point with coordinates ∑<sub>j</sub> <i>p</i><sub>ij</sub>. Reducing by <span class="formula">p₀₃p₁₂ = p₀₂p₁₃ − p₀₁p₂₃</span> leaves 19 nonzero coefficients out of 20. Only the coefficient of p₀₁² vanishes. At every 0 &lt; t ≤ 0.2 shown, all 20 are nonzero and the coordinate restrictions meet the stated smoothness and transversality conditions.</p>
+</details>
+<p class="fine">References &nbsp; <a href="https://www.ma.imperial.ac.uk/~dhelm/monodromy.pdf">Helm–Katz, Prop. 3.10</a> &nbsp; · &nbsp; <a href="https://arxiv.org/abs/0902.2009">Luxton–Qu, Lemma 2.13</a></p>
+</main>
+<script>
+const get=id=>document.getElementById(id);
+function marker(x,y,color,dual=false){
+ return '<circle cx="'+x+'" cy="'+y+'" r="'+(dual?9:6.2)+'" fill="'+(dual?'#fff':color)+'" stroke="'+(dual?color:'#fff')+'" stroke-width="2.4"/>'+(dual?'<circle cx="'+x+'" cy="'+y+'" r="4" fill="'+color+'"/>':'');
+}
+const teal='#00675f',rust='#ad472c',ink='#172e36';
+const fmt=(x,n=3)=>x.toFixed(n).replace(/(\.\d*?)0+$/,'$1').replace(/\.$/,'').replace('-','−');
+function paint(){
+ const t=+get('t').value/1000, tau=t*t;
+ get('values').textContent='t = '+fmt(t)+'     ·     τ = t² = '+fmt(tau,6);
+ get('t').setAttribute('aria-valuetext',fmt(t));
+ get('pairP').textContent=t?fmt(-2*t)+'  and  '+fmt(t):'0 twice';
+ get('pairM').textContent=t?fmt(-t)+'  and  '+fmt(2*t):'0 twice';
+ get('roots').innerHTML=t?marker(195-780*t,71,teal)+marker(195+390*t,71,teal)+marker(195-390*t,159,rust)+marker(195+780*t,159,rust):marker(195,71,teal,true)+marker(195,159,rust,true);
+ const y=168-3600*tau;
+ get('level').setAttribute('d','M52 '+y+'H370');
+ get('fibers').innerHTML=t?marker(211-780*t,y,rust)+marker(211+780*t,y,teal):marker(211,168,ink,true);
+ get('coords').textContent=t?'u = ±'+fmt(t)+'     ·     v = '+fmt(-2*tau,6):'u² = 0    ·    v = 0';
+ get('read').innerHTML=t?'<strong>Two distinct quadrics.</strong> They have the same Chow form, the same discriminant on the line and the same resultant. Their derivatives at zero are opposite.':'<strong>One double point.</strong> The retained equation is u² = 0. Its coordinate ring still contains the nonzero infinitesimal u. The limiting conic remains smooth.';
+}
+get('t').oninput=paint;
+get('zero').onclick=()=>{get('t').value=0;paint()};
+get('reset').onclick=()=>{get('t').value=140;paint()};
+paint();
+</script>
+</body></html>

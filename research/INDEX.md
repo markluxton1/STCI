@@ -54,6 +54,9 @@ not newly accepted Results.
 The [two independent December 24 branch dispositions](investigations/proof-audit/dec24-independent-branches.md)
 preserve the full source histories and identify the one-rank, marked-plane,
 jet and shared-contact arguments for comparison before further casework.
+The [source coverage and content recovery](investigations/proof-audit/source-recovery/README.md)
+locates previously unintegrated mathematical sources and the consolidated
+proof owners; the latter remain authoritative.
 
 ## Find a statement, proof, or open question
 

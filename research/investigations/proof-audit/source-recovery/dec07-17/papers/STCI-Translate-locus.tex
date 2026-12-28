@@ -1,0 +1,201 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,left=0.94in,right=0.94in,top=0.91in,bottom=0.90in,headheight=23pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{xcolor,booktabs,array,microtype,fancyhdr,hyperref}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\newcommand{\Lin}{M_{\mathrm{lin}}}
+\newcommand{\Nd}{M_{\mathrm{nd}}}
+\newcommand{\Wh}{\mathcal W}
+\newcommand{\Ms}{\overline M}
+\newcommand{\CC}{\mathcal C}
+\definecolor{rust}{HTML}{B64E2E}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{sea}{HTML}{006D6B}
+\definecolor{grey}{HTML}{496172}
+\definecolor{mist}{HTML}{EBF5F2}
+\definecolor{rulecol}{HTML}{ACC6C7}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={The translate locus},pdfauthor={Research notes on the rational quartic}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{1.8em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}\textbf{STCI}\quad\color{grey}Geometry of complete intersections}
+\fancyhead[R]{\sffamily\small\color{grey}Intersection moduli \quad $(3,4)$ and $(4,4)$}
+\fancyfoot[L]{\sffamily\small\color{grey}The translate locus}
+\fancyfoot[R]{\sffamily\small\color{sea}\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{p#1}%
+{\color{sea}\sffamily\bfseries\small #1\quad / \quad #2\par}
+\vspace{2pt}{\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont #3\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\color{sea}\sffamily\bfseries\large #1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{10pt}
+\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\pagenote}[1]{\vfill{\color{rulecol}\hrule height .45pt}\vspace{4pt}{\color{grey}\small #1\par}}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Aff}{\mathbf A}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\Cyc}{\operatorname{Chow}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\trop}{\operatorname{Trop}}
+\newcommand{\ini}{\operatorname{in}}
+\newcommand{\qq}{\mathbin{/\mkern-6mu/}_{\mathrm{Ch}}}
+\newcommand{\sch}{sch\"on}
+\newcommand{\hubs}{h\"ubsch}
+
+\newcommand{\res}[2]{\href{#1}{#2}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1}{#2}}
+\newcommand{\Disc}{\operatorname{Disc}}
+\newcommand{\mult}{\operatorname{mult}}
+\newcommand{\pr}{\mathbf P}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\supp}{\operatorname{supp}}
+\begin{document}
+\color{ink}\raggedbottom
+\newcommand{\Fl}{\mathcal F}
+\newcommand{\Hyp}{\mathcal A}
+\newcommand{\Aop}{U_{\mathcal A}}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\val}{\operatorname{wt}}
+\newcommand{\Sy}{\operatorname{Sym}}
+\newcommand{\av}[1]{\left\langle #1\right\rangle}
+\newcommand{\LLL}{L_{03}}
+\sect{01}{THE SMALLER MODULI PROBLEM}{The translate locus}
+{\large Start with the relative positions of translated quartics. Impose complete intersection on that space. Retain collisions, including their multiplicities.\par}
+
+Over an algebraically closed field of characteristic zero write
+\[
+ C_{u,v}=[s^4:s^3t:u st^3:v t^4],\qquad
+ S=T/H\simeq(\G)^2,\qquad H=\operatorname{diag}(1,z,z^3,z^4).
+\]
+Here $T$ is the diagonal torus in $\operatorname{PGL}_4$ and $H$ stabilizes $C=C_{1,1}$. On the dense torus $u=x_0^2x_2/x_1^3$, $v=x_0^3x_3/x_1^4$. Two translates have disjoint interiors and share their endpoints. By the project's \repo{results/chow_polytope_rigidity.md}{full polytope rigidity theorem}, the cycles with full, unshifted Chow polytope $mP_C$ are exactly the sums of $m$ translates counted with repetitions.
+
+\sub{The small diagonal lives inside the torus}
+The parameter space before dividing by simultaneous translation is $\Sy^m S$ for unordered cycles. The ordered version has a particularly simple geometric quotient,
+\[
+ L_m=S^m/S_{\rm diag}\simeq(\G)^{2m-2}.
+\]
+No point of a curve is marked. The class of $(z_1,\ldots,z_m)$ records every ratio $z_i z_j^{-1}$. Coincidences are codimension-two subtori. The small diagonal becomes the identity of $L_m$.
+
+The unordered quotient $L_m/\mathrm S_m$ has only constant units. Indeed every unit pulls back to a scalar times a character of $L_m$. Its exponent is a permutation-invariant tuple of $m$ lattice vectors with sum zero, necessarily zero. For $m>1$ this rules out very affineness of the entire coarse quotient. Ordering is useful even if the ultimate cycle is unordered.
+
+\fact{Write $R_{a,b}$ for the subset of $\Sy^m S$ realized by proper homogeneous complete intersections of type $(a,b)$, where $4m=ab$. The STCI question asks whether its quotient contains the identity class. The closure of the distinct-translate part can miss entire families of realizations.}
+
+\sub{Why start with $(3,4)$?}
+No translate is planar. A quadric containing one is its unique smooth carrier. If the quadric were a generator, all the translates would lie on it with the same ruling class $(1,3)$. Their sum cannot have class $(d,d)$ as a degree-$d$ mate requires. Thus neither degree can be one or two. The smallest remaining product divisible by four is twelve.
+
+For $(3,4)$ the labeled quotient is a three-punctured line for each orientation. For $(4,4)$ the invariant ideals give a closed subvariety of $\Sy^4 S$ with a regular inverse from the cycle. Its quotient has a two-dimensional torus open allowing all its collision types. One additional exceptional orbit of cycles must be kept separately.
+
+\pagenote{The project classifications used here are \repo{arguments/torus/low_degree_ci_chow_fibers.md}{the low-degree fibers}, \repo{results/quartic_chow_pencil_classification.md}{R-0079} and the \repo{results/quartic_44_filtered_exclusion.md}{quartic singleton exclusion}. The quotient calculations and the flat extensions below are deductions from those inputs. No scheme structure on a general CI image is presumed.}
+
+\sect{02}{CUBIC AND QUARTIC}{A three-punctured line of intersections}
+Take $q_i=u_i/v_i$. The \repo{arguments/torus/low_degree_ci_chow_fibers.md}{cubic--quartic classification} gives two orientations, exchanged by coordinate reversal. In the first, the three $u_i$ agree and we normalize them to one. The remaining diagonal action rescales the $q_i$ simultaneously. The condition is exactly
+\[
+ B=\{[q_1:q_2:q_3]:q_1+q_2+q_3=0,\quad q_1q_2q_3\ne0\}
+ \simeq M_{0,4}.
+\]
+This is the ordered parameter space of the configurations, allowing repetitions. Each full realization has a unique embedded ideal in fixed coordinates. The two orientations remain distinct under $T$.
+
+\fact{The three points with $q_i=q_j$ lie \emph{inside} $B$. At each one the scheme is generically double on one quartic and simple on the other. All three equal would give $3q_1=0$, impossible here. The three deleted points have one $q_i=0$.}
+
+\sub{A symmetric family extending over the whole line}
+Write $\overline B=\PP^1$ for the line $\sum q_i=0$ and define
+\[
+ \prod_{i=1}^3(z-q_i)=z^3+c_2z+c_3.
+\]
+In $\PP_{\overline B}(\OO^3\oplus\OO(-1))$, using lines in the bundle, take
+\[
+ F=x_0^2x_2-x_1^3,\qquad
+ G=x_2^4+c_2x_1x_2x_3^2+c_3x_0x_3^3 .
+\]
+Rescaling all $q_i$ by $\lambda$ changes $x_3$ by $\lambda^{-1}$, so the two equations glue. On the torus, $F=0$ sets $u=1$ and $G=0$ gives the displayed cubic in $q=1/v$, with its full root multiplicities. The cubic surface is integral and $G$ never vanishes identically on it. Thus the equations give a flat family of complete intersections over $\overline B$.
+
+At the added point $[0:r:-r]$ the quartic becomes $x_2(x_2^3-r^2x_1x_3^2)$. The two nonzero roots still give simple translates. The only possible boundary curve is $\LLL=V(x_1,x_2)$, as seen by setting each variable to zero. Its multiplicity follows from the remaining degree. The limiting cycle is
+\[
+ \boxed{[C_{1,1/r}]+[C_{1,-1/r}]+4[\LLL].}
+\]
+Permuting the labels gives the other two boundary points. Forgetting all labels gives the affine line with coordinate $c_2^3/c_3^2$ by taking weight-zero invariants of $k[c_2,c_3^{\pm1}]$.
+
+\pagenote{The three-punctured line is a connected arrangement complement, hence \hubs{} by \res{https://arxiv.org/abs/math/0702505}{Hacking--Keel--Tevelev, Thm.\ 1.12}. For the family use \res{https://stacks.math.columbia.edu/tag/056P}{Stacks, Lemma 31.19.9(3)} twice. This gives a family on the labeled base with ambient coordinates varying by diagonal transformations.}
+
+\sect{03}{TWO QUARTICS}{Recovering the pencil from the cycle}
+Consider $H$-invariant \emph{ideals}. In fixed coordinates the \repo{arguments/equations/chow_polytope_rigidity.md}{weight-space description} gives an eigenbasis, normalized by its two pure powers,
+\[
+ \begin{aligned}
+ F &= x_1^4+b x_0^2x_1x_2-a x_0^3x_3,\\
+ G &= x_2^4+d x_1x_2x_3^2+c x_0x_3^3,\qquad ac\ne0 .
+ \end{aligned}
+\]
+The two equations on $S$ become $1+bu-av=0$ and $u^4+duv^2+cv^3=0$. For $q=u/v$, this yields
+\[
+ v^{-1}=a-bq,\qquad q^4v=-dq-c,\qquad
+ P(q)=q^4+(a-bq)(dq+c)=0.
+\]
+The four roots are nonzero. None kills $a-bq$, since it would also kill $q^4$. The quotient algebra is $k[q]/(P)$, including at repeated roots. The coefficient map to $\Sy^4S$ is regular by symmetry of these formulas, since all denominators are invertible on the root family.
+
+\sub{A regular inverse with no separation hypothesis}
+Write $\av{f}=\tfrac14\sum_{i=1}^4f(u_i,v_i)$ with repetitions. The cubic coefficient of $P$ vanishes, so $\av q=0$. Average the first two identities, then divide them by $q$ and average again. This recovers all four parameters,
+\[
+ \begin{array}{ll}
+ a=\av{v^{-1}}, & b=a\av{q^{-1}}-\av{u^{-1}},\\[3pt]
+ c=-\av{q^4v}, & d=-c\av{q^{-1}}-\av{q^3v}.
+ \end{array}
+\]
+These are symmetric Laurent polynomials. In particular the reconstruction never divides by a difference of roots. Since $ac=\prod_i q_i$, the inverse of $ac$ is also the restriction of a regular function on $\Sy^4 S$.
+
+\fact{\textbf{Closed image.} The pullbacks of these regular functions generate $k[a,b,c,d,(ac)^{-1}]$. The invariant coefficient space embeds as a closed subvariety of the unordered translate space. The distinct-root locus is dense, for instance $P=q^4+1$ has simple roots.}
+
+\textbf{Membership test.} Given any unordered cycle, compute $a,b,c,d$ by the averages. Require $ac\ne0$, the line equation $v_i^{-1}=a-bq_i$ at every support, and the polynomial identity $\prod_i(z-q_i)=P(z)$. These conditions suffice because each root recovers its unique paired translate and the identity preserves multiplicities.
+
+\sub{The other component of the realization problem}
+By \repo{arguments/torus/quartic_chow_pencils.md}{the quartic classification}, all remaining proper pencils have cycle $2[C_{u,v}]+2[C_{u,-v}]$. The formula for $a$ gives zero on each of these cycles, excluding it from the closed invariant image. They form one diagonal orbit. Over a fixed such cycle the distinct proper pencils form one $H$-orbit. This is why restricting to limits of reduced realizations would lose actual complete intersections.
+
+\pagenote{The closure assertion is inside $\Sy^4 S$. It does not concern every possible Hilbert lift of a Chow point. For the background on symmetric coordinates see \res{https://www.numdam.org/item/AIF_2005__55_3_717_0/}{Vaccarino, \emph{The ring of multisymmetric functions}}.}
+
+\sect{04}{THE QUOTIENT AND ITS BOUNDARY}{A compactified family of quartic pencils}
+On the coefficient space of p.\ 3, rescale $(x_2,x_3)$ by $(s,t)$. This acts by
+\[
+ (a,b,c,d)\longmapsto (a/t,\ b/s,\ cs^4/t^3,\ ds^3/t^2).
+\]
+Set $t=a$ and $s^4=a^3/c$. The slice $a=c=1$ has residual $\mu_4$ acting by common scalar multiplication on $(b,d)$. Thus the invariant coarse quotient is $\Aff^2/\mu_4$. Equivalently the coordinate change to this slice is regular after adjoining the fourth root, and the four choices differ by that action.
+
+\fact{Keep $bd\ne0$. The quotient is the torus with coordinates $b^4,d/b$, hence \sch. This open retains every possible multiplicity partition in the invariant family. It keeps singular intersections in the interior.}
+
+Indeed $P=q^4-bd q^2+(d-b)q+1$. The centered root lists
+\[
+ (1,2,3,-6),\qquad(1,1,2,-4),\qquad(1,1,-1,-1),\qquad(1,1,1,-3)
+\]
+all have nonzero second elementary symmetric function. Rescale each to product one. For the resulting coefficients $c_2,c_3$, solve $b^2+c_3 b+c_2=0$, $d=b+c_3$. Then $bd=-c_2\ne0$. Four equal nonzero roots are impossible by centering.
+
+\sub{One equivariant extension}
+Use $[\ell:b:d]\in\PP^2$ and substitute $a=c=\ell^2$ in the equations on p.\ 3. Multiplying the three parameters by $\lambda$ acts on $x_2,x_3$ by $\lambda^{-1},\lambda^{-2}$. Thus the family lives in
+\[
+ \PP_{\PP^2}\big(\OO^2\oplus\OO(-1)\oplus\OO(-2)\big).
+\]
+The residual action $(b,d)\mapsto(\zeta b,\zeta d)$ lifts by $x_2\mapsto\zeta^{-1}x_2$. On the base the coarse compactification is $\PP^2/\mu_4\simeq\PP(4,1,1)$ by using the equivalent action on $\ell$ alone. The family is equivariant upstairs. Descent as an embedded family to the coarse space is not asserted.
+
+The equations restrict to $x_1^4,x_2^4$ on the line $x_0=x_3=0$. A common surface component would meet this line, which is impossible. Hence all fibers are proper complete intersections and the family is flat. At $\ell=0$, $bd\ne0$, the two simple torus solutions have
+\[
+ q^2=bd,\qquad v=-1/(bq),\qquad u=-1/b .
+\]
+Setting any one coordinate equal to zero forces $x_1=x_2=0$, so the only boundary curve is $\LLL$. The two translates account for degree eight and the coefficient of $\LLL$ is eight. When $bd=0$ at infinity there are no torus solutions, leaving $16[\LLL]$.
+
+\pagenote{This is a choice of compactification. It adds no exceptional translated pencil. The separate orbit of p.\ 3 and the behavior of higher-degree realizations require their own treatment. The quartic centering condition cannot be extrapolated to arbitrary degrees, as the \repo{results/quartic_quintic_cycle_image.md}{$(4,5)$ classification} shows.}
+\end{document}

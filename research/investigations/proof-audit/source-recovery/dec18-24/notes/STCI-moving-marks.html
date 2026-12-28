@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The eleventh zero · A sextic–octic complete intersection</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182936;--slate:#475c68;--blue:#225fb1;--teal:#007263;--red:#b53d20;--paper:#fffefa;--line:#d5dddf;--shaded:#f1f5f4;--serif:Georgia,'Times New Roman',serif}
+body{background:var(--paper);font:16px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);margin:0}
+main{width:min(1120px,100%);padding:clamp(18px,3.8vw,46px) clamp(16px,4vw,54px) 32px;margin:0 auto}
+h1,h2,p{margin:0}h1,h2{font-family:var(--serif);font-weight:normal;line-height:1.14}
+h1{font-size:clamp(36px,5vw,55px);letter-spacing:-.032em}
+h2{font-size:clamp(22px,2.7vw,27px);letter-spacing:-.024em}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:11px;font-weight:700;color:var(--teal);margin-bottom:8px}
+p{color:var(--slate)}.intro{margin-top:7px;max-width:64em}i,.math{font-family:var(--serif);font-size:1.08em}i{color:var(--ink)}
+.control{display:grid;grid-template-columns:130px 1fr auto;align-items:center;gap:24px;background:var(--shaded);padding:13px 21px 12px;margin-top:22px;border-radius:5px}
+output{display:inline-block;font-size:21px;font-variant-numeric:tabular-nums;font-family:var(--serif);color:var(--ink)}
+.track{position:relative;min-width:0}input{width:100%;accent-color:var(--blue);margin:0;display:block;cursor:pointer;height:27px}
+.scale{display:flex;justify-content:space-between;color:var(--slate);font-family:var(--serif);font-size:14px;line-height:1.1;font-variant-numeric:tabular-nums;pointer-events:none}
+button{background:var(--paper);color:var(--ink);font-size:14px;border:1px solid #acbebe;border-radius:4px;padding:9px 14px;cursor:pointer}
+button:hover{background:#e7f0f1}input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.head{display:flex;align-items:center;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;margin:22px 0 6px}
+.legend{font-size:13px;color:var(--slate);display:flex;flex-wrap:wrap;gap:6px 16px}
+.legend span{white-space:nowrap}.shape{display:inline-block;width:10px;height:10px;margin:0 5px 0 0}
+.circle{background:var(--blue);border-radius:50%}.square{background:var(--teal);border-radius:1px}.diamond{background:var(--red);transform:rotate(45deg);width:9px;height:9px}
+.description,.caption{font-size:14px}
+.caption{min-height:2.95em}
+.graph{display:block;width:100%;overflow:visible}
+.graph text{font:14px var(--serif);fill:var(--slate);font-variant-numeric:tabular-nums}
+.graph .bold{font:600 13px system-ui,sans-serif;fill:var(--ink)}
+.graph .value{font:18px var(--serif);fill:var(--red)}
+.graph .small{font:12px system-ui,sans-serif;fill:var(--slate)}
+#spectrum{height:121px}
+.dual{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;margin-top:8px}
+.dual section{min-width:0;border-top:1px solid var(--line);padding-top:18px}
+.dual h2{margin-bottom:7px}
+#collision,#exceptional{height:182px;margin:5px 0}
+#explain{font-size:14px;color:var(--slate);margin-top:13px;border-left:3px solid var(--red);padding:3px 0 3px 13px}
+#explain strong{font-weight:600;color:var(--ink)}
+details{margin-top:20px;padding:13px 0 0;border-top:1px solid var(--line);font-size:14px}
+summary{cursor:pointer;font-weight:550;color:var(--slate)}details p{margin-top:9px}
+.equations{font:17px/1.6 var(--serif);margin-top:9px}.equations div{overflow-wrap:anywhere}
+@media(max-width:740px){.dual{grid-template-columns:1fr;row-gap:18px}.control{grid-template-columns:1fr auto;gap:8px;padding:10px 14px 13px}.track{grid-row:2;grid-column:1/-1}.caption{min-height:0}.graph text{font-size:13px}#spectrum{height:125px}#collision,#exceptional{height:170px}.legend{gap:5px 12px}.intro{font-size:15px}.head{margin-top:16px}.dual section{padding-top:14px}}
+@media print{main{padding:8px}button{display:none}body{print-color-adjust:exact}.dual{grid-template-columns:1fr 1fr;gap:20px}details{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="kicker">Rational quartic &nbsp;·&nbsp; Sextic–octic intersection</div>
+<h1>The eleventh zero</h1>
+<p class="intro">Move <i>S</i> through zero. Two poles meet at <i>T</i> = 1, and the zero between them survives on the exceptional line.</p>
+</header>
+<section class="control" aria-label="Change the test line">
+<label for="s"><output id="readout" for="s">S = 0</output></label>
+<div class="track"><input id="s" aria-label="Displacement S" type="range" min="-0.018" max="0.018" step="0.0005" value="0">
+<div class="scale" aria-hidden="true"><span>−0.018</span><span>0</span><span>+0.018</span></div></div>
+<button id="reset" type="button">Set <i>S</i> = 0</button>
+</section>
+<section>
+<div class="head">
+<h2>The spectral line</h2>
+<div class="legend"><span><b class="shape circle"></b>Pole, <i>u</i> = 1</span><span><b class="shape square"></b>Pole, <i>u</i> = 2</span><span><b class="shape diamond"></b>Zero</span></div>
+</div>
+<p class="description" id="summary" aria-live="polite"></p>
+<svg class="graph" id="spectrum" role="img" aria-label="The twelve real moving marks and the interlacing logarithmic zeros on the T axis"></svg>
+</section>
+<div class="dual">
+<section>
+<h2>Two marks meet</h2>
+<p class="caption">Near <i>T</i> = 1 the marks follow <i>T</i> = 1 + <i>S</i> and <i>T</i> = 1 + <i>S</i>/2. The vertical guide tracks the slider.</p>
+<svg class="graph" id="collision" role="img" aria-label="Two linear pole paths cross, with a zero between their paths away from the crossing"></svg>
+<p id="cross" class="description"></p>
+</section>
+<section>
+<h2>The exceptional direction</h2>
+<p class="caption">Write <i>T</i> = 1 + <i>Sξ</i>. The slopes become separate poles at <i>ξ</i> = ½ and 1, even when <i>S</i> = 0.</p>
+<svg class="graph" id="exceptional" role="img" aria-label="Rescaled horizontal view of the two poles, with the limiting zero at three quarters"></svg>
+<p id="local" class="description"></p>
+</section>
+</div>
+<p id="explain" aria-live="polite"></p>
+<details>
+<summary>Equations and calculation</summary>
+<div class="equations">
+<div><i>F</i> = (z²y − x³)(z²y − 2x³)</div>
+<div><i>G</i> = (y⁴ − 13xyw² + 12zw³)(y⁴ − 14xyw² + 12zw³)</div>
+</div>
+<p>On [1 : <i>t</i> : <i>ut</i>³ : <i>vt</i>⁴], set <i>q</i> = <i>u</i>/<i>v</i>. For each <i>u</i> ∈ {1, 2} and <i>B</i> ∈ {13, 14}, the cubic <span class="math">u q³ − B q + 12 = 0</span> contributes three real roots. These twelve translates account for degree 48. Only the pairs (<i>u</i>, <i>B</i>) = (1, 13) and (2, 14) share a root, <i>q</i> = 1.</p>
+<p>Each pole moves to <span class="math">pᵢ = qᵢ + S qᵢ/uᵢ</span>. The plot finds one zero of <span class="math">ω<sub>S</sub> = (∑ᵢ 1/(T − pᵢ)) dT</span> in each gap between distinct poles by bisection. The coefficient decreases strictly throughout each gap. At the collision, the pole at 1 is simple with residue 2.</p>
+<p>In the new coordinate, the other ten summands in the coefficient of <span class="math">dξ</span> vanish as <i>S</i> tends to zero. The two remaining terms give <span class="math">1/(ξ − ½) + 1/(ξ − 1)</span>, with a simple zero at ¾. The graphs omit the pole at infinity.</p>
+</details>
+<noscript>Enable JavaScript to explore the moving marks.</noscript>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const blue='#225fb1',teal='#007263',red='#b53d20',rule='#a7b6bd',muted='#d7e0e1',ink='#182936';
+const L=.018;
+const fmt=(x,n=4)=>x.toFixed(n).replace('-','−');
+function bisect(f,a,b){
+ const sign=Math.sign(f((b-a)*1e-11+a));
+ for(let k=0;k<65;k++){const v=(a+b)/2;if(v===a||v===b)break;
+  const y=f(v);if(y===0)return v;
+  if(Math.sign(y)===sign)a=v;else b=v}
+ return (a+b)/2;
+}
+const entries=[];
+for(const u of [1,2])for(const B of [13,14]){
+ const f=x=>u*x*x*x-B*x+12, r=Math.sqrt(B/(3*u));
+ for(const bounds of [[-5,0],[0,r],[r,5]]){
+  let q=bisect(f,...bounds);
+  if(Math.abs(q-1)<1e-10)q=1;
+  entries.push({u,B,q,h:q/u});
+ }
+}
+function scaled(s){
+ if(!s)return .75;
+ return bisect(x=>entries.reduce((y,d)=>y+(d.q===1?1/(x-d.h):s/(1-d.q+s*(x-d.h))),0),.5,1);
+}
+function compute(s){
+ const ps=entries.map(e=>({...e,p:e.q+s*e.h})).sort((a,b)=>a.p-b.p);
+ const distinct=[...new Set(ps.map(d=>d.p))];
+ const zeros=distinct.slice(1).map((p,i)=>bisect(t=>ps.reduce((f,d)=>f+1/(t-d.p),0),distinct[i],p));
+ const xi=scaled(s);
+ return {s,ps,distinct,zeros,xi};
+}
+const line=(x,y,u,v,c=rule,width=1,pattern='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+c+'" stroke-width="'+width+'" '+(pattern?'stroke-dasharray="'+pattern+'"':'')+'/>';
+const label=(x,y,txt,klass='',align='middle')=>'<text x="'+x+'" y="'+y+'" class="'+klass+'" text-anchor="'+align+'">'+txt+'</text>';
+function mark(x,y,kind,sz=5,alt=''){
+ const p=kind===1?'<circle cx="'+x+'" cy="'+y+'" r="'+sz+'" fill="'+blue+'"/>':
+ '<rect x="'+(x-sz)+'" y="'+(y-sz)+'" width="'+2*sz+'" height="'+2*sz+'" rx="1" fill="'+(kind===2?teal:red)+'" '+(kind===0?'transform="rotate(45 '+x+' '+y+')"':'')+'/>';
+ return '<g stroke="#fffefa" stroke-width="1.15">'+(alt?'<title>'+alt+'</title>':'')+p+'</g>';
+}
+function svg(id,draw){
+ const el=$(id),w=el.clientWidth,h=el.clientHeight;
+ el.setAttribute('viewBox','0 0 '+w+' '+h);el.innerHTML=draw(w,h);
+}
+function render(){
+ const {s,ps,distinct,zeros,xi}=compute(Number($('s').value)), at=s===0;
+ $('readout').innerHTML='<i>S</i> = '+(at?'0':fmt(s));
+ $('summary').textContent=distinct.length+' distinct finite poles and '+zeros.length+' intervening zeros.'+(at?' The two marks at 1 give a single pole of residue 2.':' The closest pair is magnified below.');
+ svg('spectrum',(w,h)=>{
+  const side=w<500?12:16,axis=58,x=t=>side+(t+4.4)/7.95*(w-2*side);
+  let a='<rect x="'+(x(1)-11)+'" width="22" y="4" height="88" rx="5" fill="#e5efef"/>';
+  a+=line(2,axis,w-6,axis,ink,1.1)+label(w-3,axis-8,'T','bold','end');
+  for(let i=-4;i<=3;i++)a+=line(x(i),axis-3,x(i),axis+3,ink)+label(x(i),h-10,String(i).replace('-','−'));
+  let glyphs=''; const lastY={1:[],2:[]};
+  ps.forEach(d=>{
+   const r=w<520?3.65:4.8, band=lastY[d.u], previous=band[band.length-1];
+   const offset=previous && x(d.p)-previous[0]<2*r+2 ? 1-previous[1] : 0;
+   band.push([x(d.p),offset]);
+   const y=(d.u===1?19:44) - offset*12;
+   a+=line(x(d.p),axis,x(d.p),y,d.u===1?blue:teal,1.3);
+   glyphs+=mark(x(d.p),y,d.u,r,'u = '+d.u+', B = '+d.B+', T = '+fmt(d.p,6));
+  });
+  zeros.forEach((t,i)=>{
+   const y= w<560&&i%2?86:72;
+   a+=line(x(t),axis,x(t),y,red,1.2);
+   glyphs+=mark(x(t),y,0,w<520?3.3:4.2,'Zero at T = '+fmt(t,6));
+  });
+  return a+glyphs;
+ });
+ svg('collision',(w,h)=>{
+  const left=47,right=w-16,top=16,bottom=h-30,middle=(top+bottom)/2;
+  const x=v=>left+(v+L)*(right-left)/(2*L), y=v=>middle-v*(bottom-top)/.04;
+  let a='';
+  for(const z of [-.015,0,.015])a+=line(left,y(z),right,y(z),muted)+label(left-7,y(z)+4,fmt(1+z,3),'','end');
+  a+=label(8,12,'T','bold')+label(w-6,h-8,'S','bold');
+  for(const k of [-.015,0,.015])a+=label(x(k),h-8,k?fmt(k,3):'0');
+  a+=line(x(0),top,x(0),bottom,rule,1,'3 4');
+  for(const [slope,color] of [[1,blue],[.5,teal]]){
+   a+=line(left,y(-L*slope),right,y(L*slope),color,2.1);
+  }
+  const coords=Array.from({length:81},(_,i)=>{const q=L*(i/40-1);return x(q)+','+y(q*scaled(q))}).join(' ');
+  a+='<polyline fill="none" points="'+coords+'" stroke="'+red+'" stroke-width="1.9" stroke-dasharray="4 3"/>';
+  a+=line(x(s),top-5,x(s),bottom+2,ink,1.4);
+  a+=mark(x(s),y(s),1,at?8:5)+mark(x(s),y(s/2),2,at?4.4:4.8);
+  if(!at)a+=mark(x(s),y(s*xi),0,4);
+  return a;
+ });
+ svg('exceptional',(w,h)=>{
+  const l=24,r=w-24,x=t=>l+(t-.36)/.78*(r-l), y=h*.51;
+  let a=line(l,y,r,y,ink,1.1)+label(w-11,y+4,'ξ','bold');
+  for(const z of [.5,.75,1])a+=line(x(z),y-4,x(z),y+4,ink)+label(x(z),y+26,z===.5?'½':z===.75?'¾':'1');
+  for(const [k,t] of [[2,.5],[1,1]]){
+   a+=mark(x(t),y,k,6)+label(x(t),y-18,'u = '+k);
+  }
+  return a+line(x(xi),y-41,x(xi),y-9,red,1)+mark(x(xi),y,0,5.6)+label(x(xi),y-51,at?'ξ = ¾':'ξ = '+fmt(xi,6),'value')+label(w/2,h-9,at?'Exceptional line at S = 0':'Rescaled gap at S = '+fmt(s),'small');
+ });
+ $('cross').innerHTML=at?'The middle zero has left the ordinary line.':'The middle zero is at <i>T</i> = '+fmt(1+s*xi,7)+'.';
+ $('local').innerHTML=at?'The limiting equation is <span class="math">1/(ξ − ½) + 1/(ξ − 1) = 0</span>.':'The other ten poles shift the zero slightly from ¾.';
+ $('explain').innerHTML=at?'<strong>10 ordinary zeros + 1 exceptional zero = 11.</strong> The exceptional line records the two different slopes of the coincident marks.':'<strong>11 ordinary zeros.</strong> Both lower plots show the same zero in different coordinates. Set <i>S</i> to zero to see its limiting direction.';
+}
+$('s').addEventListener('input',render);
+$('reset').addEventListener('click',()=>{$('s').value=0;render()});
+window.addEventListener('resize',render);
+render();
+</script>
+</body>
+</html>

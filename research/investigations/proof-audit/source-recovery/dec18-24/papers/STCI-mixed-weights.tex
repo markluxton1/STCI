@@ -1,0 +1,271 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,xcolor,booktabs}
+\usepackage[left=0.87in,right=0.87in,top=.89in,bottom=.88in]{geometry}
+\definecolor{navy}{HTML}{172E43}
+\definecolor{jade}{HTML}{006760}
+\definecolor{pale}{HTML}{EEF6F4}
+\setlength\parindent{0pt}
+\setlength\parskip{5pt}
+\setlength\abovedisplayskip{6pt}
+\setlength\belowdisplayskip{6pt}
+\setlength\abovedisplayshortskip{4pt}
+\setlength\belowdisplayshortskip{4pt}
+\renewcommand{\arraystretch}{1.16}
+\newcommand{\titleline}[1]{{\color{navy}\sffamily\bfseries\fontsize{21}{24}\selectfont #1\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\color{jade}\sffamily\bfseries\large #1\par}\nobreak}
+\newcommand{\result}[1]{\par\begingroup\setlength{\fboxsep}{8pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cf}[1]{[s^{#1}]}
+\newcommand{\kk}{\mathbf k}
+\newcommand{\av}{\mathop{\rm ord}}
+\newcommand{\dd}{\Delta}
+\raggedbottom
+\usepackage{fancyhdr}
+\usepackage[colorlinks=true,urlcolor=jade,linkcolor=jade]{hyperref}
+\hypersetup{pdftitle={Which orbit can the quadric miss?}}
+\setlength{\headheight}{14pt}
+\setlength{\headsep}{17pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{jade}STCI \quad / \quad RESEARCH NOTE}
+\fancyhead[R]{\small\sffamily\color{navy}Orbit quartics in characteristic zero}
+\fancyfoot[L]{\small\sffamily\color{navy}Mixed weights and the first blowup}
+\fancyfoot[R]{\small\sffamily\color{jade}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\wt}{\widetilde}
+\newcommand{\CI}{\mathcal I}
+\newcommand{\nr}{\mathfrak n}
+\newcommand{\length}{\operatorname{length}}
+\newcommand{\Hom}{\mathcal Hom}
+\begin{document}
+\titleline{Which orbit can the quadric miss?}
+\textit{A compatibility test for the actual intersection of two surfaces.}
+
+Work over an algebraically closed field of characteristic zero. Suppose two homogeneous forms $A,B$ of degrees $a,b$ cut out a proper complete intersection $Z$ in $\PP^3_{[z:x:y:w]}$. Assume its \emph{entire} cycle has the form
+\[
+ [Z]=\sum_i n_i[C_{U_i,V_i}],\qquad
+ C_{U,V}=[s^4:s^3t:Ust^3:Vt^4],\qquad UV\ne0.
+\]
+For distinct marks put $q_i=U_i/V_i$, $M_1=\sum n_iq_i$ and $m=\sum n_i=ab/4$.
+Fix one actual mark $p$. Rescaling $y,w$ normalizes it to $(1,1)$ and rescales every $q_i$ by the same constant. Write $C=C_p$, $p^-=(1,-1)$ and $n_-=0$ if $p^-$ is absent.
+
+\sub{Blow up only the known curve}
+On $X=\operatorname{Bl}_C\PP^3$ write $L$ for the hyperplane pullback and $E$ for the exceptional divisor. The unique quadric $Q=xy-zw$ through $C$ has strict transform $2L-E$. For each other mark define
+\[
+ \epsilon_i=\mathbf1_{\{U_i=1\}}+\mathbf1_{\{V_i^2/U_i^3=1\}}.
+\]
+These are exactly the two endpoint coincidences read by the outer cubics $H=z^2y-x^3$ and $J=y^3-xw^2$. They are also the first two coordinate comparisons in the quartic nets with values $[1:U:V]$ and $[1:V^2/U^3:V^3/U^4]$.
+
+\result{For every other orbit, $\wt Q\cdot\wt C_i=2-\epsilon_i$. The only other orbit of degree zero against $\wt Q$ is $C_{1,-1}$. Thus the quadric singles out an actual candidate for cancellation of the mark $q=1$.}
+
+Indeed on $z=1$ the ideal of $C$ is $(y-x^3,w-x^4)$. Its pullback to $C_i$ has order three at zero, rising to four when $U_i=1$. At infinity use the reversed coordinates $[w:y:x:z]$, in which the first parameter becomes $V_i^2/U_i^3$. The curves are disjoint elsewhere. Consequently
+\[
+ E\cdot\wt C_i=\delta_i=6+\epsilon_i,\qquad
+ (2L-E)\cdot\wt C_i=8-\delta_i.
+\]
+Both coincidences together give $U_i=1$, $V_i=\pm1$. Only the negative sign remains. Before normalization the partner of $(U,V)$ is $(U,-V)$.
+
+\sub{Why the support hypothesis matters}
+The divisor $2L-E$ has degree $-1$ on the strict transform of a trisecant line. Arbitrary residual curves can therefore invalidate the estimate below. Here we know exactly which curves can occur outside $E$, including their two endpoint contributions.
+\newpage
+\titleline{The two intersection identities}
+Put $f=\av_C A$, $g=\av_C B$. Their strict transforms have no common divisor. In their intersection cycle on $X$, write the components contained in $E$ as horizontal curves $\Gamma$ of bidegrees $(d_\Gamma,k_\Gamma)$ with multiplicities $e_\Gamma$, and fibers of total multiplicity $\nu$. Here $k_\Gamma>0$ is the degree over $C$. The multiplicities refer to the intersection \emph{on $X$}.
+
+\sub{The normal coordinates}
+On $z=1$ take $r=x$ and use the normal parameters
+\[
+ u=w-r^4-\tfrac32 r(y-r^3),\qquad v=y-r^3.
+\]
+At infinity put $X_1=y/w$, $u'=(x/w-X_1^3)/2$ and $v'=2z/w+X_1^4-3(x/w)X_1$. Expansion modulo $\CI_C^2$ gives $(u',v')=r^{-7}(u,v)$. Thus $N_C=\OO_{\PP^1}(7)^{\oplus2}$. On $E=\PP^1\times\PP^1$ with base first, the tautological normal line gives
+\[
+ L|_E=(4,0),\quad E|_E=(7,-1),\quad \wt Q|_E=(1,1).
+\]
+The first nonzero normal forms have bidegrees $(4a-7f,f)$ and $(4b-7g,g)$. Their common horizontal factors give precisely the $\Gamma$. One must retain their coefficients as functions on $C$, including cancellations between different weights.
+
+\sub{Count the actual components}
+Write $D=(aL-fE)(bL-gE)$. Outside $E$ its components are the other orbits with their original multiplicities. Using $L^3=1$, $L^2E=0$, $LE^2=-4$, $E^3=-14$, intersect first with $L$ and then with $2L-E$. This gives
+\begin{align}
+ n_p-fg&=\sum_\Gamma e_\Gamma k_\Gamma, \tag{1}\\
+ B_Q:=2ab-4(ag+bf)+6fg
+ &=\sum_\Gamma e_\Gamma(d_\Gamma+k_\Gamma)+\nu
+       +\sum_{i\ne p}(2-\epsilon_i)n_i. \tag{2}
+\end{align}
+In (1) we used $L D=ab-4fg$. In (2) the left side also equals $(a-3f)(b-g)+(a-f)(b-3g)$, the product of the residual divisor classes on the quadric. Subtracting (1) from (2) yields the signed count
+\result{\[
+ n_- -\sum_{\substack{i\ne p\\\epsilon_i=0}} n_i
+   =m-fg-B_Q+\nu+\sum_\Gamma e_\Gamma d_\Gamma . \tag{3}
+\]
+A positive right side forces the balanced subcycle $[C_p]+[C_{p^-}]$. No generic smoothness, symmetry or assumption on the reduced union enters this proof.}
+
+The individual terms on the right can change with the chosen generators. Their combination in (3) is determined by the cycle. A zero or negative value need not exclude the partner.
+\newpage
+\titleline{How much can one mark carry?}
+If there is no horizontal factor, (1) gives $n_p=fg$. Otherwise take $\eta=\min_\Gamma d_\Gamma/k_\Gamma$. Equations (1)--(2) imply
+\[
+ n_p\le fg+\left\lfloor\frac{B_Q-\nu}{1+\eta}\right\rfloor . \tag{4}
+\]
+There is a lower bound on $\nu$ visible in the first forms alone. At each fiber take the smaller of its multiplicities in their two divisors and sum over the base. Indeed, quotienting the local intersection ring at the generic point of the fiber by the equation of $E$ gives exactly this smaller length.
+
+With only one horizontal section and no other horizontal component, its degree $d$ as a map from $C$ to the normal $\PP^1$ is exactly $\eta$. When $f=g=1$ and $n_p>1$, this section automatically exists and is unique.
+
+\result{For a singleton with $f=g=1$ and $m>1$, the vertical multiplicity must be
+\[
+ \nu=(7-d)(m-1)-4(a+b)+14\ \ge 0. \tag{5}
+\]
+In particular, a normal direction of too high a degree excludes the singleton, even if the equations have no visible factors.}
+
+If the lower-degree equation has order one, adding a general multiple of it to the other makes both orders one. The section in (5) is intrinsic to the generic double structure. A change of splitting acts by a constant projectivity on its target.
+
+\sub{Read the direction from the original pair}
+Set $Q_-=xy+zw$ and take the pair from \href{https://github.com/markluxton1/STCI/pull/223}{PR \#223},
+\[
+ F=QQ_-+zH-wJ,\qquad G=(x^2+yw)H+(y^2+zx)J .
+\]
+The pair is proper since on $z=w=0$ its restrictions $x^2y^2,y^5-x^5$ have no common zero. On the torus set $(x,y,w)=(r,r^3U,r^4V)$ in $z=1$, $h=U-1$, $j=U^3-V^2$, $\tau=r^5$. Direct substitution gives
+\begin{align*}
+ r^{-3}F&=(1-\tau U^2)h+\tau(1-\tau V)j,\\
+ r^{-5}G&=(1+\tau UV)h+\tau(1+\tau U^2)j .
+\end{align*}
+At either sign use the normal coordinates on page 2 after replacing $w$ by $\pm w$ to normalize that curve. To first order $h=v/r^3$ and $j=-2u/r^4$. Removing common scalar factors from the linear equations gives
+\[
+\begin{array}{ccl}
+ C_+&v-2r^4u=0 & d=4,\\
+ C_-&(1-r^5)v-2r^4(1+r^5)u=0 & d=9 .
+\end{array}
+\]
+In each row the homogenized coefficients have no common zero. These degrees measure the movement in the split normal bundle, which differs from the movement in $(U,V)$.
+
+For $(4,5)$, $B_Q=10$. Thus (4) permits at most $1+10/5=3$ copies at $+$ and $1+10/10=2$ at $-$. Already the calculation at $+$ alone excludes five copies there.
+\newpage
+\titleline{The same cycle, different thickenings}
+\sub{Verify the support independently}
+On an orbit $G$ vanishes identically only if the extreme coefficients give $h=j=0$. Hence any orbit in the support has one of the two signs. To check that the whole support consists of orbits here, expand
+\[
+ (y^2+zx)^2F=QH^2+\bigl(x^2y+z^3-w(y^2+zx)\bigr)G .
+\]
+At either generic point $G$ is smooth, $y^2+zx$ is a unit and $H$ is a transverse parameter on $G$ by the linear forms on page 3. The factor $Q$ vanishes at $+$ and is a unit at $-$. Thus the lengths are at least three and two. This exhausts degree $20$ by B\'ezout and proves the full-support assertion. Conversely, given full support, the extreme terms and the two bounds on page 3 recover these lengths without the identity.
+
+\sub{A family of degree eight and ten}
+Take $A_\lambda=F^2+z(Q+\lambda z^2)G$ and $B=G^2$. Their radical is unchanged. At $+$ for $\lambda\ne0$, add a general quadric times $A_\lambda$ to $B$. Both orders are then one and $d=4$. A singleton would require $3\cdot19\ge 4\cdot18-14$, i.e.\ $57\ge58$. This argument only needs the generic double structure and the degrees.
+
+For the precise counts keep the original generators. At $-$ the coefficient of $G$ is generically a unit for every $\lambda$. At $+$ this holds for $\lambda\ne0$. For $\lambda=0$ at $+$, the leading forms are $F_1^2+zQ_1G_1$ and $G_1^2$, where subscripts denote linear normal forms. The first is nonzero since $Q_1$ is independent of $G_1$ generically. The only common direction is still the one given by $G_1$.
+\begin{center}
+\begin{tabular}{lccccc}
+\toprule
+Mark and parameter & $(f,g)$ & $d$ & $B_Q$ & lower bound on $\nu$ & cap on $n_p$\\
+\midrule
+$+$, $\lambda\ne0$ & $(1,2)$ & 4 &68&18&12\\
+$+$, $\lambda=0$ & $(2,2)$ & 4 &40&0&12\\
+$-$, all $\lambda$ & $(1,2)$ & 9 &68&0&8\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the first row, let $e$ be a local equation of $E$ and write $F=eF'$, $G=eG'$. The strict equations are $e(F')^2+z(Q+\lambda z^2)G'$ and $(G')^2$. At a generic vertical fiber of $G'|_E$, additivity of intersection length gives
+\[
+ 2 I(e,G')+4 I(F',G')\ \ge\ 2 I(e,G').
+\]
+Indeed, first remove the square and then reduce the first equation modulo $G'$. The divisor $G'|_E$ has class $(13,1)$ with section $(4,1)$, leaving nine fibers counted with multiplicity. This gives $18$. The caps sum to $20$, forcing $(12,8)$ for every $\lambda$.
+
+In contrast, $F-Q^2$ keeps the first direction at $+$ and removes $-$. The modified pair is proper because $G$ is irreducible of degree five (page 5). The cap and the extreme terms of $G$ now preclude full orbit support, so a non-orbit residual curve must occur.
+\newpage
+\titleline{Can we find the mixed quintic?}
+There is a more specific question in the $\lambda\ne0$ example. Suppose that we see the degree-eight and degree-ten ideal and the mark $+$, but the generators have been changed to hide the square. Can we recover the degree-five form responsible for the cancellation?
+
+\sub{A test in the generic transverse algebra}
+Write $T_p$ for the local Artin algebra at the generic point of $C_p$, with maximal ideal $\nr_p$. For a homogeneous form $P$ of degree $c$ use a local trivialization and put
+\[
+ \rho_p(P)=\min\{i\ge0:\nr_p^iP=0\text{ in }T_p\}.
+\]
+If $P$ survives only at $p$, then $7\rho_p(P)\ge4(a+b-c)-7$ by the one-point inequality of \href{https://github.com/markluxton1/STCI/blob/b6486a8a3fa496c1ee6812c52c194d1f663a06e6/research/arguments/torus/orbit_mark_forcing.md}{PR \#223, (8)}. The proof on page 6 also gives this by using the full conormal bundle. A nonzero class modulo $(A,B)$ violating this bound at $p$ must therefore survive elsewhere, by purity.
+
+Here $T_+\simeq k(r)[t]/(t^{12})$ since $A_\lambda$ is generically smooth at $+$. The ideal $(A_\lambda,G)=(F^2,G)$ has length six there. Thus $G$ has order six in $T_+$, and $7\rho_+(G)=42<45$. In degrees $c=0,\ldots,5$, violating the bound requires respective orders at least $3,4,4,5,6,6$. These are conditions on the ideal and on the known mark.
+
+\sub{The first such space is exactly the line spanned by $G$}
+All these orders can be tested on $G=0$ since the length-six truncation is the same. First, $G$ is irreducible. On $Q$ its affine restriction is $(y-x^3)(x+y^2)^2$, whose closures exhaust bidegree $(5,5)$ with types $(3,1),(1,2),(1,2)$. No proper nonempty subcollection is diagonal. Thus no proper surface factor is possible. For $c\le4$, the required orders $l$ give $4l>5c$, contradicting B\'ezout for a nonzero form.
+
+Suppose a quintic $P$ has order at least six on $G$ along $+$. Solve the second equation on page 3 for $U$ as a formal series at $r=0$. Its coefficients are polynomials in $V$ and
+\[
+ U=1+r^5(V^2-1)+O(r^{10}),\qquad U(r,\pm1)=1 .
+\]
+Every coefficient below $r^{12}$ in $P(1,r,r^3U,r^4V)$ has $V$-degree at most two. Indeed the first correction to $r^3U$ starts at $r^8$ and the next at $r^{13}$. Each coefficient must be divisible by $(V-1)^6$, since $V-1$ is a parameter on this branch over $k((r))$. Hence they vanish. At $V=-1$ this gives order at least twelve on $C_-$ at zero.
+
+Coordinate reversal preserves each curve and negates $G$. Applying the same argument to the reversed $P$ gives another twelve at infinity. Since $24>20$, $P$ contains $C_-$. Then $4(6+1)>25$ forces $P$ proportional to $G$. This proves recoverability in this family. The argument does not guarantee such a quintic for arbitrary equations.
+\newpage
+\titleline{When a form forces the opposite mark}
+We can use both endpoints to strengthen the one-point inequality. This part needs a curvilinear generic algebra of length at least two at $p$. There is no condition on the other generic algebras. Let the first conormal quotient at $p$, extended by saturation over $C$, be $\mathcal L=\OO_{\PP^1}(-7+d)$. Indeed the two entries of its quotient map from $\OO(-7)^2$ give the degree-$d$ direction on page 3. Assume $u$ maps to a local frame at zero, and the same holds for the reversed $u$ at infinity. Both hold at $+$ in our examples.
+
+For a form $P$ of degree $c$, let $R=\rho_p(P)>0$ and $T=\sum_{i\ne p}\rho_i(P)$. If $p^-$ is absent, then
+\result{\[
+ 4(a+b-c)-14\ \le\ (7-d)(R-1)+7T-3\min(R-1,T). \tag{6}
+\]}
+
+\sub{Proof by sharing an equation at each end}
+Write $\CI_i$ for the ideal of $C_i$ and $\rho_i=\rho_i(P)$. Multiplication by $P$ maps
+\[
+ \CI_p^{R-1}\otimes\bigotimes_{i\ne p}\CI_i^{\rho_i}
+ \longrightarrow \Hom_Z(\OO_C,\OO_Z)(c)
+ =\OO_{\PP^1}\bigl(14-4(a+b-c)\bigr).
+\]
+The image kills $\CI_p$ at all generic points, hence everywhere by purity. It is nonzero at $p$ by minimality of $R$. The displayed target follows from adjunction. For a single active mark, using the full conormal power gives the bound on page 5 even without curvilinearity. Here the map factors through the line
+\[
+ \mathcal L^{R-1}\otimes\OO_C\Bigl(-\sum_{i\ne p}\rho_i(C_i\cap C)\Bigr).
+\]
+Indeed this holds generically by curvilinearity, each factor surjects onto the indicated line and the target is torsion free. The resulting line map has a nonzero section as its coefficient.
+
+At zero, for each $U_i\ne1$ the local equation
+\[
+ w-x^4-\frac{V_i-1}{U_i-1}\,x(y-x^3)
+\]
+belongs to both ideals and gives a frame of $\mathcal L$ there. Use up to $R-1$ such equations among the $p$ factors, at most $\rho_i$ for each $i$. Each can replace one of the other factors while still killing $P$ at that mark. The shortened product therefore still maps regularly to the target. Restoring each omitted factor contributes a zero of order three to the original line map, by restriction to $C$. At infinity repeat with reversed coordinates.
+
+Without $p^-$ every other mark differs at one or both ends. The two independent choices therefore force at least $3\min(R-1,T)$ zeros in total. Explicitly, if $T_0,T_\infty$ count available factors at the two ends, then $T_0+T_\infty\ge T$, so $\min(R-1,T_0)+\min(R-1,T_\infty)\ge\min(R-1,T)$. Comparing degrees gives
+\[
+ 14-4(a+b-c)+(7-d)(R-1)+\sum_{i\ne p}\delta_i\rho_i\ge3\min(R-1,T).
+\]
+Now $\delta_i\le7$ for all other marks, proving (6).
+\newpage
+\titleline{From detection to forcing}
+\sub{Two applications of the endpoint inequality}
+For $(4,5)$ at $+$, assume full orbit support and the displayed degree-four direction on a generic double. It has $u$ as a frame at zero and $v'/2$ as the reversed frame at infinity. Take $P=1$. Then $R\ge2$, $T\le5-R$ because each index is at most the corresponding length. The right side of (6) is at most $21$, whereas the left is $22$. Thus \emph{the opposite mark is forced} without classifying the other candidate marks or knowing the length at $+$.
+
+For $(8,10)$ with $\lambda\ne0$, take $P=G$. Now $R=6$. The ideal quotient $(A_\lambda,G^2):G=(A_\lambda,G)$ cuts out degree $40$, so the sum of the lengths of the local images of $G$ is ten. The image at $+$ has length six. Hence $T\le4$, and (6) would give $38\le15+28-12=31$. This use of (6) relies on the recovered quintic and its particular ideal quotient.
+
+\sub{A generator-independent test using the cubic pencil}
+Let $S=k[z,x,y,w]$, $R_Z=S/(A,B)$ and put $K_c=\{P\in(R_Z)_c:HP=JP=0\}$. For arbitrary orders and $s_0=a+b-5$ one has
+\[
+ K_c=0\quad(c<s_0),\qquad
+ \dim K_{s_0}=\begin{cases}2&\text{if }p^-\text{ occurs},\\0&\text{otherwise}.\end{cases} \tag{7}
+\]
+In fact let $Y$ be the reduced union of the actual sign curves. At their generic points $H,J$ generate the reduced ideal, and at each other mark one is a unit. Purity identifies the joint annihilator sheaf with $\Hom_Z(\OO_Y,\OO_Z)$. The Koszul resolution gives $H^1(\CI_Z(c))=0$, so adjunction and duality identify $K_c$ with $H^1(\OO_Y(a+b-4-c))^*$.
+
+For a single sign this group vanishes at twists $t\ge1$. For two signs the gluing scheme consists of two length-four jets. For $t\ge2$, one branch of degree $4t$ interpolates all eight conditions. At $t=1$ write the two sections as quartics with coefficients $a_i,b_i$ in increasing order of $r$. Matching at zero says $a_i=b_i$ for $0\le i\le3$. Matching in $y/w$ at infinity says $a_i=(-1)^{i+1}b_i$ for $1\le i\le4$. This leaves four sections. Since $\chi=10-8=2$, one gets $h^1=2$.
+
+For $(F,G)$ the two classes are $P_4=xH+zJ$ and $R_4=wH+yJ$, with $G=xP_4+yR_4$. To see the annihilation, use
+\[
+ yF=(yz-w^2)H+(x^2-yw)J,\qquad
+ xF=(xz-y^2)H+(z^2-xw)J .
+\]
+The determinants of these rows against the row of $G$ are $P_4,-R_4$. The terms $x^4,y^4$ show independence modulo $F$. Thus the mixed quartics recover the quintic by a linear combination. Equation (7) detects the pair but does not force the kernel to be nonzero.
+\newpage
+\titleline{What remains for the singleton}
+\sub{The exact target without assuming a partner}
+There is a version of the mixed-form test that allows \emph{any} other mark. In degree $a+b-4$, look for a global form whose image at the known mark is nonzero and killed by its maximal ideal, i.e.\ a nonzero element of the local socle. Under the full-support hypothesis this exists if and only if there is another mark.
+
+In one direction the single-mark bound would require $7\ge9$. Conversely, if $C_i$ is any other component, put $Y'=C\cup C_i$. The matching sequence at the two endpoints gives $h^1(\OO_{Y'})=\delta_i-1>0$. Adjunction embeds $\omega_{Y'}$ in $\omega_Z=\OO_Z(a+b-4)$. Any nonzero global section is active at $p$. Otherwise purity makes it a section of $\Hom_Z(\OO_{C_i},\omega_Z)=\omega_{C_i}$, which has no sections. It is killed generically at $p$ by $\nr_p$ and lifts to a form by the Koszul resolution. This equivalence is useful for locating the obstruction. Its converse uses the second mark.
+
+\sub{Why a low-degree form need not be the right target}
+Suppose a proposed singleton has $a\ge4$ and $A$ generically smooth along $C$. If $P$ of degree $c<b$ is coprime to $A$, then B\'ezout and curvilinearity imply
+\[
+ m-\rho_p(P)=\length(T_p/PT_p)\le ac/4 .
+\]
+Violating the one-point bound thus requires $(7a-16)(b-c)<16a-28$, hence $c\ge b-2$. The quintic in the $(8,10)$ example works because only twelve of the twenty copies occur at the known mark. Expecting a comparable low-degree form on a hypothetical singleton would require an additional argument.
+
+\result{The numerical obstruction still permits, for example, $a=b=6$, $f=g=1$, $d=2$, $\nu=6$. This is a consistency check, with no claim of existence. Here (1) requires multiplicity eight along the section, and the common vertical divisor of the first forms has degree at most six. Can the two strict transforms realize both requirements with no residual curve? For higher orders one must retain all horizontal factors in (1)--(2).}
+
+The implication from $M_1\ne0$ to a second mark remains open in general. Realizing a balanced subcycle by a smaller complete intersection is a separate problem. The examples have $M_1=1,4$ respectively. Both contain the balanced pair, although their full cycles remain unbalanced.
+
+\sub{References and scope}
+{\small
+\href{https://arxiv.org/pdf/2612.26121}{Djaljapayan, Theorem 1.1} already rules out a singleton smooth rational quartic when either degree is at most four over the field used here. The identities above do not use that exclusion. For the blowup see \href{https://stacks.math.columbia.edu/tag/0FUT}{Stacks, Lemma 37.17.3}. For adjunction and duality see \href{https://arxiv.org/pdf/math/0003075}{Franco--Kleiman--Lascu, Proposition 2.3} and \href{https://stacks.math.columbia.edu/tag/0E31}{Stacks, Section 53.4}. Examples and comparison inequality follow \href{https://github.com/markluxton1/STCI/commit/b6486a8a3fa496c1ee6812c52c194d1f663a06e6}{STCI, b6486a8}.}
+\end{document}

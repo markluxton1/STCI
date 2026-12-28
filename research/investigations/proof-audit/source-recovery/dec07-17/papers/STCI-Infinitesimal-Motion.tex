@@ -1,0 +1,313 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.92]{helvet}
+\usepackage[letterpaper,top=.89in,bottom=.86in,left=.92in,right=.92in,headheight=21pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{xcolor,graphicx,tikz,microtype,fancyhdr}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{1B2C37}
+\definecolor{sea}{HTML}{006963}
+\definecolor{clay}{HTML}{A64629}
+\definecolor{muted}{HTML}{455F70}
+\definecolor{tint}{HTML}{EDF6F3}
+\definecolor{rulec}{HTML}{B4D0CC}
+\usepackage[pdfencoding=auto,colorlinks=true,urlcolor=sea,linkcolor=sea,
+pdftitle={Which plane motions preserve contact?},pdfauthor={STCI research note}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\fontsize{8.6}{10}\selectfont\color{sea}STCI\quad\textcolor{rulec}{/}\quad THE RATIONAL QUARTIC}
+\fancyhead[R]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}CHARACTERISTIC ZERO\qquad 12 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}Which plane motions preserve contact?}
+\fancyfoot[R]{\sffamily\bfseries\small\color{sea}\thepage\quad\textcolor{rulec}{/}\quad 9}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulec}\leaders\hrule height .55pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt plus .4pt minus .5pt}
+\linespread{1.041}\raggedbottom\setlength{\emergencystretch}{2em}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\II}{\mathcal I}
+\newcommand{\kk}{\Bbbk}
+\newcommand{\soc}{\operatorname{Soc}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\red}{\mathrm{red}}
+\newcommand{\CI}{\mathrm{CI}}
+\newcommand{\res}[2]{\href{https://github.com/markluxton1/STCI/blob/0026455b175a388342b817b5544e461bc6291e79/research/#1.md}{#2}}
+\newcommand{\labelhead}[2]{\pdfbookmark[1]{#2}{pg\thepage}\par{\sffamily\bfseries\fontsize{9.5}{12}\selectfont\color{clay}#1\par}\vspace{1pt}{\bfseries\fontsize{22.8}{25.5}\selectfont #2\par}\vspace{1.5pt}}
+\newcommand{\minor}[1]{\par\vspace{3pt}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{sea}#1\par}\nopagebreak}
+\newcommand{\key}[1]{\textcolor{sea}{\textbf{#1}}}
+\newcommand{\callout}[1]{\par\vspace{2pt}\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{tint}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\setlength{\parskip}{4.5pt}#1\end{minipage}}\endgroup\par\vspace{1pt}}
+\newcommand{\sources}[1]{\par\vfill{\color{rulec}\hrule height .55pt}\vspace{6pt}{\color{muted}\raggedright\sffamily\fontsize{8.9}{11.4}\selectfont #1\par}}
+\newcommand{\proofdone}{\hfill\textcolor{sea}{$\square$}}
+\newcommand{\cJ}{\mathcal J}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cT}{\mathbb G_m}
+\newcommand{\ph}{\Phi}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+
+\labelhead{01\quad / \quad THE ANSWER}{Which plane motions preserve contact?}
+
+Let $C=[s^4:s^3t:st^3:t^4]\subset\PP^3_{[z:x:y:w]}$ over an algebraically closed field $k$ of characteristic zero. A general plane cuts $C$ in four points, no three collinear. Use those points as a projective frame to identify nearby planes. This removes all apparent motion of the four points themselves.
+
+Now thicken $C$ in any way. At each of the four points retain the orders of vanishing along all arcs in the plane through that point, encoded by the integral closure of the plane ideal. We ask whether one can move the plane infinitesimally while keeping this contact fixed.
+
+\callout{\key{The criterion.} A nonzero such motion exists at a general plane if and only if the integral closure of the ideal at the generic point of $C$ is invariant under the full scaling action
+\[
+                 T_t[z:x:y:w]=[z:tx:t^3y:t^4w].
+\]
+No complete intersection assumption is needed. Isolated changes along $C$ are invisible to a general plane.}
+
+\minor{The implication for the STCI problem}
+For a proper intersection of two surfaces supported on $C$, the reflection $T_{-1}$ already fails to preserve generic contact. Consequently \emph{every} nonzero first-order motion changes the contact scheme up to projectivity. This holds for the original pair in all degrees, with no choice of equalizing powers or primitive pencil.
+
+This strengthens the maximal variation result in \emph{STCI-Pencil-Lifting}. It also changes its interpretation. A fixed global thickening can carry all three parameters of plane motion. To force a kernel one would have to force a symmetry that the repository's sign argument already excludes for a complete intersection.
+
+\minor{Where the information lives}
+Often the first blowup suffices to see the motion. A point above $C$ specifies a plane through its tangent line. A moving plane sees that choice as a line through one of the four points. When all four lines are tangent to the conic cut by the quadric, they remember only one parameter. The proof then locates the next information in the order at which contact separates from the conic.
+
+The common geometric test is to split that conic into its two rulings. Three of the points land on one line and the fourth moves independently on the other. This separates a change of scale along $C$ from a change of the arrangement.
+
+\sources{Research deductions for review, 12 December 2026. The characteristic-zero existence question remains open. See \href{https://arxiv.org/pdf/1907.05472\#page=16}{Hartshorne--Polini, Example 7.10(1)} and the \res{arguments/torus/sign_symmetry_and_actual_sources}{repository sign theorem}. Pages 2--3 give the application and precise formulation. Pages 4--9 prove the criterion.}
+
+
+\newpage
+\labelhead{02\quad / \quad WHAT THIS RULES OUT}{Why the proposed contradiction stops}
+
+Suppose $F,G$ of degrees $a,b$ cut out $C$ set-theoretically. Write $\tau=T_{-1}$ and let $L=V(z,w)$, a disjoint line fixed pointwise by $\tau$. We use one previously established input. A proper pair supported on $C$ cannot have even one equation that is an eigenvector for $\tau$.
+
+\minor{The reflection already moves the integral closure}
+If the generic closure were invariant, $\tau F$ would be integral over $(F,G)$ there. Choose any irreducible component $S$ of $V(G)$ with reduced structure. The zero set of $F$ on $S$ is $C$, since a projective surface meets $V(F)$ in a curve and all of it must lie on $C$.
+
+On the normalization of $S$, the quotient $\tau F/F$ has no pole along any branch over $C$. Indeed integral dependence restricts to each divisorial valuation ring there, where the image ideal is principal. There can be no other polar divisor. The quotient is therefore constant by normality and projectivity. Evaluating over $S\cap L$ gives $(-1)^a$.
+
+Thus the eigenform $\big(F+(-1)^a\tau F\big)/2$ agrees with $F$ on $S$. Pairing it with the equation of $S$ contradicts the sign theorem. This argument uses neither normality of the carrier nor reducedness of the intersection.\proofdone
+
+\callout{\key{Conclusion for every bidegree.} By page 1, the original plane contact schemes have differential of rank three after identification by the four points. The previous lower bound of two in unequal degrees can be replaced by three.}
+
+\minor{A global thickening really can move this much}
+Take a general smooth surface $S$ of sufficiently high degree containing $C$. Its tangent planes along $C$ need not respect the scaling action. Indeed for high degree the first normal derivatives can be prescribed independently at two distinct points of $C$. This follows by Serre vanishing applied to evaluation in the conormal fibers. General smoothness along $C$ follows since vanishing in a rank-two fiber imposes two conditions on a curve, and away from $C$ by Bertini.
+
+For any $m\ge2$, take the Cartier divisor $mC$ on $S$ as an embedded thickening. Its transverse ideal is locally $(u,v^m)$ in suitable parameters, already integrally closed by reduction modulo $u$. Its first direction remembers $T_pS$, so it has full variation even though all cuts come from this one global object.
+
+Here the failure of global complete intersection is visible independently. Adjunction gives $C_S^2=14-4\deg S<0$. The last nilpotent layer $\OO_C(-(m-1)C)$ has positive degree and gives nonzero global nilpotents. A projective complete intersection curve has only constant global functions by the Koszul resolution.
+
+\sources{\res{arguments/torus/sign_symmetry_and_actual_sources}{Sign symmetry, \S1} and \res{arguments/torus/spectral_jacobian_first_jet_bridge}{first-jet residue, \S4}. For multiple divisors on smooth surfaces see \href{https://webusers.imj-prg.fr/~jean-marc.drezet/papers/conf.pdf}{Dr\'ezet, \emph{Primitive multiple curves}}. For Bertini with prescribed base locus see \href{https://stacks.math.columbia.edu/tag/0FD4}{Stacks Project, 0FD4}.}
+
+
+\newpage
+\labelhead{03\quad / \quad THE DIFFERENTIAL}{Fixing a frame and moving the plane}
+
+Let $\II$ be any coherent ideal with reduced zero set $C$. Let $J=\overline{\II_{\eta_C}}$ in the two-dimensional regular local ring at the generic point of $C$, and let $\cJ$ be its contraction to space. It is the unique pure extension of $J$. For a general plane $H$ put
+\[
+                  Z_H=V\big(\overline{\II\OO_H}\big)\subset H .
+\]
+Ordering the four support points gives a finite \'etale cover of an open subset of the dual space. The unique projectivity sending the ordered points to a fixed frame gives a map $\Phi$ into the Hilbert scheme of a fixed plane. Shrink the open set to keep lengths constant. An invisible motion means an element of $\ker d\Phi$ at a general point. Permuting the labels changes this map by a fixed projectivity and preserves its rank. All ranks below are generic and equal the dimension of the image in characteristic zero.
+
+\minor{Why this measures generic contact}
+On a dense open of planes, $\overline{\II\OO_H}=\cJ\OO_H$. To see this, principalize $\II$ on a smooth variety with ideal divisor $E$. Its scheme-theoretic image is $V(\overline\II)$ by the valuative criterion. Pull the construction to the universal plane incidence, flat over space. Formation of this image commutes with restriction over a dense open of the dual by generic base change for scheme-theoretic images. There the resolved plane is smooth by Bertini, is birational to $H$, and principalizes the restricted ideal. Finally a general plane misses the finite difference between $\overline\II$ and $\cJ$.
+
+Conversely equality of two such systems on the geometric generic plane, in their actual positions, detects equality of $J$. The incidence over space is a projective plane bundle. At the generic point over $C$ the local extension is faithfully flat and is also the local ring on the generic plane at its cut of $C$. One may contract after splitting the four points over a separable extension. No assertion about closure in an arbitrary special plane or over dual numbers is required.
+
+\minor{The one motion to test}
+Write $r_i$ for the four parameters $t/s$ on $C$. Simultaneously scaling all four is a nonzero vector field on the ordered cover. If $J$ is invariant, $T_t$ identifies the cuts in their frames, so this field lies in the kernel.
+
+Conversely, if this field lies in the kernel generically, then $\Phi$ is constant along generic scaling orbits. In ratio coordinates $r_i/r_1$ the remaining variable is $r_1$, and characteristic zero makes zero derivative in this variable equivalent to independence of it. Uniqueness of the frame identifies the transport with $T_t$. By the preceding contraction this preserves $J$.
+
+\callout{\key{What is left to prove.} When $J$ is not already invariant, recover enough from the contact scheme to show that any possible kernel is contained in the scaling direction. Finite choices of directions or roots do not change differential ranks in characteristic zero.}
+
+\sources{\href{https://stacks.math.columbia.edu/tag/0H41}{Stacks Project, Lemma 37.54.5} and \href{https://www.math.purdue.edu/~iswanso/book/SwansonHuneke.pdf\#page=419}{Huneke--Swanson, Cor.\ 19.5.2}, on integral closure under normal base change.}
+
+
+\newpage
+\labelhead{04\quad / \quad THE FIRST BLOWUP}{Three points on one ruling}
+
+On $z=1$ put $Q=\{w=xy\}$, so $C$ is the graph $y=x^3$ on $Q$. A base point on the first exceptional line of a transverse plane gives a direction. In space this is a plane $B_p$ through the tangent line of $C$ at parameter $p$. Its trace in $H$ is a marked line at $p$. We first treat a direction different from $T_pQ$. Its restriction to the quadric has the unique normalization
+\[
+ B_p(x,y)=(x-p)-\frac{y-p^3}{3p^2}+b(p)(x-p)(y-p^3).
+\]
+Here $b$ can be algebraic over $k(p)$. Choose one irreducible correspondence and allow all choices of its branches at the four points. Scaling carries this direction with it exactly when $p^3b(p)$ is constant on that correspondence.
+
+\minor{A boundary that separates the choices}
+Specialize $H$ so that $H\cap Q$ splits into $y=r^3$ and $x=s$. Its four points have parameters $\alpha r$ for $\alpha^3=1$, and $s$. The variables $r,s$ are independent. Write $\xi=s/r$.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm, font=\sffamily\small]
+\draw[sea, line width=1.2pt] (0,0)--(10.7,0);
+\draw[clay,line width=1.2pt] (7.2,-.45)--(7.2,1.41);
+\foreach \x/\lbl in {1.05/r,3.0/\omega r,5.0/\omega^2 r}{
+\fill[ink] (\x,0) circle (2.5pt);
+\node[below=3pt] at (\x,0) {$\lbl$};}
+\fill[ink] (7.2,.8) circle(2.5pt);
+\node[right=3pt] at (7.2,.8) {$s$};
+\node[sea,above] at (9.65,0) {$y=r^3$};
+\node[clay,left] at (7.1,1.16) {$x=s$};
+\node[muted,anchor=west] at (.22,1.05) {Split plane conic};
+\end{tikzpicture}
+\end{center}
+Take homogeneous columns $P_i$ for the four points, with unique relation $\sum\lambda_i P_i=0$. In the fixed frame, the line at point $i$ has entries $\lambda_j B_i(P_j)$ up to a common scalar. The entry at $i$ is zero and the other three sum to zero. Thus a ratio of two entries gives a coordinate on its pencil of lines.
+
+The weight $\lambda_4$ vanishes simply when the first three points become collinear. In coordinates $(1,p,p^3)$ its minor is the Vandermonde times the sum of the first three parameters. That sum cuts the boundary transversely on $\sum_{i<j}r_i r_j=0$ at a general split conic. The other weights limit in the ratios $\alpha$.
+
+\minor{Retain the first relative rates}
+For each of the first three lines compare the fourth entry with a cyclically chosen other entry. These three ratios vanish together. Projectivize them before taking the limit. Up to fixed rescaling of the coordinates the resulting point is
+\[
+          [R_\alpha]_{\alpha^3=1},\qquad
+          R_\alpha=B_{\alpha r}(s,s^3)/r .
+\]
+Indeed the comparison denominator contains $B_{\alpha r}(\alpha' r,r^3)=r(\alpha'-\alpha)$. The fourth line itself records the intersection of $B_s$ with $y=r^3$, measured in the coordinate $x/r$.
+
+\sources{The drawing records incidence. Here $\omega$ is a primitive cube root of unity. Compare \href{https://webusers.imj-prg.fr/~elisha.falbel/VolTetra_septembre2012.pdf\#page=9}{Bergeron--Falbel--Guilloux, Prop.\ 2.10 and (2.11.1)} for projective coordinates of four flags.}
+
+
+\newpage
+\labelhead{05\quad / \quad THE FIRST BLOWUP}{When can scale be forgotten?}
+
+The three relative rates from page 4 are
+\[
+ R_\alpha=(\xi-\alpha)-\alpha(\xi^3-1)/3
+                 +r^3b(\alpha r)(\xi-\alpha)(\xi^3-1).
+\]
+As $\xi$ varies they pass through three fixed, distinct, collinear points at the cube roots of unity. Thus the flag image has dimension at least two. Indeed adjoining the projectivized ratios to the graph of the flag image preserves dimension, and their boundary lies in the proper closed set where the three original ratios vanish. If the flag image has dimension at most two, all the boundary information together has dimension at most one.
+
+\minor{When the three rates trace a nonlinear curve}
+The image for varying $\xi$ must then be a fixed curve as $r$ varies on an irreducible branch cover. It has degree at least three by its three collinear marks. Since the parametrization has degree at most four, it must be birational. There are only finitely many such parametrizations respecting the three marks. On the normalization each mark has finitely many lifts, and three images determine a projectivity of the parameter line.
+
+The projective map is therefore independent of $r$. Subtract the vector polynomials for two choices of $r$. A nonzero difference would parametrize the same nonlinear curve, yet dividing by $\xi^3-1$ leaves just three linear forms. Thus every $r^3b(\alpha r)$ is constant, exactly equivariance.
+
+\minor{When the three rates always trace a line}
+The line through the marks is $\sum_\alpha\alpha R_\alpha=0$. Its two coefficient conditions say that all $b(\alpha r)$ are equal. If every triple of branch choices gives a line, independence of the three choices makes $b$ single-valued and $b(r)=B(r^3)$. Set $A(y)=yB(y)$.
+
+The position on this line and the fourth line's position from page 4 are respectively
+\[
+     u(r,s)=\xi\,\frac{1+(\xi^3-1)A(r^3)}
+                      {1+(\xi^3-1)(A(r^3)+1/3)},\qquad
+     v(r,s)=1/u(s,r).
+\]
+Suppose $A$ varies. For fixed general $r$, the map $\xi\mapsto u$ has degree four. It fixes the three cube roots and is simply ramified there. Its other three ramification points form a single orbit under cube roots of unity. This follows from Riemann--Hurwitz, simplicity of the zeros and poles, and rotation symmetry. The three other branch values vary since the derivative with respect to $A$ is nonzero at these critical points. Hence there are six distinct branch values generically.
+
+If $(u,v)$ traced a fixed curve, the projection of its normalization to $u$ could not have degree four, because its branch values would be fixed. Degree two is impossible since a composition of two double covers of lines has at most four branch values. Thus both projections have degree one by the swap symmetry. The three fixed pairs force $u=v$. This would give $A(r^3)+A(s^3)=2/3$, impossible for nonconstant $A$.
+
+Consequently rank below three forces equivariance, and the flags then have rank two with exactly the scaling kernel.\proofdone
+
+
+\newpage
+\labelhead{06\quad / \quad THE QUADRIC DIRECTION}{When all four lines touch the conic}
+
+We now consider the possibility that every first direction is the one given by $Q$. The four points together with just one tangent already determine the plane conic $H\cap Q$. Two distinct conics in the pencil through the four points cannot share a tangent there, by B\'ezout with the smooth conic. Its ordered cross ratio is intrinsic. It varies, since at the split conic the four $x$-coordinates up to scale approach $1,\omega,\omega^2,\xi$.
+
+\minor{Where the next information can occur}
+Use the two transverse parameters
+\[
+                    u=y-x^3,\qquad v=w-xy .
+\]
+Their scaling weights are $3,4$. The generic local ring is $k(x)[u,v]_{(u,v)}$. In a transverse plane at parameter $r$, the same $u,v$ are parameters and $x=r+$ higher terms. For any positive weights on $u,v$ this substitution evaluates the lowest-weight parts of polynomial generators at $r$. The coefficients there are understood at the geometric generic plane.
+
+If the generic complete ideal $J$ is monomial in these parameters, it is already invariant. Otherwise there are relatively prime positive integers $p,q$ and a nonzero algebraic choice $c(x)$ for which the forms of minimum weight in the initial ideal for weights $p,q$ on $u,v$ vanish together at
+\[
+                              v^p/u^q=c(x).
+\]
+Geometrically this marks a point away from the coordinate directions on the corresponding exceptional divisor. It is the first departure from contact specified solely by the two coordinates and their orders.
+
+\minor{Why this list is exhaustive}
+Take polynomial generators including a high power of the maximal ideal. For a valuation centered at the point, cancellation of the minimum weight in every generator attaining it would give a common zero at the nonzero leading residues of $u,v$. Here a divisorial valuation suffices. Its two positive integer weights may be divided by their gcd. Without any such common zero the ideal and the monomial ideal of all terms of its generators have the same value on every divisorial valuation. The integral closure is then monomial by the valuative criterion.
+
+At ordinary weight, common zeros on the exceptional line are precisely the first directions. If there are none, the same argument gives a power of the maximal ideal, since the ordinary leading forms include terms pure in each variable. If the sole direction is $v=0$, a pure $v^m$ term occurs in the lowest total degree $m$ since $u=0$ is not a direction. This rules out any common torus zero with $q<p$. Equality of weights is ruled out by the sole direction. Hence $q>p$.
+
+\callout{For $q>p$ the marked coefficient survives any change $u'=a u+\beta v+\text{higher terms}$, $v'=b v$ times a unit with constant term one. Its new value is $b^p c/a^q$. This makes it visible from the conic and the plane contact scheme itself.}
+
+\sources{\href{https://arxiv.org/pdf/1201.0467\#page=30}{Cassou-Nogu\`es--Veys, Thm.\ 5.13} treats the Newton process over $\mathbb C$. The argument above uses \href{https://www.math.purdue.edu/~iswanso/book/SwansonHuneke.pdf}{Huneke--Swanson, Thm.\ 6.8.3} to work directly over the function field.}
+
+
+\newpage
+\labelhead{07\quad / \quad THE QUADRIC DIRECTION}{How the conic measures contact}
+
+Write the moving plane as $w-Sy-Tx+U=0$. Its four parameters are the roots $r_i$ of the quartic $P(x)=x^4-Sx^3-Tx+U$. The conic is a graph on the quadric,
+\[
+             y=M(x)=\frac{Tx-U}{x-S},\qquad
+             M'(x)=\frac{D}{(x-S)^2},\qquad D=U-ST .
+\]
+It splits into two ruling lines when $D=0$. On a smooth conic, displacement normal to the conic transforms as the square of displacement along it. This is the second fundamental form of the conic.
+
+\minor{Reading the coefficient in conic coordinates}
+At a point of parameter $r_i$ use $x-r_i$ along the conic and $v/M'(r_i)$ in its normal direction. To check the normalization explicitly, homogeneous plane coordinates with affine representatives
+\[
+          A=T-y,\quad B=D+SA,\quad E=D(x+S)+S^2 A
+\]
+put the conic in the form $[1:x:x^2]$. Then $(AE-B^2)/A^2=Dv/A^2$ has first normal term $v/M'(x)$ along it. A projectivity acting on the conic by the fractional linear map $m$ acts on this normal parameter by $m'(x)^2$ to first order, by the symmetric square action.
+
+Along the conic $u=-P(x)/(x-S)$. Consequently at the four marks the coefficient of page 6, in these coordinates, is
+\[
+            C_i=c(r_i)\frac{\big(-P'(r_i)/(r_i-S)\big)^q}{M'(r_i)^p}.
+\]
+Changing $x$ on the conic by $m$ multiplies the coefficient by $m'(r_i)^{2p-q}$. Normalize the first three marks to three fixed finite values and call the resulting coefficients $\widehat C_i$. We can now compare different planes. Choose one irreducible cover carrying $c$ in all four slots, working on a finite cover of the ordered planes.
+
+\minor{What happens when the conic splits}
+At the boundary of page 4 put $r_1=r$, $r_2=\omega r$, $r_3=\omega^2r$, $r_4=s$ and $\xi=s/r$. Use $\delta=D/r_1^4$ as transverse parameter before passage to a finite cover. The identity $D=P(S)=\prod_i(S-r_i)$ shows that $r_4-S$ alone vanishes simply there.
+
+After scaling $r_1$ to one the remaining frame change is regular at these four distinct parameters. Put $f(x)=c(x)/x^{4p-3q}$. Up to nonzero factors depending only on $\xi$, the leading terms are
+\[
+             \widehat C_1\ \sim\ f(r)\,\delta^{-p},
+             \qquad
+             \widehat C_4\ \sim\ f(s)\,\delta^{p-q}.
+\]
+The first coefficient has a pole while the ordered cross ratio varies along the boundary. These already give two independent parameters.
+
+\sources{The exponent $4p-3q$ is the scaling weight of $v^p/u^q$. Here $\sim$ records the first nonzero term modulo multiplication by a unit whose residue depends only on $\xi$. Ramification multiplies all displayed boundary orders by the same index.}
+
+
+\newpage
+\labelhead{08\quad / \quad THE QUADRIC DIRECTION}{The two ends detect the missing motion}
+
+Suppose the normalized coefficients together with the conic cross ratio $\lambda$ have rank at most two. At the split conic, the ratio
+\[
+                        \widehat C_4^{\,p}/\widehat C_1^{\,q-p}
+\]
+is a unit. Its residue must be algebraic over the residue of the cross ratio. Otherwise these two residues would be algebraically independent. A valuation is trivial on a field generated by units with algebraically independent residues and remains trivial on its algebraic extensions. The pole of $\widehat C_1$ would then give a third parameter.
+
+\minor{What this says about scaling}
+The cross ratio at the boundary recovers $\xi=s/r$, since the other three positions are fixed. Page 7 therefore implies that $f(s)^p/f(r)^{q-p}$ is algebraic over $k(s/r)$. Simultaneously scaling $r,s$ fixes their ratio. Differentiating in that direction yields
+\[
+             p\,g(s)=(q-p)\,g(r),\qquad g(x)=x f'(x)/f(x).
+\]
+The two parameters are independent, so $g$ is constant on the chosen irreducible cover. The same constant $n$ occurs in both places. This reasoning allows algebraic choices of $c$. The residue fields contain copies of the one-variable function field of the cover, and each derivation extends uniquely in characteristic zero.
+
+If $n=0$, then $f$ is constant. The chosen coefficient scales exactly as the ambient coordinates require. Its rank together with the cross ratio is two and its kernel is precisely scaling. A nonzero $n$ requires $q=2p$, hence $(p,q)=(1,2)$.
+
+\minor{Why the quadratic coefficient cannot be exceptional}
+For this weight the normal and tangential coordinate factors cancel. The coefficient becomes an intrinsic scalar $C_i=c(r_i)P'(r_i)^2/D$. Simultaneous scaling changes every $C_i$ with the same nonzero logarithmic derivative $n$, fixing $\lambda$ and $C_1/C_2$. Hence $C_1/C_2$ must be algebraic over $k(\lambda)$, or these invariants and scaling give three parameters.
+
+Let $r_1$ approach zero, keeping the other three roots distinct and general subject to the missing middle coefficient. The cross ratio still varies, so the ratio of coefficients can have neither zero nor pole. The derivative factors have nonzero finite ratio. Thus $c$ has order zero there. Since $x c'/c=n-2$, taking logarithmic residues on the cover gives $n=2$, so $c$ is constant.
+
+Now let $r_1$ approach infinity. The other three roots have limiting sum zero and their cross ratio with infinity still varies. But $P'(r_1)/P'(r_2)$ has a pole, since cancelling their common difference leaves two growing factors over two finite ones. This contradicts algebraicity of $C_1/C_2$ over the cross ratio.\proofdone
+
+\sources{At infinity three finite parameters can be $b,c,-b-c$, with freely varying $b/c$. Inverting all four parameters gives the assertion at zero. These are limits on the ordered parameter space, with no assumption on special plane schemes.}
+
+
+\newpage
+\labelhead{09\quad / \quad PUTTING THE MOTIONS TOGETHER}{The complete rank classification}
+
+Return to the ideal $J$ at the generic point of the quartic. Its first directions are the common zeros of the leading forms of minimum total degree on the exceptional line. For a general transverse plane they are the same directions under the normal-space identification. Weighted coefficients on page 6 are read in the same way.
+
+\minor{Why finite choices suffice}
+After fixing the frame, directions and the weighted coefficients relative to the recovered conic are algebraic over the field of definition of the plane ideal. We are free to pass to a finite cover and choose a root at each point. Even a multiple root gives a separable extension of fields in characteristic zero. An infinitesimal motion killing the full map kills each such choice. This uses the differential of the actual family on its general open set.
+
+If any first direction differs from the quadric direction, pages 4--5 recover at least two parameters, and the kernel of those observations is contained in scaling. If every first direction is the quadric direction and $J$ is nonmonomial, pages 6--8 give exactly the same bound using the conic and a weighted coefficient. Thus a nonzero kernel in either situation must equal the scaling direction. By page 3 this happens precisely when $J$ is invariant.
+
+\minor{When fewer than two parameters suffice}
+Without first directions the complete ideal is a power of the maximal ideal, so there is nothing to remember after fixing the four points. If the only first direction is that of the quadric and $J$ is monomial, the plane scheme is determined by its four points on the conic and the fixed monomial exponents.
+
+Indeed every compact supporting inequality of the Newton polygon has weights $q\ge p$ on $v,u$ respectively, by the pure $v^m$ term on page 6. For an allowed monomial $u^i v^j$, replacing any number of $u$ factors by $v$ preserves the inequalities. Integral closedness therefore gives the full ideal $\mathfrak m^i(v)^j$ for that term. The sum of these ideals depends only on the point and the conic. The cross ratio gives exactly one parameter.\proofdone
+
+\callout{\key{Rank zero}\quad Ordinary equal fat points.
+
+\key{Rank one}\quad The conic with the monomial contact just described.
+
+\key{Rank two}\quad All other scaling-invariant generic closures.
+
+\key{Rank three}\quad Every generic closure that breaks scaling symmetry.}
+
+\minor{What is still missing}
+The first three possibilities are excluded for a hypothetical complete intersection by the same reflection obstruction. Maximal variation therefore holds throughout a much larger class of thickenings than the ones we seek. The remaining issue is which of those thickenings can be the sole intersection of two global surfaces. The argument provides no existence or nonexistence assertion.
+
+\sources{This note concerns integral closures on general planes. It does not identify all plane ideals with their closures or distinguish different two-generator reductions of the same complete ideal.}
+
+\end{document}

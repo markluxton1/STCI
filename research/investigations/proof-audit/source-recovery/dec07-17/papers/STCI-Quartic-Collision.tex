@@ -1,0 +1,245 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,margin=.96in,top=.89in,bottom=.93in,headheight=23pt,headsep=15pt,footskip=32pt]{geometry}
+\usepackage{xcolor,microtype,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{teal}{HTML}{006D6B}
+\definecolor{slate}{HTML}{465B68}
+\definecolor{rust}{HTML}{A84729}
+\definecolor{pale}{HTML}{EAF5F3}
+\definecolor{rulecol}{HTML}{AEC7CA}
+\hypersetup{pdftitle={Quartic surfaces and the full spectral collision},pdfauthor={STCI research notes},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\textcolor{teal}{\textbf{STCI}}\quad\textcolor{slate}{Quartic surfaces and spectral polynomials}}
+\fancyhead[R]{\sffamily\small\textcolor{slate}{14 December 2026}}
+\fancyfoot[L]{\sffamily\small\textcolor{slate}{Research note \quad / \quad The full spectral collision}}
+\fancyfoot[R]{\sffamily\small\bfseries\textcolor{teal}{\thepage}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}\linespread{1.04}
+\setlength{\emergencystretch}{1.8em}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{page#1}{\sffamily\bfseries\small\color{teal}#1\enspace / \enspace #2\par}\vspace{2pt}{\sffamily\fontsize{21}{24}\selectfont\bfseries\color{ink}#3\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\sffamily\bfseries\large\color{teal}#1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\foot}[1]{\vfill{\color{rulecol}\hrule height .5pt}\vspace{3pt}{\small\color{slate}#1\par}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/0026455b175a388342b817b5544e461bc6291e79/research/#1}{#2}}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\A}{\mathbf A}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\diag}{\mathrm{diag}}
+\newcommand{\crat}{\operatorname{cr}}
+\begin{document}
+\color{ink}\raggedbottom
+
+
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\F}{\mathbb F}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\sing}{\operatorname{Sing}}
+\newcommand{\calS}{\mathcal S}
+\sect{01}{THE SURFACE}{Which quartic carries the collision?}
+Fix $C=[s^4:s^3t:st^3:t^4]$ in $\PP^3$ with coordinates $[z:x:y:w]$ over an algebraically closed field $k$. For a proper complete intersection of type $(4,m)$, compare the polynomial of its entire translated cycle to the polynomial of a single quartic counted $m$ times.
+\[
+ \begin{aligned}
+ \sum_i n_i[C_{u_i,v_i}]\quad&\longmapsto\quad P(T)=\prod_i(1-q_iT)^{n_i},\qquad \sum_i n_i=m,\\
+ m[C]\quad&\longmapsto\quad P_C(T)=(1-T)^m .
+ \end{aligned}
+\]
+Here $C_{u,v}=[s^4:s^3t:u st^3:v t^4]$ with $uv\ne0$ and $q_i=u_i/v_i$. The parameter $T$ takes the value $1/q_i$ at a spectral zero.
+
+\sub{The two coefficients have different roles}
+Write $p_i=1/v_i$. The equation $p_i=A+Bq_i$ means $1=Av_i+Bu_i$, precisely the condition for the curve to lie on
+\[
+ S_{A,B}=V(F_{A,B}),\qquad F_{A,B}=x^4-Bz^2xy-Az^3w .
+\]
+The surface contains $C$ exactly when $A+B=1$. For $A\ne0$ the polynomial is primitive and linear in $w$, since $z$ does not divide $x^4-Bz^2xy$. It is irreducible in every characteristic. If $A=0$ it factors as $x(x^3-Bz^2y)$.
+
+\fact{\textbf{The standard positive-characteristic surface is $S_{1,0}$.}
+The equation $x^4-z^3w=0$ defines a cuspidal cone. Reversing the coordinates gives $y^4-zw^3=0$. Both orientations occur in the binomial construction. There are also constructions on other surfaces.}
+
+\sub{Why the quartic--quintic example is different}
+For $3[C_{1,1}]+2[C_{1,-1}]$ in characteristic zero the line is $p=q$. Its quartic $x(x^3-z^2y)$ contains the reduced union. An actual quartic generator of this intersection is
+\[
+ z(z^2y-x^3)-w(y^3-xw^2)+x^2y^2-z^2w^2 .
+\]
+This surface is integral by \repo{results/quartic_quintic_nonzero_first_moment.md}{R-0089}. The cycle polynomial is $(1-T)^3(1+T)^2$, with $c_1=-1$. Thus irreducibility alone cannot force $c_1=0$. In what follows $F_{A,B}$ must itself be an equation of the complete intersection.
+\sub{Which parameter matters?}
+All the members with $AB\ne0$ are projectively equivalent by scaling $y$ and $w$. This change also moves $C$. The parameter left after imposing $A+B=1$ records the position of the marked curve on a fixed surface. Page 2 explains how to read it on the normalization.
+
+\foot{Barile--Morales--Thoma, \href{https://doi.org/10.1090/S0002-9939-01-06289-X}{\emph{Set-theoretic complete intersections on binomials}}, Thm.~5 and \S3, Ex.~1, with $d=4$, give the binomial construction. See the project's \repo{arguments/arithmetic/positive_characteristic_constructions.md}{positive-characteristic pairs} and \repo{results/quartic_quintic_ideal_fiber.md}{classification of the quartic--quintic ideals}.}
+
+\sect{02}{NORMALIZATION}{Where the three conditions come from}
+Assume $A\ne0$. On $z=1$ the surface is an affine plane with coordinates $x,y$ and $Aw=x^4-Bxy$. The complement is the line $L=\{z=x=0\}$. It is exactly the reduced singular locus, since $F_w=-Az^3$ and all first derivatives vanish on $L$. The generic multiplicity along $L$ is three.
+
+\sub{Two normalizations}
+When $B=0$ the normalization is the weighted projective plane $\PP(1,1,4)$, via
+\[
+ [s:t:h]\longmapsto [s^4:s^3t:h:t^4/A].
+\]
+The map is finite by the fourth powers, birational by $x/z=t/s$ and has normal source. For a translate on the cone its inverse image has support $h=u st^3$.
+
+When $B\ne0$, fix $[s:t]$ and take the line
+\[
+ [z:x:y:w]=\big[s^3a:s^2ta:t^3a/B+A s b:-B t b\big] .
+\]
+The two columns have degrees three and one in $s,t$ and are independent everywhere. They give a map from the scroll $\PP(\cO(-3)\oplus\cO(-1))\simeq\F_2$. Substitution kills $F_{A,B}$. Off $L$ the ratio $x/z=t/s$ recovers the ruling and the map is an isomorphism. Above $L$ the fiber $s=0$ and the section $a=0$ each map isomorphically to $L$. Hence the map is proper and quasi-finite, thus finite, and gives the normalization. Each translate lifts to a section given by $a=s$, $b=-v t^3/B$.
+
+\sub{A plane section sees both branches}
+Cut by $y=w$ and work on $y=w=1$. The invariant parameter $T=zw/(xy)$ becomes $z/x$. Dividing the equation by $x^3$ on the dense open and putting $\lambda=-B/A$ gives
+\[
+ x=A X,\qquad z=A Y,\qquad X=T^2(T-\lambda),\quad Y=T X.
+\]
+The affine section has coordinate ring $R_\lambda=k[X,Y]\subset k[T]$, with $Y^3=X^4+\lambda XY^2$. This parametrization is the normalization since $T=Y/X$ and $T$ is integral over $k[X]$.
+
+\fact{For $\lambda=0$ the branch has orders $(3,4)$. For $\lambda\ne0$ there are two points above the singularity. The branch at $0$ has orders $(2,3)$ and the branch at $\lambda$ is smooth. The two values of $T$ give the two points above $[0:0:1:1]$ on the scroll.}
+
+\sub{One condition is visible on the surface itself}
+On the scroll put $U=t^3a$. The section $y-U$ cuts the lift of $C$ when $A+B=1$. On the two copies of $L$ its values are $Ay$ for $s=0$ and $y$ for $a=0$. Thus its $m$-th power can descend only if $A^m=1$. This is exactly the value-matching condition below.
+
+\foot{For the ruled-surface framework see Dolgachev, \href{https://sites.lsa.umich.edu/idolga/wp-content/uploads/sites/1334/2024/08/monoidal.pdf}{\emph{Monoidal and submonoidal surfaces, and Cremona transformations}}, \S1.2. The explicit maps above work over $k$ in any characteristic. Compare the project's \repo{arguments/torus/elliptic_line_carrier_restriction.md}{reversed plane section}.}
+
+
+\sect{03}{THE INTERSECTION LOCUS}{An exact test for any second equation}
+Fix $S_{A,B}$ with $A\ne0$. Assume the marked curves lie on it, so $p_i=A+Bq_i$. This recovers $u_i=q_i/p_i,\ v_i=1/p_i$ and ensures $1-\lambda q_i\ne0$. Write $P=1+\sum_{j=1}^m c_jT^j$, setting $c_j=0$ for $j>m$.
+
+\fact{A homogeneous $G$ of degree $m$ with $[V(F_{A,B},G)]=\sum_i n_i[C_{u_i,v_i}]$ exists exactly when $P\in R_\lambda$. Equivalently,
+\[
+\begin{array}{c|l}
+ B=0& c_1=c_2=c_5=0\\[2pt]
+ B\ne0& c_1=0,\quad P(\lambda)=1,\quad
+          P'(\lambda)+2\lambda c_2+\lambda^2 c_3=0 .
+\end{array}
+\]
+These conditions hold in arbitrary characteristic. For fixed $F_{A,B}$ the ideal is unique whenever it exists.}
+
+\sub{Why every mate gives this polynomial}
+On $z=1$ the translates are $y=u_i x^3$. Unique factorization on this affine plane forces $G|_S$ to be a nonzero scalar times $\prod_i(y-u_i x^3)^{n_i}$. Homogenizing on $z\ne0$ replaces $x^3$ by $x^3/z^2$. On the slice $y=w=1$ each factor becomes
+\[
+ 1-u_i x^3/z^2=1-u_i(B+AT)=Av_i(1-q_iT).
+\]
+After rescaling, the restriction is exactly $P(T)$. It lies in $R_\lambda$. The same affine factorization fixes $G$ up to scale modulo $F_{A,B}$, without assuming any symmetry of $G$.
+
+\sub{Why the three tests suffice}
+The relation $T^3=\lambda T^2+X$ gives $R_\lambda=k+kX+kY+X^2k[T]$, since $X^2,TX^2,T^2X^2$ all belong to the ring. At zero parameter the gaps of $\langle3,4\rangle$ are $1,2,5$. Otherwise compare $P$ with $1+aX+bY$ modulo $T^4(T-\lambda)^2$. One must have $c_2=-\lambda a$ and $c_3=a-\lambda b$. Matching the value and derivative at $\lambda$ gives $P(\lambda)=1$ and
+\[
+ P'(\lambda)=\lambda^2a+\lambda^3b=-2\lambda c_2-\lambda^2c_3 .
+\]
+These jets suffice because $T^4$ and $(T-\lambda)^2$ are coprime.
+
+Reduce powers of $Y$ using $Y^3=X^4+\lambda XY^2$. Monomials $X^iY^j$ with $0\le j<3$ have distinct degrees $3i+4j$ in $T$, so only degrees at most $m$ can occur in $P$. Lift each such monomial to
+\[
+ A^{-i-j}x^i z^j y^{m-3i-4j} w^{2i+3j}.
+\]
+The sum has weight $3m$ for weights $(0,1,3,4)$. On the torus $y^m P(zw/(xy))$ is its restriction to $S$. Each root gives the stated multiplicity since $T=v/u$ is a coordinate on the line $Av+Bu=1$. The curves exhaust degree $4m$, proving sufficiency.
+
+\foot{The \repo{arguments/torus/fixed_carrier_chow_arrangements.md}{fixed cone theorem} and \repo{investigations/dec01-cuspidal-family/relative-conductor-realization-audit.md}{relative conductor calculation, RC1--RC3}, give the underlying tests. The affine factorization explains their scope for an arbitrary mate on this fixed family. See also \repo{results/quartic_spectral_inverse.md}{R-0090}.}
+
+\sect{04}{THE FULL COLLISION}{Substituting the polynomial of one curve}
+Now impose $A+B=1$, so that $C$ lies on the surface, and keep $A\ne0$. Then $\lambda=1-A^{-1}$. For the entire cycle $m[C]$ we must have
+\[
+ P_C(T)=(1-T)^m,\qquad c_j=(-1)^j\binom mj .
+\]
+Already $c_1=-m$ excludes every $m>0$ in characteristic zero. In positive characteristic the remaining conditions decide which multiples of the characteristic work.
+
+\fact{\textbf{Exact diagonal test.} Interpret the integer quotients in the following table in $\ZZ$ before mapping to $k$. The indicated conditions are necessary and sufficient for a degree-$m$ mate cutting out $m[C]$ on the chosen quartic.
+\[
+\begin{array}{c|l}
+ A=1 & m/\gcd(m,10)=0\text{ in }k\\[5pt]
+ A\ne 0,1 & m/\gcd(m,3)=0\text{ in }k
+                 \quad\text{and}\quad A^m=1
+\end{array}
+\]}
+
+\sub{On the cone}
+The three missing coefficients generate the integer ideal
+\[
+ \left(m,\binom m2,\binom m5\right)=
+ \left(\frac{m}{\gcd(m,10)}\right).
+\]
+Indeed $j\binom mj=m\binom{m-1}{j-1}$. For $j=2,5$, only the prime $j$ can lose a factor. It loses precisely one if $j\mid m$ because $\binom{m-1}{j-1}\equiv1\bmod j$ then.
+
+\sub{Off the cone}
+Modulo $m$ one has $P_C'=0$ and $2c_2=m(m-1)=0$. The derivative equation reduces to $\lambda^2 c_3=0$. Since $\lambda\ne0$, the two integer conditions generate $(m,\binom m3)=(m/\gcd(m,3))$. Value matching gives $P_C(\lambda)=A^{-m}=1$. The calculation also identifies the corresponding ideals of the coefficient test on the two separate strata.
+
+\sub{Least positive mate degree}
+If $A\ne 0,1$, write $d$ for its multiplicative order. Infinite order means there is no mate. A finite $d$ is prime to $p=\operatorname{char}k>0$, so all allowed degrees are the multiples of the entry below.
+\[
+\begin{array}{c|cccc}
+ p & 2 & 3 & 5 & p\ge 7\\ \hline
+ A=1 & 4 & 3 & 25 & p\\
+ A\ne0,1 & 2d & 9d & 5d & pd
+\end{array}
+\]
+
+\foot{The cone row is the project's \repo{arguments/arithmetic/positive_characteristic_constructions.md}{exact degree theorem}. The second row follows by the substitution above. For all integral quartics containing this $C$ in characteristic zero, the stronger exclusion is \repo{results/quartic_carrier_exclusion.md}{R-0001}.}
+
+
+\sect{05}{CHARACTERISTIC FIVE}{A degree-ten mate on the second surface}
+Take $A=-1$, $B=2$, $\lambda=2$ over $\ZZ$. The quartic is
+\[
+                  F=x^4-2z^2xy+z^3w .
+\]
+Set $W=T(2-T)=1-(1-T)^2$. This function records the involution exchanging the two points $0$ and $2$ above the singularity. Its fixed mark is $T=1$, the mark of $C$.
+
+\sub{How to choose the polynomial}
+For $X=T^2(T-2)$, $Y=TX$, the square $W^2=Y-2X$ belongs to $R_2$. So does $W^5$, since $T^4(T-2)^2$ divides it. Over any field of characteristic different from two, the test on p.~3 gives
+\[
+ R_2\cap k[W]=k[W^2,W^5].
+\]
+Indeed every power $W^j$ for $j\ge4$ is in the conductor ideal. The linear term in $T$ excludes $W$. After subtracting the constant and the allowed square, $W^3$ fails the derivative test, as its cubic coefficient is $8$. Thus the only gaps in $W$ are $1$ and $3$.
+
+\fact{\textbf{Compare the two polynomials on this one quartic.}
+\[
+\begin{aligned}
+ P_*(T)&=1-W^5,\\
+ P_C(T)&=(1-T)^{10}=(1-W)^5,\\
+ P_C(T)-P_*(T)&=-5W+10W^2-10W^3+5W^4 .
+\end{aligned}
+\]
+The first always descends. In characteristic five they coincide.}
+
+Over characteristic zero, $P_*=\prod_{\zeta^5=1}(1-\zeta W)$. The factor $1-W=(1-T)^2$ contributes $2[C]$. Each of the other four factors has two distinct roots, since $W$ has only one finite critical value, $1$. The eight other marks avoid $0,2$ and give distinct translates. Modulo five all ten occurrences coincide at $T=1$.
+
+\sub{Even ten distinct translates can specialize to the same cycle}
+For a fully reduced generic fiber use
+\[
+ \widetilde P=1-W^5+5T^5(T-2)^3(T-1)
+             =1+T^5(T-2)^3(T^2+T-1).
+\]
+The correction is in the conductor ideal. Modulo two the polynomial becomes $1+T^8(T^2+T+1)$, with derivative $T^8$. These are coprime, so the monic polynomial is squarefree in characteristic zero. Modulo five it still becomes $(1-T)^{10}$. An integral homogeneous lift follows on p.~6.
+
+\foot{The example realizes the second row of p.~4 with $p=5$ and $d=2$. The fixed cone fails for $m=10$ since $c_5=-\binom{10}{5}=-252\not\equiv0\bmod 5$. The change of carrier changes the condition on that coefficient.}
+
+\sect{06}{VERIFICATION AND SCOPE}{Equations and the degree bound}
+The polynomial $P_*$ of p.~5 lifts to the degree-ten form
+\[
+ G=y^{10}-w^5\bigl(4zy^2(2xy-zw)-4x^3yw+zx^2w^2\bigr).
+\]
+On $F=0$ the identity $x^4=z^2(2xy-zw)$ gives $G=y^{10}-x^{10}w^5/z^5$ when $z\ne0$. In the torus $x^2w/(zy^2)=T(2-T)$, so the restriction divided by $y^{10}$ is $P_*$. On $z=1$ one has $w=2xy-x^4$ and in characteristic five
+\[
+ G=y^{10}-(x^2w)^5=(y^2-x^2w)^5=(y-x^3)^{10}.
+\]
+At $z=0$ the equations force $x=y=0$. This proves properness and the exact cycle $10[C]$ directly.
+
+The second polynomial $\widetilde P$ is $1+X^3+X^2Y+2XY-Y^2$ and lifts to
+\[
+ \widetilde G=y^{10}-x^3yw^6-zx^2w^7+2zxy^3w^5-z^2y^2w^6.
+\]
+The two mates coincide modulo five. Over $\ZZ_{(5)}$ each pair is a flat complete intersection because its equations form a regular sequence in both fibers. In particular the second lift gives ten distinct geometric components in the generic fiber and a single support in the special fiber.
+
+\sub{Why the larger degree cannot be smaller under symmetry}
+Give $z,x,y,w$ weights $0,1,3,4$. Suppose a proper pair has sole support $C$ in characteristic five and at least one equation is homogeneous for these weights. The project's \repo{arguments/torus/equivariant_degree_bounds.md}{trace theorem} gives $5\mid ab$ for the two degrees. If both degrees were below ten, one would be five.
+
+The \repo{arguments/torus_sextic_residuals.md}{one-equation reduction} lets us take an irreducible factor of the weight-homogeneous equation and a single weight component of the other, retaining support $C$. Indeed, this factor still cuts precisely $C$ with the mate. In the graded domain modulo the factor, the radical of the mate is the weight-homogeneous ideal of $C$, so it contains every component of the mate. Some power of each nonzero component is then a multiple of the mate. Additivity of weight widths forces the mate to have just one weight there. Apply the trace theorem again. One degree is still five.
+
+The two pure vertices for $x,y$ lie off $C$, so one equation contains a pure $x$ power and the other a pure $y$ power. A quintic of weight five is divisible by $x$, since $3i+4j=5$ has no nonnegative solution. By reversal a quintic of weight fifteen is divisible by $y$. A plane factor forces a plane curve in the intersection, which is impossible.
+
+\fact{Thus the least possible larger degree with one weight-homogeneous equation in characteristic five is $10$. The displayed pair has weights $4,30$. The unrestricted minimum is outside this argument.}
+
+\foot{The fixed-surface comparison and the degree-ten example are working deductions without independent review. The project already proves the trace bound and the cone case. No priority claim is intended.}
+\end{document}

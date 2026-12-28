@@ -1,0 +1,14 @@
+\start{Scope and verification}{Which conclusions depend on which checks?}\label{sec:review}
+
+\topic{Mathematical snapshot} The source references use \href{https://github.com/markluxton1/STCI/tree/4c716e40dc4444c7b5915ee64d47951aeb58fce7}{STCI at 4c716e40}. Subsequent guidance changes at the base of this branch do not change those mathematical files. The investigation has its own selection argument and makes no change to the strategic queue.
+
+\topic{Proof coverage} There were separate reconstructions of the one-rank argument and its relative form, the pencil and replacement construction, the polar calculation, the overlap proof, the biliaison bound, the endpoint costs and individual extreme weights. For quartics, separate checks addressed the normal case and the three lower sectional genera. The last reread of the unified quartic text did not finish. In genus one the final cokernel calculation is a shorter presentation of the length test. The proofs in this document and the supplements remain proposals pending review. No full independent audit of every cited paper or of the combined text is claimed.
+
+\topic{A finite local-cohomology application} In the coordinates of \owner{0071} alone, write \([x:y:z:w]\) for the parametrization in that order, \(q=xw-yz,\ B=xz^2-y^2w\). The companion two-chart argument tests
+\[
+ F\alpha=xz/(qB),\qquad G\alpha=yw/(qB),\quad
+ F,G\in S_4,\quad \alpha\in H^2_I(S)_{-7}.
+\]
+The targets have degree \(-3\). The earlier reduction excludes constant and quadratic directions. On the remaining linear directions a functional on \(H^1(W_4,\OO(3))\) has thirty moment parameters, with top image of rank twenty-nine. Ten necessary vanishing rows on the actual quartic lifts suffice. The two target coordinates vanish by module membership on the open set, direct identities on the exceptional line and four endpoint charts. See \texttt{checks/ancestor/proof.md} for the argument, including the scalars inverted in each chart. This proposed exclusion concerns those two targets and quartic multipliers only.
+
+\topic{Finite evidence} The distributed checks reproduce the identities for the tilted Chow example, the endpoint determinants, the two-target calculation and the bounded sextic calculations. The statement of each computation is in \texttt{checks/README.md} and its linked proof. The finite calculations are independent of the rank and pencil equivalences. The limits on review in Appendix~\ref{sec:sextic} are part of the conclusions.

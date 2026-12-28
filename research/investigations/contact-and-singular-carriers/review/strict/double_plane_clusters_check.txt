@@ -1,0 +1,14 @@
+Even cluster comparisons, integer piecewise estimate and improvement verified.
+y^6-z^5 Q = [3, 3, 3, 3, 2, 1] pg = 1 nu = 18
+y^8-z^10 Q = [9, 8, 7, 6] pg = 6 nu = 51
+y^12-z^11 Q = [15, 15, 15, 15, 15, 15, 15, 14, 13, 12, 11, 10] pg = 10 nu = 90
+442 one-level contacts, including nontrivial characters, checked.
+(y²-z)^3-z^4 Q = [3, 3, 2, 2, 2, 1] last = 1 average = 13/6
+(y²-z)^3-z^7 Q = [5, 5, 4, 4, 4, 3] last = 3 average = 25/6
+(y²-z)^4-z^7 Q = [6, 6, 5, 5, 4, 4, 3, 3] last = 3 average = 9/2
+(y²-z)^5-z^8 Q = [11, 10, 9, 9, 9, 9, 8, 7, 7, 7] last = 7 average = 43/5
+(y²-z)^7-z^11 Q = [21, 20, 19, 18, 18, 18, 18, 18, 17, 16, 15, 15, 15, 15] last = 15 average = 243/14
+Chebyshev norm a,b,l = 12 1 2 nu = 5 bound = 5
+Chebyshev norm a,b,l = 30 2 6 nu = 23 bound = 17
+Chebyshev norm a,b,l = 32 3 12 nu = 29 bound = 19
+Chebyshev norm a,b,l = 70 3 21 nu = 37 bound = 25

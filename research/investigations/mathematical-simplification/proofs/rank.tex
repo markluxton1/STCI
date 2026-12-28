@@ -1,0 +1,89 @@
+\start{A single multiplication rank}{Recognition in one degree}\label{sec:rank}
+
+Put \(S=k[z,x,y,w]\), \(N_j=\dim S_j\), with \(N_j=0\) for \(j<0\). For the fixed curve write \(I=I_C\). Let \(a\le b\) be positive integers with \(4\mid ab\), and write
+\[
+     m=ab/4,\qquad g=a+b,\qquad W_k=V(\II_C^k).
+\]
+The powers defining these neighborhoods are sheaf powers. Taking all homogeneous sections saturates the ideal. The single space used below is
+\[
+       T=H^0(W_m,\omega_{W_m}(4-g))
+           =H^1(W_m,\OO_{W_m}(g-4))^* .
+\]
+For a nonzero \(\alpha\in T\), take ordinary homogeneous multiplication and put
+\[
+ K_j(\alpha)=\ker\big\{S_j\longrightarrow
+ H^0(W_m,\omega_{W_m}(4-g+j)),\quad P\longmapsto P\alpha\big\}.
+\]
+
+\begin{theorem}[One rank]\label{thm:rank}
+Complete intersection ideals of type \((a,b)\) with reduced support \(C\) correspond bijectively to the lines \([\alpha]\in\pp T\) with
+\[
+                      \boxed{\dim K_b(\alpha)=N_{b-a}+1.}       \tag{1}
+\]
+The ideal is \(\bigoplus_j K_j(\alpha)\). In particular the unrestricted question is whether, for some even \(n\), there exists a line in the indicated space for \(a=b=n\) with \(\dim K_n=2\).
+\end{theorem}
+
+Two features of (1) are useful. The pair has disappeared from the input, including the choice of its first equation. The equality is essential. A kernel that is too large detects an equation of degree less than \(a\). The theorem gives no a priori upper bound on \(n\).
+
+\subsection{The geometric reason for the rank}
+
+The argument works on any fixed pure curve \(W\) in \(\pp^3\) in place of \(W_m\), with the conclusion that the complete intersection is a closed subscheme of \(W\). Write \(X\) for the scheme defined by the annihilator of \(\alpha\). It is pure, since the dualizing sheaf of a Cohen--Macaulay curve has no finite subsheaf and \(\OO_X\) embeds into its twist by multiplication by \(\alpha\). The homogeneous kernel ideal is saturated by its definition. Duality for a closed immersion of curves identifies \(\alpha\) with a section of \(\omega_X(4-g)\). These statements allow repeated components and generic embedding dimension two.
+
+Pick an equation \(H\) of \(X\) of least degree \(e\). Assume \(e<g\), write \(c=g-e\), \(D=V(H)\), and let \(\mathcal J=\II_{X/D}\). Dualize its defining sequence on the Gorenstein surface \(D\) to get
+\[
+ 0\longrightarrow\OO_D(-c)\longrightarrow
+ \shHom_D(\mathcal J,\OO_D(-c))\longrightarrow\omega_X(4-g)\longrightarrow0 .
+\]
+Indeed \(\omega_D=\OO_D(e-4)\), and \(\OO_D\) has no subsheaf supported on \(X\). The first term has vanishing \(H^0,H^1\). Thus \(\alpha\) lifts uniquely to a homomorphism \(\varphi:\mathcal J\to\OO_D(-c)\).
+
+At the generic point of a factor \(P\) of \(H\), this homomorphism is multiplication by a unit in local frames. Otherwise the multiplier lies in \((P)\) modulo \(H\), so \((H/P)\varphi\) vanishes there and at every other generic point of \(D\). Purity of the target forces \((H/P)\alpha=0\), violating minimality. This argument includes repeated factors. Consequently \(\varphi\) is injective. Its image, untwisted, is an ideal of depth two at closed points by the depth lemma for \(\mathcal J\). It defines a pure curve \(Z\) or the empty scheme. We have proved
+\begin{align}
+ \II_{X/D}&\simeq \II_{Z/D}(-c), & \deg X&=ec+\deg Z,           \label{eq:biliaison}\\
+ 0\to H S_{j-e}&\longrightarrow K_j(\alpha)
+              \longrightarrow H^0(D,\II_{Z/D}(j-c))\to0 .      \label{eq:kernel}
+\end{align}
+The degree identity follows by subtracting Hilbert polynomials. Restriction modulo \(H\) is onto by \(H^1(\pp^3,\OO(j-e))=0\). This is elementary biliaison, in the sense of \href{https://arxiv.org/pdf/math/0301162}{Hartshorne, \emph{Generalized divisors and biliaison}, \S3}. It works on the possibly singular surface actually obtained here. The same restriction sequences identify the graded modules \(\bigoplus_jH^1(\II_X(j))\) and \(\bigoplus_jH^1(\II_Z(j-c))\).
+
+\begin{proof}[Proof of Theorem \ref{thm:rank}]
+If \(e>b\), the test gives zero. If \(e<a\), multiples of \(H\) alone exceed the proposed dimension, since \(N_{b-a+1}>N_{b-a}+1\). Otherwise \eqref{eq:kernel} gives
+\[
+ \dim K_b=N_{b-e}+h^0(\II_{Z/D}(e-a))
+     \ \le\ N_{b-e}+N_{e-a}\ \le\ N_{b-a}+1.
+\]
+Here \(0\le e-a<e\). A point of a nonempty \(Z\) imposes at least one condition. The successive differences of \(N_i=\binom{i+3}{3}\) increase strictly for \(i\ge0\), so equality requires \(Z=\varnothing\) and \(e=a\) or \(e=b\). In this event \(\mathcal J\simeq\OO_D(-c)\). Its generator lifts to an actual degree-\(c\) form, regular modulo \(H\). Thus \(X\) is the complete intersection with degrees \(e,c\), and minimality gives \(e=a\).
+
+Conversely, such a complete intersection \(X\) has generic length \(m\) along \(C\), so \(\II_C^m\) kills \(\OO_X\) generically and hence everywhere by purity. The inclusion \(X\subset W_m\) gives an injection of dualizing sheaves. Adjunction identifies \(\omega_X(4-g)=\OO_X\), whose global sections are exactly \(k\) by the Koszul resolution. Its unit gives the unique line with that annihilator. The degree-\(b\) piece of the ideal has dimension \(N_{b-a}+1\). Finally one can raise the equations of any pair to the same degree. The common degree is even by divisibility of its square by four. This last operation changes the scheme.
+\end{proof}
+
+\subsection{What a failure measures}
+
+Suppose \(q\) is the second minimal generator degree, counting repetitions. Formula \eqref{eq:kernel} gives the precise excess
+\[
+       e+q-g=\min\{i:H^0(D,\II_{Z/D}(i))\ne0\}.
+\]
+It records the first equation of the smaller curve visible on \(D\). For \(a=b=n\) the only possible kernel dimensions are \(0,2\), or \(N_j\) with \(j\ge0\). Indeed if \(e<n\), the second generator has degree at least \(2n-e>n\). In particular three is impossible. This gap also explains why replacing the exact rank by just closed minor conditions can create false positives.
+
+For several marked curves and a prescribed cycle \(\sum_i n_i[C_i]\), use \(W\) defined by \(\bigcap_i\II_{C_i}^{n_i}\). Retain the generic lengths of the annihilator quotient at the individual marks. Inside the rank locus one can require upper bounds \(n_i\) when their weighted degrees already sum to \(ab\). Equality then follows by degree. The exponent of an ideal power bounds nilpotence, whereas a plane algebra with square-zero maximal ideal can already have length three. Thus a bound on individual lengths has real content. For the single quartic the degree count supplies it.
+
+\subsection{Local cohomology and an entirely polynomial version}
+
+Let \(M=H^2_I(S)\). For any coprime homogeneous \(A_p,B_q\), put \(L=(A,B)\). The two hypersurface sequences and \(H_I^0(S)=H_I^1(S)=0\) give
+\begin{equation}
+ (0:_M L)(-p-q)\simeq H^0_I(S/L)=(L:I^\infty)/L .             \label{eq:colon}
+\end{equation}
+The first sequence gives \(H^0_I(S/A)=0\) and identifies \(H^1_I(S/A)\) with \((0:_M A)(-p)\). The second takes the \(B\)-kernel with the other shift. No surjectivity of multiplication on \(M\) is needed. For a pair through \(C\), the saturated colon on the right is precisely the ideal of all residual components away from the full \(C\)-primary component. In degree zero that quotient is \(k\) for sole support and zero otherwise. This follows from unmixedness. It is a test on the original pair, in any characteristic.
+
+If \(J\) defines a thickening of \(C\), choose a regular pair \(L\subset J\). Taking the \(J\)-annihilator in \eqref{eq:colon} and using duality on \(V(L)\) identifies
+\[
+ (0:_M J)_{-4-t}=\big((L:J)/L\big)_{p+q-4-t}
+              \simeq H^1(\OO_{V(J)}(t))^* .
+\]
+Indeed the sheaf Hom into the dualizing sheaf of \(V(L)\) is this annihilator with twist \(p+q-4\). The Koszul resolution identifies homogeneous pieces with sections in every twist. These identifications commute with multiplication. See \href{https://stacks.math.columbia.edu/tag/0E31}{Stacks, duality for proper curves} and compare \href{https://arxiv.org/pdf/1907.05472}{Hartshorne--Polini, Theorem 3.1} for the different question of coregular sequences.
+
+In particular, with \(Q=zw-xy,\ U=z^2y-x^3\), one may take \(L=(Q^m,U^m)\) and use just the space
+\[
+                    \big((L:I^m)/L\big)_{5m-g}.
+\]
+Multiply modulo \(L\) to implement (1). This presentation is finite. Its matrices need not be small. If two first generators of the annihilator of a class of degree \(-g\) have degrees \(p,q\) and gcd \(H_0\) of degree \(h\), the nonzero class \(H_0\alpha\) is killed by their coprime quotients. Formula \eqref{eq:colon} puts it in degree \(p+q-g-h\) of a polynomial quotient. Thus \(p+q\ge g+h\). Equality makes the class a unit there. The degree of \(\alpha\) matters, since multiplying a critical generator by a positive-degree nonzerodivisor preserves its annihilator.
+
+\take{Two uses of duality.} The global multiplication test simplifies recognition in \owner{0155}. The binary pairing in that result remains indispensable for \S\ref{sec:motion}, where it controls interpolation between two ideals. Appendix~\ref{sec:families} separates the relative determinantal locus from the fixed Chow fiber.

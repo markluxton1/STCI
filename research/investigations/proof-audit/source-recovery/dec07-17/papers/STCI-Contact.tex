@@ -1,0 +1,328 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.92]{helvet}
+\usepackage[letterpaper,top=.89in,bottom=.86in,left=.92in,right=.92in,headheight=21pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{xcolor,graphicx,tikz,microtype,fancyhdr}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{1B2C37}
+\definecolor{sea}{HTML}{006963}
+\definecolor{clay}{HTML}{A64629}
+\definecolor{muted}{HTML}{455F70}
+\definecolor{tint}{HTML}{EDF6F3}
+\definecolor{rulec}{HTML}{B4D0CC}
+\usepackage[pdfencoding=auto,colorlinks=true,urlcolor=sea,linkcolor=sea,
+pdftitle={What one reflection detects},pdfauthor={STCI research note}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\fontsize{8.6}{10}\selectfont\color{sea}STCI\quad\textcolor{rulec}{/}\quad THE RATIONAL QUARTIC}
+\fancyhead[R]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}CHARACTERISTIC ZERO\qquad 12 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}What one reflection detects}
+\fancyfoot[R]{\sffamily\bfseries\small\color{sea}\thepage\quad\textcolor{rulec}{/}\quad 10}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulec}\leaders\hrule height .55pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt plus .4pt minus .5pt}
+\linespread{1.041}\raggedbottom\setlength{\emergencystretch}{2em}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\II}{\mathcal I}
+\newcommand{\kk}{\Bbbk}
+\newcommand{\soc}{\operatorname{Soc}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\red}{\mathrm{red}}
+\newcommand{\CI}{\mathrm{CI}}
+\newcommand{\res}[2]{\href{https://github.com/markluxton1/STCI/blob/0026455b175a388342b817b5544e461bc6291e79/research/#1.md}{#2}}
+\newcommand{\labelhead}[2]{\pdfbookmark[1]{#2}{pg\thepage}\par{\sffamily\bfseries\fontsize{9.5}{12}\selectfont\color{clay}#1\par}\vspace{1pt}{\bfseries\fontsize{22.8}{25.5}\selectfont #2\par}\vspace{1.5pt}}
+\newcommand{\minor}[1]{\par\vspace{3pt}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{sea}#1\par}\nopagebreak}
+\newcommand{\key}[1]{\textcolor{sea}{\textbf{#1}}}
+\newcommand{\callout}[1]{\par\vspace{2pt}\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{tint}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\setlength{\parskip}{4.5pt}#1\end{minipage}}\endgroup\par\vspace{1pt}}
+\newcommand{\sources}[1]{\par\vfill{\color{rulec}\hrule height .55pt}\vspace{6pt}{\color{muted}\raggedright\sffamily\fontsize{8.9}{11.4}\selectfont #1\par}}
+\newcommand{\proofdone}{\hfill\textcolor{sea}{$\square$}}
+\newcommand{\cJ}{\mathcal J}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cT}{\mathbb G_m}
+\newcommand{\ph}{\Phi}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+
+\newcommand{\Sing}{\operatorname{Sing}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Alb}{\operatorname{Alb}}
+\newcommand{\Supp}{\operatorname{Supp}}
+\newcommand{\degr}{\operatorname{deg}}
+\labelhead{01\quad / \quad THE FIXED SURFACE}{What one reflection detects}
+
+Let $C=[s^4:s^3t:st^3:t^4]\subset\PP^3_{[z:x:y:w]}$ over an algebraically closed field of characteristic zero. Call a second surface meeting $S$ set-theoretically in $C$ a \emph{mate}. We ask whether the principal divisors required on the reflected intersections can all come from one mate.
+
+\minor{The geometry to keep}
+Fix an integral surface $S=V(F)$ of degree $a$ through $C$, smooth off $C$. The torus $T_t$ acts with weights $(0,1,3,4)$. Write $j_1$ for coordinate reversal and $j_v=T_vj_1$. Assume $S$ is neither torus invariant nor preserved by any $j_v$. For general $v$ assume
+\[
+              (S\cap j_v S)\setminus C
+\]
+is a smooth integral curve containing a fixed point of $j_v$. Page 4 shows why one can arrange all this starting from \emph{any} proposed solution, allowing the degrees to change.
+
+Resolve $S$ by $\pi:X\to S$, an isomorphism off $C$, making the full inverse image of $C$ a divisor with reduced support $B$. Write $H=\pi^*\OO_S(1)$. Let $R$ be the normalization of the residual curve's projective closure, $i:R\to X$ its lift, and $j$ the induced involution on $R$.
+
+\callout{\key{Criterion.} Fix one general $v$. A mate exists on $S$ in some degree if and only if there is a divisor $D$ giving every component of $B$ a positive integral weight, supported exactly on $B$, and an integer $b>0$ satisfying both conditions below.
+
+\textbf{1.} $D$ and $bH$ have the same degree on every component of the total pullback of $j_v S$ to $X$. These components are the boundary curves and the strict residual curve.
+
+\textbf{2.} For $Z=i^*D$ the class $[j^*Z-Z]$ is torsion in $\Jac(R)$.
+
+Equivalently, set $b=1$ and use rational weights, clearing denominators before the torsion test. The equation may require a further common multiple.}
+
+\minor{Why a single curve can suffice}
+The degrees put the remaining line bundle in $\Pic^0(X)$ after a power. The moving reflections prove that taking the difference on \emph{one} general residual curve has finite kernel there. This turns a curve obstruction into a converse. The weights have to come from the same boundary divisor. Arbitrary assignments to the points of $R$ would lose that constraint.
+
+\minor{What is still open}
+One must find or exclude a surface carrying positive weights satisfying both conditions. The proof identifies a useful dividing line. When $\Pic^0(X)=0$ the degree condition alone suffices. Otherwise the remaining question concerns a specific point of a curve's Jacobian.
+
+\sources{Research deductions for review. Existence in characteristic zero remains open. Pages 2--4 prove the criterion and its scope. Pages 5--6 explain the divisor and first derivatives. Pages 7--10 relate the degrees to residual contact. Compare the \res{arguments/carriers/fixed_carrier_descent_and_cartier_models}{fixed-surface descent criterion} and \href{https://arxiv.org/pdf/1301.3222\#page=24}{Hartshorne--Polini, Prop.\ 7.1}.}
+\newpage
+\labelhead{02\quad / \quad THE MOVING REFLECTIONS}{Two reflections connect an orbit}
+
+Use the hypotheses on page 1. For a general parameter $v$ write $i_v:R_v\to X$ for the normalized residual curve with its map to $X$. Consider
+\[
+ \rho_v:\Pic^0(X)\longrightarrow\Jac(R_v),\qquad
+ L\longmapsto j_v^*i_v^*L\otimes(i_v^*L)^{-1}.
+\]
+\callout{\key{Detection lemma.} The kernel of $\rho_v$ is finite for every $v$ in a nonempty open set. In particular, $\rho_v(L)$ is torsion exactly when $L$ is torsion.}
+
+\minor{First move the curve}
+Write $\alpha:X\to A=\Alb(X)$ for the Albanese morphism. On $R_v$ the difference
+\[
+              d_v(q)=\alpha(i_v(j_vq))-\alpha(i_v(q))
+\]
+takes the value zero at a fixed mark. We show that its image generates $A$.
+
+After shrinking the parameter line, these smooth projective curves form a smooth proper family, with the involution and maps to $X$. Indeed, normalize the projective generic curve, extend the maps by properness on that smooth curve, and spread out. The common open with the original residual curves remains dense after shrinking.
+
+Suppose the image for one such $v$ lies in a proper abelian subvariety $A'$. Compose with $A\to A/A'$. The pullback of an ample bundle on the quotient has degree zero on that fiber, hence on all fibers of the family. Thus every difference is constant in the quotient. The fixed marks make every constant zero. The resulting rational map $\phi:S\dashrightarrow A/A'$ satisfies $\phi(p)=\phi(j_vp)$ on every one of these open residual curves.
+
+\minor{Then move the point}
+In the open coordinate torus, every orbit has a unique representative $[1:1:u:w']$. The orbit space is a rational surface. The map from $S$ to it is dominant and generically finite, since otherwise $S$ would contain the orbit through its general point, making $S$ invariant.
+
+Take two points $p,p'$ of $S$ on a general orbit. Its reversal is also general, so choose $q$ on that reversed orbit in $S$. We have $q=j_vp=j_{v'}p'$ for some $v,v'$. The finitely many excluded parameters cause no problem. For each, $S\cap j_vS$ is at most a curve, whose image misses the general orbit parameter. Hence $\phi(p)=\phi(q)=\phi(p')$.
+
+The generically finite map to the orbit space is separable. The closure of its joint image with $\phi$ projects with generic degree one, so $\phi$ descends rationally to that space. Every rational map from a rational surface to an abelian variety is constant. This contradicts generation by $\alpha(X)$. Thus $\Jac(R_v)\to A$ induced by $d_v$ is surjective. Its dual is $\rho_v$ and has finite kernel by splitting the surjection up to isogeny.\proofdone
+
+\sources{\href{https://jmilne.org/math/CourseNotes/AV.pdf\#page=26}{Milne, Abelian Varieties, Prop.\ 3.10, \S\S8--9} on rational maps and duality. See also \href{https://www.math.uni-bielefeld.de/\string~vial/projectors.pdf\#page=9}{Vial, \S2.3.1, Albanese and Picard varieties}. The argument uses a fixed point on each curve. It does not require a section of fixed points.}
+\newpage
+\labelhead{03\quad / \quad THE CONVERSE}{Recovering a global equation}
+
+A mate of degree $b$ pulls back to a section of $\OO_X(bH)$ whose zero divisor $D$ has support exactly $B$. Thus it passes the degree test. On $R$ its section and its reflection have isomorphic bundles because $j_v$ is projective linear. Their ratio has divisor $j^*Z-Z$. In particular this class vanishes.
+
+\minor{Why the degrees are enough for numerical equivalence}
+Conversely, take weights as in the criterion. Put $M=D-bH$ in additive notation. The full divisor of the reflected equation has class $aH$ and contains every boundary component. It has only one further component, the strict residual curve. By hypothesis $M$ has degree zero on each of them. Thus
+\[
+                     M\cdot H=0,\qquad M\cdot D=0.
+\]
+It follows that $M^2=0$. Since $H^2=a>0$, Hodge index forces $M\equiv0$ on the smooth surface $X$. This works despite the curves contracted by $\pi$.
+
+\minor{Why the remaining line bundle disappears}
+Some positive multiple $rM$ belongs to $\Pic^0(X)$ by the equivalence of numerical and $\tau$-triviality. On $R$ the hyperplane twists cancel, so
+\[
+             \rho_v(\OO_X(rM))=[r(j^*Z-Z)] .
+\]
+The detection lemma now forces $\OO_X(rM)$ to be torsion. Thus $ND\sim NbH$ for some $N>0$. This provides a section on $X$ with exactly the desired zero set.
+
+\minor{Why the section descends even if all of $C$ is singular}
+Factor $X\to Y\to S$ through the finite normalization. The section comes from $Y$ by normality and proper birational pushforward. Its zero set is precisely the inverse image of $C$, by surjectivity. The conductor on $Y$ is defined by an ideal whose zero set lies inside that inverse image, since $S$ is smooth off $C$. A sufficiently high power of the section belongs to the conductor in local frames, by Noetherianity and quasi-compactness. It therefore descends to $S$. The hypersurface sequence lifts it to projective space because $H^1(\PP^3,\OO(t))=0$ for all $t$.\proofdone
+
+\callout{\key{Consequence.} If the two conditions hold for one general reflection, one equation supplies the required principal divisors for all reflections after common scaling. Ratios from that equation agree under composition wherever defined, by cancellation using compatible linear lifts.}
+
+\minor{What existing theory supplies}
+Hartshorne--Polini, Prop.\ 7.1 identifies the required almost-Cartier relation when $C$ meets the singular locus in finitely many points. For arbitrary generic singularities the repository uses the normalization and the conductor. Here the additional step is to test the remaining line bundle by subtracting its two restrictions to a single curve.
+
+\sources{\href{https://arxiv.org/pdf/math/0504020\#page=53}{Kleiman, The Picard Scheme, Thm.\ 6.3} on numerical and $\tau$-equivalence. See \res{results/normal_carrier_hodge_and_exact_index}{R-0113} for the normal Hodge criterion and \res{results/fixed_carrier_conductor_criterion}{R-0003} for descent, including the extra conditions required when there is a conductor off $C$.}
+\newpage
+\labelhead{04\quad / \quad WHY THE HYPOTHESES ARE AVAILABLE}{Putting every mark on one curve}
+
+Suppose $A,B_0$ have degrees $\alpha,\beta$ and intersect only in $C$. We may take $A$ irreducible. Each irreducible factor of the original first equation meets the other surface in a curve supported on $C$, hence contains $C$. No smoothness is assumed along $C$. Choose $N$ large, set $a=N\beta$, $e=a-\alpha\ge4$, and take a general form $P$ of degree $e$. Put
+\[
+                     F=B_0^N+PA,\qquad S=V(F).
+\]
+The pair $F,A$ still meets only along $C$. Off $C$, $S$ lies in $A\ne0$ and there it is cut by $P+B_0^N/A$. Bertini gives a smooth integral surface on this open. It accounts for the entire hypersurface since no surface component can lie in $C$.
+
+\minor{Why the two reflected cuts vary independently}
+For fixed $j_v$ choose a linear lift squaring to the identity. Any common point off $C$ lies in $A\cdot j_v^*A\ne0$. Remove the two fixed lines for now. The two equations are equivalent to the vanishing of the even and odd parts of $P+B_0^N/A$. These parts vary independently in translates of the two eigenspaces of forms.
+
+Each eigenspace realizes arbitrary first jets at a free point $p$. Start with a form having the desired jet at $p$ and zero jet at $j_vp$, by multiplying by the square of a linear form separating them. Project to the chosen parity and rescale. This also gives arbitrary first jets on a smooth subvariety.
+
+For a translate, add its fixed section to the span and work on the open chart where its coefficient is nonzero. The systems have no base points here. Two independent differentials at a common zero and a third section nonzero there give the codimension-two condition in irreducible Bertini. Apply smooth and irreducible Bertini first on the free open threefold, then on the resulting smooth surface. We get one smooth integral curve.
+
+\minor{Returning to the fixed lines}
+On each fixed line, wherever $A\ne0$, the general restriction has only simple zeros, and the transverse differential is nonzero at them. Indeed these failures impose respectively two and three jet conditions at a variable point of a line. The two gradients have equal tangential and opposite normal parts in compatible frames. They are independent. Thus there are no extra components on the lines, and the curve is smooth there. The line
+\[
+                     L_v=V(w+v^2z,\,y+vx)
+\]
+misses $C$ and contributes $a$ fixed marks. The argument works over the generic parameter and spreads to a dense open in $(P,v)$, hence for one general $P$ and general $v$. Page 6 excludes any reflection stabilizer and torus invariance for a surface with a mate.\proofdone
+
+For general $v$ the marks on $L_v$ all lie in the open coordinate torus. There are only two points on this line outside that torus. At each point $F$ either has free value or is automatically nonzero because $A=0$ off $C$.
+
+\sources{\href{https://stacks.math.columbia.edu/tag/0G4F}{Stacks Project, 0G4F} for irreducible Bertini and \href{https://stacks.math.columbia.edu/tag/0559}{0559} for spreading geometric irreducibility. This change of presentation preserves the existence question. It makes no assertion that a preassigned degree pair has irreducible reflected residuals.}
+\newpage
+\labelhead{05\quad / \quad RECOVERING THE WEIGHTS}{What the actual divisor remembers}
+
+Keep the degree equalities of page 1, but allow signed weights $D$ supported on $B$ and any integer $b$. For this page assume in addition that $S$ meets each coordinate plane where the other three coordinates are nonzero, has a fixed mark in the open coordinate torus for general $v$, and meets all but finitely many $T_t$-orbits inside the coordinate torus.
+
+\callout{\key{Recovery.} For a single general $v$ the homomorphism
+\[
+                 (D,b)\longmapsto j_v^*i_v^*D-i_v^*D
+\]
+on these pairs is injective as a map to \emph{divisors}. On passing to divisor classes, all actual mates map to zero.}
+
+\minor{From one parameter to every general parameter}
+On the spread-out family of page 2, pull back each component of $B$ by the two maps to $X$. After shrinking the base, the union of their reduced supports is finite étale over it. Indeed the horizontal supports are generically finite and separable, and vertical parts and intersections of distinct supports occur at finitely many parameters. The coefficients on each horizontal prime are fixed. Consequently a signed combination vanishing on one fiber vanishes on all, simultaneously for every choice of weights.
+
+For a pair in the kernel, page 3 through the torsion step applies without positivity. Thus there is a rational section $s$ of $mH$ on $X$ with divisor $ND$, where $m=Nb$ is even after doubling. On the open coordinate torus in $S$ form the rational function
+\[
+                         f=s/(xy)^{m/2}.
+\]
+It is a unit away from $C$. Reversal and scaling preserve the divisor of $xy$. On each general $R_v$ the ratio $(j_v^*f)/f$ has zero divisor and equals one at an fixed mark in the coordinate torus. By the orbit argument of page 2, $f$ descends to the two-dimensional quotient torus.
+
+\minor{Why the descended function is a Laurent unit}
+A zero or pole along a divisor in the quotient pulls back to a zero or pole off $C$, since the orbit map misses at most finitely many points and $C$ maps to one point in the torus. Thus the function is a Laurent unit, hence a monomial times a scalar. The section $s$ is a homogeneous Laurent monomial in the four coordinates. On each coordinate plane its exponent must be zero because it is a unit at a point off $C$ with all other coordinates nonzero. Thus $m=0$ and $D=0$.\proofdone
+
+\sources{For page 4 these extra assumptions can all be arranged. On each coordinate plane $F$ has more than one monomial for general $P$. The orbits on which $A$ vanishes identically are finite in number, since a curve of them would make the irreducible $V(A)$ torus invariant, excluded by page 6. On any other orbit in this torus $P$ supplies at least $e+1$ independent coefficients, via $z,x$. For $F$ to be a nonzero monomial imposes at least $e$ conditions over a two-dimensional parameter space, hence does not occur for general $P$.}
+\newpage
+\labelhead{06\quad / \quad THE MARKS}{What the first derivatives still tell us}
+
+Let $F,G$ of degrees $a,d$ meet only along $C$. Their normal Jacobian on the disjoint fixed line is nonzero as a binary form.
+
+\minor{The characteristic-zero input}
+For the sign $\tau=T_{-1}$ use coordinates $(U,V,X_1,Y_1)=(z,w,x,y)$. For reversal use the four forms whose restrictions to $C$ are
+\[
+ \begin{array}{ll}
+ U=(s+t)(s^3+t^3),& V=(s-t)(s^3-t^3),\\
+ X_1=(s+t)(s^3-t^3),&Y_1=(s-t)(s^3+t^3).
+ \end{array}
+\]
+The fixed line in question is $U=V=0$. Over the four sheets of projection to $(U,V)$ one has $X_1Y_1=UV$ and the norm of $X_1$ is proportional to $U^3V$ or $UV^3$, respectively. Thus the trace of $dX_1\wedge dY_1$ is $+2$ or $-2$ times $dU\wedge dV$.
+
+The mixed Jacobian lemma and residue comparison give the binary residue of $F_U G_V-F_V G_U$ on the line as this coefficient times $ad/4$. Indeed the mixed minor on a generic sheet is its area coefficient times the fiber Jacobian, whose residue is the sheet length. Homogeneity in degree $a+d-2$ specializes the sum to the line. Conjugating reversal by $T_{\sqrt v}$ covers every $j_v$.
+
+An eigen-equation must restrict nontrivially to the line, since the other form has a zero there. Parity then kills both its normal derivatives, a contradiction. In particular $S$ cannot be preserved by a reflection or by the torus.
+
+\minor{A geometric test before asking for torsion}
+Use the linear lift $v^{-2}T_v j_1$ and let $j_v^*G$ denote substitution by that lift. At simple marks on $L_v$ where $S$ and $j_vS$ are transverse, $u=(-1)^d(j_v^*G)/G$ has value one. Its derivative on $R$ is nonzero wherever the normal determinant is nonzero. In the construction on page 4 with $G=A$, this holds at every mark for general $P$. Indeed the normal derivative of $A$ is nonzero away from finitely many points by the residue formula for this pair. The marks avoid those points. At each other point the value of $P$ and its normal derivatives vary independently, so a mark with parallel normal derivatives imposes two conditions on a line.
+
+Consequently the divisor $j^*Z-Z$ for the weights from this mate is nonzero, even though its class is zero. More generally, for simple transverse marks the residue forces a nonzero derivative somewhere. Otherwise the binary minor vanishes at every root of $F|_{L_v}$, hence is divisible by it and has zero residue. Thus a symmetric $Z$ cannot pass both tests on page 1.
+
+\minor{Why the degree condition is essential}
+On a smooth surface of sufficiently high degree through $C$, take $D=mC$. On every reflected residual the divisor $i^*D$ is symmetric, since it is given by the ambient ideal of $C$ to the $m$th power. The class of the difference vanishes for the entire family. But $C$ has negative self-intersection by adjunction, so the degree along $C$ cannot match that of a positive hyperplane multiple. Such smooth surfaces exist by Bertini off $C$ and generation of the rank-two twisted conormal bundle along $C$.
+
+\sources{See \emph{Reflecting one surface}, pp.\ 2, 4--5, the \res{arguments/torus/contact_jacobians_and_hamiltonian_actions}{mixed Jacobian lemma}, the \res{investigations/trace-residue-projection-geometry/differential_trace}{trace comparison} and \href{https://arxiv.org/pdf/alg-geom/9404011}{Cattani--Dickenstein--Sturmfels, (0.3), (4.7)}. The first derivative sum is $\pm ad$ in those coordinates.}
+\newpage
+\labelhead{07\quad / \quad A PRESCRIBED THICKENING}{The degree lost by taking a difference}
+
+The difference $j^*Z-Z$ forgets the degree of $Z$. Here is a separate exact test for a specified thickening. It works on \emph{any} integral hypersurface $S$ of degree $a$ through $C$.
+
+At the generic point $\eta$ of $C$ choose a principal ideal $K\subset\OO_{S,\eta}$ of colength $m>0$. Write $J$ for its contraction to $S$, the ideal of its scheme-theoretic closure. Set $b=4m/a$. Choose a form $g$ of degree $k$ generating $K$ at $\eta$. Such forms exist by global generation for $k$ large and the hypersurface sequence. Write
+\[
+                 [\Div_S(g)]=m[C]+R_0 .
+\]
+On each normalized residual component pull back $J$ and use the \emph{image} ideal. Sum the degrees of the corresponding effective divisors, retaining the cycle multiplicities. Denote this contact by $t_J(R_0)$.
+
+\callout{\key{Exact contact test.} One always has $t_J(R_0)\ge b\deg R_0$. Equality holds precisely when $b$ is integral and a degree-$b$ form cuts out $J$ on $S$. One test generating the specified generic ideal suffices.}
+
+\minor{The geometry of the inequality}
+Blow up $J$ on $S$, writing $p:W\to S$, $J\OO_W=\OO_W(-D_0)$. This integral surface is unchanged outside finitely many points. Still write $H$ for the hyperplane pullback. We have $p_*D_0=m[C]$ and $D_0\cdot H=ab$. After dividing the pulled-back section $g$ by $D_0$, its effective residual cycle is $\widetilde R_0+E$, with $E$ contracted. The strict components have the same normalizations as downstairs, so $t_J=D_0\cdot\widetilde R_0$. Therefore
+\[
+             t_J(R_0)-b\deg R_0
+             =-(D_0-bH)^2-D_0\cdot E\ \geq\ 0.
+\]
+The first term is nonnegative by Hodge index, the second by relative ampleness of $-D_0$.
+
+Equality makes $D_0\equiv bH$. Thus no curve can be contracted and $p$ is finite. The isomorphism locus $u:U\hookrightarrow S$ has complement of codimension at least two. Since $S$ is $S_2$,
+$\OO_S\subset p_*\OO_W\subset u_*\OO_U=\OO_S$. Hence $p$ is an isomorphism. Page 8 finishes the proof.
+
+\minor{When the proposed thickening is already Cartier}
+Suppose $J=\OO_S(-Z_0)$ with cycle $mC$. In this case any test cutting $cC+R_0$ with $c>0$ works, whether or not its generic ideal matches. Intersect $Z_0-bH$ with the test section. Its degree on $H$ is zero, so
+\[
+        t_J(R_0)-b\deg R_0=-\frac{c}{m}(Z_0-bH)^2 .
+\]
+This also explains the classical genus test. By adjunction the negative square is twice the deficit of $p_a(Z_0)$ from $1+ab(a+b-4)/2$. The blowup proof above supplies a contact criterion even before Cartierness is known.
+
+\sources{See \href{https://sites.math.washington.edu/\string~jarod/papers/2nd-Part3.pdf\#page=14}{Alper--Fedorchuk--Smyth, Lemma 4.2} for Hodge on integral surfaces, or pull back to a resolution. Stacks Project \href{https://stacks.math.columbia.edu/tag/02NS}{02NS}, \href{https://stacks.math.columbia.edu/tag/02LS}{02LS}, \href{https://stacks.math.columbia.edu/tag/0E9I}{0E9I} supply the blowup, finiteness and depth facts.}
+\newpage
+\labelhead{08\quad / \quad ORDINARY AND PURE POWERS}{Why the first reflected cut always fails}
+
+To finish page 7, $J$ is now invertible on $S$. The complete-intersection Picard theorem says that numerically trivial bundles on $S$ are trivial and $H$ is indivisible. If $b=u/v$ in lowest terms then $vD_0\sim uH$. Bézout's identity would make $H$ divisible by $v$, hence $v=1$. The section for $D_0$ lifts to a form of degree $b$. Conversely that form gives equality on every normalized component by restriction.\proofdone
+
+\minor{A strict obstruction from symmetry}
+Take $g=j_v^*F$ with $j_v S\ne S$ and take $K=(g)_\eta$. The pure part of $V(F,j_v^*F)$ supported on $C$ is intrinsic and $j_v$-invariant. If equality held on page 7, this very scheme would be a complete intersection in $\PP^3$. Its saturated homogeneous ideal would have two eigen-generators. Indeed choose an eigenbasis modulo the irrelevant ideal times the ideal, lift by parity projection and use graded Nakayama. Page 6 excludes even one such equation.
+
+\callout{\key{So the first excess is strictly positive.} This excludes the canonical thickening supplied by reflection in every degree. A mate can still prescribe a different thickening.}
+
+\minor{Exactly what passing to a power has to change}
+Let $J_n$ be the contraction of $K^n$. Write $Z_n$ for the image-ideal divisor on the normalized residual components and use weighted degrees. The inclusion $J^n\subseteq J_n$ gives $Z_n\le nZ_1$. Applying page 7 to $g^n$ and dividing by $n$ yields
+\[
+ \Delta_n=\deg Z_n-nb\deg R_0
+        = n\Delta_1-\deg(nZ_1-Z_n)\ \ge0.
+\]
+The case $\Delta_n=0$ is equivalent to a mate cutting $J_n$. All the contact removed in passing to the pure power occurs where $J$ fails to be invertible, a finite set on $C$. At equality it occurs on every residual branch over each such point. Indeed $J^nJ_n^{-1}$ is then a regular ideal. If it is the unit ideal at a point, $J$ is invertible there, with inverse $J^{n-1}J_n^{-1}$.
+
+If $S$ is regular at $\eta$, the local ring is a DVR. Any mate of generic length $l$ raised to the $m$th power cuts $J_l$ by purity. Thus \emph{some} $\Delta_n$ vanishes exactly when a mate exists. At a singular generic point, length alone does not identify $K$. The criterion on page 1 permits other choices.
+
+\minor{How to recognize a successful power}
+If $J_h$ is invertible, $J_{n+h}=J_nJ_h$ by equality in codimension one and purity. Thus $\Delta_{n+h}=\Delta_n+\Delta_h$. If $\Delta_h>0$, no power succeeds, since a successful power would yield a successful common multiple. If $\Delta_h=0$, the entire sequence is periodic.
+
+\sources{\href{https://bogdanzavyalov.com/refs/Lefschetz.pdf\#page=14}{Cotner--Zavyalov, Theorem 2.5.1} applies to all projective complete intersections of dimension at least two. Compare \href{https://arxiv.org/pdf/2210.13411\#page=18}{Liu--Ruan, Prop.\ 4.16} for the arithmetic genus criterion and the \res{arguments/carriers/symbolic_flag_cartier_index}{symbolic multiplication flag} for local indices.}
+\newpage
+\labelhead{09\quad / \quad THE INTRINSIC CONTACT ORDERS}{Which points carry the weights?}
+
+Return to the setting of page 1. The reflected equation $g=j_v^*F$ gives the ideals $J_n$ on page 8. On the normalization $Y$ of $S$, write the divisor of $g$ as $A+T$, with $A$ over $C$ and $T$ the residual curve. Keep $b=4m/a$. Write $A^\#$ for Mumford's numerical pullback to $X$. It agrees with $A$ away from the exceptional curves of $X\to Y$ and is orthogonal to each of them. Its coefficients are nonnegative (page 10).
+
+\callout{\key{The limit has geometric meaning.} The rational divisor $Z_\infty=i^*A^\#$ on $R$ satisfies
+\[
+                 0\le Z_n-nZ_\infty\le W
+\]
+for one fixed effective divisor $W$ independent of $n$. The lower bound is attained above a point $P\in C\cap R_0$ on all branches there exactly when $J_n$ is invertible at $P$.}
+
+The normalized contacts $Z_n/n$ therefore converge to $Z_\infty$. Their limiting excess in degree is
+\[
+        \deg Z_\infty-b\deg R_0=-(A^\#-bH)^2.
+\]
+Indeed $A^\#\cdot H=4m=ab$, and intersecting with the strict residual is the same as intersecting with $T^\#\sim_{\mathbf Q}aH-A^\#$, by orthogonality.
+
+\minor{If there is one curve over the generic point of $C$}
+Check first for isolated points in the inverse image of $C$ on $Y$. An isolated point excludes a mate by purity of the zero divisor on $Y$. Otherwise, when there is exactly one curve over $C$, every possible $D$ on page 1 is proportional to $A^\#$ by exceptional orthogonality. Conversely $A^\#$ has full support over $C$, by connectedness of exceptional fibers and negativity (page 10).
+
+The divisor $Z_1$ is symmetric. It is the restriction of the ambient ideal of the invariant pure part on page 8. Hence all the asymmetry is carried by the effective rational divisor $E=Z_1-Z_\infty$, supported over the finitely many points where $J$ fails to be invertible.
+
+\callout{\key{One curve above $C$, no isolated points.} A mate exists exactly when
+\[
+           \deg E=\Delta_1\quad\text{and}\quad [E-j^*E]\text{ is torsion}
+\]
+where the class is taken after clearing denominators. Indeed the first condition is precisely vanishing of the limiting excess, and the second is the reflection test on $A^\#$.}
+This works even if the generic local ring is singular. The resulting mate may have a different generic ideal from any $J_n$.
+
+\minor{If several curves lie above $C$}
+Start with positive weights on those curves and extend by exceptional orthogonality. The numerical condition is linear in these weights when written as the component degrees on page 1. A single reflected equation prescribes just one choice of proportions.
+
+\sources{For the numerical pullback, see \href{https://www.numdam.org/item/PMIHES_1961__9__5_0.pdf}{Mumford, \S1}, \href{https://arxiv.org/pdf/1011.2847\#page=20}{Boucksom--de Fernex--Favre, Thm.\ 2.22(ii)} and the \res{arguments/carriers/numerical_surface_pullback}{project's numerical pullback argument}. Page 10 proves the assertions for orders on the actual residual branches.}
+\newpage
+\labelhead{10\quad / \quad PROOF OF THE CONTACT LIMIT}{What happens on a single branch}
+
+Write $\mu:X\to Y$ and $\nu:Y\to S$. On a connected exceptional fiber, the negative of the intersection matrix is positive definite with nonpositive off-diagonal entries. Its inverse has strictly positive entries, by the usual negative-part argument followed by propagation along the connected graph. Hence the numerical pullback of an effective curve through the center is positive on every exceptional component there. In particular two distinct effective curves meeting at a point of $Y$ have positive local numerical intersection there.
+
+\minor{The lower bound and its equality case}
+A nonzero local element $f$ of $J_n$ pulls back to $Y$ with divisor $nA+V$, $V\ge0$. Its divisor on $X$ is $nA^\#+V^\#$. Restricting to the lifted residual gives the lower bound whenever the restriction of $f$ is nonzero. Invertibility gives equality by taking a generator.
+
+Conversely, choose one general local combination of generators at $P$ attaining the minima on all residual branches. At any point of $\nu^{-1}(P)$ on $T$, equality forces $V$ to miss that point by the positivity just proved. At the remaining points, $g^n$ in a local frame already has divisor exactly $nA$ nearby. Adding a general scalar multiple of it ensures the same for $f$ at those points, retaining the minima. Thus $f$ cuts only $C$ near $P$, with generic colength $nm$ by pushforward. Since $(f)\subseteq J_n$ with the same generic length, purity of the principal divisor gives equality at $P$.
+
+\minor{A uniform upper bound}
+Choose $d$ clearing denominators. For $l$ large the integral divisor $L=d(lH-A^\#)$ is nef. Indeed $aH-A^\#$ is linearly equivalent over $\mathbf Q$ to the effective $T^\#$, has zero degree on exceptional curves, and only its finitely many nonexceptional components can require extra hyperplanes.
+
+Fix a very ample $U$ on $X$ and put $M=K_X+3U$. Kodaira vanishing and regularity give generation of $M+rL$ for every $r\ge0$. Choose an effective divisor $V_0\sim tH-M$ avoiding the generic point of the strict residual, by twisting $\mu_*\OO_X(-M)$ for $t$ large. At any lifted branch choose a section of $M+rL$ nonzero there. Multiplying by the section of $V_0$ and the canonical section of $rdA^\#$ produces a section of $(t+rdl)H$ on $X$. It descends to $Y$ by normality, with contact $rd Z_\infty+i^*V_0$ there.
+
+Multiply locally by a fixed conductor element nonzero on the generic residual. The product belongs to $J_{rd}$, since even after division by $g^{rd}$ at $\eta$ it descends by the conductor. This adds only bounded contact. For the finitely many remainders modulo $d$, use $J_{rd}J_s\subseteq J_{rd+s}$ and add fixed orders from $J_s$. There are only finitely many branches over $C$, so the bounds combine into $W$.\proofdone
+
+\minor{The remaining question}
+For surfaces with the properties on pages 1 and 5, the point divisor on page 5 recovers any weights satisfying the degree equalities. To exclude an STCI one would have to rule out positive weights whose nonzero difference becomes principal after a multiple. When only one curve lies above $C$, page 9 fixes this divisor in advance. For several curves, treating the weights of the reflected cut as the only choice would leave a gap.
+
+\sources{\href{https://www.math.stonybrook.edu/\string~roblaz/Reprints/Laz.PAG.Chapt1.pdf\#page=101}{Lazarsfeld, Positivity I, Example 1.8.23} gives the adjoint generation used here. The residual is generically off the conductor because $S$ is smooth off $C$.}
+\end{document}

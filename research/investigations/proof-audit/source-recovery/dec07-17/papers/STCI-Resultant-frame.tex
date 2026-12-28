@@ -1,0 +1,225 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,left=0.94in,right=0.94in,top=0.91in,bottom=0.90in,headheight=23pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{xcolor,booktabs,array,microtype,fancyhdr,hyperref}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\newcommand{\Lin}{M_{\mathrm{lin}}}
+\newcommand{\Nd}{M_{\mathrm{nd}}}
+\newcommand{\Wh}{\mathcal W}
+\newcommand{\Ms}{\overline M}
+\newcommand{\CC}{\mathcal C}
+\definecolor{rust}{HTML}{B64E2E}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{sea}{HTML}{006D6B}
+\definecolor{grey}{HTML}{496172}
+\definecolor{mist}{HTML}{EBF5F2}
+\definecolor{rulecol}{HTML}{ACC6C7}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Resultant coordinates in general position},pdfauthor={Research notes on the rational quartic}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{1.8em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}\textbf{STCI}\quad\color{grey}Geometry of complete intersections}
+\fancyhead[R]{\sffamily\small\color{grey}Plane--quadric case \quad $(1,2)$}
+\fancyfoot[L]{\sffamily\small\color{grey}Resultant coordinates in general position}
+\fancyfoot[R]{\sffamily\small\color{sea}\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{p#1}%
+{\color{sea}\sffamily\bfseries\small #1\quad / \quad #2\par}
+\vspace{2pt}{\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont #3\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\color{sea}\sffamily\bfseries\large #1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{10pt}
+\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\pagenote}[1]{\vfill{\color{rulecol}\hrule height .45pt}\vspace{4pt}{\color{grey}\small #1\par}}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Aff}{\mathbf A}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\Cyc}{\operatorname{Chow}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\trop}{\operatorname{Trop}}
+\newcommand{\ini}{\operatorname{in}}
+\newcommand{\qq}{\mathbin{/\mkern-6mu/}_{\mathrm{Ch}}}
+\newcommand{\sch}{sch\"on}
+\newcommand{\hubs}{h\"ubsch}
+
+\newcommand{\res}[2]{\href{#1}{#2}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1}{#2}}
+\newcommand{\Disc}{\operatorname{Disc}}
+\newcommand{\mult}{\operatorname{mult}}
+\newcommand{\pr}{\mathbf P}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\supp}{\operatorname{supp}}
+\begin{document}
+\color{ink}\raggedbottom
+\sect{01}{THE AMBIENT SPACE}{Resultant coordinates in general position}
+{\large Comparing the resultant coefficients separates the double contact in the earlier example. A different contact occurs within the space of equations for a single conic. It survives every further finite collection of divisors pulled back from the output.\par}
+
+\sub{Which projective space?}
+Work over an algebraically closed field of characteristic zero with trivial valuation. Modulo the coordinate torus, normalize the full-support plane and write
+\[
+ H=\sum_{i=0}^3 x_i,\qquad Q=\tfrac12 x^tAx,\quad A=A^t,\qquad
+ c_{ij}=Q(e_i-e_j).
+\]
+The input frame requires the ten upper-triangular entries of $A$ to be nonzero and pairwise distinct. The Chow form on test lines is $R=Q(y)$ with $y_i=\sum_j p_{ij}$ and $p_{ji}=-p_{ij}$. It depends only on $Q|_{H=0}$, hence on the six $c_{ij}$.
+
+Quadrics in the six Pl\"ucker coordinates have 21 monomials and one relation on $\Gr(2,4)$. Eliminate $p_{03}p_{12}=p_{02}p_{13}-p_{01}p_{23}$. The resulting twenty monomials $Z_j$ give the ambient $\PP^{19}$ of the quadratic embedding. The Chow form represents a hyperplane in this space. For the fixed plane its coefficient point lies in a linear $\PP^5$ of the dual.
+
+\fact{In the ambient $\PP^{19}$ take the twenty coordinate hyperplanes together with
+\[
+ \sum_j Z_j=0,\qquad R=\sum_j R_jZ_j=0 .
+\]
+These 22 hyperplanes are in linear general position precisely when $R_j\ne0$ and $R_j\ne R_k$ for $j\ne k$. Expanding maximal minors along coordinate rows gives these two tests.}
+
+\sub{The frame matters}
+Fix the sum \emph{after} choosing the basis. For a reference $\sum b_j Z_j$ with all $b_j\ne0$, compare $R_j/b_j$. We use the ordinary monomials. Doubling all mixed monomials, as in the input frame, gives the same conclusions below. Both key comparisons involve coefficients of the same type.
+
+In particular the ambient sum is an extra choice. Reducing $(\sum_{i<j}p_{ij})^2$ by the stated relation makes its $p_{01}p_{23}$ coefficient zero. That reduced square cannot serve as a frame.
+
+One can also keep the specified lift $Q(y)$ in all 21 monomials in $\PP^{20}$. Its comparisons include the two below and the difference giving the reduced $p_{01}p_{23}$ coefficient. The proofs apply there too. In the expansion in two rows $u,v$ of a line basis, $u_i^2v_j^2$ and $u_j^2v_i^2$ have identical coefficients. Demanding literal distinctness in that list gives the empty open.
+
+\pagenote{See \res{https://arxiv.org/abs/1508.07219}{B\"urgisser--Kohn--Lairez--Sturmfels, \emph{Computing the Chow Variety of Quadratic Space Curves}}, \S1, for the ambient space and \res{https://arxiv.org/abs/math/0501227}{Hacking--Keel--Tevelev, \S1} for arrangements. All assertions below concern ordered presentations with this plane normalization.}
+
+\sect{02}{THE FIRST CONTACT}{The comparison that detects the old double}
+Write $R_{ij,kl}$ for the ordinary coefficient of $p_{ij}p_{kl}$. Two mixed coefficients give
+\[
+ \begin{aligned}
+ R_{01,03}&=c_{01}+c_{03}-c_{13},\\
+ R_{01,12}&=c_{02}-c_{01}-c_{12},\qquad
+ h=R_{01,03}-R_{01,12}.
+ \end{aligned}
+\]
+The earlier flat had $A_{00}=1$ and two free parameters $t,s$, with
+\[
+ A=\begin{pmatrix}
+ 1&t&1&t\\
+ t&4t-4&2t+s-2&2t+s-2\\
+ 1&2t+s-2&2s&s\\
+ t&2t+s-2&s&0
+ \end{pmatrix}.
+\]
+On it $R_{01,03}=s-1$ and $R_{01,12}=s-t+1$. Thus
+\[
+ \boxed{h=t-2,\qquad D=A_{00}A_{11}-A_{01}^2=-(t-2)^2.}
+\]
+At $(t,s)=(2,3)$ these coefficients coincide at $2$. Their zero loci alone missed the contact.
+
+\sub{Checking all the new comparisons together}
+Along $t=2$, work where the only boundary equations through the point besides output tests are the four $z_i$ below and $D$. This includes $s=3$ even with all the optional minors on p.\ 3. Renormalize by $2c_{01}=1$ and put
+\[
+ \begin{gathered}
+ z_1=A_{33},\quad z_2=A_{02}-A_{00},\quad z_3=A_{03}-A_{01},\quad z_4=A_{13}-A_{12},\\
+ \xi=A_{11}-3A_{01}+2A_{00},\qquad L=A_{11}-4A_{01}+4A_{00}.
+ \end{gathered}
+\]
+The $z_i$ and the five remaining $c$'s are affine coordinates. In homogeneous coordinates the matrix of $(z_1,\ldots,z_4,2c)$ has determinant $8$ in lexicographic order. With $Z=R_{01,23}$ in the reduced basis, direct expansion gives
+\[
+ \xi=h-z_2+z_3-z_4,\qquad D=L-\xi^2,\qquad
+ L=z_1-4z_2+2z_3-4z_4+2c_{12}-2c_{23}+2Z.
+\]
+All vanishing output tests are linear in $c$ after centering. For weights admitting a torus solution, choose a basis of these tests in descending weight order, favoring $h$ in a tie. It includes $h$, since higher-weight forms cannot span it. Each dependent test has an initial equation eliminating its own variable.
+
+The only nonlinear graph equation is $D-L+\xi^2=0$. Each product involving a $z_i$ in the square has higher weight than its linear term. The only possible nonlinear initial term is therefore $h^2$. Alone it has no torus zero. In a tie there must be an independent linear term, since $h$ has positive weight. The initial equations have full rank.
+
+\pagenote{Dividing by the minimum powers of the parameter gives a smooth family along this special fiber. Flatness there rules out any extra equations from saturation. This checks all weights centered over the indicated stratum, including coincidences of other output marks.}
+
+\sect{03}{THE SECOND CONTACT}{A double invisible to the resultant}
+Now impose both frames, all nonzero Chow coordinates and the exclusion of $D=0$. The calculation allows all individual Newton face tests and all non-identically-zero square minors of $K$ below. It also allows distinctness after taking any finite list of common positive powers of the ten input marks.
+
+\sub{A boundary point}
+\[
+ A_\dagger=
+ \begin{pmatrix}
+ 1&2&8&3\\
+ 2&4&7&1\\
+ 8&7&10&9\\
+ 3&1&9&0
+ \end{pmatrix},
+ \qquad
+ K=\begin{pmatrix}A&\mathbf 1\\ \mathbf 1^t&0\end{pmatrix},
+ \qquad \mathbf 1=(1,1,1,1)^t .
+\]
+Here $2c=(1,-5,-5,0,2,-8)$ in lexicographic order. The input marks have exactly one zero and one coincidence. The determinants of $A_\dagger$ and $K_\dagger$ are $729$ and $-77$ respectively, so the quadric and plane conic are smooth.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.17}
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Test} & \textbf{Vanishing conditions at the displayed point}\\
+\midrule
+Input frame & $a=A_{33}=0,\quad b=A_{13}-A_{00}=0$\\
+Minors of $K$ of size two & $D=0$ only\\
+Minors of $K$ of size three & Bordered principal minor on $12$, equal to $-2c_{12}$\\
+Larger minors & None\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\sub{Three output tests and the binary quadric}
+Use $2c_{01}=1$ again. The following three functions in the output frame vanish,
+\[
+ p=c_{12},\qquad q=c_{02}-c_{03},\qquad h=R_{01,03}-R_{01,12}.
+\]
+Here $q$ compares square coefficients. Put $r=2c_{01}-c_{13}=h+q-p$. In the basis $e_1-e_0,e_1-2e_0$ the binary block of $A$ has Gram matrix
+\[
+ \begin{pmatrix}1&\xi\\ \xi&L\end{pmatrix},\qquad
+ \boxed{D=L-\xi^2,\qquad L=a-2b+2(h+q-p).}
+\]
+Thus the five linear equations $a=b=p=q=h=0$ force $D=-\xi^2$.
+
+\fact{\textbf{Why the output cannot see the motion.} Replace $Q_\dagger$ by
+$Q_\dagger+\lambda H(x_0+2x_1)$. This preserves the entire intersection ideal, every Chow coordinate, and both input equalities $a=b=0$. Along the line $\xi=-\lambda$ and $D=-\lambda^2$. The next page verifies the doubling in the full space.}
+
+\pagenote{The accompanying exact check enumerates all 251 square minors, including transposes and the permanent zero. The ten upper entries are nonnegative integers with only one zero. Further common powers introduce no new prime through this point.}
+
+\sect{04}{THE WHOLE STRATUM}{Why further output divisors cannot suffice}
+\fact{\textbf{Claim.} Start with the open on p.\ 3, including the comparison tests in both frames. Further delete any finite collection of hypersurfaces depending only on the resultant, keeping a nonempty open. This open still has a nonreduced intrinsic initial degeneration.}
+
+\sub{All nine parameters}
+On $2c_{01}=1$ take the nine affine coordinates
+\[
+ (a,b,p,q,h,\xi,u,v,y),\qquad u=c_{03},\quad v=c_{23},\quad y=A_{22}.
+\]
+Indeed these give all $c$'s and $L$. Changing basis back gives
+\[
+ A_{00}=1-2\xi+L,\qquad A_{01}=2-3\xi+L,\qquad
+ A_{11}=4-4\xi+L.
+\]
+The other diagonal entries are $y,a$, and $A_{ij}=(A_{ii}+A_{jj})/2-c_{ij}$ recovers all remaining entries. In particular all functions pulled back from the output depend only on $p,q,h,u,v$.
+
+\sub{An intrinsic weight}
+The coordinate ring is a localization of the polynomial chart. Distinct deleted prime factors form a basis of units modulo constants. Give $a,b,p,q,h,D$ weight one. For each other output prime $f$, use its order along $p=q=h=0$, the least total degree in those three variables with nonzero coefficient in $k[u,v]$. All remaining primes have weight zero. By p.\ 3 these remaining factors are units at a general point of $a=b=p=q=h=\xi=0$.
+
+In the ray chart put $a=\tau$ and $(b,p,q,h,D)=\tau(B,P,J,N,E)$ with all five ratios invertible. The determinant equation becomes
+\[
+ \boxed{\xi^2=\tau\big(1-2B+2(N+J-P)-E\big).}
+\]
+A further output prime of weight $m$ gives the regular expression $\tau^{-m}f(\tau P,\tau J,\tau N,u,v)$. At $\tau=0$ this is a nonzero polynomial independent of $\xi$. Inverting finitely many such polynomials leaves a nonempty open, even if the added tests vanish at the matrix on p.\ 3.
+
+\sub{The scheme structure survives}
+The weight-zero input entries together with $a$ recover the affine chart, so there are no unrecorded parameters. The displayed monic equation is saturated in $\tau$ and stays so after localization. The orbit intersection is a nonempty open of
+\[
+ \Aff^3_{u,v,y}\times(\G)^5_{B,P,J,N,E}\times
+ \operatorname{Spec}k[\xi]/(\xi^2).
+\]
+The intrinsic initial degeneration has one further torus factor. This excludes \sch ness in every torus embedding. A remedy must distinguish lifts of the same plane conic.
+
+\pagenote{The general criteria are \res{https://www.ma.imperial.ac.uk/~dhelm/monodromy.pdf}{Helm--Katz, Prop.\ 3.10} and \res{https://arxiv.org/abs/0902.2009}{Luxton--Qu, Lemma 2.13}. The specific contacts are calculations in these charts. The obstruction uses the deletion of the binary discriminant $D=0$. It does not apply to the linear arrangement alone.}
+\end{document}

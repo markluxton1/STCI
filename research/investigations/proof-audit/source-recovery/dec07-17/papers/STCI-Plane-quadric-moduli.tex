@@ -1,0 +1,250 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,left=0.94in,right=0.94in,top=0.91in,bottom=0.90in,headheight=23pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{xcolor,booktabs,array,microtype,fancyhdr,hyperref}
+\usepackage{tikz}
+\definecolor{rust}{HTML}{B64E2E}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{sea}{HTML}{006D6B}
+\definecolor{grey}{HTML}{496172}
+\definecolor{mist}{HTML}{EBF5F2}
+\definecolor{rulecol}{HTML}{ACC6C7}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Plane-quadric intersections and their orbit closures},pdfauthor={Research notes on the rational quartic}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{1.8em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}\textbf{STCI}\quad\color{grey}Geometry of complete intersections}
+\fancyhead[R]{\sffamily\small\color{grey}13 December 2026}
+\fancyfoot[L]{\sffamily\small\color{grey}Plane--quadric intersections}
+\fancyfoot[R]{\sffamily\small\color{sea}\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{p#1}%
+{\color{sea}\sffamily\bfseries\small #1\quad / \quad #2\par}
+\vspace{2pt}{\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont #3\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\color{sea}\sffamily\bfseries\large #1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{10pt}
+\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\pagenote}[1]{\vfill{\color{rulecol}\hrule height .45pt}\vspace{4pt}{\color{grey}\small #1\par}}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Aff}{\mathbf A}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\Cyc}{\operatorname{Chow}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\trop}{\operatorname{Trop}}
+\newcommand{\ini}{\operatorname{in}}
+\newcommand{\qq}{\mathbin{/\mkern-6mu/}_{\mathrm{Ch}}}
+\newcommand{\sch}{sch\"on}
+\newcommand{\hubs}{h\"ubsch}
+
+\newcommand{\res}[2]{\href{#1}{#2}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1}{#2}}
+\newcommand{\Disc}{\operatorname{Disc}}
+\newcommand{\mult}{\operatorname{mult}}
+\newcommand{\pr}{\mathbf P}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\supp}{\operatorname{supp}}
+\begin{document}
+\color{ink}\raggedbottom
+\sect{01}{THE QUOTIENT}{Plane--quadric intersections}
+{\large The plane provides a frame for the entire torus orbit. In that frame the intersection is a conic, and remembering the quadric adds four parameters.\par}
+
+Work over an algebraically closed, trivially valued field $k$ of characteristic zero. For ordered equations keep all input and Chow coordinates nonzero. Require Newton nondegeneracy of each input on every face. Write $M$ for this quotient and $M_0$ for the quotient with just the coordinate conditions.
+
+\sub{One representative per orbit}
+For a plane $\sum h_i X_i=0$, the substitution $x_i=h_iX_i$ is independent of the common scale in projective space. The plane becomes $H=\sum_{i=0}^3 x_i=0$. Its stabilizer in $T=(\G)^4/\G$ is trivial. For the transformed quadric $Q$, put
+\[
+ s_i=Q(e_i),\qquad c_{ij}=Q(e_i-e_j)\quad(i<j).
+\]
+The ten evaluations are linear coordinates on the vector space of quadrics. Indeed,
+\[
+ Q=H\sum_i s_i x_i-\sum_{i<j}c_{ij}x_i x_j,\qquad
+ q_c=Q|_{H=0}=-\sum_{i<j}c_{ij}x_i x_j\bigg|_{H=0}.
+\]
+Evaluations at the six vertices $[e_i-e_j]$ of the four coordinate lines on the plane identify its conic space with $\PP^5_c$. Nonzero $c_{ij}$ guarantee a proper intersection.
+
+\fact{\textbf{The map to conics.} Both $M\subset M_0\subset\PP^9_{[s:c]}$ are smooth, very affine and nine-dimensional. Let $W\subset\PP^5_c$ be the complement of the Chow hyperplanes on p.\ 3. Then
+\[
+ \operatorname{im}(M_0\to W)=W,\qquad
+ \operatorname{im}(M\to W)=W\setminus\nu_2((\PP^2)^\vee).
+\]
+Every nonempty fiber is open in $\Aff^4$. In particular, pairs of distinct lines occur in $M$.}
+
+\sub{Why precisely the double lines drop out}
+Set $c_{02}=1$. Varying $s$ gives every lift of $q_c$. On a coordinate vector subspace $E$ this gives all symmetric extensions of $q_c|_{E\cap\ker H}$ by one row and column. A nonsingular extension exists exactly when the restriction has corank at most one. A new row can pair with one radical direction, and a radical of dimension two always leaves a kernel.
+
+For $\dim E\le3$ the vertex evaluations suffice. For $E=k^4$ the criterion is $\rk q_c\ge2$. The finitely many nonempty opens in $\Aff^4_s$ meet, including the coefficient conditions. Those linear conditions alone can be satisfied for every $[c]\in W$.
+
+\pagenote{The image of $M$ is itself nonaffine. The double lines form a Veronese surface meeting $W$ since squares span the space of conics. Its removal has codimension three in $W$. See the \res{https://stacks.math.columbia.edu/tag/0BCQ}{Stacks Project, \S31.17} on complements of affine opens.}
+
+\sect{02}{THE UNIVERSAL AMBIENT SPACE}{What the orbit closure adds}
+Let $B$ be the unquotiented open of triples consisting of the two equations and their Chow form. The plane coefficients identify $B\simeq M\times T$. Fix $[Q]\in M$ and use $[u_0:\dots:u_3]$ for the coefficients of the plane along its orbit. In the original variables the equations are
+\[
+ H_u(X)=\sum u_iX_i,\qquad Q_u(X)=Q(u_0X_0,\dots,u_3X_3).
+\]
+Use the same construction for $M_0$. It makes no choice of a point of the conic.
+
+\sub{Closing the orbit in all three projective factors}
+The first factor already gives $\PP^3_u$ and the second extends over it, since all square coefficients are nonzero. The Chow factor adds a rational map. For Pl\"ucker coordinates $p_{ij}$ of a test line, its Chow form is evaluated by substituting $u_i u_j p_{ij}$ for $p_{ij}$ in the normalized Chow form on p.\ 3. Set $z_{ij}=u_i u_j$. Thus the varying Chow coordinates are constant multiples of
+\[
+ z_{ij}^2,\qquad z_{ij}z_{ik},\qquad u_0u_1u_2u_3.
+\]
+These recover the full second Veronese of $[z]$, since products for disjoint pairs coincide and the multipliers are nonzero. The joint closure is therefore the graph closure of
+\[
+ \PP^3_u\dashrightarrow\PP^5,\qquad [u]\longmapsto [u_i u_j]_{i<j}.
+\]
+Its base ideal is the reduced ideal of the four coordinate points. For example, on $u_0=1$ it is $(u_1,u_2,u_3)$. The graph construction gives the blowup, including its scheme structure.
+
+\fact{\textbf{Compactified fibers over the open base.} With the parameter $[Q]$ retained, the ambient family and its closed conic subfamily are
+\[
+ M\times\Bl_{\{e_0,e_1,e_2,e_3\}}\PP^3_u
+ \quad\supset\quad
+ \mathcal C=\{([Q],u):H(u)=Q(u)=0\}.
+\]
+The plane misses every blowup center. Blowing down identifies each conic with the original plane section in normalized coordinates. The inverse frame change is $X_i=u_i/h_i$.}
+
+\sub{Two different boundaries}
+In the Segre embedding the orbit polytope is $3\Delta+2\Delta(2,4)$, where $\Delta=\operatorname{conv}(e_i)$ and $\Delta(2,4)=\operatorname{conv}(e_i+e_j)_{i<j}$. Its twelve vertices are the permutations of $(5,2,0,0)$. Each maximal normal cone selects the largest and second-largest coordinates in order. The four exceptional planes belong to the ambient fibers. They do not parametrize conics in the base.
+
+\pagenote{Compare \res{https://arxiv.org/abs/math/0501227}{Hacking--Keel--Tevelev, \emph{Compactification of the moduli space of hyperplane arrangements}}, Introduction, for the visible contour construction. The orbit calculation here is for plane--quadric triples. For the graph as a blowup see \res{https://stacks.math.columbia.edu/tag/01OF}{Stacks, Tag 01OF}.}
+
+\sect{03}{THE ORIGINAL DIVISORS}{The complete list in the plane frame}
+Write $p_{ij}=v_iw_j-v_jw_i$ for a test line. Its intersection with the plane has coordinates $y_i=\sum_jp_{ij}$ when $y\ne0$. The Chow form extends to all lines by the formula
+\[
+ R_c(p)=Q(y)=-\sum_{i<j} c_{ij}y_i y_j \pmod{p_{01}p_{23}-p_{02}p_{13}+p_{03}p_{12}}.
+\]
+\sub{Thirty hyperplanes in a standard Pl\"ucker basis}
+Let $S_1=c_{01}+c_{23}$, $S_2=c_{02}+c_{13}$ and $S_3=c_{03}+c_{12}$. Use $c_{ji}=c_{ij}$. Eliminate $p_{03}p_{12}$ using the displayed relation. Up to nonzero scalars the following are exactly the linear forms required to be nonzero.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{@{}p{.32\linewidth}p{.49\linewidth}r@{}}
+\toprule
+\textbf{Origin} & \textbf{Linear forms} & \textbf{Count}\\
+\midrule
+Input squares & $s_i$ & 4\\
+Input cross terms & $s_i+s_j-c_{ij}$ & 6\\
+Chow squares & $c_{ij}$ & 6\\
+Chow pairs sharing $i$ & $c_{ij}+c_{ik}-c_{jk}$, $j<k$, $i\notin\{j,k\}$ & 12\\
+Chow pairs, four indices & $2S_r-S_j-S_k$, $\{r,j,k\}=\{1,2,3\}$, $r=1,2$ & 2\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last weight has multiplicity two. In two rows of line coordinates all three forms of the last type occur, giving 31 hyperplanes in total. The conclusions hold in either convention.
+
+\sub{Eleven additional hypersurfaces for Newton nondegeneracy}
+Let $A=\operatorname{Hess}(Q)$, so $A_{ii}=2s_i$ and $A_{ij}=s_i+s_j-c_{ij}$. The face on $I$ has matrix $A_{I,I}$. Testing all faces requires all principal minors nonzero. Beyond the four diagonal entries there remain six quadrics, four cubics and one quartic.
+
+Only $M$ removes these determinants. The conic may be singular in either open.
+
+\fact{\textbf{A singular conic in the interior.} Take
+\[
+ Q=H(H+2x_3)+(x_1+2x_2+3x_3)(-2x_1-x_2+3x_3).
+\]
+Here $c=(-2,-2,9,1,10,4)$ in lexicographic order. All linear tests pass. The eleven principal determinants in order of size are $-8,-8,32,-5,-49,-97$, then $-18,-146,-146,-62$, then $36$. The two lines on the plane meet at $[-1:3:-3:1]\in T$.}
+
+\pagenote{For the face criterion see \res{https://arxiv.org/abs/2204.04556}{\v Spenko--Van den Bergh, \emph{On the GKZ discriminant locus}}, Prop.\ 1.1. For quadrics the criterion also follows directly by taking the support of a kernel vector.}
+
+\sect{04}{THE PARAMETER SPACE}{Where the two opens differ}
+\sub{The arrangement complement is h\"ubsch}
+The ten forms $s_i,c_{ij}$ are a basis. Each circuit
+$\{s_i,s_j,c_{ij},s_i+s_j-c_{ij}\}$ links its four members. Together these circuits connect the basis, and each further form belongs to a circuit with its basis support. Thus the projective arrangement is essential and connected. By Hacking--Keel--Tevelev, Theorem 1.12, $M_0$ is \hubs{} and its log canonical compactification is a visible contour.
+
+\sub{A tangent pair of boundary divisors in $M$}
+Normalize $c_{02}=1$ and set $c=c_{01}$, $d=s_0-s_1-c$, $D=\det A_{\{0,1\},\{0,1\}}$. On the coordinate line $x_2=x_3=0$, $c=0$ says the section passes through $[e_0-e_1]$. The discriminant $D=0$ says the quadric has a double root on that line. Direct expansion gives
+\[
+ D=4s_0s_1-(s_0+s_1-c)^2=4s_1c-d^2,\qquad (c,D)=(c,d^2).
+\]
+The determinant boundary touches the Chow boundary along $c=d=0$. Their intersection is generically doubled. Before normalizing $c_{02}$, the following quadric lies on just these two divisors among the lists on p.\ 3.
+\[
+ Q_*=H^2+x_0x_2+3x_0x_3+3x_1x_2+x_1x_3+x_2x_3.
+\]
+Indeed $s_i=1$ and $c_{ij}=(0,-1,-3,-3,-1,-1)$ in lexicographic order. The four principal minors of size three are $-8,-8,12,12$ and $\det A=176$. The plane conic has Hessian determinant $56$ after eliminating $x_0$.
+
+\sub{Why the double structure survives in the intrinsic torus}
+In the affine chart all the deleted equations are distinct primes up to scale. For the symmetric determinant this follows from the irreducible corank-one orbit closure and simple vanishing at a corank-one matrix. Unique factorization gives the deleted primes as a basis of units modulo scalars, discarding the normalizing constant. They include coordinates generating the affine chart.
+
+Give $c,D$ weight one and every other unit generator weight zero. Replace $c,D$ by $tC,tE$ with $C,E$ invertible. Elimination gives
+\[
+ d^2=t(4s_1 C-E).
+\]
+The graph equations of all other units just localize the remaining chart. The displayed equation is monic in $d$, hence flat over $t$ before and after localization. At $t=0$ a nonzero square-zero class remains near $Q_*$. This proves that $M$ fails \sch ness in every torus embedding. The same obstruction persists in $B=M\times T$.
+
+The missing first-order function is $d=\partial_1 Q(e_0-e_1)$. It changes under $Q\mapsto Q+HL$ even when the conic stays fixed. We have kept its zero locus in the open wherever the original tests allow it.
+
+\pagenote{\res{https://arxiv.org/abs/math/0702505}{Hacking--Keel--Tevelev, Thm.\ 1.12} gives the arrangement result. \res{https://www.ma.imperial.ac.uk/~dhelm/monodromy.pdf}{Helm--Katz, Prop.\ 3.10} tests smoothness of all initial degenerations. \res{https://arxiv.org/abs/0902.2009}{Luxton--Qu, Lemma 2.13} passes \sch ness in any closed torus embedding to the intrinsic torus.}
+
+\sect{05}{THE FAMILY OF CURVES}{Remembering the limiting conic}
+\sub{The graph over the plane frame}
+Keep the plane coefficients nonzero, so that the frame remains available. Allow the other coordinates to reach their boundary. The projective graph of the restriction map is
+\[
+ \Gamma_H=\{([s:c],[z])\in\PP^9\times\PP^5 : c\in kz\}
+ =\Bl_{\{c=0\}}\PP^9.
+\]
+The center is the $\PP^3$ of quadrics $HL$. Since the Chow coordinates are linear in $c$ and span its dual, this is also the framed intersection graph. Projection to $[z]$ is a $\PP^4$-bundle, with fiber $\PP(k^4\oplus kz)$. For $Q=HL$ the point $[z]$ records the limiting conic even though the two specialized equations vanish on the whole plane.
+
+Pull the universal divisor $q_z(x)=0$ on $\PP^5\times\{H=0\}$ back to $\Gamma_H$. This gives a flat family over the graph since each nonzero plane quadratic is a regular equation on the plane. The total space is smooth, as the universal divisor is a projective bundle over the plane and the graph projection is smooth. This describes a compactification in the frame, without identifying it with a compactification of the quotient by limiting orbits.
+
+\fact{\textbf{The three spaces.} Over $M$ the quotient has dimension nine, its universal ambient torus $B$ has dimension twelve, and the incidence $\mathcal C^\circ=\mathcal C\cap B$ has dimension ten. The last space is smooth even over singular conics. Individual conics are fibers of a flat morphism.}
+
+\sub{Which characters detect a point on the conic?}
+Let $V$ be either base $M_0$ or $M$, with any further finite collection of divisors removed from the base alone. Take $V$ nonempty. These bases are localizations of a polynomial ring in the chart $c_{02}=1$. Set $Y=\mathcal C^\circ|_V$. The character lattice of its intrinsic torus is
+\[
+ \OO(Y)^*/k^*=(\OO(V)^*/k^*)\oplus
+ \left\langle x_1/x_0,\,x_2/x_0,\,x_3/x_0\right\rangle_{\Z}.
+\]
+To see this, work over $K=k(V)$. Each coordinate line cuts one closed point $D_i$ of degree two on the generic projective conic. Indeed restriction to a line gives a general binary quadratic, with nonsquare discriminant over the coefficient field. One can first work before normalizing scale, a purely transcendental extension. The four points are disjoint by the vertex conditions.
+
+A unit on $Y$ has generic divisor $\sum n_iD_i$ with $\sum n_i=0$. Divide by $\prod x_i^{n_i}$ to obtain an element of $K^*$, since the generic projective conic is geometrically integral. It is a unit on $V$ by faithfully flat descent. Every fiber meets the torus since no coordinate line is a component. Disjointness also proves independence of the three ratios.
+
+\pagenote{For flatness see \res{https://stacks.math.columbia.edu/tag/0470}{Stacks, Tag 0470}. The boundary-divisor method for units is discussed by \res{https://arxiv.org/abs/1808.02742}{Chen--Vemulapalli--Zhang, \emph{Computing unit groups of curves}}, \S3. Here the calculation uses the generic conic over $K$.}
+
+\sect{06}{A SEPARATE TEST}{A double line in the initial family}
+{\large If the goal is \sch ness of the incidence $Y$ itself, deleting further divisors on the parameter space alone can never suffice. This holds even over the \hubs{} arrangement complement.\par}
+
+\sub{Five original coordinates fix a double line at the boundary}
+In the order $01,02,03,12,13,23$ take $c_*=(0,1,1,1,1,0)$. Then
+\[
+ q_{c_*}=-(x_0+x_1)(x_2+x_3)=(x_0+x_1)^2\quad\text{on } H=0.
+\]
+This conic lies on the boundary of both opens. Five independent Chow coordinates from p.\ 3 vanish at $c_*$. They are
+\[
+ c_{01},\quad c_{23},\quad c_{01}+c_{02}-c_{12},\quad
+ c_{01}+c_{03}-c_{13},\quad c_{23}+c_{02}-c_{03}.
+\]
+Take $c(t)=c_*+t\dot c$ with $\dot c_{02}=0$ and $s(t)=s_*$ constant. Choose the other five direction entries and four $s_*$ algebraically independent over $k$ in an extension field. The generic point then belongs to every $V$ under consideration. Orders on its units define an integral weight $w$ with nonempty $\ini_w V$. The five forms have weight one. All four cross coefficients $c_{02},c_{03},c_{12},c_{13}$ have weight zero.
+
+\sub{The whole initial scheme}
+By p.\ 5 the intrinsic ambient torus of $Y$ is the product of that of $V$ with $T$. Give the point coordinates weight zero. On the flat torus degeneration of the base, each original $c_{ij}$ extends as $t^{w(c_{ij})}$ times an invertible coordinate. On the special fiber the five forms vanish, forcing the six extended entries to be exactly $c_*$ since $c_{02}=1$. This holds scheme-theoretically.
+
+Pull the torus part of the universal conic back by these six extended entries. The map lands in the affine chart of plane conics throughout. The pullback is flat over the degenerating base and thus over the parameter $t$. In particular its equations are saturated in $t$, and away from zero it agrees with the rescaled incidence. Consequently
+\[
+ \boxed{\displaystyle
+ \ini_{(w,0)}Y=\ini_w V\ \times\ V_{H\cap T}\big((x_0+x_1)^2\big).}
+\]
+The second factor is a genuine double line on the torus, with reduced points $[1:-1:r:-r]$ for $r\ne0$. The nonreduced initial scheme rules out \sch ness of $Y$ in any embedding.
+
+\sub{The distinction for the moduli problem}
+The function $(x_0+x_1)/x_0$ detects the transverse direction in this example. Its zero locus on $H$ is the line joining the opposite vertices $[e_0-e_1]$ and $[e_2-e_3]$. Making it a unit would remove points from the generic conic, changing the family.
+
+\fact{The obstruction concerns \sch ness of the total incidence. The flat family on p.\ 5 exists independently of that requirement. This calculation leaves open which cuts involving the moving point would suffice for \sch ness.}
+
+\pagenote{The calculation is specific to this family. \res{https://arxiv.org/abs/0902.2009}{Luxton--Qu, Thm.\ 1.4} allows arbitrary shrinking in characteristic zero. Here every cut considered in the proof is pulled back from the base, so it leaves the generic fiber unchanged.}
+\end{document}

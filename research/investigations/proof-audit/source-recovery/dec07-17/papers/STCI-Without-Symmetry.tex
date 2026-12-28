@@ -1,0 +1,154 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.92]{helvet}
+\usepackage[letterpaper,top=.89in,bottom=.86in,left=.92in,right=.92in,headheight=21pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{xcolor,graphicx,tikz,microtype,fancyhdr}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{1B2C37}
+\definecolor{sea}{HTML}{006963}
+\definecolor{clay}{HTML}{A64629}
+\definecolor{muted}{HTML}{455F70}
+\definecolor{tint}{HTML}{EDF6F3}
+\definecolor{rulec}{HTML}{B4D0CC}
+\usepackage[pdfencoding=auto,colorlinks=true,urlcolor=sea,linkcolor=sea,
+pdftitle={Where the symmetry comes from},pdfauthor={STCI research note}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\fontsize{8.6}{10}\selectfont\color{sea}STCI\quad\textcolor{rulec}{/}\quad SPACE CURVES}
+\fancyhead[R]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}CHARACTERISTIC ZERO\qquad 12 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}Where the symmetry comes from}
+\fancyfoot[R]{\sffamily\bfseries\small\color{sea}\thepage\quad\textcolor{rulec}{/}\quad 4}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulec}\leaders\hrule height .55pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt plus .4pt minus .5pt}
+\linespread{1.041}\raggedbottom\setlength{\emergencystretch}{2em}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\II}{\mathcal I}
+\newcommand{\kk}{\Bbbk}
+\newcommand{\soc}{\operatorname{Soc}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\red}{\mathrm{red}}
+\newcommand{\CI}{\mathrm{CI}}
+\newcommand{\res}[2]{\href{https://github.com/markluxton1/STCI/blob/0026455b175a388342b817b5544e461bc6291e79/research/#1.md}{#2}}
+\newcommand{\labelhead}[2]{\pdfbookmark[1]{#2}{pg\thepage}\par{\sffamily\bfseries\fontsize{9.5}{12}\selectfont\color{clay}#1\par}\vspace{1pt}{\bfseries\fontsize{22.8}{25.5}\selectfont #2\par}\vspace{1.5pt}}
+\newcommand{\minor}[1]{\par\vspace{3pt}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{sea}#1\par}\nopagebreak}
+\newcommand{\key}[1]{\textcolor{sea}{\textbf{#1}}}
+\newcommand{\callout}[1]{\par\vspace{2pt}\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{tint}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\setlength{\parskip}{4.5pt}#1\end{minipage}}\endgroup\par\vspace{1pt}}
+\newcommand{\sources}[1]{\par\vfill{\color{rulec}\hrule height .55pt}\vspace{6pt}{\color{muted}\raggedright\sffamily\fontsize{8.9}{11.4}\selectfont #1\par}}
+\newcommand{\proofdone}{\hfill\textcolor{sea}{$\square$}}
+\newcommand{\cJ}{\mathcal J}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cT}{\mathbb G_m}
+\newcommand{\ph}{\Phi}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+
+\newcommand{\Sing}{\operatorname{Sing}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Alb}{\operatorname{Alb}}
+\newcommand{\Supp}{\operatorname{Supp}}
+\newcommand{\degr}{\operatorname{deg}}
+\labelhead{01\quad / \quad THE DISTINCTION}{Where the symmetry comes from}
+
+An involution $j$ of projective space exchanges the surfaces $S$ and $jS$. It therefore preserves their intersection, even when it moves the curve $C$ being studied. This observation gives a version of the Jacobian test for an arbitrary integral space curve over an algebraically closed field of characteristic zero.
+
+\minor{What was special about our quartic}
+For $C=[s^4:s^3t:st^3:t^4]$ the involutions $t/s\mapsto v/(t/s)$ preserve $C$. The previous argument used $S\ne jS$. The common curve $C$ had to be removed before studying the residual intersection. Both surfaces then gave contact orders over the \emph{same} curve. Comparing those orders was the source of the local obstruction.
+
+The continuous family is exceptional. A general smooth rational space quartic still has three projective involutions. Its embedding comes from projecting the rational normal quartic from a point, represented up to scale by a binary quartic. The embedded stabilizer is the stabilizer of that point. For four general roots the cross-ratio permits exactly the identity and the three double transpositions. Our projection center instead has two double roots.
+
+\minor{Move the curve too}
+Take an integral surface $S$ containing an integral curve $C$, smooth off $C$. Let $\pi:X\to S$ be a smooth projective resolution, isomorphic off $C$, making $B=(\pi^{-1}C)_{\rm red}$ a divisor. Write $H=\pi^*\OO_S(1)$. Choose two general skew lines and let $j$ act by opposite signs on the two underlying vector planes. Form
+\[
+      R=\{(x,y)\in X\times X:\ \pi(y)=j\pi(x)\},
+      \qquad \iota(x,y)=(y,x).
+\]
+Here $\pi$ also denotes the map to $\PP^3$. Write $p,q$ for the projections. Page 2 proves that $R$ is a smooth connected curve.
+
+\callout{\key{Criterion.} A surface meeting $S$ precisely in $C$ as a set exists in some degree if and only if there is an effective divisor $D$ supported exactly on $B$ and an integer $b>0$ with the following properties.
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}
+\item $D-bH$ has degree zero on $H$ and on each component of $B$.
+\item With $Z=p^*D$, the class $[\iota^* Z-Z]$ is torsion in $\Jac(R)$.
+\end{enumerate}
+One general choice of the two lines works for all candidate weights.}
+
+\minor{The tradeoff}
+Here $C$ and $jC$ are disjoint for general $j$, so $Z$ and $\iota^*Z$ are disjoint too. One can read off $Z$ from the negative part of the difference. The price is that this comparison no longer tests how two orders of contact along the same branch can differ.
+
+\sources{For the quartic see the \res{arguments/curve/quartic_projection_and_special_geometry}{projection-center description} and \href{https://webhomes.maths.ed.ac.uk/cheltsov/pdf/izv2019.pdf\#page=25}{Przyjalkowski--Cheltsov--Shramov, proof of Lemma 6.13}. The fixed-surface input is \res{results/fixed_carrier_conductor_criterion}{R-0003}. Pages 3--4 give a separate approach using a pencil and no involution.}
+\newpage
+\labelhead{02\quad / \quad THE PROOF}{Why the two restrictions detect the class}
+
+\minor{Smoothness of the comparison curve}
+Away from fixed points, varying $j$ moves $j(z)$ freely for fixed $z$. Indeed the stabilizer of $z$ acts transitively on the complement of $z$ and acts on $j$ by conjugation. Its orbit map there is smooth in characteristic zero. Thus the universal incidence $\pi(y)=j\pi(x)$ is smooth of the expected dimension off the fixed locus. Generic smoothness gives smooth curves there for general $j$. The same freedom, applied to pairs of points of $C$, shows $C\cap jC=\varnothing$ for general $j$. Fixed points cause no intersection with $C$ because the two lines miss it.
+
+Each fixed line cuts $S$ transversely in smooth points. At each such point the other line is not contained in the tangent plane. These are simultaneous open conditions on the two lines. The tangent covector of $S$ has nonzero parts in both eigenspaces. Hence $S$ and $jS$ meet transversely there too.
+
+\minor{Connectedness on every finite cover}
+Fulton--Hansen says that the inverse image of the diagonal under a map from an irreducible projective variety to $\PP^3\times\PP^3$ is connected if the image of the map has dimension greater than three. Apply this to $(j\pi,\pi)$ on $X\times X$. The image has dimension four. The same reasoning applies after \emph{every connected finite étale cover} of $X\times X$.
+
+Consequently a nontrivial torsion bundle on $X\times X$ stays nontrivial on $R$. If $N$ has exact order $n>1$, choose a trivialization of $N^n$. The cyclic cover defined by its $n$th roots is connected since $N^i$ has no sections for $0<i<n$. A trivial restriction of $N$ to $R$ would split the cover there, since every unit on $R$ is a constant with an $n$th root. Apply this to $L^{-1}\boxtimes L$, which is nontrivial whenever $L$ is. Thus
+\[
+       L\longmapsto q^*L\otimes(p^*L)^{-1}
+\]
+is injective on $\Pic^0(X)$. Indeed a nonzero closed subgroup of an abelian variety in characteristic zero contains a nonzero torsion point. Here the line bundles come from the two copies of $X$, even though neither copy has been given an automorphism.
+
+\minor{From a point of the Jacobian to an equation}
+We have $q=p\circ\iota$, so the reflected difference is exactly $q^*D-p^*D$. For $M=D-bH$ the degree conditions imply $M\cdot H=M^2=0$. Hodge index gives $M\equiv0$, so a multiple lies in $\Pic^0(X)$. Since $p^*H=q^*H$ as classes, the second test forces $M$ to be torsion. Thus a multiple of $D$ is a hyperplane multiple. Its section descends to the normalization of $S$. A power descends to $S$ because it vanishes everywhere above the conductor, which lies over $C$. The hypersurface sequence lifts it to space. Conversely an actual second equation supplies $D$ by pullback.\proofdone
+
+\sources{\href{https://www.math.stonybrook.edu/\string~roblaz/Reprints/Fulton.Lazarsfeld.Connectedness.Notes.pdf\#page=14}{Fulton--Lazarsfeld, Theorem 3.1(A), after Fulton--Hansen}. Compare \href{https://www.numdam.org/article/CM_1974__28_3_287_0.pdf}{Kleiman on general translates}. The conjugacy class of involutions is smaller than the full group, hence the separate fixed-line check above.}
+\newpage
+\labelhead{03\quad / \quad WITHOUT AN INVOLUTION}{What a moving plane remembers}
+
+Keep $C\subset S$ integral and $S$ smooth off $C$. Take a pencil of hypersurfaces of any fixed degree $e$ with finite base on $S$ disjoint from $C$. Suppose \emph{every} member cuts an integral curve on $S$, and the geometric generic member cuts a curve smooth away from $C$. The pencil must move on $C$.
+
+Over $K=k(t)$ let $T$ denote the generic cut. Let $R$ be the normalization of $T_{\overline K}$, let $P$ consist of all points above the cut of $C$, and let $h$ be the class of the ambient hyperplane on $R$.
+
+\callout{\key{Criterion on the generic curve.} A second equation on $S$ exists in some degree if and only if one can put positive integral weights on \emph{every} point of $P$ so their divisor $Z$ is linearly equivalent to $bh$ for some $b>0$. Equivalently one can ask for $Z-bh$ to have degree zero and torsion class, allowing common scaling.
+
+Here the generic curve retains the parameter of the pencil. An arbitrarily chosen smooth closed fiber could have extra relations.}
+
+\minor{Why this really gives a converse}
+The forward implication is restriction. Conversely take a section realizing the indicated divisor. It vanishes everywhere above the singularities of the generic cut. A power belongs to the conductor in local frames and descends to $T_{\overline K}$. Taking the product of its conjugates over a finite Galois extension gives a section of a positive hyperplane twist on $T$ with exactly the prescribed support. This permits geometric weights without any prior choice of labels over $K$.
+
+Lift the section to an ambient form over $K$. The Koszul resolution of the complete intersection $T$ gives surjectivity on sections of ambient twists. Substitute the pencil parameter as a ratio of its two defining forms and clear denominators. The resulting section on $S$ has $C$ as its only zero curve dominating the parameter line. Clearing denominators also introduces factors on special fibers.
+
+\minor{What can go wrong in a special fiber}
+Any extra zero curve must lie in a fiber, hence is the entire integral fiber. Its defining pencil equation divides the section on $S$ because the fiber is reduced. Divide out all such fibers. The section still vanishes on $C$, and a nonzero section on an integral hypersurface has no isolated zeros. What remains therefore cuts precisely $C$ and lifts to an ambient equation.\proofdone
+
+\minor{What the quartic would look like}
+In a pencil of planes, if $S$ is regular at the generic point of $C$, the four marks on $R$ are conjugate over $K$ because $C$ is integral. After taking the product of conjugates their weights are equal. Writing $a=\deg S$, the single question is then whether
+\[
+               [a(P_1+P_2+P_3+P_4)-4h]\ \in\ \Jac(R)
+\]
+is torsion. When $S$ is singular along $C$, separate branches can carry different weights.
+
+\sources{The vertical-divisor principle is classical. Compare \href{https://arxiv.org/pdf/2107.12962\#page=13}{Ji, Lemma 3.3 and Corollary 3.4} under her normality and linear-system hypotheses. The direct argument here uses division on the given hypersurface. It allows $S$ to be singular along the whole of $C$.}
+\newpage
+\labelhead{04\quad / \quad THE SCOPE}{How to avoid split fibers}
+
+\minor{On a fixed surface one can use a pencil of cubics}
+Benoist's family Bertini theorem gives codimension at least two for cubic hypersurfaces whose cut on an integral surface in $\PP^3$ fails to be integral of dimension one. The depth hypothesis holds because the surface is a hypersurface. A general pencil avoids that closed locus. Its base on $S$ is finite and misses $C$, and Bertini gives smoothness of the generic cut off $C$. Thus page 3 applies to the original $S$.
+
+\minor{For the existence question planes themselves suffice}
+Suppose $C$ is nonplanar and two forms $A,B_0$ meet only in $C$. One can change the surface, keeping $A$ as its second equation, so that \emph{every} plane section is integral. Take a high power and a general form $P$ of complementary degree in
+\[
+                    S=V(B_0^N+AP).
+\]
+Off $C$ this surface lies where $A\ne0$, so Bertini gives smoothness there.
+
+Here is the incidence argument. Write $s=N\deg B_0$ and take $N$ large enough that $\deg P\ge s/2+4$. A split or nonreduced cut on a plane would contain an integral plane curve $E$ of degree $d\le s/2$. On every plane the restrictions of $A$ and $B_0$ have no common curve since $C$ is integral and nonplanar. Thus $A$ does not vanish identically on $E$. The condition on $P$ prescribes its whole restriction to $E$, if it is possible at all.
+
+On its plane, $E$ moves with $h^0(E,\OO_E(d))$ parameters, by restricting plane equations modulo the equation of $E$. Restrictions of forms to $E$ are surjective in each degree. Each increase of degree adds at least one independent restriction, since multiplying by a line forces vanishing on its cut. The imposed conditions therefore exceed the freedom of $E$ by at least four, more than the freedom of the plane. This excludes all such curves for general $P$. The resulting surface is integral as well, since a factorization would split a general plane cut. A general pencil now has finite base on $S$ disjoint from $C$ and a generic member smooth away from $C$.\proofdone
+
+\minor{Why we needed the hypothesis}
+On the original smooth quadric a general plane cuts a conic, where any four points are cut by a second conic. Yet a curve of type $(1,3)$ cannot be a hyperplane multiple even after scaling. The pencil has split fibers consisting of two rulings. A single ruling can remain as an extra component, and dividing by the whole plane would remove both. This is exactly the failure avoided above.
+
+\callout{\key{What remains open.} The lifting problem for a fixed surface with integral cuts reduces to a relation on a moving curve. We still have to find or exclude a surface for which that relation holds. Symmetry of the original curve enters neither lifting argument.}
+
+\sources{\href{https://www.numdam.org/item/BSMF_2011__139_4_555_0.pdf\#page=4}{Benoist, Le théorème de Bertini en famille, Thms.\ 1.4--1.5}. The plane construction preserves existence and can change the degrees. Neither criterion settles whether the rational quartic admits such a pair in characteristic zero.}
+\end{document}

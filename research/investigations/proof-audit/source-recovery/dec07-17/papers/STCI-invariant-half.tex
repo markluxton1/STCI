@@ -1,0 +1,423 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,top=.92in,bottom=.88in,left=.93in,right=.93in,headheight=21pt,headsep=12pt,footskip=28pt]{geometry}
+\usepackage{xcolor,graphicx,tikz,booktabs,array,microtype,fancyhdr}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{172C3B}
+\definecolor{sea}{HTML}{006B68}
+\definecolor{clay}{HTML}{A44224}
+\definecolor{muted}{HTML}{4A6170}
+\definecolor{paper}{HTML}{EAF4F2}
+\definecolor{rulecol}{HTML}{BCD2D2}
+\usepackage[pdfencoding=auto,colorlinks=true,urlcolor=sea,linkcolor=sea,
+pdftitle={Why an invariant half cannot occur},
+pdfauthor={STCI research note}]{hyperref}
+\input{glyphtounicode}\pdfgentounicode=1
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\fontsize{8.6}{10}\selectfont\color{sea}STCI\quad\textcolor{rulecol}{/}\quad INVARIANT SUBCURVES}
+\fancyhead[R]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}RATIONAL QUARTIC\qquad 12 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\fontsize{8.6}{10}\selectfont\color{muted}Sign symmetry, duality and the two contractions}
+\fancyfoot[R]{\sffamily\bfseries\small\color{sea}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .6pt\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.9pt plus .4pt minus .6pt}
+\linespread{1.058}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\GG}{\mathbf G}
+\newcommand{\CC}{\mathbf C}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\Pc}{\mathcal P}
+\newcommand{\calI}{\mathcal I}
+\newcommand{\rr}{\mathrm{red}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Proj}{\operatorname{Proj}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\len}{\operatorname{length}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\kk}{\Bbbk}
+\newcommand{\full}{\widehat X}
+\newcommand{\head}[2]{
+\pdfbookmark[1]{#2}{p\thepage}{\sffamily\bfseries\fontsize{9.5}{11}\selectfont\color{clay}#1\par}\vspace{1pt}
+{\sffamily\bfseries\fontsize{21}{24.8}\selectfont\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\sffamily\bfseries\large\color{sea}#1\par}\vspace{-2pt}}
+\newcommand{\key}[1]{\textbf{\color{ink}#1}}
+\newcommand{\claim}[1]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{paper}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\sources}[1]{\par\vfill\noindent{\color{rulecol}\rule{\linewidth}{.55pt}}\par\vspace{-2.5pt}
+{\sffamily\color{muted}\fontsize{9}{11.65}\selectfont\raggedright #1\par}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1.md}{#2}}
+\newcommand{\tor}[2]{\repo{arguments/torus/#1}{#2}}
+\newcommand{\res}[2]{\repo{results/#1}{#2}}
+\newcommand{\st}[1]{\href{https://stacks.math.columbia.edu/tag/#1}{#1}}
+\newcommand{\dotsep}{\enspace\textcolor{clay}{$\cdot$}\enspace}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{6.8pt}
+\setlength{\belowdisplayskip}{6.8pt}
+\setlength{\abovedisplayshortskip}{3.4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+
+\newcommand{\NN}{\mathcal N}
+\newcommand{\Ann}{\operatorname{Ann}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\cH}{\mathcal H\!om}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\linkref}{\href{https://arxiv.org/pdf/math/0003075}{Franco--Kleiman--Lascu, \emph{Gherardelli linkage and complete intersections}}}
+
+\newcommand{\casnati}{\href{https://arxiv.org/pdf/math/0106104}{Casnati--Catanese, \emph{Quadratic sheaves and self-linkage}}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\codim}{\operatorname{codim}}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\mf}{\mathfrak b}
+\newcommand{\ra}{\longrightarrow}
+\pdfbookmark[1]{Why an invariant half cannot occur}{intro}
+{\sffamily\bfseries\fontsize{25}{29}\selectfont Why an invariant half cannot occur\par}
+\vspace{6pt}
+{\large Travel along the quartic and compare the transverse schemes at $r$ and $-r$. Their supports agree. How much of the thickening can stay in place if the curve is cut out by two surfaces?\par}
+
+\sub{The answer to the pairing question}
+Take any nonempty finite scheme $D$ of transverse labels supported at the single label of $C$. Carry $D$ unchanged along $C$ and take the projective image $Y_D$, with its actual scheme structure at both ends. A section on $Y_D$ that does not come from a homogeneous polynomial may have incompatible first-order lifts at the two ends.
+
+\claim{\key{No scalar functional on these discrepancies gives a perfect pairing in all complementary degrees.} This holds for every $D$ and every twist $\ell$ for which all sections of $\OO_{Y_D}(\ell)$ come from projective space. In particular $Y_D$ can never be its own residual in a complete intersection.}
+
+The obstruction occurs in the first of the two products in the preceding note. We need neither a surjection from the conormal sheaf nor the second product. Even an abstractly perfect alternating form on the missing sections can be irrelevant to the geometry (p.~8).
+
+\sub{What the same proof says about actual intersections}
+For a complete intersection supported on translates, compare the scheme with its image under the sign change $r\mapsto-r$. If a pair of complementary residual subcurves survives this change, the weighted first moment must vanish. In particular it vanishes whenever each component is simple or double, in all degrees.
+
+For a single supporting quartic that moment is the positive multiplicity $m$. Every nonempty constant part must therefore have a moving residual. When the generic thickening is curvilinear, \key{the two opposite slices must have strictly less than half of their length in common}. This is stronger than ruling out a constant half.
+
+\sub{How to see the motion on the joint graph}
+At the generic point of the central fiber, apply the order-two element of the longitudinal torus, then read the two pencils again. The quartic label stays fixed. On the reduced curve the pencils still read the central parameter. On a curvilinear thickening the resulting map would have to go beyond the first infinitesimal neighborhood of that parameter (p.~10).
+
+\sub{The idea}
+The perfect pairing would give duality on a double of the curve. The quotient and the square-zero ideal of that double control the rank when we average its residue functional under sign. Preserving the rank would give a symmetric double with the same multiplicities, contradicting the differential trace of R-0084.
+
+\sources{Research note \dotsep Algebraically closed field of characteristic zero throughout. Companion to \emph{What the two attachments leave undetermined}, pp.~7--11. The claims here are deductions with proofs. No priority claim or general solution of the STCI problem is intended.}
+\newpage
+
+\head{01\quad THE GEOMETRIC INPUT}{Four sheets and a sign change}
+Write $S=k[z,x,y,w]$, $B=k[z,w]$, $\mf=(z,w)$ and $K=\operatorname{Frac}B$. Our labels have $uv\ne0$. For an entire cycle of translated quartics set
+\[
+ C_{u,v}=[s^4:s^3t:ust^3:vt^4],\quad
+ [Y]=\sum_i n_i[C_{u_i,v_i}],\qquad \mu(Y)=\sum_i n_i\,u_i/v_i .
+\]
+This is $M_1$, the negative ratio of the second to the first coefficient of
+$\prod_i(v_i A-u_i B')^{n_i}$. The involution $\sigma$ fixes $z,w$ and negates $x,y$. It fixes each label, acting by $r=t/s\mapsto-r$. The induced action on a thickening may move it.
+
+Projection to $[z:w]$ is finite, since the center misses the curve. A pure curve gives a vector bundle on that line, of rank $\deg Y$. Its homogeneous coordinate ring is a finite torsion-free $B$-module. Freeness of this module is stronger, since it also requires all sections in every twist to come from polynomials.
+
+\sub{The trace test in the form we need}
+Let $A$ be a finite graded free $B$-module with commuting degree-one operators $X,Y'$ for $x,y$. Assume the generic joint characters are the four sheets of each $C_{u_i,v_i}$, repeated $n_i$ times. The differential of R-0084 is
+\[
+  \Omega=\tr(dX\wedge dY')=d\tr(X\,dY')=2\mu\,dz\wedge dw .
+\]
+Indeed a basis change adds a trace against $[X,Y']=0$ to the primitive. Over a separable splitting field, simultaneous triangularization reduces the trace to the diagonal. Each pair $x=zr,\ y=uzr^3$ with $r^4=w/(vz)$ contributes $(u/2v)\,dz\wedge dw$. Even a nilpotent layer contributes its full length.
+
+\claim{Suppose a degree-zero $B$-linear involution negates both operators by conjugation and acts as $(-1)^d$ on $(A/\mf A)_d$. Then $\mu=0$.}
+
+Lift a homogeneous basis modulo $\mf$ to eigenvectors by averaging. For two basis degrees $d_i,d_j$ the paired matrix entries have degrees $1+d_i-d_j$ and $1+d_j-d_i$. Both differentials can survive only if $d_i=d_j$. Then sign forces both entries to vanish. This argument applies to modules without a cyclic generator over $S$.
+
+\sub{Why the distinction between a cycle and a scheme matters}
+The sum over the sheets depends only on the cycle. The vanishing proof needs a lift of sign to the module carrying multiplication, together with its action at the origin. The construction on pp.~3--6 bridges precisely this gap.
+
+\sources{\res{chow_acm_parity_vanishing}{R-0084}\dotsep \tor{chow_acm_parity_vanishing}{Commuting matrices and homogeneous parity, \S1}. We use the same matrix proof with the sign on the quotient by $\mf$ checked separately. This distinction matters on p.~6.}
+\newpage
+
+
+\head{02\quad THE LOWER BOUND}{Average the residue of the intersection}
+Suppose $Z=V(F_a,G_b)$ is a proper complete intersection with entire translated cycle. Put $N=ab=\deg Z$, $e=a+b-2$ and $A=S/I_Z$. This page and the next concern actual intersections. We return to the pairing question on p.~5.
+
+\sub{A perfect pairing visible on one fiber}
+The cone is finite over the $(z,w)$-plane. At its origin we see the binary complete intersection
+\[
+                H=k[x,y]/(F_a(0,x,y,0),G_b(0,x,y,0)).
+\]
+Its socle is one-dimensional in degree $e$. Its multiplication into that degree is perfect by Artin complete intersection duality. Choose homogeneous monomials $p_1,\ldots,p_N$ giving a basis. They lift to a $B$-basis of $A$ by graded Nakayama and the rank, or by Cohen--Macaulayness.
+
+Take the coefficient of the unique basis element of degree $e$. This gives a graded functional $\lambda:S\to B(-e)$ through $A$. The matrix $(\lambda(p_i p_j))$ is invertible modulo $\mf$. Its determinant is homogeneous, hence a nonzero constant. Thus products against $\lambda$ recover the entire ideal $I_Z$ as their radical.
+
+\sub{Why the middle of the pencil matters}
+Set $s_e=(-1)^e$. On $S$ form the pencil
+\[
+             \lambda_t=(1-t)\lambda+t s_e\lambda\circ\sigma .
+\]
+Each member has exactly the same reduction modulo $\mf$. Only polynomials in $x,y$ of degree $e$ can be detected there, and they already have sign $s_e$. Thus the same Gram determinant is a unit for every $t$, including over $B[t]$.
+
+\claim{The product form $\lambda_t(fg)$ has rank at least $N$ over $K$. At $t=1/2$ its radical is sign-invariant. The only issue is whether extra directions appear.}
+
+For a rank-$N$ member the quotient by the radical is free over $B$ on the same monomials. Indeed the inverse Gram matrix projects every polynomial onto their span. The remainder pairs to zero over $K$, hence over $B$. The quotient modulo $\mf$ is exactly $H$ because the reduced product form on $k[x,y]$ has radical the binary ideal. Even the two generators lift, by exact reduction of the ideal sequence and graded Nakayama.
+
+\sources{The pencil consists of functionals on the algebra of the union of the two schemes. Compare \href{https://arxiv.org/abs/math/0412361}{Iarrobino, \emph{Hilbert functions of Gorenstein algebras associated to a pencil of forms}} for graded Artin quotients. The fixed binary reduction gives the lower bound here.}
+\newpage
+
+\head{03\quad THE UPPER BOUND}{What a residual pair keeps fixed}
+Work over $K$ on the generic fiber of the projection on the preceding page. Let
+\[
+      P=S_K/(I_Z\cap I_{\sigma Z})_K,\qquad S_K=K[x,y] .
+\]
+Every member of the pencil factors through $P$. Let $\rho$ denote its generic rank, so that $\rho\ge N$. Let $U,V$ be ideals of $P$ with $UV=0$. Their elements are orthogonal for \emph{every} member. Consequently
+\[
+             \rho\le \dim_K(P/U)+\dim_K(P/V).
+\]
+Indeed the image of $U$ in $P^\vee$ kills $V$. The remainder of $P$ adds at most $\codim U$ dimensions.
+
+\claim{\key{Residual-pair criterion.} If the two quotient lengths sum to $N$, then $\mu(Z)=0$. In particular this holds if two subcurves linked to each other in $Z$ are each sign-invariant.}
+
+For the second assertion, their ideals multiply into $I_Z$ and by symmetry into $I_{\sigma Z}$. Linkage gives complementary degrees by Gorenstein duality. For the first, both bounds are equalities. All affine members have rank $N$. On extending $K$ to split the supports, each local rank is at most its generic value. At $t=0$ their sum already achieves the maximum. Hence each generic value equals the original local length, and the same holds at the midpoint.
+
+The midpoint quotient is therefore sign-invariant, free over $B$ and has the original joint characters with all multiplicities. Its generators modulo $\mf$ have the usual signs because they come from $k[x,y]$. Page~2 gives the assertion. Symmetry of either defining surface was never needed.
+
+\sub{A consequence in every bidegree}
+Suppose $n_i\in\{1,2\}$ for every component. Take the reduced support and the reduced union of the doubled components, allowing the empty curve. On each simple sheet the first ideal vanishes. On a double sheet the maximal ideal squares to zero. This holds for $Z$ and $\sigma Z$, and the two degrees sum to $N$. Therefore
+\[
+          \boxed{\displaystyle \sum_{n_i=1}u_i/v_i+
+                         2\sum_{n_i=2}u_i/v_i=0.}
+\]
+The argument imposes no hypothesis on the individual double directions.
+
+\sub{What is preserved along the pencil}
+Under the same rank equality, the Gram projection on p.~3 works over $B[t]$. The family through the midpoint is flat with fixed binary reduction. It even preserves a given invariant residual pair. Equality in the rank bound puts the radical of every member inside both partner ideals over $K$, and purity extends the containments. Their product remains in the radical. Thus the pair stays linked as the intersection moves.
+
+\sources{\res{chow_moment_residual_speciality}{R-0083, earlier sufficient conditions}\dotsep \tor{self_linkage_spectral_pairing}{Self-linkage for all-double support}\dotsep \res{quartic_quintic_nonzero_first_moment}{R-0089, boundary of the implication}. Page~9 gives a converse to the rank criterion.}
+\newpage
+
+
+\head{04\quad BEFORE CHOOSING SURFACES}{Can the missing sections pair perfectly?}
+Let $Y$ be any pure sign-invariant curve with entire translated cycle. Write
+\[
+ \cC=\calI_Y/\calI_Y^2,\quad M_n=H^1(\calI_Y(n)),\quad
+ V_\ell=H^1(Y,\cC(\ell)).
+\]
+Here $M_n$ consists of sections on $Y$ modulo those from projective space. The first neighborhood, cut out by $\calI_Y^2$, gives a boundary
+$\partial_n:H^0(\OO_Y(n))\to H^1(\cC(n))$. Fix $\ell$ with $M_\ell=0$. Then
+\[
+       M_n\times M_{\ell-n}\ra V_\ell,\qquad
+              (\alpha,\beta)\longmapsto\beta\,\partial_n\alpha
+\]
+is well defined on representatives. Indeed $\partial$ vanishes on ambient sections and obeys the product rule since the kernel is square-zero. The product $\alpha\beta$ lifts from projective space. This proves skew symmetry, independence of both representatives and balance over $S$.
+
+\claim{\key{First-product theorem.} If one functional on $V_\ell$ makes these pairings perfect for every $n$, then $\mu(Y)=0$.}
+
+\sub{Build the double supplied by the functional}
+Serre duality identifies $V_\ell^\vee$ with $\Hom_Y(\cC,\omega_Y(-\ell))$. Write $\phi$ for the resulting map. Put $C_0=S/I_Y$, $e=\ell+2$ and
+\[
+ L=\bigoplus_{n\in\mathbf Z} H^0(\omega_Y(n-\ell))
+        =\Hom_B(C_0,B)(-e).
+\]
+This is finite duality for the projection to $\PP^1$, whose canonical bundle is $\OO(-2)$. The graded identity follows by taking all twists of the dual of a presentation of $C_0$. In particular $L$ is free over $B$ by splitting on $\PP^1$.
+
+Apply $\phi$ to the conormal class of each homogeneous equation. This gives a graded $S$-linear map $I_Y\to L$, still called $\phi$. Form the ring $T=S\oplus L$ with $L^2=0$ and the $S$-action on $L$ through $C_0$. Put
+\[
+ A_\phi=T/\{(f,-\phi(f)):f\in I_Y\},\qquad
+ 0\ra L\ra A_\phi\ra C_0\ra0 .
+\]
+The displayed graph is an ideal. The ring is finite and torsion-free over $B$ of rank $2\deg Y$. Keeping all of $L$ allows even a nonsurjective conormal map.
+
+\sub{What this changes geometrically}
+A section on $Y$ comes with two local lifts to the first neighborhood. Passing to $A_\phi$ retains only the discrepancy measured in the dualizing sheaf. We have allowed extra sections of that sheaf as independent square-zero elements. The double need not embed in $\PP^3$. It still carries the four coordinate operators needed for the trace.
+
+\sources{Serre duality for a proper curve and duality for a finite morphism, Stacks \st{0BS2} and \st{0DWM}. Compare \href{https://arxiv.org/abs/math/0501036}{Manolache, \emph{Linkage extensions}} for doubles by a canonical module.}
+\newpage
+
+\head{05\quad THE PROOF}{Why the double acquires sign symmetry}
+\key{First, $A_\phi$ is free over $B$.} Sheafify the exact sequence on the projection line. It is the pushout of the projected first neighborhood by $\phi$, directly from the graph relations. Its boundary on $H^0(\OO_Y(n))$ is $\phi_*\partial_n$. Under Serre duality, testing this class against $\beta$ evaluates the first product by our chosen functional. Perfection implies that only ambient sections lift. They all lift in $A_\phi$, and $L$ already contains all sections in all twists. Hence $A_\phi$ is the full graded section module of its bundle. Splitting on the line proves freeness.
+
+\key{Second, evaluation on $L$ extends.} In twist $\ell$ every section lifts, so the map from $H^1(\widetilde L(\ell))$ to $H^1(\widetilde A_\phi(\ell))$ is injective. Duality on the line extends $l\mapsto l(1)$ to a graded $\lambda:A_\phi\to B(-e)$. Its product pairing is perfect. Fiberwise the square-zero subbundle $L$ pairs with the quotient by evaluation against its full dual. This proves the bundle isomorphism, hence the graded isomorphism by all twists.
+
+\key{Third, average on the common ring $T$.} Write $s_e=(-1)^e$ and $\tau=(\sigma,\tau_L)$ with $\tau_L(l)=s_e\,l\circ\sigma$. Pull $\lambda$ back to $T$ and put
+\[
+ \psi=\tfrac12(\phi+\tau_L\phi\sigma),\qquad
+ \lambda_+=\tfrac12(\lambda+s_e\lambda\circ\tau).
+\]
+For $f\in I_Y$, $\lambda_+(f,0)=\psi(f)(1)$, and $\lambda_+(0,l)=l(1)$. Thus $\lambda_+$ descends to the sign-invariant $A_\psi$. Modulo $\mf$ the two functionals on $T$ agree. They coincide on $L$, and only sign-$s_e$ monomials survive on $S$ in degree $e$.
+
+Lift a homogeneous $B$-basis of $A_\phi$ to $T$. Its new Gram determinant is homogeneous and nonzero modulo $\mf$, hence a unit. Its images split off a free summand of $A_\psi$ by orthogonal projection. Both rings have rank $2\deg Y$, and $A_\psi$ is torsion-free. This proves freeness and perfection after averaging.
+
+\key{Finally, check the sign.} In degree $d$ modulo $\mf$, any vector with sign opposite to $(-1)^d$ lies in the image of $L$, since the quotient comes from polynomials. Since the pairing has sign $s_e$, this vector pairs only with vectors of sign $-(-1)^{e-d}$ in degree $e-d$. They too come from $L$, whose square is zero. Perfection rules out all such vectors.
+
+The central sign condition is a consequence of duality even on the extra sections. The generic characters of $A_\psi$ are those of $C_0$ and its dual. Thus p.~2 gives $4\mu(Y)=0$, proving the theorem. \hfill$\square$
+\newpage
+
+
+\head{06\quad THE SINGLE LABEL}{Where the two ends enter the proof}
+Write $R=k[u^{\pm1},v^{\pm1}]$. Let $D=R/J$ have finite length $h>0$ and support $(1,1)$. Take the scheme image $Y_D$ of $\PP^1_D$ by the parametrization on p.~2. Over $r\ne0,\infty$ this is a product. The two projective attachments replace its affine charts by the subrings
+\[
+ A_0=k[r,ur^3,vr^4],\qquad
+ A_\infty=k[(u/v)r^{-1},v^{-1}r^{-3},v^{-1}r^{-4}].
+\]
+The charts glue over $D[r^{\pm1}]$, with frame change $g=vr^4$. The image is pure of degree $4h$ by R-0051. A global function pulls back to a constant in $D$ and $A_0$ admits only scalar constants. Thus $M_0=0$.
+
+\sub{Why this settles the proposed test}
+All of $Y_D$ is sign-invariant. Its moment is $h$, nonzero in characteristic zero. By pp.~5--6, for any $\ell$ with $M_\ell=0$, \key{every} scalar evaluation is singular in at least one complementary pair of degrees. This is a simultaneous assertion. It does not imply that the vector-valued product vanishes or has a common radical.
+
+Suppose now that $Y=Y_D$ were linked to itself in a CI $Z$ of degrees $a,b$. With $\ell=a+b-4$, ordinary linkage duality gives
+\[
+       0\ra\omega_Y(-\ell)\ra\OO_Z\ra\OO_Y\ra0 .
+\]
+Its first term is square-zero and is a quotient of $\cC$. Since $Z$ is ACM the connecting map in degree $n$ induces an injection
+$M_n\hookrightarrow H^0(\OO_Y(\ell-n))^\vee$. In degree $\ell$ the next map
+$H^1(\omega_Y)\to H^1(\OO_Z(\ell))$ is dual to restriction on constants, an isomorphism. Consequently $M_\ell=0$.
+
+The conormal quotient therefore supplies exactly the functional of p.~5. By skew symmetry the injections factor through $M_{\ell-n}^\vee$. Injectivity in both degrees makes the pairing perfect, a contradiction. Page~4 gives a shorter proof if a self-link is assumed from the start.
+
+\claim{The usual subcanonical self-linkage theorem already forces a CI for a subcanonical $Y$. The argument here also reaches non-subcanonical $Y$ and rules out even the first pairing required to realize a self-link.}
+
+\sources{\res{constant_embedded_orbit_image}{R-0051}\dotsep \linkref, Prop.~2.3 and Thm.~3.2 (pure Cohen--Macaulay codimension two, characteristic zero for the characterization)\dotsep \casnati, Rem.~1.2 and Thm.~2.4.}
+\newpage
+
+\head{07\quad A CHECK ON THE GEOMETRY}{An abstract pairing that cannot come from lifts}
+Take $D=k[\epsilon]/(\epsilon^2)$, $u=1+\epsilon$, $v=1$. Here the Rao module has just two dimensions, both in degree two. Thus it admits a perfect, balanced alternating pairing for $\ell=4$. The actual first product vanishes, although neither missing section lifts.
+
+\sub{Two missing sections}
+A weight $j$ means the coefficient of $r^j$ in the $z$-frame. In $A_0$ the spaces for $j=0,1,2$ are $k$ and then $D$. In $g^nA_\infty$ the spaces for $4n-j=0,1,2$ are $ku^{4n-j}$ and then $D$. Outside $0\le j\le4n$ the intersection is zero. Compare this intersection with the degree-$n$ monomials in $1,r,ur^3,vr^4$.
+
+In degree one the possible extra weight $2$ is absent since $k\cap ku^2=0$. In degree two only weights $3,5$ lack one coefficient each, with ambient lines $ku,kv$ respectively. In degree three each interior weight $3$ through $9$ has monomials with two distinct exponents of $y$. Multiplication by $z,w$ covers all subsequent degrees.
+
+\sub{The discrepancy survives individually}
+Compute the restriction images of the first neighborhood by using the same chart generators over
+\[
+ D^+=R/J^2=k[\epsilon,\eta]/(\epsilon^4,\epsilon^2\eta,\eta^2),
+                      \qquad \eta=v-1 .
+\]
+Their degree-two intersections in the two missing weights are
+\[
+ \begin{array}{ll}
+ 3 & \langle1,u\rangle\cap\langle u^5/v^3,u^2/v,u\rangle=ku,\\
+ 5 & \langle1,u,v\rangle\cap\langle u^3/v,v\rangle=kv .
+ \end{array}
+\]
+Only ambient coefficients lift. These are restriction images on the overlap, so torsion at an endpoint cannot restore either lift.
+
+\sub{The product disappears}
+By alternation the only possible product has weight $8$. Its target is $J/J^2$ modulo the two chart contributions in that weight. The zero chart supplies $\epsilon^2,\eta,\epsilon\eta$ from $1,u,u^2,v,uv$. The other chart in the $g^4$ frame supplies $u^4/v-4uv+3v^2$, which reduces to zero in $D$ and has $\epsilon^3$ coefficient $4$. These span all four dimensions. There is nowhere for the product to survive.
+
+\sources{The target is the two-chart cokernel for the conormal sheaf. A chart expression reducing to zero on the overlap reduces to zero on the whole chart by purity of $Y_D$. This justifies taking the kernel after restriction.}
+\newpage
+
+
+\head{08\quad AN EXACT CRITERION}{The rank measures a failure of linkage}
+Return to $P$ and $\rho$ on p.~4. In fact the upper bound there is sharp. This gives the excess $\rho-N$ a meaning independent of the choice of residue functional.
+\[
+ \boxed{\displaystyle
+ \rho=\min_{\substack{U,V\text{ ideals of }P\\UV=0}}
+                 \big(\dim_K P/U+\dim_K P/V\big).}
+\]
+The ordinary matrix-pencil theorem gives a subspace attaining the rank bound over a sufficiently large field. Here one can see the ideals and their symmetry directly.
+
+\sub{Why ideals attain the minimum}
+View each product pairing as a map $P\to P^\vee$. The two endpoint maps have zero common kernel by the definition of $P$. If proportional, either is invertible and we can use $0,P$. Otherwise let $U$ be the span of the kernels of all maximum-rank members of the projective pencil. It is a sign-stable ideal. Omitting any one parameter leaves this span unchanged, since the kernels vary regularly on the open set of maximal rank, as one sees by solving with a nonzero minor over the infinite field $K$.
+
+Fix a maximum-rank member $A$ and an independent member $B_1$. On the kernel of any other member, $B_1$ is a scalar multiple of $A$. Hence $B_1U\subset AU$. Put $V=\Ann_P U$. Then
+\[
+           V=(AU+B_1U)^\perp=(AU)^\perp .
+\]
+Indeed if $v$ lies in the perpendicular, both functionals kill $vu$ for every $u\in U$. They also kill $pvu$ for every $p\in P$, since $U$ is an ideal. Thus $vu$ lies in the common kernel, proving the equality. Now $\ker A\subset U$, so
+\[
+       \codim U+\codim V=\codim U+\dim AU=\rk A=\rho .
+\]
+Also $U^2=0$. Kernels of distinct pencil members multiply to zero, and in forming the span for the second factor we can omit the first parameter.
+
+\sub{When there is no excess}
+If $\rho=N$, equality in the upper bound for each endpoint forces its kernel into both $U,V$. In the Gorenstein algebra of $Z$ the two resulting ideals then annihilate one another and complementary colengths make them mutual annihilators. They are sign-stable as ideals lifted to $S_K$. They extend to pure homogeneous subcurves by contraction. Indeed one can span with parameters in $k$ by density, so the ideals respect grading, and purity extends the residual equality. Empty and full subcurves are allowed.
+
+\sources{M.\,D.~Atkinson and N.\,M.~Stephens, \emph{Spaces of matrices of bounded rank}, QJM 29 (1978), 221--223. See \href{https://arxiv.org/pdf/1307.6429\#page=10}{Ivanyos--Karpinski--Qiao--Santha, Fact 11} for the matrix statement. The ideal argument above is self-contained.}
+\newpage
+
+\head{09\quad BACK TO THE JOINT GRAPH}{How much has to move?}
+Assume $[Z]=m[C]$. The equation $r^4=w/z$ on the reduced curve gives four conjugate sheets over $K$. Write $q$ for the generic rank on one of them. Since $\mu(Z)=m$, pp.~4 and 9 imply
+\[
+                    \rho=4q,\qquad q>m.
+\]
+On the open torus write the same scheme in the coordinates $(r,u,v)$ of p.~2 and let $W$ denote its closure in the separated model. Its length-$m$ transverse fibers are $W_r$. Over the generic point of $C$, the intersection $Z\cap\sigma Z$ has length
+$c=\len(W_r\cap W_{-r})$ for general $r$. The length is unchanged by the separable sheet extension. Although the projection to $[z:w]$ and slicing by $r$ are different, both lengths compute the multiplicity of the same generic intersection.
+
+\sub{The residual to every fixed part moves}
+Write $P_0\subset R$ for the equations vanishing on all slices and take a constant part $D=R/J$ of length $h$ contained in them. Its residual has smallest constant host $E=R/(P_0:J)$. Indeed on the generic slice with algebra $A_r$, residual linkage takes the quotient by $\Ann_{A_r}(JA_r)$. Pulling that annihilator back to $R$ gives $P_0:J$.
+
+The two constant ideals $J$ and $P_0:J$ multiply into the equations of both opposite slices. Their projective images have degrees $4h,4\len E$ by R-0051. Applying the upper bound on p.~4 to their images in $P$ gives
+\[
+                  \boxed{h+\len E\ \ge q>m.}
+\]
+The residual itself has length $m-h$. It cannot be constant since its host is strictly larger. In particular $J^2\subset P_0$ would force $2h>m$.
+
+\sub{Opposite slices in the curvilinear case}
+Suppose the generic local ring of $Z$ is curvilinear. If $c\ge\lceil m/2\rceil$, the common intersection has quotients of lengths $\lfloor m/2\rfloor$ and $\lceil m/2\rceil$. In either original ring these are the unique truncations. Their defining ideals multiply to zero because their orders sum to $m$. This would give $q\le m$. Thus
+\[
+                        \boxed{2c<m.}
+\]
+\sub{Read the pencils after applying sign}
+Let $\Phi$ be the two-pencil map to $\PP^1\times\PP^1$ with central parameter $o$. At the generic point of $C$ the auxiliary forms can be taken to be units. On $Z$ the ideal pulled back from $\mathfrak m_o$ by $\Phi\circ\sigma$ is therefore
+\[
+      (\sigma F,\sigma G)\OO_Z=\calI_{Z\cap\sigma Z\,/Z}.
+\]
+In the curvilinear ring this is the $c$th power of the maximal ideal. Its square is nonzero by the bound. The sign image of the central fiber cannot even locally map into the first infinitesimal neighborhood of $o$ at this generic point.
+
+\sources{\res{torus_quotient_movement_bounds}{R-0072} gives $c\le m-\lceil(4b-7)/7\rceil$ for $a\le b$ without curvilinearity. For $P_0$ and the fixed scheme see \emph{What the two attachments leave undetermined}, p.~3.}
+\newpage
+
+
+\head{10\quad INTERSECTION AND RESIDUAL}{How to see the obstruction on the curves}
+The rank criterion has a description entirely by subcurves. It explains what can fail beyond the curvilinear case, where a length no longer specifies a unique truncation.
+
+Work on the generic finite schemes $Z$ and $Z'=\sigma Z$ over $K$. All intersections and unions here are scheme-theoretic. Write $R_Z(T)$ for the residual to $T$ in $Z$. This is the subscheme defined by the annihilator of the ideal of $T$ in $Z$. It reverses inclusions and applying it twice returns $T$, by Gorenstein duality.
+
+\sub{Start with everything the two schemes share}
+Set $H_0=Z\cap Z'$. From a sign-invariant $H_i$ form
+\[
+              L_i=R_Z(H_i)\cup R_{Z'}(H_i).
+\]
+These are the two answers to the question of what is left over. Each member of an invariant linked pair inside $H_i$ must contain both answers. Thus $L_i$ must still fit inside $H_i$.
+
+\claim{If $L_i\not\subseteq H_i$, stop. This is exactly the failure of the ideal of $H_i$ in $Z$ to square to zero. Otherwise form
+\[
+             H_{i+1}= R_Z(L_i)\cap R_{Z'}(L_i)\subseteq H_i .
+\]
+If equality holds, $H_i$ and $L_i$ are linked in both schemes.}
+
+Indeed $R_Z(H_i)\subseteq L_i$ forces $R_Z(L_i)\subseteq H_i$, and likewise in $Z'$. Equality of their intersection with $H_i$ forces both residuals to equal $H_i$. The square-zero assertion follows from $R_Z(H_i)\subseteq H_i$ precisely when the ideal lies in its annihilator. Sign gives the other containment.
+
+\sub{There are only two outcomes}
+Any two individually sign-invariant partners linked in $Z$ are also linked in $Z'$. Both start inside $H_0$. If both lie inside $H_i$, reversing inclusion puts both above $L_i$, and reversing once more puts both inside $H_{i+1}$. Each strict descent decreases length.
+
+Thus stabilization finds the largest and smallest possible partners. Failure proves that no pair exists. The constructed ideals respect simultaneous scaling, so contracting to $S$ gives pure homogeneous subcurves. This amounts to taking the pure curve part after each intersection, omitting any isolated or embedded points.
+
+\key{On a single quartic failure is compulsory.} If the two residuals fit inside the overlap but disagree, the next overlap shrinks. Eventually the remaining common part can no longer contain its residual.
+
+\sources{\linkref, Prop.~2.1\dotsep Compare the subspace iteration for a matrix pencil in \href{https://arxiv.org/pdf/1307.6429\#page=8}{Ivanyos--Karpinski--Qiao--Santha, Lemma 9}. The proof above uses only residual duality.}
+\newpage
+
+
+\head{11\quad THE BOUNDARY}{Where excess rank actually occurs}
+On one geometric sheet of multiplicity $n$ assume the two opposite Artin rings $A,A'$ are curvilinear. Put $H$ for their common quotient of length $c$ given by the intersection. The union has ring $P_i=A\times_H A'$. Its generic pencil rank is
+\[
+                    q_i=\max\{n,\,2(n-c)\}.
+\]
+Indeed a general combination of the two product forms is perfect on $A\oplus A'$ before restriction. Restriction to a subspace of codimension $c$ loses at most $2c$ in rank. The endpoint rank is $n$. If $2c\ge n$, the two truncations of p.~10 attain $n$. If $2c\le n$, take $U=\ker(P_i\to H)$. Its annihilator consists of the $(n-c)$th powers of the two maximal ideals in direct sum, since both map to zero in $H$. Their dimension is $2c$, and $\codim U=c$. The upper bound is thus $2(n-c)$.
+
+\sub{The known quartic--quintic}
+R-0089 supplies a concrete check. Write
+\[
+ H_1=z^2y-x^3,\quad H_2=y^3-xw^2,\quad D_0=x^2y^2-z^2w^2 ,
+\]
+\[
+ F=zH_1-wH_2+D_0,\qquad G=(x^2+yw)H_1+(y^2+zx)H_2 .
+\]
+The cycle of $(F,G^j)$ has multiplicities $3j,2j$ on $C_{1,1},C_{1,-1}$ by additivity, and moment $j$. The pair $F,\sigma F$ spans $zH_1-wH_2,D_0$. Since $xD_0=z^2H_2-y^2H_1$ and $z^3-wy^2$ is generically a unit on both curves, these cut out the two independent local parameters $H_1,H_2$. Thus $F$ is generically smooth there and $c=1$ on each component.
+
+At $j=1$ the double contributes rank $2$ and the triple contributes $4$. \key{The whole excess comes from the triple.} At $j=2$ both multiplicities are even and the moment is still nonzero. The residual-pair hypothesis has genuine content.
+
+\sub{What remains open}
+For a single label the real issue is whether two global surfaces can sustain the required change of the nilpotent structure along the quartic. In the curvilinear case the first residual already fails containment. Without curvilinearity, the argument on p.~11 only guarantees eventual failure.
+
+I would study the first stage of failure over the longitudinal line. It comes with a nonzero multiplication map $\calI_{H_i/Z}^{\otimes 2}\to\OO_Z$. At stage zero this ideal is generated by the two opposite pencil coordinates. The unanswered question is how extension across the two attachments constrains that product. Generic residual duality alone imposes no such extension condition.
+
+\sources{\res{quartic_quintic_nonzero_first_moment}{R-0089, equations, properness and multiplicities}. All comparisons here use the given intersection and its sign image. No hypothesis on a limiting complete intersection has entered the argument.}
+\end{document}

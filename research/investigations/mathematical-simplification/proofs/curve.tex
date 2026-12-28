@@ -1,0 +1,93 @@
+\start{One auxiliary curve}{An exact test on a fixed surface}\label{sec:curve}
+
+Keep the first equation. Let \(X=V(F_a)\) be an integral surface containing the quartic, and write \(H\) for a hyperplane section. A mate of degree \(b\) means a homogeneous form \(G_b\) with \(V_X(G_b)_{\red}=C\). Here \(a\) can be larger than \(b\). No regularity is imposed along \(C\). We give an equivalent one-dimensional problem whose solutions lift in precisely the same degree.
+
+\begin{theorem}[One pencil for all degrees]\label{thm:pencil}
+Choose a general pencil of quadrics \(P,Q'\). Put \(K=k(t)\),
+\[
+          B=V(F_a,P-tQ')\subset\pp^3_K,\qquad Z=B\cap C_K.
+\]
+Then \(B\) is geometrically integral, \(Z\) is a single closed point of degree eight over \(K\), and \(\OO_{B,Z}=\OO_{X,\eta_C}\). For every \(b>0\), restriction gives a bijection
+\[
+ \frac{\{G\in (S/(F_a))_b:\ \Supp V_X(G)=C\}}{k^*}
+ \ \simeq\
+ \frac{\{s\in H^0(B,\OO_B(b)):\ \Supp V_B(s)=\{Z\}\}}{K^*}.
+\]
+The local colength is \(ab/4\) on both sides. The same result holds for any finite list of marked integral curves on a nonplane integral surface. Each becomes a point of degree twice its projective degree. One can prescribe exactly which points occur and all their local colengths.
+\end{theorem}
+
+The theorem works over any algebraically closed field. A pencil of cubics gives the same statement with three in place of two in the degree of a marked point, including on a plane. The argument needs a pencil for which \emph{every} member on the surface is integral. The cubic choice follows immediately from \href{https://arxiv.org/pdf/0911.1118\#page=2}{Benoist, Theorems 0.1 and 0.5(i)}, since the bad locus has codimension at least \(r-1\) for degree \(r\ge2\) on this Cohen--Macaulay surface. The improvement to quadrics is proved below.
+
+\begin{proof}
+Allow pencil degree \(r\). The \(r^2a\) base points are distinct smooth points of \(X\), away from the marked curves and the singular locus, by generality. Off these points the graph of \(P/Q'\) identifies \(K(B)\) with \(k(X)\). A horizontal curve gives one point of \(B\). Its generic local ring is unchanged because every nonzero rational function of the parameter is already a unit there. The map on a marked curve is base point free of degree \(r\deg C_i\). This proves the assertion on the marked points and lengths. In particular \(8\len(\OO_{B,Z}/s)=2ab\) for the quartic and \(r=2\).
+
+Regard \(s\) as a rational section on \(X\). Each vertical prime is a whole pencil member \(V_\lambda\) cut by \(L_\lambda=\alpha P+\beta Q'\). Its generic local ring is a discrete valuation ring, since the equation of this integral Cartier divisor generates the maximal ideal. Let \(m_\lambda\) be the signed order of \(s\) there. Form
+\[
+                 \sigma=s\prod_\lambda L_\lambda^{-m_\lambda},
+             \qquad M=\sum_\lambda m_\lambda .
+\]
+Only finitely many terms occur. This rational section of \(\OO_X(b-rM)\) is regular in codimension one, including at the original singular horizontal local rings. It extends by \(S_2\). Its zeros are supported on the prescribed curves since a nonzero section has no isolated zeros on an integral surface. On \(B\) the identity becomes \(\sigma=c(t)(Q')^{-M}s\) with \(c(t)\in K^*\). At a base point both sections are units in local frames and \(Q'\) vanishes. Hence \(M=0\).
+
+The vanishing of \(H^1(\pp^3,\OO(b-a))\) lifts \(\sigma\) to a homogeneous form of degree \(b\). If two lifts on \(X\) become proportional on \(B\), their ratio is \(c(P/Q')\). Any zero or pole of \(c\) would give a vertical zero or pole of the ratio. Thus \(c\) is constant.
+\end{proof}
+
+\topic{Why the conditions matter} On the smooth containing quadric the quartic has class \((1,3)\) up to exchange. No positive multiple can be \((b,b)\). Yet on a generic plane conic the marked degree-four divisor lies in \(|\OO(2)|\), since the pencil provides a rational base point. Reducible fibers of the plane pencil explain the error. A single closed cut can also lose the global gluing problem. Passing to \(\overline K\) can split a point and permit unequal branch orders. A norm can multiply the degree. For prescribed degrees use the actual \(K\)-curve.
+
+\subsection{Why quadrics suffice}
+
+It is enough to show that the bad quadrics in \(\pp^9\) have dimension at most seven. Use \href{https://arxiv.org/pdf/0911.1118\#page=8}{Benoist's cone degeneration, Proposition 2.5}. Choose an integral general plane cut \(D=V(F(x,y,z,0))\), and replace \(w\) by \(\epsilon w\) in the surface equation. Nonzero fibers are projectively equivalent, and the special surface is the cone on \(D\). Improper intersections form a closed set. On the proper locus the universal complete intersections are flat, and geometric integrality is open. The bad set is therefore closed in the product with \(\pp^9\), so the dimension bound on the cone suffices.
+
+Quadrics through the vertex form a \(\pp^8\). A general one has equation \(\ell w+q=0\) with no common zero of \(\ell,q\) on \(D\). Off the vertex the section is a graph, and the complete intersection has no embedded point. Hence the bad subset here has dimension at most seven. Other quadrics have unique equations \(w^2+\ell w+q=0\). They give monic flat double covers of \(D\). A bad one has a root \(u\) over \(k(D)\), since the algebra embeds into its generic algebra. Monic integrality makes \(u\) a section of \(L=\OO(1)\) on the normalization \(\Gamma\) of \(D\).
+
+In the incidence \(u^2+\ell u+q=0\) on \(\Gamma\), put \(v=2u+\ell\). If \(v\ne0\), the tangent equation at fixed \(\ell\) is \(v\dot u+\dot q=0\). Thus \(\dot q\) vanishes on the zero \emph{scheme} of \(v\) and determines \(\dot u\). Plane linears have restriction rank at least two there, since they span a three-space on \(\Gamma\) and the full kernel on \(H^0(L)\) is \(kv\). Multiply by a line missing that finite scheme. The six plane quadratic parameters therefore have rank at least two as well. This gives dimension at most \(3+4=7\). For \(v=0\) in characteristic two, \(\ell=0\), leaving at most six parameters in the image. Otherwise \(u=-\ell/2\), and \(q\) is determined up to at most one plane quadric vanishing on \(D\). This proves the bound and hence the general pencil assertion.
+
+\subsection{Exactly what one may normalize}
+
+At a regular marked point \(Z\), a given effective Cartier length specifies the entire divisor there. Put \(g_0=\gcd(a,4)\) and
+\[
+           \theta=\OO_B\big((a/g_0)Z-(4/g_0)H\big).
+\]
+The allowed degrees are exactly \(b=(4/g_0)j\) with \(j>0\) and \(\theta^j\simeq\OO_B\). This includes any conductor away from \(Z\). If \(Z\) is singular, length can forget an essential local equation.
+
+For existence in \emph{some} degree on the fixed \(X\), normalize \(B\) at \(Z\) alone. Let \(B'\) be that curve, \(Z_j\) the points above \(Z\), \(\delta_j=[\kappa(Z_j):K]\), \(h=\deg H=2a\). The criterion becomes
+\begin{equation}
+       \sum_j n_j [hZ_j-\delta_j H]=0 \quad\text{in }\Pic^0(B')(K)\otimes\QQ,
+       \qquad n_j\in\QQ_{>0}\ \text{for every }j.                 \label{eq:jac}
+\end{equation}
+Here use degree-zero line bundles over \(K\), with a rational base point. Pulling back a supported section and taking degrees proves necessity. Conversely clear denominators and kill the resulting torsion. The relation gives a section of positive degree vanishing at every inverse point and nowhere else. In a frame at \(Z\) it is nilpotent modulo the conductor on the normalized side, a finite Artin quotient. A power therefore belongs to the original ring. All off-mark rings are unchanged, so Theorem~\ref{thm:pencil} lifts the section. This power step explains exactly which question permits partial normalization.
+
+\topic{Comparison with the surface lattice} If \(Y=X^\nu\), set \(A(X)=\APic(X)\), the Cartier classes after deleting finite sets. A direct presentation is
+\[
+ A(X)=\cok\Big(k(X)^*\to\bigoplus_{D\in X^{(1)}}k(X)^*/\OO_{X,D}^*\Big).
+\]
+Indeed a finite tuple of local equations glues after deleting the finite intersections and any other finitely many exceptional points. Blowing up the \(N=r^2a\) smooth base points adds the free exceptional classes \(E_j\), since these points are locally factorial. The vertical curves are integral fibers, all of class \(rH-\sum E_j\). Deleting their summands in the presentation gives
+\begin{equation}
+ \Pic(B)\simeq
+ \frac{A(X)\oplus\bigoplus_{j=1}^N\ZZ E_j}{\langle rH-\sum E_j\rangle}.
+                                                                    \label{eq:apic}
+\end{equation}
+Here the exceptional curves map isomorphically onto the pencil line. This proves an injection with free cokernel of rank \(N-1\). On \(Y\) the formula holds with \(\Cl(Y)\) and the full normalization \(\widetilde B\). Indeed each conductor curve is horizontal, so every fiber stays generically integral and reduced. Finiteness rules out any further component, and the Cartier cuts on the normal surface have no embedded points.
+
+The maps \(A(X)\to\Cl(Y)\) and \(\Pic(B)\to\Pic(\widetilde B)\) have the same kernel, the direct sum over conductor curves of
+\(\widetilde{\OO}_{X,D}^{\,*}/\OO_{X,D}^{\,*}\), using the semilocal normalization. Local valuations are onto by approximation. The only rational functions of zero normalized divisor are constants. Thus the off-support unit test of \owner{0003} is literally present in the smaller problem. In characteristic zero a nonzero nilpotent logarithmic discrepancy cannot be removed by raising a unit to a power, by the finite logarithm on the Artin conductor quotient. Residue-field phases can be torsion. These two facts are compatible with the power step at a zero, where the element is a nonunit on every branch. See \owner{0109} and \owner{0110}.
+
+\newpage
+\subsection{For unrestricted existence the test can be numerical}
+
+In characteristic zero one may search among integral surfaces \(X\) normal off \(C\) whose smooth resolution \(T\) of \(Y\) has \(H^1(\OO_T)=0\). The restriction to this class does not lose a possible solution. Write \(\Gamma_i\) for \emph{all} inverse curves on \(Y\), \(h_i=H\cdot\Gamma_i\), and correct their strict transforms by exceptional rational divisors to make them orthogonal to the exceptional curves. Denote the corrected classes by \(\Gamma_i^\#\).
+
+\begin{theorem}[Numerical existence]\label{thm:num}
+For a specified surface in this class, there is a mate of some degree if and only if the matrix
+\[
+       \mathcal Q_{ij}=\Gamma_i^\#\cdot\Gamma_j^\#-h_i h_j/a
+\]
+has a strictly positive vector in its kernel. For the unrestricted question one may even require that this kernel be one-dimensional, \(X\) be smooth off \(C\), and the degrees of available such \(X\) be unbounded.
+\end{theorem}
+
+\begin{proof}
+The matrix is the Gram matrix of the parts orthogonal to \(H\), which has positive square \(a\). Hodge index identifies its kernel with numerical relations \(\sum n_i\Gamma_i^\#\equiv(\sum h_i n_i/a)H\). A mate gives such a relation. Conversely choose a positive rational vector, clear denominators and kill torsion. This last step uses \(H^1(\OO_T)=0\), since then \(\Pic^0(T)=0\) and numerically trivial line bundles are torsion by the \href{https://chngr.github.io/assets/theorem-of-the-base.pdf}{theorem of the base, Proposition 4.3}. Push the linear relation to \(Y\). As the only possible conductor curves lie over \(C\), \(B'=\widetilde B\) for the general cut. Restriction gives \eqref{eq:jac}, and the section descends after a power.
+
+To see exhaustiveness take an irreducible factor \(F\) of one equation of a defining pair and raise the other to a sufficiently high power \(G\). A general replacement \(G-LF\) has the three properties claimed, by the general surface result in Appendix~\ref{sec:surface}. The mate \(F\) is still present. The degree can be taken arbitrarily large. Taking factors or powers in this step preserves the sought support and can change both the degrees and the embedded scheme.
+\end{proof}
+
+For one inverse curve the equality is \((\Gamma^\#)^2=h_1^2/a\). For several, a signed dependence is insufficient. The irregularity hypothesis also has a real role. On a cubic cone over a smooth plane elliptic curve a ruling has corrected square \(1/3\). A mate for the ruling through \(p\) would give \(3e\,p\sim eH\) on the plane curve by restriction. Choose \(p\) of nontorsion difference from a flex over \(\CC\). This example tests the general mechanism on a line. It does not concern a carrier of our quartic.

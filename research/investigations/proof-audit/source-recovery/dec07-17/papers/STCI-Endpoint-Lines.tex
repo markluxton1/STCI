@@ -1,0 +1,230 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,margin=.96in,top=.89in,bottom=.93in,headheight=23pt,headsep=15pt,footskip=32pt]{geometry}
+\usepackage{xcolor,microtype,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{teal}{HTML}{006D6B}
+\definecolor{slate}{HTML}{465B68}
+\definecolor{rust}{HTML}{A84729}
+\definecolor{pale}{HTML}{EAF5F3}
+\definecolor{rulecol}{HTML}{AEC7CA}
+\hypersetup{pdftitle={A line at each endpoint and a bound for two sextics},pdfauthor={STCI research notes},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\textcolor{teal}{\textbf{STCI}}\quad\textcolor{slate}{Moduli of translated quartics}}
+\fancyhead[R]{\sffamily\small\textcolor{slate}{14 December 2026}}
+\fancyfoot[L]{\sffamily\small\textcolor{slate}{Working proof \quad / \quad Cycle realization in characteristic zero}}
+\fancyfoot[R]{\sffamily\small\bfseries\textcolor{teal}{\thepage}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}\linespread{1.04}
+\setlength{\emergencystretch}{1.8em}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{page#1}{\sffamily\bfseries\small\color{teal}#1\enspace / \enspace #2\par}\vspace{2pt}{\sffamily\fontsize{21}{24}\selectfont\bfseries\color{ink}#3\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\sffamily\bfseries\large\color{teal}#1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\foot}[1]{\vfill{\color{rulecol}\hrule height .5pt}\vspace{3pt}{\small\color{slate}#1\par}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/0026455b175a388342b817b5544e461bc6291e79/research/#1}{#2}}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\A}{\mathbf A}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\diag}{\mathrm{diag}}
+\newcommand{\crat}{\operatorname{cr}}
+\begin{document}
+\color{ink}\raggedbottom
+
+\newcommand{\ps}{p^{\vee}}
+\newcommand{\vv}{v^{\vee}}
+\newcommand{\uu}{u^{\vee}}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\F}{\mathcal F}
+\sect{01}{THE ARRANGEMENT}{A line at each endpoint}
+A line in the plane of paired marks records a surface through all the curves. When the line passes through a vertex of the coordinate triangle, the degree of that surface can drop. This explains the different roles of the same affine relation in types $(4,5)$ and $(4,6)$.
+
+Work over an algebraically closed field of characteristic zero in coordinates $[z:x:y:w]$. Let the \emph{entire} fundamental cycle of a proper homogeneous complete intersection of type $(a,b)$ be a sum of translates
+\[
+ C_{u,v}=[s^4:s^3t:u st^3:v t^4],\qquad q=u/v,\quad p=1/v .
+\]
+All marks lie in the torus. The $m=ab/4$ labels count occurrences. The tuples $[q]$ and $[p]$ each have an independent common scale. Reversal of the coordinates gives
+\[
+ (\uu,\vv)=(v^2/u^3,v^3/u^4),\qquad q^\vee=q,\qquad \ps=q^4/p.
+\]
+
+\sub{The equation represented by a line}
+The points $[1:q_i:p_i]=[v_i:u_i:1]$ are the first endpoint marks, up to permutation of coordinates. Consequently
+\[
+ p_i=A+Bq_i\quad\Longleftrightarrow\quad 1=A v_i+B u_i
+ \quad\Longleftrightarrow\quad C_{u_i,v_i}\subset V(x^4-Bz^2xy-Az^3w).
+\]
+For $A\ne0$ the displayed form is irreducible, by linearity in $w$ and primitivity. At $A=0$ it factors as $x(x^3-Bz^2y)$. The common cubic $z^2y-u x^3=0$ remains, with $u=1/B$. The other endpoint uses $\ps$ in place of $p$. A vertical line $q=\mathrm{constant}$ represents a common quadric and is a separate case.
+
+\fact{\textbf{The parameter line.} For $AB\ne0$, the line meets the coordinate triangle at three distinct points. Their $q$-coordinates are $0,\infty,-A/B$. The unique coordinate carrying them to $0,\infty,1$ is
+\[
+ \xi_i=-Bq_i/A,\qquad p_i/A=1-\xi_i .
+\]
+The two original scales cancel. In the original coordinates, for $q_*=-A/B$,
+\[
+ \frac{p_i}{p_j}=\frac{q_i-q_*}{q_j-q_*}=\crat(q_i,q_j;q_*,\infty).
+\]
+This uses the convention $\crat(a,b;c,\infty)=(a-c)/(b-c)$.}
+
+With at least two different $q_i$ the line is unique. On the distinct locus its ordered positions modulo translation are thus parametrized by $M_{0,m+3}$ before imposing the other equation. With repeated marks, allow diagonals in $(\PP^1\setminus\{0,1,\infty\})^m$. The third puncture merges with $0$ when $A=0$, and with $\infty$ when $B=0$.
+
+\foot{See the \repo{arguments/torus/marked_chow_endpoint_incidence.md}{endpoint interpolation systems} and \href{https://par.nsf.gov/servlets/purl/10332973}{\emph{Projective Embeddings of $\overline M_{0,n}$ and Parking Functions}, \S2.1.2} for the configuration convention. The line tests incidence with the reduced support. Multiplicities enter the realization test on p.~2.}
+
+\sect{02}{THE QUARTIC GENERATOR}{Three conditions on the marked line}
+For $(4,b)$, put $m=b$ and $P(T)=\prod_i(1-q_iT)=1+\sum_{j=1}^b c_jT^j$. Fix the orientation with a quartic of weight four. On $AB\ne0$ set $\lambda=-B/A$ and
+\[
+ f(T)=P(\lambda T)=\prod_i(1-\xi_i T)=1+\sum_{j=1}^b d_jT^j .
+\]
+For $b\ge6$, the \repo{results/quartic_spectral_inverse.md}{spectral inverse, R-0090}, gives the following exact test for invariant realization on this quartic, allowing collisions.
+\[
+ \boxed{\quad \sum_i\xi_i=0,\qquad \prod_i(1-\xi_i)=1,\qquad
+           \sum_{j=5}^{b}(j-4)d_j=0 .\quad}                    \tag{1}
+\]
+Substitute $d_j=\lambda^j c_j$ and multiply the two equations in $\lambda$ by $\lambda^2$ and $\lambda^5$. Since $f'(0)=0$ and $f(1)=1$, the last sum is $f'(1)+2d_2+d_3$. Newton's identities rewrite its vanishing as
+\[
+      \sum_i\left(\frac{\xi_i}{1-\xi_i}+\xi_i^2+\frac{\xi_i^3}{3}\right)=0 .
+\]
+
+\sub{What the degree changes}
+For $b=4$ the \repo{arguments/torus/marked_arrangement_forgetful_geometry.md}{quartic pencil calculation} gives the first two conditions and the last sum is empty. For $b=5$ the last sum would be $d_5\ne0$. Equivalently, an invariant quintic assigned to the opposite vertex would have a plane factor. In fact \repo{results/quartic_quintic_cycle_image.md}{R-0118} gives exactly the $3+2$ orbit on $C_{1,1},C_{1,-1}$. It has $p=q$ after scaling, hence $A=0$. Taking the triple mark to be $1$ gives
+\[
+ P(T)=(1-T)^3(1+T)^2=1-T-2T^2+2T^3+T^4-T^5 .
+\]
+
+\fact{\textbf{For $b=6$} the last equation is $d_5+2d_6=0$. Since $d_5/d_6=-\sum_i1/\xi_i$, the moduli conditions on this chart become
+\[
+ \sum_{i=1}^{6}\xi_i=0,\qquad
+ \prod_{i=1}^{6}(1-\xi_i)=1,\qquad
+ \sum_{i=1}^{6}1/\xi_i=2 .
+\]
+Representatives are $q_i=\xi_i,\ p_i=1-\xi_i$. On distinct labels this is a locus in $M_{0,9}$.}
+
+\sub{Two different special cases}
+At $B=0$, $p$ is constant and the unscaled equations give $c_1=c_2=c_5=0$ for $b\ge6$. At $A=0$ the support lies on a cubic. This second case is inaccessible by specialization within the invariant chart in the torus, since (1) gives $A=\frac1b\sum_i p_i$ and $\prod_i p_i=A^b$.
+
+With three or more supports, \repo{results/quartic_three_support_vanishing.md}{R-0087} gives an invariant realization in one orientation. Two supports can escape both invariant charts.
+
+\foot{The three conditions come from the \repo{investigations/dec01-cuspidal-family/relative-conductor-realization-audit.md}{conductor calculation, (RC2)}. They impose no universal vanishing of $M_1$. The quintic above has $c_1=-M_1=-1$.}
+
+\sect{03}{VARIABLE DEGREES}{What replaces a line?}
+The vertex $[0:1:0:0]$ lies outside every translate. Choose a generator of degree $d$ that is nonzero there. Use weights $(0,1,3,4)$ and write $F_j$ for the part of weight $j$ of the selected form. On a translate
+\[
+ F(1,t,u t^3,v t^4)=\sum_j t^j F_j(1,1,u,v)=0.
+\]
+Thus every weight vanishes separately on every mark, even for an ideal without symmetry. The term $x^d$ has weight $d$. After normalizing its coefficient the marks satisfy
+\[
+ 1+\sum_{0<3i+4j\le d} a_{ij} u^i v^j=0 .                         \tag{2}
+\]
+The terms come from $z^{2i+3j}x^{d-3i-4j}y^iw^j$. Reversal gives a second test at the other vertex, possibly from a different generator. This is the \repo{arguments/torus/marked_chow_endpoint_incidence.md}{weighted endpoint interpolation} of the project.
+\[
+\begin{array}{c|l|l}
+ d &\text{available nonconstant terms}&\text{geometry}\\ \hline
+ 3&u&\text{one common cubic coefficient}\\
+ 4,5&u,v&\text{a line}\\
+ 6&u,v,u^2&\text{a parabola or a degeneration}\\
+ 7&u,v,u^2,uv&\text{a restricted conic}\\
+ 8&u,v,u^2,uv,v^2&\text{a general conic}
+\end{array}
+\]
+
+\sub{An actual failure of the line test in higher degrees}
+The \repo{arguments/torus/invariant_translated_cycle_degree_types.md}{binomial construction} in type $(6,8)$ gives
+\[
+ x^6-z^4 y^2=0,\qquad y^8-z^2w^6=0 .
+\]
+In the torus these require $u=\pm1,\ v^6=1$. The first form factors into two cubics, neither dividing the second. The twelve translates exhaust degree $48$. Thus they are all simple. Neither endpoint is collinear. The first plane has two rows of six at fixed $u$. At the other end $\vv=v^3=\pm1$, with multiple values of $\uu=v^2/u^3$ on each row.
+
+\sub{A bound from the line joining the endpoints}
+Let $k_0$ be the largest number of \emph{distinct} marks with one $u$-value and $k_\infty$ the analogous number for $\uu$. Write $L=\{x=y=0\}$. If an equation of degree $d$ restricts nontrivially to $L$, then
+\[
+                 k_0+k_\infty\le d .                             \tag{3}
+\]
+Indeed the coefficient of $z^{d-j}w^j$ is the coefficient of $v^j$ in $F_{4j}(1,1,u,v)$. At fixed $u$ this polynomial has degree at most $j$. It vanishes at $k_0$ different $v$-values for a suitable $u$, so $j<k_0$ forces that coefficient to vanish. Reverse to get the other bound.
+
+\foot{At least one generator restricts nontrivially, since $L$ is not a component of the cycle. Thus (3) gives $k_0+k_\infty\le\max(a,b)$ in all degrees. The proof uses only the reduced supports.}
+
+\sect{04}{TWO SEXTICS}{An endpoint off a line forces simplicity}
+Let a proper $(6,6)$ intersection have entire cycle $\sum_{i=1}^s n_i[C_i]$ on $s$ distinct translates, with $\sum n_i=9$. The project's \repo{arguments/torus/translated_arrangement_endpoint_geometry.md}{endpoint incidence restriction} says that each endpoint is collinear or has just two distinct cubic coefficients in the noncollinear case. We can say which curves occupy the two values.
+
+\fact{\textbf{Claim.} At a noncollinear first endpoint, one $u$-value accounts for all except one or two of the distinct supports. Each of the exceptions has multiplicity one. If there are two, they have the same $u$ and opposite $v$-values. Reversal gives the other endpoint statement.}
+
+\sub{Why the two lowest forms must share a factor}
+Choose a pencil basis $F,G$ with $x^6$ present in $F$ and absent from $G$. Noncollinearity means $1,u,v$ are independent on the marks. It kills all terms of weights below six. At weight six the evaluations use $1,u,v,u^2$, so the space of equations has dimension at most one. Thus $G$ starts in some weight $j>6$.
+
+The pair $F_6,G_j$ must have a common factor. Otherwise the rescaled orbit equations give a regular sequence on the special fiber, hence a flat family of complete intersections with exactly the same cycle. This is the \repo{arguments/torus/chow_realization_moment_separation.md}{regular initial sequence argument, \S3}. Such an invariant pair is impossible by \repo{results/invariant_translated_cycle_degree_types.md}{R-0117}. In fact the two vertex tests would require weights $6,18$, both of which vanish on $L$.
+
+\sub{The common factor is a cubic}
+By the two-value restriction, or directly by (2), the first form is a scalar multiple of
+\[
+ H_a H_b,\qquad H_c=z^2y-cx^3,\qquad a\ne b .
+\]
+Here $a,b$ denote the two $u$-values. Indeed a nonzero $v$ coefficient in (2) would make $F_6$ primitive linear in $w$ and irreducible, since the $u^2$ and constant coefficients are nonzero. Such a form could not divide the sextic $G_j$ of different weight. With no $v$ coefficient the quadratic has two distinct nonzero roots, since one $u$-value would give collinearity.
+
+Exchange $a,b$ if necessary and write $G_j=H_a K$ for a cubic of weight $j-3>3$. On the row $u=b$ its restriction must vanish at every occupied $v$. From the cubic monomials the only possibilities, up to scalar, are
+\[
+ zQ,\ xQ,\ zy^2-e x^2w,\ yQ,\ wQ,\ y^3-h^{-1}xw^2,
+ \qquad Q=xy-qzw .
+\]
+The parameters are nonzero. The six expressions have weights $4$ through $9$ in order. The first five have a single simple root in $v$ on that row. The last has two simple opposite roots. In the two-point case $j=12$ and $G_j$ vanishes on $L$.
+
+\sub{Why the exceptional curves are simple}
+On the torus use $(t,u,v)$. The lowest term in the transverse Jacobian of $F,G$ on the row $u=b$ is $t^{6+j}$ times the Jacobian of $F_6,G_j$ evaluated at $(1,1,b,v)$. This is nonzero by the simple roots just found. Hence the original equations meet transversely at the generic point of each exceptional branch.
+
+\sect{05}{TWO SEXTICS}{At most four distinct quartics}
+\fact{\textbf{Working conclusion.} In characteristic zero a proper $(6,6)$ complete intersection whose entire cycle consists of translates has at most four distinct supports. With no simple component, there are at most three. No symmetry of the defining equations is assumed.}
+
+\sub{First suppose both endpoints are collinear}
+With at least three supports the $q_i$ cannot all coincide. Otherwise three curves of the same ruling class $(1,3)$ on $Q=\{xy=qzw\}$ force both sextics to contain $Q$, since $(3,9)$ does not fit in $(6,6)$. Hence both lines are graphs in the $q$ coordinate,
+\[
+ p_i=A+Bq_i,\qquad q_i^4/p_i=C+Dq_i.
+\]
+The $q_i$ are distinct since the first line recovers $p_i$. They satisfy
+\[
+                   q_i^4=(A+Bq_i)(C+Dq_i).                     \tag{4}
+\]
+This proves the bound four in this case. At equality $AC\ne0$ because the roots are nonzero.
+
+\sub{Now suppose there are at least five supports}
+Reverse if necessary so that the first endpoint is noncollinear. Page 4 gives a row of at least $s-2\ge3$ supports with $u=a$. The other endpoint must also be noncollinear, for the following reasons.
+
+If the row has four or more points, its opposite positions $(v^2/a^3,v^3/a^4)$ cannot lie on a line. A nonzero line equation would give a nonzero polynomial in $v$ of degree at most three with four distinct roots. If the row has just three points, $s=5$ and the remaining two have common $u$ and opposite $v$. Their opposite positions share $\uu$. The line through them would force all $\uu$ equal, impossible on a row of three distinct $v$-values.
+
+Thus both endpoints have two rows. Their larger sizes satisfy $k_0,k_\infty\ge3$. By (3) both sizes equal three. A split $3+3$ contradicts p.~4, so both splits are $3+2$.
+
+\sub{The same pencil now gives a contradiction}
+Choose the member $G$ without $x^6$. Its lowest weight is twelve, and that part vanishes on $L$ by p.~4. On $L$ all terms have weights divisible by four, so $G|_L$ has order at least four at the first endpoint. It also has order at least three at the other by (3). A sextic with these orders vanishes identically on $L$.
+
+The member without $y^6$ likewise contains $L$. These two members must coincide, since otherwise the entire intersection would contain $L$. The common member has lowest and highest weight twelve, so it is the product of two cubics from p.~4. Its cubic factor cuts the other sextic in degree $18$, impossible for a subcycle made up of quartics. This proves $s\le4$.
+
+\foot{The previous bound of six and its hypotheses are in the \repo{arguments/torus/translated_arrangement_endpoint_geometry.md}{project's endpoint incidence proof}. The next page deals with the case where all components have multiplicity at least two.}
+
+\sect{06}{THE MULTIPLICITIES}{Why four supports require a simple one}
+Suppose every component occurs at least twice. By p.~4 the marks are collinear at both endpoints. If there are four distinct supports, (4) has four distinct nonzero roots and $AC\ne0$. By the \repo{arguments/torus/arrangement_endpoint_delta.md}{two-line criterion}, the reduced union $Y$ is itself a complete intersection of two quartics. Indeed the two line equations give quartic surfaces
+\[
+ H=x^4-Bz^2xy-Az^3w,\qquad K=y^4-Dw^2xy-Cw^3z.
+\]
+They are irreducible and distinct. The four curves exhaust degree sixteen. This makes $V(H,K)$ generically reduced and the complete intersection is pure, hence reduced.
+
+\sub{A general comparison of two complete intersections}
+Let a reduced curve $Y=V(H,K)$ of type $(r,r)$ be the support of $Z=V(F,G)$ of type $(a,b)$, where $a,b>r$. Assume that every component occurs with multiplicity at least two in $Z$.
+\fact{Then $a+b\ge3r$. At equality there is a proper complete intersection of type $(a-r,b-r)$ contained in $Z$ and supported on a union of components of $Y$.}
+
+Write
+\[
+ \binom{F}{G}=
+ \begin{pmatrix}P&Q\\R&S\end{pmatrix}\binom{H}{K},
+ \qquad \Delta=PS-QR .
+\]
+This uses saturation of the complete-intersection ideal. The determinant is nonzero as a polynomial. Otherwise $SF=QG$ forces $S=Q=0$ by coprimality and degree, contradicting properness. But it vanishes generically on every component of $Y$, since an invertible matrix there would give multiplicity one. Thus $\Delta\in I_Y$ and its degree $a+b-2r$ is at least $r$.
+
+At equality $\Delta$ is a nonzero member of the pencil spanned by $H,K$. Change the basis so that the new determinant is proportional to the first generator $H$. Now $H\in(Q,S)$, whence $F,G\in(Q,S)$. The second column cuts a proper complete intersection, as a common factor would divide both $F$ and $G$. This proves the claim.
+
+\sub{Apply the equality case}
+For $(r,a,b)=(4,6,6)$ the smaller intersection would be two quadrics supported on the given curves. Its degree is four, so it contains one of the quartics. That curve has a unique containing quadric, contrary to properness. Thus four supports require a simple component. In particular the profile $(3,2,2,2)$ is excluded.
+
+\foot{\textbf{Scope.} Pages 4--6 are working deductions, without independent review. They leave open which smaller configurations occur, including a single support. The argument concerns cycles of actual complete intersections and supplies no general exclusion of the full collision.}
+\end{document}

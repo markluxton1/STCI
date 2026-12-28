@@ -1,0 +1,214 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,left=0.94in,right=0.94in,top=0.91in,bottom=0.90in,headheight=23pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{xcolor,booktabs,array,microtype,fancyhdr,hyperref}
+\usepackage{tikz}
+\definecolor{rust}{HTML}{B64E2E}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{sea}{HTML}{006D6B}
+\definecolor{grey}{HTML}{496172}
+\definecolor{mist}{HTML}{EBF5F2}
+\definecolor{rulecol}{HTML}{ACC6C7}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={The polar arrangement and harmonic cross-ratios},pdfauthor={Research notes on the rational quartic}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{1.8em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}\textbf{STCI}\quad\color{grey}Geometry of complete intersections}
+\fancyhead[R]{\sffamily\small\color{grey}13 December 2026}
+\fancyfoot[L]{\sffamily\small\color{grey}The polar arrangement and harmonic cross-ratios}
+\fancyfoot[R]{\sffamily\small\color{sea}\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{p#1}%
+{\color{sea}\sffamily\bfseries\small #1\quad / \quad #2\par}
+\vspace{2pt}{\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont #3\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\color{sea}\sffamily\bfseries\large #1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{10pt}
+\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\pagenote}[1]{\vfill{\color{rulecol}\hrule height .45pt}\vspace{4pt}{\color{grey}\small #1\par}}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Aff}{\mathbf A}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\Cyc}{\operatorname{Chow}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\trop}{\operatorname{Trop}}
+\newcommand{\ini}{\operatorname{in}}
+\newcommand{\qq}{\mathbin{/\mkern-6mu/}_{\mathrm{Ch}}}
+\newcommand{\sch}{sch\"on}
+\newcommand{\hubs}{h\"ubsch}
+
+\newcommand{\res}[2]{\href{#1}{#2}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1}{#2}}
+\newcommand{\Disc}{\operatorname{Disc}}
+\newcommand{\mult}{\operatorname{mult}}
+\newcommand{\pr}{\mathbf P}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\supp}{\operatorname{supp}}
+\begin{document}
+\color{ink}\raggedbottom
+\sect{01}{PLANE--QUADRIC MODULI}{One arrangement for the derivative tests}
+{\large Even after recording every pair and triple of polar planes, a boundary stratum has two smooth branches that cross. They occur at harmonic cross-ratios on the same $M_{0,6}$ spaces that supplied our first derivative tests.\par}
+
+\sub{The object to remember}
+Work over an algebraically closed, trivially valued field of characteristic zero. Keep ordered equations modulo the coordinate torus. The plane has full support, so there is a unique frame in which
+\[
+ H=x_0+x_1+x_2+x_3,\qquad Q=\tfrac12 x^tAx,\qquad A=A^t.
+\]
+Put $h=(1,1,1,1)$ and $P_i=\partial_iQ$. Consider the nine labeled planes given by the rows of
+\[
+ R=\begin{pmatrix} I_4\\ h\\ A\end{pmatrix}.
+\]
+They are the four coordinate planes, the given plane and the four polar planes of the quadric. Expanding along the coordinate rows turns the maximal minors of $R$ into the square minors of $\binom{h}{A}$. Thus one general-position condition subsumes the derivative tests.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.26}
+\begin{tabular}{@{}p{.40\linewidth}p{.54\linewidth}@{}}
+\toprule
+\textbf{What we record}&\textbf{Where to read it}\\
+\midrule
+Quadric and all face discriminants & Entries and principal minors of $A$\\
+Pairs $(H,P_i)$ & Differences of two entries in row $i$\\
+Lines $P_i\cap P_j$ & All $2\times2$ minors of $A$\\
+Points $P_i\cap P_j\cap P_k$ & All $3\times3$ minors of $A$\\
+Other tests with $H$ & Larger minors involving the row $h$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\sub{Keep the original conic coordinates as well}
+Let $M_{\rm pol}\subset\PP^9_{[A]}$ require the first four rows of tests and the original nonzero Chow coordinates on p.\ 2. Let $M_9$ also require every maximal minor of $R$ to be nonzero. These are smooth very affine opens. The question concerns smoothness of their scheme-theoretic toric strata.
+
+\fact{\textbf{Result.} Neither open is \sch. The same calculation applies even if we require every square minor of the bordered matrix on p.\ 2 that is nonzero as a polynomial. The failure occurs on the parameter space, with no moving point on the conic.}
+
+\pagenote{The row differences separate the earlier contact on a coordinate line. Triple intersections supply the off-diagonal cofactors needed at a quadric cone with vertex on a coordinate plane. Here a different contact involves a line coordinate and a conic coordinate.}
+
+\sect{02}{THE EXAMPLE}{Four vanishing functions}
+Use the affine chart $A_{02}=1$. Group the indices as $01\mid23$ and set
+\[
+ a=A_{01},\quad b=A_{23},\quad
+ B=A_{01,23}=\begin{pmatrix}1&y\\z&w\end{pmatrix},\quad D=\det B=w-yz.
+\]
+Here $A_{01,23}$ denotes the block in rows $0,1$ and columns $2,3$. The function $D$ is one of the line coordinates for $P_0\cap P_1$.
+
+\sub{The Chow coordinate that matters}
+For line coordinates $p_{ij}=-p_{ji}$ the Chow form is $Q((\sum_j p_{ij})_i)$. Eliminate $p_{03}p_{12}$ using the Pl\"ucker relation. The coefficient of $p_{02}p_{13}$ is the negative of
+\[
+ \ell=1+y+z+w-2a-2b.
+\]
+It occurs also in the expansion in the two rows of a line basis. The argument uses this specific coordinate in a weight space of dimension two.
+
+\sub{A point where all other tests pass}
+Take
+\[
+ A_*=\begin{pmatrix}
+ 3&0&1&-1\\
+ 0&3&-1&1\\
+ 1&-1&3&0\\
+ -1&1&0&3
+ \end{pmatrix},
+ \qquad
+ K=\begin{pmatrix}A&h^t\\h&0\end{pmatrix}.
+\]
+At $A_*$, $a=b=D=\ell=0$. Every minor used by the nine planes appears in $K$. The following check includes the minors with both a bordering row and a bordering column. Indices for the border are denoted by $*$.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lcl@{}}
+\toprule
+\textbf{Size}&\textbf{Zero minors / total}&\textbf{Zeros up to transposition}\\
+\midrule
+$1$ & $5/25$ & $A_{01},A_{23},K_{**}$, the last identically zero\\
+$2$ & $2/100$ & $D$\\
+$3,4,5$ & $0/126$ & None\\
+\bottomrule
+\end{tabular}
+\end{center}
+For a check of the output, write $c_{ij}=Q(e_i-e_j)$. In lexicographic order $c=(3,2,4,4,2,3)$. All twelve $c_{ij}+c_{ik}-c_{jk}$ for distinct indices are nonzero. The sums for opposite pairs are $S=(6,4,8)$. The remaining forms $3S_i-\sum S_j$ have values $(0,-6,6)$. The zero is $\ell$, and the standard basis uses the first two of these forms.
+
+\pagenote{The determinants $\det A_*=45$ and $\det K_*=-60$ are nonzero. The second is minus the restricted Hessian determinant in the coordinates obtained by eliminating $x_3$. Both the quadric and its plane section are smooth here.}
+
+\sect{03}{THE WHOLE STRATUM}{Two rulings meet in one toric stratum}
+Set $u=1+y$ and $v=1+z$. Keeping the four diagonal entries arbitrary, the nine affine coordinates are now the diagonals and $a,b,\ell,u,v$. The remaining entry $w$ is recovered linearly. The only further equation needed for the four vanishing functions is
+\[
+ \boxed{uv=\ell+2a+2b-D.}
+\]
+This identity describes an open neighborhood in the full parameter space. In particular the four diagonal entries remain free throughout.
+
+\sub{The toric chart and its special fiber}
+All deleted polynomials are inverted in a polynomial chart. Their distinct prime factors give a basis of the unit group modulo constants. Among these, $a,b,\ell,D$ are distinct primes, since $D=w-yz$ is monic linear in $w$. Every other factor is nonzero at $A_*$.
+
+Give these four primes weight one and every other generator weight zero. In the ray chart use $a$ as parameter and write $b=a\beta,\ \ell=aL,\ D=a\delta$, with $\beta,L,\delta$ invertible. The closure has equation
+\[
+ uv=a(L+2+2\beta-\delta).
+\]
+The other graph equations only localize this chart. The displayed equation is relatively prime to $a$, so the ideal is saturated in $a$. At $a=0$ the orbit intersection is open in
+\[
+ \Aff^4_{\rm diag}\ \times\ (\G)^3_{\beta,L,\delta}\ \times\ V_{\Aff^2}(uv).
+\]
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\fill[mist,rounded corners=3pt](-.3,-.23) rectangle (14.4,2.39);
+\draw[sea,line width=1.6pt] (0.15,1.04)--(3.35,1.04);
+\draw[rust,line width=1.6pt] (1.75,0.03)--(1.75,2.13);
+\fill[ink] (1.75,1.04) circle (2.4pt);
+\node[rust,right] at (1.83,1.85){$u=0$};
+\node[sea,below] at (2.88,.96){$v=0$};
+\node[align=left,text width=9.65cm,anchor=west] at (4.1,1.07){\textbf{The crossing survives.} At $A_*$ both $u$ and $v$ vanish and all remaining factors are units. Each branch has dimension eight. Their intersection has dimension seven. The tangent space there has dimension nine.};
+\end{tikzpicture}
+\end{center}
+
+The intrinsic initial degeneration is this orbit intersection times one additional torus factor. Directly, substituting $t$ times four units for $a,b,\ell,D$ gives the same saturated equation with a free leading coefficient of $a$. This rules out \sch ness in every torus embedding.
+
+We have used only $a,b,\ell,D$ as vanishing primes. The same proof applies to all three opens on p.\ 1 because the additional minors are invertible at $A_*$ in each case.
+
+\pagenote{For a closed subvariety of a torus, \res{https://www.ma.imperial.ac.uk/~dhelm/monodromy.pdf}{Helm--Katz, Prop.\ 3.10} gives the smooth-initial-degeneration criterion. \res{https://arxiv.org/abs/0902.2009}{Luxton--Qu, Lemma 2.13} passes \sch ness in any closed torus embedding to the intrinsic torus.}
+
+\sect{04}{THE GEOMETRIC MEANING}{The missing value is a cross-ratio}
+\sub{Where the two branches come from}
+On $D=0$ the block $B$ is a rank-one matrix. The Segre parametrization gives
+\[
+ B=\binom{1}{z}\begin{pmatrix}1&y\end{pmatrix},
+ \qquad
+ (1,1)B\binom{1}{1}=(1+z)(1+y).
+\]
+On $a=b=0$ the sum of the four entries is exactly $\ell$. Its zero locus on the Segre quadric is a tangent plane section consisting of one line from each ruling. On one branch $P_0$ and $P_1$ both contain $[e_2+e_3]$. On the other, $P_2$ and $P_3$ both contain $[e_0+e_1]$.
+
+Each pair $(H,P_i)$ gives the six marks $0,\infty,A_{i0},A_{i1},A_{i2},A_{i3}$ up to common scale. Retain just $0,\infty,A_{ij},A_{ik}$. Their cross-ratio, in one ordering, is $A_{ij}/A_{ik}$. The ordinary collision test detects $1$. The two rulings are detected at $-1$, an interior point of $M_{0,4}$.
+
+\fact{\textbf{One rule on all four maps.} Apply the ordinary distinctness test to the marks
+\[
+ (0,\infty,A_{i0}^2,A_{i1}^2,A_{i2}^2,A_{i3}^2).
+\]
+Squaring respects common scaling. The old tests already exclude equality, so the new condition is precisely $A_{ij}+A_{ik}\ne0$. Geometrically it tests the harmonic conjugate of $H\cap L_{jk}=[e_j-e_k]$ relative to the two coordinate points.}
+
+Each projective row now lies in the type $B_4$ arrangement complement. Squaring gives a finite \'etale cover of $M_{0,6}$ of degree eight, since normalizing one entry leaves three free signs. Over $\mathbf C$, \res{https://arxiv.org/abs/2506.18205}{Blankers et al., Thm.\ 1.1} ($r=2,n=4$) identifies its wonderful compactification with a moduli space of curves with an involution, two marked fixed points and four marked orbits.
+
+\sub{Checking all the new tests together near the crossing}
+At $A_*$ four new forms vanish, the row sums $u,u'$ and column sums $v,v'$ of $B$. The local graph equations are
+\[
+ D+uv=\ell+2a+2b,\qquad u'+u=D+uv,\qquad v'+v=D+uv.
+\]
+Give all eight displayed variables positive weights. In the last two equations $uv$ has higher weight than $u$ and $v$. If a torus solution exists, these initial equations have independent derivatives in $(u,u')$ and $(v,v')$.
+
+If the first initial equation contains $a,b$ or $\ell$, it supplies a third independent derivative. Otherwise the terms $D,uv$ must tie. Then $D$ has higher weight than either $u$ or $v$, so it occurs only in the first initial equation and supplies that derivative. Dividing by the lowest parameter powers gives a smooth, hence flat, family along the special fiber. Thus these are the actual initial equations there.
+
+\pagenote{This proves local sufficiency over the crossing with all other factors invertible. Global \sch ness after the harmonic cuts is undecided here. The counterexample before these cuts uses the standard Pl\"ucker or two-row Chow convention. A different basis in the repeated weight space can change the open.}
+\end{document}

@@ -1,0 +1,156 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,margin=.96in,top=.89in,bottom=.93in,headheight=23pt,headsep=15pt,footskip=32pt]{geometry}
+\usepackage{xcolor,microtype,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{teal}{HTML}{006D6B}
+\definecolor{slate}{HTML}{465B68}
+\definecolor{rust}{HTML}{A84729}
+\definecolor{pale}{HTML}{EAF5F3}
+\definecolor{rulecol}{HTML}{AEC7CA}
+\hypersetup{pdftitle={Closedness for translated quartics and the sextic cross-ratio test},pdfauthor={STCI research notes},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\textcolor{teal}{\textbf{STCI}}\quad\textcolor{slate}{Moduli of translated quartics}}
+\fancyhead[R]{\sffamily\small\textcolor{slate}{14 December 2026}}
+\fancyfoot[L]{\sffamily\small\textcolor{slate}{Working proof \quad / \quad Cycle realization in characteristic zero}}
+\fancyfoot[R]{\sffamily\small\bfseries\textcolor{teal}{\thepage}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}\linespread{1.04}
+\setlength{\emergencystretch}{1.8em}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{page#1}{\sffamily\bfseries\small\color{teal}#1\enspace / \enspace #2\par}\vspace{2pt}{\sffamily\fontsize{21}{24}\selectfont\bfseries\color{ink}#3\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\sffamily\bfseries\large\color{teal}#1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\foot}[1]{\vfill{\color{rulecol}\hrule height .5pt}\vspace{3pt}{\small\color{slate}#1\par}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/0026455b175a388342b817b5544e461bc6291e79/research/#1}{#2}}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\A}{\mathbf A}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\diag}{\mathrm{diag}}
+\newcommand{\crat}{\operatorname{cr}}
+\begin{document}
+\color{ink}\raggedbottom
+\sect{01}{THE REALIZATION QUESTION}{Closedness for a quartic generator}
+Over an algebraically closed field of characteristic zero, write
+\[
+ C_{u,v}=[s^4:s^3t:u st^3:v t^4],\qquad
+ S=\G^2,\qquad L_b=S^b/S_{\diag}.
+\]
+A point of $L_b$ records $b$ labeled translates, allowing repetitions, up to simultaneous diagonal translation. Let $\RR_{4,b}$ consist of the points for which the sum of these curves is the \emph{entire fundamental cycle} of a proper homogeneous complete intersection of degrees $4,b$. Write $q_i=u_i/v_i$ and $p_i=1/v_i$. The two tuples each have their own overall scale.
+
+\fact{\textbf{Claim.} For every $b\ge4$, the set $\RR_{4,b}$ is Zariski closed in $L_b$. For $b\ge6$ it is the union of two closed images $X_b^+,X_b^-$ and a finite set $\EE_b=\RR_{4,b}\setminus(X_b^+\cup X_b^-)$. Every point of $\EE_b$ has just two distinct translates. Up to simultaneous translation these are $C_{1,1}$ and $C_{1,-1}$.}
+
+\sub{Why the question needs a proof}
+In arbitrary bidegree, equality of the line resultant with a prescribed projective Chow form is a proportionality condition \emph{with nonzero resultant}. A common surface factor makes the resultant identically zero. Projecting the incidence for proper pairs therefore gives constructibility by \href{https://stacks.math.columbia.edu/tag/054K}{Chevalley's theorem}. Closedness needs more.
+
+For example, an elliptic quartic can specialize to a plane cubic and a line meeting it in one point. Every quadric through the cubic contains its plane, so the limit cycle cannot come from a proper pair of quadrics. See \href{https://doi.org/10.1017/CBO9780511662652.005}{Avritzer--Vainsencher, \emph{Compactifying the space of elliptic quartic curves}}. This example concerns unrestricted cycles.
+
+\sub{The closed part of the translated image}
+Set $P(T)=\prod_i(1-q_iT)=1+\sum_{j=1}^b c_jT^j$. By the project's \repo{results/quartic_spectral_inverse.md}{spectral inverse, R-0090}, the cycles realized by invariant ideals in the first orientation, for $b\ge6$, are exactly
+\[
+ c_1=0,\qquad
+ \sum_{j=2}^b c_j\lambda^{j-2}=0,\qquad
+ \sum_{j=5}^b(j-4)c_j\lambda^{j-5}=0,\qquad
+ [p]=[1-\lambda q].                                                   \tag{1}
+\]
+Normalize $q_b=1$. The second equation has invertible leading coefficient $c_b$, so adjoining $\lambda$ is finite. The equations imply $P(\lambda)=1$ and all the displayed $p$-coordinates are nonzero. Impose the last relation by minors on this finite cover of $L_b$. Its image $X_b^+$ is closed. Replacing $p$ by $q^4/p$ componentwise gives $X_b^-$.
+
+The issue is whether there can be a family of actual cycles outside these two images whose limit in the torus has no realization. The argument below shows that any connected family lying entirely outside those images has constant relative positions.
+
+\foot{The project already gives (1) and its sufficiency, including collisions. Pages 2--3 supply the additional two-support argument for closedness. It has not had independent review. Page 4 gives a direct test in degree six. All claims here concern sets of geometric points.}
+
+\sect{02}{REDUCTION TO TWO SUPPORTS}{Where an extra cycle could occur}
+Write the coordinates on $\PP^3$ as $[z:x:y:w]$ and let $F,G$ have degrees $4,b$ with $b\ge6$. Call a realization invariant when the torus of weights $(0,1,3,4)$ preserves its ideal. We are looking for cycles admitting \emph{no} invariant realization in this bidegree.
+
+By \repo{results/quartic_three_support_vanishing.md}{R-0087}, a realization with at least three distinct supports has an invariant limit that is a proper complete intersection with the same cycle. Every actual quartic generator here is irreducible. A plane factor cannot carry a translate and a quadric factor would require the sum of unequal ruling classes $(1,3)$ to be diagonal. The \repo{results/quartic_carrier_exclusion.md}{quartic-carrier exclusion} rules out a single support. Thus write
+\[
+ [V(F,G)]=n_1[C_{u_1,v_1}]+n_2[C_{u_2,v_2}],\qquad
+ n_i>0,\quad n_1+n_2=b,\quad q_1\ne q_2 .
+\]
+Indeed two distinct curves on one quadric would have class $(2,6)$ and force that quadric to divide $F$.
+
+\sub{The three possible common characters}
+The \repo{arguments/torus/two_support_quartic_source_reduction.md}{two-support weight table and carrier reduction, (TS1)--(TS4)}, give three characters
+\[
+ u,\qquad h=v^2/u^3,\qquad \eta=u^2/v.
+\]
+If all three separate the pair, $F$ has an irreducible extreme weight component. This gives an invariant realization. If exactly one agrees, either the same argument applies or
+\[
+ F=H L+\kappa Q_1Q_2,\quad
+ Q_i=xy-q_i zw,\quad \kappa\ne0,\quad L\ne0\text{ linear},          \tag{2}
+\]
+where the respective common cubics are $z^2y-u x^3$, $y^3-h^{-1}xw^2$ and $zy^2-\eta x^2w$. This uses the weight argument even when the first moment vanishes. An irreducible extreme term lets us subtract multiples of $F$ from $G$ until their initial forms are coprime. The resulting \repo{arguments/torus/chow_realization_moment_separation.md}{regular initial sequence} preserves the whole cycle.
+
+More explicitly, for common $u$ alone the extra weights outside $H S_1$ are $8,9,10,12$, with $S_1$ the linear forms. Each of the last three, if highest, is irreducible. For common $\eta$ alone the extra weights are $4,8,12$ and either outer term is irreducible. In both cases weight eight is spanned by $Q_1Q_2$. Reversal treats $h$.
+
+\sub{A plane excludes common \texorpdfstring{$u$}{u} or common \texorpdfstring{$h$}{h} in (2)}
+Suppose $H=z^2y-u x^3$. The plane $x=0$ cuts each curve to order three at $p_w=[0:0:0:1]$, hence cuts the complete intersection to length $3b$ there. But
+\[
+ F|_{x=0}=z^2\big(yL|_{x=0}+\kappa q_1q_2 w^2\big).
+\]
+The parenthesis is a unit at $p_w$. The line $x=z=0$ lies on $F$ and meets the support only at $p_w$, so $G$ has order $b$ on that line there. The plane cut has length $2b$, a contradiction. Reversing the coordinates handles common $h$.
+
+\foot{All plane cuts used here are proper on the complete-intersection curve. Their local lengths can be computed on its weighted cycle by the associativity formula for multiplicities, since a plane parameter on a Cohen--Macaulay curve is regular. Compare \href{https://stacks.math.columbia.edu/tag/0B06}{Stacks, Tag 0B06}.}
+
+\sect{03}{THE REMAINING COMMON CUBIC}{Separating two local branches}
+Suppose (2) holds with $H=zy^2-e x^2w$, $e=\eta_1=\eta_2$. Write $L=A z+B x+C y+D w$. The line $\ell=\{y=w=0\}$ lies on $F$ and meets the support only at $p_z=[1:0:0:0]$. Thus $G|_\ell$ vanishes to order $b$ there. In the plane $w=0$,
+\[
+ F|_{w=0}=y^2(zL|_{w=0}+\kappa x^2).
+\]
+If $A\ne0$ this gives length $2b$ at $p_z$, whereas both curves have contact four with the plane and give $4b$. Thus $A=0$. Reversal gives $D=0$ and we can arrange $B\ne0$.
+
+\sub{Two orders measured on one plane}
+On $z=1$, in the plane $y=0$ the equation becomes
+\[
+ F=\kappa q_1q_2\,w(w-cx^3),\qquad c=\frac{eB}{\kappa q_1q_2}\ne0 .
+\]
+The cut at the origin has length $3b$. Its two smooth branches contribute $b$ on $\ell$ and $2b$ on $w=cx^3$, by additivity. Now set $y=x^3Y,\ w=x^3W$. The strict transform of $F$ in this chart has equation
+\[
+ (xY^2-eW)(B+Cx^2Y)+\kappa(xY-q_1 W)(xY-q_2 W)=0.             \tag{3}
+\]
+At $x=0$ the two exceptional lines are $E_0=\{W=0\}$ and $E_c=\{W=c\}$. The $W$-derivative is nonzero along both. The marked curves meet $E_0$ transversely at $Y=u_i$ with $W=xv_i$ and miss $E_c$. The values $u_i$ are nonzero and distinct since $u_i q_i=e$.
+
+On this smooth neighborhood the pullback of $G$ has only the two exceptional lines and the marked strict transforms in its divisor. The two test branches at $Y=0$ cross the respective lines transversely away from those transforms. The orders just measured therefore give coefficients $b$ and $2b$ on $E_0$ and $E_c$.
+
+\sub{The degree contradiction}
+Reduce $G$ modulo $F$ on $z=1$ to $A_0(x,y)+w A_1(x,y)$, possible since the leading coefficient in $w$ is $\kappa q_1q_2$. In (3) this becomes
+\[
+ a(x,Y)+W d(x,Y),\quad a=A_0(x,x^3Y),\quad d=x^3 A_1(x,x^3Y).
+\]
+Both $a$ and $d$ are divisible by $x^b$. Otherwise take the lowest power below $b$ in the two coefficients. Its linear polynomial in $W$ would vanish at both $0$ and $c$. On $E_0$ the nonzero restriction of $G/x^b$ is therefore $[x^b]a$, of degree at most $\lfloor b/3\rfloor$ in $Y$. The two strict transforms force zeros of orders $n_1,n_2$ there, totaling $b$. This excludes (2).
+
+The key is the test branch on the second line. Knowing the order on $E_0$ alone would allow cancellation between $a$ and $Wd$. The two different values of $W$ force divisibility before restricting to the line that carries the two curves.
+
+\foot{The chart is the $x$-chart after three successive point blowups. The argument uses smoothness only along the two displayed lines. Compare the project's \repo{arguments/torus/binomial_pair_carrier_exclusions.md}{opposite-$u$ special case}, which uses a resolution of a $D_7$ point.}
+
+\sect{04}{THE RESULT AND ITS COORDINATES}{The sextic test as a cross-ratio}
+The only remaining possibility outside the invariant image is equality of two characters. Equality involving $\eta$ and either of the other two forces identical supports. Common $u,h$ gives $v_2=-v_1$, so the relative positions are an unordered bipartition of the labels into two nonempty blocks with ratio $(1,-1)$ in $(u,v)$. Only finitely many points occur. Every subset of these points is closed. This completes the proof for $b\ge6$.
+
+For $b=4$ the \repo{results/quartic_chow_pencil_classification.md}{pencil classification} gives the invariant image plus the three ordered $2+2$ points. The invariant image is closed by the same finite argument using $c_1=0$, $c_2+\lambda c_3+\lambda^2c_4=0$ and $[p]=[1-\lambda q]$. For $b=5$ the \repo{results/quartic_quintic_cycle_image.md}{cycle classification} gives just the $3+2$ orbit, finite after labeling and taking relative positions.
+
+\sub{Six labels in the first orientation}
+Set $t_i=1/q_i$ and $r_i=p_i/q_i=1/u_i$. The last polynomial condition in (1) is linear in $\lambda$. It gives
+\[
+ \lambda=-\frac{c_5}{2c_6}=\tfrac12\sum_{i=1}^6 t_i .
+\]
+Consequently $X_6^+$ is given exactly by the following test.
+\fact{\textbf{Spectrum.}\quad $c_1=0$ \quad and \quad $c_2+\lambda c_3+\lambda^2c_4-\lambda^4 c_6=0$.
+
+\smallskip
+\textbf{Pairing.}\quad $[r_1:\cdots:r_6]=[t_1-\lambda:\cdots:t_6-\lambda]$.}
+In these coordinates the pairing is a projective linear automorphism of $\PP^5$ restricted to the admissible spectra. The matrix $I-\tfrac12\mathbf 1\mathbf 1^{\mathsf T}$ has eigenvalue $-2$ on the constant vector and $1$ on the sum-zero hyperplane. Equivalently,
+\[
+ \frac{r_i}{r_j}=\frac{t_i-\lambda}{t_j-\lambda}
+                =\crat(t_i,t_j;\lambda,\infty),
+ \qquad \crat(a,b;c,\infty):=\frac{a-c}{b-c}.
+\]
+Since $P(\lambda)=1$, no $t_j$ equals $\lambda$. A collision gives ratio one. This formula includes $\lambda=0$. Scaling all $q_i$ by $a$ scales both $t$ and $\lambda$ by $a^{-1}$. Use $q^4/p$ in place of $p$ to test the reversed orientation.
+
+\sub{What proportionality means}
+With $\bar p=\frac16\sum_i p_i$, the original relation is $p_i-\bar p=-\bar p\lambda q_i$. Raw proportionality $p_i\propto q_i$ means all $u_i$ coincide. It holds on the exceptional candidates, where the $q_i$ take two opposite values. Neither orientation realizes such a pair by (1). Indeed $p$ is proportional to $q$ in both orientations, incompatible with a nonzero intercept at two distinct values. In degree six the remaining multiplicities to test are $5+1$, $4+2$, $3+3$. This argument does not decide which occur.
+
+\foot{Deleting $c_4-\lambda^2c_6=0$ selects the smaller very affine open studied in \emph{Collisions of translated quartics}, p.~12. The deleted divisor still consists of realizable cycles. The proof above gives no closedness assertion for both generator degrees greater than four.}
+\end{document}

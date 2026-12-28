@@ -1,0 +1,10 @@
+Finite and infinite charts, gluing and perturbation formulas verified.
+Both local bounds and all repeated-fiber inequalities verified, including e=2,3,7.
+alpha 2 C = z mu_f = 5 mu_X = 6
+alpha 2 C = z**3 mu_f = 11 mu_X = 12
+alpha 3 C = z**2 mu_f = 14 mu_X = 15
+alpha 4 C = z**4 mu_f = 34 mu_X = 35
+alpha 2 C = y mu_f = 4 mu_X = 5
+Excluded nonisolated control 2 y^3
+Excluded nonisolated control 3 y^2
+Excluded nonisolated control 4 y^5

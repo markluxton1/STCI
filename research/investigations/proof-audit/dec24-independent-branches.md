@@ -8,9 +8,9 @@ Both completed investigations diverged independently from
 They share the historical identifier STCI-I-0009; that identifier does not
 identify a single integrated investigation.
 
-**Disposition: retain both exact source trees in the ancestry of main,
-with a selective reading and integration guide here, not two new active
-frameworks.** Neither branch establishes unrestricted STCI. The following
+**Disposition (updated after the source-preservation review): retain both
+complete investigations in the working tree as provisional investigations,
+with the following selective reading and integration guide.** Neither branch establishes unrestricted STCI. The following
 is a source comparison and prioritization, not an independent reconstruction
 of every proof. Branch-local verification records are valuable but do not
 constitute an acceptance review on main. No Result, theorem status, or
@@ -26,9 +26,11 @@ existing strategic decision changes.
 The first branch adds 62 investigation files; the second adds 158. Both
 also edit the generated catalog independently. The original commits, with
 every file and the original catalog at each tip, are retained as parents
-of the reconciliation commit. We intentionally do not copy their typed
-investigation trees into the live catalog. Pinned links and the original
-review and replay guides remain usable without retaining branch names.
+of the reconciliation commit. Their complete research trees are now also
+restored on main: [mathematical simplification](../mathematical-simplification/index.md)
+(STCI-I-0009) and [contact and singular carriers](../contact-and-singular-carriers/index.md)
+(STCI-I-0010, renumbered to resolve the historical collision). Pinned
+links remain the provenance for the unmodified source trees.
 
 ## Keep in the active mathematical reading path
 
@@ -136,5 +138,4 @@ git archive 13f7ceb8b962563b3742e2341a15ae3d15c9865c research/investigations/con
 ```
 
 For replay with relative paths into the original corpus, instead use a
-detached Git worktree at the corresponding source commit. No new
-investigation ID is needed for this maintenance and provenance record.
+detached Git worktree at the corresponding source commit. The provenance record itself is not a new investigation.

@@ -31,6 +31,15 @@ hypotheses, steps, corrections, evidence and consumers. Replace certificates
 only with reviewed support of the same claim; cite removed evidence by full
 commit and path. Preserve distinct arguments and counterexamples.
 
+For conversation-source or completed-investigation reconciliation, preserve
+mathematical content, not necessarily verbatim notes. Verify each omitted
+source against a specific surviving owner, equivalent evidence, or explicitly
+scoped redundant/nonmathematical material. Retain an unresolved mathematical
+source in the working corpus with provisional status when content coverage is
+uncertain; a historical link alone is insufficient when routine retrieval
+would otherwise miss useful work. Record gaps in the source comparison,
+without treating preservation as proof acceptance.
+
 Integrate review-derived mathematics with its owner, not the reviewing
 agent's chronology. Remove verification-only references, attestations and
 PASS notices without mathematical content; Git/PR history retains procedure.

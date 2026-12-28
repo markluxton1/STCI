@@ -1,0 +1,304 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,left=0.94in,right=0.94in,top=0.91in,bottom=0.90in,headheight=23pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{xcolor,booktabs,array,microtype,fancyhdr,hyperref}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\newcommand{\Lin}{M_{\mathrm{lin}}}
+\newcommand{\Nd}{M_{\mathrm{nd}}}
+\newcommand{\Wh}{\mathcal W}
+\newcommand{\Ms}{\overline M}
+\newcommand{\CC}{\mathcal C}
+\definecolor{rust}{HTML}{B64E2E}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{sea}{HTML}{006D6B}
+\definecolor{grey}{HTML}{496172}
+\definecolor{mist}{HTML}{EBF5F2}
+\definecolor{rulecol}{HTML}{ACC6C7}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Boundary linear systems and discriminants},pdfauthor={Research notes on the rational quartic}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{1.8em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}\textbf{STCI}\quad\color{grey}Geometry of complete intersections}
+\fancyhead[R]{\sffamily\small\color{grey}Intersection moduli \quad $(1,2)$}
+\fancyfoot[L]{\sffamily\small\color{grey}Boundary linear systems and discriminants}
+\fancyfoot[R]{\sffamily\small\color{sea}\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{p#1}%
+{\color{sea}\sffamily\bfseries\small #1\quad / \quad #2\par}
+\vspace{2pt}{\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont #3\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\color{sea}\sffamily\bfseries\large #1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{10pt}
+\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\pagenote}[1]{\vfill{\color{rulecol}\hrule height .45pt}\vspace{4pt}{\color{grey}\small #1\par}}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Aff}{\mathbf A}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\Cyc}{\operatorname{Chow}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\trop}{\operatorname{Trop}}
+\newcommand{\ini}{\operatorname{in}}
+\newcommand{\qq}{\mathbin{/\mkern-6mu/}_{\mathrm{Ch}}}
+\newcommand{\sch}{sch\"on}
+\newcommand{\hubs}{h\"ubsch}
+
+\newcommand{\res}[2]{\href{#1}{#2}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1}{#2}}
+\newcommand{\Disc}{\operatorname{Disc}}
+\newcommand{\mult}{\operatorname{mult}}
+\newcommand{\pr}{\mathbf P}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\supp}{\operatorname{supp}}
+\begin{document}
+\color{ink}\raggedbottom
+\newcommand{\Fl}{\mathcal F}
+\newcommand{\Hyp}{\mathcal A}
+\newcommand{\Aop}{U_{\mathcal A}}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\val}{\operatorname{wt}}
+\sect{01}{THE GEOMETRIC PROBLEM}{When the boundary forces a base point}
+{\large A collection of vanishing linear tests specifies a linear system of equations. Along a coordinate line this system can force a root. If a second root moves into it, the discriminant detects the square of the displacement. Which divisor records the displacement itself?\par}
+
+\sub{Three different questions}
+Over an algebraically closed field of characteristic zero, use the trivial valuation and keep ordered equations modulo the coordinate torus of $\PP^3$. Normalize the plane to $H=\sum x_i$ and write $Q=\frac12 x^tAx$. Keep the upper entries of $A$ and their pairwise differences nonzero. The chosen conic Chow coordinates and comparisons are also linear in $A$.
+
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item \textbf{Linear boundary.} This connected hyperplane arrangement gives a \hubs{} open by Hacking--Keel--Tevelev. The input coordinates and differences connect the entire basis. Every other linear form is connected to it by its expansion.
+\item \textbf{One binary discriminant.} For any finite arrangement containing the binary coefficients, pp.\ 2--3 give an exact criterion for \sch ness and a finite set of additional polar tests that always suffices for that one discriminant.
+\item \textbf{All tests together.} The ordinary $(1,1)$ conditions were present in the polar model. Comparing coordinates of their line Chow forms is an additional requirement. Even the enlarged pair tests on p.\ 5 leave a doubled stratum. Page 8 shows why even a complete check of each discriminant separately misses joint tangencies.
+\end{itemize}
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\fill[mist,rounded corners=4pt](0,0) rectangle (14.35,3.88);
+\begin{scope}[shift={(2.95,1.06)}]
+\draw[sea,very thick,domain=-2.25:2.25,samples=80] plot (\x,{.44*\x*\x});
+\draw[ink,line width=1.2pt](-2.52,0)--(2.53,0);
+\draw[rust,line width=1.2pt,dashed](0,-.68)--(0,2.49);
+\fill[ink](0,0) circle (2.6pt);
+\node[above right,sea] at (.16,1.43){\small $D=0$};
+\node[below right] at (.19,0){\small $L=0$};
+\node[above left,rust] at (-.04,1.55){\small $s=0$};
+\end{scope}
+\node[anchor=west,align=left,text width=7.65cm] at (6.03,1.96){\textbf{A picture in the coefficient plane.}\\[4pt] After normalizing one coefficient, the discriminant conic is $L=s^2$. A boundary flat projects to the tangent line $L=0$. Its scheme of contact is $s^2=0$. A hyperplane restricting to $s=0$ on the flat records the missing first order.};
+\end{tikzpicture}
+\end{center}
+
+\sub{Why the distinction matters for intersection moduli}
+The same contact can be visible in the conic or occur entirely among its presentations. The map forgetting the lift is restriction to $H$, with kernel $H\cdot H^0(\PP^3,\OO(1))$. Page 4 gives an exact linear test for this distinction. The singularity at issue is in a degeneration of the parameter space. The conic can be smooth.
+
+\pagenote{\res{https://arxiv.org/abs/math/0702505}{Hacking--Keel--Tevelev, Thm.\ 1.12} treats connected arrangements. \res{https://arxiv.org/abs/0902.2009}{Luxton--Qu, Thm.\ 1.4} gives a \sch{} open after unrestricted shrinking in characteristic zero. The flat criterion below is a deduction for this question. No priority claim is intended.}
+
+\sect{02}{THE EXACT CRITERION}{One projection tests every flat}
+Let $\Hyp$ be a finite set of pairwise nonproportional linear forms spanning $V^*$, containing three independent forms $x,y,z$. On $\PP V$, delete the arrangement and the hypersurface
+\[
+ D=xz-y^2=0,\qquad
+ \pi:V\longrightarrow k^3,\quad v\longmapsto(x(v),y(v),z(v)).
+\]
+A flat $F\subset V$ is an intersection of kernels of forms from $\Hyp$. Use vector spaces for flats so that projection is defined even at its center. The projective discriminant is the conic of binary squares.
+
+\fact{\textbf{Criterion.} The open is \sch{} if and only if the following holds for every flat. Whenever $\PP\pi(F)$ is a tangent line to the conic, some $\ell\in\Hyp$ cuts out on $F$ exactly the inverse image of the contact ray. In the chart with contact point $[1:t:t^2]$, this says
+\[
+ \pi(F)=\{z-2ty+t^2x=0\}
+ \ \Longrightarrow\
+ \ell|_F\in k^\times (y-tx)|_F\quad\text{for some }\ell\in\Hyp.
+\]
+The contacts with $x=0$ or $z=0$ are already marked by $y$.}
+
+\sub{A finite repair for this entire class}
+For each missing $t$ add the hyperplane $y-tx=0$. The number of flats is finite. Every new flat is contained in at least one added hyperplane, whose projection is a secant through $[1:t:t^2]$ and $[0:0:1]$. Its image cannot be a tangent line. Thus a single round of additions suffices for this discriminant.
+
+On a coordinate line spanned by $e_i,e_j$, take $(x,y,z)=(A_{ii},A_{ij},A_{jj})$. The tangent equation means every restricted quadric in $F$ vanishes at $v_t=e_j-te_i$. Then
+\[
+ D=x\,(z-2ty+t^2x)-(y-tx)^2,\qquad y-tx=\partial_iQ(v_t).
+\]
+The new polar test marks the double root at the forced base point. For $t=1$ this is the usual comparison with $H$. Other flats can force other points. Once those points are known, the same comparison uses a plane through $v_t$ with full support, provided $t\ne0$.
+
+\sub{Why an unmarked tangent obstructs \sch ness}
+Give weight one to $D$ and to all arrangement forms vanishing on $F$, and zero to the rest. Scale normal coordinates of $F$ by $\tau$ and put $D=\tau E$ with $E$ a unit. At $\tau=0$ the equation is $-(y-tx)^2=0$ on $F$. The contact ray has a nonempty inverse image away from all remaining hyperplanes by the unmarked hypothesis. General normal directions keep every scaled linear test nonzero. The equation is primitive in $\tau$, hence saturated. This gives a nonreduced initial scheme. Page 3 justifies this calculation in the intrinsic torus and proves the converse.
+
+\pagenote{For the assertion about all torus embeddings use \res{https://www.ma.imperial.ac.uk/~dhelm/monodromy.pdf}{Helm--Katz, Prop.\ 3.10} on smooth initial schemes and \res{https://arxiv.org/abs/0902.2009}{Luxton--Qu, Lemma 2.13} on passage to the intrinsic torus. The criterion concerns a single nonlinear prime $D$ in addition to the arrangement.}
+
+\sect{03}{PROOF OF SUFFICIENCY}{Why unequal rates give no further cases}
+\sub{Reduction to the leading polynomial}
+Use the affine cone with all arrangement forms and $D$ inverted. This is the projective open times $\G$ by choosing one nonvanishing linear form. Unique factorization gives the displayed primes as a basis of units modulo constants. Removing the extra torus factor does not change smoothness of initial degenerations.
+
+Consider a weight admitting a torus limit. A basis of $V^*$ chosen greedily from $\Hyp$ in descending weight order expresses each remaining form in basis elements of at least its weight. There must be a term of equal weight. Otherwise the initial relation is a monomial. Write $\bar f$ for the lowest weight part in this basis. The linear graph equations eliminate the dependent coordinates, leaving the open where all $\bar\ell$ are nonzero.
+
+If the weight of the graph coordinate for $D$ is less than the weight of $\bar D$, the initial scheme is empty. Equality gives the smooth graph of $\bar D$ wherever it is nonzero. For larger weight the equation is $\bar D=0$ with a free torus factor. These equations give the whole limit since the scaled equation after division by the minimum power is primitive in $\tau$. Rational weights suffice by the Gr\"obner fan. The reduction works for any single nonlinear homogeneous prime.
+
+\sub{The three coefficient weights}
+Denote the weights of $x,y,z$ by $\alpha,\beta,\gamma$. If $\alpha+\gamma\ne2\beta$, the leading product is a unit. If $\alpha+\gamma=2\beta$ and the three weights differ, they are pairwise distinct. The three leading forms then use disjoint variable blocks. The derivative of $\bar x\bar z-\bar y^2$ in the $\bar z$ direction is a unit.
+
+Suppose all have weight $r$. For any $u$ let $F_u$ be the common kernel of arrangement forms of weight greater than $u$. Its annihilator is spanned by basis forms of weight greater than $u$. Thus the image of $(\bar x,\bar y,\bar z)$ is exactly $\pi(F_r)$. When $D$ restricts nontrivially there, the section of the conic is smooth away from the origin except for a tangent line. In that case the marking on $F_r$ makes $\bar y-t\bar x$ a unit, excluding the contact. Indeed, two forms equal on $F_r$ differ only by higher-weight terms.
+
+\sub{When the entire leading image is on the conic}
+The only possibility is a ray through $[1:t:t^2]$. Put $p=y-tx$ and $q=z-2ty+t^2x$. Their respective weights $s,d$ exceed $r$. In $D=xq-p^2$, if $r+d\le2s$, differentiation in the $\bar q$ direction gives a unit. In a tie $d>s$, so $\bar p$ uses a different block.
+
+If $r+d>2s$, then $d>s$. Now $\pi(F_s)$ is precisely the tangent plane in vector coordinates, since $q$ vanishes there and $x,p$ are independent there. The marking on this second flat makes $\bar p$ a unit. Thus the leading square has no zero. This exhausts the weights.
+
+\pagenote{For the linear background see \res{https://arxiv.org/abs/math/0411260}{Feichtner--Sturmfels, \emph{Matroid polytopes, nested sets and Bergman fans}}. The case of the leading ray is essential. Merely checking smoothness on generic divisorial strata would omit it.}
+
+
+\sect{04}{FINDING THE CONTACTS}{What the output can and cannot detect}
+\sub{Computing tangent lines without listing all flags}
+Restrict every arrangement form to $K_0=\ker\pi$. Find the minimally dependent sets of these restrictions, allowing a singleton when a restriction is zero. Such a set is a circuit. Lift its unique relation, up to scale, back to $V^*$. The result has the form
+\[
+ \sum_{j\in C} a_j\ell_j=A x+B y+C' z .
+\]
+Discard the zero form. The projected flat is tangent precisely when $B^2=4AC'$. For $C'\ne0$ the forced point has parameter $t=-B/(2C')$. Check whether $y-tx$ is proportional to an arrangement form modulo the span of the circuit forms.
+
+This suffices. For a tangent flat $F$, take a basis of its annihilator among the defining hyperplanes. After restriction to $K_0$ there is exactly one relation, since the annihilator intersects $\langle x,y,z\rangle$ in dimension one. Its support gives a circuit. The flat cut out by that circuit contains $F$ and projects onto the same tangent line. A marking on the larger flat restricts to a marking on $F$. In the ten-dimensional space of quadrics each such circuit has at most eight elements.
+
+\sub{Can a Chow divisor supply the missing test?}
+Let $\rho:V\to W$ be a surjective linear output map. For a fixed $H$, take $\rho(Q)=Q|_{H=0}$ with $W$ the six-dimensional vector space of conic equations. For an unmarked tangent flat let $s=y-tx$ and $B_F=F\cap\ker s$.
+
+\fact{A hyperplane pulled back from the output cuts $F$ along $B_F$ exactly when
+\[
+             s|_{F\cap\ker\rho}=0 .
+\]
+If the restriction is nonzero, then $\rho(B_F)=\rho(F)$ and the doubled initial scheme persists after deleting any finite list of additional output hypersurfaces that leaves a nonempty open.}
+
+Indeed the first assertion is factorization of a linear functional on $F$ through $\rho(F)$. In the other case, translation in $F\cap\ker\rho$ can bring every point of $F$ into $B_F$. This gives the equality of images.
+
+For each new irreducible output equation use weight equal to its order along $\rho(F)$. Split $V=F\oplus N$. Under $v=f+\tau n$, its leading coefficient is a polynomial in $\rho(f)$ and $\rho(n)$, nonzero generically since $N$ maps onto $W/\rho(F)$. It stays generically nonzero for $f\in B_F$ by the equality of images. Finitely many such tests just localize the doubled scheme of p.\ 2. The proof also permits extra deleted primes which are units at the generic point of $B_F$.
+
+\pagenote{The first alternative marks the specified contact. Further output cuts can change other flats. The second alternative concerns conditions pulled back from the output. A mixed condition involving a lift can restrict differently on the same fiber.}
+
+\sect{05}{THE LOWER DEGREE AUDIT}{Which plane pairs were tested?}
+\sub{The ordinary $(1,1)$ open}
+For an ordered pair of full-support planes $U,V$, normalize $U$ to the sum. The four ratios $r_i=V_i/U_i$ are defined up to common scale. The six marks $0,\infty,r_0,\ldots,r_3$ lie in $M_{0,6}$ exactly when the entries and all six brackets are nonzero,
+\[
+ \Delta_{ij}=U_i V_j-U_j V_i\ne0,\qquad i<j.
+\]
+This accounts for all ordinary $(1,1)$ conditions. For $(H,P_i)$ with $P_i=\partial_i Q$ the brackets are row differences. For $(P_i,P_j)$ they are the $2\times2$ minors of $A$. Both were included in the earlier test with all bordered minors. The basic frame with only Newton and conic conditions need not include the nonprincipal minors.
+
+\sub{The stronger condition on the line output}
+The later rule also compares distinct coefficients of the line Chow form. It had not been imposed recursively. We checked all pairs of the following eleven planes in the fixed $H$ frame,
+\[
+ H,\quad P_i\quad(0\le i\le3),\quad
+ P_i-P_j\quad(i<j).
+\]
+The last six are polars at the points $[e_i-e_j]$ where $H$ meets the coordinate lines. The signs and scales use the same normalized matrix $A$. For each pair we test the six brackets in the fixed frame and in both orders using the first plane as the frame. The latter list is
+\[
+ \frac{\Delta_{ij}}{U_iU_j}=r_j-r_i .
+\]
+Compare each pair of the six marks with both signs to cover orientation and complementary-bracket conventions. There are $\binom{11}{2}\cdot 3\cdot 2\binom62=4950$ comparisons before dropping repetitions. Nonvanishing of the individual marks is also checked.
+
+\sub{What lies outside this list}
+A third moving plane $W$ supplies a different comparison, between $\Delta_{ij}/(W_iW_j)$ and $\pm\Delta_{kl}/(W_kW_l)$. This depends on a triple. Likewise, any four coefficient marks can be selected from the ten and combined with $0,\infty$. Their ordinary six-point conditions already hold on $M_{0,12}$. Comparing the differences of every such selection adds tests across different rows. These selections need not come from differentiating $Q$.
+
+\fact{The choice of maps matters. Requiring full support for all polar directions in $\PP^3$ would give the empty open. Even for invertible $A$ one may choose a direction whose polar has a zero coefficient. The finite audit is for the labeled geometric maps above.}
+
+\pagenote{For the arrangement viewpoint see \res{https://arxiv.org/abs/math/0501227}{Hacking--Keel--Tevelev, \S1}. The ordinary identification with $M_{0,6}$ follows immediately by normalizing two of the six labels. The extra line comparisons depend on a choice of frame.}
+
+\sect{06}{APPLICATION}{A contact missed by the pair tests}
+Use the quadric and conic frames. Write $c_{ij}=Q(e_i-e_j)$. The Chow form is $Q((\sum_j p_{ij})_i)$ in antisymmetric Pl\"ucker coordinates. In the ordinary monomial basis, eliminating $p_{03}p_{12}$, the difference of the coefficients of $p_{01}p_{03}$ and $p_{01}p_{12}$ is
+\[
+ h=2c_{01}+c_{03}+c_{12}-c_{13}-c_{02}.
+\]
+In the chart $2c_{01}=1$ put $x=A_{00},\ y=A_{01},\ z=A_{11}$. Consider the flat given by the vanishing of five linear boundary forms,
+\[
+ a=A_{33},\quad b=A_{13}-A_{00},\quad p=c_{12},\quad q=c_{02}-c_{03},\quad h .
+\]
+Here $q$ compares two square coefficients. The equations imply
+\[
+ L=z-4y+4x=a-2b+2(h+q-p),\qquad
+ D=xz-y^2=L-\xi^2,\qquad \xi=z-3y+2x .
+\]
+On the flat $\xi=y-2x$. The five forms together with $\xi,c_{03},c_{23},A_{22}$ are affine coordinates. Indeed $x=1-2\xi+L$, $y=2-3\xi+L$ and $z=4-4\xi+L$ recover the binary block. The $c_{ij}$ recover the remaining mixed entries from the diagonals. The contact $\xi=0$ therefore has the three free parameters in
+\[
+ A(u,v,w)=\begin{pmatrix}
+ 1&2&u+v&u\\
+ 2&4&2+v&1\\
+ u+v&2+v&2v&w\\
+ u&1&w&0
+ \end{pmatrix}.
+\]
+Replacing $Q$ by $Q-\lambda H(x_0+2x_1)$ stays on the flat, fixes the conic and gives $\xi=\lambda$. This is exactly the second alternative of p.\ 4. The generic contact has no additional vanishing input prime. For the bordered matrix $\left(\begin{smallmatrix}A&\mathbf1\\\mathbf1^t&0\end{smallmatrix}\right)$ the only nonconstant vanishing minors up to scale are $a,D,p$.
+
+\sub{Results over the function field $k(u,v,w)$}
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+\textbf{Line comparisons} & \textbf{Tested} & \textbf{Zero} & \textbf{Vanishing factors with counts}\\
+\midrule
+Fixed $H$ frame & 1,650 & 5 & $p$ (2), $q$ (1), $h$ (2)\\
+Pair's own frame, both orders & 3,300 & 109 & $a$ (90), $D$ (12), $p$ (4), $q$ (1), $h$ (2)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The counts use cleared numerators. The 90 occurrences of $a$ reflect clearing denominators. All listed primes were already inverted. The same holds for individual brackets and plane entries. All other new factors are units generically, so the doubled scheme persists after the entire audit.
+
+\pagenote{The companion script checks these identities over $\mathbf Q(u,v,w)$, including all 251 bordered minors. A single numerical specialization can give spurious extra comparisons. The proof concerns the actual nine-dimensional moduli chart.}
+
+\sect{07}{BEYOND ONE DISCRIMINANT}{A test for the full boundary}
+\sub{A first-order test for any degree}
+Suppose a hypersurface has a unique ordinary double point $v$ and is otherwise smooth. The discriminant is smooth there and its tangent hyperplane consists of perturbations $G$ with $G(v)=0$. This follows by differentiating the singular-point incidence. The gradient vanishes at $v$, and the nonsingular Hessian in local coordinates determines the first-order motion of the critical point.
+
+Consequently a linear system through that member is tangent to the discriminant precisely when $v$ is a base point. This applies also to a restriction on a coordinate face. If the discriminant restricts nontrivially to a flat and has such a tangency away from all remaining cuts, the weight-one argument gives a singular initial scheme. Higher corank and flats contained in the discriminant require further analysis.
+
+For fixed $F$ of degree $a$ and a mate $G$ of degree $b\ge a$, the motion $G\mapsto G+FR$, $\deg R=b-a$, preserves the intersection ideal. At a common point $v$ it changes the first derivative of $G$ by $R(v)\,dF_v$. Away from $F$ one can instead take $R(v)=0$, changing that derivative by $F(v)\,dR_v$. These formulas apply to restrictions on a face and describe which first derivatives can move with the output fixed.
+
+\sub{When several nonlinear tests vanish}
+Let $f_1,\ldots,f_m$ be the remaining distinct nonlinear primes. For each weight on the linear arrangement form the leading polynomials $\bar f_i$ as on p.\ 3. Here is a sufficient criterion for \sch ness of the simultaneous complement.
+\begin{quote}
+For every such weight, work where all initial linear forms are units. At each point, require independence of the differentials of those $\bar f_i$ vanishing there.
+\end{quote}
+Indeed a graph weight below the leading order gives the empty scheme. Weights equal to the orders eliminate their graph variables and force the corresponding $\bar f_i$ to be units. Higher weights impose $\bar f_i=0$ and leave the corresponding graph variables free. Independent differentials give a smooth family along the special fiber, hence saturation. More generally, at expected codimension a regular sequence gives flatness by the local flatness criterion. A singular intersection there obstructs \sch ness. With excess dimension, additional relations can enter upon saturation, so the test gives no converse in that case.
+
+\sub{What extra information can do}
+With $0,\infty$ retained, select $A_{33},A_{00},A_{01}$ and any fourth coefficient mark on p.\ 6. A comparison of two line coordinates gives
+\[
+ (A_{01}-A_{00})-(A_{00}-A_{33})=\xi\quad\text{on the flat}.
+\]
+A third plane can also detect it. For $U=H,\ V=P_0-P_1,\ W=P_0-P_3$, the signed comparison $\Delta_{01}W_3+\Delta_{03}W_1$ equals $-\lambda(u-1)$ along the displayed motion. Each test sees the direction generically. Neither calculation proves sufficiency of a larger simultaneous list.
+
+\pagenote{For the discriminant see \res{https://sites.lsa.umich.edu/idolga/wp-content/uploads/sites/1334/2024/08/CAG.21.pdf}{Dolgachev, \emph{Classical Algebraic Geometry}, Example 1.2.3 and (1.45)}. An alternative global sufficient condition uses a log smooth model, affine stars and separating units as in \res{https://arxiv.org/abs/0902.2009}{Luxton--Qu, Prop.\ 3.1}.}
+
+\sect{08}{JOINT TANGENCY}{Why checking each discriminant can fail}
+Take $m\ge2$ binary restrictions sharing one coordinate point, with independent coefficients $x,y_i,z_i$ and $D_i=xz_i-y_i^2$ for $1\le i\le m$. For a quadric in $\PP^3$ one can take two or three edges at the same vertex. On $x=1$ a common zero has $y_i=t_i$, $z_i=t_i^2$. The homogeneous normals are
+\[
+ N_i=t_i^2 x-2t_i y_i+z_i.
+\]
+On any flat $F$ through the point, the restricted differentials are dependent exactly when $\sum b_i N_i\in F^\perp$ for some nonzero vector $b$. The $N_i$ evaluate at the repeated roots.
+
+\fact{\textbf{A family showing the distinction.} Fix a finite spanning arrangement containing these coefficient forms, for which each single deletion $D_i\ne0$ gives a \sch{} open. The coordinate arrangement works. For general $t_i$, add the hyperplane $L=\sum_i N_i=0$. Each single-discriminant open stays \sch. Deleting all $D_i=0$ together gives a singular initial degeneration.}
+
+\sub{Why no new unmarked single tangency occurs}
+Fix $i$. Every new flat is $F\cap\ker L$ for an old flat $F$. If its projection to the $i$-th binary space is a tangent line and $F$ already projected to that line, the old marking still works. Otherwise $F$ must have projected onto the whole plane.
+
+In the latter case, $L|_F$ must factor through the projection. Fix the other $t_j$. If it factors, write $\sum_{j\ne i} N_j|_F=A x+B y_i+C z_i$ on $F$. Tangency would require
+\[
+                 (B-2t_i)^2=4(A+t_i^2)(1+C).
+\]
+An identity in $t_i$ forces $C=B=A=0$. For general other parameters this is impossible since the coefficient of $t_j^2$ in the sum is $x|_F\ne0$. There are only finitely many old flats, so general parameters avoid all these new tangencies.
+
+\sub{The joint initial scheme}
+At $x=1$ choose $y_i=t_i,\ z_i=t_i^2$ and any remaining coordinates general. No old hyperplane contains this family, by linear independence of $1,t_i,t_i^2$ as polynomials. Assign weight one to $L$ and each $D_i$, zero to the old tests. Write $D_i=\tau E_i,\ L=\tau B$. Eliminating $z_i$ gives
+\[
+          \sum_i(y_i-t_i)^2=\tau\left(B-\sum_i E_i\right).
+\]
+This saturated equation gives a singular special fiber at $y_i=t_i$, a crossing for two edges.
+
+\pagenote{The added hyperplane is chosen to illustrate joint tangency. For background on nontransverse systems see \res{https://doi.org/10.4171/JCA/68}{Dickenstein--Di Rocco--Morrison, \emph{Iterated and mixed discriminants}}.}
+\end{document}

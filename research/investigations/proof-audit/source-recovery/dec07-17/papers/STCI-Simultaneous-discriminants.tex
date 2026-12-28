@@ -1,0 +1,286 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[letterpaper,left=0.94in,right=0.94in,top=0.91in,bottom=0.90in,headheight=23pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{xcolor,booktabs,array,microtype,fancyhdr,hyperref}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\newcommand{\Lin}{M_{\mathrm{lin}}}
+\newcommand{\Nd}{M_{\mathrm{nd}}}
+\newcommand{\Wh}{\mathcal W}
+\newcommand{\Ms}{\overline M}
+\newcommand{\CC}{\mathcal C}
+\definecolor{rust}{HTML}{B64E2E}
+\definecolor{ink}{HTML}{192F41}
+\definecolor{sea}{HTML}{006D6B}
+\definecolor{grey}{HTML}{496172}
+\definecolor{mist}{HTML}{EBF5F2}
+\definecolor{rulecol}{HTML}{ACC6C7}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Simultaneous discriminants},pdfauthor={Research notes on the rational quartic}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{1.8em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}\textbf{STCI}\quad\color{grey}Geometry of complete intersections}
+\fancyhead[R]{\sffamily\small\color{grey}Intersection moduli \quad $(1,2)$}
+\fancyfoot[L]{\sffamily\small\color{grey}Simultaneous discriminants}
+\fancyfoot[R]{\sffamily\small\color{sea}\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .5pt\hfill}}
+\newcommand{\sect}[3]{\clearpage\pdfbookmark[1]{#3}{p#1}%
+{\color{sea}\sffamily\bfseries\small #1\quad / \quad #2\par}
+\vspace{2pt}{\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont #3\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\color{sea}\sffamily\bfseries\large #1\par}\nopagebreak}
+\newcommand{\fact}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{10pt}
+\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\pagenote}[1]{\vfill{\color{rulecol}\hrule height .45pt}\vspace{4pt}{\color{grey}\small #1\par}}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Aff}{\mathbf A}
+\newcommand{\G}{\mathbf G_m}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\Cyc}{\operatorname{Chow}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\trop}{\operatorname{Trop}}
+\newcommand{\ini}{\operatorname{in}}
+\newcommand{\qq}{\mathbin{/\mkern-6mu/}_{\mathrm{Ch}}}
+\newcommand{\sch}{sch\"on}
+\newcommand{\hubs}{h\"ubsch}
+
+\newcommand{\res}[2]{\href{#1}{#2}}
+\newcommand{\repo}[2]{\href{https://github.com/markluxton1/STCI/blob/main/research/#1}{#2}}
+\newcommand{\Disc}{\operatorname{Disc}}
+\newcommand{\mult}{\operatorname{mult}}
+\newcommand{\pr}{\mathbf P}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\supp}{\operatorname{supp}}
+\begin{document}
+\color{ink}\raggedbottom
+\newcommand{\Fl}{\mathcal F}
+\newcommand{\Hyp}{\mathcal A}
+\newcommand{\Aop}{U_{\mathcal A}}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\val}{\operatorname{wt}}
+\newcommand{\ev}{\operatorname{ev}}
+\newcommand{\cod}{\operatorname{codim}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\gr}{\operatorname{gr}}
+\newcommand{\Ker}{\operatorname{ker}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\ltxt}[1]{\text{\sffamily\small #1}}
+\sect{01}{INTERSECTION MODULI}{Simultaneous discriminants}
+{\large Two distinct singular points on coordinate faces can give the same evaluation on a boundary linear system. The key question is how many independent conditions their simultaneous singularity actually imposes.\par}
+
+\fact{\textbf{Main test.} For a common order of vanishing, with all active determinants of corank one, compare the rank of the point evaluations with the \emph{local codimension of the common discriminant scheme} on the flat. Equality characterizes smoothness over the chosen point. With arbitrary orders, the exact test uses evaluations of products and their relations.}
+
+\sub{The nine-dimensional space}
+Work over an algebraically closed field $k$ of characteristic zero with trivial valuation. A full-support plane fixes the coordinate torus of $\PP^3$ up to scalars. We study ordered equations modulo that torus,
+\[
+ H=\sum_{i=0}^3 x_i,\qquad Q=\tfrac12 x^tAx,\qquad
+ [A]\in\PP V,\quad V=\Sym^2(k^4)^*.
+\]
+The following choices specify the open $U$ used in the examples.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item The ten entries $A_{ij}$ for $i\le j$ are nonzero and pairwise distinct.
+\item Use the conic Chow form $R=Q(y)$ with $y_i=\sum_j p_{ij}$, $p_{ji}=-p_{ij}$.
+Eliminate $p_{03}p_{12}=p_{02}p_{13}-p_{01}p_{23}$. Require the twenty ordinary monomial coefficients to be nonzero and pairwise distinct. These conditions are linear in $A$.
+\item Invert all eleven nonlinear principal determinants $D_I=\det A_{I,I}$, $2\le |I|\le4$. These give the six edge, four plane and one full quadric discriminants. The vertex conditions are already included.
+\end{itemize}
+The weighted tests on pp.\ 5--6 allow any finite list of nonzero homogeneous boundary equations including the entries. Split the equations into distinct prime factors up to constants. This accommodates the mixed face tests on $H=0$, all polar minors or additional comparison maps after clearing denominators that are already units.
+
+\sub{Why the test concerns the intrinsic torus}
+Choose an entry $h$ and set $h=1$. The affine chart is a polynomial ring in nine variables $b$. Each other degree-$d$ prime $P$ gives a function $f=P/h^d$. Unique factorization makes these functions a basis of the units of $U$ modulo constants. They include all affine coordinates, so their joint map is a closed embedding into a torus.
+
+\pagenote{\res{https://www.ma.imperial.ac.uk/~dhelm/monodromy.pdf}{Helm--Katz, Prop.\ 3.10} identifies \sch ness with smoothness of all nonempty initial schemes. \res{https://arxiv.org/abs/0902.2009}{Luxton--Qu, Lemma 2.13} gives the implication from any \sch{} torus embedding to the intrinsic one. The criteria here specialize these results to the indicated boundary functions.}
+
+\sect{02}{EQUAL ORDERS}{The rank that matters}
+At a boundary point $A$ take all the vanishing linear marks and let $F\subset V$ be their common kernel. Write $F^\circ$ for the part of $\PP F$ where the other linear marks and inactive discriminants are nonzero. Let $S$ index the vanishing determinantal primes, and set
+\[
+ Z=V_{F^\circ}(D_I:I\in S),\qquad c=\dim F^\circ-\dim_A Z .
+\]
+Use the entire scheme $Z$. Assume each active block has corank one at $A$. Extend a generator $v_I$ of its kernel by zeros to $k^4$. Consider the linear system $F$ on $\PP^3$ and its joint evaluation
+\[
+ E_A:F/kA\longrightarrow k^S,\qquad
+ [B]\longmapsto (v_I^t Bv_I)_{I\in S}.
+\]
+Changing the kernel generators rescales rows. Indeed $\mathrm d D_I(B)=\mathrm{tr}(\mathrm{adj}(A_{I,I})B_{I,I})=\lambda_I v_I^t Bv_I$ with $\lambda_I\ne0$.
+
+\fact{\textbf{Equal-order criterion.} Give every vanishing prime, linear or nonlinear, weight one and the others weight zero in a chart $h(A)\ne0$. The initial scheme is smooth at every point lying over $A$ if and only if
+$\ \boxed{\rk E_A=c}$.}
+
+A single zero row places a point in the base locus of $F$. Two proportional nonzero rows identify two points under the rational map defined by $F$. A longer dependence means the images fail to impose independent conditions. The number $c$ distinguishes a redundant equation from a tangency.
+
+\sub{Proof via the normal cone}
+Let $B_0$ be the open affine chart after inverting the inactive functions. Write $I$ for the ideal of \emph{all} active functions $f_j$, including the linear ones, in $B_0$. Thus $V(I)=Z$ locally. Keeping the ratios $Y_j=f_j/t$ gives the algebra $\OO(B_0)[t,I/t]\subset\OO(B_0)[t,t^{-1}]$. Its fiber at $t=0$ is $\gr_I\OO(B_0)$. The initial scheme is the open of $C_ZB_0$ where every $Y_j$ is nonzero. The active entries, when present, are recovered by $b_i=tY_i$.
+
+The rank equality says exactly that $Z$ is smooth at $A$, by the tangent criterion on $F^\circ$. Its normal cone is then a vector bundle locally. Conversely, if $Z$ is singular at $A$, the tangent dimension at the vertex of its cone is
+\[
+ \dim T_AZ+\dim_k I_A/\mathrm m_A I_A
+ \ \ge\ \dim T_AZ+\cod_{B_0,A}Z\ >\ 9 .
+\]
+Here $\mathrm m_A$ is the maximal ideal of the ambient local ring. Degrees zero and one of the graded algebra give the two tangent summands. The cone has dimension nine. In the family, $b\mapsto b+tB$ induces translation $Y_j\mapsto Y_j+\mathrm df_j(B)$ on that fiber, with a local inverse from $-B$. Every active differential in the ambient chart is nonzero. A general $B$ therefore moves the singular vertex into the torus, proving necessity.
+
+\pagenote{For the cone see \res{https://stacks.math.columbia.edu/tag/062Z}{Stacks, Tag 062Z}. At higher corank the vertex may stay outside the torus. The forward implication from a smooth center still holds. Pages 5--6 give tests without the corank assumption.}
+
+\sect{03}{THE TWO-POINT FAILURE}{Two points with the same evaluation}
+Write $R_{ij,kl}$ for the coefficient of $p_{ij}p_{kl}$ in the frame of p.\ 1. Take the flat cut by the five independent boundary equations
+\[
+ \begin{gathered}
+ A_{13}=0,\quad A_{00}=A_{22},\quad A_{01}=A_{23},\\
+ R_{01,02}=R_{02,23},\qquad R_{01,03}=R_{01,12}.
+ \end{gathered}
+\]
+In the chart $A_{00}=1$ this flat is exactly the four-parameter system
+\[
+ A(p,q,u,v)=
+ \begin{pmatrix}
+ 1&2+p&-1+q&u+2p+2q\\
+ 2+p&4+4p+q&-u&0\\
+ -1+q&-u&1&2+p\\
+ u+2p+2q&0&2+p&v
+ \end{pmatrix}.
+\]
+At $p=q=0$ the two edge restrictions have respective kernel points
+$w_1=e_1-2e_0$ and $w_2=e_2+e_0$. On the \emph{entire} flat,
+\[
+ w_1^tAw_1=q,\qquad w_2^tAw_2=2q.
+\]
+Neither point is a base point. The rational map $\PP^3\dashrightarrow\PP(F^\vee)$ of the linear system identifies them. This dependence has a scheme-theoretic consequence,
+\[
+ D_{01}=q-p^2,\qquad D_{02}=2q-q^2,\qquad
+ (D_{01},D_{02})_{(p,q)}=(q,p^2)_{(p,q)} .
+\]
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\fill[mist,rounded corners=4pt](0,0) rectangle (14.4,2.54);
+\begin{scope}[shift={(2.63,.59)}]
+\draw[->,thin,rulecol] (0,-.34)--(0,1.70) node[left,grey] {\footnotesize $q$};
+\draw[very thick,rust] (-2.28,0)--(2.15,0) node[below,ink]{\footnotesize $p$};
+\draw[very thick,sea,domain=-1.92:1.92,samples=70] plot (\x,{.39*\x*\x});
+\fill[ink](0,0) circle(2pt);
+\node[sea] at (.70,1.33) {\small $q=p^2$};
+\node[rust] at (-1.40,-.28) {\small $q=0$};
+\end{scope}
+\node[anchor=west,align=left,text width=8.6cm] at (5.12,1.27) {\small Both discriminants are smooth at the contact. Their joint codimension is two and their evaluation rank is one. The two generators form a regular sequence, so the normal cone is a vector bundle over a doubled scheme. The nilpotent $p$ survives in the torus.};
+\end{tikzpicture}
+\end{center}
+
+\sub{Checking the other boundary functions}
+At $(p,q,u,v)=(0,0,8,-6)$ the five displayed marks are the only vanishing ones among the 265 linear tests before deduplication. Only $D_{01},D_{02}$ vanish among the eleven discriminants. For $K=\left(\begin{smallmatrix}A&\mathbf1\\\mathbf1^t&0\end{smallmatrix}\right)$, $\det A=4440$ and $\det K=-344$, so the plane conic is smooth. Among all nonconstant square minors of $K$, the only zeros up to transposition are $A_{13},D_{01},D_{02}$. Thus the same contact works with every such minor inverted on the open.
+
+Giving these seven primes weight one and all others weight zero, the initial scheme near the contact is an open of $\Aff^2_{u,v}\times\Spec k[p]/(p^2)\times(\G)^7$. The seven equations form a regular sequence, so their classes freely generate the conormal module.
+
+At the generic point of $p=q=0$, an extra linear cut through that center restricts on the flat to $\alpha p+\beta q$. The equal-order center becomes smooth precisely when some new cut has $\alpha\ne0$. For example, the signed comparison $A_{11}-2A_{01}+A_{13}$ for the line of $H$ and $\partial_1Q$ restricts to $2p+q$.
+
+\pagenote{The script \textsf{verify\_simultaneous.py} checks both examples. At the generic contact it also checks the ordinary $(1,1)$ brackets for all pairs among $H,\partial_i Q,\partial_i Q-\partial_j Q$. Their only vanishing brackets are copies of $D_{01},D_{02}$ up to sign. The extra signed comparisons are stronger.}
+
+\sect{04}{DEPENDENCE WITHOUT SINGULARITY}{When two equations impose one condition}
+On a different flat retain $A_{00}=1$ and impose just
+\[
+ A_{02}=A_{01}=x,\qquad A_{22}=A_{11}=z .
+\]
+Both determinants restrict to $z-x^2$. Their common zero scheme is a smooth divisor. The evaluation rank equals one, exactly its codimension. The point
+\[
+ \begin{pmatrix}
+ 1&3&3&-17\\ 3&9&14&25\\ 3&14&9&40\\ -17&25&40&-32
+ \end{pmatrix}
+\]
+lies on this divisor. The other nine discriminants are units. The vanishing linear marks span precisely the two specified equations, even after all the Chow comparisons.
+
+\sub{Where the other equation went}
+Write $A_{02}=x+tP$, $A_{22}=z+tL$ and keep $D_{01}=tY$, $D_{02}=tZ$. Their difference is divisible by $t$. Dividing before specializing gives the closure
+\[
+ z-x^2=tY,\qquad Z-Y=L-2xP-tP^2 .
+\]
+Indeed these equations eliminate $z,Z$, so the family has no $t$-torsion. The initial scheme is smooth after the prescribed localizations. The second determinant contributes a relation on the normal directions.
+
+\sub{A sufficient test for a whole flag}
+Let $w_i$ be nonnegative integral weights. At $A$ suppose exactly the positive-weight primes vanish. For each $a>0$ form the scheme
+\[
+ Z_{\ge a}=V(f_i:w_i\ge a)
+\]
+in the ambient chart. If all these schemes are smooth at $A$, the initial scheme is smooth over $A$.
+
+Choose primes in descending weight whenever their differentials enlarge the span. At every level they generate the corresponding ideal locally, by smoothness and Nakayama's lemma. The chosen functions are part of an \'etale coordinate system. Set each chosen function equal to $t^{w_j}Y_j$. Every other $f_i$ is a combination of chosen functions of weight at least $w_i$, so $f_i/t^{w_i}$ is regular on this smooth family. Taking its graph and inverting the required values preserves smoothness.
+
+\sub{In this example every rate works}
+Put $a=A_{02}-x$, $b=A_{22}-z$, $d=z-x^2$. The five distinct active primes up to scale are
+\[
+ a,\quad b,\quad b-2a,\quad d,\quad d+b-2xa-a^2 .
+\]
+At the displayed point $x=3$. The difference of the last two differentials is $\mathrm db-2x\,\mathrm da$, independent of each of the first three separately. Any two of the first three set $a=b=0$, where the last two agree. Thus every subset cuts a smooth scheme here, and the flag test applies at all rates.
+
+\pagenote{The same argument works on this stratum whenever $x\ne0,1$ and the active list is unchanged. Smoothness of a single stratum is a local conclusion. The whole open still has the obstruction of p.\ 3.}
+
+\sect{05}{ARBITRARY RATES}{An exact test on one base ideal}
+Take weights on the intrinsic units. Choose an entry $h$ of minimum weight among entries and normalize by $h=1$. A nonempty initial scheme then has all $w_i\ge0$, since the $f_i$ are polynomials in the remaining entries of nonnegative weight. Rational representatives suffice by the finite fan on p.\ 6. Clear denominators. Let $S=\{i:w_i>0\}$, $r=|S|$ and $M=\max_i w_i$. Weight zero throughout gives the smooth open itself.
+
+\sub{Form the weighted base scheme}
+In $R=k[b_1,\ldots,b_9,t][1/\prod_{i\notin S}f_i]$ use the ideal
+\[
+ J=(s_0,(s_i)_{i\in S}),\qquad s_0=t^M,\qquad s_i=t^{M-w_i}f_i .
+\]
+Take a closed point $(A,0)$ with all $f_i(A)=0$ for $i\in S$, and write $m$ for its maximal ideal. For $n\ge1$ and $j=0,1$ take the kernels of the product evaluations
+\[
+ K_{n,j}=\Ker\left(
+ \bigoplus_{|\alpha|=n}(R/m^{j+1})\,e_\alpha
+ \longrightarrow J^n/m^{j+1}J^n,\quad e_\alpha\mapsto s^\alpha
+ \right).
+\]
+Here $\alpha$ runs over exponents of the $r+1$ generators. The target retains the products as elements of the ideal. Evaluation directly in $R/m^{j+1}$ could erase them. Write $c=(c_\alpha)$ for a relation and take its first derivatives at $(A,0)$.
+
+\fact{\textbf{Necessary and sufficient criterion.} At each weight and center take $Y=(1,(Y_i)_{i\in S})$ with $Y_i\ne0$ satisfying $\sum_\alpha c_\alpha Y^\alpha=0$ for every $c\in K_{n,0}$ and every $n$. The open is \sch{} exactly when the following rows for $c\in K_{n,1}$, over all $n$, have rank $r$ at every such point,
+\[
+ (\dot b,\eta)\ \longmapsto\
+ \sum_\alpha Y^\alpha
+ \left(\mathrm dc_\alpha(\dot b,0)+c_\alpha(A,0)
+             \sum_{i\in S}\alpha_i\eta_i\right),
+ \qquad \eta_i=\dot Y_i/Y_i .
+\]}
+
+\sub{Why these are all the equations}
+The closure of the weight family is the blowup chart $R[J/s_0]$ with $Y_i=s_i/s_0$ inverted. This subalgebra of $R[1/t]$ before inversion is automatically $t$-torsion free. After inversion it agrees with the torus graph over $t\ne0$. The affine entries are recoverable as $t^{w_i}Y_i$ or as weight-zero coordinates.
+
+In degree $n$, the homogeneous Rees relations are the kernel of $\bigoplus R e_\alpha\to J^n$. Right exactness of reduction modulo $m^{j+1}$ identifies their image with $K_{n,j}$. Setting the first homogeneous coordinate to one gives all chart equations. Their values and differentials along $t=0$ are precisely the tests above. The total chart is integral of dimension ten. Its nonempty special fiber has pure dimension nine in a smooth ambient space of dimension $9+r$. The Jacobian criterion gives the claimed rank.
+
+\pagenote{See \res{https://stacks.math.columbia.edu/tag/052P}{Stacks, Tag 052P} for the blowup algebra. Finitely many homogeneous generators of the Rees ideal suffice at each weight. The test includes singular blocks and excess intersections.}
+
+\sect{06}{FINITE IMPLEMENTATION}{Reducing the test to 21 variables}
+For the eleven principal determinants there is a second way to compute all necessary relations. The size of the polynomial ring is independent of the number of linear comparisons.
+
+\sub{Eliminate the linear marks}
+Work on the affine cone of matrices, with its scalar factor. In the torus this is $U\times\G$ by choosing any entry $h$ as scale. Select a basis $b_1,\ldots,b_{10}$ from the linear marks greedily in descending weight. A remaining mark $\ell=\sum a_i b_i$ has $w_\ell\le\min_{a_i\ne0}w_i$. Strict inequality forces its scaled coordinate to vanish. With equality, eliminate that coordinate and invert $\sum_{w_i=w_\ell}a_i b_i$. Indeed the scaled equation is the graph of $\sum_i a_i t^{w_i-w_\ell}b_i$, regular at $t=0$.
+
+\sub{Use evaluations in finite-dimensional linear systems}
+Let $P=k[b_1,\ldots,b_{10},Y_1,\ldots,Y_{11}]$ with natural degrees $1$ on $b_i$ and $|I|$ on $Y_I$. Write $P_{d,h}$ for the span of monomials of natural degree $d$ and weight $h$. Evaluate by $Y_I\mapsto D_I(b)$, $b_i\mapsto b_i$. Compute
+\[
+ L_{d,h}=\Ker\left(P_{d,h}\xrightarrow{\ \ev\ }
+ \Sym^d(V^\vee)\Big/\sum_{h'>h}\ev(P_{d,h'})\right).
+\]
+A polynomial in this kernel lifts to a graph relation by subtracting a combination of higher-weight monomials with the same evaluation. Conversely every minimum-weight part of a homogeneous relation belongs to this kernel.
+
+\fact{The spaces $L_{d,h}$ therefore supply the whole initial ideal. On their common zero set with all basis variables, determinant variables and required leading linear marks nonzero, their differentials must span rank \textbf{eleven}. The initial cone has dimension ten in the 21-dimensional chart.}
+
+\sub{A stopping rule}
+Before any localization, let $I_{\le d}$ be generated by the computed kernels through degree $d$. Stop once the Hilbert series of $P/I_{\le d}$ equals $(1-z)^{-10}$. The full initial quotient has this series because the unweighted graph ring is polynomial in ten degree-one variables and passage to the weight filtration preserves each graded dimension. Containment and equality of the series give equality of the ideals.
+
+Take one rational representative per relative interior in a common refinement of the linear ordering regions and the graph Gr\"obner fans for the finitely many bases. Positive grading permits shifting weights by the degree vector. Adjoin the size-eleven Jacobian minors and invert the open conditions. Smoothness is equivalent to the ideal containing one.
+
+For a fixed weight a local alternative is to start with $f_i-t^{w_i}Y_i$ for $i\in S$ as on p.\ 5. Lift generators of the syzygies of their reductions modulo $t$, form the corresponding combinations and divide by $t$. Adjoining these quotients computes the colon by $t$, since any combination divisible by $t$ reduces to a syzygy. Iterate to stabilization and then specialize.
+
+\pagenote{See \res{https://arxiv.org/abs/math/0509544}{Fukuda--Jensen--Thomas, \emph{Computing Gr\"obner fans}, \S2}. This is a finite criterion, without a claim of a small degree bound. The example on p.\ 3 decides the stated open without enumerating the fan. For $s$ distinct nonlinear primes, replace 11 by $s$ and 21 by $10+s$.}
+\end{document}

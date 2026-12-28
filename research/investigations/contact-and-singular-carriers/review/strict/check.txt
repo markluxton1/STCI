@@ -1,0 +1,6 @@
+Chern numbers and Gram determinant verified. R = 28*e**3/3 - 8*e**2*x + e**2 + 4*e*x - 31*e/3 + 2*x**3/3 - 2*x**2 + 19*x/3 - 2
+Strict inequalities and positivity established by coefficient and square decomposition.
+Vertical loss per fiber, interval, derivative bounds, and e=2 divisor test verified.
+Repeated-fiber compensation and the refined e=2 estimate verified.
+Auxiliary simple-fiber attachment identity reductions and Du Val inequalities verified.
+Collision restriction, reciprocal estimate and parity identity verified.
