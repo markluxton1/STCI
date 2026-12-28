@@ -66,3 +66,7 @@ still require fresh independent review before any consequential claim
 is promoted into the canonical Results. In particular, the primitive-pair
 exclusions and the proposed moment-minima recovery for arbitrary
 predecessors are not endorsed by this preservation pass.
+
+The [independent December 24 branch review](../dec24-independent-branches.md)
+compares those separate investigations with these imported notes and pins
+their original source and verification trees.
