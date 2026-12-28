@@ -6,6 +6,17 @@ zero. Its priority is a proposed research direction. The positive and
 negative conclusions it uses are those in the linked proofs, with their
 individual hypotheses. The unrestricted question remains open.
 
+**Consolidation decision (December 28):** the strategic ranking in the review
+below records the originating investigation, not the current priority. The
+independent comparison favors the least-surface socle criterion and the
+embedded-predecessor geometry; carrier optimization is a reformulation of
+an existing Hodge matrix and singularity motion is a subsidiary test.
+See the [consolidated roadmap](unrestricted-roadmap.md) and the
+[original review](https://github.com/markluxton1/STCI/blob/ac65fc60cf4539848b33c87fa29f608392802efb/research/investigations/proof-audit/unrestricted-review.md).
+Granger's constant-colength order-lowering theorem is an additional
+literature baseline for the local deformation problem (see the
+[literature ledger](../../literature/README.md)).
+
 ## What the two investigations change
 
 The [original branches](dec24-independent-branches.md#complete-sources)
