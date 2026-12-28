@@ -8,33 +8,25 @@ and review scope.
 
 ## Current choice and reassessment
 
-**Unrestricted STCI.** The [roadmap](unrestricted-roadmap.md)
-recommends studying how two polynomials of prescribed degrees
-can move the embedded primary curve and the residual together
-at shared singularities. We can already [move the positions](../../results/moving_prescribed_singularities.md)
-in high degree. Use the [two attachment lengths](../../results/canonical_degree_and_attachment.md)
-to see what changes intrinsically and [subtract the fixed trace](../../results/trace_and_residual_motion.md)
-to follow a smooth residual. When both equations are singular
-along the curve, [first-order variations](../../results/normal_order_and_first_trace.md)
-can lower their order. The [first rescaling](../../results/rescaling_and_descent_of_normal_forms.md)
-forces several lower degrees to work together for general leading
-forms of equal order. Ask first which choices descend to the
-function field of the quartic and then which lift simultaneously
-in actual homogeneous equations. The
-[change in the last quotient](../../results/moving_predecessor_and_attachment.md)
-gives a target for a one-unit transition. Existence of such
-incoming families is open.
-
-In parallel, compare changes of carrier at [new contacts](../../results/special_multipliers_and_residual_contact.md)
-and [old singularities](../../arguments/carriers/changes_at_old_fibers.md).
-This direction covers unrestricted existence even if a defining
-pair has no deformation of the proposed kind. Use the
-[optimum on a fixed surface](../../results/optimizing_the_socle.md)
-and the [product test on the full attachment](../../results/factoring_on_the_full_attachment.md)
-to distinguish gain from changing the description of the residual.
-See the [evidence and gaps](unrestricted-review.md). This is a
-recommendation for the single quartic. The broader inquiry into
-realized arrangements below retains its own objectives.
+**Unrestricted STCI.** The [consolidated roadmap](unrestricted-roadmap.md)
+retains the shared-singularity theorem and the new realization tests
+without changing the intrinsic organizing principle. Prioritize
+strictness in the [least-surface socle bound](../../results/least_surface_socle_bound.md)
+in arbitrary degrees and generic socle rank. Compare its nonnegative
+loss terms with the existing multiplication, endpoint, and missing
+coordinate geometry, rather than seeking another equivalent criterion.
+The [change of the last quotient](../../results/moving_predecessor_and_attachment.md)
+connects this to an embedded moving predecessor. The
+[canonical-degree jump](../../results/canonical_degree_and_attachment.md)
+and [full attachment](../../results/factoring_on_the_full_attachment.md)
+are subsidiary tests where their hypotheses apply. The
+[carrier optimum](../../results/optimizing_the_socle.md) is a different
+measurement of the existing normalized Hodge condition, not an
+independent obstruction. Normal-order motion is a control subject to
+the [descent obstacle](../../results/rescaling_and_descent_of_normal_forms.md)
+and the classical punctual Hilbert-scheme literature. The
+[review](unrestricted-review.md) retains the evidence and proof scopes.
+The broader arrangement inquiry preserves its own objectives.
 
 **Translated cycles.**
 **UM1 is false in characteristic zero.** [STCI-R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
@@ -312,7 +304,7 @@ from the quartic–quintic example. [Symmetric carrier and endpoint frontier](..
 
 ### KG03. Globalizing a marked absorption step
 
-The [first project](unrestricted-roadmap.md#first-project--moving-the-shared-singularities)
+The [subsidiary motion test](unrestricted-roadmap.md#first-project--moving-the-shared-singularities)
 starts on actual pairs with a smooth residual. Compare
 [infinitesimal changes](../../arguments/residuals/moving_quartic_tangent.md)
 of the full primary part and its residual with the
