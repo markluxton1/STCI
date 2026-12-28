@@ -247,6 +247,15 @@ over \(K\) is essential here.
 
 ## Limitations
 
+The local order-lowering problem is classical: [Granger (1983)](https://doi.org/10.24033/msmf.293)
+proves that a punctual ideal of order at least two in the complex plane
+can deform at constant colength to an ideal of order one less. That
+result does not give a rational choice over the function field of this
+quartic, preserve the specified bounded-degree homogeneous leading forms,
+or supply actual ambient lifts. The one-lower-degree obstruction here
+is about these stronger descent and rescaling conditions, not a claim
+that ordinary punctual order-lowering is unknown.
+
 A solution over \(K\) would still have to respect the higher
 normal terms of the original pair and lift to two polynomials
 on space with the required behavior at the attachments. The
