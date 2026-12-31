@@ -1,0 +1,130 @@
+=== P ===
+(0, 1, 2, 3, 4, 7, 8, 9)
+(0, 1, 2, 3, 5, 7, 8, 9)
+(0, 1, 2, 3, 6, 7, 8, 9)
+(0, 1, 2, 3, 7, 8, 9, 10)
+(0, 1, 2, 3, 7, 8, 9, 11)
+(0, 1, 2, 3, 7, 8, 9, 12)
+(0, 1, 2, 3, 7, 8, 9, 13)
+(0, 1, 2, 3, 7, 8, 9, 14)
+(0, 1, 2, 3, 7, 8, 9, 15)
+(0, 2, 3, 4, 5, 7, 8, 9)
+(0, 2, 3, 4, 6, 7, 8, 9)
+(0, 2, 3, 4, 7, 8, 9, 10)
+(0, 2, 3, 4, 7, 8, 9, 11)
+(0, 2, 3, 4, 7, 8, 9, 12)
+(0, 2, 3, 4, 7, 8, 9, 13)
+(0, 2, 3, 4, 7, 8, 9, 14)
+(0, 2, 3, 4, 7, 8, 9, 15)
+(0, 2, 3, 5, 6, 7, 8, 9)
+(0, 2, 3, 5, 7, 8, 9, 10)
+(0, 2, 3, 5, 7, 8, 9, 11)
+(0, 2, 3, 5, 7, 8, 9, 12)
+(0, 2, 3, 5, 7, 8, 9, 13)
+(0, 2, 3, 5, 7, 8, 9, 14)
+(0, 2, 3, 5, 7, 8, 9, 15)
+(0, 2, 3, 6, 7, 8, 9, 10)
+(0, 2, 3, 6, 7, 8, 9, 11)
+(0, 2, 3, 6, 7, 8, 9, 12)
+(0, 2, 3, 6, 7, 8, 9, 13)
+(0, 2, 3, 6, 7, 8, 9, 14)
+(0, 2, 3, 6, 7, 8, 9, 15)
+(0, 2, 3, 7, 8, 9, 10, 11)
+(0, 2, 3, 7, 8, 9, 10, 12)
+(0, 2, 3, 7, 8, 9, 10, 13)
+(0, 2, 3, 7, 8, 9, 10, 14)
+(0, 2, 3, 7, 8, 9, 10, 15)
+(0, 2, 3, 7, 8, 9, 11, 12)
+(0, 2, 3, 7, 8, 9, 11, 13)
+(0, 2, 3, 7, 8, 9, 11, 14)
+(0, 2, 3, 7, 8, 9, 11, 15)
+(0, 2, 3, 7, 8, 9, 12, 13)
+(0, 2, 3, 7, 8, 9, 12, 14)
+(0, 2, 3, 7, 8, 9, 12, 15)
+(0, 2, 3, 7, 8, 9, 13, 14)
+(0, 2, 3, 7, 8, 9, 13, 15)
+(0, 2, 3, 7, 8, 9, 14, 15)
+
+=== Q ===
+(0, 1, 2, 3, 5, 7, 14, 18)
+(0, 1, 2, 5, 7, 9, 14, 18)
+(0, 1, 3, 5, 7, 8, 14, 18)
+(0, 1, 3, 5, 7, 14, 17, 18)
+(0, 1, 5, 7, 8, 9, 14, 18)
+(0, 1, 5, 7, 9, 14, 17, 18)
+(0, 2, 3, 5, 6, 7, 14, 18)
+(0, 2, 5, 6, 7, 9, 14, 18)
+(0, 3, 5, 6, 7, 8, 14, 18)
+(0, 3, 5, 6, 7, 14, 17, 18)
+(0, 5, 6, 7, 8, 9, 14, 18)
+(0, 5, 6, 7, 9, 14, 17, 18)
+(1, 2, 3, 5, 7, 8, 14, 18)
+(1, 2, 3, 5, 7, 9, 14, 18)
+(1, 2, 5, 7, 8, 9, 14, 18)
+(1, 3, 5, 7, 8, 9, 14, 18)
+(1, 3, 5, 7, 9, 14, 17, 18)
+(2, 3, 5, 6, 7, 8, 14, 18)
+(2, 3, 5, 6, 7, 9, 14, 18)
+(2, 5, 6, 7, 8, 9, 14, 18)
+(3, 5, 6, 7, 8, 9, 14, 18)
+(3, 5, 6, 7, 9, 14, 17, 18)
+
+=== R ===
+(1, 6, 8, 9, 11, 12, 14, 18)
+
+=== all.stats ===
+xxx xxy xxz xxw xyy xyz xyw xzz xzw xww yyy yyz yyw yzz yzw yww zzz zzw zww www
+8x8 nz=120990 match=20860848 terms=17978160 structural=4980 zero=4980 low canceled=971 vanish=62 diff=21254 oldvanish=68
+1:109999 2:9513 3:1396 4:72 5:10
+7x7 nz=560632 match=25304832 terms=23557744 structural=59520 zero=59528 low canceled=2047 vanish=247 diff=63145 oldvanish=252
+1:522145 2:33917 3:4330 4:208 5:32
+6x6 nz=855596 match=12509568 terms=12121244 structural=229680 zero=229684 low canceled=1372 vanish=298 diff=60889 oldvanish=299
+1:811062 2:40048 3:4248 4:204 5:34
+5x5 nz=578304 match=3307008 terms=3267192 structural=289920 zero=289920 low canceled=345 vanish=140 diff=24769 oldvanish=140
+1:556259 2:20297 3:1657 4:77 5:14
+4x4 nz=190308 match=513384 terms=511508 structural=148842 zero=148842 low canceled=31 vanish=25 diff=4177 oldvanish=25
+1:185445 2:4601 3:251 4:9 5:2
+3x3 nz=30768 match=48096 terms=48064 structural=33072 zero=33072 low canceled=0 vanish=1 diff=220 oldvanish=1
+1:30338 2:420 3:10
+2x2 nz=2340 match=2664 terms=2664 structural=2980 zero=2980 low canceled=0 vanish=0 diff=3 oldvanish=0
+1:2329 2:11
+1x1 nz=80 match=80 terms=80 structural=80 zero=80 low canceled=0 vanish=0 diff=0 oldvanish=0
+1:80
+
+=== old.stats ===
+xxx xxy xxz xxw xyy xyz xyw xzz xzw xww yyy yyz yyw yzz yzw yww zzz zzw zww www
+8x8 nz=120990 match=20860848 terms=17978160 structural=4980 zero=4980 low canceled=971 vanish=62 diff=21254 oldvanish=68
+1:109999 2:9513 3:1396 4:72 5:10
+7x7 nz=560632 match=25304832 terms=23557744 structural=59520 zero=59528 low canceled=2047 vanish=247 diff=63145 oldvanish=252
+1:522145 2:33917 3:4330 4:208 5:32
+6x6 nz=855596 match=12509568 terms=12121244 structural=229680 zero=229684 low canceled=1372 vanish=298 diff=60889 oldvanish=299
+1:811062 2:40048 3:4248 4:204 5:34
+5x5 nz=578304 match=3307008 terms=3267192 structural=289920 zero=289920 low canceled=345 vanish=140 diff=24769 oldvanish=140
+1:556259 2:20297 3:1657 4:77 5:14
+4x4 nz=190308 match=513384 terms=511508 structural=148842 zero=148842 low canceled=31 vanish=25 diff=4177 oldvanish=25
+1:185445 2:4601 3:251 4:9 5:2
+3x3 nz=30768 match=48096 terms=48064 structural=33072 zero=33072 low canceled=0 vanish=1 diff=220 oldvanish=1
+1:30338 2:420 3:10
+2x2 nz=2340 match=2664 terms=2664 structural=2980 zero=2980 low canceled=0 vanish=0 diff=3 oldvanish=0
+1:2329 2:11
+1x1 nz=80 match=80 terms=80 structural=80 zero=80 low canceled=0 vanish=0 diff=0 oldvanish=0
+1:80
+
+=== swap.stats ===
+xxx xxy xxz xxw xyy xyz xyw xzz xzw xww yyy yyz yyw yzz yzw yww zzz zzw zww www
+8x8 nz=120990 match=20860848 terms=17978160 structural=4980 zero=4980 low canceled=952 vanish=60 diff=25753 oldvanish=68
+1:108797 2:10536 3:1572 4:74 5:11
+7x7 nz=560632 match=25304832 terms=23557744 structural=59520 zero=59528 low canceled=2005 vanish=289 diff=88900 oldvanish=252
+1:515975 2:39104 3:5275 4:232 5:46
+6x6 nz=855596 match=12509568 terms=12121244 structural=229680 zero=229684 low canceled=1350 vanish=362 diff=96388 oldvanish=299
+1:804124 2:46085 3:5108 4:231 5:48
+5x5 nz=578304 match=3307008 terms=3267192 structural=289920 zero=289920 low canceled=338 vanish=161 diff=42757 oldvanish=140
+1:553668 2:22653 3:1883 4:83 5:17
+4x4 nz=190308 match=513384 terms=511508 structural=148842 zero=148842 low canceled=30 vanish=26 diff=7787 oldvanish=25
+1:185112 2:4921 3:264 4:9 5:2
+3x3 nz=30768 match=48096 terms=48064 structural=33072 zero=33072 low canceled=0 vanish=1 diff=475 oldvanish=1
+1:30327 2:431 3:10
+2x2 nz=2340 match=2664 terms=2664 structural=2980 zero=2980 low canceled=0 vanish=0 diff=8 oldvanish=0
+1:2329 2:11
+1x1 nz=80 match=80 terms=80 structural=80 zero=80 low canceled=0 vanish=0 diff=0 oldvanish=0
+1:80

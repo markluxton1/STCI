@@ -1,0 +1,20 @@
+--- all.py
++++ swaps.py
+@@ -28,7 +28,7 @@
+ ref={canonical([(1,add(C,add(x,x))),(-1,x),(1,Z)]):'P',canonical([(1,add(C,y)),(-1,y),(-1,Z)]):'Q',canonical([(3,add(C,y)),(1,Z)]):'R'}
+ groups=defaultdict(list)
+ nv=Counter()
+-for row in open('all.leads'):
++for row in open('swap.leads'):
+     n,value,prev,mask,idx,*terms=row.strip().split()
+     vals=[analyze(t) for t in terms]
+     mask=int(mask)
+@@ -36,7 +36,7 @@
+     idx=tuple(map(int,idx.strip(',').split(',')))
+     typ=canonical(vals)
+     if not int(value):
+-        nv[(len(idx),ref.get(typ,'?'))]+=1
++        nv[(ref.get(typ,'?'), tuple(sorted(abs(v) for v,m in vals)))]+=1
+         if typ not in ref:
+             print('other',idx,mask,[(v,printm(m)) for v,m in typ])
+         if ref.get(typ)=='R':

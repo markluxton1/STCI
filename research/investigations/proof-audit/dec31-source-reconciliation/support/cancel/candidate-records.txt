@@ -1,0 +1,248 @@
+=== all3 ===
+13 0 zz:1/4 xy:1/2 yw:-2 gw xx:-5 xz:-1 ww:25 3 3 TTP rk 2 ker Matrix([[0, -1, 1]])
++1xyyw +1xwyy b*c + 1 (4463, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
++1xyzwzw -1xwyzzw -1xwywzz -a*c + b - 1 (434191, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
++1xyyzzw +1xyywzz -1xwyyzz a*b*c - a + b (138251, ('x', 'y', 'w'), ('x', 'y', 'z', 'w'))
+
+=== altu ===
+9 3 ww:-1/2 xy:1/3 yz:2/3 zz:-1/2 gw xx:-5 yy:1 5 5 TTTTP rk 3 ker Matrix([[-1, -2, 1, 1]])
+T
+potential u - 1 +1xzzw -1xwzz (33183, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+potential 2*u - 1 +2xzzw -1xwzz (131487, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+potential u + 1 +1xzzw +1xwzz (262815, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+823 203
+P
+potential u - 2 +1xzzw -2xwzz (((0, 2), (0, 3)), (0, 2))
+68 46
+['xx', 'xw', 'yw', 'zz', 'zw', 'yz', 'ww', 'yy', 'xz', 'xy']
+potential u - 1 +1xzzw -1xwzz (33183, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+potential 2*u - 1 +2xzzw -1xwzz (131487, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+potential u + 1 +1xzzw +1xwzz (262815, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+['xx', 'yz', 'yy', 'zw', 'zz', 'xw', 'xz', 'ww', 'yw', 'xy']
+potential u - 1 +1xzzw -1xwzz (33183, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+potential 2*u - 1 +2xzzw -1xwzz (131487, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+potential u + 1 +1xzzw +1xwzz (262815, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+potential u - 2 +1xzzw -2xwzz (402218, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+['xx', 'zz', 'xz', 'ww', 'zw', 'yy', 'yw', 'xw', 'yz', 'xy']
+potential u - 1 +1xzzw -1xwzz (33183, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+potential 2*u - 1 +2xzzw -1xwzz (131487, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+potential u + 1 +1xzzw +1xwzz (262815, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+
+=== hit2 ===
+hit 6 [73456, 19193, 0, 0, 20851, 0, 0, 0, 0, 0] ['xz', 'ww', 'yz'] [Fraction(-2, 1), Fraction(-1, 4), Fraction(4, 3)] ['+1xzxzww -1xzxwzw -1xwxwzz', '+1yzzzww +1yzzwzw -1ywzzzw', '+3yzww +1ywzw'] [[   0 -144    0]
+ [   0  -48  144]
+ [   0 -144 -144]]
+hit 6 [73456, 19193, 0, 0, 20851, 0, 0, 0, 0, 0] ['xz', 'ww', 'yz'] [Fraction(2, 1), Fraction(1, 4), Fraction(-4, 3)] ['+1xzxzww -1xzxwzw +1xwxwzz', '+1yzzzww -1yzzwzw -1ywzzzw', '+3yzww +1ywzw'] [[   0  144    0]
+ [   0  -48  144]
+ [   0 -144 -144]]
+hit 174 [-54598, 71124, 0, 0, 10220, 0, 0, 0, 0, 0] ['zw', 'xz', 'yz'] [Fraction(-2, 1), Fraction(-1, 1), Fraction(2, 3)] ['+1xzxzww -1xzxwzw +1xwxwzz', '+1yzzzww -1yzzwzw -1ywzzzw', '+3yzww +1ywzw'] [[-18   0   0]
+ [-30   0 -18]
+ [-18   0  18]]
+hit 174 [-54598, 71124, 0, 0, 10220, 0, 0, 0, 0, 0] ['zw', 'xz', 'yz'] [Fraction(2, 1), Fraction(1, 1), Fraction(-2, 3)] ['+1xzxzww -1xzxwzw +1xwxwzz', '+1yzzzww -1yzzwzw -1ywzzzw', '+3yzww +1ywzw'] [[-18   0   0]
+ [ 30   0  18]
+ [ 18   0 -18]]
+hit 672 [-43560, 741, 0, 0, 0, 0, 0, -64885, 0, 0] ['xw', 'yw', 'yy'] [Fraction(2, 1), Fraction(-1, 1), Fraction(-4, 1)] ['+1yzww +1ywzw', '+1xzxzyyww -1xzxwyyzw -1xwxwyzyz', '+1yyzwzw +2yzyzww -2yzywzw'] [[ 0 -1  0]
+ [ 0  0  4]
+ [ 0  2 -4]]
+
+=== hit3 ===
+hit 25 [66246, 0, 0, 0, 0, 0, 0, 0, 0, 9289] ['yy', 'zz', 'xw', 'xy'] [Fraction(1, 2), Fraction(-2, 3), Fraction(1, 2), Fraction(2, 3)] ['+1xzyyzwzw -1xzyzywzw -1xzywywzz -1xwyyzzzw +1xwyzywzz', '+1xyyzzw -1xzyyzw +1xwyyzz', '+1xyyzzw +1xwyyzz -1xwyzyz', '+3xyyzzz -1xzyyzz +1xzyzyz'] [[ 432  324 -108    0]
+ [-432 -108 -108  432]
+ [-108 -108 -432  432]
+ [ 216 -648    0 -864]]
+hit 49 [83530, 0, 0, 0, 97536, 0, 0, 0, 0, 0] ['zz', 'ww', 'xw', 'zw'] [Fraction(-3, 2), Fraction(2, 3), Fraction(2, 3), Fraction(-2, 1)] ['+1xyww -1xwyw', '+1xyxzzw -1xyxwzz +1xzxzyw', '+1yzzzww +1yzzwzw -1ywzzzw', '+3yzww +1ywzw'] [[    0   216  -216     0]
+ [  324     0   324  -648]
+ [-1296  -324     0  1620]
+ [    0   648     0  -648]]
+hit 155 [-16605, 54941, 0, 0, 0, 0, 0, 0, 0, 0] ['yy', 'zz', 'ww', 'yw'] [Fraction(-2, 1), Fraction(1, 2), Fraction(-1, 2), Fraction(-3, 2)] ['+1yyzz +1yzyz', '+1xzxzww +1xzxwzw -1xwxwzz', '+2yyzzww -1yzyzww +1yzywzw', '+1yyzwzw +2yzyzww -2yzywzw'] [[-128 -128    0    0]
+ [   0  -64  -64    0]
+ [ 128  128  192 -192]
+ [-256    0 -128  384]]
+hit 155 [-16605, 54941, 0, 0, 0, 0, 0, 0, 0, 0] ['yy', 'zz', 'ww', 'yw'] [Fraction(2, 1), Fraction(-1, 2), Fraction(1, 2), Fraction(-3, 2)] ['+1yyzz +1yzyz', '+1xzxzww -1xzxwzw -1xwxwzz', '+1yzzzww +1yzzwzw -1ywzzzw', '+1yyzzww -2yzyzww -1yzywzw'] [[-128 -128    0    0]
+ [   0   64   64    0]
+ [   0 -128  -32  -96]
+ [ -64  -64 -192  192]]
+hit 181 [41435, 0, 0, 0, 0, 0, 11289, 0, 0, 0] ['zw', 'yy', 'zz', 'xz'] [Fraction(-3, 2), Fraction(-3, 2), Fraction(-1, 1), Fraction(-2, 1)] ['+1xyxyzzww -1xyxzyzww -1xwxwyzyz', '+1xyyzzw +1xwyyzz', '+1xzxzww -1xzxwzw +1xwxwzz', '+3xyyz -1xzyy'] [[  0   0  -8  16]
+ [-12  12  12   0]
+ [-24   0  -8  40]
+ [  0 -24   0 -24]]
+hit 186 [-1743, 0, 0, 0, 0, 0, 0, 0, 0, 29155] ['zz', 'xw', 'xy', 'yy'] [Fraction(-2, 3), Fraction(1, 2), Fraction(2, 3), Fraction(1, 2)] ['+1xzyyzwzw -1xzyzywzw -1xzywywzz -1xwyyzzzw +1xwyzywzz', '+1xyyzzw -1xzyyzw +1xwyyzz', '+1xyyzzw +1xwyyzz -1xwyzyz', '+3xyyzzz -1xzyyzz +1xzyzyz'] [[ 324 -108    0  432]
+ [-108 -108  432 -432]
+ [-108 -432  432 -108]
+ [-648    0 -864  216]]
+
+=== m06P ===
+9 3 ww:-1/2 xy:1/3 yz:2/3 zz:-1/2 gw xx:-5 yy:1 5 5 TTTTP rk 3 ker Matrix([[-1, -2, 1, 1]])
+T
+potential u - 1 +1xzzw -1xwzz (33183, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+potential 2*u - 1 +2xzzw -1xwzz (131487, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+potential u + 1 +1xzzw +1xwzz (262815, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+823 203
+P
+potential u - 2 +1xzzw -2xwzz (((0, 2), (0, 3)), (0, 2))
+68 46
+potentials Counter({v - 2: 4760, 2*h*v - 1: 3639, h*v**2 - v + 1: 1575, 2*h*v**2 - v + 2: 525, 4*h - 1: 324, u - v: 321, u - 2: 219, 2*h*u - 1: 218, h*v**2 + 1: 50, h*u**2 - u + 1: 2})
+successes Counter({u - v: 2, u - 2: 2, 2*h*u - 1: 2, v - 2: 2, 2*h*v - 1: 2, 4*h - 1: 1, h*u**2 - u + 1: 1}) {u - v: (((0, 2), (0, 3)), (0, 1)), u - 2: (((0, 2), (0, 3)), (0, 2)), 2*h*u - 1: (((0, 2), (0, 3)), (0, 3)), v - 2: (((0, 2), (0, 3)), (1, 2)), 2*h*v - 1: (((0, 2), (0, 3)), (1, 3)), 4*h - 1: (((0, 2), (0, 3)), (2, 3)), h*u**2 - u + 1: (((0, 0), (0, 2), (0, 3)), (0, 2, 3))}
+
+=== m06T ===
+9 3 ww:-1/2 xy:1/3 yz:2/3 zz:-1/2 gw xx:-5 yy:1 5 5 TTTTP rk 3 ker Matrix([[-1, -2, 1, 1]])
+T
+potential u - 1 +1xzzw -1xwzz (33183, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+potential 2*u - 1 +2xzzw -1xwzz (131487, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+potential u + 1 +1xzzw +1xwzz (262815, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
+823 203
+P
+potential u - 2 +1xzzw -2xwzz (((0, 2), (0, 3)), (0, 2))
+68 46
+potentials Counter({h - 1: 2204, h*v - 1: 1961, v - 1: 1613, h*v + 1: 1141, v + 1: 951, h*v**2 - v + 1: 531, h*v - 2: 411, h*v + v - 1: 303, 2*v - 1: 258, h*v - h - 1: 256, u - v: 244, u - 1: 239, h*u - 1: 153, h*u + 1: 149, u + 1: 146, 2*u - 1: 90, h*u + u - 1: 90, h*u**2 - u + 1: 45, h*u - h - 1: 45, h*u - 2: 45, h*u*v + 1: 36, u + v: 31, u*v + u - v: 24, h*u*v - u + 1: 17, h*u*v - 1: 16, h*u*v - v + 1: 13, h*u - h*v - 1: 12, 2*h*v - 1: 11, u*v - u - v: 10, 2*h*v + 1: 7, h*u*v + h*u - h*v - u + 1: 6, h*u + h*v - 1: 5, v - 2: 5, h*v**2 - v - 1: 4, h*u*v - h*u + h*v - v + 1: 3, h*u*v + u - v - 1: 3, h*v**2 - v + 2: 3, v + 2: 3, h*u*v + h*u - h*v - 1: 2, h*v - h + v: 1, h**2*v - h - 1: 1, h*v + v - 2: 1, h*v - 3: 1, 2*h*v + v - 1: 1, 2*h*v - 3: 1, h*v**2 - 3*v - 1: 1, 2*h*v**2 - 3*v + 1: 1, 3*h*v + 1: 1, v + 3: 1, 2*h*v**2 + 1: 1, 2*h*v + v - 2: 1})
+successes Counter({h*u**2 - u + 1: 45, h*v - 1: 2, v - 1: 2, u - v: 1, u - 1: 1, h*u - 1: 1, h - 1: 1}) {h*u**2 - u + 1: 'xxx xxy xxz xxw xyy xzz xzw xww', u - v: 'xxx xxy xxz xxw xyy xzw yyy yzw', u - 1: 'xxx xxy xxz xxw xyy xzw yyy zzw', h*u - 1: 'xxx xxy xxz xxw xyy xzw yyy zww', h*v - 1: 'xxx xxy xxz xxw xzz yzw yww zzz', v - 1: 'xxx xxy xxz xxw xyy yyy yzw zzw', h - 1: 'xxx xxy xxz xxw xyy yyy zzw zww'}
+
+=== no11 ===
+hit 159 [0, 5, 0, 0, 1, 0, 0, 0, 0, 25] ['xw', 'zz', 'zw'] [Fraction(-3, 1), Fraction(2, 1), Fraction(-2, 1)] ['+1xxyzzw -1xzxzyw -1xzxwyz', '+1xxzzzw +1xzxzzw -1xzxwzz', '+1yzzw +1ywzz', '+4xxyzywzw -4xxywywzz +1xzxzywyw -2xzxwyzyw +1xwxwyzyz'] [[ 3  0 -2]
+ [ 6  2 -6]
+ [ 0  2 -2]
+ [24 -8 -8]]
+
+=== no12 ===
+hit 93 [0, 1, 0, 0, 5, 0, 0, 0, 0, 25] ['zz', 'yw', 'xx'] [Fraction(3, 1), Fraction(-1, 3), Fraction(2, 3)] ['+1xxyzzw -1xzxzyw -1xzxwyz', '+1xxzzzw +1xzxzzw -1xzxwzz', '+1yzzw +1ywzz', '+4xxyzywzw -4xxywywzz +1xzxzywyw -2xzxwyzyw +1xwxwyzyz'] [[   0   27   54]
+ [ -81    0  162]
+ [ -81  -81    0]
+ [ -72 -144 -144]]
+
+=== no13 ===
+hit 54 [-5, 0, -1, 0, 0, 0, 0, 0, 0, 25] ['zz', 'xy', 'yw'] [Fraction(1, 4), Fraction(1, 2), Fraction(-2, 1)] ['+1xyyw +1xwyy', '+1xyzwzw -1xwyzzw -1xwywzz', '+4yyzz -1yzyz'] [[ 0 -8 -8]
+ [ 4  4  4]
+ [ 8  0  0]]
+hit 123 [1, -5, 0, 0, 0, 0, 0, 25, 0, 0] ['yw', 'yy', 'xz'] [Fraction(-2, 1), Fraction(1, 1), Fraction(-1, 1)] ['+1xzww +1xwzw', '+1xzyyzw +1xzyzyw -1xwyzyz', '+4yyww -1ywyw'] [[ 0  0 -1]
+ [ 2 -1  1]
+ [-8  4  0]]
+hit 155 [25, -1, 0, 0, 0, 0, 0, 0, 0, 5] ['yw', 'xz', 'yz'] [Fraction(-1, 1), Fraction(-1, 1), Fraction(2, 1)] ['+1xzzw +1xwzz', '+1xzywyw -1xwyyzw -1xwyzyw', '+4yyzz -1yzyz'] [[ 0 -1  0]
+ [ 0 -1  2]
+ [ 0  0 -8]]
+
+=== no9 ===
+hit 0 [-5, 0, 0, 0, 1, 0, 0, 0, 0, 0] ['ww', 'xy', 'yz', 'zz'] [Fraction(-1, 2), Fraction(-2, 1), Fraction(3, 1), Fraction(-1, 2)] ['+1xyww -1xwyw', '+1xyzw -1xzyw +1xwyz', '+1xyzwww +1xzywww -1xwyzww -2xwywzw', '+1xyxzww -1xyxwzw -1xwxwyz', '+1xzywww -1xwyzww -1xwywzw', '+1xyxwzzzw -1xzxzyzww -1xzxwyzzw -1xzxwywzz', '+4zzww -1zwzw'] [[ 16  16   0   0]
+ [  0 -32  48   0]
+ [ 32  16  24   0]
+ [ 16  48 -48   0]
+ [ 16   0  24   0]
+ [ 24  16 -24  24]
+ [ 16   0   0  16]]
+hit 0 [-5, 0, 0, 0, 1, 0, 0, 0, 0, 0] ['ww', 'xy', 'yz', 'zz'] [Fraction(-1, 2), Fraction(-2, 3), Fraction(1, 3), Fraction(-1, 2)] ['+1xyzz -1xzyz', '+1xyxzzwww -1xzxwyzww -1xzxwywzw -1xwxwywzz', '+1xyzw +1xzyw -1xwyz', '+1xyzzzw -2xzyzzw -1xzywzz +1xwyzzz', '+1xyxzzw -1xyxwzz +1xzxzyw', '+1xzyzzw +1xzywzz -1xwyzzz', '+1xyyzzw +1xyywzz -1xwyzyz', '+4zzww -1zwzw'] [[    0   432  -432   432]
+ [  648   432   216   648]
+ [    0  -864  -432     0]
+ [    0   432 -1080   864]
+ [    0 -1296     0  -432]
+ [    0     0   648  -432]
+ [    0   144  -576   432]
+ [ 1296     0     0  1296]]
+hit 0 [-5, 0, 0, 0, 1, 0, 0, 0, 0, 0] ['ww', 'xy', 'yz', 'zz'] [Fraction(-1, 2), Fraction(2, 1), Fraction(1, 3), Fraction(-1, 2)] ['+1xyyzzwww -1xzyzywww -1xwyzywzw -1xwywywzz', '+1xyxzzwzw +1xyxwzzzw -1xzxzywzw +1xzxwyzzw +1xzxwywzz -1xwxwyzzz', '+1xzyzzw +1xzywzz -1xwyzzz', '+1xyww +1xwyw', '+4zzww -1zwzw'] [[ -24  -48  -72   72]
+ [   0  144   72 -192]
+ [   0    0   72  -48]
+ [-144 -144    0    0]
+ [ 144    0    0  144]]
+hit 0 [-5, 0, 0, 0, 1, 0, 0, 0, 0, 0] ['ww', 'xy', 'yz', 'zz'] [Fraction(-1, 2), Fraction(1, 3), Fraction(2, 3), Fraction(-1, 2)] ['+1xyzw -1xzyw +1xwyz', '+1xyzzzwww -1xzywzzww +1xwyzzwzw +1xwywzzzw', '+1xyxwzzzw -1xzxzyzww -1xzxwyzzw -1xzxwywzz', '+3yzww +1ywzw', '+4zzww -1zwzw'] [[    0   432   864     0]
+ [ -216   108   864  -864]
+ [  432  -216  -432   432]
+ [-1296     0 -1296     0]
+ [ 1296     0     0  1296]]
+hit 0 [-5, 0, 0, 0, 1, 0, 0, 0, 0, 0] ['ww', 'xy', 'yz', 'zz'] [Fraction(-1, 2), Fraction(2, 1), Fraction(3, 1), Fraction(-1, 2)] ['+1xyxzzwww -1xzxwyzww -1xzxwywzw -1xwxwywzz', '+1xyzw +1xzyw -1xwyz', '+1xyxzww -1xyxwzw +1xwxwyz', '+1xyxzzwww -1xyxwzwzw -1xzxzywww +1xzxwyzww +1xzxwywzw +1xwxwyzzw', '+1xzywww -1xwyzww -1xwywzw', '+1xyww +1xwyw', '+4zzww -1zwzw'] [[  8 -16  24   8]
+ [  0  32 -48   0]
+ [-16 -48  48   0]
+ [-32 -48  24   0]
+ [ 16   0  24   0]
+ [-16 -16   0   0]
+ [ 16   0   0  16]]
+hit 0 [-5, 0, 0, 0, 1, 0, 0, 0, 0, 0] ['ww', 'xy', 'yz', 'zz'] [Fraction(-1, 2), Fraction(2, 3), Fraction(1, 3), Fraction(-1, 2)] ['+1xyxzzw -1xyxwzz -1xzxzyw', '+1xyzz +1xzyz', '+1xyxzzwzw -1xyxwzzzw -1xzxzywzw -1xzxwyzzw -1xzxwywzz +1xwxwyzzz', '+1xyzw -1xzyw +1xwyz', '+1xzyzzw +1xzywzz -1xwyzzz', '+1xyxwzzzw -1xzxzyzww -1xzxwyzzw -1xzxwywzz', '+4zzww -1zwzw'] [[   0 1296    0  432]
+ [   0 -432  432 -432]
+ [   0 1296 -648  864]
+ [   0  864  432    0]
+ [   0    0  648 -432]
+ [ 216 -432 -216  216]
+ [1296    0    0 1296]]
+hit 1 [5, 0, 0, 0, 0, 1, 0, 0, 0, 0] ['ww', 'xz', 'xy', 'zw'] [Fraction(2, 1), Fraction(-1, 3), Fraction(1, 3), Fraction(-3, 1)] ['+1xyyyww +1xyywyw -1xwyyyw', '+1xzzw -1xwzz', '+1xyxyzw -1xzxwyy', '+1xzyyzwww -1xzywywzw -1xwyyzzww +1xwywywzz', '+4xyxyzzww -1xyxyzwzw +2xyxzywzw -4xyxwywzz +4xzxzyyww -1xzxzywyw -4xzxwyyzw +4xwxwyyzz'] [[  54    0   81    0]
+ [   0   81    0   81]
+ [   0   27  -54  -27]
+ [   0   81    0   81]
+ [ 144 -144  -72 -432]]
+hit 2 [-5, 0, 0, 1, 0, 0, 0, 0, 0, 0] ['yy', 'xy', 'zw', 'yz'] [Fraction(-2, 1), Fraction(-2, 3), Fraction(1, 2), Fraction(3, 1)] ['+1xyxyyzzw -1xyxzyyzw -1xyxzyzyw +1xzxzyyyw', '+1xyyz -1xzyy', '+1yyzwzw +1yzywzw -1ywywzz', '+1xyyzzzww -1xyyzzwzw -1xzyyzzww +1xzyyzwzw', '+1yyww +2ywyw', '+4xyxyzzww -1xyxyzwzw -4xyxzyzww +2xyxzywzw +4xzxzyyww -1xzxzywyw'] [[-192  192    0  192]
+ [ 144 -144    0 -144]
+ [ -36    0   36  108]
+ [ 108 -108    0 -108]
+ [-144    0    0    0]
+ [-576  768  -64  576]]
+hit 4 [5, 0, 0, 0, 0, 0, 1, 0, 0, 0] ['yy', 'zz', 'ww', 'yz'] [Fraction(-3, 1), Fraction(-2, 3), Fraction(3, 2), Fraction(-3, 1)] ['+1xyyz -1xzyy', '+1xyxyzwww +1xzxwyyww -1xwxwyyzw', '+1zzww +1zwzw', '+1xyyzzzww -1xyyzzwzw -1xzyyzzww +1xzyyzwzw', '+4xyxyzzww -1xyxyzwzw -4xyxzyzww +2xyxwyzzw +4xzxzyyww -4xzxwyyzw +4xwxwyyzz -1xwxwyzyz'] [[  54    0    0  -54]
+ [ -27    0  -54    0]
+ [   0  -18  -18    0]
+ [-108    0    0  108]
+ [  36   72  -72 -108]]
+hit 4 [5, 0, 0, 0, 0, 0, 1, 0, 0, 0] ['yy', 'zz', 'ww', 'yz'] [Fraction(3, 1), Fraction(2, 3), Fraction(3, 1), Fraction(3, 1)] ['+1xyxzww -1xwxwyz', '+1xyyz -1xzyy', '+1xzzwww -1xwzzww -1xwzwzw', '+1xyyzzzww -1xyyzzwzw -1xzyyzzww +1xzyyzwzw', '+4xyxyzzww -1xyxyzwzw -4xyxzyzww +2xyxwyzzw +4xzxzyyww -4xzxwyyzw +4xwxwyyzz -1xwxwyzyz'] [[   0    0   27  -27]
+ [ -27    0    0   27]
+ [   0  -18    9    0]
+ [ -27    0    0   27]
+ [ 288  144   72 -432]]
+hit 6 [-5, 0, 0, 0, 1, 0, 0, 0, 0, 0] ['xy', 'zw', 'yz', 'xw'] [Fraction(-2, 1), Fraction(2, 1), Fraction(-3, 1), Fraction(2, 3)] ['+1xyzzww +1xzywzw', '+1xyxzww -1xyxwzw +1xzxwyw +1xwxwyz', '+1xyzzzw -1xzyzzw +1xwyzzz', '+4zzww -1zwzw'] [[-18  18   0   0]
+ [  6  24 -12   6]
+ [-36  18  36 -18]
+ [  0 -72   0   0]]
+hit 6 [-5, 0, 0, 0, 1, 0, 0, 0, 0, 0] ['xy', 'zw', 'yz', 'xw'] [Fraction(-1, 1), Fraction(-2, 1), Fraction(1, 3), Fraction(-3, 2)] ['+1xyxzzw -1xyxwzz -1xzxzyw -1xzxwyz', '+1xyzwww +1xzywww -1xwywzw', '+1xyzzww +1xwyzzw', '+4zzww -1zwzw'] [[  18   72   18  -36]
+ [  72  -36    0 -108]
+ [ -36   36   36   36]
+ [   0 -288    0    0]]
+hit 6 [-5, 0, 0, 0, 1, 0, 0, 0, 0, 0] ['xy', 'zw', 'yz', 'xw'] [Fraction(-3, 1), Fraction(-2, 1), Fraction(3, 1), Fraction(1, 1)] ['+1xyzz +1xzyz', '+1xyxzzwww +1xyxwzwzw -1xzxzywww +1xzxwyzww +1xzxwywzw -1xwxwyzzw', '+1xzywww -1xwyzww -1xwywzw', '+1xyywzzzw -1xzyzyzww -1xzyzywzw -1xwyzywzz', '+4zzww -1zwzw'] [[ -3   0   3   0]
+ [ -6 -14   9   1]
+ [  0   2  -3  -1]
+ [  6  12 -15  -3]
+ [  0  -8   0   0]]
+
+=== out0 ===
+p 30 12
+t 810 96
+ch 12 6
+
+=== st13 ===
+13 0 zz:1/4 xy:1/2 yw:-2 gw xx:-5 xz:-1 ww:25 3 3 TTP rk 2 ker Matrix([[0, -1, 1]])
+wxxyyyzz [(0, 1, 3, 4), (0, 0, 3, 5)] (-292968750, 0) [((0, 4), (5, 8)), ((0, 4), (6, 7))] Matrix(2, 0, []) Matrix([[2, 2], [-2, 2]]) Matrix([[1], [-1/2]])
++1xyyw +1xwyy
+xxx xxy xxz xxw xyz xyw xzw yyw
++1xyzwzw -1xwyzzw -1xwywzz
+xxx xxy xxz xxw yzz yww zzw zww
++4yyzz -1yzyz
+size 33
+size 8
+size 7
+starting mixed
++4yyzz -1yzyz 4*a - 1 (((0, 1), (0, 2)), (1, 2))
+
+=== st93 ===
+9 3 ww:-1/2 xy:1/3 yz:2/3 zz:-1/2 gw xx:-5 yy:1 5 5 TTTTP rk 3 ker Matrix([[-1, -2, 1, 1]])
+wwxxyzzz [(1, 1, 4, 5), (0, 1, 5, 5)] (-246093750, 0) [((0, 8), (5, 8)), ((0, 8), (6, 7))] Matrix(2, 0, []) Matrix([[-1, 3], [0, -4]]) Matrix([[2/3], [-1/2]])
+wwwxxyzz [(1, 2, 4, 5), (0, 2, 5, 5)] (-246093750, 0) [((0, 8), (6, 8)), ((0, 8), (5, 9))] Matrix(2, 0, []) Matrix([[1, -3], [-1, -1]]) Matrix([[1], [-1/3]])
+wwwxyzzz [(1, 4, 5, 5), (0, 5, 5, 5)] (-50781250, 0) [((3, 8), (5, 8)), ((3, 8), (6, 7))] Matrix(2, 0, []) Matrix([[1, -1], [0, 2]]) Matrix([[2/3], [-1/2]])
++1xyzw -1xzyw +1xwyz
+xxx xxy xxz xxw xyy xyw xzw yyz
++1xyzzzwww -1xzywzzww +1xwyzzwzw +1xwywzzzw
+xxx xxy xxz xxw xyw xzw yzz zww
++1xyxwzzzw -1xzxzyzww -1xzxwyzzw -1xzxwywzz
+xxx xxy xxz xxw xyz xzz xww yzw
++3yzww +1ywzw
+xxy xyw xzw xww yyz yyw yzw zww
++4zzww -1zwzw
+size 178
+size 25
+size 6
+starting mixed
++4zzww -1zwzw 4*a*d - 1 (((0, 2), (0, 3)), (2, 3))
++2xyxzww -1xyxwzw +1xwxwyz 2*a*b - b + c (((0, 0), (0, 3), (6, 1)), (0, 2, 3))
+
+=== swapP ===
+9 3 ww:-1/2 xy:1/3 yz:2/3 zz:-1/2 gw xx:-5 yy:1 5 5 TTTTP rk 3 ker Matrix([[-1, -2, 1, 1]])
++4zzww -1zwzw 4*a*d - 1 (((0, 2), (0, 3)), (2, 3))
+
+=== swapT ===
+9 3 ww:-1/2 xy:1/3 yz:2/3 zz:-1/2 gw xx:-5 yy:1 5 5 TTTTP rk 3 ker Matrix([[-1, -2, 1, 1]])
++1xyzw -1xzyw +1xwyz b + c - 1 (2399, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
++1xyzzzwww -1xzywzzww +1xwyzzwzw +1xwywzzzw a*b*d - a*d + c + d (270671, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
++1xyxwzzzw -1xzxzyzww -1xzxwyzzw -1xzxwywzz -a*c + b*d - c - d (17071, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
++3yzww +1ywzw 3*a*c + 1 (285506, ('x', 'y', 'z', 'w'), ('x', 'y', 'z', 'w'))
++1yzzzww -1yzzwzw -1ywzzzw a*c*d - c - d (287584, ('x', 'y', 'z', 'w'), ('x', 'y', 'w'))

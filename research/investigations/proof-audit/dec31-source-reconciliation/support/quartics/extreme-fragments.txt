@@ -1,0 +1,172 @@
+=== compact.tmp ===
+exec(open("red.tmp").read())
+u=a+b*x
+v=c+d*x
+nw=x*v
+ww=u+nw/2
+rr=ww+nw
+jj=a+x*c/2
+al=3*ww+x*c
+be=3*u+jj
+ga=4*u+3*a+nw/2+3*x*c/2
+pp=(al*ww**2-be*ww*nw)/x**5
+qq=((2*al*ww-be*nw)*(b+x*d/2)-be*ww*x*d-Delta*x*rr)/x**5
+rrr=(-ga*ww**3+3*a*ww**2*nw-2*rr*x**5*pp)/x**9
+
+=== investig.tmp ===
+"""Exact checks for Extreme-weights-45.md. Run with Python 3 and SymPy."""
+import sympy as s
+
+x, y, w, U, V, E = s.symbols("x y w U V E")
+a, b, c, d, t = s.symbols("a b c d t")
+Delta = a*d-b*c
+
+
+def cut(f):
+    """Taylor polynomial through ordinary degree three in the marker E."""
+    return s.Poly(f, E).rem(s.Poly(E**4, E)).as_expr().expand()
+
+
+def positive(f):
+    """Include degree zero in the nonnegative Laurent part."""
+    terms = s.expand(f).as_ordered_terms()
+    return s.Add(*(g for g in terms if g.as_powers_dict().get(x, 0) >= 0))
+
+
+# Finite chart y=x^3+V, w=x^4+U+(3/2)xV. Scale U and V by E.
+iw = cut(sum((-E*(U+s.Rational(3, 2)*x*V)/x**4)**i/x**4 for i in range(4)))
+X = cut((x**3+E*V)*iw)
+Up = cut((x*iw-X**3)/2)
+Vp = cut(2*iw+X**4-3*x*iw*X)
+assert Up.coeff(E, 1) == U/x**7 and Vp.coeff(E, 1) == V/x**7
+
+
+def check_constant():
+    # Frame u=a e, v=b e to first order. m=a v-b u.
+    D0, D1, D2, D3 = s.symbols("D0:4")
+    D = D0+D1*x+D2*x**2+D3*x**3
+    for aa, bb in [(1, 0), (0, 1), (-1, 1)]:
+        P = (x**7*(aa*Vp-bb*Up).coeff(E, 2)).subs({U: aa, V: bb}).expand()
+        neg = [(D*P).expand().coeff(x, -i) for i in (1, 2, 3)]
+        sol = s.linsolve(neg, D0, D1, D2, D3)
+        if (aa, bb) == (1, 0):
+            assert sol == s.FiniteSet((D0, D1, 0, 0))
+            assert P == 3/x**5
+        elif (aa, bb) == (0, 1):
+            assert sol == s.FiniteSet((0, 0, D2, D3))
+            assert P == 3/(8*x**2)
+        else:
+            assert sol == s.FiniteSet((0, 2*D2, D2, 0))
+            assert positive(P*x*(x+2)) == s.Rational(3, 8)
+    print("PASS: a constant normal direction would require an endpoint defect")
+
+
+def check_linear():
+    # m=(a+bx)v-(c+dx)u and e=(du-bv)/Delta.
+    mp = cut((b+a*X)*Vp-(d+c*X)*Up)
+    lp = s.expand(-c*Up+a*Vp)  # Delta times the other generator e'
+
+    def sub(f):
+        return s.expand(f.subs({U: a+b*x, V: c+d*x}))
+
+    assert sub(mp.coeff(E, 1)) == 0
+    assert s.expand(sub(lp.coeff(E, 1))-Delta*x**-6) == 0
+    P = sub(mp.coeff(E, 2)*x**8)
+    Q = sub(x**8*(b*mp.coeff(E, 2).diff(U)+d*mp.coeff(E, 2).diff(V)))
+    R = sub(x**8*mp.coeff(E, 3))
+    T = sub(x**6*lp.coeff(E, 2))
+    J = sub(X.coeff(E, 1))
+    L1, L2, L3 = [P.coeff(x, -i) for i in (1, 2, 3)]
+    assert s.factor(L1-d*(2*a*d+12*b**2+16*b*c+9*c**2)/8) == 0
+    # A genuine pole implies L1 != 0, hence d != 0. Set d=1.
+    p=s.Symbol("p")
+    h = x-p
+    f = s.expand(-h*positive(P)-L1)
+    g = s.expand(f+h*P)
+    H = s.expand(h**2*(Q*f+Delta*R*h)-2*h*(T*h+f/x)*g
+                 +Delta*J*x**2*(h**2*(g.diff(x)+4*g/x)-h*g))
+    eq = [L2-p*L1, L3-p*L2]+[H.coeff(x, -i) for i in (1, 6)]
+
+    A,B,C,D,M,N=s.symbols('A B C D M N')
+    func=lambda exp:s.factor(exp.subs({a:A/2,b:B/2,c:C,d:D}))
+    alt=lambda exp:s.factor(func(exp).subs(B,M-C))
+    return locals()
+globals().update(check_linear())
+q,n,y0=s.symbols('q n y0')
+B0=(1+n)/2;C0=(1-n)/2
+X0=q+n**2+2; Z0=q/4+n**2+5-3*n; Z1=q/4+n**2+5+3*n
+F0=s.factor(64*(q/4*Z0*Z1-X0**2))
+def subs0(g):
+ return g.subs(A,q/(4*D)).subs({B:B0,C:C0,p:X0/(D*Z0)})
+def get(i):
+ return s.factor(subs0(func(H.coeff(x,-i))))
+Z=s.symbols('Z')
+Bz=Z**2-5*Z+13
+Az=(Z+2)**2/Bz
+nz=(Z-1)**2*(Z-4)/Bz
+def red(g):
+ t1=s.together(g.subs(q,4*(Z-n**2))).as_numer_denom()[0]
+ return s.factor(s.rem(t1,n**2-nz,n))
+def rats(g):
+ a0,b0=s.cancel(g.subs(q,4*(Z-n**2))).as_numer_denom()
+ u0,u1=[s.rem(tt,n**2-nz,n) for tt in (a0,b0)]
+ u2=u1.subs(n,-n)
+ plus=s.factor(u0.coeff(n,0)*u2.coeff(n,0)+u0.coeff(n,1)*u2.coeff(n,1)*nz)
+ minus=s.factor(u0.coeff(n,0)*u2.coeff(n,1)+u0.coeff(n,1)*u2.coeff(n,0))
+ den=s.factor(u1.coeff(n,0)**2-nz*u1.coeff(n,1)**2)
+ return s.factor(plus/den),s.factor(minus/den)
+def sets(i):
+ return get(i).subs(D,X0/Z0)
+
+=== pol.tmp ===
+import sympy as s
+z=s.symbols('z')
+P=2*z**6-2*z**5+11*z**4-14*z**3+31*z**2-19*z-4
+B=z**6-7*z**5+9*z**4-16*z**3-7*z**2+12*z-2
+C=5*z**4-25*z**3+33*z**2-34*z+11
+V=z**8+4*z**7-7*z**6+28*z**5-18*z**4+21*z**3+39*z**2+2*z+4
+
+=== red.tmp ===
+exec(open('investig.tmp').read())
+z=s.symbols("z")
+l=z*z-z+1
+j=z*z+2
+cz=3*z**2*(z-1)/l
+p0=(z+1)*(z+2)/j
+p1=(z+1)/j
+aa=(z+1)**2/l
+def mul(a,b):
+ return s.factor(a[0]*b[0]+cz*a[1]*b[1]),s.factor(a[0]*b[1]+a[1]*b[0])
+def gen(allf=False):
+ for i in range(1,7 if allf else 4):
+  ot=rats(get(i).subs(D,1))
+  e=tuple(s.factor(u.subs(Z,3*z+1)*128) for u in ot)
+  yield i,e
+
+=== verify.tmp ===
+exec(open("compact.tmp").read())
+factors=[z+2,z+4,z**2-5*z+3,z**2-2*z-1]
+A0=s.symbols('A')
+Cmat=[(6*A0-10*Z-80,54),(-3*A0-43*Z-137,9*(A0+Z+11)),(-3*A0**2-4*A0*Z-131*A0-Z**2-43*Z-100,3*(15*A0+5*Z+7)),(-63*A0**2-18*A0*Z-246*A0-3*Z**2-22*Z-29,6*(2*A0*Z-8*A0-3))]
+expr=s.expand(128*(Delta*rrr+(s.Rational(3,2)-qq)*pp))
+for i,(ci,di) in enumerate(Cmat):
+ co=func(expr.coeff(x,-i-1)).subs({B:B0,C:C0,D:1})
+ assert s.rem(co-ci-n*di,n**2-Z+A,n)==0
+print("compact formula table OK")
+PB=2*z**6-2*z**5+11*z**4-14*z**3+31*z**2-19*z-4
+VB=z**8+4*z**7-7*z**6+28*z**5-18*z**4+21*z**3+39*z**2+2*z+4
+c1,c2,c3,c4=[(ci+n*di).subs({A:aa,Z:3*z+1}) for ci,di in Cmat]
+pv=p0+p1*n
+inv=(p0-p1*n)/aa
+poly=(z+1)**2*j**2*l*(c4*inv**2-3*c3*inv+3*c2-c1*pv)
+a1=s.rem(s.expand(poly),n**2-cz,n)
+assert s.factor(a1-9*z*(3*z**2*PB+n*VB))==0
+print("trace identity OK")
+assert s.Poly(PB-2*s.prod(factors),z,modulus=11).is_zero
+print([s.rem(VB,f,z,modulus=11) for f in factors])
+print('quadratic',s.factor(8*func(P).subs({B:B0,C:C0,D:1})))
+print('constant',s.factor((s.expand(a*Vp-b*Up).coeff(E,2)*x**7).subs({U:a,V:b})))
+print('top table terms')
+for term in (Q, R):
+ f1=s.expand(term)
+ print([func(f1.coeff(x,-k)).subs({B:B0,C:C0,D:1}).factor() for k in range(2)])

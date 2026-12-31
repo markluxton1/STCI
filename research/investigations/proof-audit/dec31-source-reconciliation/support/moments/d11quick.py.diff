@@ -1,0 +1,19 @@
+--- d11.py
++++ d11quick.py
+@@ -62,9 +62,13 @@
+   print("res",factor(gg.as_expr()),"guard",factor(guard.as_expr()),flush=True)
+   while gg.gcd(guard).degree()>0:gg=gg.exquo(gg.gcd(guard))
+   print("left",factor(gg.as_expr()),flush=True)
+-  if aa and gg.degree()>0:
+-   u,b,z=symbols('c f z');L=[x.as_expr() for x in polys+[T]]+[z*Q.as_expr()-1]
+-   print('basis',groebner(L,u,z,b,order='grevlex'),flush=True)
++  if aa:
++   u,b,z=symbols('c f z')
++   for t in [b-1,3*b*b+2*b+3]:
++    L=[x.as_expr() for x in polys+[T]]+[z*Q.as_expr()-1,t]
++    print('basis',groebner(L,u,z,b,order='lex'),flush=True)
++    print(factor(T.as_expr().subs(b,1)))
++    print('valuation 3',groebner([x.as_expr() for x in polys+[T]]+[t],u,b,order='lex'))
+  calc(W)
+ if __name__=='__main__':
+  test(1);test(0)

@@ -1,0 +1,43 @@
+polar size 4 distinct k 1 total 10 nonzero 10 van 0
+polar size 4 distinct k 2 total 3060 nonzero 3060 van 0
+polar size 4 distinct k 3 total 34560 nonzero 30240 van 0
+polar size 4 distinct k 4 total 53760 nonzero 42836 van 0
+polar size 3 distinct k 1 total 160 nonzero 160 van 2
+   2  4h-1   xz:x xz:z xz:w  | x z w
+polar size 3 distinct k 2 total 8640 nonzero 8640 van 81
+   1  2uhb+v-b   xx:x xx:w yw:y  | x z w
+   80  4h-1   xx:z xx:w xy:x  | x z w
+polar size 3 distinct k 3 total 30720 nonzero 28752 van 233
+   233  4h-1   xx:y xz:z xw:w  | x z w
+polar size 2 distinct k 1 total 360 nonzero 360 van 3
+   3  4h-1   xx:z xx:w  | z w
+polar size 2 distinct k 2 total 4320 nonzero 4248 van 6
+   6  4h-1   xx:z xz:w  | z w
+polar size 1 distinct k 1 total 160 nonzero 144 van 0
+cubic size 8 distinct k 0 total 125970 nonzero 120990 van 64
+   1  3vh+1   xxy xyw xzw xww yyz yyw yzw zww  | Fx Fy Fz Fw Gx Gy Gz Gw
+   55  u-v-b   xxx xxy xxz xxw xyy xyw xzw yyz  | Fx Fy Fz Fw Gx Gy Gz Gw
+   6  u^2vh+uv+u-b   xxx xxy xxz xxw xyz xzz xww yzw  | Fx Fy Fz Fw Gx Gy Gz Gw
+   2  uh-v-hb-1   xxx xxy xxz xxw xyw xzw yzz zww  | Fx Fy Fz Fw Gx Gy Gz Gw
+cubic size 7 distinct k 0 total 620160 nonzero 560632 van 290
+   1  3vh+1   xyw xzw xww yyz yyw yzw zww  | Fx Fz Fw Gx Gy Gz Gw
+   256  u-v-b   xxx xxy xxz xxw xyz xyw yzw  | Fx Fy Fz Fw Gx Gy Gz
+   23  u^2vh+uv+u-b   xxx xxy xxz xyz xzz xww yzw  | Fx Fy Fz Gx Gy Gz Gw
+   10  uh-v-hb-1   xxx xxy xxz xyw xzw yzz zww  | Fx Fy Fz Gx Gy Gz Gw
+cubic size 6 distinct k 0 total 1085280 nonzero 855596 van 430
+   392  u-v-b   xxx xxy xxz xyz xyw yzw  | Fx Fy Fz Gx Gy Gz
+   24  u^2vh+uv+u-b   xxx xxy xyz xzz xww yzw  | Fx Fy Gx Gy Gz Gw
+   14  uh-v-hb-1   xxx xxy xyw xzw yzz zww  | Fx Fy Gx Gy Gz Gw
+cubic size 5 distinct k 0 total 868224 nonzero 578304 van 257
+   241  u-v-b   xxx xxy xyz xyw yzw  | Fx Fy Gx Gy Gz
+   9  u^2vh+uv+u-b   xxx xyz xzz xww yzw  | Fx Gx Gy Gz Gw
+   7  uh-v-hb-1   xxx xyw xzw yzz zww  | Fx Gx Gy Gz Gw
+cubic size 4 distinct k 0 total 339150 nonzero 190308 van 58
+   56  u-v-b   xxx xyz xyw yzw  | Fx Gx Gy Gz
+   1  u^2vh+uv+u-b   xyz xzz xww yzw  | Gx Gy Gz Gw
+   1  uh-v-hb-1   xyw xzw yzz zww  | Gx Gy Gz Gw
+cubic size 3 distinct k 0 total 63840 nonzero 30768 van 4
+   4  u-v-b   xyz xyw yzw  | Gx Gy Gz
+cubic size 2 distinct k 0 total 5320 nonzero 2340 van 0
+cubic size 1 distinct k 0 total 160 nonzero 80 van 0
+signed terms 87029712

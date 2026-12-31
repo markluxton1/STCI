@@ -1,0 +1,11 @@
+--- all.cpp
++++ swap.cpp
+@@ -11,7 +11,7 @@
+ using expkey = uint64_t;
+ const vector<int> wf = {0,95822412,24942603,13356886,46913810,42868828,39958838,28728463,23756669,83197857};
+ const vector<int> wg = {73456,19193,0,0,20851,0,0,0,0,0};
+-const vector<int> fp = {0,3,8,2,7,6,5,4,9,1};
++const vector<int> fp = {0,3,2,8,7,6,5,4,9,1};
+ const vector<int> gp = {0,4,1};
+ const string coords = "xyzw";
+ const vector<string> quadrics = {"xx","xy","xz","xw","yy","yz","yw","zz","zw","ww"};

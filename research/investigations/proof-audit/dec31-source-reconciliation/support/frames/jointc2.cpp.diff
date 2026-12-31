@@ -1,0 +1,12 @@
+--- jointcrit.cpp
++++ jointc2.cpp
+@@ -91,7 +91,8 @@
+  if(mn!=2||hy!=0)continue;
+  if(!seen.insert(active).second)continue;
+  M.push(x[0][0]);M.push(x[0][1]);M.push(x[0][2]);
++ if(M.n-z-2<1)continue;
+  print(v,active,z,M.n-z-2,choice,"hit");
+- if(++hits>18)break;
++ if(++hits>75)break;
+  }
+ }

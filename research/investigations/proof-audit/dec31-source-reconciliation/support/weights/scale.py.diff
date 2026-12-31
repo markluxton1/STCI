@@ -1,0 +1,11 @@
+--- all.py
++++ scale.py
+@@ -36,7 +36,7 @@
+     idx=tuple(map(int,idx.strip(',').split(',')))
+     typ=canonical(vals)
+     if not int(value):
+-        nv[(len(idx),ref.get(typ,'?'))]+=1
++        nv[(ref.get(typ,'?'), tuple(sorted(abs(v) for v,m in vals)))]+=1
+         if typ not in ref:
+             print('other',idx,mask,[(v,printm(m)) for v,m in typ])
+         if ref.get(typ)=='R':

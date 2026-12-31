@@ -1,0 +1,11 @@
+--- all.py
++++ old.py
+@@ -28,7 +28,7 @@
+ ref={canonical([(1,add(C,add(x,x))),(-1,x),(1,Z)]):'P',canonical([(1,add(C,y)),(-1,y),(-1,Z)]):'Q',canonical([(3,add(C,y)),(1,Z)]):'R'}
+ groups=defaultdict(list)
+ nv=Counter()
+-for row in open('all.leads'):
++for row in open('old.leads'):
+     n,value,prev,mask,idx,*terms=row.strip().split()
+     vals=[analyze(t) for t in terms]
+     mask=int(mask)

@@ -1,0 +1,31 @@
+--- d11.py
++++ short51.py
+@@ -51,20 +51,23 @@
+   def det3(i,j,k):
+    a,b,c=W[i:i+3];d,e,f=W[j:j+3];g,h,l=W[k:k+3]
+    return (a*(e*l-f*h)-b*(d*l-f*g)+c*(d*h-e*g))%T
+-  polys=[det3(*I) for I in itertools.combinations(range(len(W)-2),3)]
++  polys=[det3(*I) for I in [(0,1,2),(2,3,4),(1,2,3)]]
+   print('sizes', [len(x) for x in polys],flush=True)
+   # eliminate c on T
+   gg=None
+   for x in polys:
+    v=T.resultant(x)
+    gg=v if gg is None else gg.gcd(v)
++  gg0=gg
+   guard=T.resultant(Q)
+   print("res",factor(gg.as_expr()),"guard",factor(guard.as_expr()),flush=True)
+   while gg.gcd(guard).degree()>0:gg=gg.exquo(gg.gcd(guard))
+   print("left",factor(gg.as_expr()),flush=True)
+-  if aa and gg.degree()>0:
+-   u,b,z=symbols('c f z');L=[x.as_expr() for x in polys+[T]]+[z*Q.as_expr()-1]
+-   print('basis',groebner(L,u,z,b,order='grevlex'),flush=True)
+- calc(W)
++  if aa:
++   u,b,z=symbols('c f z')
++   for t in [x for x,n in __import__('sympy').factor_list(gg0.as_expr())[1]]:
++    L=[x.as_expr() for x in polys+[T]]+[z*Q.as_expr()-1,t]
++    print('basis',groebner(L,u,z,b,order='lex'),flush=True)
++ calc(s)
+ if __name__=='__main__':
+  test(1);test(0)

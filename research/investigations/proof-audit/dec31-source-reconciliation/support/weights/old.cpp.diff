@@ -1,0 +1,14 @@
+--- all.cpp
++++ old.cpp
+@@ -90,9 +90,9 @@
+   if(init!=orig) ndiff++;
+   if(!v0) nold++;
+   if(value==0 || !v0) {
+-    cout << terms << " " << value << " " << v0 << " " << mask << " ";
++    cout << terms << " " << v0 << " " << value << " " << mask << " ";
+     for(int i=0;i<k;i++) cout<<r[i]<<",";
+-    for(auto [m,c] : init) {
++    for(auto [m,c] : orig) {
+       cout<<" "<<c<<"*";
+       for(int i=0;i<20;i++) cout << exponent(m,i);
+     }

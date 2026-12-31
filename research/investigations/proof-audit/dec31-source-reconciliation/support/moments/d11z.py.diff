@@ -1,0 +1,13 @@
+--- d11.py
++++ d11z.py
+@@ -65,6 +65,7 @@
+   if aa and gg.degree()>0:
+    u,b,z=symbols('c f z');L=[x.as_expr() for x in polys+[T]]+[z*Q.as_expr()-1]
+    print('basis',groebner(L,u,z,b,order='grevlex'),flush=True)
+- calc(W)
+-if __name__=='__main__':
+- test(1);test(0)
++ from sympy import rem
++ x=symbols('f')
++ print('c=0', [factor(rem(z.as_expr().subs({'c':0}),3*x*x+2*x+3,x)) for z in s])
++test(1)
