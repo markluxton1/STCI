@@ -16,6 +16,8 @@ A proper degree-\((a,b)\) pair through \(C_0\) gives the cycle
 exceptional contact, and the residual projective cycle play different
 roles. Sole support is the case \(R=0\).
 
+**For the December review**, see the [source guide](investigations/proof-audit/dec31-source-reconciliation/README.md), [24 provisional notes](investigations/proof-audit/dec31-source-reconciliation/recent.md) and [evidence by claim](investigations/proof-audit/dec31-source-reconciliation/evidence.md). The guide records version differences and withdrawals. Earlier priorities remain historical inputs to this review.
+
 For the unrestricted question start with the
 [consolidated roadmap](investigations/proof-audit/unrestricted-roadmap.md).
 The [least-surface socle criterion](results/least_surface_socle_bound.md)

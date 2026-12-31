@@ -27,6 +27,8 @@ translated mate, and they give opposite ratios.
 
 ## Read the research
 
+**December 31 review.** The [source guide](research/investigations/proof-audit/dec31-source-reconciliation/README.md) connects working notes, earlier versions and corrections to the mathematics below.
+
 - [Mathematical introduction and proof routes](research/INDEX.md)
 - [Current open mathematics: start here](research/investigations/proof-audit/open-items.md)
 - [STCI Obsidian vault and reading routes](obsidian/Start%20here.md)

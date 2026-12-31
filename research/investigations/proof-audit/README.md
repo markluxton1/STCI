@@ -1,5 +1,7 @@
 # Proof-explanation workbench
 
+**December 31 review sources.** Use the [source guide](dec31-source-reconciliation/README.md) for later recoveries and [evidence by claim](dec31-source-reconciliation/evidence.md) for corrections to check alongside this earlier inventory.
+
 Use the [active front door](open-items.md) for current questions and the [KG queue](knowledge-gain-priorities.md) for strategic ranking. This is a secondary dependency workbench: consult it only for a named current proof and a useful explanatory improvement. Its 44 groups are not 44 open tasks.
 
 This inventory is pinned to main `9b7f30757eab14a5d4815c8682184399a35c7c32`.

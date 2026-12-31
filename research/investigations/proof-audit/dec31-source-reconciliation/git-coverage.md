@@ -67,9 +67,11 @@ After the initial pin, direct Git fetches by full commit ID recovered
 `393c26bb`, `24a844f9` and `1fd85da1` outside the original advertised
 histories. The [November supplement](nov17/README.md) adds their changes
 selectively. The original remote counts above are unchanged. The three
-unresolved Issue 145 IDs are different. The Git inventory uses historical
+archived Issue 145 IDs are different. The Git inventory uses historical
 branch names as source labels, with the original commit, tree and parent.
 The review branch does not merge these histories.
+
+## Local reconciliation
 
 The [retirement comparison](nov15/README.md) adds a separate 13-commit
 history rooted at `267affa7`, an ancestor of the starting tree. A subsequent
@@ -77,9 +79,21 @@ offline inventory reports three additional clean worktrees with heads
 already ancestral to main. The 13 archive refs and the corresponding
 bundle heads match. Ten of those tips were already compared. Of 27
 commits reported unreachable with reflogs excluded, seven were previously
-available, 13 supplied this retirement history and seven await retrieval.
+available, 13 supplied this retirement history and seven required local review.
 This is a report of a local scan. Its cached remote refs may be stale.
 No private archive, raw inventory or local checkout paths are included.
+
+The December 31 local review closed **all ten recovery questions**.
+
+| Group | What the comparison established |
+| --- | --- |
+| Seven unreachable commits | Local diffs showed that subsequent commits in the baseline account for all substantive work. |
+| October 14 checkpoints `0ffeb5e9` and `8b2558eb` | Their file inventories match each other. All 597 relevant paths occur in [458b3358](https://github.com/markluxton1/STCI/commit/458b33580b0d2627016596cd4e2d711fffffbcfd). |
+| November 9 policy cleanup `7ae4c53d` | The corresponding cleanup [af116e79](https://github.com/markluxton1/STCI/commit/af116e79e7dfee77d92e00d429faa304f411fad9) includes all 601 relevant paths. |
+
+The three archive comparisons establish path coverage only. Exact content
+equivalence remains unverified. No further ZIP collection is needed.
+Comparison of the remaining Antigravity ledger copies is out of scope.
 
 ## Reused IDs and coverage limits
 
