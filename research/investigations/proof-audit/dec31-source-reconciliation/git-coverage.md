@@ -61,6 +61,16 @@ records `9eb97a059ba9e06520520fce33e4ec5c092010d7`,
 corrections and retained scope. They do not certify equivalence of all drafts.
 Use `git diff --name-status <merge-base> <source>` to expand any tagged set.
 
+## Subsequent source retrieval
+
+After the initial pin, direct Git fetches by full commit ID recovered
+`393c26bb`, `24a844f9` and `1fd85da1` outside the original advertised
+histories. The [November supplement](nov17/README.md) adds their changes
+selectively. The original remote counts above are unchanged. The three
+unresolved Issue 145 IDs are different. The Git inventory uses historical
+branch names as source labels, with the original commit, tree and parent.
+The review branch does not merge these histories.
+
 ## Reused IDs and coverage limits
 
 Both December 24 investigations originally used STCI-I-0009.

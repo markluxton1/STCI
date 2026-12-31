@@ -201,4 +201,4 @@ In each case \(\lvert\det\rvert=ab/4\) and \(K\cong\mu_{ab/4}\), cyclic. In char
 
 ## Files
 
-Created: this note and `translate_incidence_checks_2026_11_05.m2` (missing companion). Modified: navigation pointers in INDEX and FRONTIER only.
+Created: this note and [`translate_incidence_checks_2026_11_05.m2`](../nov17/translate_incidence_checks_2026_11_05.m2). Modified: navigation pointers in INDEX and FRONTIER only.

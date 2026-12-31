@@ -17,16 +17,17 @@ separate 894-decision `recovery/historical-retirement` ledger cited on line 3
 of [PR 146's ledger](https://github.com/markluxton1/STCI/blob/6f31f3ccc103299f00cf4a5fb0baf902e22b0d0f/research/HISTORICAL_RECOVERY_COVERAGE_TEMP.md)
 was also unavailable. No content-equivalence inference follows from its counts.
 
-The 208-path register in that ledger was checked against the full path
-history of the remote refs and the recovered commits. **205 paths** occur
-at least once, which does not guarantee the cited version. For the other
-three and two important version conflicts, the missing records are as follows.
+The initial comparison located 205 of the 208 paths in the ledger. With
+the [three November 17 revisions](nov17/README.md), **all 208 paths** now
+occur in at least one tree. This checks filenames across revisions. It
+does not establish exact coverage of every version, recover the three
+unresolved IDs above or validate the mathematics.
 
-| Historical source | What survives and what is missing |
+| Ledger reference | Reconciliation |
 | --- | --- |
-| `recovery/frontier-assessment`, `research/computations/octic_order_three_slice_kernels.py` (ledger lines 24, 100, 232, 296) | The script was unavailable. Main's `research/arguments/spectral/actual_octic_root_lift_comparison.md` lines 206–224 gives lower bounds of 11 at 22 roots and 10 at the other two. It explicitly leaves exact kernels and joint generation separate. Do not credit the missing file with establishing basepoint freeness. |
-| `recovery/torus-attracting-strata`, `research/synthesis/translate_incidence_and_attracting_strata.md` and `research/computations/translate_incidence_checks_2026_11_05.m2` (lines 105, 240) | A [saved manuscript of the same name](earlier/translate_incidence_and_attracting_strata.md) retains the argument, including Proposition 5 and its conditions. Its identity to the lost Git revision remains uncertain. The Macaulay2 companion is missing. The partial reconstruction below retains the weight conditions and limits of the proposed splitting. The exact historical revision and its checks require the old tree. |
-| `recovery/gemini-audit-worktree`, `research/computations/verify_sextic_triple_toric_vgit.py` and `verify_vgit_surface_pairs.py` in the same directory | The ledger at lines 395–434 describes scripts of 26,061 and 13,480 characters. At `a8a734139ad9cbf39b3f08c3fe71136ab2732f05` the files have 13,364 and 10,651 ASCII bytes respectively. The first ends at line 328, before the cited lines 410–574. The second exists in an earlier 7,501-byte version as well. Recover the specific extended revision to reproduce the historical critique. |
+| Frontier assessment, lines 24, 100, 232, 296 | [393c26bb](nov17/octic.md) supplies the octic calculator and the stronger slice claims. Compare the lower bounds in [the baseline comparison](../../../arguments/spectral/actual_octic_root_lift_comparison.md), lines 206–224. |
+| Attracting strata, lines 105, 240 | At `24a844f9` the unformatted original of the [saved manuscript](earlier/translate_incidence_and_attracting_strata.md) matches exactly. Its [Macaulay2 source](nov17/translate_incidence_checks_2026_11_05.m2) is recovered. Read the dependency note after Corollary 5b alongside the opening status. |
+| Audit worktree, lines 395–434 | At `1fd85da1` the [sextic](nov17/verify_sextic_triple_toric_vgit.py) and [VGIT](nov17/verify_vgit_surface_pairs.py) files match the cited sizes of 26,061 and 13,480 ASCII bytes and the described passages. The shorter [sextic](https://github.com/markluxton1/STCI/blob/a8a734139ad9cbf39b3f08c3fe71136ab2732f05/research/computations/verify_sextic_triple_toric_vgit.py) and [VGIT](https://github.com/markluxton1/STCI/blob/a8a734139ad9cbf39b3f08c3fe71136ab2732f05/research/computations/verify_vgit_surface_pairs.py) scripts at the parent have 13,364 and 10,651 bytes. Keep both versions and the objections below. |
 
 **Withdrawn sextic and VGIT claims.** Read the
 [deleted intermediate audit, lines 18–75](https://github.com/markluxton1/STCI/blob/692dee2ff87ae6152ab5e56ba3c5fa1eba2c5ccb/research/investigations/historical-sextic-vgit-proof-gates.md#L18-L75)
