@@ -11,11 +11,12 @@ distinct abbreviations across two lists despite the headline count of 17.
 GitHub resolved 17 by commit ID, including 16 outside the advertised
 histories. The [object manifest](git-objects.tsv) identifies the full IDs.
 The exact October 14 checkpoints `0ffeb5e9` and `8b2558eb` and former
-policies `7ae4c53d` did not resolve. Recover the original archive refs or
-verified bundle to test those versions for additional mathematics. The
-separate 894-decision `recovery/historical-retirement` ledger cited on line 3
+policies `7ae4c53d` did not resolve on GitHub. Their presence in
+the original archive is confirmed. Their contents still need comparison.
+The separate 894-decision historical retirement ledger cited on line 3
 of [PR 146's ledger](https://github.com/markluxton1/STCI/blob/6f31f3ccc103299f00cf4a5fb0baf902e22b0d0f/research/HISTORICAL_RECOVERY_COVERAGE_TEMP.md)
-was also unavailable. No content-equivalence inference follows from its counts.
+is now [available from Git](nov15/README.md). Its counts agree with that
+description. The two registers have different scopes.
 
 The initial comparison located 205 of the 208 paths in the ledger. With
 the [three November 17 revisions](nov17/README.md), **all 208 paths** now

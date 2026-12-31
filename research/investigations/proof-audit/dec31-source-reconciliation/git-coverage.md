@@ -71,6 +71,16 @@ unresolved Issue 145 IDs are different. The Git inventory uses historical
 branch names as source labels, with the original commit, tree and parent.
 The review branch does not merge these histories.
 
+The [retirement comparison](nov15/README.md) adds a separate 13-commit
+history rooted at `267affa7`, an ancestor of the starting tree. A subsequent
+offline inventory reports three additional clean worktrees with heads
+already ancestral to main. The 13 archive refs and the corresponding
+bundle heads match. Ten of those tips were already compared. Of 27
+commits reported unreachable with reflogs excluded, seven were previously
+available, 13 supplied this retirement history and seven await retrieval.
+This is a report of a local scan. Its cached remote refs may be stale.
+No private archive, raw inventory or local checkout paths are included.
+
 ## Reused IDs and coverage limits
 
 Both December 24 investigations originally used STCI-I-0009.
