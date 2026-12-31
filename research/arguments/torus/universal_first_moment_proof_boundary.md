@@ -687,7 +687,7 @@ distinguish specialization of the marked family from the extra layer
 introduced by [special reduction](relative_chow_collision_control.md).
 The [cohomology profile](boundary_section_cohomology.md) still excludes
 the stated diagonal models. The remaining sole-support question and all
-degree-specific directions are governed by the [current research account](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment).
+degree-specific directions are governed by the [open mathematical interfaces](../../investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces).
 
 ## Marked Chow boundary interpretation (provisional)
 

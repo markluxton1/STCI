@@ -609,6 +609,6 @@ endpoint corrections differ. These sources retain a sign-eigen generator
 and have zero moment. The remaining question concerns what the original
 equations force on marked multiplication and the full attachment maps.
 Use the family to test whether a proposed source relation retains those
-marked attachments. The [active investigation](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+marked attachments. The [open mathematical interfaces](../../investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces)
 asks which such relations govern the Chow image at generic points of
 actual realization components.

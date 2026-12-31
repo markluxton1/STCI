@@ -17,8 +17,7 @@ A quartic and a quintic can cut out exactly two translates in characteristic zer
 In that bidegree every entire translated CI ideal in characteristic zero is a diagonal translate of the explicit one. Fixing its full Chow form leaves a smooth one-parameter family of ideals. [Classification and Hilbert limits](research/results/quartic_quintic_ideal_fiber.md)
 
 An independent mathematical question is which arrangements two equations realize
-and what their spectral marks recover. The [earlier strategic queue](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-is retained as a historical decision record, not a reassessment after the December review. Outside characteristic two, every entire translated mate on a
+and what their spectral marks recover. Outside characteristic two, every entire translated mate on a
 quintic generator of the displayed ideal has weights in the ratio \(3:2\).
 In a different pencil
 through the same two curves, exactly two quintics admit an entire

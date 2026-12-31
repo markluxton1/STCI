@@ -176,7 +176,7 @@ The flat old part has special **length five** with transverse ideal
 \((x^2,xy+y^3,xy^2)\). The old socle specializes to \(k(C)y^3\)
 inside \(\langle y^3,x+y^2\rangle\). In the **length-six** special
 top, multiplication by \(y,x\) respectively gives \(y^4,-y^4\).
-See the [two directions](../../investigations/proof-audit/dec31-source-reconciliation/reviews/STCI-linked-research-plan.md#gap-2-what-survives-a-change-in-generic-socle-rank).
+See the [two directions](https://github.com/markluxton1/STCI/blob/646f41ff9af9ca408aa710eaff3a64c74e193280/research/investigations/proof-audit/dec31-source-reconciliation/reviews/STCI-linked-research-plan.md#gap-2-what-survives-a-change-in-generic-socle-rank).
 The full primary length changes, while the flat limit loses generic
 Gorensteinness. Neither comparison meets the constant-length theorem.
 The relative socle image, its saturation and point torsion, the

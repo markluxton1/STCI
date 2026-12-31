@@ -1,23 +1,6 @@
-# Evidence behind the unrestricted roadmap
+# Mathematical comparisons for unrestricted STCI
 
-**Historical decision record.** Following the December 31 mathematical integration, the [unresolved interfaces](open-items.md#unresolved-mathematical-interfaces) and [cross-framework map](../../MAP.md#eleven-perspectives-on-the-same-equations) give the mathematical account. The prior strategic choices below have not been reassessed; no new priorities are implied. The mathematical proof references retain their respective scopes.
-
-The [roadmap](unrestricted-roadmap.md) asks how an actual pair could
-put all its intersection on the fixed smooth quartic in characteristic
-zero. Its priority is a proposed research direction. The positive and
-negative conclusions it uses are those in the linked proofs, with their
-individual hypotheses. The unrestricted question remains open.
-
-**Consolidation decision (December 28):** the strategic ranking in the review
-below records the originating investigation, not the current priority. The
-independent comparison favors the least-surface socle criterion and the
-embedded-predecessor geometry; carrier optimization is a reformulation of
-an existing Hodge matrix and singularity motion is a subsidiary test.
-See the [consolidated roadmap](unrestricted-roadmap.md) and the
-[original review](https://github.com/markluxton1/STCI/blob/ac65fc60cf4539848b33c87fa29f608392802efb/research/investigations/proof-audit/unrestricted-review.md).
-Granger's constant-colength order-lowering theorem is an additional
-literature baseline for the local deformation problem (see the
-[literature ledger](../../literature/README.md)).
+The fixed smooth quartic in characteristic zero remains an open STCI problem. The comparisons below retain the individual mathematical hypotheses, evidence and limitations.
 
 ## What the two investigations change
 
@@ -84,7 +67,7 @@ the relevant common source. The broader endpoint conductor claims and
 mixed-weight calculations do not provide that source in general.
 No comprehensive acceptance of the historical notes is implied.
 
-## What changed in independent review
+## Independent mathematical comparisons
 
 * **Creative exploration** began before ranking proposals. Comparing
   what different projections remember suggested keeping both the
@@ -122,10 +105,9 @@ No comprehensive acceptance of the historical notes is implied.
   can move in known families from what we would need to change
   in order to continue a construction.
 
-## Why start with motion after considering the alternatives?
+## Surface replacement and relative motion
 
-The main alternative was to start with a special multiplier on
-a fixed surface. It needs no incoming family near a solution.
+A special multiplier on a fixed surface is a distinct construction. It needs no incoming family near a solution.
 The [general coefficient](../../results/high_order_surface_intersections.md)
 retains the effect of the old residual. [Special positions](../../results/special_multipliers_and_residual_contact.md)
 can alter the matrix. The [derivative bound](../../results/repeated_residual_and_normal_derivative.md)
@@ -138,7 +120,7 @@ also warns against comparing only the new zeros. Both conditional
 uses of a hypothetical solution are tests of a proposed inference,
 with no independent existence claim.
 
-The competing construction became actionable for three reasons.
+The relative construction has three distinct mathematical inputs.
 
 1. The [division problem](../../results/factoring_on_the_full_attachment.md)
    and [moving residual](../../arguments/residuals/moving_quartic_tangent.md)
@@ -176,8 +158,7 @@ for a moving family. The [limiting product](../../results/limiting_attachment_an
 uses equality of the two nilpotence exponents. The formula for
 canonical degree at that collision uses generic curvilinearity of
 the final pair. No evidence that every defining pair admits such
-a deformation emerged. This is why carrier variation remains a
-parallel approach to the unrestricted question.
+a deformation emerged. Carrier variation and existence of incoming families remain distinct questions.
 
 ## Checking the resulting account
 
@@ -190,12 +171,9 @@ loading all the homogeneous recognition arguments. The longer
 least-surface proof keeps the treatment of repeated components and
 the equality case together because the same local lengths control both.
 
-The final comparison checked the [strategic choice](knowledge-gain-priorities.md#current-choice-and-reassessment),
-[open questions](open-items.md), carrier, formal, residual, Chow and
-equation frameworks against these proofs. Two uncertainties remain. We lack a way to control simultaneous vanishing as
+Two uncertainties remain. We lack a way to control simultaneous vanishing as
 the carrier varies, and we lack a construction of the required
-last quotient in a moving embedded family. Those gaps explain the
-ordering. None of the recovered recognition tests supplies either input.
+last quotient in a moving embedded family. None of the recovered recognition tests supplies either input.
 
 ## Computational evidence
 

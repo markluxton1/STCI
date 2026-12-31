@@ -6,7 +6,7 @@ This ledger records the scope actually used in the research report. A source is
 not listed as settling more than its hypotheses permit. “No later resolution
 found” is a documented search result, not a proof that no unindexed work exists.
 
-The [unrestricted review](../investigations/proof-audit/unrestricted-review.md)
+The [unrestricted review](../investigations/proof-audit/unrestricted-comparisons.md)
 uses two further comparisons. [Cifani, Pirola and Schlesinger,
 Proposition 2.4 and Corollary 2.7](https://arxiv.org/pdf/2104.05576#page=6)
 relate the normal sequence and the functional of a divisor on a

@@ -24,7 +24,7 @@ Independent investigation on [main at 1132587e](https://github.com/markluxton1/S
 
 Which conditions imposed by a single pair of global equations survive every change of chart, every singularity along the curve and every change of presentation? Can those conditions force a residual curve, or can one build a surface on which the entire divisor descends to an actual equation?
 
-Read the [mathematical synthesis](synthesis.md) for the answer reached here, then [how the research choices were made](choices.md) for comparison with the strategic queue, alternative constructions, failed explanations and reasons to revisit them. The [literature comparison](sextics/literature.md) separates the external degree claims from the inputs used here.
+Read the [mathematical synthesis](synthesis.md) for the proved and provisional conclusions; [comparisons with other constructions](choices.md) record the scope of the mechanisms and limits. The [literature comparison](sextics/literature.md) separates the external degree claims from the inputs used here.
 
 ## Findings
 

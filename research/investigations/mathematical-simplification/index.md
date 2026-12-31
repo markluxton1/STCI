@@ -16,7 +16,7 @@ relations:
 
 **Provisional investigation, December 2026.** The investigation is concluded. The new proofs remain proposals for independent review. The unrestricted problem is open. Existing Results, their acceptance records and the strategic queue are unchanged.
 
-Start with [what I chose and why](selection.md), then the [mathematical synthesis](quartic.tex). For a particular claim see the [proof guide](#proof-guide) and [computational evidence](checks/README.md).
+Start with the [mathematical synthesis](quartic.tex). For a particular claim see the [proof guide](#proof-guide) and [computational evidence](checks/README.md).
 
 ## Scope
 
@@ -35,7 +35,7 @@ The [global equations](../../frameworks/global-equation-realization/index.md) an
 
 ## Method
 
-Read the [research index](../../INDEX.md), framework orientations and relevant statement and proof owners. Compare each simplification with the strongest applicable statement, including the range of degrees and allowed singularities. The [selection note](selection.md) gives the reasons for stopping at particular boundaries. Primary references and pinned Result links appear at their uses in the synthesis. The [quintic comparison](../../literature/quintic_preprint_comparison.md) is a literature assessment. The reported full quintic exclusion is not a premise.
+Read the [research index](../../INDEX.md), framework orientations and relevant statement and proof owners. Compare each simplification with the strongest applicable statement, including the range of degrees and allowed singularities. The [mathematical comparisons](selection.md) document why particular simplifications stop at their stated boundaries. Primary references and pinned Result links appear at their uses in the synthesis. The [quintic comparison](../../literature/quintic_preprint_comparison.md) is a literature assessment. The reported full quintic exclusion is not a premise.
 
 To typeset locally, change to this directory and use a TeX distribution with pdfLaTeX, newpx, Source Sans, microtype and the packages listed in the preamble. The following keeps the generated files outside the research tree.
 

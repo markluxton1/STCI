@@ -14,7 +14,7 @@ with the following selective reading and integration guide.** Neither branch est
 is a source comparison and prioritization, not an independent reconstruction
 of every proof. Branch-local verification records are valuable but do not
 constitute an acceptance review on main. The recovery itself changed no theorem status. For what was
-subsequently reconstructed, use the [roadmap review](unrestricted-review.md)
+subsequently reconstructed, use the [mathematical comparisons](unrestricted-comparisons.md)
 and the linked proof owners. The comparison below records the initial
 disposition of the source material.
 
@@ -121,7 +121,7 @@ The [equation and jet comparison](../../arguments/equations/branch_jet_compariso
 now relates the homogeneous rank, binary pairing and marked potential.
 The [predecessor comparison](../../arguments/equations/predecessor_residue_comparison.md)
 adds the role of the global residue. The [shared singularity proof](../../results/shared_singularity.md)
-includes the finite polar contribution. The [general roadmap](unrestricted-roadmap.md)
+includes the finite polar contribution. The [general mathematical comparison](unrestricted-comparisons.md)
 uses these together with [surface replacement](../../arguments/carriers/general_surfaces_and_deep_jets.md)
 and [the marked generic pencil](../../arguments/carriers/branch_conductor_and_pencil.md).
 The review does not extend to every later correction or local index

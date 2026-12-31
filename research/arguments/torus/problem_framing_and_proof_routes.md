@@ -107,7 +107,7 @@ should carry the marked section or pairing, not just a numerical index.
 
 ## How to compare the remaining routes
 
-For the unrestricted question the [general roadmap](../../investigations/proof-audit/unrestricted-roadmap.md)
+For the unrestricted question the [general mathematical comparison](../../investigations/proof-audit/unrestricted-comparisons.md)
 starts with the two equations even when their intersection contains
 a residual. [Attachment equality](../../results/residual_attachment_and_socle.md)
 detects a factorization on an integral carrier, and
@@ -143,7 +143,7 @@ The comparisons below explain the roles of the other approaches.
   entirely-thick case the normal calculation gives no comparison.
   [Feasibility of the correction estimate](../carriers/quadric_rulings_and_nodal_carriers.md#where-the-gradient-estimate-loses-its-force),
   [quartic exhaustion](../carriers/quartic_carrier_proof.md#7-exhaustion-useful-alternatives-and-what-remains-unproved),
-  [remaining quintic cases](../../investigations/proof-audit/knowledge-gain-priorities.md#kg06-the-nonnormal-quintic-gap),
+  [remaining quintic cases](../../frameworks/carrier-normalization/open_carrier_cases.md#non-toric-non-gorenstein-quintic-normalizations),
   [global restrictions to the same quadric pencil](canonical_quadric_pencil_geometry.md)
 - **Use the global reformulations where they supply another constraint.**
   Hartshorne–Polini's coregularity criterion asks for a simultaneous

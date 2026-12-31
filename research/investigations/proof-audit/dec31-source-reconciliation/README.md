@@ -8,7 +8,6 @@ The fixed curve is $[s^4:s^3t:st^3:t^4]$ in projective three-space, primarily in
 
 1. Read the primary argument and its hypotheses. Follow the [earlier audit](../README.md), [source recovery](../source-recovery/README.md) and [December 28 collection](../dec28-source-reconciliation/README.md) for other formulations, experiments and stopped arguments.
 2. Check the [recent notes by subject](recent.md) and [versions, corrections and computations](evidence.md). Read each provisional claim with its dated limitations. These links are starting points and leave topic boundaries open.
-3. After an independent account, check the [earlier reviews](reviews) for mathematics missed on the first pass. Separate their arguments from their rankings. In particular see [formal neighborhoods, §2](reviews/STCI-formal-neighborhood-program-review.md#2-existing-mathematics-stronger-gates-from-this-review), [unassigned gaps, §3](reviews/STCI-linked-research-plan.md#3-gaps-without-a-complete-assignment) and [reassessment, §§2–3](reviews/STCI-priority-reassessment.md#2-which-restrictions-survive-moving-earlier-choices).
 
 ## Where to look
 
@@ -22,8 +21,8 @@ The fixed curve is $[s^4:s^3t:st^3:t^4]$ in projective three-space, primarily in
 | November 17 recovery | [Three revisions and their limits](nov17/README.md), including the octic kernel calculator, translate-incidence companion and extended sextic and VGIT verifiers. Read the withdrawal with the code. |
 | Calculations | [Claim and script comparisons](evidence.md#computational-evidence) · [Dependencies and replay limitations](support/README.md) |
 
-## Provenance and handoff
+## Source provenance
 
-The [source manifest](source-manifest.tsv) gives original locators, versions, hashes and dispositions. The [Git inventory](git-objects.tsv) and [archive comparison](archive-members.tsv) cover historical objects. The [audit](audit.md) explains verification, material gaps and how to add a later export. The [checksum list](SHA256SUMS) covers this directory except itself. Run `sha256sum -c SHA256SUMS` from this directory in a clean checkout.
+The [source manifest](source-manifest.tsv) records original locators, versions, hashes and dispositions at the [reconciliation pin](https://github.com/markluxton1/STCI/tree/a03393a3130be1f71086e5944cc26db929f4ac7a). Historical strategic documents removed from the working tree remain retrievable at that pin; their mathematical passages are integrated into the current mathematical owners. The [Git inventory](git-objects.tsv) and [archive comparison](archive-members.tsv) cover historical objects. The [audit](audit.md) explains verification, material gaps and how to add a later export. The [checksum list](SHA256SUMS) covers the remaining working-tree sources in this directory except itself; the original checksum list remains at the reconciliation pin. Run `sha256sum -c SHA256SUMS` from this directory in a clean checkout.
 
-Use the **review commit** in the external handoff to pin the entire tree. Cite the revision, path and passage. See the [final local comparison](git-coverage.md#local-reconciliation) for the ten closed recovery questions and the limits of the archive evidence.
+Cite the revision, path and passage of the original evidence. See the [final local comparison](git-coverage.md#local-reconciliation) for the ten closed recovery questions and the limits of the archive evidence.

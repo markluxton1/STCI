@@ -2,7 +2,7 @@
 
 **December 31 review sources.** Use the [source guide](dec31-source-reconciliation/README.md) for later recoveries and [evidence by claim](dec31-source-reconciliation/evidence.md) for corrections to check alongside this earlier inventory.
 
-Use the [active front door](open-items.md) for current questions and the [KG queue](knowledge-gain-priorities.md) for strategic ranking. This is a secondary dependency workbench: consult it only for a named current proof and a useful explanatory improvement. Its 44 groups are not 44 open tasks.
+Use the [active front door](open-items.md) for current questions. This is a secondary dependency workbench: consult it only for a named current proof and a useful explanatory improvement. Its 44 groups are not 44 open tasks.
 
 This inventory is pinned to main `9b7f30757eab14a5d4815c8682184399a35c7c32`.
 It groups 44 mathematical clusters rather than creating 44 new Results.
@@ -11,9 +11,8 @@ integration delta is that [R-0024's joint rank now has a geometric proof](../../
 Its explicit tangent witnesses and source-geometry certificate remain evidence.
 No claim is made that all archived CAS computations were replayed.
 
-- [Consolidated open-item list](open-items.md): the active front door for research decisions and useful proof explanations.
+- [Consolidated open-item list](open-items.md): the active front door for open mathematical questions and useful proof explanations.
 - [Cross-repository mechanism audit](cross-repo-audit.md): preserved low-degree exclusions and precise cross-framework interfaces.
-- [Ranked knowledge-gain priorities](knowledge-gain-priorities.md): stable KG01–KG10 research questions ranked by relevance to unrestricted characteristic-zero STCI, not matrix size or editorial cleanup.
 - [Executable file-level appendix](executable-evidence.md): 150 current artifacts and 252 pinned historical references, not additional mathematical claims.
 
 **Archived context, not a current instruction:** at the historical pin, the next editorial proof-dependency replacement target

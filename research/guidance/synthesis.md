@@ -46,7 +46,7 @@ calculation, verification status and scope. For example, a rank bound
 alone cannot establish nonempty incidence.
 
 Follow implications through proofs, Frameworks, active Investigations,
-navigation and the strategic queue, including undeclared dependencies.
+navigation and the open mathematical questions, including undeclared dependencies.
 Keep deductions with their proofs, gaps with Frameworks or Investigations
 and decisions in the queue. Correct superseded conclusions, limitations
 and tasks. Revisit synthesis and verification if assumptions or deductions

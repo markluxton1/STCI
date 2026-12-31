@@ -366,9 +366,7 @@ the actual nonzero-moment source R-0089; they do not exclude that locus.
 
 The conductor criterion tells whether a specified section transfers;
 it does not produce a new section from the equations. Keep it as a
-resource if a relation on actual sources calls for that transfer. The
-[strategic owner](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-selects further work in light of the failed universal vanishing claim.
+resource if a relation on actual sources calls for that transfer.
 These transfer criteria remain resources for specified balanced classes
 and for the original sole-support question, rather than a general
 mechanism forcing every translated cycle to be balanced.

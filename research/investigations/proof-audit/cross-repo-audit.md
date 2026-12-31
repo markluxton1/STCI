@@ -1,6 +1,6 @@
 # Cross-repository proof audit: what forces residual support?
 
-**Scope.** A comparison of current proof mechanisms, not a separate research queue or a new exclusion. The [active front door](open-items.md) organizes live questions; the [KG queue](knowledge-gain-priorities.md) alone ranks strategic payoff. Canonical argument/result/framework owners control mathematical claims. This audit records what would justify combining their mechanisms.
+**Scope.** A comparison of current proof mechanisms, not a separate research queue or a new exclusion. The [active front door](open-items.md) organizes live questions. Canonical argument/result/framework owners control mathematical claims. This audit records what would justify combining their mechanisms.
 
 The common question is about an **actual proper homogeneous pair** through
 the fixed rational quartic in characteristic zero. Its degree identity is
@@ -45,9 +45,7 @@ ideal. For the separate quartic common-ancestor problem, a translated
 normal-direction requirement of the two targets. Whether a pair can have
 the fixed quartic as its sole support remains open.
 [Recovery by linkage](../../results/quartic_quintic_ideal_fiber.md)
-· [The ancestor argument](../../arguments/local-cohomology/direction_and_apolarity.md#why-a-translated-quartic-cannot-be-the-ancestor-residual). The
-[strategic reassessment](knowledge-gain-priorities.md#current-choice-and-reassessment)
-records the implications for these routes.
+· [The ancestor argument](../../arguments/local-cohomology/direction_and_apolarity.md#why-a-translated-quartic-cannot-be-the-ancestor-residual).
 
 ## The entirely-thick branch on a specified actual carrier
 
@@ -246,7 +244,7 @@ complete exclusion.
   the joint bound charges the residual degree visible on \(V_5\).
   A wholly contracted sextic residual has symbol count only one, so
   contraction is not exhaustive attachment. See the
-  [actual-contact gate](knowledge-gain-priorities.md#kg01-projective-limits-on-deep-generic-normal-contact).
+  [actual-contact gate](../../arguments/linkage/endpoint_lattice_capacity.md).
 - [Local cohomology and the contact flag](../../arguments/local-cohomology/polynomial_duals_and_affine_pencils.md#a-target-preserving-quadric-shift-of-actual-contact-sources):
   quadric division transports target values and stabilizes the image
   along a specified ray. The first quartic shift has at most five new
@@ -269,7 +267,7 @@ not an identification of the two parameter spaces.
   a canonical determinant measures a finite restriction index. Three
   controls fix both indices, the extreme weights and the cycle but
   vary the canonical line layers. The
-  [weighted-source gate](knowledge-gain-priorities.md#kg02-actual-chow-arrangements-collisions-and-full-torus-limits)
+  [weighted-source gate](../../frameworks/chow-realization/index.md)
   remains a module-level comparison, not a search for another scalar.
 
 ### Family-specific controls

@@ -446,4 +446,4 @@ test whether a proposed map respects embedded structure. Their
 spectral coefficient is constant by construction. More cases
 of the same variation cannot give a relation on the image.
 [Geometry of the actual Chow map](chow_source_parameter_geometry.md),
-[research priorities](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+[open mathematical interfaces](../../investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces)

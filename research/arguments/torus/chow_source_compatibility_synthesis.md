@@ -318,6 +318,4 @@ boundary-restriction model retaining Tor and ideal maps. It does not
 identify our intrinsic endpoints with an anticanonical boundary, or provide
 a universal extension theorem. That boundary restriction is zero for
 schemes inside the original affine plane; it becomes informative only
-when a specified compactification meets the boundary. The [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-owns task selection; no example, complete classification or smoothing
-program is made a prerequisite by this synthesis.
+when a specified compactification meets the boundary. No example, complete classification or smoothing program is a prerequisite for these implications.

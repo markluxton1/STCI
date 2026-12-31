@@ -37,7 +37,7 @@ Take a flat embedded projective curve family \(\mathcal X\subset
 \mathbf P^3_V\) over a DVR \(V\) with uniformizer \(\pi\) and
 residue field \(\kappa\). Let \(P\subset\mathcal O_{X_0}\) be the
 maximal point subsheaf. In any fixed ambient degree \(d\) the
-[comparison on the whole family](../../investigations/proof-audit/dec31-source-reconciliation/reviews/STCI-linked-research-plan.md#gap-3-which-special-equations-actually-lift-in-families)
+[comparison on the whole family](https://github.com/markluxton1/STCI/blob/646f41ff9af9ca408aa710eaff3a64c74e193280/research/investigations/proof-audit/dec31-source-reconciliation/reviews/STCI-linked-research-plan.md#gap-3-which-special-equations-actually-lift-in-families)
 is
 \[
  \underbrace{H^0(\mathcal I_{\mathcal X}(d))\otimes_V\kappa}_{L_d}

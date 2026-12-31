@@ -43,7 +43,7 @@ translated mate. [Moving quintic comparison](../../arguments/torus/quintic_mate_
 
 ## Question
 
-The question is the birational geometry of Chow-coordinate moduli and their forgetful maps. For degrees \((a,b)\) and \(m=ab/4\), understand marked factor products, subcycle correspondences, their images and fibers, collision strata and the relationship between the cycle, Hilbert and actual equation-incidence spaces. Use existing geometry of the configuration spaces before choosing additional constructions. The [general geometric program](../proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) identifies the moduli, forgetful-map and realization questions that guide the choice of examples. Examples can reveal new geometry as well as test a general idea; the centered quartic partial collision is a useful comparison with actual CI limits, not a prescribed starting task.
+The question is the birational geometry of Chow-coordinate moduli and their forgetful maps. For degrees \((a,b)\) and \(m=ab/4\), understand marked factor products, subcycle correspondences, their images and fibers, collision strata and the relationship between the cycle, Hilbert and actual equation-incidence spaces. Use existing geometry of the configuration spaces before choosing additional constructions. The [general geometric program](../../frameworks/chow-realization/index.md#current-question-and-coordinate-hierarchy) identifies the moduli, forgetful-map and realization questions that guide the choice of examples. Examples can reveal new geometry as well as test a general idea; the centered quartic partial collision is a useful comparison with actual CI limits, not a prescribed starting task.
 
 ### First moment on the realization locus
 
@@ -69,7 +69,7 @@ sign-breaking repeated CI controls already exist. The direct conjugate-pair
 fiber product now presents the section defect from the original equations;
 family cohomology and linked-colon base change give other exact comparisons.
 The question concerns their marked multiplication and source maps, not
-existence of an unspecified map or a nonzero abstract defect. These source comparisons are available when they inform the active moduli question. These source comparisons can distinguish parts of the realization image. See the [current direction](../proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment).
+existence of an unspecified map or a nonzero abstract defect. These source comparisons are available when they inform the active moduli question. These source comparisons can distinguish parts of the realization image. See the [current direction](../proof-audit/open-items.md#unresolved-mathematical-interfaces).
 
 ## Motivation
 

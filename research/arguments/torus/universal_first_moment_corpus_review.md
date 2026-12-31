@@ -690,14 +690,14 @@ does not give those singularity hypotheses or transfer the
 polarization. Exclusion of the unrestricted Chow diagonal \(m[C_0]\)
 remains open. Carrier/APic, inverse-root support, arithmetic and
 ancestor questions remain governed by their own hypotheses.
-The [unrestricted roadmap](../../investigations/proof-audit/unrestricted-roadmap.md)
+The [unrestricted mathematical comparison](../../investigations/proof-audit/unrestricted-comparisons.md)
 uses the [residual attachment on an integral carrier](../../results/residual_attachment_and_socle.md)
 and the [least equation through an embedded curve](../../results/least_surface_socle_bound.md).
 They test the part of an actual intersection supported on the quartic.
 Neither requires moment balance on an arrangement with several supports.
 [Sole-support framing](problem_framing_and_proof_routes.md)
 · [Moving-root limit of the ruling comparison](../carriers/quadric_rulings_and_nodal_carriers.md#where-the-gradient-estimate-loses-its-force)
-· [Current research questions](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+· [Current research questions](../../investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces)
 
 The same integral pair connects the Chow comparison to the arithmetic
 question. Its two generic support curves coincide in characteristic
@@ -722,7 +722,7 @@ pass was their current statements and consequential proof dependencies,
 with independent checks of the corrected ancestor and symmetry arguments.
 The comparison yields no transfer from the two-support classification
 to the existence of a singleton.
-[Current choice and competing questions](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+[open mathematical interfaces](../../investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces)
 
 ### Disposition of the six perspectives
 

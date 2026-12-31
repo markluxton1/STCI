@@ -22,11 +22,7 @@ relations:
 ### Current question and coordinate hierarchy
 
 The current inquiry asks which weighted arrangements two homogeneous
-equations realize. The [earlier post-UM1 reassessment](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-compares recovery of a cycle with restrictions on its realization.
-The [earlier unrestricted roadmap](../../investigations/proof-audit/unrestricted-roadmap.md)
-asks how the linked residual meets the quartic, which depends on
-the embedded scheme.
+equations realize. Recovery of a cycle and restrictions on its realization are different problems. How the linked residual meets the quartic depends on the embedded scheme.
 Start with the [opposite marks of a quartic–quintic pair](../../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum),
 the [inverse spectral theorem on quartic carriers](../../results/quartic_spectral_inverse.md),
 and [endpoint contact for the quintic generators](../../arguments/torus/quintic_endpoint_contact.md).
@@ -81,7 +77,7 @@ The [common ambient translation quotient of marked configurations](../../argumen
 
 For individual orbits the [rank-two toric Hilbert resolution](../../arguments/torus/single_orbit_hilbert_surface.md) gives a graded flat universal ideal over the ten-ray refinement, explicit boundary ideals and the split equation bundles over the quadric pencil. It is not a moduli space of arbitrary primary multiples. The [free-mark four-label tower](../../arguments/torus/free_mark_chain_tower.md) compares auxiliary marked chains with the individual Chow factors; the deletion morphisms do not preserve actual CI realization or resolve embedded collisions.
 
-In characteristic zero the [product Chow image is the symmetric power of the single-orbit Chow surface](../../arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power), including repeated and boundary factors. This supplies the cycle base for comparing forgetful maps with the actual CI source. The [general geometric program](../../investigations/proof-audit/knowledge-gain-priorities.md#general-geometric-program-and-useful-examples-within-kg02) connected the moduli spaces, forgetful maps and realization locus in the UM1 investigation. Its examples tested constructions and isolated behavior at particular collisions.
+In characteristic zero the [product Chow image is the symmetric power of the single-orbit Chow surface](../../arguments/torus/marked_chow_configuration_boundary.md#the-product-chow-image-is-the-symmetric-power), including repeated and boundary factors. This supplies the cycle base for comparing forgetful maps with the actual CI source. Moduli spaces, forgetful maps and realization loci retain different information at collisions.
 
 The [actual paired cubic markings](../../arguments/torus/marked_pencil_test_curves.md)
 give fixed-arrangement maps to stable pointed curves and translate contact
@@ -125,9 +121,7 @@ The [two sextic–octic collision controls](../../arguments/torus/translated_qua
 
 The [invariant degree-type classification](../../arguments/torus/invariant_translated_cycle_degree_types.md) gives the exact degree pairs admitting an invariant CI ideal with entire translated cycle, with reduced realizations. The distinction between this existence classification and invariance of a full limit or pure hull is essential.
 
-The [historical research queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-compares source-imposed relations on the actual realization image. The
-fixed-cycle boundary investigation supplies a complementary control:
+The fixed-cycle boundary investigation supplies a complementary control:
 [deformation to an invariant ideal](../../arguments/torus/chow_source_parameter_geometry.md#deforming-to-an-invariant-boundary-and-preserving-the-coefficient)
 inside a fixed Chow fiber, without requiring an invariant original CI.
 The longitudinal limits preserve the entire Chow point and hence

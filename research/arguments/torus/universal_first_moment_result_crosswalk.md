@@ -13,8 +13,8 @@ The former target is false: [R-0089](../../results/quartic_quintic_nonzero_first
 gives an actual characteristic-zero quartic–quintic CI with nonzero first moment.
 Use the [proof boundary](universal_first_moment_proof_boundary.md#target-and-proved-coverage)
 for the surviving scoped statements, the [geometric source comparison](actual_pair_to_chow_transfers.md)
-for their interpretation, and the [strategic reassessment](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-for current research decisions. Locate individual Results and exact proofs
+for their interpretation, and the [open mathematical interfaces](../../investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces)
+for remaining mathematical questions. Locate individual Results and exact proofs
 through [the catalog](../../CATALOG.md) or `python3 scripts/research.py show ID`.
 Retrieve the historical crosswalk only when its earlier relevance assessments
 are themselves needed; its conjecture-specific proposed bridges are not current

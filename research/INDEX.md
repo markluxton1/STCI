@@ -16,9 +16,9 @@ A proper degree-\((a,b)\) pair through \(C_0\) gives the cycle
 exceptional contact, and the residual projective cycle play different
 roles. Sole support is the case \(R=0\).
 
-**December 31 integrated mathematics.** Start with the [eleven mathematical perspectives](MAP.md#eleven-perspectives-on-the-same-equations), [relationships](MAP.md#transfers-and-losses-between-perspectives) and [unresolved interfaces](investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces). These distinguish recognition from existence, established proof routes from provisional claims, and source evidence from missing mathematics. For original source material read the [pinned source guide](https://github.com/markluxton1/STCI/blob/a03393a3130be1f71086e5944cc26db929f4ac7a/research/investigations/proof-audit/dec31-source-reconciliation/README.md), [24 provisional notes](investigations/proof-audit/dec31-source-reconciliation/recent.md), and [evidence by claim](investigations/proof-audit/dec31-source-reconciliation/evidence.md). Historical manifests refer to the pinned tree, not necessarily the edited mathematical owners here. Earlier priorities remain historical inputs; no post-review ranking has been made.
+**December 31 integrated mathematics.** Start with the [eleven mathematical perspectives](MAP.md#eleven-perspectives-on-the-same-equations), [relationships](MAP.md#transfers-and-losses-between-perspectives) and [unresolved interfaces](investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces). These distinguish recognition from existence, established proof routes from provisional claims, and source evidence from missing mathematics. For original source material read the [source guide](investigations/proof-audit/dec31-source-reconciliation/README.md), [24 provisional notes](investigations/proof-audit/dec31-source-reconciliation/recent.md), and [evidence by claim](investigations/proof-audit/dec31-source-reconciliation/evidence.md). Historical manifests refer to the pinned tree, not necessarily the edited mathematical owners here.
 
-For the unrestricted question compare the [exact recognition and existence formulations](MAP.md#eleven-perspectives-on-the-same-equations). The [earlier roadmap](investigations/proof-audit/unrestricted-roadmap.md) retains its original mathematical comparisons and historical strategy.
+For the unrestricted question compare the [exact recognition and existence formulations](MAP.md#eleven-perspectives-on-the-same-equations).
 The [least-surface socle criterion](results/least_surface_socle_bound.md)
 recognizes a CI directly from an embedded thickening. The
 [moving predecessor](results/moving_predecessor_and_attachment.md)
@@ -56,7 +56,7 @@ Earlier loss of the omitted fifth section has a
 [uniform bound and complementary equation-space test](results/first_loss_complementary_equations.md)
 in addition to the sharper [small-degree graph test](results/early_fifth_coordinate_loss.md).
 
-For remaining open mathematics, see the [unresolved interfaces](investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces). The [earlier strategic reassessment](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment) is retained for later evaluation. For the geometric comparison, see [what passes between the actual pair, its limits and its Chow images](arguments/torus/actual_pair_to_chow_transfers.md) and [how this affects the proof routes](arguments/torus/problem_framing_and_proof_routes.md). The [framework map](MAP.md) locates the individual approaches.
+For remaining open mathematics, see the [unresolved interfaces](investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces). For the geometric comparison, see [what passes between the actual pair, its limits and its Chow images](arguments/torus/actual_pair_to_chow_transfers.md) and [how this affects the proof routes](arguments/torus/problem_framing_and_proof_routes.md). The [framework map](MAP.md) locates the individual approaches.
 For the embedding itself, see the [fixed curve geometry](arguments/curve/fixed_quartic_geometry.md)
 and [special plane and line sections](arguments/curve/special_plane_and_line_sections.md).
 Find exact claims in the [catalog](CATALOG.md) and external sources in the
@@ -69,7 +69,7 @@ two moment-minima comparisons. These are provisional source accounts,
 not newly accepted Results.
 
 The [two independent December 24 branch dispositions](investigations/proof-audit/dec24-independent-branches.md)
-preserve the source histories. The [scope of the review](investigations/proof-audit/unrestricted-review.md)
+preserve the source histories. The [scope of the review](investigations/proof-audit/unrestricted-comparisons.md)
 separates the deductions now in use from provisional material.
 The [source coverage and content recovery](investigations/proof-audit/source-recovery/README.md)
 locates previously unintegrated mathematical sources and the consolidated
@@ -130,8 +130,7 @@ Select the detailed mathematical account according to the question:
   [geometric explanation](arguments/torus/geometry_of_translated_intersections.md)
   and [corpus synthesis](arguments/torus/universal_first_moment_corpus_review.md):
   compare what these constructions explain, and what remains independent.
-- [Current realization bridges](frameworks/chow-realization/index.md#bridges)
-  and [earlier strategic decisions](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment):
+- [Current realization bridges](frameworks/chow-realization/index.md#bridges):
   distinguish open research from established mathematical resources.
 
 The detailed links and scope statements belong to these owners, not to a

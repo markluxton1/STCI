@@ -15,9 +15,9 @@ applies to discovery as well as proof.
 do not require the limit to remain a CI. Carry this distinction through
 delegation and review. See [specialization, corrections and endpoint interpolation](research/guidance/judgment.md#degenerations-as-diagnostic-tools).
 
-## Current research direction
+## Mathematical orientation
 
-The [mathematical map](research/MAP.md#eleven-perspectives-on-the-same-equations) and [unresolved interfaces](research/investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces) are the current mathematical assessment. The [strategic queue](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment) records earlier revisable priorities, not a post-review decision. For an independent reassessment, form a view from the mathematics first, then compare.
+Use the [mathematical map](research/MAP.md#eleven-perspectives-on-the-same-equations) and [unresolved interfaces](research/investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces) to locate results, proofs and open questions.
 
 ## Research context
 

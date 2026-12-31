@@ -135,7 +135,7 @@ large variation need not put zero in the attainable affine space.
 There is a range in which **choosing two new equations** costs no
 further conditions on a supplied tower. The following is an independently
 reconstructed working deduction, outside the Results catalog. Its
-[original argument](../../investigations/proof-audit/dec31-source-reconciliation/reviews/STCI-priority-reassessment.md#a-useful-consequence-of-the-existing-lifting-proof)
+[original argument](https://github.com/markluxton1/STCI/blob/646f41ff9af9ca408aa710eaff3a64c74e193280/research/investigations/proof-audit/dec31-source-reconciliation/reviews/STCI-priority-reassessment.md#a-useful-consequence-of-the-existing-lifting-proof)
 uses the layers above and the quadric flag.
 
 Work over an algebraically closed field of characteristic zero. Set

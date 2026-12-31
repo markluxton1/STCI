@@ -7,7 +7,6 @@
 | [Literature](literature/README.md) | External statements, source references, checked hypotheses and applicability, and outstanding source checks |
 | [Frameworks](MAP.md) | Current mathematical accounts of approaches: ideas, applicable results and literature, coverage, connections, and missing implications |
 | [Investigations](MAP.md#questions-and-active-work) | Bounded activities: the current question, actual inputs, method, supported findings, and remaining work or completion |
-| [Strategic queue](investigations/proof-audit/knowledge-gain-priorities.md) | Which question or phenomenon to investigate next, the expected understanding and reassessment point; link the mathematical account |
 
 [Computations](computations/README.md) and figures support this mathematics.
 Keep small evidence with its proof when practical; share reusable code by

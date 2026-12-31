@@ -39,8 +39,6 @@ sources. Preserve user decisions, constraints, results and counterexamples.
   map and Frameworks for navigation. Let the mathematics suggest how to
   divide the work.
 
-Before substantial reinvestment, compare that assessment with the
-[strategic queue](../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment),
-earlier interpretations and failed routes. Explain consequential differences
+Before substantial reinvestment, compare that assessment with earlier interpretations and failed mathematical routes. Explain consequential differences
 and revise in light of evidence. Reuse established work. A fresh assessment
 requires no scheduled resets or handoff document.

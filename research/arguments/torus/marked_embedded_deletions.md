@@ -72,7 +72,7 @@ and use flatness of both deletions. The missing ideal is
 Here the intersection on the right is relative. If the special deletions
 coincide on a pure top with one copy lost, this is a line on the missing
 quartic whose embedding still matters. See the
-[DVR comparison, §4](../../investigations/proof-audit/dec31-source-reconciliation/reviews/STCI-linked-research-plan.md)
+[DVR comparison, §4](https://github.com/markluxton1/STCI/blob/646f41ff9af9ca408aa710eaff3a64c74e193280/research/investigations/proof-audit/dec31-source-reconciliation/reviews/STCI-linked-research-plan.md)
 and the separate [primary-component specialization](../residuals/primary_specialization.md).
 
 For an actual CI of known type \(4\le a\le b\) one embedded deletion

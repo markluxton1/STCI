@@ -10,7 +10,7 @@ The [least-surface socle criterion](results/least_surface_socle_bound.md)
 is an intrinsic recognition theorem for a supplied pure embedded thickening;
 the [unrestricted pencil criterion](results/unrestricted_pencil_test.md) is
 a separate exact existential equivalence allowing carrier replacement.
-Neither constructs the required input. The [earlier roadmap](investigations/proof-audit/unrestricted-roadmap.md) records the prior strategic choice. The
+Neither constructs the required input. The
 [moving predecessor](results/moving_predecessor_and_attachment.md)
 connects it to the actual equations and multiplication. The
 [attachment discrepancy](results/residual_attachment_and_socle.md),
@@ -565,8 +565,7 @@ contractions retain their separate missing steps.
 
 ## Questions and active work
 
-The [historical strategic queue](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-records the negative resolution of UM1 and the open single-quartic question. Its ranking has not been reassessed; see the [unresolved interfaces](investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces). The results and examples below remain available for comparing the hypotheses under which an actual CI restricts its Chow cycle.
+The [unresolved interfaces](investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces) give the open mathematical questions. UM1 is false and the single-quartic question remains open. The results and examples below remain available for comparing the hypotheses under which an actual CI restricts its Chow cycle.
 
 For entire translated cycles in characteristic zero, the
 [sextic one-mark theorem](results/sextic_single_spectral_quadric.md)

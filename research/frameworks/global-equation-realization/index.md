@@ -515,7 +515,7 @@ The provisional [plane-pencil generator-bundle comparison](../../arguments/torus
 
 ## Bridges
 
-For focused retrieval, choose [actual source spaces](#actual-source-spaces-and-bounded-realization), [Chow realization](#chow-cycle-realizations-and-fixed-carrier-mates), [boundary lifting](#boundary-lifting-and-finite-index-source-conditions), or [equality-boundary geometry](#what-the-equality-boundary-correspondence-leaves-to-realization). Current priorities remain in the [strategic queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment).
+For focused retrieval, choose [actual source spaces](#actual-source-spaces-and-bounded-realization), [Chow realization](#chow-cycle-realizations-and-fixed-carrier-mates), [boundary lifting](#boundary-lifting-and-finite-index-source-conditions), or [equality-boundary geometry](#what-the-equality-boundary-correspondence-leaves-to-realization).
 
 ### Actual source spaces and bounded realization
 

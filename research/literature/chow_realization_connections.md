@@ -685,7 +685,7 @@ now proves that the embedded structure changes the full Chow differential
 over a fixed cycle, while the first coefficient is quadratically critical
 at the displayed sources. The [endpoint comparison](../arguments/torus/opposite_endpoint_moment_compatibility.md)
 separates a minimal spectral scheme from its characteristic multiplicities.
-The [current queue](../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+The [open mathematical interfaces](../investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces)
 asks what the same global two-equation extension imposes on the Chow image
 at generic points of realization components. The
 [weighted Hilbert–Chow form](../arguments/torus/chow_spectral_directional_filtration.md#the-fixed-cycle-directions-are-exactly-the-null-directions)

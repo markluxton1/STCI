@@ -11,7 +11,7 @@ B.0.3(iii)](https://arxiv.org/pdf/1308.2604) to this separated,
 equivariantly embedded scheme and to the inverse action. Intersect the
 corresponding strata to impose both directions. Local closedness gives
 neither smoothness nor nonemptiness. See the [bounded incidence](../../frameworks/torus-supported-boundaries/index.md#directional-loci)
-and [hypotheses of the comparison](../../investigations/proof-audit/dec31-source-reconciliation/reviews/STCI-priority-reassessment.md).
+and [hypotheses of the comparison](https://github.com/markluxton1/STCI/blob/646f41ff9af9ca408aa710eaff3a64c74e193280/research/investigations/proof-audit/dec31-source-reconciliation/reviews/STCI-priority-reassessment.md).
 
 For a pure sole-supported scheme write \(\mathcal B=\bigoplus\mathcal
 O(\beta_j)\) for its separated algebra on the longitudinal line,
