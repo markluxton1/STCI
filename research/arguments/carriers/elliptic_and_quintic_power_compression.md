@@ -18,6 +18,10 @@ of \(e^b\). At the generic point of the marked curve, the
 puts \(e\) in the conductor already. At each off-marked conductor
 component it is a unit in a downstairs frame.
 
+The [full inverse support test](../../frameworks/carrier-normalization/open_carrier_cases.md#full-inverse-support-in-the-elliptic-construction)
+precedes this calculation. It concerns every point of the residual
+scheme, before any birationality or descent conclusion.
+
 Take the lcm \(N\) of the minimum reduced orders at all off-marked
 generic conductor points (empty lcm one), computed from geometric
 branch-value ratios. If any ratio is not torsion, no mate exists.

@@ -12,6 +12,13 @@ reviewed. The torus-orbit and equivariant-defect refinements below were
 independently reconstructed on November 19, 2026. No unrestricted STCI
 conclusion is asserted.
 
+The [lifting comparison](../../frameworks/arithmetic-supported-lifts/index.md#what-a-lifting-obstruction-assumes)
+separates these odd-characteristic precision bounds from the
+[prescribed embedded quadruple](../../results/prescribed_z4_arithmetic_nonlifting.md)
+in characteristic two and the first-jet obstruction for degree
+\((16,p)\). The genus deficit below uses the characteristic-zero
+[quartic-carrier theorem](../../results/quartic_carrier_exclusion.md).
+
 ## Strong lifts and the exact unramified precision shift
 
 Let \(k\) be perfect of odd characteristic \(p\), and let

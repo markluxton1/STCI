@@ -32,6 +32,13 @@ to obtain \(N_{C/\mathbf P^3}\simeq\mathcal O_{\mathbf P^1}(7)^{\oplus2}\).
 
 Let \(F,G\) define distinct integral surfaces containing \(C\), and set \(Z=V(F,G)\). **Do not assume** \(Z_{\mathrm{red}}=C\). The eventual STCI condition is a constraint to detect, not a standing hypothesis. In particular, a component of \(Z\) different from \(C\) may meet \(C\) at finitely many points, and the formal completion along \(C\) need not record its full global geometry.
 
+A complete section of the **ambient twist** on the entire marked formal
+neighborhood already determines a unique form. The
+[polarized recovery theorem](../../arguments/equations/polarized_sections.md)
+does not produce such sections from local generators. Even the ruling
+retraction inside the quadric cannot extend to a first-order ambient
+retraction, by the Euler sequence.
+
 The [diagonal and transverse contact](../../arguments/normal-geometry/diagonal_and_transverse_contact.md)
 comparison identifies the graph on the quadric as a pullback of the diagonal,
 describes the actual first normal symbols at the two boundary degrees, and
@@ -144,7 +151,10 @@ of full initial ideals and actual equations, see
 The [normal-flat generic-CI consequence](../../results/normal_flat_comparison_specialization.md)
 closes the punctual comparison question on that restricted locus: the
 relative full initial ideal remains a two-generator CI and its equation
-comparison defect vanishes. The non-normal-flat question remains open.
+comparison defect vanishes. Off that locus the
+[sharp local example and bounds](open_normal_geometry.md#punctual-relative-defect-under-sole-support)
+give the minimum length nine in the split finite-flat model. The
+projective example is on a line. Realization on this quartic is separate.
 The [actual-source specialization sequences](../../arguments/normal-geometry/source_specialization_and_linkage.md)
 compare section base change and linked-colon base change with different
 correction modules. Cross-regime comparisons must name an operation
@@ -214,6 +224,17 @@ contribution of the polar base. This closes the everywhere primitive
 possibility left by [Ellia's finite list](../../literature/README.md#ellia).
 The common singular locus is finite and nonempty for a generically
 curvilinear pair and is all of \(C\) when both first symbols vanish.
+
+An arbitrary pure embedded \(m[C]\), \(m\ge2\), has a
+[socle test](../../arguments/equations/predecessor_residue_comparison.md#which-embedded-input-is-given)
+using the least containing degree and the **largest** socle splitting
+degree, even when the generic socle has rank greater than one.
+For an incoming family the [converse](../../arguments/residuals/primary_specialization.md#the-incoming-family-and-its-converse)
+uses instead the **minimum** of the special equation bundle modulo
+torsion and a condition on the actual degree-\(b\) space. The
+[sextic comparison](../../arguments/residuals/primary_specialization.md#the-sextic-comparison)
+shows why the flat old part and the full new primary part must be
+identified separately.
 
 Before a last collision use [fixed traces](../../results/trace_and_residual_motion.md)
 and the [equation module along the reduced curve](../../results/moving_predecessor_and_attachment.md).
@@ -300,6 +321,15 @@ The [vertical comparison R-0159](../../results/vertical_layer_multiplicity_bound
 
 An [integral scheme cut](../../results/integral_exceptional_cut.md) forces equal orders and supplies the tower even at singular points. For smooth cuts, [auxiliary degree and vertical corrections](../../arguments/equations/exceptional_tower_degree.md) separate uniqueness from automatic containment.
 
+The [smooth movement-two obstruction and strict-rank routes](../../arguments/normal-geometry/finite_determinacy_and_root_tower_comparison.md#which-roots-come-from-actual-pairs)
+use different hypotheses. For each fixed smooth \((2,r)\) root family
+some finite stage is empty, with no effective cutoff. For smooth
+integral \((e,e)\) roots transverse to the diagonal, \(e=3v+2,\ v\ge2\),
+the [finite realization argument](../../arguments/equations/exceptional_tower_degree.md#realizing-a-given-finite-tower)
+realizes **existing** towers through \(v+1\) with two new forms.
+The affine trace restrictions over a fixed lift leave the pooled image
+over earlier choices undetermined.
+
 ## Valuations and tropical perspective
 
 The function field K is not itself a Laurent-series field. A chosen point of C gives a completion \(k((t))\) after a local parameter choice; in characteristic zero, Puiseux-type extensions can be used in an algebraic closure of that completion. Passing instead to \(\overline K\) is a different operation. State which field and valuation are being used.
@@ -318,9 +348,13 @@ residual components in the global intersection. Check compatibility of the
 two generic normal orders with length two. Separate the local conclusions
 from the conditions for an ambient realization and for sole reduced support.
 
-The assertion that two STCI defining surfaces share a singular point on C
-is unproved and cannot be used as an obstruction. The fixed integral
-quartic-carrier exclusion is [R-0001](../../results/quartic_carrier_exclusion.md).
+The [shared singularity theorem](../../results/shared_singularity.md)
+requires sole support in this setting. It does not require both surfaces
+to be singular generically. For a proper pair with residual components,
+a ribbon or a triple on \(C\) need not satisfy the endpoint hypotheses.
+The [embedded deletion calculation](../../arguments/normal-geometry/embedded_deletions.md)
+distinguishes the square-zero triple from the two minimum-polynomial
+triples and explains why the possible ribbon polynomials are unbounded.
 
 The [BF triple and actual-pair attachment TR1--TR4](../../arguments/residuals/layerwise_attachment_and_triples.md#triples-the-full-attachment-has-only-two-independent-divisors) specializes the saturated BF filtration to generically curvilinear multiplicity-three primaries and identifies its second defect \(D_2\) with actual conormal torsion, even at non-lci points. On a proper two-surface CI the three attachment layers reduce to \((D_2+\eta,\eta,D_2+\eta)\); no further independent layer data remains in this multiplicity. The source determinant \(\eta\) still requires the **actual** two defining equations. This avoids treating BF's classical local normal form as newly derived or treating the triple simplification as general higher-multiplicity duality.
 
@@ -371,6 +405,12 @@ The [residual construction framework](../residual-construction/index.md)
 compares marked deformations and cycle transfer; a map from the full normal
 cone to its marked incidence problem is still needed.
 
+
+The [joint ribbon and higher-layer comparisons](../../arguments/normal-geometry/embedded_deletions.md#the-section-pairing-on-a-ribbon)
+test which lower data determine actual homogeneous lifts. The
+[sextic order-five isomorphism](../../arguments/equations/global_equation_jets.md#the-exact-minimum-sextic-cutoff-is-order-five)
+and the [sextic singleton tests](../../arguments/carriers/sextic_pair_reduction.md)
+answer different questions.
 
 ### From normal symbols to global equations
 

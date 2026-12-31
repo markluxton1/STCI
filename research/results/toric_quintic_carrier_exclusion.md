@@ -14,6 +14,8 @@ proofs:
 ---
 # Toric quintic normalizations exclude every mate degree
 
+**Proposed conclusion; combined proof review pending.** The statement below records the target and its retained argument. Exact finite center checks and constituent source reductions do not independently certify the complete combined route. See [review](#review).
+
 ## Scope
 
 Fix \(C_0=[s^4:s^3t:st^3:t^4]\) in \(\mathbf P^3\) over an

@@ -178,6 +178,8 @@ contains the square-zero length comparison \(L\subseteq\operatorname{Ann}(L)\),
 hence \(m\le2d\) when \(L^2=0\). The fixed quotient need not be reduced.
 In particular that comparison alone neither implies \(D^2=0\) nor
 supplies a strict half-turn bound on the actual common quotient.
+The separate [provisional overlap argument](orbit_positive_summand_bound.md#the-provisional-sign-comparison)
+compares two actual conjugate algebras by a global pairing.
 
 The recovered chat also reports a first-jet determinant
 \(ps-qr=2M_1\) and products of the opposite-parity/half-turn

@@ -23,6 +23,14 @@ For the fixed embedded quartic \(C_0=[s^4:s^3t:st^3:t^4]\subset\mathbf P^3\), or
 
 For a proper pair of degrees \((a,b)\), the cycle identity \(ab=4m_{C_0}+\deg R\) makes \(m_{C_0}=ab/4\) equivalent to sole support. This is an exact existence reformulation, not an independent multiplicity bound. A viable obstruction must supply a structural restriction on **arbitrary actual pairs**, beyond the classical intersection formula or a change of parameter space.
 
+For two **given** nonzero forms through the curve with integral
+\(m=ab/4\), [generic length \(m\) modulo the \((m+1)\)-st normal power](../../arguments/residuals/finite_normal_jets.md#2-integral-curve-certificate)
+already forces properness and sole support. Known proper pairs need
+only the \(m\)-th power. [Polarized sections and finite tests](../../arguments/equations/polarized_sections.md)
+explain which local inputs give genuine forms, including the difference
+between geometric lowering of normal orders, descent over \(k(C)\)
+and the original homogeneous images over \(k\).
+
 For a pure thickening the [socle and the least degree](../../results/least_surface_socle_bound.md)
 together recognize a complete intersection. With the expected split
 equation bundle, [one generator class](../../results/one_equation_realization.md)
@@ -84,6 +92,15 @@ with both equations, so this criterion is outside a fixed finite-jet test.
 Choose the relevant source comparison: [jets](#source-jet-and-finite-depth-compatibility), [embedded fibers](#embedded-source-fibers-and-differential-images), [sign and norm descent](#sign-projection-and-marked-norm-descent), or [fixed carriers](#fixed-carriers-and-actual-generator-replacement). The detailed statements are in the sections below.
 
 ### Source-jet and finite-depth compatibility
+
+[Different embedded inputs](../../arguments/equations/predecessor_residue_comparison.md#which-embedded-input-is-given)
+lead to exact recognition tests. The inequality for the largest socle
+splitting degree uses the **true least degree**, whereas the generator
+test needs the whole prescribed equation bundle. For a supplied
+incoming family [R-0217](../../arguments/residuals/primary_specialization.md#the-incoming-family-and-its-converse)
+recovers actual lifts. In general the [three equation spaces](../../arguments/normal-geometry/source_specialization_and_linkage.md#three-spaces-of-equations)
+can differ. The [finite exceptional tower argument](../../arguments/equations/exceptional_tower_degree.md#realizing-a-given-finite-tower)
+allows both equations to be chosen afresh.
 
 The [first-jet source gate](../../arguments/torus/first_jet_source_compatibility.md)
 and [second-layer response](../../arguments/torus/second_layer_source_compatibility.md)

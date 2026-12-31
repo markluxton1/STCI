@@ -255,6 +255,13 @@ retains the construction, proofs, examples, and characteristic comparisons.
 
 ## Embedded controls
 
+[Deleting positions](../../arguments/torus/marked_configuration_boundaries.md)
+changes the flatness question when comparisons or targets change.
+[Deleting embedded layers](../../arguments/torus/marked_embedded_deletions.md)
+keeps the actual ideal, including the surjectivity test for coincident
+predecessors. [Marked contractions](../../arguments/torus/endpoint_motion_and_lifts.md#what-a-marked-contraction-forgets)
+distinguish the constant part from motion and physical endpoint lifts.
+
 [R-0054](../../results/embedded_quotient_endpoint_counterexamples.md) preserves
 distinct embeddings with isomorphic abstract algebra and their different
 endpoint images, including characteristic-dependent behavior and non-Gorenstein

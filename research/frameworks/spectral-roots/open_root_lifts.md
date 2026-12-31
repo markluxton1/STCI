@@ -18,6 +18,27 @@ bridge.
 This is distinct from the [ADE (6,6) sector](../carrier-normalization/open_carrier_cases.md#higher-contact-in-the-ade-66-triple-orbits); arbitrary ruling
 frame changes are not ambient symmetries of the fixed C0.
 
+## What the other finite tests cover
+
+The [separate octic calculation](../../arguments/spectral/actual_octic_root_lift_comparison.md#the-separate-slice-computation)
+reports basepoint-free multiplier spaces throughout those 24 points.
+The explicit rational pairs still have residual degree 32. The
+[order-two analysis](../../arguments/spectral/quadratic_root_torsion_two_lifting.md)
+excludes the diagonal, pure-square direction and exceptional rank-drop
+cases for smooth roots. Three mixed pivot charts over \(\mathbf Q\)
+remain unresolved.
+
+For a fixed admissible root, multiplier and cubic correction target,
+the [full sextic block](../../arguments/spectral/rank_strata_and_sextic_lifts.md)
+has rank 39 in 73 rows. Vanishing of its rank-34 cokernel section gives
+a unique matching sextic when one exists. This rank gives no expected
+codimension in the nonlinear parameter space. In the opposite direction,
+the [degree-sixteen mate certificates](../../arguments/spectral/actual_sextic_mate_certificates.md)
+start with seven specified sextics. Against every proper mate of that
+degree they bound generic length by 18 on three inputs (residual degree
+at least 24), with sharp maximum 16 on four others (residual degree
+at least 32).
+
 ## The zero-defect two-node pencil in the conditional (6,16) setting
 
 Under the existing conditional (6,16) hypotheses, use the actual pencil

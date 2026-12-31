@@ -425,6 +425,11 @@ equation residue and actual Hilbert extension remain compatible.
 
 ### Spectral-collision coverage and remaining source incidence
 
+[Paired cycle recognition](paired_cycle_recognition.md) separates actual
+counterexamples, cut lengths and masses, and the stronger provisional
+relative closedness claims. The [sign comparison](orbit_positive_summand_bound.md#the-provisional-sign-comparison)
+is conditional on overlap and remains outside accepted coverage.
+
 The [marked collision comparison](framed_collision_restrictions.md#7-same-spectrum-different-realizability)
 gives two reduced arrangements with the same spectrum and the same
 ordinary and exceptional \(S=0\) logarithmic differentials.

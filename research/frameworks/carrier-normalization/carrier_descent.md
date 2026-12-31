@@ -20,11 +20,28 @@ boundary. The [normalization-index and power-descent account](../../arguments/ca
 retains actual affine and projective supported constructions beyond C0.
 For fixed C0 in characteristic zero, the [Gorenstein-normalized nonnormal
 quintic theorem](../../arguments/carriers/quintic_gorenstein_normalizations.md) excludes all mate degrees;
-the [toric quintic theorem](../../arguments/carriers/quintic_toric_center_incidence.md)
-excludes all mate degrees for toric non-Gorenstein normalizations by
-exhibiting extra inverse support for every admissible projection.
+the [toric projection argument](../../arguments/carriers/quintic_toric_center_incidence.md)
+seeks an extra inverse point for every admissible center. Review of its
+[combined all-mate route](../../results/toric_quintic_carrier_exclusion.md#review) is pending.
 Non-toric, non-Gorenstein quintic normalizations and arbitrary higher-degree
 carriers remain outside these exclusions.
+
+For the different question of [existence after carrier replacement](index.md#varying-the-carrier-and-the-cut),
+off-curve smoothness and vanishing irregularity can be arranged together.
+On the fixed carrier, neither is automatic. For a positive relation the
+[generic-to-global step](../../results/pure_normalization_quotient_descent.md)
+uses purity of \(\nu_*\mathcal O_S/\mathcal O_X\), supplied here by depth.
+Only **full** generic conductor membership removes the remaining
+obstruction. In the [finite characteristic-zero algebra model](../../results/finite_algebra_unit_phase_criterion.md)
+\(A\subset B\) over \(k(x)\), write \(u=v\exp w\) with \(v\) in the
+canonical étale lift of \(B_{\rm red}\) and \(w\) nilpotent. Then
+\(u^n\in A\) exactly when \(w\in\operatorname{Nil}(A)\) and
+\(((v\otimes1)/(1\otimes v))^n=1\) over \(A_{\rm red}\).
+Powering cannot repair the additive defect. If the mark itself is a
+conductor component, the section there need not be a unit. Its
+[admissible exponents](../../arguments/carriers/conductor_power_semigroup.md)
+can have initial gaps, as for \(t\) in \(k[t^2,t^3]\subset k[t]\).
+Compare [Frobenius and graded descent](../arithmetic-supported-lifts/index.md).
 
 ## 4.1 Passing to the normalization
 

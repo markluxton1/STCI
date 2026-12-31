@@ -17,9 +17,7 @@ delegation and review. See [specialization, corrections and endpoint interpolati
 
 ## Current research direction
 
-The [strategic queue](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-records revisable priorities. Consult it when continuing work. For an independent
-reassessment, form a view from the mathematics first, then compare.
+The [mathematical map](research/MAP.md#eleven-perspectives-on-the-same-equations) and [unresolved interfaces](research/investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces) are the current mathematical assessment. The [strategic queue](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment) records earlier revisable priorities, not a post-review decision. For an independent reassessment, form a view from the mathematics first, then compare.
 
 ## Research context
 

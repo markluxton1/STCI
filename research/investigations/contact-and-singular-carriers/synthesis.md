@@ -77,9 +77,28 @@ Blow up \(C\), with exceptional product \(E\). Consider first the **whole scheme
 
 Simple moving zeros produce chains of negative cycles. A smooth divisor of the specified class in the blowup has finite room for those chains after the classes from the ambient space are removed. [Strict rank](exceptional/strict_rank.md) forces \(a<b\) and a positive-dimensional singular locus of the smaller strict surface at a multiplier zero, with a singular curve away from the original quartic. Varying the larger equation alone is inadequate. The contracted [moving fibers](carriers/moving-index.md) can already supply the full normalized period.
 
+A different strict-rank application does not require integral whole cut.
+Suppose the full generic ordinary normal initial ideal is a binary CI of
+coprime **forms** of degrees \(2\le e<s\), and the actual degree-\(e\)
+first kernel in \(\operatorname{Sym}^e N_C^*\) is a line subbundle.
+[R-0093](../../results/local_exact_order_normal_flatness.md) supplies
+fiberwise coprime initial generators; the root is reduced (possibly
+reducible) by the root obstructions used in the
+[extended strict-rank argument](exceptional/strict_rank.md#a-broader-application-to-saturated-first-relations).
+Local lifting and division give \((h,t^{s-e})\) along the full root,
+and both displayed orders equal \(e\). The rank comparison again forces
+\(a<b\) and a positive-dimensional singular locus of the smaller strict
+carrier through a multiplier zero, with a singular curve downstairs
+distinct from \(C\). This is an independently locally reviewed investigation
+deduction, not a cataloged Result; see the [review](review/strict/review.md).
+The separate signature bound, repeated multiplier and singular-cut
+conclusions in the next paragraph require their own additional hypotheses.
+An arbitrary exceptional union or nonreduced cut does not satisfy either
+application merely by having the same cycle.
+
 The [meromorphic comparison](exceptional/meromorphic-splitting.md) varies the smaller equation while tracking the possible loss along singular curves. The [signature estimate](exceptional/collar-signature.md) saves enough to force \(3e\le a<19e\) and a repeated root of the smaller multiplier. [Strict adjunction](exceptional/strict_adjunction.md), [the polar estimate](exceptional/strict_polars.md) and [the smooth-cut argument](exceptional/smooth-cut.md) also force \(D\) to be singular. The last step uses plane monodromy in the remaining numerical case. These deductions require both orders at least two and integrality of the full cut. A generically integral cut with additional points, a union of sections and vertical fibers, or a nonreduced cut need their own analysis.
 
-For **equal degrees** a separate [derivative argument](review/strict/horizontal_derivatives.md) applies when the minimum normal order is \(e\ge2\), \(a\le4e\), and the full generic ordinary initial ideal is a binary CI of coprime degrees \(e,e+n\), \(e(e+n)=a^2/4\). Divide both equations by the common order on the blowup. Either some repeated horizontal component is generically singular on every pencil member, or at a repeated common multiplier fiber both next normal coefficients vanish at least twice at the same attachment, including identically zero coefficients. This allows ramification and collisions. It locates the obstruction to extending the rank count. The generic initial-CI condition is a real restriction.
+For **equal degrees** a separate [derivative argument](review/strict/horizontal_derivatives.md) applies when the minimum normal order is \(e\ge2\), \(a\le4e\), and the full generic ordinary initial ideal is a binary CI of coprime forms of degrees \(e,e+n\), \(e(e+n)=a^2/4\). Divide both equations by the common order on the blowup. Either some repeated horizontal component is generically singular on every pencil member, or at a repeated common multiplier fiber both next normal coefficients vanish at least twice at the same attachment, including identically zero coefficients. This allows ramification and collisions. It locates the obstruction to extending the rank count. The generic initial-CI condition is a real restriction.
 
 ## An exact construction problem on the space of planes
 

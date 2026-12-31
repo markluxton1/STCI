@@ -1,6 +1,6 @@
 # Start here
 
-This vault is a December 10, 2026 snapshot of the linked STCI notes. For research work, use the [project guidance](../AGENTS.md) and check the [current research priorities](../research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment) alongside the pinned proof sources in the notes.
+This vault is a December 10, 2026 snapshot of the linked STCI notes. For research work, use the [project guidance](../AGENTS.md) and check the [integrated mathematical map](../research/MAP.md#eleven-perspectives-on-the-same-equations) and [unresolved interfaces](../research/investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces) alongside the pinned proof sources. Earlier priorities have not been reassessed.
 
 **Research method:** [degenerations are diagnostic tools](../research/guidance/judgment.md#degenerations-as-diagnostic-tools). Use limits to extract information about the original CI, not to require that the limit itself be a CI. Treat the two endpoint fibers as the ends of an interpolating family when such a family is available.
 

@@ -97,6 +97,18 @@ The [pointwise graph resultant and finite modification formulas](../../arguments
 
 The [edge recovery theorem SC6](../../arguments/residuals/first_graph_finite_transfer.md#recovering-generic-curvilinearity-in-all-orders-on-a-subset-of-the-edge) shows that on the mixed \((6,4q;2,q)\) edge the strict sextic always has order one, and for \(q\ge2\) a general strict carrier of the other equation is normal with at least \(9q-10\) distinct moving index-\(4q\) points. The first strict CI must be nonprimitive somewhere for \(q>2\). Across the full \((3p,4q)\) edge, global primitivity on the graph has only the five necessary order pairs \((2,2),(5,19),(6,8),(10,4),(21,3)\), by the [primitive edge arithmetic](../../arguments/residuals/first_graph_finite_transfer.md#primitive-graph-structures-on-the-full-degree-threefour-slope-edge). This is not the classical primitive list on \(C_0\); it applies to the first strict intersection. The [normal K3 torsion theorem](../../arguments/carriers/normal_carrier_symbolic_torsion.md#a-uniform-torsion-bound-on-normal-k3-carriers) also gives an all-mate-degree bound \(R\le16\) on globally ADE degree-two image carriers in \(V_5\), with a mate there in degree at most eight; conic vanishing for an actual lift to the original problem is separate. These results were independently reconstructed on November 23, 2026, at the scopes recorded in the linked proof owners.
 
+For the fixed image of \(E\) in \(V_5\) the
+[doubled conductor comparison](../../arguments/residuals/blowup_residual_geometry.md#descent-of-symbols-through-the-doubled-conductor)
+tests first symbols against the entire first neighborhood of the
+conic, including ramification. A different projection, to the
+[two endpoint pencils](../../arguments/torus/joint_endpoint_projection.md#two-blowups-and-the-residual-degree-that-survives-projection),
+bounds \(2(T_0+T_\infty)\le d\le ab-4m\). Here \(d\) is the
+off-quadric residual degree and \(T_0,T_\infty\) count only the weighted
+longitudinal orders on attached branches with distinct leading
+directions. This provisional comparison does not count the full
+primary attachment. Axis, diagonal and contracted joining-line
+contributions require separate accounting.
+
 ## 2.3 Numerical capacity and its precise meaning
 
 Put \(\delta=\deg R\) and

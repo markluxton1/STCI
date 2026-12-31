@@ -72,7 +72,7 @@ independently of the proposed mate degree:
    singularities are only \(D_n,E_6,E_7,E_8\),
    or \(A_1,A_2,A_3\), is already excluded:
    the relevant local class-group exponents
-   divide four. Off-curve singularities
+   are at most four. Off-curve singularities
    impose no hypotheses here.
 4. **Quantitative growth.** If every actual
    on-curve index is bounded by a common
@@ -138,15 +138,36 @@ claim. Every quintic is generically regular
 along \(C_0\) by restriction to the unique quadric.
 The existing coverage is:
 
-| Quintic carrier class or locus | Proven scope | What closes it / what remains |
+| Quintic carrier class or locus | Scope and status | What closes it / what remains |
 | --- | --- | --- |
 | Integral **nonnormal** quintic with **Gorenstein normalization** | **All mate degrees** | [Full normalization, conductor, reflection and power-descent theorem](../../arguments/carriers/quintic_gorenstein_normalizations.md); the A4 projection/endpoint and conductor cases are constituent geometry, not independent gaps after this theorem |
-| Integral quintic with a **toric normalization** | **All mate degrees** | [Complete marked polarized toric-source and projection-center inverse-support exclusion](../../arguments/carriers/quintic_toric_center_incidence.md) |
+| Integral quintic with a **toric normalization** | All mate degrees claimed, **combined review pending** | [R-0075](../../results/toric_quintic_carrier_exclusion.md#review) requires the reduction to the marked source and exhaustion of the last center locus. [Specialized identities and gcds](../../arguments/carriers/quintic_toric_center_incidence.md#exact-elimination-on-m0) have narrower scope. |
 | Specified nonendpoint A4 projection \(h=3\) lane; endpoint families; some \(h=2\) subfamilies | **All mate degrees in each stated lane** | [Homogeneous \(h=3\) theorem](../../arguments/carriers/quintic_h3_support_exclusion.md), [endpoint inverse support](../../arguments/carriers/quintic_endpoint_residual_support_and_excess.md), and [nonendpoint fiber models](../../arguments/carriers/quintic_nonendpoint_support.md); much is already subsumed by the Gorenstein-normalization theorem, and must **not** be counted as disjoint additional coverage |
 | **Normal quintic with globally ADE singularities** and an **octic mate** | **Only \((5,8)\)** | [Quasi-étale double-cover, canonical-map and symbolic-triple exclusion](../../arguments/carriers/quintic_octic_ade_cover_and_triple.md); includes repeated first-symbol zeros; higher mate degrees are **not** excluded by this theorem |
 | **Normal quintic with restricted actual local indices** | **All mate degrees under the index hypotheses** | [Normal Hodge-gap and bounded-index theorems](../../arguments/carriers/normal_carrier_divisor_geometry.md); exclude low-index configurations independently of an ADE classification |
 | **Normal quintic or sextic over C with quadric section C+R, R in the dense open of R-0169** | **All mate degrees** | [Fixed residual weighted Jacobian test](../../results/fixed_quadric_residual_jacobian.md); even exceptional normal lifts are excluded in this residual open, not special R or multiple-C cuts. |
 | Other normal quintics, and nonnormal quintics with **non-Gorenstein, non-toric normalization** | **Not independently closed in this coverage** | The [unresolved projection, \(h=2\), and normalization loci](quintic_carriers_and_a4_contact.md) retain their exact hypotheses; the complete external exclusion has not been independently reconstructed |
+
+In the [rank-two genus-five conductor case](../../arguments/carriers/quintic_genus_five_conductor.md)
+with an octic mate the three transverse cubic coefficients along the
+line must have a common zero. This leaves a realization question.
+The [external comparison](../../literature/quintic_preprint_comparison.md)
+distinguishes D4 Proposition 8.5 (normal quintic, Du Val along the
+curve, mate assumed, \(8\le b_{\min}\le672,\ 4\mid b_{\min}\)) from
+the broader D5 claim. The [numerical replay](../../literature/quintic_preprint_comparison.support/check_quintic_ADE.py)
+counts \(10709\to466\to1\), with index ten, \(K=(46,54,44,46,40)\)
+and \((e_2,e_3)=(2,7)\). Excluding that last pair uses the geometric
+principal-parts gap in D5 Proposition 2.6. The replay assumes the local
+tables and section bounds. It checks neither higher-genus singularities
+nor nonnormal descent.
+
+The [sextic comparison](../../arguments/carriers/sextic_incidence.md)
+separates the reviewed gcd bound from provisional higher-contact tests.
+For the [shared-singularity theorem and strict carriers](../../arguments/carriers/singularities_and_exceptional_cuts.md)
+distinguish the accepted primitive exclusion from the two working
+strict-rank arguments. The [Type D center calculation](../../arguments/normal-geometry/saturation_rees_and_carrier_cases.md#q1-exact-remaining-audit-point)
+also needs separate checks for distinct arms and for the effective
+terminal diagonal in the coefficient-two case.
 
 **Degree six has several large all-mate exclusions plus a
 strong all-\((6,6)\)-pair reduction, but is not completely
@@ -327,7 +348,7 @@ ambient-lifting condition survives once it holds.
 **Step 3 — use whole-carrier all-mate exclusions
 before degree-pair casework.** Normality is only
 one possible branch. A nonnormal quintic with Gorenstein
-normalization, a quintic with toric normalization,
+normalization,
 a two-lift fixed-cover sextic, and the eligible
 one-lift/split-cone/fixed-sextic classes are each
 excluded for **every mate degree** by their own
@@ -1268,8 +1289,8 @@ There are **three distinct levels** of compatibility:
    through the *whole conductor*, or the inverse of \(C\)
    may contain extra points. This is where the
    [quintic Gorenstein-normalization proof](../../arguments/carriers/quintic_gorenstein_normalizations.md)
-   and [toric inverse-support proof](../../results/toric_quintic_carrier_exclusion.md)
-   act; neither is merely another test of the normal Hodge gap.
+   and the [pending toric argument](../../results/toric_quintic_carrier_exclusion.md#review)
+   act. Both use more information than the normal Hodge gap.
 3. **Actual two-equation transverse realization.** When a carrier
    is generically singular along \(C\), or one studies a
    proposed thickening directly, abstract filtrations and normal

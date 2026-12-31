@@ -111,3 +111,17 @@ At the line toward \(w\), use \(w=t,\ x=tX,\ y=tY\). The strict quartic has line
 The branches contribute \(5(1,3,4,2,3,1)\), and the four boundary contributions have weights \(2,12\) at \(p_0\) on edges \(13,23\), and \(2,12\) at \(p_\infty\) on edges \(02,01\). This proves the stated vector. The degree-four longitudinal projection sees none of the four curves.
 
 The known pair also gives a direct reduced-arrangement blow-up comparison. On the flag at \(p_0\), put \(u=F_{\rm str}\), \(a=S-t,b=S+t\); in these regular coordinates the local strict CI ideal is \((u,t^{12}a^3b^2)\) (on \(u=0\) the only local curves are the three displayed branches with the computed multiplicities). Blow up \((u,ab)\). On \(u=ab\,U\) the weak ideal is \((U,t^{12}a^2b)\); on \(ab=uV\) it is principal even though the ambient chart has the node \(uV=S^2-t^2\). Before the flag modification the corresponding reduced-arrangement blow-up chart is \(uV=w^2-t^8\). Thus the arrangement blow-up records the contact of the reduced branches separately from the multiplicities of the strict CI. The line coefficient twelve is not recoverable from the longitudinal projection or from the reduced arrangement center alone.
+
+
+## Separate characteristic and smoothing comparisons (provisional)
+
+The [recovered explorations, §§12–14](../../investigations/proof-audit/dec31-source-reconciliation/pages/explorations.md)
+give the characteristic-two \((4,5)\) example: ordinary filtration
+\((0,2,2,1,0)\) versus quadric filtration \((2,2,1,0,0)\) at each of
+five defects. This is not a characteristic-zero argument. Over
+\(\mathbf C\) the separate \((6,8)\) collision at smoothing scale
+\(\epsilon=ch^2\) gives the rescaled double cover
+\(Y^2=(zw^3|_C)^2-4cP_8|_C\). General smoothing avoiding both ends gives
+clusters 24 and 8, genus \(15=11+3+1\), distinct from gluing lengths
+20 and 16. This describes the interior cover, not the entire genus-241
+degeneration. These comparisons do not supply actual singleton pairs.

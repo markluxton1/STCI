@@ -11,6 +11,30 @@ For a nonzero quadratic root \(f=au^2+buv+cv^2\), cubic compatibility has the un
 These global realization tests neither compute the punctual filtered equation-module defect nor produce a proper mate. For the specified seed, the kernel-direction check upgrades the cubic failure to an exclusion of every sextic lift with that symbol. The independently established second ambient obstruction excludes that root under its own bridge hypotheses. Neither test excludes the full (6,16) incidence.
 
 
+The line \(kq^3\) belongs to the **quadratic symbol** kernel.
+The [full jet through order five](../../arguments/equations/global_equation_jets.md#the-exact-minimum-sextic-cutoff-is-order-five)
+recovers the sextic uniquely. The [partial collision](../../arguments/residuals/primary_specialization.md#the-sextic-comparison)
+exhibits the contact change that the projection misses.
+
+For a singleton \((6,6)\) pair in characteristic zero,
+[R-0130](../../results/singleton_sextic_residual_gcd_ten.md)
+bounds the residual quadric gcd by ten from below. The
+[contact investigation](../../investigations/contact-and-singular-carriers/sextics/more-sextic-exclusions.md)
+uses general order-one generators and a nonzero projected quadric
+symbol of divisor \(\Theta\) to write this gcd as \(\Theta+\alpha\).
+With first quotient \(\mathcal O(-\ell)\), \(\deg\Theta=8-\ell\)
+forces \(\deg\alpha\ge\ell+2\). Nonvanishing is automatic at
+\(\ell=5\), not on every ribbon. The [moving chart](../../investigations/contact-and-singular-carriers/sextics/moving/continuation.md)
+retains \(\ell=6\) and positive second defect. Generic injectivity of
+the 66-by-50 system on that chart leaves exceptional ranks, the nonzero
+top, the quadratic identity and properness unresolved. The
+[separate simplification calculation](../../investigations/mathematical-simplification/proofs/sextic.tex)
+proposes \((\deg D_2,\deg D_3)=(2,3),(2,5),(3,4)\) for \(\ell=6\),
+subject to incomplete gluing and trace coverage. These provisional
+reductions cannot be combined without checking the common hypotheses.
+The [pure fixed-limit exclusion](../../results/pure_fixed_sextic_exclusion.md)
+instead forces impure full torus limits of an actual sextic source.
+
 ## The gap between embedded multiple curves and global hypersurfaces
 
 The actual degree-d normal-jet source is the image of global sections of I(d) in sections of the finite normal neighborhood. Rational coefficients and independently chosen symbols need not arise from the same global homogeneous form. The one-step note develops further fixed-degree source tests, but does not exclude an entire surviving degree-at-least-five family.

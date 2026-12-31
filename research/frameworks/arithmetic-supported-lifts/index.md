@@ -38,7 +38,8 @@ concerns the prescribed powered-quartic source and actual traits.
   explains why the additive first moment retains only its first gluing jet.
 - The [integral first-jet product](../../results/integral_first_jet_lifting.md)
   gives \(ab/2\in L_F L_G\) on any actual supported trait avoiding the
-  fixed projection center. This is a condition on the two actual equation
+  fixed projection center, i.e. with unit resultant on \(V(x_0,x_3)\).
+  This is a condition on the two actual equation
   sources, independent of special-fiber symmetry. In particular it excludes
   unramified traits through the non-eigen \((16,p)\) points for \(p\ge43\).
 - The [prescribed Z/4 embedded nonlift](../../results/prescribed_z4_arithmetic_nonlifting.md#statement-and-hypotheses)
@@ -49,6 +50,87 @@ concerns the prescribed powered-quartic source and actual traits.
   exclusion forces a nonzero finite-length kernel in specialization of the
   lower root. It is supported at the two marked endpoints, and its length
   is the genus deficit in the root theorem.
+
+## Which minimum is measured
+
+Over an algebraically closed field of characteristic \(p>0\), write
+\(N=p^e=3a+4b\) with \(a,b\ge0\). For the fixed embedding the
+[binomial construction](../../arguments/arithmetic/positive_characteristic_constructions.md)
+uses \(x_1^4-x_0^3x_3\) and
+\(x_2^N-x_0^b x_1^a x_3^{2a+3b}\). On \(x_0=1\) the second equation
+becomes Frobenius after the first substitution. At infinity there is
+just the marked endpoint. Compare [Barile–Morales–Thoma, Theorems 4–5
+and §3 Example 1](../../literature/README.md#barile--morales--thoma-a-direct-construction-for-the-fixed-family).
+
+| Allowed equations on the fixed curve | Minimum | \(p=2\) | \(p=3\) | \(p=5\) | \(p\ge7\) |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Fixed cusp above and arbitrary mate satisfying the semigroup condition | Mate degree | 4 | 3 | 25 | \(p\) |
+| [At least one binomial](../../arguments/arithmetic/arithmetic_equations_and_jet_gaps.md#one-binomial-equation-with-an-arbitrary-mate) | Larger defining degree | 4 | 4 | 20 | \(p\) |
+
+In the binomial class \(p\mid m_C\). The
+[integer-weight trace test](../../results/eigenform_trace_obstruction.md)
+gives \(p\mid ab\) for degrees \(a,b\) if one actual equation is an
+eigenform for weights \((0,1,3,4)\), or if after exchange and rescaling
+\(F\equiv x_1^a\bmod x_0^2,\ G\equiv x_2^b\bmod x_3^2\).
+An eigenfactor alone still excludes characteristic zero and gives
+\(\max(a,b)\ge p\) in characteristic \(p\). Divisibility of the original
+degree product does not follow from the factor test. In characteristic
+zero Thoma, *On set-theoretic complete intersections in*
+\(\mathbf P^3_k\), §2 and Theorem 2.5, pp. 262, 266, excludes a pair
+with one surface bihomogeneous in the parametrization grading for every
+smooth monomial \([s^d:s^{d-1}t:st^{d-1}:t^d]\), \(d>3\).
+
+For [every smooth nondegenerate rational quartic](../../arguments/arithmetic/rational_quartics_in_positive_characteristic.md)
+in positive characteristic, internal projection from a suitable ruling
+fiber gives a cuspidal cubic and degrees \((3,4p)\). The least descent
+exponents on the standard and nonclassical characteristic-three cusps
+are three and nine, respectively. For unrestricted pairs on the fixed
+embedding, [effective transfer](../../arguments/arithmetic/effective_characteristic_transfer.md)
+uses integral incidence and the arithmetic Nullstellensatz. With
+\(L=\log\log p/\log\log\log p\), the lower bound has order \(L^{1/3}\)
+assuming characteristic-zero nonexistence. The \(L^{1/2}\) bound for
+minimum mates of quartic carriers on this curve is unconditional by
+[quartic exclusion](../../results/quartic_carrier_exclusion.md).
+
+## What a lifting obstruction assumes
+
+Begin with a proper special pair \((F_0,H_0)\) of sole geometric
+support the fixed curve, \(F_0\) smooth at its generic point.
+
+* Over a complete mixed-characteristic DVR, a flat CI lifting
+  \((F_0,H_0^n)\), containing the fixed relative curve and with sole
+  generic support there, admits [extraction](../../arguments/arithmetic/prime_to_p_power_extraction.md)
+  for \(p\nmid n\). At any ramification \(G=H^n+FL\) with \(H\)
+  reducing to \(H_0\) and vanishing on the relative curve.
+* Over a perfect field of odd characteristic a **strong** lift requires
+  flatness and \(\mathcal I_C^m\subset(F,G)\subset\mathcal I_C\) for
+  the relevant special transverse length \(m\). For \(N>v_p(n)\),
+  [existence at Witt precision \(N\)](../../arguments/arithmetic/frobenius_power_lifting_precision.md)
+  for the powered pair is equivalent to existence at \(N-v_p(n)\)
+  for the base pair. In the specified \((F_p,H_4^n)\) family for
+  \(p\ge7\), an actual supported trait additionally forces
+  \(p\mid n,\ e\ge p-1\). For the lower root closure \(D\) and special
+  base intersection \(Z_0\) one has
+  \(0\to T\to\mathcal O_{D_0}\to\mathcal O_{Z_0}\to0\), with nonzero
+  finite \(T\) supported within the endpoints and
+  \(p_a(D_K)=1+2p^2-\operatorname{length}T\). A torus grading requires
+  equivariance of the whole trait. No Rao or conductor identification
+  follows.
+* For the [prescribed embedded quadruple](../../results/prescribed_z4_arithmetic_nonlifting.md)
+  \(V(x_1^4-x_0^3x_3,x_2^4-x_0x_3^3)\) in characteristic two, a flat
+  embedded lift over \(\mathbf Z_{(2)}\) or \(\mathbf Z_2\) with the
+  fixed generic reduced support would force a triple with middle
+  obstruction coefficient \(2\bmod4\). The ribbon can lift. Arbitrary
+  ramified traits are outside this result.
+
+Even the special orbit scheme requires a separate comparison. In the
+[sign example](../../arguments/arithmetic/arithmetic_sign_orbit_comparison.md#a-flat-double-line-with-a-triple-line-orbit)
+the characteristic-two pointwise orbit is a double line and the
+schematic \(\mu_2\)-orbit is a triple line. In the
+[four-section family](../../arguments/arithmetic/arithmetic_four_section_family.md)
+the characteristic-zero pairwise endpoint lengths are three and one
+upstairs, three and three in the image. Compare the
+[base-change failure for ordinary normal initials](../../results/quartic_normal_initial_base_change.md).
 
 ## Bridges
 

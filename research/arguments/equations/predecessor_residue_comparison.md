@@ -6,6 +6,60 @@ give ways to recover a candidate last layer and recognize its two
 equations. They lead to different research questions depending on
 whether one already has a global residue.
 
+## Which embedded input is given?
+
+Work on the fixed quartic over an algebraically closed field of
+characteristic zero. Use ambient twists and measure splitting degrees
+on the parameter line. For an embedded pure curve \(V\) put
+\(M_V=\mathcal I_V/\mathcal I_C\mathcal I_V\). There are several
+exact ways to recognize homogeneous generation, with different inputs.
+
+**Pure top.** Give \(Z\) of cycle \(m[C]\) with \(m\ge2\). Let
+\(\alpha\) be its **least** containing degree, and \(s\) the **largest**
+splitting degree of \(0:_{\mathcal O_Z}\mathcal I_C\).
+[R-0209](../../results/least_surface_socle_bound.md#statement) gives
+\[
+ s\ge 14-4\alpha-16m/\alpha .
+\]
+Equality characterizes a CI and completes **any** nonzero least form.
+No generic Gorenstein assumption is needed. The genus version does
+require local Gorensteinness. The final passage from a Cartier divisor
+to its twist uses torsion-freeness of Picard **modulo the hyperplane**
+on the full least hypersurface, even when nonreduced.
+
+On an integral degree-\(a\) carrier, if \(Z\) is the full primary part
+of an actual proper cut, the [attachment discrepancy](../../results/residual_attachment_and_socle.md)
+\(A-4\deg R/a\) uses reduced attachment and residual cycle \(R\).
+It exceeds the socle discrepancy above by
+\(4(a-\alpha)(1-4m/(a\alpha))\). When \(\alpha<a\), cutting by the
+least form gives \(a\alpha\ge4m\), with equality already exhausting
+degree. Thus the two tests can measure the same loss. Factoring an
+actual cut \(J\) of degree \(d\) on **any** hypersurface \(V(F_a)\)
+into two given pure parts \(Z,R\) without common components has its
+own [full attachment criterion](../../results/factoring_on_the_full_attachment.md).
+Some degree-\((d-a)\) correction \(D\) must give
+\(J+DF\in H^0(\mathcal I_Z\mathcal I_R(d))\) using the ambient
+sheaf product. For Cartier parts this tests extension of the divisor
+line bundle to the first hypersurface neighborhood.
+
+**Whole equation bundle.** Now prescribe \(5\le a\le b,\ ab=4m\),
+\(H=\mathcal O_C(-a)\oplus\mathcal O_C(-b)\) and
+\(T=\omega_C(4-a-b)\). Supply either \(M_Z\simeq H\) for the pure top,
+or \(M_Y\simeq H\oplus T\) everywhere for a pure predecessor of cycle
+\((m-1)[C]\), requiring the enlargement by the unique quotient onto
+\(T\) to be generically Gorenstein. For that input \(V=Z\) or \(Y\),
+[R-0208](../../results/one_equation_realization.md#statement) identifies
+CI realization of \(Z\) with nonzero image, equivalently surjectivity, of
+\[
+ H^0(\mathcal I_V(a))\longrightarrow H^0(M_V(a)).
+\]
+At equal degrees the image has dimension zero or two. A containing
+form may have zero class. Without this bundle hypothesis,
+[the fixed predecessor test](../../results/penultimate_coordinate_sections.md#testing-a-fixed-predecessor)
+uses a coprime pair through \(Y\) and failure of the full degree-\(b\)
+space to span the generic equation fiber. A supplied family with a
+proper generic pair has a [stronger converse](../residuals/primary_specialization.md#the-incoming-family-and-its-converse).
+
 ## The two degree tests
 
 Over an algebraically closed field of characteristic zero take the

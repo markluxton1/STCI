@@ -9,6 +9,29 @@ and \(Y_j\) for compatible curvilinear jets of length \(j\) transverse to
 proper ambient pairs through \(J=1+\lfloor e/7\rfloor\) layers.
 This does not prescribe the entire base scheme on \(Q'\).
 
+## Fixed lifts and varying extensions
+
+The [next-trace theorem](../../results/marked_tower_interpolation.md#fixed-lift-proof)
+requires \(\mathcal O_D(e,-e)=1\). For \(e<7i\le2e\) it fixes the
+**embedded** \(D_i\) and assumes an unmarked extension exists. After
+the indicated rescaling, differences of next traces are the evaluations
+of binary forms of degree \(2e-6i\) on \(U\). Codimension \(6i-1\)
+belongs to one affine translate. If the earlier lifts vary, neither
+the domain admitting extension nor the set of offsets modulo that
+difference space is determined. One cannot assign the same codimension
+to their union.
+
+The [separate finite realization](../equations/exceptional_tower_degree.md#realizing-a-given-finite-tower)
+starts with a **given** tower on \(nE\), \(1\le n\le v+1\), for a smooth
+integral \(D\) transverse to the diagonal. It allows both forms to be
+chosen afresh. It supplies no tower, family of choices or fixed residual.
+At the other extreme [R-0153](../../results/integral_exceptional_cut.md)
+requires an integral whole scheme cut for a sole pair with both orders
+at least two. In type \((4e,4e)\) the requisite depth is \(3e\) and the
+result gives \(\mathcal O_D(-4e,4e)=1\), insufficient for the next-trace
+hypothesis. See the [spectral-root framework](../../frameworks/spectral-roots/index.md#available-mathematics-and-controls)
+for the distinct provisional terminal obstruction.
+
 ## An explicit rational witness
 
 Set \(h=e-1=3v+1\) and

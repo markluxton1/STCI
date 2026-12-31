@@ -4,6 +4,8 @@
 
 ## 1. The projective completion of transverse slices
 
+For two independently prescribed pencils see [joint lifting](joint_endpoint_projection.md).
+
 Write \(z,x,y,w=x_0,x_1,x_2,x_3\). The plane pencil through \(L_{23}\) has incidence space
 \[
  P=V(sx-tz)\subset\mathbf P^3\times\mathbf P^1_{[s:t]}.

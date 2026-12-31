@@ -1,5 +1,7 @@
 # Research disposition and retained mathematical questions
 
+**Historical decision record.** Following the December 31 mathematical integration, the [unresolved interfaces](open-items.md#unresolved-mathematical-interfaces) and [cross-framework map](../../MAP.md#eleven-perspectives-on-the-same-equations) give the mathematical account. The prior strategic choices below have not been reassessed; no new priorities are implied. The mathematical proof references retain their respective scopes.
+
 This record states the disposition of the former research objective and
 routes to comparisons that retain independent mathematical value. The
 [open-items index](open-items.md) organizes the remaining questions.
@@ -370,8 +372,7 @@ unresolved. [Support criterion](../../results/elliptic_inverse_support.md) · [I
 
 ### KG06. The nonnormal quintic gap
 
-Toric normalizations and the nonnormal Gorenstein-normalization
-route are excluded. The non-toric, non-Gorenstein nonnormal case
+The nonnormal Gorenstein-normalization route is excluded; the proposed all-toric exclusion has pending combined proof review ([R-0075](../../results/toric_quintic_carrier_exclusion.md#review)). The non-toric, non-Gorenstein nonnormal case
 remains outside the repository's independent proofs, with normal quintics
 a separate case. **Comparison gate:** the [December 21 preprint](../../literature/quintic_preprint_comparison.md)
 claims all-quintic exclusion. Before pursuing a further exclusion here,

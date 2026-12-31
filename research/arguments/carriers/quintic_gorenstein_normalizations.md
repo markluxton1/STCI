@@ -478,8 +478,9 @@ retain their other-curve and other-degree applications.
 Any surviving nonnormal quintic mate must therefore have a non-Gorenstein
 normalization. The [toric source](quintic_non_gorenstein_toric_sources.md)
 constructs one such marked normalization and an actual quartic root,
-and excludes one projection by extra inverse points. Its remaining
-relative centers are open. This is separate from the
+and excludes one projection by extra inverse points. For all admissible centers the
+[combined inverse-support argument](../../results/toric_quintic_carrier_exclusion.md#review)
+awaits proof review. This is separate from the
 [globally ADE(5,8) theorem](quintic_octic_surface_constraints.md), which
 has its own normality, singularity and degree hypotheses. Neither
 result is an unrestricted STCI theorem.

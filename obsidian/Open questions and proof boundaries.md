@@ -1,5 +1,7 @@
 # Open questions and proof boundaries
 
+The discussion below is the December 10 vault snapshot. For current mathematics, see the [integrated map](../research/MAP.md#eleven-perspectives-on-the-same-equations) and [unresolved interfaces](../research/investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces). The historical source links and mathematics below retain their original scope.
+
 The characteristic-zero singleton problem for $C_0$ remains open in the pinned STCI record. [Quartic carriers for the monomial quartic in characteristic zero](Quartic%20carriers%20for%20the%20monomial%20quartic%20in%20characteristic%20zero.md) gives the lower bound of five on both carrier degrees. The older $(4,5)$ and $(4,6)$ analyses retain their geometric information about proposed normal layers. They belong to different degree ranges from the current quintic and equal-sextic problems.
 
 ## Which actual pairs realize the cycle?

@@ -531,6 +531,8 @@ changes the raw leading picture, not these full limits.
 
 ## Opposite limits do not recover actual contact
 
+See also the [two physical ends of a single degeneration](endpoint_motion_and_lifts.md).
+
 Over an algebraically closed field of characteristic zero put
 \(q=x_0x_3-x_1x_2\), \(A=x_0(x_1^3-x_0^2x_2)\), and
 \(B=x_3(x_2^3-x_1x_3^2)\). Their weights are respectively \(4,3,13\).

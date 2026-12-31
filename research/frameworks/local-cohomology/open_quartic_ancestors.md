@@ -43,3 +43,49 @@ requires an argument across multiplier degrees.
 Do not substitute the [embedded-triple interpolation rank strata](../../results/triple_quartic_interpolation.md)
 for the remaining common-ancestor equations: the former classify containing
 quartics under different numerical hypotheses.
+
+## The provisional two-chart exclusion
+
+The line and degree-twelve curve above are the remainder **of R-0071**.
+A later [two-chart calculation](../../investigations/mathematical-simplification/checks/ancestor/proof.md)
+proposes to exclude both. This is an investigation claim for precisely
+the ordered degree \(-3\) targets above, quartic multipliers and one
+ancestor of degree \(-7\). The accepted direction reduction is an input.
+
+For \(W=V(\mathcal I_C^4)\), duality gives a functional on
+\(H^1(W,\mathcal O_W(3))\). On \(x=1\), take \(t=y,\ V=z-t^3,
+U=w-t^4-3tV/2\). Pair the functional with \(t^{-n-1}U^iV^j\) for
+\(i+j\le3,\ 0\le n\le7\). Regularity on the reversed chart gives a
+rational \(70\times80\) matrix of rank 50. Its kernel has dimension 30,
+with top projection of rank 29. The remaining lower correction matters.
+For the pure cubic top \(h p^i r^{3-i}\), the three top relations and
+six quadratic coefficients give nine rows \(N\) on the five coefficients
+of \(h\) and this correction.
+
+Use six compatible first-symbol lifts and \(q^2\). Pair a product with
+\(t^{-i-1}\) and \(t^{-j-1}U\) to obtain \(A_i,B_j\), respectively.
+The ten rows \(P=(A_1,B_0,\ldots,B_8)\) must vanish for either target.
+The two rows \(T=(A_0,A_2)\) detect the required independent values.
+These are necessary tests, so a contradiction would suffice without
+reconstructing every row of the full tensor.
+
+The [module calculation](../../investigations/mathematical-simplification/checks/README.md#two-fixed-targets)
+treats four endpoint charts and \(b=2\) (including \(c=8\)) separately.
+On \(s=bc(b-c)(b-2)\ne0\), solve rows \(0,1,3\) of \(N\), clearing
+the pivot \(-384b\), to obtain a \(6\times3\) matrix \(Q\). Divide
+\(NQ\) by \(b-2\) and saturate its row module by **\(b(b-c)\)**.
+Tensor that module with \(1_7\) and add the rows of \(P(Q\otimes1_7)\).
+The proposed certificate over \(\mathbf Q[b,c]\) places **both** rows
+of \(s^2 T(Q\otimes1_7)\) in the sum. This would force both target
+coordinates to vanish. The reproduction group is `python3 -B run.py ancestor`
+in the checks directory with Macaulay2 available.
+
+The [degree-fifteen endpoint certificate](../../arguments/local-cohomology/degree_fifteen_obstruction.md)
+annihilates 18 actual columns and evaluates to one on its target over
+the whole specified factor. A change from degree and contact \((4,1)\)
+to \((6,2)\) adds five products from \(H^0(Q,\mathcal O(4,0))\) on
+the smooth quadric and may introduce a common quadric factor. The
+[extended image](../../arguments/local-cohomology/endpoint_and_two_target_lifts.md)
+needs a separate test. Higher multipliers, quasi-cyclicity and
+[the ordered coregularity test](../../arguments/local-cohomology/actual_pair_coregularity.md)
+remain separate questions.

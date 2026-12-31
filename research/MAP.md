@@ -6,9 +6,11 @@ For the fixed rational quartic \(C_0\subset\mathbf P^3\) in characteristic zero,
 
 The [quartic–quintic counterexample](results/quartic_quintic_nonzero_first_moment.md) resolves the universal first-moment question. Its two opposite marks carry unequal multiplicities, giving \(M_1=1\). The [Chow realization framework](frameworks/chow-realization/index.md#current-research-direction) compares the embedded source with the cycle and its projection. The [geometric synthesis](arguments/torus/geometry_of_translated_intersections.md) records which restrictions on an actual mate still force balance.
 
-The [consolidated roadmap](investigations/proof-audit/unrestricted-roadmap.md)
-uses the [least-surface socle criterion](results/least_surface_socle_bound.md)
-as the principal intrinsic recognition result. The
+The [least-surface socle criterion](results/least_surface_socle_bound.md)
+is an intrinsic recognition theorem for a supplied pure embedded thickening;
+the [unrestricted pencil criterion](results/unrestricted_pencil_test.md) is
+a separate exact existential equivalence allowing carrier replacement.
+Neither constructs the required input. The [earlier roadmap](investigations/proof-audit/unrestricted-roadmap.md) records the prior strategic choice. The
 [moving predecessor](results/moving_predecessor_and_attachment.md)
 connects it to the actual equations and multiplication. The
 [attachment discrepancy](results/residual_attachment_and_socle.md),
@@ -21,8 +23,8 @@ not a separate obstruction.
 
 
 Use the [research index](INDEX.md) for exact proof routes and the
-[active front door](investigations/proof-audit/open-items.md) for current work.
-The map routes to mathematical owners; the strategic queue alone ranks tasks.
+[unresolved interfaces](investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces) for open questions.
+This map routes to mathematical owners without ranking their research potential; the earlier queue has not been reassessed.
 The [quartic inverse theorem](arguments/torus/invariant_quartic_spectral_image.md) describes the actual cycle image with at least three marks in type \((4,b)\), \(b\ge6\). On the [explicit quintic](arguments/torus/quintic_mate_plane_cubic.md), restriction to a smooth cubic determines the mate weights in every degree. The [shared-endpoint contact proof](arguments/torus/quintic_endpoint_contact.md) gives the same weights on every quintic generator \(G+LF\) in characteristic different from two. Start with the [source-to-cycle synthesis](arguments/torus/actual_pair_to_chow_transfers.md) to see which constructions combine, which forget different data, and which section comparison remains open.
 
 | Framework | Mechanism and connection to other approaches |
@@ -39,6 +41,60 @@ The [quartic inverse theorem](arguments/torus/invariant_quartic_spectral_image.m
 | [Local cohomology](frameworks/local-cohomology/index.md) | Simultaneous ancestors in actual homogeneous multiplication spaces. The quartic two-target reduction gives a bounded problem; higher multiplier degrees belong to the full-module question. |
 
 For scoped retrieval of this account, choose the relevant topic: [Chow cycle and embedded fibers](#chow-cycle-and-embedded-fibers); [Actual translated realization and source comparisons](#actual-translated-realization-and-source-comparisons); [Marked linkage and repeated sources](#marked-linkage-and-repeated-sources); [Source jets and sole-support recognition](#source-jets-and-sole-support-recognition); [Mixed residues and actual-source deformation](#mixed-residues-and-actual-source-deformation); [Fixed-depth determinant incidence and residual controls](#fixed-depth-determinant-incidence-and-residual-controls).
+
+## Eleven perspectives on the same equations
+
+These perspectives reflect the independently stabilized mathematical account
+at [the December 31 input revision](https://github.com/markluxton1/STCI/tree/a03393a3130be1f71086e5944cc26db929f4ac7a).
+They are not eleven strategies to rank or eleven disjoint databases.
+Several give exact recognition with distinct inputs; others measure what a
+forgetful map or specialization loses. **The same actual equations must
+realize every comparison used simultaneously.** The Frameworks and Arguments
+own the detailed mathematics; the table identifies the interface.
+
+| Perspective | What it explains and what it does not |
+| --- | --- |
+| T1. [Embedding and actual support](arguments/curve/fixed_quartic_geometry.md#from-the-embedding-to-an-actual-pair) | Fixed quadric, balanced normal bundle, Rao defect and marked geometry; [purity and degree exhaustion](results/pure_curve_degree_exhaustion.md) characterize support for an actual proper pair, not for a projected cycle. |
+| T2. [Fixed-carrier geometry and descent](frameworks/carrier-normalization/index.md) | Downstairs divisor class and full conductor descent differ from upstairs numerical equality. [R0204](results/unrestricted_pencil_test.md) and [R0212](results/optimizing_the_socle.md) are unrestricted existential equivalences permitting replacement, not tests for the existence of a suitable carrier. |
+| T3. [Singularities, contact and exceptional carriers](investigations/contact-and-singular-carriers/synthesis.md) | [Shared singularity](results/shared_singularity.md) rules out everywhere-primitive CIs. Integral full cuts with both orders at least two, and full ordinary initial CIs of coprime binary forms of degrees \(2\le e<s\) with actual first-kernel line subbundles, have separate [provisional strict-rank arguments](arguments/carriers/singularities_and_exceptional_cuts.md#two-hypotheses-for-the-strict-rank-argument); neither covers arbitrary exceptional cuts. Retain the different [degree exclusions](frameworks/carrier-normalization/degree_exclusions.md) and independent sextic branches. |
+| T4. [Embedded formal neighborhoods, orders and roots](frameworks/formal-normal-geometry/index.md) | Ordinary, saturated, weighted and full initial filtrations retain different information. Fully compatible global polarized formal sections can algebraize; a finite transverse germ need not. [Root and tower constraints](frameworks/spectral-roots/index.md) distinguish a fixed lift, varying earlier lifts, and terminal contact. |
+| T5. [Socle and homogeneous generation](results/least_surface_socle_bound.md) | Largest socle splitting at least \(14-4a-16m/a\) for a pure embedded length-\(m\ge2\) thickening with least degree \(a\); equality iff CI. [One-generator test](results/one_equation_realization.md) uses a specified full generator bundle. Neither produces a candidate. |
+| T6. [Residual attachment, linkage and motion](frameworks/residual-construction/index.md) | Reduced and full attachment, canonical degree, fixed predecessors and rank-changing socles. [R0217](results/moving_predecessor_and_attachment.md#starting-with-a-family-of-primary-parts) gives actual lifted pairs on a supplied family with the stated conditions; it does not establish adjacency of all singleton candidates. |
+| T7. [Actual homogeneous equations](frameworks/global-equation-realization/index.md), [arithmetic](frameworks/arithmetic-supported-lifts/index.md), [local cohomology](frameworks/local-cohomology/index.md) | Source incidence and ordered coregularity are exact under their actual-input conditions. Positive-characteristic examples are actual STCIs; prescribed nonlifting is not an unrestricted characteristic-zero exclusion. |
+| T8. [Chow and spectral geometry](frameworks/chow-realization/index.md) | Full Chow and the full paired polynomial recover a translated cycle on that family by factorization; embedded-to-cycle passage and binary projection (spectra/moments) lose information; the actual (4,5) family gives [nonzero first moment](results/quartic_quintic_nonzero_first_moment.md). |
+| T9. [Torus-equivariant limits](frameworks/torus-supported-boundaries/index.md) and [embedded quotients](frameworks/embedded-torus-quotients/index.md) | Full opposite Hilbert limits and quotient images are not merely longitudinal endpoint charts. Degeneration may lose two-generator presentation. Even both full limits need not determine middle contact. |
+| T10. [Marked configuration and forgetting](arguments/torus/marked_embedded_deletions.md) | A common frame and bounded embedded Hilbert polynomials matter; FM screens and valuations need not distinguish embedded signed collisions. Two distinct pure one-copy deletions of the same pure top determine it by their union, not existence of a common flat extension. |
+| T11. [Paired endpoint and ruled-pencil geometry](arguments/torus/joint_endpoint_projection.md), [residual realization](frameworks/residual-construction/index.md) | Joint base schemes, attached off-diagonal branches, endpoint lattices and actual homogeneous images are complementary. Contractions, gluing and lower normal layers can change projected measurements. |
+
+## Transfers and losses between perspectives
+
+E = equivalence with specified inputs, D = implication, G = generalization,
+C = complementary information, P = provisional interface. The distinction
+matters: an exact recognition equivalence may leave the whole existence
+question open.
+
+| Interface | Type and precise scope | What is not transferred |
+| --- | --- | --- |
+| T1 → T8 | E in proper actual-pair space by [purity](results/pure_curve_degree_exhaustion.md); \(ab=4m\) iff sole support | No inverse realizing a prescribed cycle |
+| T2 ↔ T7 | E for the appropriate [fixed-carrier descent and Cartier model](arguments/carriers/fixed_carrier_descent_and_cartier_models.md) with full conductor, polarization and APic hypotheses | Normalization or numerical class alone misses nilpotent and branch descent |
+| T2 ↔ T1 | E after [carrier replacement](results/unrestricted_pencil_test.md): integral \(X\) smooth off \(C\), resolved-normalization \(H^1=0\), \(a\ge4p\), \(K\cap\ker L\ne\varnothing\); [optimum](results/optimizing_the_socle.md) zero on some such carrier | No criterion of convergence of infima on different carriers, no fixed-presentation classification |
+| T3 → T2, T4 | C/D on actual carriers: local indices, class corrections, Milnor rank, conductor, and [provisional strict-rank strata](arguments/carriers/singularities_and_exceptional_cuts.md#two-hypotheses-for-the-strict-rank-argument) with integral full cut OR coprime generic ordinary initial CI and actual kernel subbundle | Auxiliary signature, derivative and isolation assumptions cannot be combined indiscriminately |
+| T4 → T7 | D for actual twist and globally compatible formal sections, or precise finite-degree symbol range. [Finite tower](arguments/equations/exceptional_tower_degree.md#realizing-a-given-finite-tower) with given compatible Cartier divisors and both forms freshly chosen | No continuation to terminal depth, coherent choice in families, or existence of tower |
+| T4 ↔ T5 | E at [socle equality](results/least_surface_socle_bound.md), C otherwise; embedded pure scheme and full least-degree and splitting inputs | Formal generators alone do not algebraize; attainable embedded structures still unknown |
+| T5 ↔ T6 | E conditionally, C generally; [predecessor criterion](results/moving_predecessor_and_attachment.md#starting-with-a-family-of-primary-parts) on supplied flat pure family with genuine generic pair and smooth geometrically rational residual quartic | No adjacency theorem; rank jump changes attachment invariants |
+| T6 → T4 | G for a fixed \(J\supset (F,G)\) and regular sequence [rectangular powers: determinant–colon identity](arguments/linkage/rectangular_powers.md) | Moving entire primary components and geometric linkage purity remain separate |
+| T6 ↔ T9,T10 | C via [flat ideal limit, all special equations, and pure-quotient equations](arguments/normal-geometry/source_specialization_and_linkage.md#three-spaces-of-equations); \(H^1[\pi]\), finite point torsion and deletion Tor | Flatness alone does not identify the three spaces or give all compatible deletions |
+| T7 ↔ T1 | E for actual ordered [coregularity](frameworks/local-cohomology/index.md); C for [positive characteristic and lifting](frameworks/arithmetic-supported-lifts/index.md) | Independent surjectivity, finite ancestor tests, and prescribed nonlifting do not imply unrestricted exclusion |
+| T8 → T8 projected invariants | D with loss: [source-to-cycle](arguments/torus/actual_pair_to_chow_transfers.md) then the full paired polynomial (recovering the cycle in the translated family), binary projection/spectrum and moments | Binary projections and collisions can lose pairing; cycle data lose embedded multiplication |
+| T8 ↔ T2,T3,T9 | C: actual [quartic–quintic two-support example](results/quartic_quintic_ideal_fiber.md), linkage and characteristic comparisons | No conflict with singleton exclusion and no characteristic-zero singleton by taking a limit |
+| T9 → T7 | D for invariant **ideal**, minimal weight generators, coprime pair and exhaustion | Invariant cycle or arbitrary full limit need not be an invariant CI |
+| T9 ↔ T11 | C: two limits in deformation space versus two spatial endpoint lattices of one arrangement | Generic contact may be lost even with both full limits |
+| T10 ↔ T4,T8 | C for bounded embedded flags in common frame, actual quotients and deletion compatibility | FM screens, tropical valuation and Chow forget gluing; no automatic purity or flatness |
+| T11 ↔ T6,T7 | P/C for [joint actual pencils, off-diagonal attached branches](arguments/torus/joint_endpoint_projection.md) and common coefficient image | Isolated degrees and local divided syzygies are not simultaneous homogeneous lifts |
+| T11 ↔ T5 | P/C for specific trace/joint endpoint formulas in embedded marked structures | Finite moments and withdrawn exact shear tables do not determine socle splitting or equation spaces |
+
+The [unresolved interfaces](investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces)
+describe the corresponding missing mathematics without ranking them.
 
 ## Current mathematical interfaces
 
@@ -509,8 +565,8 @@ contractions retain their separate missing steps.
 
 ## Questions and active work
 
-The [strategic queue](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-records the negative resolution of UM1 and the open single-quartic question. The results and examples below remain available for comparing the hypotheses under which an actual CI restricts its Chow cycle.
+The [historical strategic queue](investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+records the negative resolution of UM1 and the open single-quartic question. Its ranking has not been reassessed; see the [unresolved interfaces](investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces). The results and examples below remain available for comparing the hypotheses under which an actual CI restricts its Chow cycle.
 
 For entire translated cycles in characteristic zero, the
 [sextic one-mark theorem](results/sextic_single_spectral_quadric.md)

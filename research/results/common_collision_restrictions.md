@@ -51,7 +51,7 @@ use Bézout, weight components of one homogeneous mate on the torus,
 and coefficientwise divisibility on the parametrized curves.
 For filled factors, equality gives proper intersection and exhausts
 Bézout; additivity gives the actual cycle. The restriction kernel
-uses unique factorization of the opposite plane curve equations.
+uses unique factorization of the opposite plane curve equations. The [paired cycle comparison](../arguments/torus/paired_cycle_recognition.md) distinguishes the two unit cuts from actual unequal masses.
 
 ## Review
 

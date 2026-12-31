@@ -31,6 +31,39 @@ freeness over the projection base or cancellation of the marked
 residue. The [sign-linkage argument in the wide-mate range](../torus/marked_pairing_rao_socle.md#a-residual-cut-by-the-projection-line-forces-a-cyclic-pair)
 uses the original equations and a different auxiliary residual.
 
+## Three spaces of equations
+
+Take a flat embedded projective curve family \(\mathcal X\subset
+\mathbf P^3_V\) over a DVR \(V\) with uniformizer \(\pi\) and
+residue field \(\kappa\). Let \(P\subset\mathcal O_{X_0}\) be the
+maximal point subsheaf. In any fixed ambient degree \(d\) the
+[comparison on the whole family](../../investigations/proof-audit/dec31-source-reconciliation/reviews/STCI-linked-research-plan.md#gap-3-which-special-equations-actually-lift-in-families)
+is
+\[
+ \underbrace{H^0(\mathcal I_{\mathcal X}(d))\otimes_V\kappa}_{L_d}
+ \ \subseteq\ \underbrace{H^0(\mathcal I_{X_0}(d))}_{S_d}
+ \ \subseteq\ \underbrace{H^0(\mathcal I_{X_0^{\rm pure}}(d))}_{U_d}.
+\]
+
+* Flatness identifies \(\mathcal I_{\mathcal X}/\pi\mathcal I_{\mathcal X}\)
+  with the special ideal. The multiplication-by-\(\pi\) sequence gives
+  \(S_d/L_d=H^1(\mathcal I_{\mathcal X}(d))[\pi]\).
+* The ideal quotient sheaf \(\mathcal I_{X_0^{\rm pure}}/\mathcal I_{X_0}\)
+  equals \(P\). Hence \(U_d/S_d\) is the **image** of \(U_d\) in
+  \(H^0(P(d))\). The image need not fill that space.
+
+Both differences vanish for the full intersection of a family remaining
+a proper CI of fixed type, by Koszul and purity. This argument does
+not automatically pass to a predecessor, a deletion or a limit losing
+the presentation. The [last-quartic converse](../residuals/primary_specialization.md#the-incoming-family-and-its-converse)
+gives an affirmative lift for a specified family. Its equation module
+along \(C\), the [missing union of deletions](../torus/marked_embedded_deletions.md#recovery-of-a-given-top-and-the-correction-in-a-family)
+and the graded section-hull correction below use different modules.
+For [opposite limits](../torus/chow_matched_equation_layers.md#opposite-limits-do-not-recover-actual-contact)
+even the two full ideals can miss generic contact on the actual
+residual examples. These two degeneration directions differ from the
+two points of the quartic used in endpoint calculations.
+
 ## Sections after the pure-hull correction
 
 Let \(V\) be a DVR with uniformizer \(t\) and residue field \(k\).

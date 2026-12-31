@@ -133,6 +133,17 @@ radical of the saturated homogeneous ideal. Degree exhaustion and purity
 are essential for (Rank); the same rank equations outside the proper locus
 are not an STCI certificate.
 
+There are two ways to keep properness in this comparison. On the
+proper open even truncation modulo \((u,v)^M\) preserves the length
+by the same argument. On the full source the
+[integral-curve certificate](../residuals/finite_normal_jets.md#2-integral-curve-certificate)
+uses exponent \(M+1\) and requires **equality** of rank with \(n-M\).
+This separates length \(M\) from longer quotients and forces properness
+by the global degree argument. The coefficient variables still range
+over \(k\), even though the matrix rank is taken over \(k(t)\).
+See the [degree comparison](../../frameworks/arithmetic-supported-lifts/index.md#which-minimum-is-measured)
+for the consequences of changing the source.
+
 Set every coefficient in \(t\) of every \((n-M+1)\)-minor to zero.
 This is a finite collection of equations over \(\mathbb Z\), valid after
 specialization to every characteristic. It defines a closed condition

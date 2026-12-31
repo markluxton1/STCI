@@ -5,6 +5,9 @@ characteristic zero. An [actual quartic–quintic CI](../../results/quartic_quin
 has entire cycle \(3[C_+]+2[C_-]\) at spectral marks \(1,-1\) and \(M_1=1\).
 The positive results below keep their stated source hypotheses.
 The unrestricted sole-support STCI problem remains open.
+The [proposed sign interpolation](orbit_positive_summand_bound.md#the-provisional-sign-comparison)
+has local overlap hypotheses and remains provisional. See also the
+[comparison of actual cycles and projected tests](paired_cycle_recognition.md).
 
 The independently reviewed November 23 polar comparison remains a
 source-recovery result. On spectrally separated support the paired

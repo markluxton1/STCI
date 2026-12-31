@@ -52,7 +52,52 @@ For \(v=1\) this is \(P\le m-\lceil m/(q+1)\rceil\). At intermediate levels \(i\
 \]
 These apply the actual coefficient ideal to the entire splitting obtained by interpolation. Standard algebra inputs: [Huneke–Swanson, *Integral Closure*, Prop. 8.2.4 and Ch. 11](https://www.math.purdue.edu/~iswanso/book/SwansonHuneke.pdf); [Huneke–Smirnov–Validashti, arXiv:1711.06951, Thms. 4.1–4.3](https://arxiv.org/pdf/1711.06951) for the two plane formulas and proximity.
 
-**Unverified sign comparison in source.** For \(v=1\), the source cites *Why an invariant half cannot occur*, p. 10, for the strict sign bound \(2c<m\), with \(c\) the generic common quotient length at \(r,-r\). If this stronger bound is recovered and reconstructed, then \(d\le c<m/2\) implies \(P>m/2\) and \(q\ge2\). The canonical R-0072 fixed-involution bound supplies \(c\le m-L_1\), not this uniform strict half-bound in arbitrary degrees. No proof of the stronger cited comparison was recovered in this pass; recover that note or its accepted owner before using it. The rank upper bound itself is independent of the sign claim. The [December 23 movement-ideal comparison](marked_jet_degree_constraints.md#square-zero-movement-versus-square-zero-nilradical-source-comparison) recovered in the follow-up review preserves the square-zero length comparison, but did not recover the strict sign bound or its proposed extension in degree.
+## The provisional sign comparison
+
+For an actual singleton with \(a\le b\), [R-0072](../../results/torus_quotient_movement_bounds.md)
+gives \(c\le m-\lceil(4b-7)/7\rceil\), where \(c\) is the common
+quotient length at \(r,-r\) for general \(r\in\mathbf G_m\). The rank bound above and
+[the square-zero movement comparison](marked_jet_degree_constraints.md#square-zero-movement-versus-square-zero-nilradical-source-comparison)
+do not require a strict half bound. A stronger argument is now available
+in [*Why an invariant half cannot occur*](../../investigations/proof-audit/source-recovery/dec07-17/papers/STCI-invariant-half.tex)
+(pp. 3–4, 10) and the separate
+[interpolation reconstruction](../../investigations/mathematical-simplification/proofs/motion.tex).
+It remains [provisional](../../investigations/mathematical-simplification/index.md#review-boundary).
+
+Work over an algebraically closed field of characteristic zero. Suppose
+\(J=(F_a,G_b)\) is proper with **entire** cycle \(\sum n_i[C_i]\) of
+distinct translates. Let \(\tau\) negate \(x,y\) and fix \(z,w\),
+\(J'=\tau J\), and \(R_i\) be the ambient generic local ring at \(C_i\).
+The proposed criterion asks at every mark for two finite-colength ideals
+(the unit ideal is allowed) satisfying
+\[
+ Y_i T_i\subset J\cap J',\qquad
+ \ell(R_i/Y_i)+\ell(R_i/T_i)\le n_i .
+\]
+The proposed conclusion is a sign-invariant CI of the same degrees and
+cycle, hence \(M_1=0\) by the trace comparison. The ideals in this test
+are local. The global step interpolates a graded pairing functional
+\(\lambda\) over \(k[z,w]\) with \((-1)^{a+b-2}\lambda\circ\tau\).
+All affine combinations retain the binary central reduction, hence a
+unit Gram minor of size \(ab\). Orthogonality of \(Y_i,T_i\) on each
+separated sheet gives rank at most \(n_i\) there and at most
+\(4\sum n_i=ab\) in total. The reconstruction passes to the pairing
+radical, uses freeness on the same lifts and lifts the central binary
+generators. The midpoint has invariant radical.
+
+For curvilinear factors this argument identifies the criterion with
+\(2c_i\ge n_i\), \(c_i=\ell R_i/(J+J')\). The common quotient supplies
+the two half lengths rounded down and up. Conversely saturation of the
+rank bound forces both colengths to survive in each perfect factor,
+hence both are at most \(c_i\). This would cover all simple and double
+marks, and require \(2c<m\) for a generically curvilinear singleton.
+Then for \(v=1\), \(d\le c<m/2\) would give \(P>m/2,\ q\ge2\).
+For general algebras the length test alone fails. The
+[local comparison](../../investigations/mathematical-simplification/proofs/residue-interpolation.md)
+uses \((u^3,v^5),(v^3,u^5)\), both of colength 15 with common length
+9 but incompatible colons \((u^3,v^2),(u^2,v^3)\). The
+[actual masses 3 and 2](../../results/quartic_quintic_nonzero_first_moment.md)
+still refute unrestricted moment vanishing.
 
 ## Projective socle bound on the top splitting degree
 

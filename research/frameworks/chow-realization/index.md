@@ -22,9 +22,9 @@ relations:
 ### Current question and coordinate hierarchy
 
 The current inquiry asks which weighted arrangements two homogeneous
-equations realize. The [post-UM1 reassessment](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+equations realize. The [earlier post-UM1 reassessment](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
 compares recovery of a cycle with restrictions on its realization.
-The [unrestricted roadmap](../../investigations/proof-audit/unrestricted-roadmap.md)
+The [earlier unrestricted roadmap](../../investigations/proof-audit/unrestricted-roadmap.md)
 asks how the linked residual meets the quartic, which depends on
 the embedded scheme.
 Start with the [opposite marks of a quartic–quintic pair](../../arguments/torus/chow_quintic_mate_partitions.md#4-recovering-the-paired-arrangement-from-the-spectrum),
@@ -125,7 +125,7 @@ The [two sextic–octic collision controls](../../arguments/torus/translated_qua
 
 The [invariant degree-type classification](../../arguments/torus/invariant_translated_cycle_degree_types.md) gives the exact degree pairs admitting an invariant CI ideal with entire translated cycle, with reduced realizations. The distinction between this existence classification and invariance of a full limit or pure hull is essential.
 
-The [research queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+The [historical research queue](../../investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
 compares source-imposed relations on the actual realization image. The
 fixed-cycle boundary investigation supplies a complementary control:
 [deformation to an invariant ideal](../../arguments/torus/chow_source_parameter_geometry.md#deforming-to-an-invariant-boundary-and-preserving-the-coefficient)
@@ -201,6 +201,8 @@ The cusp and endpoint tests detect the same scalar; R-0089 shows that
 the equations need not make it vanish.
 
 ## Fiber geometry and recognition tools
+
+[Paired cycle recognition](../../arguments/torus/paired_cycle_recognition.md) separates actual fibers, projected tests, cut lengths and provisional closure claims.
 
 The results below describe which data the source and cycle maps retain.
 The first coefficient is fixed on every spectral fiber. The other
@@ -303,6 +305,8 @@ hyperplane. See the [complete low-degree spectral
 images](../../arguments/torus/chow_realization_moment_separation.md#13-complete-quadric-spectrum-projections-in-degrees-34-and-44).
 
 ## First moment and endpoint tests
+
+For two prescribed pencils see [ratio matching and polynomial descent](../../arguments/torus/joint_endpoint_projection.md). The [sign interpolation argument](../../arguments/torus/orbit_positive_summand_bound.md#the-provisional-sign-comparison) requires overlap and remains provisional.
 
 ### Longitudinal pencils and intrinsic limits
 

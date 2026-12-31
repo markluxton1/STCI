@@ -252,3 +252,14 @@ the direction line and both ranks of the first symbols. For the
 converse test they checked the low-degree dimensions, the distinction
 between a nonzero map and a quotient, and lifting the generic ideal
 when the special spaces may initially have extra sections.
+
+## What the converse does not assume or establish
+
+The converse starts with the **specified** family of embedded pure primary
+parts and the actual proper generic pair with smooth geometrically rational
+residual quartic. It is not an adjacency assertion about arbitrary
+predecessors or generic-length strata in equation space. Both the relevant
+special degree spaces and the lifts are part of its conclusion, using that
+family. See the [incoming family comparison](../arguments/residuals/primary_specialization.md#the-incoming-family-and-its-converse) and the [three distinct equation spaces](../arguments/normal-geometry/source_specialization_and_linkage.md#three-spaces-of-equations). Compare the [canonical degree and attachment formula](canonical_degree_and_attachment.md)
+for constant length and generically Gorenstein fibers: a rank jump or a
+change in full primary length need not obey that formula.

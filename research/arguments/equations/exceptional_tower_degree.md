@@ -129,3 +129,79 @@ Indeed both \(L_i\) and \(L_i(-4U)\) have degree above \(2g-2\). Thus exactly \(
 On the [separated ruling locus](quadric_continuation.md#two-layers-suffice-for-separated-marks)
 the possible obstruction dimension drops to at most \(4e\). Even there
 large variation need not put zero in the attainable affine space.
+
+## Realizing a given finite tower
+
+There is a range in which **choosing two new equations** costs no
+further conditions on a supplied tower. The following is an independently
+reconstructed working deduction, outside the Results catalog. Its
+[original argument](../../investigations/proof-audit/dec31-source-reconciliation/reviews/STCI-priority-reassessment.md#a-useful-consequence-of-the-existing-lifting-proof)
+uses the layers above and the quadric flag.
+
+Work over an algebraically closed field of characteristic zero. Set
+\(d=e=3v+2,\ v\ge2\), and take \(D\) smooth integral and transverse
+to the strict quadric diagonal at \(2e\) marks. For **any existing**
+compatible effective Cartier tower \(D_i\subset iE\) through
+\(1\le n\le v+1\), a proper pair of forms of degree \(4e\), each of
+normal order exactly \(e\), has strict transforms whose common scheme
+**inside \(nE\)** is \(D_n\). No ruling line bundle trivialization is
+required for this assertion.
+
+**Proof.** Write \(M=4eH-eE\). Since \(M|_E=(9e,e)\), the line
+bundle \(\mathcal O_{nE}(M)(-D_n)\) has layers
+\(\mathcal O_E(8e-7h,h)\), \(0\le h<n\). Their first cohomology
+vanishes by [Künneth](https://stacks.math.columbia.edu/tag/0BEC)
+and [line bundle cohomology](https://stacks.math.columbia.edu/tag/01XS).
+Two degree-\(8e\) base forms with no common zero thus lift to sections
+on \(nE\) and still generate by Nakayama. Multiplying by the Cartier
+equation gives two sections of \(\mathcal O_{nE}(M)\) generating the
+twisted ideal of \(D_n\).
+
+Lift each section to a form by successive correction at orders
+\(e\le r\le e+n-1\). Each discrepancy belongs to
+\(H^0(E,\mathcal O_E(16e-7r,r))\). The [quadric flag](global_equation_jets.md#exact-global-freedom)
+gives \(H^1(\mathcal I_C^{r+1}(4e))=0\) since
+\(4e\ge3(e+n)-1\ge3r+2\). Hence every discrepancy is an
+[actual symbol](../normal-geometry/diagonal_and_transverse_contact.md#which-first-normal-symbols-are-actual-equations)
+of a correction vanishing at all preceding orders. Both initial
+symbols are nonzero.
+
+The first form \(F\) has no quadric factor \(q\), since its initial
+divisor contains no diagonal component. Choose a linear form \(L\)
+not dividing \(F\). The change
+\[
+ G\longmapsto G+\lambda q^{e+n}L^{4e-2(e+n)}
+\]
+preserves the prescribed sections on \(nE\). The exponent is nonnegative
+and each irreducible factor of \(F\) rules out at most one scalar.
+Thus the pair can be made proper.
+
+### Trace constraints and terminal depth
+
+[Marked interpolation](../../results/marked_tower_interpolation.md)
+supplies arbitrary compatible traces through \(1+\lfloor e/7\rfloor\).
+For \(e<7i\le2e\) assume \(\mathcal O_D(e,-e)\simeq\mathcal O_D\)
+and fix the **whole \(D_i\)** with at least one unmarked extension.
+The next trace varies in an affine translate of the rescaled evaluations
+of binary forms of degree \(2e-6i\), of codimension \(6i-1\).
+Since \(i+1\le v+1\), the proof realizes every existing extension
+when both forms are free to change. It gives neither the domain of
+extendible \(D_i\) with specified earlier traces nor the image of their
+offsets modulo that difference space in common frames. The fixed-lift
+codimension need not describe their union. There is no prescribed
+residual, continuation of previously chosen equations or choice of
+pairs in families here.
+
+For a sole-support pair of these degrees and orders with integral **whole
+scheme cut**, [R-0153](../../results/integral_exceptional_cut.md)
+requires depth \(3e\) and gives only
+\(\mathcal O_D(-4e,4e)\simeq\mathcal O_D\), weaker than the trace
+hypothesis. A proper pair realizing that depth would exhaust the generic
+length \(e^2+3e\cdot e=4e^2\). In this setting the separate
+[provisional strict-carrier argument](../../investigations/contact-and-singular-carriers/exceptional/strict_rank.md#the-strict-numerical-contradiction)
+counts \(8e^2\) disjoint \(A_{3e-1}\) points on a moving member.
+It requires \(8e^2(3e-1)>20e^3-15e^2+15e=h^{1,1}\) negative
+directions in a smoothing for \(e\ge2\). This targets a terminal
+**pair**, leaving abstract continuation, partial realizations and
+general nonintegral cuts separate. See the
+[other first-relation hypotheses](../normal-geometry/finite_determinacy_and_root_tower_comparison.md#which-roots-come-from-actual-pairs) and [two strict-rank carrier setups](../carriers/singularities_and_exceptional_cuts.md#two-hypotheses-for-the-strict-rank-argument).

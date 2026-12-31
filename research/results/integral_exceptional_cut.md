@@ -91,3 +91,12 @@ Reducing the common scheme first would lose the unit-ideal assertion.
 The local description supplies Cartier lifts on \(iE\) up to \(n\) by
 restriction of the ideal. See [marked interpolation](marked_tower_interpolation.md)
 for the separate smooth grid hypothesis and finite controls.
+
+## Scope of related comparisons
+
+For \(a=b=4e\), the fourth-power ruling identity alone is not the
+stronger identity used by the [fixed-lift trace constraint](marked_tower_interpolation.md).
+The terminal strict-rank screen is a [separate investigation argument](../investigations/contact-and-singular-carriers/exceptional/strict_rank.md#the-strict-numerical-contradiction),
+not part of R0153. The same investigation has a distinct
+[broader initial-CI application](../investigations/contact-and-singular-carriers/exceptional/strict_rank.md#a-broader-application-to-saturated-first-relations)
+with its own actual first-kernel line-subbundle hypothesis.

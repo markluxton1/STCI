@@ -148,7 +148,10 @@ the zero map. The recorded values are:
 This is a finite symbolic certificate in bidegree \((8,10)\),
 not an arbitrary-degree vanishing theorem. In particular it does
 not restore previously withdrawn exact splitting tables for
-quadratic shears. A December 23 chat predicted a revised exact top
+quadratic shears. The [correction](../../investigations/proof-audit/dec31-source-reconciliation/prose/local-prose.md)
+records omitted \(u^7,cu^4\) terms. The nonzero-shear Smith tables,
+their exact splitting degrees and maximum 67 are invalid.
+A December 23 chat predicted a revised exact top
 degree 71 and total positive splitting degree 421. Its actual
 endpoint matrices and checks were not recovered in the December 24
 follow-up review. These numbers are therefore an unverified source

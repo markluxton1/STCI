@@ -256,3 +256,13 @@ of the reduced curve in the pair. On the saturated layers the
 orders of the diagonal maps telescope to the order of the top
 power. Changing the first symbol by a factor of order \(j\)
 increases the colength by \(rj\).
+
+## Rank-changing comparison
+
+The constant-\(r\) and generically Gorenstein hypotheses in (2) are
+essential. In the [provisional sextic comparison](../arguments/residuals/primary_specialization.md#the-sextic-comparison),
+the flat old length-five primary part can specialize into a rank-two socle,
+whereas the full special primary part has length six with two ruling lines
+still residual. Neither replaces the other in this formula. The
+[last-quartic converse](moving_predecessor_and_attachment.md#starting-with-a-family-of-primary-parts)
+is a separate result for a supplied pure-primary family.

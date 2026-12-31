@@ -14,10 +14,7 @@ O_S(A)\cong O_S(bH)
 \]
 for some \(b>0\). A sufficiently high power of its canonical section descends through the conductor. This removes a separate asymptotic conductor obstruction in this support-contained case; it does not produce the required divisor or linear equivalence.
 
-For integral quintics with toric normalization, the center
-classification forces an extra inverse point for every admissible
-projection of the marked source required by a mate. This excludes all
-mate degrees. In the marked elliptic
+For integral quintics with toric normalization, [R-0075](toric_quintic_carrier_exclusion.md#review) proposes an extra inverse point at every admissible projection center, which would exclude every mate degree. Review of the combined source and center proof is pending. In the marked elliptic
 double-cover construction the inverse away from the elliptic curve is
 the off-curve part of a length-twelve scheme. If its entire support lies
 on that curve, the remaining question on a birational fiber is descent

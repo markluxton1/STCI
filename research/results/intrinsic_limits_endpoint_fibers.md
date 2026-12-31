@@ -29,6 +29,8 @@ Let \(\delta_j\) be the lengths at \(p_j\) of the cokernel of
 For an embedded fiber \(B\), let \(D_j(B)\) be the corresponding length
 for the projective image of the constant family \(\mathbf P^1_B\).
 
+For the distinction from two physical endpoint completions see [endpoint motion](../arguments/torus/endpoint_motion_and_lifts.md).
+
 ## Statement
 
 Let \(L_i\) be the full projective Hilbert limit with equation pullback

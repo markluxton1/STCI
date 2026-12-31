@@ -298,6 +298,11 @@ conormal splitting used next retains its characteristic-zero hypothesis.
 
 ## Sextic equation jets: where the source deficit is detected
 
+The kernel below belongs to the quadratic projection alone. The
+[order-five map](#the-exact-minimum-sextic-cutoff-is-order-five) is
+injective. The [sextic residual comparison](../residuals/primary_specialization.md#the-sextic-comparison)
+varies a cubic term in the kernel of the former map.
+
 The characteristic-zero calculation uses
 \[
 \operatorname{Sym}^nE(6)=
@@ -1179,6 +1184,10 @@ In the range \(d\ge3m\), taking sections yields
 A_m(d)=A_{m-1}(d-2)+(d-m+1)(d-3m+1),
 \]
 which sums to (1). This proves the all-degree formula; finite computations below only check its implementation and boundary values.
+
+The same vanishing realizes both sections of a
+[prescribed finite exceptional tower](exceptional_tower_degree.md#realizing-a-given-finite-tower)
+in its stated range. Compare the [conductor of the contracted exceptional surface](../residuals/blowup_residual_geometry.md#descent-of-symbols-through-the-doubled-conductor).
 
 ## Asymptotic interpretation
 

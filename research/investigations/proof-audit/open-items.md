@@ -1,12 +1,39 @@
 # Open mathematics: start here
 
-This is the single front door for current research decisions and useful proof
+This is the front door for unresolved mathematical interfaces and useful proof
 explanations for the fixed quartic \(C_0=[s^4:s^3t:st^3:t^4]\). Its unrestricted
 characteristic-zero STCI status remains open. [R-0089](../../results/quartic_quintic_nonzero_first_moment.md)
 settles the universal translated-cycle first-moment question negatively.
 
+## Unresolved mathematical interfaces
+
+The [eleven perspectives and transfers](../../MAP.md#eleven-perspectives-on-the-same-equations)
+give the stabilized mathematical synthesis. These are gaps, not research
+assignments or a ranking. What is already solved within the indicated
+scope must not be reopened as a necessary-condition search.
+
+| Missing information | Established input and exact limitation |
+| --- | --- |
+| Simultaneous homogeneous source realization | [Global equation jets](../../arguments/equations/global_equation_jets.md), [apolar](../../results/marked_apolar_realization.md), [socle equality](../../results/least_surface_socle_bound.md), and [one generator](../../results/one_equation_realization.md) give recognition or reconstruction for specified sources. Missing: common image of two homogeneous spaces for finite/local/relative structures including units, gluing, fixed degree and properness. |
+| Moving earlier tower choices | [R0152](../../results/marked_tower_interpolation.md) gives a fixed-lift affine offset, and the [finite tower](../../arguments/equations/exceptional_tower_degree.md#realizing-a-given-finite-tower) gives fresh forms for a given finite tower. Missing: domain of actual compatible extensions and pooled offsets when earlier lifts vary. Integral full-cut terminal screen has separate assumptions. |
+| Rank jump and primary specialization | [R0223](../../results/canonical_degree_and_attachment.md) requires constant generic length and generically Gorenstein fibers; the [fixed-predecessor rectangular colon formula](../../arguments/linkage/rectangular_powers.md) does not move the predecessor. Missing: old and enlarged socles, relative image and torsion, products into top layer, actual degree images. Weighted divided attachment is provisional, with incomplete retained definitions. |
+| Actual lift versus special/pure equations | [R0217](../../results/moving_predecessor_and_attachment.md#starting-with-a-family-of-primary-parts) gives a converse for its supplied incoming family. The [separate limiting, special and pure-quotient equation spaces](../../arguments/normal-geometry/source_specialization_and_linkage.md#three-spaces-of-equations) require cohomology and point-torsion terms; flatness alone does not identify them. |
+| Domain and compatibility of deletion | Bounded Hilbert polynomials and common frame are essential; the square-zero triple contains ribbons of unbounded Hilbert polynomials. Union uniqueness of distinct pure deletions does not supply compatible flat flags, actual surjective quotient or descent in the same quotient frame. See [marked embedded deletions](../../arguments/torus/marked_embedded_deletions.md). |
+| Recovery of embedded data from projection | Full Chow recovers translated cycles but not their embedded realizations; moments, shears and signed collisions distinguish invisible data. A precise extra joint endpoint/multiplication invariant may recover a specified target; this is not proof of realizability. See [source-to-cycle transfers](../../arguments/torus/actual_pair_to_chow_transfers.md). |
+| Opposite limits and actual contact | Bounded closed incidence and locally closed attractor intersections do not determine realizable endpoints; both full limits can conceal generic contact. Missing: actual two-generator filtration, middle deformation and endpoint torsion in one family. See [full torus boundaries](../../frameworks/torus-supported-boundaries/index.md). |
+| Adjacency in collision route | For fixed proper pair strata \(X_j\) of generic length at least \(j\), the last-unit approach needs \(X_m\subset\overline{X_{m-1}\setminus X_m}\), and any proposed arc must satisfy source incidence. It does not follow from having a length-one pair or from a static recognition criterion. Analogous issue for reduced translated collisions. |
+| Exceptional carriers and arbitrary degree | [Shared singularity](../../results/shared_singularity.md), scoped normal/isolated/integral-cut or initial-CI restrictions and [R0168](../../results/fixed_quadric_symbolic_growth.md) leave repeated/nonisolated exceptional and arbitrary degrees open. Sextic exceptional rank-drop, octic one-slice continuation with residual, and elliptic full inverse support are family-specific. |
+| Joint pencils and filtered gluing | [Attached off-diagonal branches](../../arguments/torus/joint_endpoint_projection.md) bound only their contribution to residual degree; no equality counting contracted axes or diagonal pieces. Missing: original shared base scheme and actual lifts of common divided syzygies through broken-quadric gluing. Some weighted and joint-map definitions are truncated in the [source record](dec31-source-reconciliation/evidence.md). |
+| Evidence rather than conjectures | Quintic computer-assisted proof not fully independently certified; Macaulay2 diagnostics not replayed; missing tail/curvilinear inputs; uncertain frame order; unresolved translate dependency and VGIT height-three; withdrawn shear and 153-pair results; three archived exact-content comparisons and unavailable conversation branches. [Dated qualifications](dec31-source-reconciliation/evidence.md) remain attached to the corresponding claims. |
+
+## Earlier reading routes and strategic record
+
+The following material records the earlier choices, not an endorsed ranking
+after the December 31 review. Its proofs and mathematical comparisons remain
+useful under their individual hypotheses.
+
 - For unrestricted STCI, start with the [consolidated roadmap](unrestricted-roadmap.md) and [review scope](unrestricted-review.md). Seek strictness in the [least-surface socle bound](../../results/least_surface_socle_bound.md), using the actual multiplication and predecessor geometry uniformly in degree and generic socle rank.
-- For the wider translated-cycle question, [KG02 and the strategic reassessment](knowledge-gain-priorities.md#current-choice-and-reassessment) give the current inquiry into which arrangements two equations realize, what their spectral marks recover, and how a carrier constrains the weights.
+- For the wider translated-cycle question, [KG02 and the strategic reassessment](knowledge-gain-priorities.md#current-choice-and-reassessment) record the earlier inquiry into which arrangements two equations realize, what their spectral marks recover, and how a carrier constrains the weights.
 - **Compare mechanisms:** the [source-to-cycle synthesis](../../arguments/torus/actual_pair_to_chow_transfers.md) follows a pair through carrier restrictions, limits, liaison and Chow projection. The [fixed-carrier audit](cross-repo-audit.md) retains the precise quartic/quintic boundary.
 - **Read or change mathematics:** the [framework map](../../MAP.md), [proof routes](../../INDEX.md#find-a-statement-proof-or-open-question) and canonical Argument/Result/Framework owners control all claims.
 - **Improve a proof explanation:** use the [proof-dependency workbench](README.md) only for a current owner and a specific explanatory payoff, not as 44 outstanding tasks.
@@ -21,6 +48,8 @@ It records provisional work and exact replay status, without changing
 strategic ordering or accepted proof scope.
 
 ## Strategic decisions
+
+**Historical choices, not reassessed after the stabilized mathematical review.** See [unresolved mathematical interfaces](#unresolved-mathematical-interfaces) for the current mathematical account.
 
 For the single quartic, the main question is whether the intrinsic
 geometry forces a strictly positive term in the

@@ -16,6 +16,45 @@ The [global equation-jet account](../../arguments/equations/global_equation_jets
 records the additional source and lifting maps needed for homogeneous
 realization and properness.
 
+## Which root is being tested?
+
+This is a question about a **normal direction** on a thickening. The
+[Chow spectrum](../chow-realization/index.md#scope) instead records a
+divisor of occupied quadrics of a translated cycle.
+
+* For a split conormal \(H^{-1}\otimes V\) of rank two on a smooth integral
+  projective curve, a line subbundle \(H^{-r}\otimes M\subset\operatorname{Sym}^r N^*\)
+  gives a finite flat root \(Z\) of degree \(r\ge2\). For \(s>r\),
+  [R-0008](../../results/spectral_root_picard_criterion.md) identifies a
+  fiberwise coprime second **quotient** relation with descent of
+  \(\mathcal O_Z(0,s)\) from the base. The generator extension can be
+  nonsplit. For bidegree \((\epsilon,r)\) over \(\mathbf P^1\), divide both
+  entries by their gcd to obtain \((\epsilon_0,r_0)\). The test is
+  \(r_0\mid s\) and \(\mathcal O_Z(-\epsilon_0,r_0)^{s/r_0}=1\) in the
+  full Picard group.
+* For an actual lci thickening with smooth sole support in a smooth
+  threefold in characteristic zero, the **full** generic ordinary
+  initial CI of coprime binary forms of orders \(2\le r<s\) and the
+  actual first kernel a line subbundle imply ordinary normal flatness.
+  See the [degree-zero resultant and local proofs](../../results/saturated_first_relation_normal_flatness.md)
+  and [local generalization](../../results/local_exact_order_normal_flatness.md).
+  For \(\epsilon>0\), [Picard injectivity on doubled divisors](../../results/moving_nonreduced_spectral_root_obstruction.md)
+  then forces a reduced root with every component of the primitive slope.
+  This allows ramification and singularities. Constant repeated roots
+  fall outside this argument. The [strict-rank application](../../investigations/contact-and-singular-carriers/exceptional/strict_rank.md)
+  under these generic CI and kernel hypotheses is provisional and
+  separate from the integral whole-cut case.
+* For the fixed characteristic-zero quartic, [finite stabilization](../../arguments/spectral/uniform_root_towers_and_inseparable_bridges.md)
+  in the fixed basepoint-free family of bidegree \((2,r)\) and the
+  [all-orders obstruction](../../results/smooth_root_formal_obstruction.md)
+  give a finite empty stage for smooth roots at each fixed \(r\ge2\).
+  Stabilization uses \(7>3\cdot2\), uniqueness of any embedded Cartier
+  extension and Noetherianity. A single equal pair of successive stages
+  gives no cutoff. The [actual-pair bridge](../../results/actual_ci_smooth_root_bridge.md)
+  excludes sufficiently large gaps only with the saturated line, both
+  actual orders \(r\), joint generation of the line everywhere, full
+  generic coprime initial CI, \(s-r\ge2\) and smooth **full** root.
+
 ## Available mathematics and controls
 
 - The genus-one pushforward splitting detects \(\eta^n\cong\mathcal O_\Sigma\) and produces graded relations. Singular and nonreduced roots require the separate boundary controls in [spectral pushforward boundary](../../arguments/spectral/spectral_pushforward_boundary.md); conclusions on smooth roots cannot silently be extended to them.
@@ -24,7 +63,12 @@ realization and properness.
 - The [actual octic/root comparison](../../arguments/spectral/actual_octic_root_lift_comparison.md) exhibits a proper degree-eight pair with transverse length eight and residual degree 32. This is positive realization with residual support, not a sole-support construction.
 - The sole-support \((6,6)\) problem is a separate lane: spectral torsion arguments tied to a movement-two first relation do not classify those pairs. The [residual-construction framework](../residual-construction/index.md) is relevant where the mechanism constructs or transfers residual support; its conclusions do not collapse the spectral and \((6,6)\) questions.
 
-[Prescribed traces](../../results/marked_tower_interpolation.md) exhibit opposite [tangent splitting types](../../arguments/spectral/ruling_tangent_tests.md) on one direction curve through a finite range. Whether either occurs for a terminal pencil remains open.
+For the different bidegree \((e,e)\), compare [prescribed traces and tangent splitting](../../arguments/spectral/marked_tower_traces.md#fixed-lifts-and-varying-extensions)
+with [realization of an existing tower](../../arguments/equations/exceptional_tower_degree.md#realizing-a-given-finite-tower).
+The latter allows both equations to vary. Neither assertion establishes
+a terminal tower. The [provisional strict-rank exclusion](../../investigations/contact-and-singular-carriers/exceptional/strict_rank.md)
+concerns an actual sole pair of degrees \(4e,4e\) with integral scheme
+cut, \(e\ge2\).
 
 ## Bridges
 
@@ -55,7 +99,13 @@ kernel as a line subbundle, ordinary normal flatness and the socle
 formula force \(g(b-2)=24\). The four necessary rows
 \((g,b)=(1,26),(2,14),(3,10),(4,8)\) retain full-root torsion and
 actual-source conditions; nonsaturation remains unexcluded. The full
-family's support question includes every contact stratum. Its fixed
+family's support question includes every contact stratum. Here [R-0076](../../results/elliptic_inverse_support.md)
+tests support of the entire length-twelve residual zero scheme on the residual divisor, detecting extra inverse support off the elliptic mark. In contrast,
+[R-0133](../../results/normalized_sectional_genus_adjunction.md) identifies
+only the **reduced** inverse mark with \(C\) for an integral carrier
+generically regular there admitting a sole-support mate in characteristic
+zero. That identification supplies no descent through nilpotent structure.
+The elliptic family's fixed
 marking prevents target sign symmetry, so sign-invariant ACM vanishing
 does not directly answer it.
 

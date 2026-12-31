@@ -79,16 +79,33 @@ proper equations. The realization question also connects to
 [spectral roots](../spectral-roots/index.md) supplies graded Picard data
 for octic constructions.
 
-For integral quintics with toric normalization, every proper mate
-candidate through \(C_0\) has a positive-degree residual curve. The
-proof detects an extra point above \(C_0\) on the normalization. In
-the elliptic octic construction, the length twelve counts zeros on a
-divisor of the source quadric. An off-curve zero obstructs a mate on a
-birational fiber, while computing \(\deg R\) requires an actual pair of
-surfaces in \(\mathbf P^3\). [Quintic exclusion](../../results/toric_quintic_carrier_exclusion.md) ·
-[Elliptic support theorem](../../results/elliptic_inverse_support.md)
+For integral quintics with toric normalization the
+[proposed all-mate exclusion](../../results/toric_quintic_carrier_exclusion.md#review)
+uses an extra inverse point outside the marked curve. **Combined proof
+review remains pending.** For the [elliptic octic construction](../../results/elliptic_inverse_support.md),
+in the basepoint-free five-parameter family, the entire residual
+length-twelve scheme on the source quadric must be supported on the
+elliptic mark, including for a nonreduced residual divisor. Adjoining
+\(Q_0^{12}\) must preserve rank 613. On a birational survivor the
+[actual power still has to descend](../../arguments/carriers/elliptic_and_quintic_power_compression.md).
+The length twelve measures the divided zero scheme on the residual divisor,
+which detects additional inverse support off the elliptic mark; the full
+inverse also contains the elliptic mark. Computing residual degree
+downstairs requires an actual pair.
 
 ### Actual sources, once linkage and full attachment
+
+[Rectangular powers](../../arguments/linkage/rectangular_powers.md)
+determine every powered colon for a **fixed** predecessor. For the
+full primary part, [constant-length specialization](../../arguments/residuals/primary_specialization.md)
+requires both fibers generically Gorenstein. The
+[partial sextic collision](../../arguments/residuals/primary_specialization.md#the-sextic-comparison)
+separates a socle rank jump in the flat length-five limit from the
+length-six special primary part. In contrast,
+[the last-quartic converse](../../arguments/residuals/primary_specialization.md#the-incoming-family-and-its-converse)
+recovers actual generators on a supplied family passing its degree and
+quotient tests. Its [divided multiplication extension](../../arguments/residuals/primary_specialization.md#ordinary-and-divided-multiplication)
+is provisional and depends on the arc.
 
 The [sign-linked projection-line theorem](../../arguments/torus/marked_pairing_rao_socle.md#a-residual-cut-by-the-projection-line-forces-a-cyclic-pair)
 uses a second, proper CI made from a smaller source equation and its

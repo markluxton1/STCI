@@ -221,8 +221,33 @@ These are lower bounds yielding individual actual equations, not computed
 octic ranks, common-zero divisors, jointly generating multiplier pairs,
 proper intersections or residual cycles. The sextic failures at these roots
 therefore coexist with positive first-compatible octic source spaces.
-Determining their exact multiplier kernels and fixed divisors is a distinct
-constructive test; no subsequent root lift or sole-support pair is supplied.
+
+#### The separate slice computation
+
+The [recovered slice calculation](../../investigations/proof-audit/dec31-source-reconciliation/nov17/octic.md)
+tests **one** four-parameter slice of the smooth order-three family.
+With the source maps and the \(K_1\) classification above as inputs,
+the [exact script](../../investigations/proof-audit/dec31-source-reconciliation/nov17/octic_order_three_slice_kernels.py)
+was replayed with assertions enabled. From the repository root run
+
+`python3 -B research/investigations/proof-audit/dec31-source-reconciliation/nov17/octic_order_three_slice_kernels.py`.
+
+Over \(\mathbf Q\) and the specified degree-four and degree-eighteen
+fields it reports rank 117 of 129, \(\dim\ker\rho_f=12\), and
+\(\dim\ker\kappa_f=10\) at the two rational roots and \(11\) on the two
+larger orbits. It checks both charts. Degree-one multiplication has rank
+18 throughout, ruling out a common zero of these multiplier spaces.
+
+At the rational \((B,C)=(2,6),(2,-10)\) the two exhibited pairs are
+proper with generic type \((2,4)\), length eight on the quartic and
+residual degree 32. For the other orbits the source combines multiplier
+identities with the \(G+tq^4\) perturbation in §4. That step requires
+the geometric argument, beyond the rank computation. The
+[scope of the recovered evidence](../../investigations/proof-audit/dec31-source-reconciliation/nov17/README.md)
+is distinct from the independent review of the seed below. Higher
+quartic cancellation modulo \(f\), \(K_2\) and the length sixteen
+needed for sole support do not follow. Outside this slice an individual
+multiplier space can still require a fixed-divisor test.
 
 ## 4. Exact seed: global first compatibility and a proper residual pair
 

@@ -213,6 +213,12 @@ an actual regularity bound on the declared family.
 
 ## Directional loci
 
+[Opposite limits and physical ends](../../arguments/torus/endpoint_motion_and_lifts.md)
+distinguishes prescribed attracting strata, two completions of one
+degeneration and equation lifting. [First cancellation](../../arguments/torus/equation_pair_rank_and_weights.md#what-a-first-cancellation-proves)
+separates the translate incidence hypotheses from the unresolved VGIT
+intersection claim and withdrawn 153-pair check.
+
 For a fixed ideal \(J_0\), let \(A_+(J_0)\) and \(A_-(J_0)\) mean the
 sets of points whose full limits at zero and infinity are respectively
 \(J_0\). For a pair of fixed ideals, study

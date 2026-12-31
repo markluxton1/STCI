@@ -93,11 +93,7 @@ case h=d for the original pair.
 
 ## Limitations
 
-The bound uses the actual positive threshold and top degree. The
-stronger strict sign comparison \(2c<m\) for common opposite-parameter
-quotient length c cited by the source has not been independently
-recovered; no accepted conclusion here uses it. R-0072 supplies a
-different bound. The powering family is strictly conditional on existence;
+The bound uses the actual positive threshold and top degree. The [recovered strict sign comparison](../arguments/torus/orbit_positive_summand_bound.md#the-provisional-sign-comparison) proposes \(2c<m\) for common opposite-parameter quotient length \(c\) in the generically curvilinear case. It remains provisional and no accepted conclusion here uses it. R-0072 supplies a different bound. The powering family is strictly conditional on existence;
 it is not existence evidence. A uniform upper bound \(P\le c m\) with
 fixed \(c<1\) for all actual pairs would imply nonexistence, not simply
 a refinement of these estimates. Degree-minimal pairs are a different question.

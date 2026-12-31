@@ -136,3 +136,21 @@ have a common two-equation realization with the prescribed homogeneous
 degrees. Purely local examples such as \((h-k-k^2,k^m)\), \(m\ge3\),
 have two thick projections and a reflected overlap of length two under
 simultaneous negation; the remaining problem is genuinely global.
+
+
+## Separate mixed-product controls
+
+The [recovered explorations, §§7–9](../../investigations/proof-audit/dec31-source-reconciliation/pages/explorations.md)
+compare, in \(K_0[h,k]/(h^n,k^n)\), \(n\ge3\), the elements
+\(h^{n-1}+k^{n-1}\) and \(\sum_{i=0}^{n-1}h^ik^{n-1-i}\).
+They have the same axial restrictions, indices \(n\) and last lengths one,
+but annihilator quotients of lengths \(2n-2,n\). For
+\(H=z^2y-x^3,\ K'=y^3-xw^2\), the reported supported classes modulo
+\((H^p,K'^q)\) are the kernel of multiplication by
+\((xy-zw)^{p+q-1}\). The reported rank 1330/1330 in degree 18 modulo
+1009 and 1000003 covers only \((a,b;p,q)=(12,12;7,7)\).
+For \(n=ab/4\ge3,\ p=q=n,\ a+b\le3n+3-5\lceil n/2\rceil\),
+the supported length-\(n\) control still has a cubic \(H-K'\) in its
+colon, impossible for CI generators of degrees at least five.
+These are bounded comparisons from the recovered note, not a general
+mixed-product theorem or a CI construction.

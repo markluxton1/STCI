@@ -129,6 +129,11 @@ curve. In this case \(M_Y\simeq H\oplus T\) is a rank-three vector
 bundle, and \(\operatorname{Fitt}_1(\omega_Y)\) cuts out the entire
 reduced \(C\) in \(Y\).
 
+Compare the [least degree, whole bundle and prescribed quotient tests](../equations/predecessor_residue_comparison.md#which-embedded-input-is-given)
+and [deletion of a marked copy](embedded_deletions.md#recovering-a-top-from-deletions).
+For a family the [three spaces of equations](source_specialization_and_linkage.md#three-spaces-of-equations)
+separate special generators from their lifts.
+
 ## A local multiplicity test at each shared singularity
 
 Choose any local parameter whose restriction to \(C\) is a

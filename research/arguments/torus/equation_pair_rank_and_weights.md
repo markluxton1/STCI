@@ -79,6 +79,76 @@ For sextics (2) gives the first graded cancellation degrees
 \(e=2\) case. Neither its success nor a degreewise rank drop certifies
 sole support or a full fixed-ideal classification.
 
+## What a first cancellation proves
+
+For adapted extremes \(Hf',Hg'\) with gcd \(H\),
+\(0<d=\deg H<\min(a,b)\), the [translate incidence argument,
+Proposition 5](../../investigations/proof-audit/dec31-source-reconciliation/earlier/translate_incidence_and_attracting_strata.md)
+uses **both** finite \(V(H)\cap V(f',g')\) and
+\(\gcd(H,\delta)=1\), \(\delta=\operatorname{in}_w(g'F-f'G)\).
+The initial ideal contains \((Hf',Hg',\delta)\). Generic localization
+and \((a-d)(b-d)+d(a+b-d)=ab\) exhaust the cycle as
+\([V(f',g')]+[V(H,\delta)]\). Despite the opening status line, the
+explicit dependency after Corollary 5b uses the eigenform exclusion
+only for its characteristic-zero contradiction to sole support.
+The elementary changes of generators do not prove recursive termination.
+
+Compare the [clean cancellation exact sequence](../torus_hilbert_boundary.md#clean-cancellation-and-residual-descent).
+For \(D_0\in(u,v)\) coprime to \(H\) that argument controls the cycle
+via the kernel \(S/(u,v)(-d)\) over \(S/(H,D_0)\) without requiring
+finite overlap. Neither argument needs the disputed general equality
+\((DA,DB,G)=(D,G)\cap(A,B)\) of the [VGIT passage](../../investigations/proof-audit/dec31-source-reconciliation/git-passages.md).
+For \(A=x,B=y,D=x+y,G=xy(z-w)\), \(D\in(A,B)\) defeats the
+height-three step. The restricted quartic-containing case is unresolved.
+
+The [sextic checks](../../investigations/proof-audit/dec31-source-reconciliation/nov17/sextic.md)
+retain weights \((0,0),(-1,0)\), symmetry for \((0,1)\) and a
+discriminant for \((-1,1)\). **The 153-pair assertion was withdrawn.**
+The [blowup tests](../../investigations/proof-audit/dec31-source-reconciliation/nov17/vgit.md)
+cover two examples in degrees 6–13. See the
+[replay and helper limitations](../../investigations/proof-audit/dec31-source-reconciliation/nov17/README.md).
+For a common quadric the [local ordinary blowup proof](../equations/common_quadric_resultant_blowup.md)
+requires coprime cofactors with nonzero restrictions whose common divisor
+has type \((h_1,0)\). The coefficient ideal is the square of the center
+ideal there, including higher contact. The global identification was withdrawn.
+
+### Other information lost by taking the limit
+
+These are provisional paper statements. [Intersection chains](../../investigations/proof-audit/source-recovery/dec07-17/papers/STCI-intersection-chains.pdf)
+(pp. 19–22) retain relative speeds of relations and claim exclusion of
+gcd **exactly** \(Q\) at either end for hypothetical sole pairs
+\((5,12),(6,8)\), including adapted generators. In the
+[boundary control](../../investigations/proof-audit/source-recovery/dec07-17/papers/STCI-chow-boundary.pdf)
+(p. 5) varying \(UK+\lambda VL\) in
+\((UV,UVQ+\tau(UK+\lambda VL))\) for distinct general integral \(U,V\)
+and compatible general \(K,L\) fixes the limiting cycle while changing
+the conormal line. A [single reduced orbit](../../investigations/proof-audit/source-recovery/dec07-17/papers/STCI-one-orbit.pdf)
+can accompany a moving triple and an external multiplicity-four line
+for an ordered quartic pair.
+
+For \(F=HN+sP,\ G=HM+sQ\) with smooth \(H\) of degree
+\(c\in\{1,2\},\ c<\min(a,b)\),
+coprime cofactors with residual disjoint from the center meeting \(H\)
+finitely, \((MP-NQ)|_H\ne0\), no pencil plane in \(H\), proper off zero,
+the [corrected cover](../../investigations/proof-audit/source-recovery/dec07-17/papers/STCI-four-sheeted-cover.pdf)
+(pp. 6, 10–12) compares a loss of \(c(a+b-c)-1\) Koszul directions
+with square-zero kernel on restriction. The discriminant **difference**
+is twice the loss. An absolute order requires a unit corrected
+discriminant. For two quadrics sharing a plane, a \(\mathbf P^8\) of
+cubics through the attachment is forgotten. Gluing the cubic cover to
+the residual line adds a square-zero fiber direction. The [quartic
+example](../../investigations/proof-audit/source-recovery/dec07-17/papers/STCI-four-sheets.pdf)
+changes incidence degrees within the same pencil.
+
+For a proper CI on smooth connected support over \(\mathbf C\),
+[stable contraction](../../investigations/proof-audit/source-recovery/dec07-17/papers/STCI-stable-contraction.pdf)
+(pp. 1, 3) uses general \(F-tP,G-tQ\) with \(P,Q\) having no common
+zero on the support, on \(QF-PG=0\). For its local ring \(A\) with
+normalization \(A^\nu\), the proposed \(tA^\nu\subset A\) gives
+images \(A/tA^\nu,A/t^2A^\nu\). Taking the latter image before the
+central fiber restores \(A/tA\) including the square-zero loss. This
+does not treat an arbitrary prescribed arc.
+
 ## The prime-ideal dichotomy
 
 For any prime homogeneous ideal \(P\), the condition \(DA,DB\in P\)

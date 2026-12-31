@@ -162,4 +162,9 @@ rank-one projection point.
 
 The [Macaulay2 companion](https://github.com/markluxton1/STCI/blob/5484e6f7760cee5f5512c01529856910007151e7/research/computations/verify_session_genus_one_211_interfaces_2026_10_10.m2) checks 42 identities over `QQ`, including net minors, derivative injectivity, divided basepoint, rank-two remainder and distinct extra image. The geometric argument establishes coverage over algebraically closed characteristic-zero fields. The [projection checker](https://github.com/markluxton1/STCI/blob/3a50e7675d965bd5fa15084189aaab750620bca3/research/computations/verify_session_genus_one_projection_2026_10_09.py) instead checks the uniform projection and an \(A_3+2A_1\) family; the [ribbon-net checker](https://github.com/markluxton1/STCI/blob/095b25c886c5df634187982507dfa66f2c7a15da/research/computations/derive_session_rnc_ribbon_net_2026_10_09.py) checks the net basis, derivatives and common-basepoint gcd.
 
+The [source comparison](../../investigations/proof-audit/dec31-source-reconciliation/nov15/README.md#corrections-to-retrieval-and-evidence)
+counts **42** checks after expanding the loops. The earlier figure 67
+was the line printing the count. This correction comes from inspection,
+without a new Macaulay2 replay. See the [fixed-center interface](../../frameworks/carrier-normalization/quartic_carrier_genus_one_and_ribbon_nets.md#18-the-genus-one-211-partition-and-fixed-center-caution).
+
 The intermediate conductor-contact partitions \([4],[3,1],[2,2]\) are excluded by the [repeated-partition proof](genus_one_ribbon_partition_proofs.md). Genus-two normalizations and higher carrier degrees are outside this argument.

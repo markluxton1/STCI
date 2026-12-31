@@ -190,6 +190,35 @@ This produces an actual, explicitly marked nonnormal anticanonical surface
 associated to the quartic. It is not a containing surface in the original
 \(\mathbf P^3\), and no fixed-carrier STCI result is transported to it.
 
+### Descent of symbols through the doubled conductor
+
+A [provisional refinement, §5](../../investigations/proof-audit/dec31-source-reconciliation/pages/explorations.md#5-adjunction-and-descent-on-the-contracted-exceptional-surface)
+identifies the downstairs conductor in \(\mathcal O_\Sigma\) with
+\(\mathcal I_\Gamma^2/(\operatorname{eq}\Sigma)\). Indeed, restrict
+\(\mathcal O_B(-2Q')\) to \(E\). Its kernel
+\(\mathcal O_B(-2L+Q')\) pushes forward to \(\mathcal O_V(-2)\)
+with zero first higher image by the exceptional sequence and
+\(\mathcal O(-1)\) on the ruling fibers. Thus the image of
+\(\mathcal I_\Gamma^2\) is exactly
+\(\nu_*\mathcal O_E(-2B_0)\). The
+[conductor square](https://www.numdam.org/item/BSMF_2003__131_4_553_0/)
+tests restriction to **all** of \(2B_0\) against that first
+neighborhood of \(\Gamma\), including the two ramification values.
+
+For a symbol of order \(r\) and degree \(a\) write \(e=a-3r\ge0\)
+and \(k=a-2r\). Multiply by the boundary section to power \(e\)
+to obtain a section of \(kL|_E\). When \(e=0,1\), the proposed
+descent test suffices as a descended section lifts to \(V\) by
+\(H^1(V,\mathcal O_V(k-2))=0\) for \(k\ge1\) (the constant case
+is immediate). For \(e=1\) it already vanishes on \(\Gamma\).
+For \(e\ge2\) all symbols lift with the required conic order by
+the separate [quadric vanishing](../equations/global_equation_jets.md#exact-global-freedom)
+\(H^1(\mathcal I_C^{r+1}(a))=0\). This explains the changes
+in [actual symbol codimension](../equations/global_equation_jets.md#actual-leading-symbols-a-small-degree-margin-removes-the-first-obstruction)
+at the first two degrees. The fixed image here differs from the
+[joining-line contraction](../torus/joint_endpoint_projection.md#descent-of-jets-and-gluing-on-the-broken-quadric),
+where separate endpoint divisibility still leaves a global gluing test.
+
 ## 4. Residual curves and the two different ways a curve can disappear
 
 The [symbol attachment refinement and sextic slack control](../../results/connected_normal_directions.md#what-the-cubic-contraction-misses-in-the-attachment-count) compare the contracted residual cycle with the demand visible in its normal symbols.

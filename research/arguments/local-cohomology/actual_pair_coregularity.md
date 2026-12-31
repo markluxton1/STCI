@@ -47,6 +47,14 @@ interprets the defect as functions on the residual complement that fail
 to extend over the actual intersection. It is not a normal-symbol
 defect inferred from a dimension comparison.
 
+For the [fixed embedding](../curve/fixed_quartic_geometry.md#from-the-embedding-to-an-actual-pair)
+the vanishings above hold. Even the quadric and a cubic separately
+coregular on \(M\) can leave a double ruling together. The second
+test uses \(K_f\). In contrast, a
+[common quartic ancestor](../../frameworks/local-cohomology/open_quartic_ancestors.md#the-provisional-two-chart-exclusion)
+would have generic length three and residual degree four. A decision
+for those two targets alone cannot decide simultaneous coregularity.
+
 ## What a supported conductor can and cannot retain
 
 Every finite module supported inside the affine cone \(V(I)\) is

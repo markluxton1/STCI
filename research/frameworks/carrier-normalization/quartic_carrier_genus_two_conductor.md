@@ -42,6 +42,16 @@ For positive even \(k_t\), the full exceptional correction is integral and suppo
 
 The distinct [three-center analysis](../../arguments/carriers/genus_two_bisection_three_center_proof.md) classifies all permitted original fiber types and forced exceptional graphs for \(k_t=3\): \(A_3\), \(D_4\), or \(D_n\) (\(n\ge5\)). The nonreduced \(D_n\) case satisfies the rational intersection equations, so numerical negativity alone does not exclude it. An **integral anti-nef uniformizer cycle** with contact coefficient one fails at the trivalent fork. Thus \([3,1]\) is excluded within that conditional argument, leaving \([1,1,1,1]\) at this stage. The focused proof preserves the exact center histories and coefficient calculations.
 
+For \([1,1,1,1]\) there is a [separate historical proposal](../../investigations/proof-audit/dec31-source-reconciliation/nov15/four-single-blowups.md#separate-proposal).
+It would use four simple discriminant zeros of the \((2,2)\) double cover
+to place the four blown-up nodes on its ramification curve. Its transform
+would give an irreducible genus-one anticanonical divisor, incompatible
+with a split rational conductor if these were the same divisor. The local
+audit of three centers did **not** check the global identification with
+the entire conductor or the effect of horizontal contractions. The
+[global ribbon obstruction](#1-genus-two-bisection-global-ribbon-contradiction-and-distinct-conductor-algebra)
+is independent of this proposal.
+
 ## 5. Genus-two marked section case
 
 ### Free-chain exclusion when the marked prime is absent

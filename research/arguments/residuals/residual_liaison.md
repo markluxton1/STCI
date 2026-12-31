@@ -570,6 +570,10 @@ This description assumes an actual initial pair with planar residual.
 
 ### Specializing the last residual quartic
 
+The [incoming family and its converse](primary_specialization.md#the-incoming-family-and-its-converse)
+explain which prior family of primary parts suffices to lift the
+special generators, and how this differs from a partial collision.
+
 Let \(\mathcal W\subset\mathbf P^3_R\) be a flat family of proper
 degree-\((a,b)\) complete intersections over a DVR \(R\) over \(k\), all
 containing \(C_R\). Suppose its generic fiber has multiplicity \(ab/4-1\)

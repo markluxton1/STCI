@@ -35,8 +35,10 @@ all-stage and endpoint controls.
 ## Mathematical scope and interfaces
 
 The [finite direction reduction](../../results/quartic_ancestor_direction_reduction.md)
-applies to the specified quartic test; the
-[two-target equations](open_quartic_ancestors.md) remain unresolved.
+leaves the line and curve for the specified quartic test.
+A [later proposed exclusion](open_quartic_ancestors.md#the-provisional-two-chart-exclusion)
+uses ten necessary vanishings on the full lower-correction space.
+Its status is provisional. It does not treat higher multipliers.
 The [polynomial-dual argument](../../arguments/local-cohomology/polynomial_duals_and_affine_pencils.md)
 and [all-stage obstructions](../../arguments/local-cohomology/local_cohomology_ancestor_obstructions.md)
 apply to their stated families, not arbitrary multipliers.
@@ -55,9 +57,8 @@ condition, and the zero-symbol case \(q^2\) would give even generic
 length. This excludes every intrinsic eigenquartic from the pencil.
 Translated \((3,1)\) pencils exist, and each contains a weight-four
 generator. Any surviving quartic ancestor
-therefore has residual support outside the translated family. The two
-lower multiplication equations on the interior direction locus remain
-open. [Generic length](../../arguments/local-cohomology/direction_and_apolarity.md#2026-10-05-localcoh-generic-length)
+therefore has residual support outside the translated family. The later two-chart proposal tests both lower targets
+on this interior locus. [Generic length](../../arguments/local-cohomology/direction_and_apolarity.md#2026-10-05-localcoh-generic-length)
 · [Eigenquartics and the ancestor direction](../../arguments/local-cohomology/direction_and_apolarity.md#why-a-translated-quartic-cannot-be-the-ancestor-residual)
 
 ## Bridges

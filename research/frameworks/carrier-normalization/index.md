@@ -34,6 +34,11 @@ the actual polarization, and descent across the full conductor. A numerical
 class relation upstairs is necessary, but need not descend to an equation on
 the nonnormal carrier.
 
+The [fixed embedding and actual-pair test](../../arguments/curve/fixed_quartic_geometry.md#from-the-embedding-to-an-actual-pair)
+explain why passing to a factor preserves the existence question and why
+equality of cycles alone does not identify a prescribed scheme. Distinguish
+a fixed carrier, replacement of that carrier, and a prescribed embedded cut.
+
 The companion developments [carrier descent](carrier_descent.md),
 [degree exclusions](degree_exclusions.md), [technical proof interfaces](quartic_proof_interfaces.md),
 [normalization and phase comparisons](normalization_conductor_projection.md), and
@@ -43,19 +48,60 @@ their cited sources. The full-inverse-support and descent questions below remain
 
 ## Varying the carrier and the cut
 
-For unrestricted existence in characteristic zero one may change
-the ideal by [power replacement](../../arguments/carriers/general_surfaces_and_deep_jets.md).
-This permits integral surfaces smooth off the curve, with resolved
-irregularity zero. On these the [corrected numerical relation](../../results/branch_leading_coefficients.md)
-with all branch orders positive suffices after a power. The
-[auxiliary pencil comparison](../../results/branch_pencil_variation.md)
-tests prescribed proportions by moving leading ratios. A
-[divided first normal form](../../results/normal_symbol_pencil.md)
-can expose additional poles where entire fibers occur. The
-[unrestricted criterion](../../results/unrestricted_pencil_test.md)
-and [optimal lower and upper bounds](../../results/optimizing_the_socle.md)
-state exactly which proportions suffice. A fixed finite set of pencils
-need not certify the numerical relation.
+Over an algebraically closed field of characteristic zero,
+[R-0204](../../results/unrestricted_pencil_test.md#statement) and
+[R-0212](../../results/optimizing_the_socle.md#statement) give an
+**equivalence for unrestricted existence**. It suffices and is necessary
+to find **one** integral degree-\(a\) carrier smooth off \(C_0\), with
+\(H^1(T,\mathcal O_T)=0\) on a smooth projective resolution of its
+normalization, satisfying the following test. For all prime curves
+\(\Gamma_i\) above \(C_0\), let \(M_i\) be their numerical pullbacks to
+\(T\), \(f_i\) their degrees over \(C_0\), \(e_i=v_i(I_{C_0})\) and
+\(p=\sum_i f_i e_i\). Require \(a\ge4p\) and
+\[
+ K\cap\ker L\ne\varnothing,\qquad
+ K=\{x_i\ge e_i:\textstyle\sum_i f_i x_i=a/4\},\qquad
+ L_{ij}=16 f_i f_j/a-M_i\cdot M_j .
+\]
+There is no generic regularity assumption on \(C_0\). Starting with an
+integral factor \(F\) and opposite equation \(G\), the
+[replacement](../../arguments/carriers/general_surfaces_and_deep_jets.md#retaining-a-mate)
+\(G^N+DF\) for large \(N\) and general \(D\) changes the scheme and
+places the normalized orders of \(F\) in this simplex. In reverse, a
+rational kernel ray [gives a mate after scaling](../../results/branch_leading_coefficients.md#recovering-the-equation).
+No such surface is known here.
+
+Equivalently, for **every** [auxiliary pencil](../../results/branch_pencil_variation.md#scope)
+of independent degree-\(j\) restrictions with matching positive branch
+orders \(s_i\), let \(u_i\) count poles of their leading ratio on the
+smooth branch model. Put \(\Delta=aj-4\sum f_i s_i\). Require
+\[
+ V=\sum_i e_i u_i+(a/4-p)\min_i(u_i/f_i)-\Delta\le0.
+\]
+The [branch bound](../../results/branch_pencil_variation.md#statement)
+\(u_i-4f_i\Delta/a\le(Ls)_i\) allows common leading zeros.
+Simultaneous approximation on all branches and compact minimization
+give one violating pencil if \(K\) misses the kernel. This excludes
+these proportions on this carrier. Other proportions may survive.
+The [divided first symbol](../../results/normal_symbol_pencil.md)
+is a particular pencil, with poles from uncovered fiber zeros.
+
+The [optimization identity](../../results/optimizing_the_socle.md#scope)
+already holds with normality off \(C_0\), before imposing irregularity
+zero. Independently of the pencil take a nonzero degree-\(d\) restriction
+with orders \(n\), \(n/r\in K\) for an integer \(r>0\),
+\(\sum f_i n_i\ge2\). Let \(A\) be the length of the intersection of
+the reduced quartic with the actual linked residual, of degree \(a(d-r)\).
+Then
+\[
+ \inf_{r,G}\frac{A-4(d-r)}r
+ =\min_{x\in K}\max_i\frac{(Lx)_i}{f_i}
+ =\sup_{P,Q}\frac{V}{\sum_i f_i s_i}\ge0 .
+\]
+Positive residual degree may be required. Zero is equivalent to the kernel
+test and is attained on the left under the stated vanishing of \(H^1\).
+An infimum of zero across different carriers or finitely many successful
+pencils does not give existence. Neither argument bounds the witness degrees.
 
 Under [deep changes](../../results/high_order_surface_intersections.md)
 of surface, compare the [location of the zeros](../../results/special_multipliers_and_residual_contact.md)
@@ -67,14 +113,26 @@ can concentrate contact on a moving curve. Compare changes at
 [old singular fibers](../../arguments/carriers/changes_at_old_fibers.md)
 and the [family with prescribed singularities](../../results/moving_prescribed_singularities.md).
 
-To keep a specified cut, the [socle line](../../results/socle_and_branch_variation.md)
-also measures its local generation. Given its predecessor on the
+For a **given pure** \(Z\subset X\) of cycle \(m[C_0]\),
+\(m=ab/4\ge2\), Cartier at the generic mark on an integral carrier,
+[R-0207](../../results/socle_and_branch_variation.md#statement) needs
+neither normality off \(C_0\) nor vanishing irregularity. The socle line
+\(S\) and the generic equation's branch orders \(n\) obey
+\[
+ \deg S-[14-4(a+b)]\ge\max_i(Ln)_i/f_i\ge n^\top Ln/m\ge0.
+\]
+Zero excess is equivalent to a degree-\(b\) cut on that carrier. It
+excludes isolated inverse points as well. Compare the
+[least-degree test on a given embedded multiple](../../results/least_surface_socle_bound.md),
+which varies the carrier, and the [actual attachment formula](../../results/residual_attachment_and_socle.md).
+Given the predecessor on the
 surface, use the [product of ideals](../../results/carrier_predecessor.md)
 or, when the predecessor ideal is invertible over the relevant
 algebra, the [partial normalization and double curve](../../results/partial_normalization_predecessor.md).
 The [generic quadric pencil](../../arguments/carriers/branch_conductor_and_pencil.md)
 retains the marked local ring and off-curve descent for questions in
-a prescribed degree.
+a prescribed degree. The proposed [one rational mark variant](../../arguments/carriers/branch_conductor_and_pencil.md#one-rational-mark-and-seven-deleted-points)
+changes the pencil and retains the full field \(k(C_0)\).
 
 ## Normalization and full inverse support
 
@@ -95,6 +153,19 @@ conductor structure can impose descent conditions invisible on the reduced
 double locus. A class-group relation alone is not a mate. See the
 [fixed-carrier conductor criterion](../../results/fixed_carrier_conductor_criterion.md)
 and [descent algebra](../../arguments/carriers/conductor_descent_algebra.md).
+
+[Hartshorne–Polini, Proposition 7.1](https://arxiv.org/pdf/1301.3222)
+uses an integral surface meeting the marked integral curve in its
+singular locus at only finitely many points. A positive multiple of the
+curve equals a positive hyperplane multiple in the almost-Cartier class
+group exactly when a mate exists. This formulation does not cover a
+surface singular along the entire mark. With a mate and generic regularity
+along a smooth sole support in characteristic zero, [R-0133](../../results/normalized_sectional_genus_adjunction.md)
+identifies the **reduced** inverse mark with that support. It leaves
+the full inverse scheme distinct. For this quartic the numerical square
+minus the strict square minus the relative canonical intersection is
+\(8(g+1)/a-2\ge0\) on the minimal resolution, for normalized sectional
+genus \(g\). No Gorenstein normalization is needed.
 
 The [normalized Hodge matrix and local almost-Cartier test R-0114](../../results/normalized_hodge_almost_cartier_monoid.md) now unify fixed-carrier existence whenever the marked generic points are regular. Conductor geometry remains essential to computing the downstairs relations from the normalization; the entirely-thick generic case is outside the almost-Cartier test. The [actual local power–socle theorem](../../arguments/carriers/normal_carrier_symbolic_torsion.md#normality-is-unnecessary-the-actual-almost-cartier-power-theorem) removes normality from the characteristic-zero local defect bounds and all-index-at-most-four exclusion, independently reconstructed on November 23, 2026 at the scope recorded in the linked proof owners. For specified
 normal hypersurfaces in arbitrary characteristic, the [normal singleton corollary R-0113](../../results/normal_carrier_hodge_and_exact_index.md) is a Q-Cartier and self-intersection test; realizing its numerical equality on an
@@ -201,10 +272,11 @@ claims all-mate exclusion for every integral quintic. The following
 coverage concerns the repository's independently established proofs, not
 the absence of a broader external claim. Full preprint verification
 remains outstanding.
-[Gorenstein-normalized
-nonnormal quintics](../../arguments/carriers/quintic_gorenstein_normalizations.md)
-and [toric-normalized quintics](../../arguments/carriers/quintic_toric_center_incidence.md)
-are excluded in **every mate degree**.
+[Gorenstein-normalized nonnormal quintics](../../arguments/carriers/quintic_gorenstein_normalizations.md)
+are excluded in **every mate degree**. For toric normalizations the
+[combined route R-0075](../../results/toric_quintic_carrier_exclusion.md#review)
+claims the same scope, with review pending. The single-center computation
+and specialized identities have narrower coverage.
 The normal [globally ADE quintic theorem](../../arguments/carriers/quintic_octic_ade_cover_and_triple.md)
 excludes the specified \((5,8)\) case,
 not every normal quintic mate.
@@ -237,7 +309,7 @@ five-parameter construction. The characteristic-zero search excludes one
 entire parameter line at this support test. For the rest of the family, a
 birational fiber with full inverse support and an actual descending power
 are still needed to produce a mate. See the
-[elliptic carrier case](open_carrier_cases.md#full-inverse-support-in-the-elliptic-construction).
+[elliptic carrier case and power test](open_carrier_cases.md#full-inverse-support-in-the-elliptic-construction).
 The [actual contact and spectral comparison](../../arguments/carriers/elliptic_contact_and_spectral_comparison.md)
 retains every \(g=\operatorname{length}(Z\cap E)\in\{0,\ldots,4\}\):
 the vertical divisor has degree \(12+g\), while the horizontal trace
@@ -332,6 +404,13 @@ questions just described.
 
 ## First-graph geometry of the normalization branches
 
+The [singularity and exceptional-cut comparison](../../arguments/carriers/singularities_and_exceptional_cuts.md)
+separates the accepted shared-point result from the proposed local period
+and strict-transform tests. Two routes to the latter use either an
+integral **whole scheme cut** or a coprime full generic ordinary initial
+CI with an actual first kernel line subbundle. Their common rank argument
+does not extend all the additional integral-cut conclusions.
+
 The [normalized branch matrix and principalization theorem](../../arguments/carriers/numerical_surface_pullback.md#branch-valuations-and-the-actual-first-blowup) supplies a common first test of generically thick carriers: decompose the marked-ideal Hodge gap into branch imbalance and exceptional energy. No-vertical singleton or single-root carriers are excluded in every degree; exactly two no-vertical inverse branches force numerical intersection and normalization-index restrictions. The [ruling cluster divisibility](../../arguments/carriers/numerical_surface_pullback.md#cartier-test-divisors-and-the-degree-three-per-order-boundary) extends both split-sextic rows to every degree-three-per-order boundary with two degree-one inverse branches, excluding Cartier low branches and forcing the same two partition patterns scaled by the order. At an arbitrary vertical point, the branchwise excess must supply the actual exceptional correction. These new deductions connect the normalization relation lattice to the reduced-support first graph; they do not identify it with the full-ideal Rees data or eliminate off-support conductor descent. The scoped correctness reconstruction of November 23, 2026 is recorded at the linked proof owners.
 
 The [strict-carrier and finite-graph comparisons](../residual-construction/index.md#strict-carrier-compression-and-marked-finite-transfer)
@@ -345,7 +424,10 @@ structures on the original quartic.
 
 ## Distinct sextic directions
 
-The older sextic investigation concerns a **split first normal cone**:
+The [sextic incidence comparison](../../arguments/carriers/sextic_incidence.md)
+distinguishes the accepted residual gcd bound, provisional direction
+reductions and exceptional rank conditions from tests on a single carrier
+or a fixed limit. The older sextic investigation concerns a **split first normal cone**:
 two distinct first-normal sections, rather than splitting in the auxiliary
 quadratic cover. Its fixed ramified specimen is excluded, while a different
 one-parameter line remains for normalization and conductor analysis.

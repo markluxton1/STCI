@@ -92,3 +92,18 @@ not supply the first unmarked lift or address variation of earlier lifts.
 The two examples already differ at level two. Their ambient range grows
 with degree but ends before the uniqueness threshold and well before the
 required level \(3e\). Neither a terminal pencil nor sole support follows.
+
+## Related finite realization and terminal comparison
+
+The fixed-lift codimension does not determine the codimension of the union over moving
+previous lifts. The extension domain and the offsets remain to be determined. The
+[finite realization of an existing tower](../arguments/equations/exceptional_tower_degree.md#realizing-a-given-finite-tower)
+for \(1\le n\le v+1\) allows both degree-\(4e\), order-\(e\) forms to be
+chosen afresh, independently of the fixed-lift trace criterion. It is a
+working deduction with independently reconstructed proof in that range,
+not an existence or relative-family theorem for towers. For a hypothetical
+singleton pair with integral full cut, [R0153](integral_exceptional_cut.md)
+at \(a=b=4e\) only gives \(\mathcal O_D(-4e,4e)\simeq\mathcal O_D\) and
+terminal depth \(3e\). The [strict-rank terminal screen](../investigations/contact-and-singular-carriers/exceptional/strict_rank.md#the-strict-numerical-contradiction)
+in I0010 is a separate provisional investigation deduction with stronger
+actual-pair hypotheses.

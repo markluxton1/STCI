@@ -6,6 +6,11 @@ The fixed marked system is \(C=[s^4:s^3t:st^3:t^4]\), over an algebraically clos
 
 <a id="special-lines-planes-research-note"></a>
 
+The [ambient first neighborhood](fixed_quartic_geometry.md#from-the-embedding-to-an-actual-pair)
+explains why the ruling coordinate used below need not extend off the quadric.
+For actual pairs, [shared singularity](../../results/shared_singularity.md)
+requires a separate polar argument and does not prescribe an endpoint.
+
 ## Geometry, local lengths and the universal incidence algebra
 
 ## 2. The quadric explains the special lines

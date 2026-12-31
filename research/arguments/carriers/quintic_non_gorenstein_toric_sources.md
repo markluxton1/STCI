@@ -3,13 +3,12 @@
 Work over an algebraically closed field of characteristic zero. The
 full proofs below construct a normal non-Gorenstein degree-five surface,
 its marked rational normal quartic and an actual quartic root upstairs.
-They prove the general conic-ruling restriction and exhaust the possible
-polarized toric normalizations and marked curves of a quintic mate.
 One explicit projection is excluded by its entire inverse scheme.
-The [relative-center calculation](quintic_toric_center_incidence.md)
-excludes every admissible projection center by full inverse support.
-Thus the conic-ruling and source classification below exclude every
-mate on an integral quintic with toric normalization.
+The conic-ruling restriction, marked classification and
+[relative-center calculation](quintic_toric_center_incidence.md) form
+the proposed all-mate exclusion. Review of that
+[combined route](../../results/toric_quintic_carrier_exclusion.md#review)
+is pending. The scoped source checks are recorded below.
 
 ## 1. Why this source remains relevant
 
@@ -363,15 +362,14 @@ not all projections of X or all genus-two carriers.
 
 The [relative-center proof](quintic_toric_center_incidence.md) varies
 the center while requiring the marked rational normal quartic to map
-projectively to fixed C0. Sections 4.1–4.2 make this reduction exhaustive
-for toric quintic normalizations of a hypothetical mate. The proof
-excludes the entire one-infinity chart, the general finite centers and
+projectively to fixed C0. Its all-center claim requires the reduction
+in §§4.1–4.2 to be exhaustive for hypothetical mates. It treats the entire one-infinity chart, the general finite centers and
 all exceptional finite loci, retaining both marked endpoints, parameter
 poles and degree drops. The [last elimination](quintic_toric_center_incidence.md#exact-elimination-on-m0)
-excludes every parameter on the remaining M locus. Every admissible center
-therefore fails full inverse support, which prevents descent of every
-power of the upstairs section. Non-toric, non-Gorenstein normalizations
-remain open.
+checks specialized fibers on the remaining M locus. If these exhaust
+the locus as claimed, the resulting failure of full inverse support
+prevents descent of every power. Non-toric, non-Gorenstein normalizations
+lie outside this argument.
 
 ## Exact support, characteristic and review scope
 
@@ -409,5 +407,5 @@ characteristic.
 
 The construction shows that canonical index five, the fixed marked
 quartic and a global root with divisor 5c can coexist on a normalization.
-Full inverse support fails for every admissible projection of this
-marked source.
+Full inverse support is already a further constraint, as the explicit
+projection shows. See the [scope of the all-center claim](../../results/toric_quintic_carrier_exclusion.md#review).

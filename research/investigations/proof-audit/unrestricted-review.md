@@ -1,5 +1,7 @@
 # Evidence behind the unrestricted roadmap
 
+**Historical decision record.** Following the December 31 mathematical integration, the [unresolved interfaces](open-items.md#unresolved-mathematical-interfaces) and [cross-framework map](../../MAP.md#eleven-perspectives-on-the-same-equations) give the mathematical account. The prior strategic choices below have not been reassessed; no new priorities are implied. The mathematical proof references retain their respective scopes.
+
 The [roadmap](unrestricted-roadmap.md) asks how an actual pair could
 put all its intersection on the fixed smooth quartic in characteristic
 zero. Its priority is a proposed research direction. The positive and

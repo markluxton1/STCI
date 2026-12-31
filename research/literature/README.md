@@ -667,10 +667,8 @@ are independent in the class group.
 
 For quintic carriers, Andreatta–Sommese's sectional-genus classification
 describes polarized surfaces. The fixed quartic and its projection center
-require additional data. The repository's marked toric classification and
-inverse-image calculation supply those data and exclude every mate on
-an integral quintic with toric normalization. [External hypotheses and their application](../arguments/carriers/quintic_non_gorenstein_toric_sources.md#1-why-this-source-remains-relevant) ·
-[Repository theorem](../results/toric_quintic_carrier_exclusion.md)
+require additional data. The marked toric classification and inverse-image calculation aim to exclude every mate on integral quintics with toric normalization. Review of that combined proof is pending. [External hypotheses and their application](../arguments/carriers/quintic_non_gorenstein_toric_sources.md#1-why-this-source-remains-relevant) ·
+[Pending combined proof](../results/toric_quintic_carrier_exclusion.md)
 
 **Ample divisors on the graph.** Cotner–Zavyalov, Theorem 3.2.2 (same reference), gives the low-degree finite-coefficient Lefschetz comparison for an ample Cartier surface in a smooth proper threefold with affine complement. In characteristic zero the Kummer sequence implies saturation of the ambient Picard restriction when the ambient Picard group is torsion-free; normality of the surface is unnecessary. The [strict-carrier compression LC1–LC4](../arguments/residuals/strict_carrier_picard_compression.md#lefschetz-compression-on-ample-strict-carriers) uses this established theorem on the blowup, where the Picard group has rank two, plus an explicit graph cohomology vanishing to lift the compressed Cartier divisor to an actual homogeneous mate. This is an application of Lefschetz, not an assertion that the ample surface's entire Picard group comes from the blowup. The LC1–LC4 application is covered by the scoped independent reconstruction in its proof owner.
 

@@ -38,3 +38,5 @@ The minimal-resolution sign does not require a Q-Gorenstein normalization. The a
 ## Review
 
 The #210 reconstruction checked the normalization and finite duality, numerical adjunction, polarization and discrepancy sign. The #214 geometry/literature review used this scoped identity; the low-genus applications retain their separate hypotheses. See the [six-perspective review and findings on PR #214](https://github.com/markluxton1/STCI/pull/214#pullrequestreview-6200821431) and the corrected integrated head `147e8053` for the review evidence. Acceptance is confined to the stated proof route.
+
+The isomorphism in the statement is of the **reduced** inverse mark only; it does not identify the full scheme-theoretic inverse or remove conductor gluing requirements. Compare [fixed-carrier descent](../arguments/carriers/fixed_carrier_descent_and_cartier_models.md).

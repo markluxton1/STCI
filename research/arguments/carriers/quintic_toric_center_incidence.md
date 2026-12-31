@@ -4,7 +4,15 @@
 
 Fix the embedded rational quartic
 `C0=[u^4:u^3v:uv^3:v^4]` over an algebraically closed field of
-characteristic zero. Every admissible projection of a marked toric
+characteristic zero. **Combined proof review pending** for
+[R-0075](../../results/toric_quintic_carrier_exclusion.md#review). The
+[computations](#5-exact-computational-evidence-and-scope) check specified
+identities and specialized gcds. The reduction from every hypothetical
+mate to the marked source and coverage of the last center locus are
+separate proof obligations. The [degree table](../../frameworks/carrier-normalization/degree_exclusions.md#50-coverage-by-carrier-degree-complete-all-mate-classes-and-gaps)
+distinguishes this route from the Gorenstein-normalization exclusion.
+
+**Claim.** Every admissible projection of a marked toric
 quintic normalization has an extra inverse point over C0. Consequently
 no integral quintic with toric normalization can carry a mate for C0.
 The argument leaves the unrestricted STCI question open.
@@ -284,16 +292,17 @@ five only on (3), where `w_5=dN` is nonzero; the finite cases with
 `dN=0` were already treated in §2. The verifier checks that the
 squarefree part of each specialized gcd divides the specialized gate
 `Delta*K0*d*N*U0*V1*V2`. An independent replay checked the signs,
-projection and specialized exclusions. This closes the last finite-center
-incidence. Together with the one-infinity boundary in §3, it excludes
-full inverse support for every admissible toric center.
+projection and specialized exclusions. The inference to every admissible
+center also requires exhaustion of the finite locus by those fibers
+and the one-infinity boundary in §3. See the
+[pending combined review](../../results/toric_quintic_carrier_exclusion.md#review).
 
 ## 5. Exact computational evidence and scope
 
 The [finite-center program](../../computations/quintic_toric_finite_centers.py), [coefficient input](../../computations/quintic_toric_finite_centers.json), and [one-infinity boundary program](../../computations/quintic_toric_boundary_centers.py) record the exact polynomial calculations. The [three-curve specialization certificate](https://github.com/markluxton1/STCI/blob/719e47f452b5286a794731637df5c086b068bad5/research/computations/quintic_toric_exception_centers.py) and [independent specialization audit](https://github.com/markluxton1/STCI/blob/719e47f452b5286a794731637df5c086b068bad5/research/computations/quintic_toric_exception_audit.py) establish the stated exclusions under \(\Delta K_0dN\ne0\). Their exact source versions were previously checked; these files have not been rerun in this consolidation.
 
 The JSON preserves the coefficients and the intermediate four-curve
-necessary gate. Section 4 tests all four curves and completes the
+necessary gate. Section 4 treats all four curves in the proposed
 exclusion. The obstruction is an actual extra point in the inverse of C0,
 so it applies to every power of the upstairs section and every mate degree.
 The marked-source classification covers toric normalizations. The

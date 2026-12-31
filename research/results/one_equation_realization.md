@@ -237,3 +237,5 @@ estimate was checked separately through the Koszul filtration and
 reciprocal colength in the actual local ring. The image
 dichotomy is for individual embedded curves. No codimension in
 a parameter space follows from it alone.
+
+The exact rank dichotomy is for the specified bundle and, for a predecessor, the generically Gorenstein enlargement. It is not a rank test on an arbitrary polynomial subspace or a claim that the required input exists. Compare [R0209](least_surface_socle_bound.md), the [actual family converse](moving_predecessor_and_attachment.md#starting-with-a-family-of-primary-parts), and the [comparison of embedded inputs](../arguments/equations/predecessor_residue_comparison.md#which-embedded-input-is-given).

@@ -411,3 +411,5 @@ the passage from the leading restrictions to Cartier generation, and
 the Picard inputs on the full hypersurface. The genus conversion uses
 local Gorensteinness. The degree test for an extension uses the
 actual embedded quotient, as detailed in the linked comparison.
+
+The equality criterion is an exact recognition theorem on a supplied pure embedded curve, not a proof that a curve attaining equality exists. Compare the separate [one-generator criterion](one_equation_realization.md) and the [unrestricted existential replacement criterion](unrestricted_pencil_test.md). Their domains are different; compare the [three embedded inputs](../arguments/equations/predecessor_residue_comparison.md#which-embedded-input-is-given).

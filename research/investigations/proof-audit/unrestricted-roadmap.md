@@ -1,5 +1,7 @@
 # How can two surfaces meet only along the fixed quartic?
 
+**Historical decision record.** Following the December 31 mathematical integration, the [unresolved interfaces](open-items.md#unresolved-mathematical-interfaces) and [cross-framework map](../../MAP.md#eleven-perspectives-on-the-same-equations) give the mathematical account. The prior strategic choices below have not been reassessed; no new priorities are implied. The mathematical proof references retain their respective scopes.
+
 The unrestricted characteristic-zero STCI question for
 \(C=[s^4:s^3t:st^3:t^4]\) remains open. This is a synthesis of the
 December 24 investigations and December 28 source recovery, not a new

@@ -4,6 +4,22 @@
 
 For a>=5, [R-0169](../../results/fixed_quadric_residual_jacobian.md) excludes every normal lift over a dense open of smooth transverse R in quadric cuts C+R. The remaining problem in this normal order-one sector is whether a **special** residual with a permitted weighted divisor class has an actual lift attaining the Hodge target. [R-0168](../../results/fixed_quadric_symbolic_growth.md) excludes some first-layer strata via visible smooth contacts and shows that finite low-order prefixes cannot determine the slope uniformly in degree. Singular residuals, higher quadric multiplicity and nonnormal lifts require separate arguments; no all-degree carrier exclusion follows.
 
+Here the field is \(\mathbf C\) and \(R\) has type \((a-1,a-3)\).
+For smooth transverse \(R\), writing \(k_i\) for the actual indices at
+\(p_i\in R\cap C\) and \(m=\operatorname{lcm} k_i\), a mate forces
+\[
+ \sum 1/k_i=8-16/a,\qquad
+ \mathcal O_R\big(\textstyle\sum(m/k_i)p_i\big)\simeq\mathcal O_R(4m/a).
+\]
+On a normal lift with \(C\) Q-Cartier, the residual symbolic slope is
+\(8-C^2\), reaching \(8-16/a\) exactly for a mate. Even with fixed section
+and derivative, \(n\) residual schemes can agree while the slopes differ
+for \(a\ge n+4\). Another comparison uses [the translated quartic pencil](../../arguments/carriers/quartic_pencil_contact_slopes.md).
+Although \(F+\lambda q^2\) fixes the quadric cut and first symbol, the
+maximum central order is \(\lfloor3b/5\rfloor\), while \(15m+n\le8b\)
+on noncentral members for the two marked multiplicities. Both examples
+keep more information than a support or first-symbol comparison.
+
 ## Boundary-valuation generalization
 
 The [fixed-sextic all-degree theorem](../../results/ci_fixed_sextic_jet_rigidity.md) proves a positive residual-degree bound on one explicit integral sextic by working on an affine chart of its normalization. The open question is **not** to repeat its degree-by-degree jet calculations on more specimens. It is to identify a geometrically defined class of carriers for which the [conditional boundary criterion](../../results/ci_fixed_sextic_jet_rigidity.md#conditional-interface-for-other-carriers) can be checked uniformly: (i) a globally principal marked preimage and actual factorization \(g=Q^nP\), (ii) boundary valuations with controlled degree-dependent poles, and (iii) no nonzero regular \(P\) with strictly positive order at all selected boundaries. The generic intersection multiplicity and residual-degree inequality must then be established separately.
@@ -46,8 +62,10 @@ determinant images for \(a,b\ge5\) with \(a+b\ge11\). These statements
 do not impose the later contact equations. The [uniform fourth-coefficient
 test](../../arguments/carriers/sextic_ade_reduction.md#sharp-length-five-for-pencils-with-a-quadric-divisible-member)
 gives a sharp length bound of five for proper pencils with a first-order
-member and dependent quadric restrictions. Continue the length-nine test
-on pencils with independent quadric restrictions. For a proper pair,
+member and dependent quadric restrictions. Independent quadric restrictions are the remaining test at this stage.
+The [later principal-parts proposal](../../arguments/carriers/sextic_incidence.md#separate-reductions-on-the-saturated-layers)
+would rule out \(D_2=0,\ell=6\), hence this ADE branch. It remains
+an investigation deduction. For a proper pair,
 length nine exhausts degree 36. The triple reduction uses the general-pencil
 ADE hypothesis. The [singularity and cover comparison](#compatibility-of-the-normal-sextic-cyclic-cover)
 applies to the general normal carrier.
@@ -63,9 +81,10 @@ comparison of conductor and inverse-support mechanisms, not a claim of
 an unaddressed case in the preprint; check its proof before pursuing a
 duplicate exclusion.
 
-The [toric center proof](../../arguments/carriers/quintic_toric_center_incidence.md)
-excludes all toric normalizations of quintic carriers for the fixed quartic
-in characteristic zero. The repository’s independent inverse-support proof does not yet cover
+For toric normalizations [R-0075](../../results/toric_quintic_carrier_exclusion.md#review)
+claims exclusion by extra inverse points in characteristic zero. Its
+combined review is pending, including the reduction to a marked source
+and coverage of the last center locus. The repository’s independent inverse-support proof does not yet cover
 non-toric, non-Gorenstein normalizations.
 
 ## Full inverse support in the elliptic construction
@@ -88,6 +107,20 @@ basepoint-free birational fiber elsewhere in the family passes the support
 test and has a pure power descending to an actual homogeneous equation.
 [Equation-search investigation](../../investigations/stci-equation-search/index.md#findings).
 
+In [R-0076](../../results/elliptic_inverse_support.md), for
+\(\mu(\mu^2-1)\ne0\), the extra column is \(Q_0^{12}\). Its membership
+uses the nilpotence bound on the entire length-twelve scheme, even on
+a nonreduced residual divisor. Meeting the mark alone is insufficient.
+The separate test of \(2\cdot5^4\) rational parameter tuples at \(i=2\)
+in characteristic five concerns only that finite set.
+
+On a **smooth basepoint-free birational fiber with full inverse support**
+in characteristic zero, the [exact power test](../../arguments/carriers/elliptic_and_quintic_power_compression.md#elliptic-octic-exact-minimum-on-a-fixed-full-support-fiber)
+requires torsion of every off-mark branch ratio. With \(N\) the lcm of
+their orders, test full conductor membership of \(Q_0^N\). The marked
+conductor coefficient is one. On success the mate degrees are exactly
+the positive multiples of \(N\). On failure no power works.
+
 ## Compatibility of the normal sextic cyclic cover
 
 Start with a hypothetical characteristic-zero sextic pair having sole reduced
@@ -101,3 +134,16 @@ and the [remaining higher-contact locus](#higher-contact-in-the-ade-66-triple-or
 Distinguish the normal covering surface from a resolution when applying
 smooth-surface inequalities. No contradictory upper bound is currently
 proved.
+
+## Octic compatibility on a fixed slice
+
+The [order-three comparison](../../investigations/proof-audit/dec31-source-reconciliation/nov17/octic.md)
+covers 24 smooth first-compatible roots of one four-parameter slice,
+in groups of \(2,4,18\). The reported kernel dimensions are 12 and
+\(11-h_f\), with \(h_f=1\) only at the rational roots. The two proper
+rational examples have generic length eight and residual degree 32.
+Sole support would require sixteen. The algebraic orbits need a further
+perturbation argument. Neither complete compatibility nor the full root
+locus follows. The [replay record](../../investigations/proof-audit/dec31-source-reconciliation/nov17/README.md)
+distinguishes this calculation from the separate sextic weight checks,
+where the asserted enumeration of all 153 pairs was withdrawn.

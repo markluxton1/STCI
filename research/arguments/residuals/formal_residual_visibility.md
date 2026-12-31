@@ -49,7 +49,15 @@ Completion is flat and exact for finite modules, and is faithfully flat at a loc
 
 For an actual proper pair, [local duality of the full-primary attachment equation quotients](../local-cohomology/actual_pair_coregularity.md#actual-attachment-equation-modules-are-the-dual-annihilator-layers) now identifies the tower of finite quotients with dual annihilator layers of actual-intersection local cohomology at projective attachments. This needs the full primary extracted from the actual ideal. The intrinsic filtered \(I_C\)-adic lifting obstruction and the graded module including the cone vertex remain separate questions.
 
+For powers of the two equations a [fixed predecessor](../linkage/rectangular_powers.md)
+has a determinant formula for every rectangular colon. The varying full
+primary part and its [attachment under specialization](primary_specialization.md)
+require separate extraction.
+
 ## 5. Full formal geometry can carry global information: the G3 qualification
+
+Compare the [locally free section theorem and whole-surface recovery](../equations/polarized_sections.md)
+with the direct line bundle argument below.
 
 It would be too strong to say that a formal neighborhood intrinsically has no global information. For a connected positive-dimensional closed subvariety C of projective space over an algebraically closed field, Hironaka–Matsumura prove
 

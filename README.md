@@ -16,9 +16,9 @@ A quartic and a quintic can cut out exactly two translates in characteristic zer
 
 In that bidegree every entire translated CI ideal in characteristic zero is a diagonal translate of the explicit one. Fixing its full Chow form leaves a smooth one-parameter family of ideals. [Classification and Hilbert limits](research/results/quartic_quintic_ideal_fiber.md)
 
-The [current research direction](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
-asks which arrangements two equations realize and what their spectral marks
-recover. Outside characteristic two, every entire translated mate on a
+An independent mathematical question is which arrangements two equations realize
+and what their spectral marks recover. The [earlier strategic queue](research/investigations/proof-audit/knowledge-gain-priorities.md#current-choice-and-reassessment)
+is retained as a historical decision record, not a reassessment after the December review. Outside characteristic two, every entire translated mate on a
 quintic generator of the displayed ideal has weights in the ratio \(3:2\).
 In a different pencil
 through the same two curves, exactly two quintics admit an entire
@@ -27,10 +27,10 @@ translated mate, and they give opposite ratios.
 
 ## Read the research
 
-**December 31 review.** The [source guide](research/investigations/proof-audit/dec31-source-reconciliation/README.md) connects working notes, earlier versions and corrections to the mathematics below.
+**December 31 integration.** The [mathematical map](research/MAP.md#eleven-perspectives-on-the-same-equations) and [unresolved interfaces](research/investigations/proof-audit/open-items.md#unresolved-mathematical-interfaces) reflect the stabilized mathematical review. The [source guide at the reviewed revision](https://github.com/markluxton1/STCI/blob/a03393a3130be1f71086e5944cc26db929f4ac7a/research/investigations/proof-audit/dec31-source-reconciliation/README.md) locates original versions, corrections and working notes. No research priorities have been reassessed.
 
 - [Mathematical introduction and proof routes](research/INDEX.md)
-- [Current open mathematics: start here](research/investigations/proof-audit/open-items.md)
+- [Open mathematics: unresolved interfaces](research/investigations/proof-audit/open-items.md)
 - [STCI Obsidian vault and reading routes](obsidian/Start%20here.md)
 - [Mathematical approaches and interfaces](research/MAP.md)
 - [Results and proof catalog](research/CATALOG.md)

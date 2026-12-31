@@ -10,20 +10,39 @@ The balanced characteristic-zero normal bundle of the fixed quartic and its char
 
 For **saturated, full generic binary complete-intersection** initial data, [R-0010](../../results/saturated_first_relation_normal_flatness.md) supplies a conditional normal-flatness result; [R-0013](../../results/saturated_actual_generator_movement.md) and [R-0014](../../results/movement_two_six_rows.md) further restrict actual generators and movement-two numerical possibilities under their own hypotheses. The six rows are necessary cases within that class, not a classification of arbitrary supported intersections. [R-0015](../../results/fixed_small_movement_finiteness.md) is a fixed-range arithmetic reduction, not a completed all-degree obstruction. Reduced singular roots with a regular lifted formal surface are treated separately in [R-0018](../../results/regular_singular_root_formal_obstruction.md); dropping regularity or saturation is not justified.
 
-When saturation fails, [R-0016](../../results/nonsaturated_first_relation_resultant.md) measures a conditional resultant/defect budget, while [R-0030](../../results/local_filtration_comparison_defect.md) identifies a *different* comparison between the filtered actual equation module and its initial generators. The latter leaves open whether a generically vanishing defect can be punctual under sole reduced support. Neither defect is automatically the jet-map rank shortfall from the historical order-one calculations. [R-0032](../../results/full_conormal_socle_budget.md) imposes a separate socle budget on supported complete intersections; [R-0033](../../results/constant_first_relation_lifting.md) obstructs a specified constant-relation lifting model, not every moving relation.
+When saturation fails, [R-0016](../../results/nonsaturated_first_relation_resultant.md) measures a conditional resultant/defect budget, while [R-0030](../../results/local_filtration_comparison_defect.md) identifies a *different* comparison between the filtered actual equation module and its initial generators. Neither defect is automatically the jet-map rank shortfall from the historical order-one calculations. [R-0032](../../results/full_conormal_socle_budget.md) imposes a separate socle budget on supported complete intersections; [R-0033](../../results/constant_first_relation_lifting.md) obstructs a specified constant-relation lifting model, not every moving relation.
 
 The punctual question is now closed on the
 [normal-flat generic-CI locus](../../results/normal_flat_comparison_specialization.md):
 there \(\Delta=0\) and the relative initial generator module is free.
 In particular R-0010's saturated sector does not need another punctual
 comparison test. This does not eliminate its actual symbol-source and
-embedded-lifting constraints or settle the non-normal-flat question.
+embedded-lifting constraints. Outside normal flatness, with zero
+generic defect, the [split finite-free bound](../../results/small_length_relative_equation_defect.md)
+excludes a punctual defect through length eight. The
+[length-nine cubic pencil](../../results/minimal_punctual_equation_defect.md)
+has a nonzero relative defect even though both actual fibers have zero
+defect. Its projective support is a line. Compare the
+[fixed-quartic question](open_normal_geometry.md#punctual-relative-defect-under-sole-support).
 Also distinguish the generic regimes before comparing R-0016 with
 R-0019: the former has a binary initial CI with both degrees at least
 two, while the latter is generically curvilinear. A bridge must change
 the object and transport the source, as in the covered first-graph
 recovery and finite modifications below; the two hypotheses cannot be
 imposed on the same transverse algebra.
+
+With smooth connected projective support and an actual lci thickening
+having full generic ordinary coprime binary CI of degrees \(2\le r<s\),
+[saturated complementary pairings](../../results/saturated_complementary_pairings.md)
+are perfect even without first-kernel saturation. For \(r\le s\)
+[exact minimum order on every transverse fiber](../../results/local_exact_order_normal_flatness.md)
+already gives normal flatness in arbitrary characteristic. Absent this
+hypothesis, write \(J\) for the ideal of the reduction, \(P_i\) for
+the saturation of \(J^i\), \(D_i=P_i/J^i\) and \(C_i\) for the
+cokernel from the ordinary to the saturated layer. The
+[ordinary torsion length](../../results/ordinary_saturated_filtration_comparison.md)
+at a point is \(\ell D_{i+1}-\ell D_i+\ell C_i\). Only the sums
+telescope. These are different modules from the equation defect.
 
 ### Cartier cuts and actual finite modifications retain the defects
 
